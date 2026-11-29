@@ -97,7 +97,7 @@ final class Reports
         elseif (in_array($filter, ['fixed', 'dismissed'], true)) { $where = 'WHERE r.status = ?'; $p[] = $filter; }
         else $filter = 'all';
         $likes = array_column(Db::all('SELECT item_id, COUNT(*) AS n FROM likes GROUP BY item_id'), 'n', 'item_id');
-        $rows = Db::all("SELECT r.*, u.nickname, u.provider FROM reports r LEFT JOIN users u ON u.id = r.user_id $where ORDER BY r.updated_at DESC", $p);
+        $rows = Db::all("SELECT r.*, u.nickname, u.full_name, u.provider FROM reports r LEFT JOIN users u ON u.id = r.user_id $where ORDER BY r.updated_at DESC", $p);
         $groups = [];
         foreach ($rows as $r) {
             $g = &$groups[$r['item_id']];
@@ -108,6 +108,9 @@ final class Reports
             $g['reports'][] = [
                 'reason' => $r['reason'], 'comment' => (string) $r['comment'], 'answer' => $r['answer'], 'correct' => $r['correct'] === null ? null : (int) $r['correct'],
                 'at' => (int) $r['updated_at'], 'who' => $r['provider'] === 'guest' ? 'guest' : 'registered', 'status' => $r['status'],
+                // who pressed report (teacher, 29 November): the teacher sees the learner; the CSV and "Copy for Claude" stay without names
+                'user_id' => $r['user_id'] === null ? null : (int) $r['user_id'], 'nickname' => $r['nickname'] ?? null,
+                'full_name' => ($r['full_name'] ?? '') !== '' && $r['full_name'] !== $r['nickname'] ? $r['full_name'] : null,
             ];
             unset($g);
         }

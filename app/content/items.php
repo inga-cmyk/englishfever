@@ -5732,7 +5732,7 @@ return json_decode(<<<'EF_JSON_END'
 "wrong_why": {}
 },
 {
-"id": "ct-B21-6a-r3",
+"id": "ct-B21-6a-r4",
 "skill": "cond_third",
 "level": "B2.1",
 "bloom": 6,
@@ -5740,18 +5740,19 @@ return json_decode(<<<'EF_JSON_END'
 "q": "Write one sentence about a decision that changed your life: imagine you had not made it.",
 "must": [
 [
-"\\bif\\b[^.]*\\b(hadn't|had not)\\b",
-"The decision you did not make: *If I hadn't …*",
-"Lēmums, ko nepieņēmi: *If I hadn't …*"
+"\\bif\\b[^.]*\\b(had|hadn't)\\b|\\bif\\b[^.]*\\b\\w+'d\\s+\\w+|^\\s*had\\s+\\w+\\s+not\\b",
+"The decision you did not make: *If I hadn't …* (or *If I had …* and the other choice)",
+"Lēmums, ko nepieņēmi: *If I hadn't …* (vai *If I had …* un otra izvēle)"
 ],
 [
-"\\b(would|wouldn't|could|might)\\s+(not\\s+)?have\\b|'d\\s+(not\\s+)?have\\b",
-"The result: *would have* + 3rd form.",
-"Rezultāts: *would have* + 3. forma."
+"\\b(would|wouldn't|could|couldn't|might)\\s+(not\\s+)?\\w+|'d\\s+(not\\s+)?\\w+",
+"The result: *would have* + 3rd form (*I wouldn't have met …*), or *would* + verb for how things are now (*I wouldn't be working here now*).",
+"Rezultāts: *would have* + 3. forma (*I wouldn't have met …*) vai *would* + darbības vārds, ja runa ir par tagadni (*I wouldn't be working here now*)."
 ]
 ],
 "model": "If I hadn't joined that course, I wouldn't have met my best friend.",
-"why": "Compare your sentence with the model answer."
+"why": "Compare your sentence with the model answer. The result can be in the past (*would have* + 3rd form) or about now (*would* + verb): both are correct.",
+"why_lv": "Salīdzini savu teikumu ar paraugu. Rezultāts var būt pagātnē (*would have* + 3. forma) vai tagadnē (*would* + darbības vārds): abi ir pareizi."
 },
 {
 "id": "ct-B22-1a-r3",
@@ -9347,28 +9348,32 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Simple forma var uzsvērt pabeigšanu vai daudzumu. Continuous forma uzsver darbību un tās ilgumu; tā pati par sevi nenorāda, ka siena ir pabeigta."
 },
 {
-"id": "var-pasp-b12-match-01-r3",
+"id": "var-pasp-b12-match-01-r4",
 "skill": "past_simple_passive",
 "level": "B1.2",
 "bloom": 4,
 "kind": "match",
-"q": "Match each sentence with what it tells us.",
-"why": "*repaired the printer*: we know who did it. *was repaired*: it is done, we don't know who. *is being repaired*: it is happening now.",
+"q": "Match each sentence with what it means.",
+"why": "In the passive the subject gets the action and the person after *by* does it: *The manager was interviewed by the student* = the student asked, the manager answered. In the active the subject does it: *Tom invited Kate* = Kate got the invitation.",
 "pairs": [
 [
-"The technician repaired the printer.",
-"We know who did it."
+"The manager interviewed the student.",
+"The student answered the questions."
 ],
 [
-"The printer was repaired yesterday.",
-"It is done, we don't know who did it."
+"The manager was interviewed by the student.",
+"The manager answered the questions."
 ],
 [
-"The printer is being repaired now.",
-"Someone is working on it now."
+"Tom invited Kate to the party.",
+"Kate got the invitation."
+],
+[
+"Tom was invited to the party by Kate.",
+"Tom got the invitation."
 ]
 ],
-"why_lv": "*repaired the printer*: zinām, kurš to izdarīja. *was repaired*: tas ir izdarīts, nezinām, kurš. *is being repaired*: tas notiek tagad."
+"why_lv": "Ciešamajā kārtā teikuma priekšmets darbību saņem, bet to veic tas, kurš ir aiz *by*: *The manager was interviewed by the student* = jautāja students, atbildēja vadītājs. Darāmajā kārtā darbību veic teikuma priekšmets: *Tom invited Kate* = ielūgumu saņēma Kate."
 },
 {
 "id": "var-fu-b11-match-01-r2",

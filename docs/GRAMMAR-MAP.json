@@ -76,7 +76,7 @@
    "card": "yes",
    "tasks": {
     "check": 28,
-    "use": 8,
+    "use": 11,
     "learn": 7
    },
    "task_levels": [
@@ -116,7 +116,7 @@
    "card": "yes",
    "tasks": {
     "check": 32,
-    "use": 19,
+    "use": 22,
     "learn": 10
    },
    "task_levels": [
@@ -197,7 +197,7 @@
    "card": "yes",
    "tasks": {
     "check": 7,
-    "use": 3,
+    "use": 4,
     "learn": 5
    },
    "task_levels": [
@@ -263,7 +263,7 @@
    "card": "partly",
    "tasks": {
     "check": 9,
-    "use": 2,
+    "use": 3,
     "learn": 0
    },
    "task_levels": [
@@ -298,7 +298,7 @@
    "card": "partly",
    "tasks": {
     "check": 0,
-    "use": 1,
+    "use": 2,
     "learn": 0
    },
    "task_levels": [
@@ -525,7 +525,7 @@
    "card": "yes",
    "tasks": {
     "check": 7,
-    "use": 3,
+    "use": 4,
     "learn": 0
    },
    "task_levels": [
@@ -559,7 +559,7 @@
    "card": "yes",
    "tasks": {
     "check": 11,
-    "use": 6,
+    "use": 8,
     "learn": 3
    },
    "task_levels": [
@@ -595,7 +595,7 @@
    "card": "yes",
    "tasks": {
     "check": 17,
-    "use": 18,
+    "use": 20,
     "learn": 2
    },
    "task_levels": [
@@ -634,7 +634,7 @@
    "card": "yes",
    "tasks": {
     "check": 22,
-    "use": 21,
+    "use": 24,
     "learn": 0
    },
    "task_levels": [
@@ -1186,7 +1186,7 @@
    "card": "yes",
    "tasks": {
     "check": 13,
-    "use": 8,
+    "use": 9,
     "learn": 3
    },
    "task_levels": [
@@ -1693,7 +1693,7 @@
    "card": "yes",
    "tasks": {
     "check": 16,
-    "use": 8,
+    "use": 9,
     "learn": 1
    },
    "task_levels": [
@@ -1726,7 +1726,7 @@
    "card": "yes",
    "tasks": {
     "check": 17,
-    "use": 13,
+    "use": 16,
     "learn": 2
    },
    "task_levels": [
@@ -1761,7 +1761,7 @@
    "card": "yes",
    "tasks": {
     "check": 7,
-    "use": 6,
+    "use": 8,
     "learn": 1
    },
    "task_levels": [
@@ -1830,7 +1830,7 @@
    "card": "yes",
    "tasks": {
     "check": 8,
-    "use": 7,
+    "use": 8,
     "learn": 4
    },
    "task_levels": [
@@ -1902,7 +1902,7 @@
    "card": "yes",
    "tasks": {
     "check": 27,
-    "use": 23,
+    "use": 24,
     "learn": 2
    },
    "task_levels": [
@@ -2081,7 +2081,7 @@
    "card": "partly",
    "tasks": {
     "check": 1,
-    "use": 0,
+    "use": 1,
     "learn": 1
    },
    "task_levels": [
@@ -2846,7 +2846,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 42,
+    "check": 43,
     "use": 14,
     "learn": 2
    },
@@ -2882,7 +2882,7 @@
    "tasks": {
     "check": 7,
     "use": 3,
-    "learn": 5
+    "learn": 6
    },
    "task_levels": [
     "A2.2",
@@ -2913,7 +2913,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 26,
+    "check": 25,
     "use": 20,
     "learn": 0
    },
@@ -2947,9 +2947,9 @@
    ],
    "card": "partly",
    "tasks": {
-    "check": 5,
-    "use": 15,
-    "learn": 9
+    "check": 20,
+    "use": 28,
+    "learn": 8
    },
    "task_levels": [
     "A2.2",
@@ -9203,7 +9203,7 @@
    "card": "partly",
    "tasks": {
     "check": 16,
-    "use": 8,
+    "use": 9,
     "learn": 1
    },
    "task_levels": [
@@ -9362,13 +9362,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_pres_comment",
@@ -9388,13 +9390,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_performative",
@@ -9416,13 +9420,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_headline",
@@ -9442,7 +9448,7 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
     "use": 0,
@@ -9469,13 +9475,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_state_cont",
@@ -9497,13 +9505,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 4,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_mental_cont",
@@ -9524,13 +9534,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_polite_cont",
@@ -9554,13 +9566,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_always_cont",
@@ -9580,13 +9594,15 @@
    "topics": [
     "adv_present"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_past_both",
@@ -9607,7 +9623,7 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
     "use": 0,
@@ -9634,13 +9650,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_pastc_always",
@@ -9662,13 +9680,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_past_polite",
@@ -9689,13 +9709,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_past_intend",
@@ -9716,13 +9738,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 3,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_pastp_choice",
@@ -9744,13 +9768,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_pastp_deduce",
@@ -9771,13 +9797,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_pastpc_choice",
@@ -9797,13 +9825,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_unreal_past",
@@ -9826,13 +9856,15 @@
    "topics": [
     "adv_past"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 3,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_perf_aspect",
@@ -9854,13 +9886,15 @@
    "topics": [
     "adv_perfect"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 4,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_pp_period",
@@ -9880,13 +9914,15 @@
    "topics": [
     "adv_perfect"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_since_clause",
@@ -9906,13 +9942,15 @@
    "topics": [
     "adv_perfect"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_time_perf",
@@ -9933,13 +9971,15 @@
    "topics": [
     "adv_perfect"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_first_time",
@@ -9960,13 +10000,15 @@
    "topics": [
     "adv_perfect"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_ppc_adv",
@@ -9988,13 +10030,15 @@
    "topics": [
     "adv_perfect"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_perf_cont_all",
@@ -10017,13 +10061,15 @@
    "topics": [
     "adv_perfect"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_will_habit",
@@ -10046,13 +10092,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 3,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_will_crit",
@@ -10072,13 +10120,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_will_assume",
@@ -10099,13 +10149,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 3,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_would_have",
@@ -10126,13 +10178,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_wont_refuse",
@@ -10153,13 +10207,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_would_soft",
@@ -10181,13 +10237,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 3,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_should_expect",
@@ -10209,13 +10267,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_if_will",
@@ -10237,13 +10297,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_should_purpose",
@@ -10264,13 +10326,15 @@
    "topics": [
     "adv_will"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_can_typical",
@@ -10293,13 +10357,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 3,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_can_could",
@@ -10321,13 +10387,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_able_limits",
@@ -10348,13 +10416,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 3,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_allowed_once",
@@ -10375,13 +10445,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_may_might",
@@ -10402,13 +10474,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_may_but",
@@ -10429,13 +10503,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_may_well",
@@ -10456,13 +10532,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 4,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_might_cont",
@@ -10483,13 +10561,15 @@
    "topics": [
     "adv_can"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_subj_present",
@@ -10516,13 +10596,15 @@
    "topics": [
     "adv_subj"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 3,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_subj_should",
@@ -10545,13 +10627,15 @@
    "topics": [
     "adv_subj"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_subj_adj",
@@ -10572,13 +10656,15 @@
    "topics": [
     "adv_subj"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_should_react",
@@ -10598,13 +10684,15 @@
    "topics": [
     "adv_subj"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_subj_were",
@@ -10629,13 +10717,15 @@
    "topics": [
     "adv_subj"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_rather_perf",
@@ -10657,13 +10747,15 @@
    "topics": [
     "adv_subj"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_subj_fixed",
@@ -10681,13 +10773,15 @@
    "topics": [
     "adv_subj"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_complex",
@@ -10710,13 +10804,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_clause",
@@ -10738,13 +10834,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_rel",
@@ -10766,13 +10864,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_collective",
@@ -10792,13 +10892,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_quant",
@@ -10820,13 +10922,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_or_nor",
@@ -10847,13 +10951,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_s_nouns",
@@ -10874,13 +10980,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_measure",
@@ -10900,13 +11008,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_agr_there",
@@ -10927,13 +11037,15 @@
    "topics": [
     "adv_agree"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_whom",
@@ -10956,13 +11068,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 3,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_of_which",
@@ -10983,13 +11097,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_which_fixed",
@@ -11010,13 +11126,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_passive",
@@ -11038,13 +11156,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_inf",
@@ -11066,13 +11186,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_multi",
@@ -11094,13 +11216,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_verb",
@@ -11121,13 +11245,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_noun",
@@ -11148,13 +11274,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_fact",
@@ -11176,13 +11304,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_prep_except",
@@ -11204,13 +11334,15 @@
    "topics": [
     "adv_prep"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_subject",
@@ -11232,13 +11364,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 2,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_ed",
@@ -11260,13 +11394,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_having",
@@ -11289,13 +11425,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 3,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_own",
@@ -11320,13 +11458,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_with",
@@ -11347,13 +11487,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_there",
@@ -11374,13 +11516,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_comment",
@@ -11400,13 +11544,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_result",
@@ -11427,13 +11573,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_prep",
@@ -11454,13 +11602,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_conj",
@@ -11481,13 +11631,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_part_rel",
@@ -11507,13 +11659,15 @@
    "topics": [
     "adv_part"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
+    "check": 1,
     "use": 0,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_inv_neg",
@@ -11536,13 +11690,15 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 4,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_inv_main",
@@ -11563,13 +11719,15 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_inv_so",
@@ -11591,13 +11749,15 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_inv_cond",
@@ -11619,14 +11779,15 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 2,
-    "use": 1,
+    "check": 3,
+    "use": 3,
     "learn": 0
    },
    "task_levels": [
-    "B2.2"
+    "B2.2",
+    "C1"
    ]
   },
   {
@@ -11648,13 +11809,15 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 2,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_inv_as",
@@ -11675,7 +11838,7 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
     "use": 0,
@@ -11702,13 +11865,15 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 2,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_fronting",
@@ -11732,7 +11897,7 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
     "use": 0,
@@ -11760,13 +11925,15 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 0,
+    "check": 1,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "C1"
+   ]
   },
   {
    "id": "x_front_part",
@@ -11788,7 +11955,7 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
     "use": 0,
@@ -11814,7 +11981,7 @@
    "topics": [
     "adv_order"
    ],
-   "card": "no",
+   "card": "yes",
    "tasks": {
     "check": 0,
     "use": 0,

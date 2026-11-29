@@ -1,0 +1,33 @@
+{
+ "b1-passives-1.csv": [
+  {
+   "id": "flags-20261129-3",
+   "match": [
+    "order",
+    "Put the words in order.",
+    "were the guests told about the change of plan"
+   ],
+   "set": {
+    "4": "the guests were told about the delay",
+    "5": "also accepted: were the guests told about the delay",
+    "6": "Past Simple passive: subject + *was / were* + 3. form: *The guests were told about the delay.* In a question *were* goes before the subject: *Were the guests told …?*",
+    "7": "Ciešamā kārta, Past Simple: teikuma priekšmets + *was / were* + 3. forma: *The guests were told about the delay.* Jautājumā *were* stāv pirms teikuma priekšmeta: *Were the guests told …?*",
+    "9": "were the guests told about the change of plan"
+   }
+  }
+ ],
+ "conjunctions-1.csv": [
+  {
+   "id": "flags-20261129-4",
+   "match": [
+    "mcq",
+    "Choose the correct option: She was exhausted, ___ she kept working.",
+    "yet"
+   ],
+   "set": {
+    "6": "Here *yet* joins two ideas like *but*, and adds surprise: she was exhausted, but she still kept working. A comma or *and* comes before it. Do not mix it up with *yet* at the end of a sentence: *She hasn't finished yet*.",
+    "7": "Šeit *yet* savieno divas domas tāpat kā *but* (bet), un tajā ir pārsteigums: latviski *bet tomēr*. Viņa bija pārgurusi, bet tomēr turpināja strādāt. Pirms *yet* ir komats vai *and*. Nejauc ar *yet* teikuma beigās, kur tas nozīmē *vēl*: *She hasn't finished yet* = Viņa vēl nav pabeigusi."
+   }
+  }
+ ]
+}

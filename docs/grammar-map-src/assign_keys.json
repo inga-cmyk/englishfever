@@ -19050,5 +19050,9 @@
 "active_passive | B1.1 | gap | What ___ at the meeting yesterday? (happen) | ": [
 "pas_act",
 "read"
+],
+"past_simple_passive | B1.1 | order | Put the words in order. | the guests were told about the delay": [
+"pas_past",
+"read"
 ]
 }

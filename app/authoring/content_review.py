@@ -887,6 +887,15 @@ def revise(original):
     # explanations use the task's own sentence, not another task's (tester, 22 November)
     for _base, _ch in _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'explain_fixes_20261122.json'), encoding='utf-8')).items():
         report_fix(_base, **_ch)
+    # learners' flags, 29 November: a mixed conditional (*If I hadn't changed my career, I wouldn't be working there now*) is a
+    # correct answer to "imagine you had not made it": the result may be in the past or now (agent proposal, 29 November)
+    report_fix('ct-B21-6a',
+        must=[[r"\bif\b[^.]*\b(had|hadn't)\b|\bif\b[^.]*\b\w+'d\s+\w+|^\s*had\s+\w+\s+not\b", "The decision you did not make: *If I hadn't …* (or *If I had …* and the other choice)", "Lēmums, ko nepieņēmi: *If I hadn't …* (vai *If I had …* un otra izvēle)"],
+              [r"\b(would|wouldn't|could|couldn't|might)\s+(not\s+)?\w+|'d\s+(not\s+)?\w+",
+               "The result: *would have* + 3rd form (*I wouldn't have met …*), or *would* + verb for how things are now (*I wouldn't be working here now*).",
+               "Rezultāts: *would have* + 3. forma (*I wouldn't have met …*) vai *would* + darbības vārds, ja runa ir par tagadni (*I wouldn't be working here now*)."]],
+        why="Compare your sentence with the model answer. The result can be in the past (*would have* + 3rd form) or about now (*would* + verb): both are correct.",
+        why_lv="Salīdzini savu teikumu ar paraugu. Rezultāts var būt pagātnē (*would have* + 3. forma) vai tagadnē (*would* + darbības vārds): abi ir pareizi.")
     # A rebuild must not allocate new IDs to unchanged published corrections.
     # Some earlier passes choose an unused revision before the final wording is
     # known; reuse the recorded final version when its content is identical.

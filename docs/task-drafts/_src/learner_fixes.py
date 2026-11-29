@@ -9,6 +9,8 @@ for _name, _list in json.loads(Path(__file__).with_name('learner_fixes_20261121.
     FIXES.setdefault(_name, []).extend(_list)
 for _name, _list in json.loads(Path(__file__).with_name('learner_fixes_20261121_iq.json').read_text()).items():   # indirect questions, 21 November (gp6_iq_b1-notes.md)
     FIXES.setdefault(_name, []).extend(_list)
+for _name, _list in json.loads(Path(__file__).with_name('learner_fixes_20261129.json').read_text()).items():   # learners' flags, 29 November
+    FIXES.setdefault(_name, []).extend(_list)
 
 
 def apply(name, row):

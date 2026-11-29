@@ -1,0 +1,29 @@
+[
+ {
+  "id": "flags-1129-001",
+  "answer": "If I hadn't moved to Riga ten years ago, I would never have met my wife.",
+  "other_correct": "Third conditional with other content (If I hadn't learned English, I wouldn't have got this job). Mixed conditional: If I hadn't changed jobs, I wouldn't be living here now (fully correct and arguably the most natural fit for 'changed your life'). Inversion: Had I not moved abroad, I would still be working in a factory. Non-if forms: Without that decision / If it hadn't been for that decision, I would have stayed in my hometown. Modal variants: could/might have ...; negative-positive mixes: If I hadn't quit, I would still be unhappy.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Mostly clear, but 'imagine you had not made it' half-hands the learner the 'had not' form (minor; acceptable for a write task). The instruction does not say 'If...' or which result form is expected, so the checker must accept would have + past participle AND would + infinitive / would be + -ing (mixed conditional), plus could/might, 'Had I not...', and 'If it hadn't been for...'. Yes, 'If I hadn't changed jobs, I wouldn't be living here now' is a fair, correct answer and must not be rejected. Risk: 'the app checks that some forms are used' — if it requires 'would have' only, correct mixed conditionals and inversions will be marked wrong. Also 'one sentence about a decision' is a bit vague: a learner could write 'I decided to move to Riga, and it changed my life' without any hypothetical; consider 'Write one sentence beginning with If... about what would be different if you hadn't made it'.",
+  "level_problem": "Fits B2.1 (third/mixed conditionals, free production). Not guessable without the grammar.",
+  "sense_problem": "Natural, adult and personal. Fine."
+ },
+ {
+  "id": "flags-1129-002",
+  "answer": "The manager interviewed the student. = The student answered the questions. | The manager was interviewed by the student. = The manager answered the questions. | Tom invited Kate to the party. = Kate got the invitation. | Tom was invited to the party by Kate. = Tom got the invitation.",
+  "other_correct": "None; the matching is unique.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Clear. 'what it means' is slightly loose (the right side is a consequence rather than a paraphrase) but understandable.",
+  "level_problem": "Fits B1.2 (passive meaning / agent with by). Slightly easy because items come in minimal pairs: once one sentence of a pair is matched, the other is forced, so effectively only two decisions. Still requires understanding the passive, not guessable from vocabulary alone.",
+  "sense_problem": "Logical. 'The manager was interviewed by the student' is a bit unusual but plausible (e.g. a student project or school newspaper). Adult enough."
+ },
+ {
+  "id": "flags-1129-003",
+  "answer": "the guests were told about the new plan",
+  "other_correct": "the new guests were told about the plan — fully correct and natural, uses all cards; must be accepted or the task changed. Question order: were the guests told about the new plan / were the new guests told about the plan — correct if no final punctuation is fixed (a question mark is not shown), less likely intended.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Ambiguous: 'new' can go with 'guests' or 'plan', giving two correct statements. Fix by making the adjective fit only one noun (e.g. 'about the changes to the plan', or replace 'new' with a word that only fits one noun, or add a fixed capitalised first card 'The').",
+  "level_problem": "Fits B1.1 (past simple passive with 'told about'). Moderately easy; the passive order is guessable from 'were told' collocation, but acceptable.",
+  "sense_problem": "Natural and adult (event/hotel context). Fine."
+ }
+]

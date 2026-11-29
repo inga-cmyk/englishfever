@@ -1,0 +1,20 @@
+[
+ {
+  "id": "flags-1129b-001",
+  "answer": "If I hadn't moved to Riga ten years ago, I would never have met my wife.",
+  "other_correct": "Many correct answers. Third conditional (If I had not + past participle, I would/wouldn't have + past participle) is the obvious target. Also correct: a mixed conditional (If I hadn't changed jobs, I would still be living in Liepaja now), the inverted form (Had I not taken that job, I would ...), could/might have instead of would have, the if-clause placed second (I would never have ... if I hadn't ...), and 'I wish I hadn't ...' / 'If only ...' sentences that still answer the prompt.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The note says the app checks that 'some forms are used' but the learner is not told which ones. If the check requires 'would have + past participle', it would wrongly reject correct mixed-conditional answers (would + base verb for a present result), inversion without 'if', and could/might have. The instruction does not name the structure, so learners have to guess the target from 'imagine you had not made it'. That phrase hints at the form without giving it away, which is fine. The colon join is slightly awkward: 'Imagine you had not made it and say what would have happened' would be clearer.",
+  "level_problem": "",
+  "sense_problem": "Natural adult prompt. Some learners may find it personal or have no single life-changing decision, but it works as a writing task."
+ },
+ {
+  "id": "flags-1129b-002",
+  "answer": "the guests were told about the delay",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Short (7 words) and easy for B1.1, but the passive 'were told about' fits the level.",
+  "sense_problem": ""
+ }
+]

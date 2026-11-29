@@ -8734,6 +8734,28 @@
 "hints": []
 },
 {
+"id": "ct-B21-6a-r3",
+"skill": "cond_third",
+"level": "B2.1",
+"bloom": 6,
+"kind": "write",
+"q": "Write one sentence about a decision that changed your life: imagine you had not made it.",
+"must": [
+[
+"\\bif\\b[^.]*\\b(hadn't|had not)\\b",
+"The decision you did not make: *If I hadn't …*",
+"Lēmums, ko nepieņēmi: *If I hadn't …*"
+],
+[
+"\\b(would|wouldn't|could|might)\\s+(not\\s+)?have\\b|'d\\s+(not\\s+)?have\\b",
+"The result: *would have* + 3rd form.",
+"Rezultāts: *would have* + 3. forma."
+]
+],
+"model": "If I hadn't joined that course, I wouldn't have met my best friend.",
+"why": "Compare your sentence with the model answer."
+},
+{
 "id": "ct-B22-2a-r3",
 "skill": "cond_third",
 "level": "B2.2",
@@ -9736,6 +9758,30 @@
 ],
 "hints": [],
 "why_lv": "Pēc *if* lieto Present Simple formu *arrives*. Iespējamo nākotnes rezultātu izsaka *will catch*."
+},
+{
+"id": "var-pasp-b12-match-01-r3",
+"skill": "past_simple_passive",
+"level": "B1.2",
+"bloom": 4,
+"kind": "match",
+"q": "Match each sentence with what it tells us.",
+"why": "*repaired the printer*: we know who did it. *was repaired*: it is done, we don't know who. *is being repaired*: it is happening now.",
+"pairs": [
+[
+"The technician repaired the printer.",
+"We know who did it."
+],
+[
+"The printer was repaired yesterday.",
+"It is done, we don't know who did it."
+],
+[
+"The printer is being repaired now.",
+"Someone is working on it now."
+]
+],
+"why_lv": "*repaired the printer*: zinām, kurš to izdarīja. *was repaired*: tas ir izdarīts, nezinām, kurš. *is being repaired*: tas notiek tagad."
 },
 {
 "id": "var-rs-b12-match-01-r2",

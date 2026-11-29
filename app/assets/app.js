@@ -1026,6 +1026,14 @@
       t.why_lv ? h('div', { class: 'small muted' }, h('b', null, 'Latvian: '), UI.rich(t.why_lv)) : null);
   }
 
+  /** Who pressed report (teacher, 29 November): the learner's name, linked to their page; "guest" for a guest. */
+  function reporterNodes(x) {
+    if (!x.nickname) return h('span', { class: 'muted' }, x.who === 'guest' ? 'guest' : 'deleted learner');
+    return h('span', null, x.user_id ? h('a', { href: '#/teacher/student/' + x.user_id }, h('b', null, x.nickname)) : h('b', null, x.nickname),
+      x.full_name ? h('span', { class: 'muted' }, ' (' + x.full_name + ')') : null,
+      x.who === 'guest' ? h('span', { class: 'pill', style: 'margin-left:6px' }, 'guest') : null);
+  }
+
   function reportCard(g) {
     var st = g.status;
     function setStatus(status) {
@@ -1033,13 +1041,15 @@
     }
     var det = h('details', { class: 'rep-list' }, h('summary', null, g.count + (g.count === 1 ? ' report' : ' reports') + (g.likes ? ' · 👍 ' + g.likes : '')),
       h('ul', null, g.reports.map(function (x) {
-        return h('li', null, x.who, ' · ', UI.fmtAgo(x.at),
+        return h('li', null, reporterNodes(x), ' · ', UI.fmtAgo(x.at),
           x.answer ? h('div', { class: 'small' }, 'Answered: “', x.answer, '” ', x.correct === 1 ? '(marked right)' : '(marked wrong)') : null,
           x.comment ? h('div', { class: 'small' }, '“', x.comment, '”') : null);
       })));
     var label = { 'new': 'New', seen: 'Seen', fixed: 'Fixed', dismissed: 'Not a problem' }[st] || st;
     return h('div', { class: 'card rep' },
       h('div', { class: 'row between', style: 'align-items:flex-start;flex-wrap:nowrap' }, taskHead(g.task), h('span', { class: 'pill ' + (st === 'new' ? 'pink' : (st === 'fixed' ? 'good' : '')), style: 'flex:none' }, label)),
+      h('div', { class: 'small', style: 'margin-top:8px' }, h('b', null, 'Reported by: '),
+        g.reports.map(function (x, i) { return [i ? ', ' : null, reporterNodes(x)]; })),
       det,
       (st === 'new' || st === 'seen') ? h('div', { class: 'small muted', style: 'margin-top:8px' }, 'Paused: not shown to learners until you decide.') : null,
       h('div', { class: 'row', style: 'margin-top:12px' },

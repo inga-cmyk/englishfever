@@ -3,6 +3,7 @@
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
 ## Fixes and polish (not uploaded yet; goes on top of the packages below)
+- **Reported questions: who pressed report (teacher, 29 November):** each reported question shows *Reported by:* with the learners' names (linked to their page, full name in brackets, a *guest* tag for guests), and each report in the list names its learner. The CSV export and *Copy for Claude* stay without names. App only; zip 2026-11-29 20:45.
 - **Learners' flags of 29 November (agent proposal, 29 November; blind rounds flags-1129, flags-1129b; zip 2026-11-29 19:47):**
   - *Write one sentence about a decision that changed your life* (`ct-B21-6a`, B2.1): a result about now is accepted too (*If I hadn't decided to change my career, I wouldn't be working at the Health Inspectorate now* was marked wrong). The check takes *would / could / might* + any verb, and also *If I had …* (the other choice) and *Had I not …*; the hint and the explanation name both forms.
   - *Match each sentence with what it means* (`var-pasp-b12-match-01`, past simple passive B1.2; learner: "too easy"): *the technician* and *now* gave the answers away. Now four sentences where only the form shows who did what (*The manager was interviewed by the student* = the manager answered the questions; *Tom invited Kate* / *Tom was invited by Kate*).

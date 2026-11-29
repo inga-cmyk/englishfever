@@ -96,6 +96,7 @@ check("the teacher sees one task with two reports", t["_status"] == 200 and len(
 grp = t["groups"][0]
 check("the group names the task, its key and (for multiple choice) the wrong options", grp["task"]["id"] == item_id and grp["task"]["q"] == it["q"] and grp["task"]["key"] != "", grp["task"])
 check("the learner's answer and its result are kept", any(r["answer"] and r["correct"] == 0 for r in grp["reports"]), grp["reports"])
+check("the teacher sees who reported: the learner's name and the guest's nickname", sorted(str(r["nickname"])[:4] for r in grp["reports"]) == ["Repo", "Rita"] and all(r["user_id"] for r in grp["reports"]), grp["reports"])
 check("one report per learner and task: the guest's was updated, not added", len(grp["reports"]) == 2, grp["reports"])
 check("a long comment is cut to 400 characters", any(len(r["comment"]) == 400 for r in grp["reports"]))
 check("html in a comment is kept as plain text (the page shows it as text)", any("<b>My answer</b>" in r["comment"] for r in grp["reports"]))

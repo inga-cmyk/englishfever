@@ -250,8 +250,11 @@ going_to,A2.1,future,A2.1,use,gap,read,,a2-extras-1.csv:76,future | A2.1 | gap |
 going_to,A2.1,future,A2.1,use,text,read,,a2-extras-1.csv:77,future | A2.1 | text | Make a question with *What*: You are going to cook dinner. | 
 going_to,A2.1,future,A2.1,check,order,read,,a2-extras-1.csv:78,future | A2.1 | order | Put the words in order. | we are going to travel by train
 going_to,A2.1,future,A2.1,check,mcq,read,,a2-extras-1.csv:79,future | A2.1 | mcq | Which sentence is NOT correct? | He going to play tennis tomorrow.
+going_to,A2.1,future,A2.1,use,text,read,,correct-mistake-1.csv:20,future | A2.1 | text | Correct the mistake. Keep *going*: We're going get a dog next year. | 
+going_to,A2.1,future,A2.1,use,text,read,,correct-mistake-1.csv:21,future | A2.1 | text | Correct the mistake. Keep *going to*: She going to look for a new flat in May. | 
 going_to,A2.1,future,A2.2,use,write,read,fu-A22-6a-r2,built-in,future | A2.2 | write | What are your plans for next weekend? Write one sentence. | 
 going_to,A2.1,future,A2.2,use,text,read,,a2-big-1.csv:120,future | A2.2 | text | Make a question with going to: What / you / do / tomorrow? | 
+going_to,A2.1,future,A2.2,use,text,read,,correct-mistake-1.csv:25,future | A2.2 | text | Correct the mistake. Keep *going to*: What you are going to do after the course? | 
 going_to,A2.1,future,B1.1,use,text,read,fu-B11-3c,built-in,future | B1.1 | text | Rewrite with going to: I plan to buy a car. | 
 going_to,A2.1,future,B1.1,use,text,read,,b1-tenses-2.csv:126,future | B1.1 | text | Make a question with going to: They / buy / a car? | 
 going_to,A2.1,future,B1.2,check,mcq,read,fu-B12-4a-r3,built-in,future | B1.2 | mcq | Which sentence is NOT correct? | My sister going to start a new job next month.
@@ -480,6 +483,8 @@ ps_form,A2.1,present_simple,A2.1,use,gap,read,,a2-extras-1.csv:4,present_simple 
 ps_form,A2.1,present_simple,A2.1,use,gap,read,,a2-extras-1.csv:5,present_simple | A2.1 | gap | Mia ___ to school by bus every day. She never walks. (go) | 
 ps_form,A2.1,present_simple,A2.1,learn,match,read,,a2-extras-1.csv:8,present_simple | A2.1 | match | Match each beginning with its ending. | He plays = football on Saturdays. ; She teaches = English at a school. ; They live = near the park. ; We watch = TV in the evening.
 ps_form,A2.1,present_simple,A2.1,check,order,read,,a2-extras-1.csv:9,present_simple | A2.1 | order | Put the words in order. | my grandmother never drinks coffee
+ps_form,A2.1,present_simple,A2.1,use,text,read,,correct-mistake-1.csv:2,present_simple | A2.1 | text | Correct the mistake: My neighbour walk her dog every morning before work. | 
+ps_form,A2.1,present_simple,A2.1,use,text,read,,correct-mistake-1.csv:3,present_simple | A2.1 | text | Correct the mistake: I am agree with you about the price. | 
 ps_form,A2.1,present_simple,A2.1,check,mcq,read,,more-1.csv:90,present_simple | A2.1 | mcq | Choose the correct option: He ___ to work by bus. | goes
 ps_form,A2.1,present_simple,A2.1,use,gap,read,,more-1.csv:92,"present_simple | A2.1 | gap | She ___ English and German, so she can help you. (speak) | "
 ps_form,A2.1,present_simple,A2.1,check,order,read,,more-1.csv:98,present_simple | A2.1 | order | Put the words in order. | my father never drinks coffee
@@ -509,6 +514,7 @@ ps_form,A2.1,present_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:34,"present_sim
 ps_form,A2.1,present_simple,B1.1,check,mcq,read,,b1-upgrades-1.csv:3,"present_simple | B1.1 | mcq | Choose the correct option: Whenever my sister ___ a difficult email, she asks a colleague to check it before she sends it. | writes"
 ps_form,A2.1,present_simple,B1.1,learn,gap,read,,b1-upgrades-1.csv:4,"present_simple | B1.1 | gap | My cousin ___ in a bank, but at the weekend he ___ as a volunteer at the zoo. (work / help) | "
 ps_form,A2.1,present_simple,B1.1,check,mcq,read,,b1-upgrades-1.csv:5,present_simple | B1.1 | mcq | Which sentence is NOT correct? | She is always check her messages before she gets out of bed.
+ps_form,A2.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:10,"present_simple | B1.1 | text | Correct the mistake: It's depend on the traffic, so I can't say what time I'll be home. | "
 ps_negq,A2.1,present_simple,A2.1,use,gap,read,ps-A21-3a-r4,built-in,present_simple | A2.1 | gap | My brother ___ football. He never watches it. (not / like) | 
 ps_negq,A2.1,present_simple,A2.1,use,text,read,ps-A21-3b-r2,built-in,present_simple | A2.1 | text | Make it negative: They play tennis on Sundays. | 
 ps_negq,A2.1,present_simple,A2.1,check,mcq,read,ps-A21-4a,built-in,present_simple | A2.1 | mcq | Which sentence is NOT correct? | She don't work on Sunday.
@@ -521,6 +527,7 @@ ps_negq,A2.1,present_simple,A2.1,use,text,read,,a2-extras-1.csv:6,present_simple
 ps_negq,A2.1,present_simple,A2.1,use,text,read,,a2-extras-1.csv:7,present_simple | A2.1 | text | Make a question with *What*: Your friends play chess. | 
 ps_negq,A2.1,present_simple,A2.1,check,mcq,read,,a2-extras-1.csv:10,present_simple | A2.1 | mcq | Which sentence is NOT correct? | He don't like his new job.
 ps_negq,A2.1,present_simple,A2.1,check,mcq,read,,a2-extras-1.csv:11,"present_simple | A2.1 | mcq | Choose the short answer: 'Does Tom live here?' | No, he doesn't."
+ps_negq,A2.1,present_simple,A2.1,use,text,read,,correct-mistake-1.csv:4,present_simple | A2.1 | text | Correct the mistake: Do your brother play any sport? | 
 ps_negq,A2.1,present_simple,A2.1,check,mcq,read,,more-1.csv:88,present_simple | A2.1 | mcq | Choose the correct option: My sister ___ coffee. | doesn't drink
 ps_negq,A2.1,present_simple,A2.1,check,mcq,read,,more-1.csv:89,present_simple | A2.1 | mcq | Choose the correct option: ___ your parents live in Riga? | Do
 ps_negq,A2.1,present_simple,A2.1,use,gap,read,,more-1.csv:93,present_simple | A2.1 | gap | We ___ meat. We're vegetarians. (not / eat) | 
@@ -545,6 +552,8 @@ ps_negq,A2.1,agreement,A2.2,check,gap,read,,a2-mistakes-1.csv:44,agreement | A2.
 ps_negq,A2.1,agreement,A2.2,use,gap,read,,a2-mistakes-1.csv:51,agreement | A2.2 | gap | Complete with the correct form of *be* or *do*: ___ your brother like football? | 
 ps_negq,A2.1,agreement,A2.2,use,gap,read,,a2-mistakes-1.csv:52,agreement | A2.2 | gap | Complete with the correct form of *be* or *do*: ___ your parents work on Saturdays? | 
 ps_negq,A2.1,agreement,A2.2,check,order,read,,a2-mistakes-1.csv:59,agreement | A2.2 | order | Put the words in order. | does your sister work at the weekend
+ps_negq,A2.1,present_simple,A2.2,use,text,read,,correct-mistake-1.csv:5,present_simple | A2.2 | text | Correct the mistake: My boss doesn't drinks coffee after lunch. | 
+ps_negq,A2.1,present_simple,A2.2,use,text,read,,correct-mistake-1.csv:6,present_simple | A2.2 | text | Correct the mistake: Where you usually buy your vegetables? | 
 ps_negq,A2.1,present_simple,A2.2,check,mcq,read,,more-1.csv:91,present_simple | A2.2 | mcq | Choose the correct option: What time ___ the film start? | does
 ps_negq,A2.1,present_simple,A2.2,use,gap,read,,more-1.csv:94,present_simple | A2.2 | gap | How often ___ you ___ your grandparents? (visit) | 
 ps_negq,A2.1,present_simple,A2.2,use,text,read,,more-1.csv:96,present_simple | A2.2 | text | Make it negative: She likes cats. | 
@@ -585,6 +594,7 @@ ps_pc,A2.1,present_continuous,A2.2,check,gap,read,,contrast-1.csv:9,"present_con
 ps_pc,A2.1,present_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:38,"present_simple | B1.1 | mcq | Choose the correct option: Mina ___ at the bank, but today she is working from home. | usually works"
 ps_pc,A2.1,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:78,"present_continuous | B1.1 | mcq | Choose the correct option: I usually walk to work, but this week I ___ the bus because of the snow. | am taking"
 ps_pc,A2.1,present_continuous,B1.1,use,gap,read,,b1-upgrades-1.csv:8,present_continuous | B1.1 | gap | Why ___ so much coffee these days? You usually only drink tea. (you / drink) | 
+ps_pc,A2.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:9,"present_simple | B1.1 | text | Correct the mistake: Light is travelling faster than sound, so you see the lightning before you hear the thunder. | "
 pst_irr,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-1a,built-in,past_simple | A2.1 | mcq | Yesterday I ___ to the cinema. | went
 pst_irr,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-5a-r2,built-in,past_simple | A2.1 | mcq | Is this sentence correct? 'I buyed a new phone yesterday.' | No: I bought a new phone yesterday.
 pst_irr,A2.1,past_simple,A2.1,check,gap,read,var-pa-a21-bank-01,built-in,past_simple | A2.1 | gap | Yesterday I ___ a bus and ___ to the museum. | 
@@ -605,6 +615,7 @@ pst_irr,A2.1,past_simple,A2.1,use,gap,read,,a2-forms-1.csv:10,past_simple | A2.1
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,a2-forms-1.csv:11,past_simple | A2.1 | gap | She ___ the bus to work yesterday morning. (take) | 
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,a2-forms-1.csv:12,past_simple | A2.1 | gap | I ___ a great film on Friday. (see) | 
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,a2-forms-1.csv:13,past_simple | A2.1 | gap | They ___ home late last night. (come) | 
+pst_irr,A2.1,past_simple,A2.1,use,text,read,,correct-mistake-1.csv:12,past_simple | A2.1 | text | Correct the mistake: I buyed a new jacket last weekend. | 
 pst_irr,A2.1,past_simple,A2.1,check,mcq,read,,more-1.csv:77,past_simple | A2.1 | mcq | Choose the correct option: We ___ to Spain last summer. | went
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,more-1.csv:81,past_simple | A2.1 | gap | I ___ a new phone last week. (buy) | 
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,more-1.csv:82,past_simple | A2.1 | gap | They ___ dinner at nine yesterday. (have) | 
@@ -622,6 +633,7 @@ pst_irr,A2.1,past_simple,B1.1,check,gap,read,,b1-tenses-1.csv:92,"past_simple | 
 pst_irr,A2.1,past_simple,B1.1,use,text,read,,b1-tenses-1.csv:98,"past_simple | B1.1 | text | Write it about yesterday. Start with *Yesterday, after*: I finish work. Then I go to the gym. | "
 pst_irr,A2.1,past_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:106,"past_simple | B1.1 | mcq | Which sentence is correct? | He woke up, got dressed and left the house."
 pst_irr,A2.1,past_simple,B1.1,check,mcq,read,,b1-upgrades-1.csv:10,"past_simple | B1.1 | mcq | Choose the correct option: We arrived at the station at ten past nine, but the train ___ at nine, so we had to wait for the next one. | left"
+pst_irr,A2.1,past_simple,B1.1,use,text,read,,correct-mistake-1.csv:19,"past_simple | B1.1 | text | Correct the mistake: The meeting finished late, so I catched the last bus home. | "
 pst_negq,A2.1,past_simple,A2.1,use,gap,read,pa-A21-3a,built-in,past_simple | A2.1 | gap | She ___ TV last night. (not / watch) | 
 pst_negq,A2.1,past_simple,A2.1,use,text,read,pa-A21-3b-r2,built-in,past_simple | A2.1 | text | Make a yes/no question: He played football. | 
 pst_negq,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-4a,built-in,past_simple | A2.1 | mcq | Which sentence is NOT correct? | I didn't went to school.
@@ -632,6 +644,7 @@ pst_negq,A2.1,past_simple,A2.1,use,text,read,,a2-big-1.csv:41,past_simple | A2.1
 pst_negq,A2.1,past_simple,A2.1,use,gap,read,,a2-extras-1.csv:42,past_simple | A2.1 | gap | They ___ to the party because they were tired. (not / go) | 
 pst_negq,A2.1,past_simple,A2.1,use,text,read,,a2-extras-1.csv:43,past_simple | A2.1 | text | Make a question with *What*: She bought a new coat. | 
 pst_negq,A2.1,past_simple,A2.1,check,mcq,read,,a2-extras-1.csv:46,past_simple | A2.1 | mcq | Which sentence is NOT correct? | She didn't liked the film.
+pst_negq,A2.1,past_simple,A2.1,use,text,read,,correct-mistake-1.csv:13,past_simple | A2.1 | text | Correct the mistake: Did you went to the concert on Friday? | 
 pst_negq,A2.1,past_simple,A2.1,check,mcq,read,,more-1.csv:76,past_simple | A2.1 | mcq | Choose the correct option: Did you ___ the news last night? | see
 pst_negq,A2.1,past_simple,A2.1,check,mcq,read,,more-1.csv:78,past_simple | A2.1 | mcq | Choose the correct option: I ___ like the film. It was boring. | didn't
 pst_negq,A2.1,past_simple,A2.2,check,mcq,read,pa-A22-1a,built-in,past_simple | A2.2 | mcq | Where ___ you ___ last summer? | did ... go
@@ -647,6 +660,7 @@ pst_negq,A2.1,past_simple,A2.2,use,text,read,,a2-extras-1.csv:51,past_simple | A
 pst_negq,A2.1,past_simple,A2.2,use,text,read,,a2-extras-1.csv:52,past_simple | A2.2 | text | Make a question with Why: He left early. | 
 pst_negq,A2.1,past_simple,A2.2,check,order,read,,a2-extras-1.csv:53,past_simple | A2.2 | order | Put the words in order. | what did you do last weekend
 pst_negq,A2.1,past_simple,A2.2,check,mcq,read,,a2-extras-1.csv:54,past_simple | A2.2 | mcq | Which question is NOT correct? | Did you went to the gym?
+pst_negq,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:15,past_simple | A2.2 | text | Correct the mistake: I didn't saw your message until this morning. | 
 pst_negq,A2.1,past_simple,A2.2,use,gap,read,,more-1.csv:83,past_simple | A2.2 | gap | She ___ the bus yesterday morning. (not / catch) | 
 pst_negq,A2.1,past_simple,A2.2,use,gap,read,,more-1.csv:84,past_simple | A2.2 | gap | Where ___ you ___ your holiday last year? (spend) | 
 pst_negq,A2.1,past_simple,A2.2,use,text,read,,more-1.csv:86,past_simple | A2.2 | text | Make a question with *Who*: You saw Tom yesterday. | 
@@ -665,6 +679,7 @@ pst_negq,A2.1,past_simple,B1.1,use,text,read,,b1-tenses-1.csv:100,past_simple | 
 pst_negq,A2.1,past_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:104,past_simple | B1.1 | mcq | Choose the correct option: We ___ the concert because the tickets were too expensive. | didn't go to
 pst_negq,A2.1,past_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:105,past_simple | B1.1 | mcq | Choose the correct option: Where ___ you ___ your last holiday? | did / spend
 pst_negq,A2.1,past_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:107,past_simple | B1.1 | mcq | Which sentence is NOT correct? | Why did you stayed at home yesterday?
+pst_negq,A2.1,past_simple,B1.1,use,text,read,,correct-mistake-1.csv:18,past_simple | B1.1 | text | Correct the mistake: Where did you stayed when you visited Rome last spring? | 
 pst_reg,A2.1,past_simple,A2.1,learn,mcq,read,pa-A21-2a,built-in,past_simple | A2.1 | mcq | Which sentence is about something finished in the past? | We visited Rome last year.
 pst_reg,A2.1,past_simple,A2.1,use,write,read,pa-A21-6a-r4,built-in,past_simple | A2.1 | write | What did you do yesterday? Write one sentence. | 
 pst_reg,A2.1,past_simple,A2.1,check,order,read,,a2-big-1.csv:30,past_simple | A2.1 | order | Put the words in order. | we visited our grandparents last weekend
@@ -675,6 +690,8 @@ pst_reg,A2.1,past_simple,A2.1,use,gap,read,,a2-extras-1.csv:40,past_simple | A2.
 pst_reg,A2.1,past_simple,A2.2,check,mcq,read,pa-A22-2a-r3,built-in,"past_simple | A2.2 | mcq | Which words fit: I visited my aunt ___. | yesterday, last week, in 2010"
 pst_reg,A2.1,past_simple,A2.2,use,write,read,pa-A22-6a-r4,built-in,past_simple | A2.2 | write | Write two short sentences about your last holiday or day off. | 
 pst_reg,A2.1,past_simple,A2.2,check,gap,read,,a2-big-1.csv:37,past_simple | A2.2 | gap | Yesterday they ___ at home because it ___ cold. | 
+pst_reg,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:14,past_simple | A2.2 | text | Correct the mistake: Robert join our team two months ago. | 
+pst_reg,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:16,past_simple | A2.2 | text | Correct the mistake: We moved to this city before three years. | 
 pst_reg,A2.1,past_simple,A2.2,use,gap,read,,more-1.csv:85,past_simple | A2.2 | gap | We ___ in the park for two hours yesterday. (walk) | 
 pst_reg,A2.1,past_simple,B1.1,check,mcq,read,pa-B11-2a-r4,built-in,past_simple | B1.1 | mcq | Choose the correct option: Yesterday she ___ the door and walked in. | opened
 pst_reg,A2.1,past_simple,B1.1,learn,write,read,pa-B11-6a-r3,built-in,past_simple | B1.1 | write | Write two sentences that start a story. Say what happened first and what happened next (use Then or After that). | 
@@ -722,6 +739,7 @@ q_yesno,A2.1,aux_verbs,A2.2,check,mcq,read,,aux-verbs-1.csv:12,aux_verbs | A2.2 
 q_yesno,A2.1,aux_verbs,A2.2,check,mcq,read,,aux-verbs-1.csv:17,"aux_verbs | A2.2 | mcq | Choose the correct short answer: 'Is she your sister?' 'No, she ___.' | isn't"
 q_yesno,A2.1,aux_verbs,A2.2,check,mcq,read,,aux-verbs-1.csv:43,"aux_verbs | A2.2 | mcq | Choose the correct short answer: 'Do your parents live in Riga?' | No, they don't."
 q_yesno,A2.1,aux_verbs,A2.2,use,gap,read,,aux-verbs-1.csv:45,"aux_verbs | A2.2 | gap | Write the short answer: 'Does Anna speak French?' 'No, she ___.' | "
+shall,A2.1,future,A2.1,use,text,read,,correct-mistake-1.csv:22,future | A2.1 | text | Correct the mistake: Will I turn on the heating? It's very cold in here. | 
 shall,A2.1,future,A2.1,check,mcq,read,,gap-points-a2-1.csv:27,future | A2.1 | mcq | Choose the correct option: Your hands are full. ___ I open the door? | Shall
 shall,A2.1,future,A2.1,check,mcq,read,,gap-points-a2-1.csv:28,future | A2.1 | mcq | Choose the correct option: Shall we ___ a break? | have
 shall,A2.1,future,A2.1,check,mcq,read,,gap-points-a2-1.csv:29,future | A2.1 | mcq | Which sentence is correct? | Shall I help you with your suitcase?
@@ -777,6 +795,7 @@ vp_like_ing,A2.1,verb_patterns,A2.1,check,order,read,,gap-fill-a2-1.csv:11,verb_
 vp_like_ing,A2.1,verb_patterns,A2.1,check,mcq,read,,gap-fill-a2-1.csv:12,verb_patterns | A2.1 | mcq | Choose the correct option: Tom wants ___ a bigger flat. | to find
 vp_like_ing,A2.1,verb_patterns,A2.1,check,gap,read,,gap-fill-a2-1.csv:13,verb_patterns | A2.1 | gap | My grandma loves ___ photos to the family. | 
 vp_like_ing,A2.1,verb_patterns,A2.2,check,gap,read,,b1-new-3.csv:112,verb_patterns | A2.2 | gap | She likes ___ in the garden. | 
+was_were,A2.1,past_simple,A2.1,use,text,read,,correct-mistake-1.csv:11,past_simple | A2.1 | text | Correct the mistake: We was very tired after the long flight. | 
 was_were,A2.1,past_simple,A2.1,check,mcq,read,,gap-fill-a2-1.csv:38,past_simple | A2.1 | mcq | Which sentence has a mistake? | The concert tickets was expensive.
 was_were,A2.1,past_simple,A2.1,check,gap,read,,gap-fill-a2-1.csv:39,past_simple | A2.1 | gap | ___ your parents at the wedding? | 
 was_were,A2.1,past_simple,A2.1,check,gap,read,,gap-fill-a2-1.csv:40,past_simple | A2.1 | gap | The shops ___ busy yesterday. | 
@@ -1065,6 +1084,7 @@ fut_arr,A2.2,future,A2.2,check,order,read,,a2-big-1.csv:112,future | A2.2 | orde
 fut_arr,A2.2,future,A2.2,use,gap,read,,a2-big-1.csv:119,future | A2.2 | gap | We ___ dinner with our friends on Friday. They are coming at eight. (have) | 
 fut_arr,A2.2,future,A2.2,use,gap,read,,a2-extras-1.csv:83,future | A2.2 | gap | We ___ our grandparents on Saturday. We have bought the tickets. (visit) | 
 fut_arr,A2.2,future,A2.2,learn,mcq,read,,a2-extras-1.csv:85,future | A2.2 | mcq | Which sentence is an arrangement with a time? | I'm meeting Jack at six.
+fut_arr,A2.2,future,A2.2,use,text,read,,correct-mistake-1.csv:24,"future | A2.2 | text | Correct the mistake: I meet a client at nine tomorrow, so I can't take the kids to school. | "
 fut_arr,A2.2,future,B1.1,learn,mcq,read,fu-B11-2a-r4,built-in,future | B1.1 | mcq | Which sentence is an arrangement (fixed time and place in your diary)? | I'm seeing the dentist at 3 pm on Friday.
 fut_arr,A2.2,future,B1.1,check,mcq,read,fu-B11-5a-r5,built-in,"future | B1.1 | mcq | 'Are you free this evening?' 'Sorry, ___ Anna at 6. We booked a table yesterday.' | I'm meeting"
 fut_arr,A2.2,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:50,present_continuous | B1.1 | order | Put the words in order. | we are flying to rome on friday so i'm packing tonight
@@ -1109,6 +1129,7 @@ fut_time_clause,A2.2,future,B1.1,check,order,read,,b1-tenses-2.csv:105,future | 
 fut_time_clause,A2.2,future,B1.1,check,gap,read,,b1-tenses-2.csv:114,future | B1.1 | gap | I ___ you when I get to the airport. | 
 fut_time_clause,A2.2,future,B1.1,check,mcq,read,,b1-upgrades-1.csv:29,"future | B1.1 | mcq | Choose the correct option: I ___ you as soon as I get home, so keep your phone near you. | will call"
 fut_time_clause,A2.2,future,B1.1,use,gap,read,,b1-upgrades-1.csv:30,future | B1.1 | gap | I'll wait here until you ___ back. (come) | 
+fut_time_clause,A2.2,future,B1.1,use,text,read,,correct-mistake-1.csv:27,"future | B1.1 | text | Correct the mistake: I can't go out until the plumber will come, so could you buy some bread? | "
 fut_time_clause,A2.2,cond_first,B1.2,check,mcq,read,cf-B12-1a,built-in,cond_first | B1.2 | mcq | Choose the correct form: I'll call you as soon as I ___. | arrive
 fut_time_clause,A2.2,cond_first,B1.2,check,mcq,read,,b1-cond-rep-1.csv:74,cond_first | B1.2 | mcq | Choose the correct option: I'll call you as soon as I ___ there. | get
 fut_time_clause,A2.2,time_clauses,B1.2,check,gap,read,,b1-new-2.csv:52,time_clauses | B1.2 | gap | Let's wait ___ the rain stops. | 
@@ -1313,6 +1334,7 @@ pas_by,A2.2,past_simple_passive,B1.1,learn,mcq,read,pasp-B11-2a-r2,built-in,past
 pas_by,A2.2,present_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:2,present_simple_passive | B1.1 | order | Put the words in order. | every phone is checked by two people before it is sold
 pas_by,A2.2,present_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:6,present_simple_passive | B1.1 | order | Put the words in order. | this software is used by millions of people
 pas_by,A2.2,past_simple_passive,B1.1,learn,match,read,,b1-passives-1.csv:66,past_simple_passive | B1.1 | match | Match each famous work with its creator. | The Eiffel Tower = was designed by Gustave Eiffel. ; Romeo and Juliet = was written by Shakespeare. ; The light bulb = was invented by Edison. ; The Mona Lisa = was painted by Leonardo.
+pas_by,A2.2,past_simple_passive,B1.2,learn,match,rule (new or changed task),var-pasp-b12-match-01-r4,built-in,past_simple_passive | B1.2 | match | Match each sentence with what it means. | The manager interviewed the student. = The student answered the questions. ; The manager was interviewed by the student. = The manager answered the questions. ; Tom invited Kate to the party. = Kate got the invitation. ; Tom was invited to the party by Kate. = Tom got the invitation.
 pas_by,A2.2,past_simple_passive,B1.2,check,order,read,,b1-passives-1.csv:44,past_simple_passive | B1.2 | order | Put the words in order. | this book was written by a young teacher
 pas_by,A2.2,past_simple_passive,B1.2,check,order,read,,b1-passives-1.csv:45,past_simple_passive | B1.2 | order | Put the words in order. | the thieves were caught by the police the next day
 pas_negq,A2.2,present_simple_passive,A2.2,check,order,read,,a2-big-1.csv:130,present_simple_passive | A2.2 | order | Put the words in order. | is this road used by many cars
@@ -1346,7 +1368,6 @@ pas_negq,A2.2,past_simple_passive,B1.1,use,gap,read,pasp-B11-3a-r2,built-in,past
 pas_negq,A2.2,present_simple_passive,B1.1,check,gap,read,,b1-passives-1.csv:13,present_simple_passive | B1.1 | gap | Where ___ these chocolates ___ ? | 
 pas_negq,A2.2,present_simple_passive,B1.1,use,gap,read,,b1-passives-1.csv:22,present_simple_passive | B1.1 | gap | How often ___ the machines ___ ? (check) | 
 pas_negq,A2.2,present_simple_passive,B1.1,check,mcq,read,,b1-passives-1.csv:33,present_simple_passive | B1.1 | mcq | Choose the correct option: ___ these products ___ in your country? | Are / made
-pas_negq,A2.2,past_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:41,past_simple_passive | B1.1 | order | Put the words in order. | were the guests told about the change of plan
 pas_negq,A2.2,past_simple_passive,B1.1,check,gap,read,,b1-passives-1.csv:52,past_simple_passive | B1.1 | gap | When ___ the first bridge ___ ? | 
 pas_negq,A2.2,past_simple_passive,B1.1,use,gap,read,,b1-passives-1.csv:59,past_simple_passive | B1.1 | gap | Where ___ the photos ___ last summer? (take) | 
 pas_negq,A2.2,past_simple_passive,B1.1,use,gap,read,,b1-upgrades-1.csv:36,"past_simple_passive | B1.1 | gap | Yesterday the suspects ___ at the airport, but the money ___ . (arrest / not find) | "
@@ -1395,6 +1416,7 @@ pas_past,A2.2,past_simple_passive,A2.2,check,mcq,read,,a2-relabelled-1.csv:20,pa
 pas_past,A2.2,past_simple_passive,B1.1,use,write,read,pasp-B11-6a-r2,built-in,past_simple_passive | B1.1 | write | Write two sentences about things that were done at your workplace last week. You do not need to say who did them. | 
 pas_past,A2.2,past_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:39,past_simple_passive | B1.1 | order | Put the words in order. | the bridge was built in 1932 and it is still used today
 pas_past,A2.2,past_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:40,past_simple_passive | B1.1 | order | Put the words in order. | my wallet was stolen while i was on the train
+pas_past,A2.2,past_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:41,past_simple_passive | B1.1 | order | Put the words in order. | the guests were told about the delay
 pas_past,A2.2,past_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:42,past_simple_passive | B1.1 | order | Put the words in order. | the match was cancelled because of the heavy rain
 pas_past,A2.2,past_simple_passive,B1.1,check,order,read,,b1-passives-1.csv:43,past_simple_passive | B1.1 | order | Put the words in order. | the winner was announced at the end of the evening
 pas_past,A2.2,past_simple_passive,B1.1,check,gap,read,,b1-passives-1.csv:49,past_simple_passive | B1.1 | gap | The letter ___ to the wrong address. | 
@@ -1565,6 +1587,7 @@ pastc_when,A2.2,past_continuous,B1.1,check,gap,read,,b1-tenses-1.csv:122,past_co
 pastc_when,A2.2,past_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:125,past_continuous | B1.1 | gap | He ___ his bike when he ___ off. (ride / fall) | 
 pastc_when,A2.2,past_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:126,"past_continuous | B1.1 | gap | While she ___ the report, her colleagues ___ the room. (write / leave) | "
 pastc_when,A2.2,past_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:127,past_continuous | B1.1 | gap | What ___ you ___ when I called you last night? (do) | 
+pastc_when,A2.2,past_continuous,B1.1,use,text,read,,b1-tenses-1.csv:129,"past_continuous | B1.1 | text | Write it about last night. Start with *Last night I*, and use *when*: I'm cooking dinner. Suddenly the smoke alarm goes off. | "
 pastc_when,A2.2,past_continuous,B1.1,use,text,read,,b1-tenses-1.csv:130,"past_continuous | B1.1 | text | Write it about yesterday. Start with *Yesterday, while*: We're waiting for the bus. A man asks us for directions. | "
 pastc_when,A2.2,past_continuous,B1.1,learn,match,read,,b1-tenses-1.csv:132,past_continuous | B1.1 | match | Match each long action with the short event. | I was reading in bed = when I heard a noise. ; We were crossing the road = when we saw a cyclist. ; She was painting the wall = when she fell off the ladder. ; They were driving home = when their car broke down.
 pastc_when,A2.2,past_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:135,past_continuous | B1.1 | mcq | Choose the correct option: I ___ in the garden when it started to rain. | was working
@@ -1734,6 +1757,7 @@ pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,pp-B11-4a-r2,built-in,present_per
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,,b1-tenses-2.csv:31,present_perfect | B1.1 | mcq | Choose the correct option: They moved to Rome three years ___ . | ago
 pp_ps,A2.2,cmp_pp_ps,B1.1,learn,gap,read,,compare-past-1.csv:27,cmp_pp_ps | B1.1 | gap | ___ you ___ Anna yesterday? (see) | 
 pp_ps,A2.2,present_perfect,B1.1,check,gap,read,,contrast-1.csv:14,present_perfect | B1.1 | gap | I ___ to Paris twice. The last time I ___ there was in May. | 
+pp_ps,A2.2,past_simple,B1.1,use,text,read,,correct-mistake-1.csv:17,"past_simple | B1.1 | text | Correct the mistake. Keep *yesterday*: I have seen this film yesterday, so let's watch something else tonight. | "
 pp_ps,A2.2,cmp_pp_ps,B1.1,learn,order,read,,learn-drag-4.csv:11,cmp_pp_ps | B1.1 | order | Put all the words in order. More than one answer is possible. | did you see Anna yesterday
 pp_ps,A2.2,cmp_pp_ps,B1.1,use,gap,read,,twins-2.csv:45,cmp_pp_ps | B1.1 | gap | Complete with one word in each gap: ___ you ___ the workshop yesterday? (enjoy) | 
 pp_ps,A2.2,present_perfect,B1.2,check,mcq,read,pp-B12-2a-r3,built-in,"present_perfect | B1.2 | mcq | Choose the correct option: Have you seen the new Italian film? Yes, I ___ it at the cinema last night. | saw"
@@ -1912,6 +1936,7 @@ should,A2.2,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:56,"modal_verbs |
 should,A2.2,modal_verbs,B1.1,learn,mcq,read,,modal-verbs-1.csv:62,modal_verbs | B1.1 | mcq | Which sentence is a weak prohibition (it is better not to)? | You shouldn't talk loudly here.
 stative,A2.2,present_continuous,A2.2,check,mcq,read,,a2-extras-1.csv:36,present_continuous | A2.2 | mcq | Which sentence is NOT correct? | I'm not understanding this exercise.
 stative,A2.2,present_continuous,A2.2,use,text,read,,contrast-1.csv:11,present_continuous | A2.2 | text | Correct the mistake: I'm knowing the answer. | 
+stative,A2.2,present_simple,A2.2,use,text,read,,correct-mistake-1.csv:7,"present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. Can you say it again? | "
 stative,A2.2,present_simple,B1.1,check,mcq,read,ps-B11-4a-r4,built-in,present_simple | B1.1 | mcq | Which sentence is NOT correct? | My uncle is owning a shop.
 stative,A2.2,present_simple,B1.1,check,mcq,read,ps-B11-5a-r3,built-in,present_simple | B1.1 | mcq | Which sentence is correct? | I want a coffee.
 stative,A2.2,present_continuous,B1.1,check,mcq,read,pc-B11-4a-r2,built-in,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | She is wanting a new phone.
@@ -2164,10 +2189,12 @@ will_now,A2.2,future,A2.2,check,gap,read,,a2-big-1.csv:115,"future | A2.2 | gap 
 will_now,A2.2,future,A2.2,check,mcq,read,,a2-big-1.csv:121,"future | A2.2 | mcq | Choose the correct option: 'The shop is closed.' 'OK, I ___ come back tomorrow.' | 'll"
 will_now,A2.2,future,A2.2,check,mcq,read,,a2-extras-1.csv:80,"future | A2.2 | mcq | Choose the correct option: You are cold? OK, I ___ the window. | 'll close"
 will_now,A2.2,future,A2.2,use,gap,read,,a2-relabelled-1.csv:12,future | A2.2 | gap | Wait! I ___ you with that bag. (help) | 
+will_now,A2.2,future,A2.2,use,text,read,,correct-mistake-1.csv:23,future | A2.2 | text | Correct the mistake: It's late. I walk you to the bus stop. | 
 will_now,A2.2,future,B1.1,use,gap,read,fu-B11-3b,built-in,future | B1.1 | gap | Wait! I ___ you with that bag. (help) | 
 will_now,A2.2,future,B1.1,check,gap,read,,b1-tenses-2.csv:115,"future | B1.1 | gap | Don't worry, I ___ you with the luggage. | "
 will_now,A2.2,future,B1.1,use,gap,read,,b1-tenses-2.csv:121,future | B1.1 | gap | Don't worry. I ___ you the answer tomorrow. (send) | 
 will_now,A2.2,future,B1.1,check,mcq,read,,b1-tenses-2.csv:132,"future | B1.1 | mcq | Which sentence has a mistake? | Don't worry, I call you as soon as I land."
+will_now,A2.2,future,B1.1,use,text,read,,correct-mistake-1.csv:26,future | B1.1 | text | Correct the mistake: I promise I tell you as soon as I hear any news about the job. | 
 will_now,A2.2,future,B1.2,use,gap,read,fu-B12-3a-r2,built-in,future | B1.2 | gap | Make a promise with will: Don't worry. I ___ anyone your secret. (not / tell) | 
 will_now,A2.2,future,B1.2,check,mcq,read,fu-B12-5a,built-in,future | B1.2 | mcq | You see a colleague with heavy boxes. Choose the correct option. | I'll carry one of those for you.
 will_now,A2.2,future,B1.2,learn,mcq,read,,b1-tenses-2.csv:135,future | B1.2 | mcq | Which sentence is a promise? | I'll always be there for you.
@@ -2576,6 +2603,34 @@ pas_act,B1.1,past_simple_passive,A2.2,use,text,read,,a2-relabelled-1.csv:19,past
 pas_act,B1.1,present_simple_passive,B1.1,use,text,read,psp-B11-3b-r2,built-in,present_simple_passive | B1.1 | text | Start with *Fresh bread*: They sell fresh bread here. | 
 pas_act,B1.1,past_simple_passive,B1.1,use,text,read,pasp-B11-3b-r3,built-in,past_simple_passive | B1.1 | text | Start with *My wallet*: Someone stole my wallet. | 
 pas_act,B1.1,past_simple_passive,B1.1,check,mcq,read,pasp-B11-5a-r2,built-in,past_simple_passive | B1.1 | mcq | Which sentence is correct? | A car was stolen last night.
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:2,"active_passive | B1.1 | mcq | Choose the correct option: In our office, the computers ___ by an IT company every Friday. | are checked"
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:3,active_passive | B1.1 | mcq | Choose the correct option: My grandfather ___ this cottage with his own hands in 1965. | built
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:4,"active_passive | B1.1 | mcq | Choose the correct option: The parcel ___ to the wrong address, so it came back to me a week later. | was sent"
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:5,"active_passive | B1.1 | mcq | Choose the correct option: Every summer, thousands of tourists ___ the old town. | visit"
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:6,active_passive | B1.1 | mcq | Choose the correct option: I ___ by a bee while I was working in the garden. | was stung
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:7,active_passive | B1.1 | mcq | Choose the correct option: This pasta sauce is my mum's recipe. She ___ it every Sunday. | makes
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:8,"active_passive | B1.1 | mcq | Choose the correct option: The writer ___ in 1999, but his books are still popular. | died"
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:9,active_passive | B1.1 | mcq | Which sentence has a mistake? | The fire was happened just after midnight.
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:10,active_passive | B1.1 | mcq | Which sentence has a mistake? | Our guests were arrived late because of the snow.
+pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:11,active_passive | B1.1 | mcq | Which sentence is correct? | This song was written by my best friend.
+pas_act,B1.1,active_passive,B1.1,check,order,read,,active-passive-1.csv:12,active_passive | B1.1 | order | Put the words in order. | the rubbish is collected every tuesday
+pas_act,B1.1,active_passive,B1.1,use,gap,read,,active-passive-1.csv:13,active_passive | B1.1 | gap | When ___ your house ___? It looks very old. (build) | 
+pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:14,active_passive | B1.1 | gap | This hotel ___ ___ by a famous architect in the 1930s. | 
+pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:15,"active_passive | B1.1 | gap | Our flight ___ ___ because of the storm, so we stayed another night at the hotel. | "
+pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:16,"active_passive | B1.1 | gap | These days, in many Spanish families, dinner ___ ___ quite late, often after nine. | "
+pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:17,active_passive | B1.1 | gap | The police ___ the thief two hours after the robbery. | 
+pas_act,B1.1,active_passive,B1.1,use,gap,read,,active-passive-1.csv:18,active_passive | B1.1 | gap | The first email ___ in 1971. (send) | 
+pas_act,B1.1,active_passive,B1.1,use,gap,read,,active-passive-1.csv:19,active_passive | B1.1 | gap | I ___ my husband at a friend's wedding twelve years ago. (meet) | 
+pas_act,B1.1,active_passive,B1.1,use,gap,read,,active-passive-1.csv:20,"active_passive | B1.1 | gap | In this café, breakfast ___ until eleven every day. (serve) | "
+pas_act,B1.1,active_passive,B1.1,use,gap,read,,active-passive-1.csv:21,active_passive | B1.1 | gap | What ___ at the meeting yesterday? (happen) | 
+pas_act,B1.1,active_passive,B1.1,use,gap,read,,active-passive-1.csv:22,active_passive | B1.1 | gap | All our bread ___ by hand in a small kitchen behind the shop. (make) | 
+pas_act,B1.1,active_passive,B1.1,use,gap,read,,active-passive-1.csv:23,"active_passive | B1.1 | gap | Our teacher ___ us homework every Friday, and today is Friday! (give) | "
+pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:24,active_passive | B1.1 | text | Correct the mistake: My phone repaired in only twenty minutes yesterday. | 
+pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:25,"active_passive | B1.1 | text | Correct the mistake: Our train was arrived forty minutes late, so we missed the start of the concert. | "
+pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:26,active_passive | B1.1 | text | Correct the mistake: Cars aren't allowing in the city centre on Sundays. | 
+pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:27,active_passive | B1.1 | text | Start with *My keys*: Someone found my keys in the car. | 
+pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:28,active_passive | B1.1 | text | Start with *A lot of rice*: They grow a lot of rice in this region. | 
+pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:29,active_passive | B1.1 | text | Start with *A boy from our street*: The window was broken by a boy from our street. | 
 pas_act,B1.1,present_simple_passive,B1.1,use,text,read,,b1-passives-1.csv:25,present_simple_passive | B1.1 | text | Start with *Fresh bread*: They sell fresh bread here every morning. | 
 pas_act,B1.1,present_simple_passive,B1.1,use,text,read,,b1-passives-1.csv:26,present_simple_passive | B1.1 | text | Start with *Tea*: People grow tea in the mountains. | 
 pas_act,B1.1,present_simple_passive,B1.1,learn,match,read,,b1-passives-1.csv:29,"present_simple_passive | B1.1 | match | Match each sentence with the one that means the same, without saying who. | They build houses here. = Houses are built here. ; People speak English here. = English is spoken here. ; Someone cleans the office. = The office is cleaned. ; They sell tickets online. = Tickets are sold online."
@@ -2587,7 +2642,6 @@ pas_act,B1.1,present_simple_passive,B1.2,use,text,read,psp-B12-3b-r3,built-in,"p
 pas_act,B1.1,past_simple_passive,B1.2,learn,mcq,read,pasp-B12-2a-r2,built-in,past_simple_passive | B1.2 | mcq | Which sentence has the same meaning as 'The police arrested two men'? | Two men were arrested by the police.
 pas_act,B1.1,past_simple_passive,B1.2,use,text,read,pasp-B12-3b-r3,built-in,past_simple_passive | B1.2 | text | Start with *Twenty new workers*: The company hired 20 new workers last year. | 
 pas_act,B1.1,past_simple_passive,B1.2,learn,mcq,read,pasp-B12-5a-r4,built-in,"past_simple_passive | B1.2 | mcq | You want to mention a mistake politely, without blaming anyone. Choose the correct option. | A mistake was made in the report."
-pas_act,B1.1,past_simple_passive,B1.2,learn,match,read,var-pasp-b12-match-01-r3,built-in,"past_simple_passive | B1.2 | match | Match each sentence with what it tells us. | The technician repaired the printer. = We know who did it. ; The printer was repaired yesterday. = It is done, we don't know who did it. ; The printer is being repaired now. = Someone is working on it now."
 pas_act,B1.1,present_simple_passive,B1.2,learn,mcq,read,,b1-passives-1.csv:34,"present_simple_passive | B1.2 | mcq | Which sentence says that someone empties the bins on Mondays, without saying who? | The bins are emptied on Mondays."
 pas_act,B1.1,past_simple_passive,B1.2,check,mcq,read,,b1-passives-1.csv:72,"past_simple_passive | B1.2 | mcq | Which sentence says that someone stole my phone, without saying who? | My phone was stolen on the bus."
 pas_modal,B1.1,passive_modals,B1.1,check,order,read,,b1-new-4.csv:48,passive_modals | B1.1 | order | Put the words in order. | this form must be signed by the manager
@@ -2925,6 +2979,7 @@ some_offers,B1.1,indefinite_pronouns,B1.1,check,order,read,,b1-new-5.csv:136,ind
 some_offers,B1.1,indefinite_pronouns,B1.1,check,gap,read,,b1-new-5.csv:152,indefinite_pronouns | B1.1 | gap | Would you like ___ to eat? There's some pizza. | 
 some_offers,B1.1,indefinite_pronouns,B1.1,check,mcq,read,,b1-new-5.csv:160,indefinite_pronouns | B1.1 | mcq | Choose the correct option: Would you like ___ to drink? | something
 stative2,B1.1,present_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:62,"present_continuous | B1.1 | gap | They ___ about moving to the coast at the moment, but they haven't decided yet. (think) | "
+stative2,B1.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:8,"present_simple | B1.1 | text | Correct the mistake: I'm thinking this plan is too expensive for us, so let's look for another one. | "
 sup_ever,B1.1,comparison,A2.2,use,gap,read,,comparison-1.csv:23,comparison | A2.2 | gap | This is ___ film I have ever seen. (bad) | 
 sup_ever,B1.1,comparison,B1.2,check,mcq,read,,comparison-1.csv:40,comparison | B1.2 | mcq | Choose the correct option: It is the ___ meal I have ever eaten. | best
 tag_basic,B1.1,question_tags,A2.2,check,order,read,,b1-new-3.csv:2,question_tags | A2.2 | order | Put the words in order. | you are from latvia aren't you
@@ -3126,7 +3181,7 @@ c3,B1.2,cond_third,B1.2,check,mcq,read,,b1-cond-rep-1.csv:148,"cond_third | B1.2
 c3,B1.2,cond_third,B2.1,learn,mcq,read,ct-B21-1a,built-in,cond_third | B2.1 | mcq | Choose the correct form: She would have passed the exam if she ___ harder. | had studied
 c3,B1.2,cond_third,B2.1,use,text,read,ct-B21-3a-r6,built-in,"cond_third | B2.1 | text | Imagine it happened differently. Start with *If I*: I didn't see the sign, so I got a parking fine. | "
 c3,B1.2,cond_third,B2.1,learn,mcq,read,ct-B21-4a-r2,built-in,"cond_third | B2.1 | mcq | Which sentence has a mistake? | If the team has been better prepared, we would have won."
-c3,B1.2,cond_third,B2.1,use,write,read,ct-B21-6a-r3,built-in,cond_third | B2.1 | write | Write one sentence about a decision that changed your life: imagine you had not made it. | 
+c3,B1.2,cond_third,B2.1,use,write,read,ct-B21-6a-r4,built-in,cond_third | B2.1 | write | Write one sentence about a decision that changed your life: imagine you had not made it. | 
 c3,B1.2,cond_third,B2.1,learn,gap,read,,learn-drag-4.csv:16,cond_third | B2.1 | gap | She would have passed the exam if she ___ ___ harder. | 
 c3,B1.2,cond_third,B2.1,learn,order,rule,,learn-drag-4.csv:17,cond_third | B2.1 | order | Put the words in order. | if I had seen the sign I wouldn't have parked there
 c3,B1.2,cond_third,B2.1,learn,order,rule,,learn-drag-4.csv:18,cond_third | B2.1 | order | Put the words in order. | if the team had been better prepared we would have won
@@ -3817,6 +3872,7 @@ wish_pres,B1.2,cond_advanced,B1.2,check,gap,read,,wish-rather-1.csv:25,cond_adva
 wish_pres,B1.2,cond_advanced,B1.2,learn,match,read,,wish-rather-1.csv:26,cond_advanced | B1.2 | match | Match each fact with the wish. | I don't have a car. = I wish I had one. ; I can't sing. = I wish I could sing. ; My room is small. = I wish it were bigger. ; I don't know her name. = I wish I knew her name.
 wish_pres,B1.2,cond_advanced,B2.2,learn,mcq,read,ca-C12-1a-r2,built-in,cond_advanced | B2.2 | mcq | Which sentence expresses regret about the present? | I wish I lived closer to the sea.
 wish_pres,B1.2,cond_advanced,B2.2,use,gap,read,,typical-b2c1-1.csv:27,cond_advanced | B2.2 | gap | I wish I ___ closer to my office; the commute takes hours. (live) | 
+wont_refuse,B1.2,future,B1.2,use,text,read,,correct-mistake-1.csv:28,"future | B1.2 | text | Correct the mistake: My phone won't charge last night, so I couldn't call you. | "
 wont_refuse,B1.2,future,B1.2,check,mcq,read,,gap-points-b12-1.csv:127,"future | B1.2 | mcq | Choose the correct option: I charged it all night, but my phone still ___. | won't switch on"
 wont_refuse,B1.2,future,B1.2,check,mcq,read,,gap-points-b12-1.csv:128,future | B1.2 | mcq | Choose the correct option: Yesterday I was late for work because my bike lock ___. | wouldn't open
 wont_refuse,B1.2,future,B1.2,check,mcq,read,,gap-points-b12-1.csv:129,"future | B1.2 | mcq | Choose the correct option: I've told Max it's dangerous, but he ___ to me. | won't listen"
@@ -3897,6 +3953,7 @@ would_rather,B1.2,unreal_time,B2.2,check,gap,read,,unreal-time-1.csv:7,unreal_ti
 would_rather,B1.2,unreal_time,B2.2,check,mcq,read,,unreal-time-1.csv:9,unreal_time | B2.2 | mcq | Which sentence has a mistake? | I'd rather to cook at home than eat out.
 about_to,B2.1,future,B1.2,check,mcq,read,fu-B12-1a-r2,built-in,future | B1.2 | mcq | Choose the correct option: Hurry up! The film ___ start. | is about to
 about_to,B2.1,future,B1.2,learn,mcq,read,fu-B12-2a,built-in,future | B1.2 | mcq | Which sentence means something will happen very soon? | The plane is about to take off.
+about_to,B2.1,future,B1.2,use,text,read,,correct-mistake-1.csv:29,"future | B1.2 | text | Correct the mistake. Keep *about*: Sorry, I can't talk now. I'm about going into a meeting. | "
 c2_c3,B2.1,cond_second,B1.2,learn,match,read,var-cs-b12-match-01-r2,built-in,"cond_second | B1.2 | match | Match each sentence with its time and meaning. | If I had enough money now, I'd buy a car. = An imagined present situation. ; If I have enough money next month, I'll buy a car. = A possible future situation. ; If I had had enough money yesterday, I'd have bought a car. = An imagined alternative to the past."
 c2_c3,B2.1,cond_third,B1.2,check,mcq,read,,b1-cond-rep-1.csv:146,"cond_third | B1.2 | mcq | Which sentence talks about an imagined past? | If I had seen her, I would have said hello."
 c2_c3,B2.1,cond_third,B2.2,learn,mcq,read,ct-B22-2a-r4,built-in,"cond_third | B2.2 | mcq | What is the difference? A: 'If you had asked, I would have helped.' B: 'If you asked, I would help.' | A is about the past, B about now or the future."
@@ -4164,258 +4221,198 @@ reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,conjunctions-1.csv:101,conj_b2 
 reason_result_b2,B2.2,conj_b2,B2.2,use,text,read,,conjunctions-1.csv:107,conj_b2 | B2.2 | text | Rewrite with *owing to*: The flight was late because the weather was bad. | 
 reason_result_b2,B2.2,conj_b2,B2.2,check,gap,read,,conjunctions-1.csv:108,"conj_b2 | B2.2 | gap | The company lost its biggest client. ___, it had to cut twenty jobs. | "
 reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,typical-b2c1-1.csv:25,"conj_b2 | B2.2 | gap | Sales fell sharply; ___ , the company cut its prices. | "
-x_inv_cond,C1,cond_advanced,B2.2,check,mcq,read,,twins-1.csv:53,"cond_advanced | B2.2 | mcq | Choose the correct option: ___ for your help, we would never have finished on time. | But"
-x_inv_cond,C1,cond_advanced,B2.2,check,gap,read,,twins-1.csv:57,"cond_advanced | B2.2 | gap | ___ it not been for the rain, the match would have finished on time. | "
-x_inv_cond,C1,cond_advanced,B2.2,use,gap,read,,typical-b2c1-1.csv:36,"cond_advanced | B2.2 | gap | If it ___ for your advice, I would never have applied. (not / be) | "
-x_agr_quant,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:2,adv_agree | C1 | gap | The number of applicants ___ fallen sharply this year. (have) | 
-x_agr_quant,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:3,"adv_agree | C1 | gap | A number of applicants ___ already withdrawn, so there are still places left. (have) | "
-x_agr_complex,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:4,"adv_agree | C1 | gap | The manager, together with two of her assistants, ___ coming to the meeting. (be) | "
-x_agr_s_nouns,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:5,"adv_agree | C1 | gap | Politics ___ never interested me much, but this election is different. (have) | "
-x_agr_s_nouns,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:6,"adv_agree | C1 | gap | The criteria for the award ___ changed this year, so please read them again. (have) | "
-x_agr_measure,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:7,adv_agree | C1 | gap | Ten kilometres ___ a long way to walk in this heat. (be) | 
-x_agr_quant,C1,adv_agree,C1,check,mcq,read,,c1-agree-1.csv:8,adv_agree | C1 | mcq | Which sentence has a mistake? | Each of the rooms have its own bathroom.
-x_agr_or_nor,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:9,adv_agree | C1 | gap | Either the manager or her assistants ___ going to call you back. (be) | 
-x_agr_clause,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:10,adv_agree | C1 | gap | Being late for every meeting ___ not going to help your career. (be) | 
-x_agr_collective,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:11,"adv_agree | C1 | gap | After three days, the jury ___ still arguing among themselves. (be) | "
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:2,"adv_can | C1 | mcq | Which sentence has a mistake? | Despite the traffic, we could catch the last bus."
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:3,"adv_can | C1 | mcq | Choose the correct option: After driving round for three hours, we ___ find a parking space. | were able to"
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:4,adv_can | C1 | mcq | Which sentence has a mistake? | The forms are able to be filled in online.
-x_may_might,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:5,adv_can | C1 | mcq | Which sentence has a mistake? | May the figures in the report be wrong?
-x_may_well,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:6,"adv_can | C1 | mcq | Which sentence has a mistake? | Nothing's on, so we might as good go to bed."
-x_may_well,C1,adv_can,C1,check,gap,read,,c1-can-1.csv:7,adv_can | C1 | gap | You might ___ ___ me you were bringing five friends! I would have made more food. | 
-x_might_cont,C1,adv_can,C1,check,gap,read,,c1-can-1.csv:8,adv_can | C1 | gap | This time next week I ___ ___ ___ on a beach in Crete. | 
-x_might_cont,C1,adv_can,C1,check,gap,read,,c1-can-1.csv:9,adv_can | C1 | gap | He didn't sound serious about leaving. He ___ ___ ___ ___. | 
-x_can_typical,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:10,adv_can | C1 | mcq | Which sentence has a mistake? | Winters here are able to be very long.
-x_may_but,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:11,"adv_can | C1 | mcq | Which sentence has a mistake? | Although she may be young, but she learns fast."
-x_inv_neg,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:2,adv_order | C1 | gap | Write one word in each gap: Rarely ___ I ___ such a beautiful sunset. (have / see) | 
-x_inv_neg,C1,adv_order,C1,check,mcq,read,,c1-order-1.csv:3,adv_order | C1 | mcq | Which sentence has a mistake? | Never I have felt so tired in my life.
-x_inv_main,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:4,adv_order | C1 | gap | Write one word in each gap: Not until the guests had gone ___ we ___ the stain on the carpet. (notice) | 
-x_inv_so,C1,adv_order,C1,use,text,read,,c1-order-1.csv:5,adv_order | C1 | text | Start with *So loud*: The music was so loud that we couldn't hear each other. | 
-x_inv_cond,C1,adv_order,C1,use,text,read,,c1-order-1.csv:6,"adv_order | C1 | text | Start with *Had*: If I had known about the traffic, I would have left earlier. | "
-x_inv_cond,C1,adv_order,C1,use,text,read,,c1-order-1.csv:7,"adv_order | C1 | text | Start with *Should*: If you need any help, please call reception. | "
-x_inv_place,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:8,"adv_order | C1 | gap | Just as we left the house, down ___ the rain. (come) | "
-x_cleft_adv,C1,adv_order,C1,use,text,read,,c1-order-1.csv:9,adv_order | C1 | text | Start with *What* and end with *a long holiday*: I need a long holiday. | 
-x_front_as,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:10,"adv_order | C1 | gap | Cold ___ it was, we went for a swim in the lake. | "
-x_inv_so,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:11,adv_order | C1 | gap | Such ___ the noise from the party that nobody in the street could sleep. | 
-x_inv_main,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:12,adv_order | C1 | gap | Write one word in each gap: Only when I got home ___ I ___ that my wallet was missing. (realise) | 
-x_part_subject,C1,adv_part,C1,check,mcq,read,,c1-part-1.csv:2,"adv_part | C1 | mcq | Which sentence has a mistake? | Walking into the office, the lights were all off."
-x_part_having,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:3,"adv_part | C1 | gap | ___ finished the report, she went home early. (have) | "
-x_part_having,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:4,"adv_part | C1 | gap | Write one word in each gap: ___ ___ anyone in the city, he felt very lonely at first. (not / know) | "
-x_part_ed,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:5,"adv_part | C1 | gap | ___ in a cool, dry place, the seeds will keep for years. (store) | "
-x_part_with,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:6,"adv_part | C1 | gap | ___ prices going up every month, many families are struggling. | "
-x_part_there,C1,adv_part,C1,check,mcq,read,,c1-part-1.csv:7,"adv_part | C1 | mcq | Choose the correct option: ___ no questions, the chair closed the meeting. | There being"
-x_part_result,C1,adv_part,C1,use,text,read,,c1-part-1.csv:8,adv_part | C1 | text | Join the two sentences: make the second one an *-ing* form. The river burst its banks. It flooded the streets near the station. | 
-x_part_prep,C1,adv_part,C1,check,mcq,read,,c1-part-1.csv:9,"adv_part | C1 | mcq | Choose the correct option: ___ hearing the news, she burst into tears. | On"
-x_part_conj,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:10,adv_part | C1 | gap | Keep the jar in the fridge once ___. (open) | 
-x_part_comment,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:11,"adv_part | C1 | gap | ___ by the queue outside, the new café is very popular. (judge) | "
-x_pastc_repeat,C1,adv_past,C1,check,mcq,read,,c1-past-1.csv:3,adv_past | C1 | mcq | Which sentence has a mistake? | We were flying to Oslo four times last year.
-x_pastp_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:4,"adv_past | C1 | gap | As soon as I saw her at the party, I was sure we ___ before. (meet) | "
-x_pastpc_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:5,"adv_past | C1 | gap | By the time Sam and I started working together, we ___ each other for ten years. (know) | "
-x_pastp_deduce,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:6,adv_past | C1 | gap | Show that the shouting went on for a long time: His voice was hoarse because he ___ all afternoon at the match. (shout) | 
-x_pastp_deduce,C1,adv_past,C1,check,mcq,read,,c1-past-1.csv:7,"adv_past | C1 | mcq | Choose the correct option: When I got back to my desk, I could see that someone ___ my files. | had moved"
-x_unreal_past,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:8,adv_past | C1 | gap | These shoes are too small and the shop won't take them back. I wish I ___ the receipt. (keep) | 
-x_past_intend,C1,adv_past,C1,check,mcq,read,,c1-past-1.csv:9,"adv_past | C1 | mcq | Which sentence has a mistake? | We have hoped the weather would hold, but it rained all weekend."
-x_pastp_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:10,adv_past | C1 | gap | I went back to my old school last summer and found that it ___ much. (not / change) | 
-x_pastpc_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:11,"adv_past | C1 | gap | By the time the doctor arrived, the patient ___ for over an hour. (wait) | "
-x_unreal_past,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:12,adv_past | C1 | gap | We drove all the way there for nothing. I wish you ___ me the restaurant was closed on Mondays. (tell) | 
-x_pp_period,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:2,"adv_perfect | C1 | gap | It's only ten o'clock, and I ___ three cups of coffee this morning. (drink) | "
-x_pp_period,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:3,adv_perfect | C1 | gap | It's six in the evening now. I ___ much this morning because the internet was down. (not / do) | 
-x_since_clause,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:4,"adv_perfect | C1 | mcq | Choose the correct option: Since she ___ the team, sales have doubled. | joined"
-x_since_clause,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:5,adv_perfect | C1 | gap | Have you made any friends since you ___ in this city? (live) | 
-x_time_perf,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:6,adv_perfect | C1 | gap | I'll text you the moment I ___ my exam results. (get) | 
-x_time_perf,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:7,"adv_perfect | C1 | mcq | Which sentence has a mistake? | Once you paid, the order can't be changed."
-x_first_time,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:8,adv_perfect | C1 | gap | This is the third time she ___ her keys this week! (lose) | 
-x_first_time,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:9,adv_perfect | C1 | mcq | Which sentence has a mistake? | This is the first time I am seeing snow.
-x_ppc_adv,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:10,"adv_perfect | C1 | gap | It's only eleven, and I ___ the bank four times. Nobody's answering. (ring) | "
-x_ppc_adv,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:11,adv_perfect | C1 | mcq | Which sentence has a mistake? | I've been having this phone since May.
-x_perf_cont_all,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:12,adv_perfect | C1 | gap | By next May I ___ at this school for ten years. (teach) | 
-x_perf_aspect,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:13,adv_perfect | C1 | gap | The thief is thought ___ the country last week. (leave) | 
-x_perf_aspect,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:14,adv_perfect | C1 | mcq | Choose the correct option: She denied ___ the letter. | having read
-x_prep_whom,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:2,adv_prep | C1 | mcq | Which sentence has a mistake? | The colleague with who I share an office is on holiday.
-x_prep_which_fixed,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:3,adv_prep | C1 | gap | The report shows the extent ___ which prices have risen. | 
-x_prep_which_fixed,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:4,adv_prep | C1 | gap | Nobody explained the basis ___ which the fee was calculated. | 
-x_prep_passive,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:5,adv_prep | C1 | mcq | Which sentence has a mistake? | Your complaint is being looked by our team.
-x_prep_inf,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:6,"adv_prep | C1 | gap | I didn't know anyone at the party, so I had nobody to talk ___. | "
-x_prep_multi,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:7,adv_prep | C1 | mcq | Choose the correct option: She took a bookkeeping course ___ her own business. | with a view to starting
-x_prep_fact,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:8,"adv_prep | C1 | mcq | Which sentence has a mistake? | Despite that it rained, the match went ahead."
-x_prep_verb,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:9,adv_prep | C1 | gap | The heavy rain prevented us ___ leaving the house all weekend. | 
-x_prep_except,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:10,adv_prep | C1 | mcq | Choose the correct option: Nobody ___ the owner has a key to the safe. | other than
-x_prep_noun,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:11,adv_prep | C1 | gap | She has a real talent ___ explaining difficult ideas simply. | 
-x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:2,adv_present | C1 | gap | What are you doing with that tape measure? I ___ the kitchen for the new cupboards. (measure) | 
-x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:3,adv_present | C1 | gap | Our kitchen is tiny: it ___ only three metres by four. (measure) | 
-x_mental_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:4,"adv_present | C1 | gap | My manager ___ taking early retirement, but she hasn't made up her mind yet. (consider) | "
+x_agr_clause,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:10,adv_agree | C1 | gap | Being late for every meeting ___ not going to help your career. (be) | 
+x_agr_clause,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:43,adv_agree | C1 | gap | Our biggest expense ___ ___ ___ the rent and the heating bills. | 
+x_agr_collective,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:11,"adv_agree | C1 | gap | After three days, the jury ___ still arguing among themselves. (be) | "
+x_agr_complex,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:4,"adv_agree | C1 | gap | The manager, together with two of her assistants, ___ coming to the meeting. (be) | "
+x_agr_complex,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:12,"adv_agree | C1 | gap | Write one word in the gap: We need two more chairs, because the manager and two of her assistants ___ coming to the meeting tomorrow. | "
+x_agr_complex,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:47,adv_agree | C1 | gap | The cost of the repairs ___ ___ higher than we thought. | 
+x_agr_measure,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:7,adv_agree | C1 | gap | Ten kilometres ___ a long way to walk in this heat. (be) | 
+x_agr_measure,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:46,adv_agree | C1 | gap | Two thirds of the money ___ ___ spent on salaries. | 
+x_agr_or_nor,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:9,adv_agree | C1 | gap | Either the manager or her assistants ___ going to call you back. (be) | 
+x_agr_or_nor,C1,adv_agree,C1,check,order,read,,c1-drag-1.csv:48,adv_agree | C1 | order | Put the words in order. | neither the teacher nor the students were happy with the results
+x_agr_quant,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:2,adv_agree | C1 | gap | The number of applicants ___ fallen sharply this year. (have) | 
+x_agr_quant,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:3,"adv_agree | C1 | gap | A number of applicants ___ already withdrawn, so there are still places left. (have) | "
+x_agr_quant,C1,adv_agree,C1,check,mcq,read,,c1-agree-1.csv:8,adv_agree | C1 | mcq | Which sentence has a mistake? | Each of the rooms have a private bathroom.
+x_agr_rel,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:44,adv_agree | C1 | gap | She is one of the few doctors who ___ ___ home visits. | 
+x_agr_s_nouns,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:5,"adv_agree | C1 | gap | Politics ___ never interested me much, but this election is different. (have) | "
+x_agr_s_nouns,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:6,"adv_agree | C1 | gap | The criteria for the award ___ changed this year, so please read them again. (have) | "
+x_agr_s_nouns,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:42,adv_agree | C1 | gap | This pair of glasses ___ ___ me over two hundred euros. | 
+x_agr_there,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:45,adv_agree | C1 | gap | There ___ ___ three cars parked outside your house all morning. | 
+x_allowed_once,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:31,"adv_can | C1 | gap | My name was missing from the passenger list, but after an hour of phone calls, I ___ ___ onto the plane. | "
 x_always_cont,C1,adv_present,C1,use,text,read,,c1-pres-1.csv:5,"adv_present | C1 | text | Your friend changes the order for the third time: 'Actually, I'll have the fish, not the pasta.' Complain, using *constantly* and *change your mind*. | "
 x_always_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:6,adv_present | C1 | gap | Write one word in each gap: Don't phone me at half past eight: I ___ usually ___ to work then. (drive) | 
 x_always_cont,C1,adv_present,C1,check,mcq,read,,c1-pres-1.csv:7,adv_present | C1 | mcq | Which sentence has a mistake? | My neighbour forever is borrowing my tools.
 x_always_cont,C1,adv_present,C1,check,order,read,,c1-pres-1.csv:8,adv_present | C1 | order | Put the words in order. | you're constantly interrupting me when I'm speaking
-x_state_cont,C1,adv_present,C1,check,mcq,read,,c1-pres-1.csv:9,adv_present | C1 | mcq | Which sentence has a mistake? | This old suitcase is weighing nearly five kilos.
-x_performative,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:10,adv_present | C1 | gap | We ___ for the delay in replying to your email. (apologise) | 
-x_pres_story,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:2,"adv_present | C1 | gap | Write one word in each gap: So I'm at the bakery, I ___ ___ in the queue, and this woman suddenly ___ round and hands me her dog. (stand / turn) | "
-x_pres_story,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:3,"adv_present | C1 | mcq | In this story, which verb gives the background, not an event that moves the story on? So I'm sitting on the train, this man opens a bag of crisps, everyone turns round, and he just smiles. | 'm sitting"
-x_pres_comment,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:4,"adv_present | C1 | gap | Write one word in each gap: And Jones ___ the ball to Taylor, who ___ and scores! (pass / shoot) | "
-x_i_hear,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:5,adv_present | C1 | mcq | Which sentence has a mistake? | I'm gathering you're looking for a new flat.
-x_polite_cont,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:6,adv_present | C1 | mcq | Which sentence has a mistake? | I'm wondering could you check my CV.
-x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:7,adv_present | C1 | gap | The app ___ to work on my phone. Can you check it? (not / appear) | 
-x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:8,adv_present | C1 | gap | My sister and her husband ___ their first baby next month. (expect) | 
-x_performative,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:9,adv_present | C1 | mcq | Your friend lent you money and is worried. Choose the most natural way to make a promise: ___ I'll pay you back on Friday. | I promise
-x_subj_present,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:2,adv_subj | C1 | mcq | Which sentence has a mistake? | The board demanded the director to resign.
-x_subj_present,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:3,adv_subj | C1 | gap | We recommend that this medicine ___ taken with alcohol. (not / be) | 
-x_should_react,C1,adv_subj,C1,check,gap,read,,c1-subj-1.csv:4,adv_subj | C1 | gap | It's odd that she ___ ___ ___ that. She's usually so polite. | 
-x_subj_were,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:5,"adv_subj | C1 | gap | If the bank ___ to refuse the loan, we would sell the car. (be) | "
-x_subj_were,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:6,"adv_subj | C1 | mcq | Which sentence has a mistake? | If the landlord would raise the rent, we'd move."
-x_rather_perf,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:7,"adv_subj | C1 | gap | I'd rather you ___ me yesterday, before the meeting, not after it. (tell) | "
-x_subj_fixed,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:8,"adv_subj | C1 | mcq | Choose the correct option: The plan has its problems. ___, it's the best one we have. | Be that as it may"
-x_subj_adj,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:9,adv_subj | C1 | gap | It is essential that every passenger ___ a valid ticket. (have) | 
-x_subj_present,C1,adv_subj,C1,use,text,read,,c1-subj-1.csv:10,adv_subj | C1 | text | Report the lawyer's words with *demanded that*. Her words: 'My client must be told the whole truth.' | 
-x_rather_perf,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:11,adv_subj | C1 | mcq | Which sentence has a mistake? | I'd rather you wouldn't have posted that photo.
-x_subj_fixed,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:12,"adv_subj | C1 | gap | We'll finish this project on time, come what ___. | "
-x_will_habit,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:2,adv_will | C1 | mcq | Which sentence has a mistake? | Last night he would cook dinner for all of us.
-x_will_habit,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:3,"adv_will | C1 | mcq | Which sentence has a mistake? | Years ago, the factory would be where the car park is now."
-x_wont_refuse,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:4,"adv_will | C1 | mcq | Choose the correct option: I tried three times, but the printer ___ work this morning. | wouldn't"
-x_will_assume,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:5,adv_will | C1 | gap | Don't ring them now: they ___ ___ ___ lunch. | 
-x_will_assume,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:6,adv_will | C1 | gap | It's nine o'clock. She ___ ___ ___ the news by now. | 
-x_would_have,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:7,"adv_will | C1 | gap | I ___ ___ ___ to your party, but nobody told me about it. | "
-x_should_expect,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:8,"adv_will | C1 | gap | I sent it on Monday, so the parcel ___ ___ ___ by now. | "
-x_if_will,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:9,"adv_will | C1 | mcq | Which sentence has a mistake? | If should you change your mind, just call us."
-x_should_purpose,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:10,adv_will | C1 | mcq | Choose the correct option: Keep the receipt in case you ___ to return the shoes. | should need
-x_would_soft,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:11,adv_will | C1 | mcq | Choose the correct option: My first flatmate ___ always leave his socks on the sofa. It drove me mad. | would
-x_will_assume,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:12,adv_will | C1 | gap | The doorbell's ringing. That ___ ___ the courier: I'm expecting a parcel. | 
-pastc_when,A2.2,past_continuous,B1.1,use,text,read,,b1-tenses-1.csv:129,"past_continuous | B1.1 | text | Write it about last night. Start with *Last night I*, and use *when*: I'm cooking dinner. Suddenly the smoke alarm goes off. | "
-x_agr_quant,C1,adv_agree,C1,check,mcq,read,,c1-agree-1.csv:8,adv_agree | C1 | mcq | Which sentence has a mistake? | Each of the rooms have a private bathroom.
+x_can_could,C1,adv_can,C1,check,order,read,,c1-drag-1.csv:29,adv_can | C1 | order | Put the words in order. | he can't have been at home last night
+x_can_typical,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:10,adv_can | C1 | mcq | Which sentence has a mistake? | Winters here are able to be very long.
 x_can_typical,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:12,"adv_can | C1 | mcq | Choose the correct option: The forecast says snow until April, so this winter ___ unusually long. | may be"
+x_can_typical,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:30,adv_can | C1 | gap | I've rung the bell twice and nobody's answering. They ___ ___ out in the garden. | 
+x_cleft_adv,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:69,adv_order | C1 | gap | What she did ___ ___ out of the meeting without a word. | 
+x_cleft_adv,C1,adv_order,C1,use,text,read,,c1-order-1.csv:9,adv_order | C1 | text | Start with *What* and end with *a long holiday*: I need a long holiday. | 
 x_cleft_adv,C1,adv_order,C1,use,text,read,,c1-order-1.csv:13,adv_order | C1 | text | Put the focus on *the noise*. Start with *What*: The noise really annoys me. | 
-x_inv_place,C1,adv_order,C1,check,mcq,read,,c1-order-1.csv:14,"adv_order | C1 | mcq | Choose the correct option: Look, there's our bus! Here ___! | it comes"
-x_perf_aspect,C1,adv_perfect,C1,use,text,read,,c1-perf-1.csv:14,adv_perfect | C1 | text | Report what she said with *deny* and *having*. Her words: 'I didn't read the letter.' | 
-x_prep_whom,C1,adv_prep,C1,use,text,read,,c1-prep-1.csv:12,adv_prep | C1 | text | Make it more formal. Start with *The colleague with*: The colleague I share an office with is on holiday. | 
-x_prep_whom,C1,adv_prep,C1,use,text,read,,c1-prep-1.csv:13,adv_prep | C1 | text | Make it less formal. End the first part with *to*: The person to whom I spoke was very helpful. | 
-x_should_react,C1,adv_subj,C1,check,gap,read,,c1-subj-1.csv:4,adv_subj | C1 | gap | It's odd that she ___ ___ ___ that at yesterday's meeting. She's usually so polite. | 
-x_should_react,C1,adv_subj,C1,check,gap,read,,c1-subj-1.csv:13,adv_subj | C1 | gap | It's odd that she ___ ___ that whenever the topic comes up. She knows it isn't true. | 
-x_agr_complex,C1,adv_agree,C1,use,gap,read,,c1-agree-1.csv:12,"adv_agree | C1 | gap | Write one word in the gap: We need two more chairs, because the manager and two of her assistants ___ coming to the meeting tomorrow. | "
-x_part_having,C1,adv_part,C1,use,text,read,,c1-part-1.csv:12,adv_part | C1 | text | Start with *Having* and join the two sentences: We checked the train times. We left for the station. | 
-x_unreal_past,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:12,"adv_past | C1 | gap | I'm always losing receipts. I wish I ___ them all in one folder, but I never do. (keep) | "
-x_ppc_adv,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:15,"adv_perfect | C1 | gap | I ___ the bank all morning, but nobody's answering. (ring) | "
-x_part_ed,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:13,"adv_part | C1 | gap | ___ with the other candidates, she was clearly the strongest. (compare) | "
-x_state_cont,C1,adv_present,C1,check,gap,read,,c1-drag-1.csv:2,adv_present | C1 | gap | You ___ ___ very difficult today. That's not like you. | 
-x_polite_cont,C1,adv_present,C1,check,order,read,,c1-drag-1.csv:3,adv_present | C1 | order | Put the words in order. | i'm wondering whether you'd mind swapping seats with me
-x_mental_cont,C1,adv_present,C1,check,gap,read,,c1-drag-1.csv:4,adv_present | C1 | gap | I ___ ___ more and more how much I miss the sea. | 
+x_first_time,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:15,"adv_perfect | C1 | gap | It was the first time she ___ ___ on the left, so she was very nervous. | "
+x_first_time,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:8,adv_perfect | C1 | gap | This is the third time she ___ her keys this week! (lose) | 
+x_first_time,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:9,adv_perfect | C1 | mcq | Which sentence has a mistake? | This is the first time I am seeing snow.
+x_front_as,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:66,"adv_order | C1 | gap | ___ ___ I like him, I can't agree with him on this. | "
+x_front_as,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:10,"adv_order | C1 | gap | Cold ___ it was, we went for a swim in the lake. | "
 x_i_hear,C1,adv_present,C1,check,gap,read,,c1-drag-1.csv:5,adv_present | C1 | gap | Your brother ___ ___ you've decided to sell the flat. Is that right? | 
+x_i_hear,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:5,adv_present | C1 | mcq | Which sentence has a mistake? | I'm gathering you're looking for a new flat.
+x_if_will,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:21,"adv_will | C1 | gap | If you ___ ___ any problems with the app, just email us. | "
+x_if_will,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:9,"adv_will | C1 | mcq | Which sentence has a mistake? | If should you change your mind, just call us."
+x_inv_cond,C1,cond_advanced,B2.2,check,mcq,read,,twins-1.csv:53,"cond_advanced | B2.2 | mcq | Choose the correct option: ___ for your help, we would never have finished on time. | But"
+x_inv_cond,C1,cond_advanced,B2.2,check,gap,read,,twins-1.csv:57,"cond_advanced | B2.2 | gap | ___ it not been for the rain, the match would have finished on time. | "
+x_inv_cond,C1,cond_advanced,B2.2,use,gap,read,,typical-b2c1-1.csv:36,"cond_advanced | B2.2 | gap | If it ___ for your advice, I would never have applied. (not / be) | "
+x_inv_cond,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:65,"adv_order | C1 | gap | ___ ___ to resign, who would replace her? | "
+x_inv_cond,C1,adv_order,C1,use,text,read,,c1-order-1.csv:6,"adv_order | C1 | text | Start with *Had*: If I had known about the traffic, I would have left earlier. | "
+x_inv_cond,C1,adv_order,C1,use,text,read,,c1-order-1.csv:7,"adv_order | C1 | text | Start with *Should*: If you need any help, please call reception. | "
+x_inv_main,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:4,adv_order | C1 | gap | Write one word in each gap: Not until the guests had gone ___ we ___ the stain on the carpet. (notice) | 
+x_inv_main,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:12,adv_order | C1 | gap | Write one word in each gap: Only when I got home ___ I ___ that my wallet was missing. (realise) | 
+x_inv_neg,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:63,"adv_order | C1 | gap | Not only ___ ___ late, but he also forgot the tickets. | "
+x_inv_neg,C1,adv_order,C1,check,order,read,,c1-drag-1.csv:64,adv_order | C1 | order | Put the words in order. | no sooner had the film started than the power went off
+x_inv_neg,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:68,adv_order | C1 | gap | Not once ___ ___ thank us for looking after his dog. | 
+x_inv_neg,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:2,adv_order | C1 | gap | Write one word in each gap: Rarely ___ I ___ such a beautiful sunset. (have / see) | 
+x_inv_neg,C1,adv_order,C1,check,mcq,read,,c1-order-1.csv:3,adv_order | C1 | mcq | Which sentence has a mistake? | Never I have felt so tired in my life.
+x_inv_place,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:67,"adv_order | C1 | gap | Opposite our office ___ two new cafés, so lunch is never a problem. | "
+x_inv_place,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:8,"adv_order | C1 | gap | Just as we left the house, down ___ the rain. (come) | "
+x_inv_place,C1,adv_order,C1,check,mcq,read,,c1-order-1.csv:14,"adv_order | C1 | mcq | Choose the correct option: Look, there's our bus! Here ___! | it comes"
+x_inv_so,C1,adv_order,C1,use,text,read,,c1-order-1.csv:5,adv_order | C1 | text | Start with *So loud*: The music was so loud that we couldn't hear each other. | 
+x_inv_so,C1,adv_order,C1,use,gap,read,,c1-order-1.csv:11,adv_order | C1 | gap | Such ___ the noise from the party that nobody in the street could sleep. | 
+x_may_but,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:11,"adv_can | C1 | mcq | Which sentence has a mistake? | Although she may be young, but she learns fast."
+x_may_but,C1,adv_can,C1,check,order,read,,c1-drag-1.csv:32,adv_can | C1 | order | Put the words in order. | she may be clever but she has no common sense
+x_may_might,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:5,adv_can | C1 | mcq | Which sentence has a mistake? | May the figures in the report be wrong?
+x_may_might,C1,adv_can,C1,check,order,read,,c1-drag-1.csv:34,adv_can | C1 | order | Put the words in order. | they might have been delayed by the snow
+x_may_well,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:6,"adv_can | C1 | mcq | Which sentence has a mistake? | Nothing's on, so we might as good go to bed."
+x_may_well,C1,adv_can,C1,check,gap,read,,c1-can-1.csv:7,adv_can | C1 | gap | You might ___ ___ me you were bringing five friends! I would have made more food. | 
+x_may_well,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:28,adv_can | C1 | gap | We ___ ___ well take a taxi: the last bus has gone. | 
+x_may_well,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:33,"adv_can | C1 | gap | With this much snow, the match ___ ___ be cancelled, so check the website before you set off. | "
+x_mental_cont,C1,adv_present,C1,check,gap,read,,c1-drag-1.csv:4,adv_present | C1 | gap | I ___ ___ more and more how much I miss the sea. | 
 x_mental_cont,C1,adv_present,C1,check,order,read,,c1-drag-1.csv:6,adv_present | C1 | order | Put the words in order. | i'm already regretting my decision to move to the countryside
-x_performative,C1,adv_present,C1,check,gap,read,,c1-drag-1.csv:7,"adv_present | C1 | gap | OK, OK, I ___ ___: I forgot to book the restaurant. | "
+x_mental_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:4,"adv_present | C1 | gap | My manager ___ taking early retirement, but she hasn't made up her mind yet. (consider) | "
+x_might_cont,C1,adv_can,C1,check,gap,read,,c1-can-1.csv:8,adv_can | C1 | gap | This time next week I ___ ___ ___ on a beach in Crete. | 
+x_might_cont,C1,adv_can,C1,check,gap,read,,c1-can-1.csv:9,adv_can | C1 | gap | He didn't sound serious about leaving. He ___ ___ ___ ___. | 
+x_of_which,C1,adv_prep,C1,check,gap,read,,c1-drag-1.csv:51,"adv_prep | C1 | gap | She has two brothers, both ___ ___ live abroad. | "
+x_part_comment,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:62,"adv_part | C1 | gap | ___ ___, the job isn't mine until I've signed the contract. | "
+x_part_comment,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:11,"adv_part | C1 | gap | ___ by the queue outside, the new café is very popular. (judge) | "
+x_part_conj,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:59,"adv_part | C1 | gap | ___ ___, he refused to go to bed until the match was over. | "
+x_part_conj,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:10,adv_part | C1 | gap | Keep the jar in the fridge once ___. (open) | 
+x_part_ed,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:5,"adv_part | C1 | gap | ___ in a cool, dry place, the seeds will keep for years. (store) | "
+x_part_ed,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:12,"adv_part | C1 | gap | ___ with the other candidates, she was clearly the strongest. (compare) | "
+x_part_having,C1,adv_part,C1,check,order,read,,c1-drag-1.csv:57,adv_part | C1 | order | Put the words in order. | not wanting to wake the children we spoke in whispers
+x_part_having,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:3,"adv_part | C1 | gap | ___ finished the report, she went home early. (have) | "
+x_part_having,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:4,"adv_part | C1 | gap | Write one word in each gap: ___ ___ anyone in the city, he felt very lonely at first. (not / know) | "
+x_part_having,C1,adv_part,C1,use,text,read,,c1-part-1.csv:13,adv_part | C1 | text | Start with *Having* and join the two sentences: We checked the train times. We left for the station. | 
+x_part_own,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:58,"adv_part | C1 | gap | All flights ___ ___ ___, passengers were offered rooms at a nearby hotel. | "
+x_part_prep,C1,adv_part,C1,check,mcq,read,,c1-part-1.csv:9,"adv_part | C1 | mcq | Choose the correct option: ___ hearing the news, she burst into tears. | On"
+x_part_rel,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:60,adv_part | C1 | gap | The flats ___ ___ near the station will be ready next spring. | 
+x_part_result,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:61,"adv_part | C1 | gap | The storm brought down power lines, ___ thousands of homes ___ electricity. | "
+x_part_result,C1,adv_part,C1,use,text,read,,c1-part-1.csv:8,adv_part | C1 | text | Join the two sentences: make the second one an *-ing* form. The river burst its banks. It flooded the streets near the station. | 
+x_part_subject,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:56,"adv_part | C1 | gap | Unpacking my suitcase at the hotel, ___ ___ that my passport was missing. | "
+x_part_subject,C1,adv_part,C1,check,mcq,read,,c1-part-1.csv:2,"adv_part | C1 | mcq | Which sentence has a mistake? | Walking into the office, the lights were all off."
+x_part_there,C1,adv_part,C1,check,mcq,read,,c1-part-1.csv:7,"adv_part | C1 | mcq | Choose the correct option: ___ no questions, the chair closed the meeting. | There being"
+x_part_with,C1,adv_part,C1,use,gap,read,,c1-part-1.csv:6,"adv_part | C1 | gap | ___ prices going up every month, many families are struggling. | "
 x_past_intend,C1,adv_past,C1,check,gap,read,,c1-drag-1.csv:8,"adv_past | C1 | gap | I ___ ___ to retire at sixty, but with prices the way they are, I'll have to keep working. | "
+x_past_intend,C1,adv_past,C1,check,order,read,,c1-drag-1.csv:13,adv_past | C1 | order | Put the words in order. | i had expected the interview to be much harder than it was
+x_past_intend,C1,adv_past,C1,check,mcq,read,,c1-past-1.csv:8,"adv_past | C1 | mcq | Which sentence has a mistake? | We have hoped the weather would hold, but it rained all weekend."
 x_past_polite,C1,adv_past,C1,check,order,read,,c1-drag-1.csv:9,adv_past | C1 | order | Put the words in order. | we were wondering if you might be able to help us with the move
 x_pastc_always,C1,adv_past,C1,check,gap,read,,c1-drag-1.csv:10,"adv_past | C1 | gap | When we were teenagers, my sister ___ ___ ___ my clothes without asking. | "
+x_pastc_repeat,C1,adv_past,C1,check,mcq,read,,c1-past-1.csv:2,adv_past | C1 | mcq | Which sentence has a mistake? | We were flying to Oslo four times last year.
+x_pastp_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:3,"adv_past | C1 | gap | As soon as I saw her at the party, I was sure we ___ before. (meet) | "
+x_pastp_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:9,adv_past | C1 | gap | I went back to my old school last summer and found that it ___ much. (not / change) | 
 x_pastp_deduce,C1,adv_past,C1,check,gap,read,,c1-drag-1.csv:11,"adv_past | C1 | gap | When we got back from holiday, the heating was on and there were dirty cups in the sink. Someone ___ ___ ___ in the flat. | "
+x_pastp_deduce,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:5,adv_past | C1 | gap | Show that the shouting went on for a long time: His voice was hoarse because he ___ all afternoon at the match. (shout) | 
+x_pastp_deduce,C1,adv_past,C1,check,mcq,read,,c1-past-1.csv:6,"adv_past | C1 | mcq | Choose the correct option: When I got back to my desk, I could see that someone ___ my files. | had moved"
 x_pastpc_choice,C1,adv_past,C1,check,gap,read,,c1-drag-1.csv:12,"adv_past | C1 | gap | By the time I found my phone, she ___ ___ ___ me four times. | "
-x_past_intend,C1,adv_past,C1,check,order,read,,c1-drag-1.csv:13,adv_past | C1 | order | Put the words in order. | i had expected the interview to be much harder than it was
+x_pastpc_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:4,"adv_past | C1 | gap | By the time Sam and I started working together, we ___ each other for ten years. (know) | "
+x_pastpc_choice,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:10,"adv_past | C1 | gap | By the time the doctor arrived, the patient ___ for over an hour. (wait) | "
 x_perf_aspect,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:14,adv_perfect | C1 | gap | She is said ___ ___ ___ a fortune on the house. | 
-x_first_time,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:15,"adv_perfect | C1 | gap | It was the first time she ___ ___ on the left, so she was very nervous. | "
-x_perf_cont_all,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:16,"adv_perfect | C1 | gap | By the end of this month, I ___ ___ ___ this car for exactly ten years. | "
-x_time_perf,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:17,"adv_perfect | C1 | gap | Once the paint ___ ___, you can put the furniture back. | "
 x_perf_aspect,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:18,"adv_perfect | C1 | gap | I don't remember ___ ___ this film before, but I know how it ends. | "
 x_perf_aspect,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:19,adv_perfect | C1 | gap | She told the boss he was wrong in front of everyone? I'd love ___ ___ ___ his face! | 
 x_perf_aspect,C1,adv_perfect,C1,check,order,read,,c1-drag-1.csv:20,adv_perfect | C1 | order | Put the words in order. | the house is thought to have been built in the 1890s
-x_if_will,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:21,"adv_will | C1 | gap | If you ___ ___ any problems with the app, just email us. | "
-x_will_habit,C1,adv_will,C1,check,order,read,,c1-drag-1.csv:22,adv_will | C1 | order | Put the words in order. | she would spend hours in the garden when she was a child
-x_will_crit,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:23,"adv_will | C1 | gap | If you ___ ___ to bed at two every night, of course you're tired! | "
-x_would_soft,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:24,adv_will | C1 | gap | I ___ ___ ___ the shops would be open on a Sunday. | 
-x_would_soft,C1,adv_will,C1,check,order,read,,c1-drag-1.csv:25,adv_will | C1 | order | Put the words in order. | i'm afraid i'd have to disagree with you on that
-x_should_purpose,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:26,adv_will | C1 | gap | Please allow extra time for your journey in case the roads ___ ___ busy. | 
-x_should_expect,C1,adv_will,C1,check,order,read,,c1-drag-1.csv:27,adv_will | C1 | order | Put the words in order. | you should have told me you were going to be late
-x_may_well,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:28,adv_can | C1 | gap | We ___ ___ well take a taxi: the last bus has gone. | 
-x_can_could,C1,adv_can,C1,check,order,read,,c1-drag-1.csv:29,adv_can | C1 | order | Put the words in order. | he can't have been at home last night
-x_can_typical,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:30,adv_can | C1 | gap | I've rung the bell twice and nobody's answering. They ___ ___ out in the garden. | 
-x_allowed_once,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:31,"adv_can | C1 | gap | My name was missing from the passenger list, but after an hour of phone calls, I ___ ___ onto the plane. | "
-x_may_but,C1,adv_can,C1,check,order,read,,c1-drag-1.csv:32,adv_can | C1 | order | Put the words in order. | she may be clever but she has no common sense
-x_may_well,C1,adv_can,C1,check,gap,read,,c1-drag-1.csv:33,"adv_can | C1 | gap | With this much snow, the match ___ ___ be cancelled, so check the website before you set off. | "
-x_may_might,C1,adv_can,C1,check,order,read,,c1-drag-1.csv:34,adv_can | C1 | order | Put the words in order. | they might have been delayed by the snow
-x_subj_present,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:35,adv_subj | C1 | gap | The coach advised that the captain ___ ___ to journalists before the final. | 
-x_rather_perf,C1,adv_subj,C1,check,order,read,,c1-drag-1.csv:36,adv_subj | C1 | order | Put the words in order. | i'd rather we had booked somewhere with a pool
-x_subj_adj,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:37,adv_subj | C1 | gap | It is vital that the patient ___ ___ left alone tonight. | 
-x_subj_were,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:38,"adv_subj | C1 | gap | If the factory ___ ___ close, two hundred people would lose their jobs. | "
-x_subj_present,C1,adv_subj,C1,check,order,read,,c1-drag-1.csv:39,adv_subj | C1 | order | Put the words in order. | the committee insisted that the decision be announced to all staff
-x_subj_fixed,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:40,"adv_subj | C1 | gap | My colleagues may think I'm rude for leaving at five, but so ___ ___. | "
-x_subj_should,C1,adv_subj,C1,check,order,read,,c1-drag-1.csv:41,adv_subj | C1 | order | Put the words in order. | the captain requested that passengers should remain in their seats
-x_agr_s_nouns,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:42,adv_agree | C1 | gap | This pair of glasses ___ ___ me over two hundred euros. | 
-x_agr_clause,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:43,adv_agree | C1 | gap | Our biggest expense ___ ___ ___ the rent and the heating bills. | 
-x_agr_rel,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:44,adv_agree | C1 | gap | She is one of the few doctors who ___ ___ home visits. | 
-x_agr_there,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:45,adv_agree | C1 | gap | There ___ ___ three cars parked outside your house all morning. | 
-x_agr_measure,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:46,adv_agree | C1 | gap | Two thirds of the money ___ ___ spent on salaries. | 
-x_agr_complex,C1,adv_agree,C1,check,gap,read,,c1-drag-1.csv:47,adv_agree | C1 | gap | The cost of the repairs ___ ___ higher than we thought. | 
-x_agr_or_nor,C1,adv_agree,C1,check,order,read,,c1-drag-1.csv:48,adv_agree | C1 | order | Put the words in order. | neither the teacher nor the students were happy with the results
+x_perf_aspect,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:13,adv_perfect | C1 | gap | The thief is thought ___ the country last week. (leave) | 
+x_perf_aspect,C1,adv_perfect,C1,use,text,read,,c1-perf-1.csv:14,adv_perfect | C1 | text | Report what she said with *deny* and *having*. Her words: 'I didn't read the letter.' | 
+x_perf_cont_all,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:16,"adv_perfect | C1 | gap | By the end of this month, I ___ ___ ___ this car for exactly ten years. | "
+x_perf_cont_all,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:12,adv_perfect | C1 | gap | By next May I ___ at this school for ten years. (teach) | 
+x_performative,C1,adv_present,C1,check,gap,read,,c1-drag-1.csv:7,"adv_present | C1 | gap | OK, OK, I ___ ___: I forgot to book the restaurant. | "
+x_performative,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:10,adv_present | C1 | gap | We ___ for the delay in replying to your email. (apologise) | 
+x_performative,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:9,adv_present | C1 | mcq | Your friend lent you money and is worried. Choose the most natural way to make a promise: ___ I'll pay you back on Friday. | I promise
+x_polite_cont,C1,adv_present,C1,check,order,read,,c1-drag-1.csv:3,adv_present | C1 | order | Put the words in order. | i'm wondering whether you'd mind swapping seats with me
+x_polite_cont,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:6,adv_present | C1 | mcq | Which sentence has a mistake? | I'm wondering could you check my CV.
+x_pp_period,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:2,"adv_perfect | C1 | gap | It's only ten o'clock, and I ___ three cups of coffee this morning. (drink) | "
+x_pp_period,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:3,adv_perfect | C1 | gap | It's six in the evening now. I ___ much this morning because the internet was down. (not / do) | 
+x_ppc_adv,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:10,"adv_perfect | C1 | gap | It's only eleven, and I ___ the bank four times. Nobody's answering. (ring) | "
+x_ppc_adv,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:11,adv_perfect | C1 | mcq | Which sentence has a mistake? | I've been having this phone since May.
+x_ppc_adv,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:15,"adv_perfect | C1 | gap | I ___ the bank all morning, but nobody's answering. (ring) | "
+x_prep_except,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:10,adv_prep | C1 | mcq | Choose the correct option: Nobody ___ the owner has a key to the safe. | other than
+x_prep_fact,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:8,"adv_prep | C1 | mcq | Which sentence has a mistake? | Despite that it rained, the match went ahead."
+x_prep_inf,C1,adv_prep,C1,check,order,read,,c1-drag-1.csv:55,adv_prep | C1 | order | Put the words in order. | she's not an easy person to work with
+x_prep_inf,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:6,"adv_prep | C1 | gap | I didn't know anyone at the party, so I had nobody to talk ___. | "
+x_prep_multi,C1,adv_prep,C1,check,gap,read,,c1-drag-1.csv:52,"adv_prep | C1 | gap | The course is open to everyone, ___ ___ age. | "
+x_prep_multi,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:7,adv_prep | C1 | mcq | Choose the correct option: She took a bookkeeping course ___ her own business. | with a view to starting
+x_prep_noun,C1,adv_prep,C1,check,gap,read,,c1-drag-1.csv:54,"adv_prep | C1 | gap | Two goals down with five minutes left, there's little hope ___ ___ the match now. | "
+x_prep_noun,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:11,adv_prep | C1 | gap | She has a real talent ___ explaining difficult ideas simply. | 
+x_prep_passive,C1,adv_prep,C1,check,order,read,,c1-drag-1.csv:53,adv_prep | C1 | order | Put the words in order. | the matter is being looked into by the police
+x_prep_passive,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:5,adv_prep | C1 | mcq | Which sentence has a mistake? | Your complaint is being looked by our team.
+x_prep_verb,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:9,adv_prep | C1 | gap | The heavy rain prevented us ___ leaving the house all weekend. | 
+x_prep_which_fixed,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:3,adv_prep | C1 | gap | The report shows the extent ___ which prices have risen. | 
+x_prep_which_fixed,C1,adv_prep,C1,use,gap,read,,c1-prep-1.csv:4,adv_prep | C1 | gap | Nobody explained the basis ___ which the fee was calculated. | 
 x_prep_whom,C1,adv_prep,C1,check,gap,read,,c1-drag-1.csv:49,adv_prep | C1 | gap | The manager ___ ___ I worked in my first job taught me everything I know. | 
 x_prep_whom,C1,adv_prep,C1,check,order,read,,c1-drag-1.csv:50,adv_prep | C1 | order | Put the words in order. | it's not the kind of job you can walk away from
-x_of_which,C1,adv_prep,C1,check,gap,read,,c1-drag-1.csv:51,"adv_prep | C1 | gap | She has two brothers, both ___ ___ live abroad. | "
-x_prep_multi,C1,adv_prep,C1,check,gap,read,,c1-drag-1.csv:52,"adv_prep | C1 | gap | The course is open to everyone, ___ ___ age. | "
-x_prep_passive,C1,adv_prep,C1,check,order,read,,c1-drag-1.csv:53,adv_prep | C1 | order | Put the words in order. | the matter is being looked into by the police
-x_prep_noun,C1,adv_prep,C1,check,gap,read,,c1-drag-1.csv:54,"adv_prep | C1 | gap | Two goals down with five minutes left, there's little hope ___ ___ the match now. | "
-x_prep_inf,C1,adv_prep,C1,check,order,read,,c1-drag-1.csv:55,adv_prep | C1 | order | Put the words in order. | she's not an easy person to work with
-x_part_subject,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:56,"adv_part | C1 | gap | Unpacking my suitcase at the hotel, ___ ___ that my passport was missing. | "
-x_part_having,C1,adv_part,C1,check,order,read,,c1-drag-1.csv:57,adv_part | C1 | order | Put the words in order. | not wanting to wake the children we spoke in whispers
-x_part_own,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:58,"adv_part | C1 | gap | All flights ___ ___ ___, passengers were offered rooms at a nearby hotel. | "
-x_part_conj,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:59,"adv_part | C1 | gap | ___ ___, he refused to go to bed until the match was over. | "
-x_part_rel,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:60,adv_part | C1 | gap | The flats ___ ___ near the station will be ready next spring. | 
-x_part_result,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:61,"adv_part | C1 | gap | The storm brought down power lines, ___ thousands of homes ___ electricity. | "
-x_part_comment,C1,adv_part,C1,check,gap,read,,c1-drag-1.csv:62,"adv_part | C1 | gap | ___ ___, the job isn't mine until I've signed the contract. | "
-x_inv_neg,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:63,"adv_order | C1 | gap | Not only ___ ___ late, but he also forgot the tickets. | "
-x_inv_neg,C1,adv_order,C1,check,order,read,,c1-drag-1.csv:64,adv_order | C1 | order | Put the words in order. | no sooner had the film started than the power went off
-x_inv_cond,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:65,"adv_order | C1 | gap | ___ ___ to resign, who would replace her? | "
-x_front_as,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:66,"adv_order | C1 | gap | ___ ___ I like him, I can't agree with him on this. | "
-x_inv_place,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:67,"adv_order | C1 | gap | Opposite our office ___ two new cafés, so lunch is never a problem. | "
-x_inv_neg,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:68,adv_order | C1 | gap | Not once ___ ___ thank us for looking after his dog. | 
-x_cleft_adv,C1,adv_order,C1,check,gap,read,,c1-drag-1.csv:69,adv_order | C1 | gap | What she did ___ ___ out of the meeting without a word. | 
-ps_form,A2.1,present_simple,A2.1,use,text,read,,correct-mistake-1.csv:2,present_simple | A2.1 | text | Correct the mistake: My neighbour walk her dog every morning before work. | 
-ps_form,A2.1,present_simple,A2.1,use,text,read,,correct-mistake-1.csv:3,present_simple | A2.1 | text | Correct the mistake: I am agree with you about the price. | 
-ps_negq,A2.1,present_simple,A2.1,use,text,read,,correct-mistake-1.csv:4,present_simple | A2.1 | text | Correct the mistake: Do your brother play any sport? | 
-ps_negq,A2.1,present_simple,A2.2,use,text,read,,correct-mistake-1.csv:5,present_simple | A2.2 | text | Correct the mistake: My boss doesn't drinks coffee after lunch. | 
-ps_negq,A2.1,present_simple,A2.2,use,text,read,,correct-mistake-1.csv:6,present_simple | A2.2 | text | Correct the mistake: Where you usually buy your vegetables? | 
-stative,A2.2,present_simple,A2.2,use,text,read,,correct-mistake-1.csv:7,"present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. Can you say it again? | "
-stative2,B1.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:8,"present_simple | B1.1 | text | Correct the mistake: I'm thinking this plan is too expensive for us, so let's look for another one. | "
-ps_pc,A2.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:9,"present_simple | B1.1 | text | Correct the mistake: Light is travelling faster than sound, so you see the lightning before you hear the thunder. | "
-ps_form,A2.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:10,"present_simple | B1.1 | text | Correct the mistake: It's depend on the traffic, so I can't say what time I'll be home. | "
-was_were,A2.1,past_simple,A2.1,use,text,read,,correct-mistake-1.csv:11,past_simple | A2.1 | text | Correct the mistake: We was very tired after the long flight. | 
-pst_irr,A2.1,past_simple,A2.1,use,text,read,,correct-mistake-1.csv:12,past_simple | A2.1 | text | Correct the mistake: I buyed a new jacket last weekend. | 
-pst_negq,A2.1,past_simple,A2.1,use,text,read,,correct-mistake-1.csv:13,past_simple | A2.1 | text | Correct the mistake: Did you went to the concert on Friday? | 
-pst_reg,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:14,past_simple | A2.2 | text | Correct the mistake: Robert join our team two months ago. | 
-pst_negq,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:15,past_simple | A2.2 | text | Correct the mistake: I didn't saw your message until this morning. | 
-pst_reg,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:16,past_simple | A2.2 | text | Correct the mistake: We moved to this city before three years. | 
-pp_ps,A2.2,past_simple,B1.1,use,text,read,,correct-mistake-1.csv:17,"past_simple | B1.1 | text | Correct the mistake. Keep *yesterday*: I have seen this film yesterday, so let's watch something else tonight. | "
-pst_negq,A2.1,past_simple,B1.1,use,text,read,,correct-mistake-1.csv:18,past_simple | B1.1 | text | Correct the mistake: Where did you stayed when you visited Rome last spring? | 
-pst_irr,A2.1,past_simple,B1.1,use,text,read,,correct-mistake-1.csv:19,"past_simple | B1.1 | text | Correct the mistake: The meeting finished late, so I catched the last bus home. | "
-going_to,A2.1,future,A2.1,use,text,read,,correct-mistake-1.csv:20,future | A2.1 | text | Correct the mistake. Keep *going*: We're going get a dog next year. | 
-going_to,A2.1,future,A2.1,use,text,read,,correct-mistake-1.csv:21,future | A2.1 | text | Correct the mistake. Keep *going to*: She going to look for a new flat in May. | 
-shall,A2.1,future,A2.1,use,text,read,,correct-mistake-1.csv:22,future | A2.1 | text | Correct the mistake: Will I turn on the heating? It's very cold in here. | 
-will_now,A2.2,future,A2.2,use,text,read,,correct-mistake-1.csv:23,future | A2.2 | text | Correct the mistake: It's late. I walk you to the bus stop. | 
-fut_arr,A2.2,future,A2.2,use,text,read,,correct-mistake-1.csv:24,"future | A2.2 | text | Correct the mistake: I meet a client at nine tomorrow, so I can't take the kids to school. | "
-going_to,A2.1,future,A2.2,use,text,read,,correct-mistake-1.csv:25,future | A2.2 | text | Correct the mistake. Keep *going to*: What you are going to do after the course? | 
-will_now,A2.2,future,B1.1,use,text,read,,correct-mistake-1.csv:26,future | B1.1 | text | Correct the mistake: I promise I tell you as soon as I hear any news about the job. | 
-fut_time_clause,A2.2,future,B1.1,use,text,read,,correct-mistake-1.csv:27,"future | B1.1 | text | Correct the mistake: I can't go out until the plumber will come, so could you buy some bread? | "
-wont_refuse,B1.2,future,B1.2,use,text,read,,correct-mistake-1.csv:28,"future | B1.2 | text | Correct the mistake: My phone won't charge last night, so I couldn't call you. | "
-about_to,B2.1,future,B1.2,use,text,read,,correct-mistake-1.csv:29,"future | B1.2 | text | Correct the mistake. Keep *about*: Sorry, I can't talk now. I'm about going into a meeting. | "
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:2,"active_passive | B1.1 | mcq | Choose the correct option: In our office, the computers ___ by an IT company every Friday. | are checked"
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:3,active_passive | B1.1 | mcq | Choose the correct option: My grandfather ___ this cottage with his own hands in 1965. | built
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:4,"active_passive | B1.1 | mcq | Choose the correct option: The parcel ___ to the wrong address, so it came back to me a week later. | was sent"
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:5,"active_passive | B1.1 | mcq | Choose the correct option: Every summer, thousands of tourists ___ the old town. | visit"
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:6,active_passive | B1.1 | mcq | Choose the correct option: I ___ by a bee while I was working in the garden. | was stung
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:7,active_passive | B1.1 | mcq | Choose the correct option: This pasta sauce is my mum's recipe. She ___ it every Sunday. | makes
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:8,"active_passive | B1.1 | mcq | Choose the correct option: The writer ___ in 1999, but his books are still popular. | died"
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:9,active_passive | B1.1 | mcq | Which sentence has a mistake? | The fire was happened just after midnight.
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:10,active_passive | B1.1 | mcq | Which sentence has a mistake? | Our guests were arrived late because of the snow.
-pas_act,B1.1,active_passive,B1.1,check,mcq,read,,active-passive-1.csv:11,active_passive | B1.1 | mcq | Which sentence is correct? | This song was written by my best friend.
-pas_act,B1.1,active_passive,B1.1,check,order,read,,active-passive-1.csv:12,active_passive | B1.1 | order | Put the words in order. | the rubbish is collected every tuesday
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:13,active_passive | B1.1 | gap | When ___ your house ___? It looks very old. (build) | 
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:14,active_passive | B1.1 | gap | This hotel ___ ___ by a famous architect in the 1930s. | 
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:15,"active_passive | B1.1 | gap | Our flight ___ ___ because of the storm, so we stayed another night at the hotel. | "
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:16,"active_passive | B1.1 | gap | These days, in many Spanish families, dinner ___ ___ quite late, often after nine. | "
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:17,active_passive | B1.1 | gap | The police ___ the thief two hours after the robbery. | 
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:18,active_passive | B1.1 | gap | The first email ___ in 1971. (send) | 
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:19,active_passive | B1.1 | gap | I ___ my husband at a friend's wedding twelve years ago. (meet) | 
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:20,"active_passive | B1.1 | gap | In this café, breakfast ___ until eleven every day. (serve) | "
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:21,active_passive | B1.1 | gap | What ___ at the meeting yesterday? (happen) | 
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:22,active_passive | B1.1 | gap | All our bread ___ by hand in a small kitchen behind the shop. (make) | 
-pas_act,B1.1,active_passive,B1.1,check,gap,read,,active-passive-1.csv:23,"active_passive | B1.1 | gap | Our teacher ___ us homework every Friday, and today is Friday! (give) | "
-pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:24,active_passive | B1.1 | text | Correct the mistake: My phone repaired in only twenty minutes yesterday. | 
-pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:25,"active_passive | B1.1 | text | Correct the mistake: Our train was arrived forty minutes late, so we missed the start of the concert. | "
-pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:26,active_passive | B1.1 | text | Correct the mistake: Cars aren't allowing in the city centre on Sundays. | 
-pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:27,active_passive | B1.1 | text | Start with *My keys*: Someone found my keys in the car. | 
-pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:28,active_passive | B1.1 | text | Start with *A lot of rice*: They grow a lot of rice in this region. | 
-pas_act,B1.1,active_passive,B1.1,use,text,read,,active-passive-1.csv:29,active_passive | B1.1 | text | Start with *A boy from our street*: The window was broken by a boy from our street. | 
+x_prep_whom,C1,adv_prep,C1,check,mcq,read,,c1-prep-1.csv:2,adv_prep | C1 | mcq | Which sentence has a mistake? | The colleague with who I share an office is on holiday.
+x_prep_whom,C1,adv_prep,C1,use,text,read,,c1-prep-1.csv:12,adv_prep | C1 | text | Make it more formal. Start with *The colleague with*: The colleague I share an office with is on holiday. | 
+x_prep_whom,C1,adv_prep,C1,use,text,read,,c1-prep-1.csv:13,adv_prep | C1 | text | Make it less formal. End the first part with *to*: The person to whom I spoke was very helpful. | 
+x_pres_comment,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:4,"adv_present | C1 | gap | Write one word in each gap: And Jones ___ the ball to Taylor, who ___ and scores! (pass / shoot) | "
+x_pres_story,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:2,"adv_present | C1 | gap | Write one word in each gap: So I'm at the bakery, I ___ ___ in the queue, and this woman suddenly ___ round and hands me her dog. (stand / turn) | "
+x_pres_story,C1,adv_present,C1,check,mcq,read,,c1-pres-2.csv:3,"adv_present | C1 | mcq | In this story, which verb gives the background, not an event that moves the story on? So I'm sitting on the train, this man opens a bag of crisps, everyone turns round, and he just smiles. | 'm sitting"
+x_rather_perf,C1,adv_subj,C1,check,order,read,,c1-drag-1.csv:36,adv_subj | C1 | order | Put the words in order. | i'd rather we had booked somewhere with a pool
+x_rather_perf,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:7,"adv_subj | C1 | gap | I'd rather you ___ me yesterday, before the meeting, not after it. (tell) | "
+x_rather_perf,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:11,adv_subj | C1 | mcq | Which sentence has a mistake? | I'd rather you wouldn't have posted that photo.
+x_should_expect,C1,adv_will,C1,check,order,read,,c1-drag-1.csv:27,adv_will | C1 | order | Put the words in order. | you should have told me you were going to be late
+x_should_expect,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:8,"adv_will | C1 | gap | I sent it on Monday, so the parcel ___ ___ ___ by now. | "
+x_should_purpose,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:26,adv_will | C1 | gap | Please allow extra time for your journey in case the roads ___ ___ busy. | 
+x_should_purpose,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:10,adv_will | C1 | mcq | Choose the correct option: Keep the receipt in case you ___ to return the shoes. | should need
+x_should_react,C1,adv_subj,C1,check,gap,read,,c1-subj-1.csv:4,adv_subj | C1 | gap | It's odd that she ___ ___ ___ that at yesterday's meeting. She's usually so polite. | 
+x_should_react,C1,adv_subj,C1,check,gap,read,,c1-subj-1.csv:13,adv_subj | C1 | gap | It's odd that she ___ ___ that whenever the topic comes up. She knows it isn't true. | 
+x_since_clause,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:4,"adv_perfect | C1 | mcq | Choose the correct option: Since she ___ the team, sales have doubled. | joined"
+x_since_clause,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:5,adv_perfect | C1 | gap | Have you made any friends since you ___ in this city? (live) | 
+x_state_cont,C1,adv_present,C1,check,gap,read,,c1-drag-1.csv:2,adv_present | C1 | gap | You ___ ___ very difficult today. That's not like you. | 
+x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:2,adv_present | C1 | gap | What are you doing with that tape measure? I ___ the kitchen for the new cupboards. (measure) | 
+x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:3,adv_present | C1 | gap | Our kitchen is tiny: it ___ only three metres by four. (measure) | 
+x_state_cont,C1,adv_present,C1,check,mcq,read,,c1-pres-1.csv:9,adv_present | C1 | mcq | Which sentence has a mistake? | This old suitcase is weighing nearly five kilos.
+x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:7,adv_present | C1 | gap | The app ___ to work on my phone. Can you check it? (not / appear) | 
+x_state_cont,C1,adv_present,C1,use,gap,read,,c1-pres-2.csv:8,adv_present | C1 | gap | My sister and her husband ___ their first baby next month. (expect) | 
+x_subj_adj,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:37,adv_subj | C1 | gap | It is vital that the patient ___ ___ left alone tonight. | 
+x_subj_adj,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:9,adv_subj | C1 | gap | It is essential that every passenger ___ a valid ticket. (have) | 
+x_subj_fixed,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:40,"adv_subj | C1 | gap | My colleagues may think I'm rude for leaving at five, but so ___ ___. | "
+x_subj_fixed,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:8,"adv_subj | C1 | mcq | Choose the correct option: The plan has its problems. ___, it's the best one we have. | Be that as it may"
+x_subj_fixed,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:12,"adv_subj | C1 | gap | We'll finish this project on time, come what ___. | "
+x_subj_present,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:35,adv_subj | C1 | gap | The coach advised that the captain ___ ___ to journalists before the final. | 
+x_subj_present,C1,adv_subj,C1,check,order,read,,c1-drag-1.csv:39,adv_subj | C1 | order | Put the words in order. | the committee insisted that the decision be announced to all staff
+x_subj_present,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:2,adv_subj | C1 | mcq | Which sentence has a mistake? | The board demanded the director to resign.
+x_subj_present,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:3,adv_subj | C1 | gap | We recommend that this medicine ___ taken with alcohol. (not / be) | 
+x_subj_present,C1,adv_subj,C1,use,text,read,,c1-subj-1.csv:10,adv_subj | C1 | text | Report the lawyer's words with *demanded that*. Her words: 'My client must be told the whole truth.' | 
+x_subj_should,C1,adv_subj,C1,check,order,read,,c1-drag-1.csv:41,adv_subj | C1 | order | Put the words in order. | the captain requested that passengers should remain in their seats
+x_subj_were,C1,adv_subj,C1,check,gap,read,,c1-drag-1.csv:38,"adv_subj | C1 | gap | If the factory ___ ___ close, two hundred people would lose their jobs. | "
+x_subj_were,C1,adv_subj,C1,use,gap,read,,c1-subj-1.csv:5,"adv_subj | C1 | gap | If the bank ___ to refuse the loan, we would sell the car. (be) | "
+x_subj_were,C1,adv_subj,C1,check,mcq,read,,c1-subj-1.csv:6,"adv_subj | C1 | mcq | Which sentence has a mistake? | If the landlord would raise the rent, we'd move."
+x_time_perf,C1,adv_perfect,C1,check,gap,read,,c1-drag-1.csv:17,"adv_perfect | C1 | gap | Once the paint ___ ___, you can put the furniture back. | "
+x_time_perf,C1,adv_perfect,C1,use,gap,read,,c1-perf-1.csv:6,adv_perfect | C1 | gap | I'll text you the moment I ___ my exam results. (get) | 
+x_time_perf,C1,adv_perfect,C1,check,mcq,read,,c1-perf-1.csv:7,"adv_perfect | C1 | mcq | Which sentence has a mistake? | Once you paid, the order can't be changed."
+x_unreal_past,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:7,adv_past | C1 | gap | These shoes are too small and the shop won't take them back. I wish I ___ the receipt. (keep) | 
+x_unreal_past,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:11,adv_past | C1 | gap | We drove all the way there for nothing. I wish you ___ me the restaurant was closed on Mondays. (tell) | 
+x_unreal_past,C1,adv_past,C1,use,gap,read,,c1-past-1.csv:12,"adv_past | C1 | gap | I'm always losing receipts. I wish I ___ them all in one folder, but I never do. (keep) | "
+x_will_assume,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:5,adv_will | C1 | gap | Don't ring them now: they ___ ___ ___ lunch. | 
+x_will_assume,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:6,adv_will | C1 | gap | It's nine o'clock. She ___ ___ ___ the news by now. | 
+x_will_assume,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:12,adv_will | C1 | gap | The doorbell's ringing. That ___ ___ the courier: I'm expecting a parcel. | 
+x_will_crit,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:23,"adv_will | C1 | gap | If you ___ ___ to bed at two every night, of course you're tired! | "
+x_will_habit,C1,adv_will,C1,check,order,read,,c1-drag-1.csv:22,adv_will | C1 | order | Put the words in order. | she would spend hours in the garden when she was a child
+x_will_habit,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:2,adv_will | C1 | mcq | Which sentence has a mistake? | Last night he would cook dinner for all of us.
+x_will_habit,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:3,"adv_will | C1 | mcq | Which sentence has a mistake? | Years ago, the factory would be where the car park is now."
+x_wont_refuse,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:4,"adv_will | C1 | mcq | Choose the correct option: I tried three times, but the printer ___ work this morning. | wouldn't"
+x_would_have,C1,adv_will,C1,check,gap,read,,c1-will-1.csv:7,"adv_will | C1 | gap | I ___ ___ ___ to your party, but nobody told me about it. | "
+x_would_soft,C1,adv_will,C1,check,gap,read,,c1-drag-1.csv:24,adv_will | C1 | gap | I ___ ___ ___ the shops would be open on a Sunday. | 
+x_would_soft,C1,adv_will,C1,check,order,read,,c1-drag-1.csv:25,adv_will | C1 | order | Put the words in order. | i'm afraid i'd have to disagree with you on that
+x_would_soft,C1,adv_will,C1,check,mcq,read,,c1-will-1.csv:11,adv_will | C1 | mcq | Choose the correct option: My first flatmate ___ always leave his socks on the sofa. It drove me mad. | would

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "flags-1129b-001",
+  "answer": "If I hadn't moved abroad ten years ago, I would never have met my wife.",
+  "other_correct": "Many open answers are correct. Third conditional (If I had not taken that job, I would have stayed in my hometown.) fits best. A mixed conditional (If I hadn't left my old job, I wouldn't be so happy now.) is also correct and very natural for 'changed your life'. If the app accepts only 'would have + past participle', it may wrongly reject this. 'I wish I had...' / 'Without that decision, I would have...' are also possible correct answers.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'imagine you had not made it' is understandable, but it gives away part of the form (past perfect negative). It also reads a bit oddly as one sentence joined with a colon. Better: 'Write one sentence about a decision that changed your life. What would have been different if you had not made it?' (this still shows the form) or 'Imagine you had made a different choice.' The instruction does not say which forms the app checks, so a correct mixed conditional could be marked wrong.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "flags-1129b-002",
+  "answer": "the guests were told about the delay",
+  "other_correct": "'were the guests told about the delay' (a yes/no question) is grammatical if there is no punctuation card or capital letter to rule it out. Nothing else works: 'the delay were told about the guests' is wrong (agreement, and it makes no sense).",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "The passive with 'tell' fits B1. At 7 words it is shorter than usual for B1 (10-16 words), but that is acceptable.",
+  "sense_problem": ""
+ }
+]

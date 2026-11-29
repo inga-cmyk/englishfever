@@ -1524,6 +1524,11 @@
 "round": "r20-4",
 "task": "r20-4-055"
 },
+"211b1ba71f7c7d28": {
+"gate_key": "past_simple_passive | B1.1 | order | Put the words in order. | the guests were told about the delay",
+"round": "flags-1129b",
+"task": "flags-1129b-002"
+},
 "2144f684e7bb2d22": {
 "gate_key": "narrative_b2 | B2.1 | gap | James was out of breath when he came in. He ___. (run) | ",
 "round": "r20c",
@@ -4184,6 +4189,11 @@
 "round": "r20-1",
 "task": "r20-1-019"
 },
+"5e1c9d31b8d1b050": {
+"gate_key": "cond_third | B2.1 | write | Write one sentence about a decision that changed your life: imagine you had not made it. | ",
+"round": "flags-1129b",
+"task": "flags-1129b-001"
+},
 "5e2449211f9d9d86": {
 "gate_key": "relative_clauses | B1.2 | mcq | Choose the correct option: The jacket ___ I ordered online last week doesn't fit me. | which",
 "round": "r11",
@@ -6688,6 +6698,11 @@
 "gate_key": "cond_second | B1.1 | mcq | Which sentence is NOT correct? | If I will win the lottery, I would buy an island.",
 "round": "r21-1",
 "task": "r21-1-004"
+},
+"958c600c118c2e09": {
+"gate_key": "past_simple_passive | B1.2 | match | Match each sentence with what it means. | The manager interviewed the student. = The student answered the questions. ; The manager was interviewed by the student. = The manager answered the questions. ; Tom invited Kate to the party. = Kate got the invitation. ; Tom was invited to the party by Kate. = Tom got the invitation.",
+"round": "flags-1129",
+"task": "flags-1129-002"
 },
 "95a554f255167a3e": {
 "gate_key": "verb_patterns | B1.1 | order | Put the words in order to make a question. | do you prefer to cook at home or go to restaurants",

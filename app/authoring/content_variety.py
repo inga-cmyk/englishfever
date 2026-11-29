@@ -223,11 +223,12 @@ match('var-ppc-b12-match-01-r2', 'present_perfect_continuous', 'B1.2', 4,
       [('I have painted the wall. It is finished.', 'Completion of one wall.'), ('I have been painting the wall for an hour.', 'The duration of the painting activity.'), ('I have painted three walls today.', 'The number of completed walls.')],
       'The simple form can focus on completion or quantity. The continuous form focuses on the activity and its duration; it does not by itself say the wall is finished.',
       'Simple forma var uzsvērt pabeigšanu vai daudzumu. Continuous forma uzsver darbību un tās ilgumu; tā pati par sevi nenorāda, ka siena ir pabeigta.')
-match('var-pasp-b12-match-01-r3', 'past_simple_passive', 'B1.2', 4,
-      'Match each sentence with what it tells us.',
-      [('The technician repaired the printer.', 'We know who did it.'), ('The printer was repaired yesterday.', "It is done, we don't know who did it."), ('The printer is being repaired now.', 'Someone is working on it now.')],
-      "*repaired the printer*: we know who did it. *was repaired*: it is done, we don't know who. *is being repaired*: it is happening now.",
-      '*repaired the printer*: zinām, kurš to izdarīja. *was repaired*: tas ir izdarīts, nezinām, kurš. *is being repaired*: tas notiek tagad.')
+match('var-pasp-b12-match-01-r4', 'past_simple_passive', 'B1.2', 4,   # learner: "too easy" (29 November): the doer and *now* gave the answers away; now only the form shows who did what (agent proposal)
+      'Match each sentence with what it means.',
+      [('The manager interviewed the student.', 'The student answered the questions.'), ('The manager was interviewed by the student.', 'The manager answered the questions.'),
+       ('Tom invited Kate to the party.', 'Kate got the invitation.'), ('Tom was invited to the party by Kate.', 'Tom got the invitation.')],
+      'In the passive the subject gets the action and the person after *by* does it: *The manager was interviewed by the student* = the student asked, the manager answered. In the active the subject does it: *Tom invited Kate* = Kate got the invitation.',
+      'Ciešamajā kārtā teikuma priekšmets darbību saņem, bet to veic tas, kurš ir aiz *by*: *The manager was interviewed by the student* = jautāja students, atbildēja vadītājs. Darāmajā kārtā darbību veic teikuma priekšmets: *Tom invited Kate* = ielūgumu saņēma Kate.')
 match('var-fu-b11-match-01-r2', 'future', 'B1.1', 5,   # plainer instruction (blind round r21, 22 November)
       'Match each situation with what you would say.',
       [('You decide now to help a colleague with a heavy bag.', "I'll carry that for you."), ('You describe a confirmed appointment for tomorrow.', "I'm seeing the dentist at ten."), ('You predict rain because you can see dark clouds.', "It's going to rain.")],

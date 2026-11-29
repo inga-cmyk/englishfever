@@ -1,0 +1,80 @@
+{
+ "flags-1129b-001": {
+  "hash": "5e1c9d31b8d1b050",
+  "gate_key": "cond_third | B2.1 | write | Write one sentence about a decision that changed your life: imagine you had not made it. | ",
+  "src": "built-in",
+  "point": "c3",
+  "key": {
+   "kind": "write",
+   "model": "If I hadn't joined that course, I wouldn't have met my best friend.",
+   "must": [
+    "The decision you did not make: *If I hadn't …* (or *If I had …* and the other choice)",
+    "The result: *would have* + 3rd form (*I wouldn't have met …*), or *would* + verb for how things are now (*I wouldn't be working here now*)."
+   ]
+  },
+  "item": {
+   "id": "ct-B21-6a-r4",
+   "skill": "cond_third",
+   "level": "B2.1",
+   "bloom": 6,
+   "kind": "write",
+   "q": "Write one sentence about a decision that changed your life: imagine you had not made it.",
+   "must": [
+    [
+     "\\bif\\b[^.]*\\b(had|hadn't)\\b|\\bif\\b[^.]*\\b\\w+'d\\s+\\w+|^\\s*had\\s+\\w+\\s+not\\b",
+     "The decision you did not make: *If I hadn't …* (or *If I had …* and the other choice)",
+     "Lēmums, ko nepieņēmi: *If I hadn't …* (vai *If I had …* un otra izvēle)"
+    ],
+    [
+     "\\b(would|wouldn't|could|couldn't|might)\\s+(not\\s+)?\\w+|'d\\s+(not\\s+)?\\w+",
+     "The result: *would have* + 3rd form (*I wouldn't have met …*), or *would* + verb for how things are now (*I wouldn't be working here now*).",
+     "Rezultāts: *would have* + 3. forma (*I wouldn't have met …*) vai *would* + darbības vārds, ja runa ir par tagadni (*I wouldn't be working here now*)."
+    ]
+   ],
+   "model": "If I hadn't joined that course, I wouldn't have met my best friend.",
+   "why": "Compare your sentence with the model answer. The result can be in the past (*would have* + 3rd form) or about now (*would* + verb): both are correct.",
+   "why_lv": "Salīdzini savu teikumu ar paraugu. Rezultāts var būt pagātnē (*would have* + 3. forma) vai tagadnē (*would* + darbības vārds): abi ir pareizi.",
+   "d": 6,
+   "scaffold": 3,
+   "err": [
+    "IF-WOULD"
+   ],
+   "role": "use",
+   "point": "c3",
+   "src": "built-in"
+  }
+ },
+ "flags-1129b-002": {
+  "hash": "211b1ba71f7c7d28",
+  "gate_key": "past_simple_passive | B1.1 | order | Put the words in order. | the guests were told about the delay",
+  "src": "b1-passives-1.csv:41",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "the guests were told about the delay",
+   "also": [
+    "were the guests told about the delay"
+   ]
+  },
+  "item": {
+   "id": "c-1709",
+   "skill": "past_simple_passive",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Past Simple passive: subject + *was / were* + 3. form: *The guests were told about the delay.* In a question *were* goes before the subject: *Were the guests told …?*",
+   "why_lv": "Ciešamā kārta, Past Simple: teikuma priekšmets + *was / were* + 3. forma: *The guests were told about the delay.* Jautājumā *were* stāv pirms teikuma priekšmeta: *Were the guests told …?*",
+   "sentence": "the guests were told about the delay",
+   "answers": [
+    [
+     "the guests were told about the delay",
+     "were the guests told about the delay"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "b1-passives-1.csv:41"
+  }
+ }
+}

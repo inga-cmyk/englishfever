@@ -1,0 +1,29 @@
+[
+ {
+  "id": "flags-1129-001",
+  "answer": "If I hadn't moved to Riga for work, I would never have met my wife.",
+  "other_correct": "Any third conditional (If I hadn't + past participle, I would/wouldn't have + past participle), with either clause first and with or without contractions (If I had not ... / I wouldn't have ... if I hadn't ...). Modal variants could have / might have + past participle. Mixed conditional with a present result: If I hadn't studied IT, I wouldn't be a programmer now / I would still live in Daugavpils. Inversion: Had I not taken that job, I would never have met ... (formal, less common but correct). Also acceptable: 'If I had stayed in my old job, ...' (imagining the opposite decision, not literally negated).",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Clear and natural. 'imagine you had not made it' models the past perfect negative and so hints at the if-clause, but does not give the result form. A fair checker should accept: past result with would/could/might have + past participle; present result with would/could/might + base verb (mixed conditional, often with now/today/still); either clause order; full and contracted forms; 'Had I not ...' inversion; and a positive if-clause naming the alternative choice (If I had stayed ...). It should not demand the word 'not' literally, and should reject 'If I didn't move ...' / 'would moved' etc.",
+  "level_problem": "",
+  "sense_problem": "Natural and adult. Slightly personal; learners who prefer privacy may invent a story, which is fine for open writing."
+ },
+ {
+  "id": "flags-1129-002",
+  "answer": "The manager interviewed the student. = The student answered the questions. | The manager was interviewed by the student. = The manager answered the questions. | Tom invited Kate to the party. = Kate got the invitation. | Tom was invited to the party by Kate. = Tom got the invitation.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Fits B1.2 passive (agent vs. subject). Not guessable without the grammar, since each pair differs only by active/passive. Still fairly easy: once one item of a pair is solved the other follows by elimination, so effectively two decisions, not four.",
+  "sense_problem": "Natural. 'answered the questions' relies on the common-sense idea that the interviewer asks and the interviewee answers; that is logical. A student interviewing a manager is plausible (e.g. for a project)."
+ },
+ {
+  "id": "flags-1129-003",
+  "answer": "the guests were told about the new plan",
+  "other_correct": "the new guests were told about the plan (correct English, uses all cards; 'new' can modify 'guests' as well as 'plan' - a checker must accept it). were the guests told about the new plan / were the new guests told about the plan (yes/no questions; grammatical, but no question mark is shown, so arguably acceptable only if the app ignores punctuation).",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Ambiguous because of the free adjective 'new': two statement orders are correct. Fix by removing the ambiguity (e.g. replace 'new' with a word that only fits 'plan', or add a context sentence such as 'The plan changed.'), or accept both.",
+  "level_problem": "Passive with 'tell somebody about' fits B1.1. Eight cards, one clause: suits A2-B1 length.",
+  "sense_problem": "Natural and logical."
+ }
+]

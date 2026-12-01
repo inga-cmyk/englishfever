@@ -1,0 +1,319 @@
+[
+{
+"id": "art4-1-001",
+"answer": "I'll have the report finished by afternoon.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-002",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "'a' is grammatical (some Saturday after her graduation, not the first one), though less natural.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-003",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "'—' fits colloquially: 'it was Monday' (the day of the week was Monday) is acceptable, even when the week is unknown.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-004",
+"answer": "We'll go skiing in a January, as usual.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Options 1, 3 and 4 are B1-level; little C1 nuance.",
+"sense_problem": "'in a January' is not a believable learner error; it clashes with 'as usual' so blatantly that the item is easy."
+},
+{
+"id": "art4-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-006",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'by post' is a fixed B1 phrase; not C1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-007",
+"answer": "He goes to work by his car every day.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'by car' vs 'by his car' is B1; the error is obvious at C1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-008",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'Write a, an or the' rules out the zero article, so the learner only chooses between a/an and the; at C1 the zero option should be available (e.g. 'Write a, an, the or – (no word)').",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-009",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'Write a, an or the' rules out the zero article, so the learner only chooses between a/an and the; at C1 the zero option should be available (e.g. 'Write a, an, the or – (no word)').",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-010",
+"answer": [
+"a"
+],
+"other_correct": [
+[
+"the"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'the' is possible: 'That was the Christmas I'll never forget' (the one unforgettable Christmas). 'Write a, an or the' rules out the zero article, so the learner only chooses between a/an and the; at C1 the zero option should be available (e.g. 'Write a, an, the or – (no word)').",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-011",
+"answer": [
+"the"
+],
+"other_correct": [
+[
+"a"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'a' is possible but less natural (one of the Fridays before the festival). 'Write a, an or the' rules out the zero article, so the learner only chooses between a/an and the; at C1 the zero option should be available (e.g. 'Write a, an, the or – (no word)').",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-012",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'Write a, an or the' rules out the zero article, so the learner only chooses between a/an and the; at C1 the zero option should be available (e.g. 'Write a, an, the or – (no word)').",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-013",
+"answer": "I'll finish it by the afternoon, I promise.",
+"other_correct": [
+"I'll finish it by this afternoon, I promise.",
+"I'll finish it this afternoon, I promise.",
+"I'll finish it in the afternoon, I promise. (changes meaning: not a deadline)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Same point (by the afternoon) is tested in 001, 013 and 020."
+},
+{
+"id": "art4-1-014",
+"answer": "We usually go to the coast by train.",
+"other_correct": [
+"We usually go to the coast on the train.",
+"We usually take the train to the coast.",
+"We usually go by train to the coast."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 point (by + transport), not C1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-015",
+"answer": "Our shop is closed at Easter.",
+"other_correct": [
+"Our shop is closed over Easter.",
+"Our shop is closed for Easter.",
+"Our shop is closed on Easter. (US, = Easter Sunday)",
+"Our shop is closed at Easter time."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-016",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-017",
+"answer": [
+"the",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Second gap (by car) is B1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-018",
+"answer": [
+"all",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-019",
+"answer": [
+"—",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "By email / by phone is B1; too easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-020",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Repeats 001 and 013 (by the afternoon)."
+},
+{
+"id": "art4-1-021",
+"answer": [
+"—",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "At Christmas / at Easter is B1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-022",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "by bike is B1; only 'the 7:40 train' touches C1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-023",
+"answer": [
+"the",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-024",
+"answer": "we usually go to the airport by taxi",
+"other_correct": [
+"we usually go by taxi to the airport",
+"usually we go to the airport by taxi (less natural)",
+"usually we go by taxi to the airport (less natural)",
+"we go to the airport by taxi usually (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Ordering a simple sentence with 'by taxi' is A2/B1; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-025",
+"answer": "i'll see you again in the new year",
+"other_correct": [
+"in the new year i'll see you again",
+"i'll see you in the new year again (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Simple ordering; B1 at most.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-026",
+"answer": "it was a summer we'll never forget",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Seven cards, one natural order; too easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-027",
+"answer": [
+[
+"I'll see you on Saturday.",
+"next Saturday"
+],
+[
+"We met on a Saturday.",
+"a Saturday, I don't know which"
+],
+[
+"They came on the Saturday after the party.",
+"one Saturday that I say exactly"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Right-hand label 'one Saturday that I say exactly' is unnatural English (better: 'a particular Saturday that I identify'). 'next Saturday' is also ambiguous in BrE (this coming vs the one after); 'this coming Saturday' is clearer.",
+"level_problem": "Matching three clear meanings is B1-level.",
+"sense_problem": ""
+}
+]

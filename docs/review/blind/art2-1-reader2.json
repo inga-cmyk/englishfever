@@ -1,0 +1,307 @@
+[
+{
+"id": "art2-1-001",
+"answer": "A smartphone has completely changed the way we travel.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-002",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'a better future' is a fixed B1 chunk; a B1 learner solves it by memory, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-003",
+"answer": "My parents moved to a countryside after they retired.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'Would you like a tea' is fine (BrE, = a cup), so OK; but 'a countryside' is a fairly easy B1 point."
+},
+{
+"id": "art2-1-004",
+"answer": "A",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A vs An before a consonant is A2; '—' is impossible for a singular countable noun. Too easy for C1. 'The dishwasher is...' (also possible generic) not offered, so no ambiguity, but no nuance tested.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "First mention of a singular countable noun with an adjective: A2/B1 point; a B1 learner solves it.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-006",
+"answer": "I never drink the coffee after six in the evening.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-007",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Minor: mass use of mobile phones is under 50 years; 'In the last thirty years' would be more accurate."
+},
+{
+"id": "art2-1-008",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-009",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-010",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-011",
+"answer": [
+"coffees"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction line: only '(coffee)' in brackets; say 'Write the correct form of the word'.",
+"level_problem": "'two coffees' (= cups) is an A2/B1 point; too easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-012",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-013",
+"answer": "The smartphone has changed how we take photos.",
+"other_correct": [
+"The smartphone's changed how we take photos."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "The start gives the answer away: the learner only copies and changes 'have' to 'has'. Also 'Say it about all smartphones' is odd: the original already is about all smartphones.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-014",
+"answer": "Life is too short to drink bad coffee.",
+"other_correct": [
+"Life's too short to drink bad coffee."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-015",
+"answer": "The experience I had in Japan changed my life.",
+"other_correct": [
+"An experience I had in Japan changed my life."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'An experience I had in Japan changed my life' is correct English (one of several experiences); must be accepted."
+},
+{
+"id": "art2-1-016",
+"answer": [
+"the",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-017",
+"answer": [
+"The",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Capitalised cards show which gap each card goes into, halving the choice.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-018",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Classic B1 textbook contrast (general vs specific); a B1 learner solves it.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-019",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Same pattern as 018 (general vs specific plural); B1 level, not C1.",
+"sense_problem": "'Prices of books keep rising' is a bit unnatural; 'Book prices keep rising' is the natural phrase."
+},
+{
+"id": "art2-1-020",
+"answer": [
+"—",
+"a"
+],
+"other_correct": [
+[
+"—",
+"the"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'the huge spider' is possible if the spider is known from the story (less natural without context)."
+},
+{
+"id": "art2-1-021",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-022",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-023",
+"answer": [
+"The",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-024",
+"answer": "what are your plans for the future",
+"other_correct": [
+"what are the plans for your future"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'What are the plans for your future?' uses all cards and is correct English (less natural); must be accepted or a card changed."
+},
+{
+"id": "art2-1-025",
+"answer": "would you like a coffee before we start",
+"other_correct": [
+"before we start would you like a coffee"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-026",
+"answer": "the smartphone has changed the way we travel",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Same sentence as the corrected option in 001: one task gives the other away."
+},
+{
+"id": "art2-1-027",
+"answer": [
+[
+"I don't drink coffee.",
+"never any coffee at all"
+],
+[
+"Would you like a coffee?",
+"one cup of it"
+],
+[
+"The coffee was cold.",
+"the coffee we were served"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Very easy for C1; three pairs, each obvious.",
+"sense_problem": "'never any coffee at all' is awkward wording; 'coffee in general' would be clearer."
+}
+]

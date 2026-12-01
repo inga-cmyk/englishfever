@@ -1,0 +1,321 @@
+[
+{
+"id": "art3-1-001",
+"answer": "She has taken on the position of the Head of Marketing.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-002",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve it: articles with jobs/basic indefinite use is A2-B1, no C1 nuance. 'They have about twenty' makes it trivial.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-003",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-004",
+"answer": "Late Queen Elizabeth was on the throne for seventy years.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "'the' fits if the Volvo was mentioned before (We've bought the second-hand Volvo [we looked at]); no context excludes it.",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve it: articles with jobs/basic indefinite use is A2-B1, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-006",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-007",
+"answer": "She's been appointed a head of the company.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-008",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-009",
+"answer": [
+"The"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1: 'the' + family plural is taught at B1.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-010",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-011",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "'the' possible if a specific known painting is meant (Is it really the Van Gogh [that was stolen]?); weak, context mostly excludes it.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-012",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-013",
+"answer": "She has been offered the position of Head of Sales.",
+"other_correct": [
+"She's been offered the position of Head of Sales.",
+"She has been offered the position of head of Sales / head of sales.",
+"She has been offered the Head of Sales position."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Same point and almost the same sentence as 001 option 4 (position of the Head of ...); duplicate."
+},
+{
+"id": "art3-1-014",
+"answer": "The Smiths have invited us to their wedding anniversary.",
+"other_correct": [
+"The Smiths've invited us to their wedding anniversary. (unusual)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve it: articles with jobs/basic indefinite use is A2-B1, no C1 nuance.",
+"sense_problem": "'invited us to their wedding anniversary' is slightly odd; 'anniversary party' more natural."
+},
+{
+"id": "art3-1-015",
+"answer": "There's a Ms Clark at reception who says she has an appointment.",
+"other_correct": [
+"There's a Ms. Clark at reception who says she has an appointment. (US)",
+"There is a Ms Clark at reception who says she has an appointment.",
+"There's a Ms Clark at reception, who says she has an appointment."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-016",
+"answer": [
+"a",
+"a"
+],
+"other_correct": [
+[
+"a",
+"the"
+]
+],
+"wrong_options_that_fit": "'the GP' possible if she is the only GP in the town (less natural with 'in a small town').",
+"instruction_problem": "No instruction text.",
+"level_problem": "A B1 learner can solve it: articles with jobs/basic indefinite use is A2-B1, no C1 nuance. Articles with jobs is A2.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-017",
+"answer": [
+"this"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction text; 'this' and 'that' are not articles, fine as cards but topic label mismatch.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-018",
+"answer": [
+"the",
+"the"
+],
+"other_correct": [
+[
+"—",
+"the"
+]
+],
+"wrong_options_that_fit": "'—': 'I mean Peter Clark in sales, not the one in IT' is natural colloquial office English (cf. 'John in accounts').",
+"instruction_problem": "No instruction text.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-019",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction text.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-020",
+"answer": [
+"the",
+"—"
+],
+"other_correct": [
+[
+"the",
+"the"
+]
+],
+"wrong_options_that_fit": "'the role of the team leader' is grammatical if one specific team is meant (less natural).",
+"instruction_problem": "No instruction text.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-021",
+"answer": [
+"a",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction text.",
+"level_problem": "A B1 learner can solve it: articles with jobs/basic indefinite use is A2-B1, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-022",
+"answer": [
+"the",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction text.",
+"level_problem": "A B1 learner can solve it: articles with jobs/basic indefinite use is A2-B1, no C1 nuance. Superlative 'the' and 'an economist' are B1.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-023",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction text.",
+"level_problem": "A B1 learner can solve it: articles with jobs/basic indefinite use is A2-B1, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-024",
+"answer": "there's a dr lee on the phone for you",
+"other_correct": [
+"there's a dr lee for you on the phone"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-025",
+"answer": "she has been appointed head of the department",
+"other_correct": [
+"she has been appointed the head of department (less natural)",
+"has she been appointed head of the department (question; no punctuation card rules it out)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-026",
+"answer": "so this guy walks into a café with a parrot",
+"other_correct": [
+"so this guy with a parrot walks into a café"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-027",
+"answer": [
+[
+"There's a Mr Brown at the door.",
+"someone I don't know"
+],
+[
+"The Browns are at the door.",
+"the whole family"
+],
+[
+"Is that the Mr Brown, the famous chef?",
+"the well-known one"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'the whole family': 'The Browns' may be just a couple; 'the family / Mr and Mrs Brown' safer."
+}
+]

@@ -1,0 +1,322 @@
+[
+{
+"id": "art4-1-001",
+"answer": "I'll have the report finished by afternoon.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'By afternoon' (no article) is attested in news/weather register ('should clear by afternoon'), so the 'mistake' is not clear-cut; same point is also tested in 013 and 020."
+},
+{
+"id": "art4-1-002",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "'a' gives correct English ('on a Saturday after her graduation' = some Saturday later), though less natural.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-003",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "'—' ('it was Monday') is possible English, less natural after 'which week'.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Shops being closed is a reason for Sunday, not Monday; the clue is illogical in most countries."
+},
+{
+"id": "art4-1-004",
+"answer": "We'll go skiing in a January, as usual.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'in a January' is not a mistake learners really make; the typical error is 'in the January'. Wrong option feels invented."
+},
+{
+"id": "art4-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve this: basic by + transport / a + adjective + time-of-day rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-006",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve this: basic by + transport / a + adjective + time-of-day rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-007",
+"answer": "He goes to work by his car every day.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve this: basic by + transport / a + adjective + time-of-day rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-008",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-009",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-010",
+"answer": [
+"a"
+],
+"other_correct": [
+[
+"the"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'That was the Christmas I'll never forget' (stressed 'the' = the one memorable Christmas) is also correct."
+},
+{
+"id": "art4-1-011",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-012",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve this: basic by + transport / a + adjective + time-of-day rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-013",
+"answer": "I'll finish it by the afternoon, I promise.",
+"other_correct": [
+"I will finish it by the afternoon, I promise.",
+"I'll finish it by this afternoon, I promise.",
+"I will finish it by this afternoon, I promise.",
+"I'll finish it this afternoon, I promise.",
+"I'll finish it by the afternoon. I promise."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Original 'by afternoon' is arguably acceptable (news/weather register), so the 'error' is weak."
+},
+{
+"id": "art4-1-014",
+"answer": "We usually go to the coast by train.",
+"other_correct": [
+"We usually go to the coast on the train.",
+"We usually take the train to the coast."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve this: basic by + transport / a + adjective + time-of-day rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-015",
+"answer": "Our shop is closed at Easter.",
+"other_correct": [
+"Our shop's closed at Easter.",
+"Our shop is closed over Easter.",
+"Our shop's closed over Easter.",
+"Our shop is closed during Easter.",
+"Our shop is closed for Easter.",
+"Our shop is closed at Eastertime."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-016",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-017",
+"answer": [
+"the",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-018",
+"answer": [
+"all",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-019",
+"answer": [
+"—",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner can solve this: basic by + transport / a + adjective + time-of-day rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-020",
+"answer": [
+"the"
+],
+"other_correct": [
+[
+"—"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'by afternoon' without article is attested (news/weather register); '—' could be defended."
+},
+{
+"id": "art4-1-021",
+"answer": [
+"—",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-022",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "'a' in the second gap ('took a 7:40 train') is marginally possible if several 7:40 trains are meant, but unnatural.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-023",
+"answer": [
+"the",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-024",
+"answer": "we usually go to the airport by taxi",
+"other_correct": [
+"usually we go to the airport by taxi",
+"we usually go by taxi to the airport",
+"usually we go by taxi to the airport",
+"we go to the airport by taxi usually (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Article point is basic (by taxi, the airport); B1 learners can do this.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-025",
+"answer": "i'll see you again in the new year",
+"other_correct": [
+"in the new year i'll see you again",
+"i'll see you in the new year again (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art4-1-026",
+"answer": "it was a summer we'll never forget",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Only one natural order and the article is trivial; too easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art4-1-027",
+"answer": [
+[
+"I'll see you on Saturday.",
+"next Saturday"
+],
+[
+"We met on a Saturday.",
+"a Saturday, I don't know which"
+],
+[
+"They came on the Saturday after the party.",
+"one Saturday that I say exactly"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'one Saturday that I say exactly' is not natural English; e.g. 'a particular Saturday, identified in the sentence'.",
+"level_problem": "",
+"sense_problem": "'We met on a Saturday' does not mean the speaker doesn't know which; it means the exact date is not specified."
+}
+]

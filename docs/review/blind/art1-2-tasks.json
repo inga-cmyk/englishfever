@@ -1,0 +1,300 @@
+[
+ {
+  "id": "art1-2-001",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "We need an HR manager as soon as possible.",
+   "That was a unique chance, and she took it.",
+   "Turn left after the bridge: it's a one-way street.",
+   "She's on a 8-hour shift at the hospital today."
+  ]
+ },
+ {
+  "id": "art1-2-002",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: They've bought ___ 18th-century farmhouse and want to restore it.",
+  "options": [
+   "a",
+   "one",
+   "an"
+  ]
+ },
+ {
+  "id": "art1-2-003",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: He drives ___ SUV that's far too big for the city centre.",
+  "options": [
+   "an",
+   "one",
+   "a"
+  ]
+ },
+ {
+  "id": "art1-2-004",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: After two hours of discussion, the board reached ___ unanimous decision.",
+  "options": [
+   "a",
+   "an",
+   "one"
+  ]
+ },
+ {
+  "id": "art1-2-005",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "It took us an hour and a half to get there.",
+   "He works at a NATO base in southern Italy.",
+   "She's an MP for a rural area in Wales.",
+   "Could you send me an URL for the booking page?"
+  ]
+ },
+ {
+  "id": "art1-2-006",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ordered ___ pizza, not two! Why are there two boxes?",
+  "options": [
+   "an",
+   "one",
+   "a"
+  ]
+ },
+ {
+  "id": "art1-2-007",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "There's a university hospital near the station.",
+   "It's an honour to be here tonight.",
+   "Every year an European city becomes the capital of culture.",
+   "She was offered a one-year contract."
+  ]
+ },
+ {
+  "id": "art1-2-008",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a* or *an*: He's ___ NHS doctor in Manchester.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art1-2-009",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a* or *an*: We were stuck in ___ 11-hour queue at the border.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art1-2-010",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a* or *an*: It's only ___ one-bedroom flat, but the view is amazing.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art1-2-011",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a* or *an*: She was made ___ honorary member of the sailing club.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art1-2-012",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a* or *an*: My uncle swears he saw ___ UFO over the lake last summer.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art1-2-013",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: I've booked an one-week holiday in an European city.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art1-2-014",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: He's a MP and an university lecturer.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art1-2-015",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: We need one week or two to decide.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art1-2-016",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip.",
+  "word_cards": [
+   "—",
+   "an",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art1-2-017",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "She's ___ MBA student at ___ university in Madrid.",
+  "word_cards": [
+   "an",
+   "one",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art1-2-018",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "I asked for ___ sandwich, not two, and they still charged me for ___ extra one.",
+  "word_cards": [
+   "one",
+   "an",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art1-2-019",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "He was ___ FBI agent before he became ___ TV presenter.",
+  "word_cards": [
+   "an",
+   "a",
+   "one"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art1-2-020",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "The minister made ___ U-turn: it was ___ one-off decision, she said.",
+  "word_cards": [
+   "one",
+   "an",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art1-2-021",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "That painting belongs to ___ friend ___ my sister's.",
+  "word_cards": [
+   "the",
+   "an",
+   "a",
+   "of"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art1-2-022",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "___ 11-year-old girl and ___ 7-year-old boy were the first to finish the race.",
+  "word_cards": [
+   "A",
+   "a",
+   "an",
+   "An"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art1-2-023",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "at",
+   "offered",
+   "was",
+   "an",
+   "contract",
+   "he",
+   "one-year",
+   "a",
+   "NGO"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art1-2-024",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "such",
+   "with",
+   "to",
+   "was",
+   "team",
+   "unique",
+   "honour",
+   "it",
+   "an",
+   "a",
+   "work"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art1-2-025",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "door",
+   "mine",
+   "an",
+   "knocked",
+   "friend",
+   "evening",
+   "of",
+   "one",
+   "old",
+   "on",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art1-2-026",
+  "level": "C1",
+  "kind": "match",
+  "instruction_and_task": "Match each beginning with its ending.",
+  "left": [
+   "She works as an",
+   "He's training to be a",
+   "We spent the night in an",
+   "They've bought a"
+  ],
+  "right": [
+   "one-bedroom flat in Riga.",
+   "HR manager in a bank.",
+   "18th-century inn.",
+   "UN interpreter."
+  ]
+ }
+]

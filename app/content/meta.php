@@ -13262,6 +13262,150 @@ return json_decode(<<<'EF_JSON_END'
     ]
    },
    "card": "B1"
+  },
+  {
+   "id": "adv_art_one",
+   "label": "A, an or one",
+   "area": "nouns",
+   "levels": [
+    "C1"
+   ],
+   "rule": {
+    "form": [
+     "*a* before a consonant sound, also *u, eu, o* said /j/ or /w/: *a university, a European city, a one-way ticket*.",
+     "*an* before a vowel sound, also a silent *h*: *an hour, an honest answer*; letters said one by one: *an MBA, an X-ray*; but *a NATO meeting* (said as a word).",
+     "*a / an*, not *one*: something not named (*I need a coffee*) and amounts: *twice a week, half an hour, 2 euros a kilo, a friend of mine*.",
+     "*one*: only one, not two (*Just one sugar*); *one … the other / another*; *one day, one evening* (a day not named)."
+    ],
+    "use": [
+     "*one* stresses the number: *It took one whole hour!*"
+    ],
+    "signals": "*only, just, half, a week, of mine, the other, another, one day*",
+    "example": "*I'll be ready in a minute. Not one minute, obviously.*"
+   },
+   "rule_lv": {
+    "form": [
+     "**a** pirms līdzskaņa skaņas, arī ja **u, eu, o** skan /*j*/ vai /*w*/: **a university, a European city, a one-way ticket**.",
+     "**an** pirms patskaņa skaņas, arī ar mēmu **h**: **an hour, an honest answer**; saīsinājumi *pa burtiem*: **an MBA, an X-ray**; bet **a NATO meeting** (izrunā kā vārdu).",
+     "**a / an**, nevis **one**: kaut kas *nenosaukts* (**I need a coffee**) un *daudzumi*: **twice a week, half an hour*, 2 *euros a kilo, a friend of mine**.",
+     "**one**: tieši viens, ne *divi* (**Just one sugar**); **one* … *the other / another**; **one day, one evening** (kāda *diena, nenosaucot kura*)."
+    ],
+    "use": [
+     "**one** *uzsver* skaitu: **It took one whole hour*!*"
+    ],
+    "signals": "*only, just, half, a week, of mine, the other, another, one day*"
+   },
+   "card": "C1"
+  },
+  {
+   "id": "adv_art_gen",
+   "label": "The or a: the sky, a coffee",
+   "area": "nouns",
+   "levels": [
+    "C1"
+   ],
+   "rule": {
+    "form": [
+     "*the* when there is only one: *the sky, the internet, the environment, the climate, the future*; general places: *the beach, the countryside*.",
+     "*a / an* + adjective for one kind of it: *a clear blue sky, a better future*.",
+     "No article for the idea in general: *Climate affects farming. Tomatoes need sun.*",
+     "A whole group: *the* + singular (*The smartphone has changed travel*) or a plural (*Smartphones have changed travel*); not *A smartphone has changed travel*.",
+     "Saying what something is: *a / an*: *A tape measure is a tool for measuring length.*",
+     "Both uncountable and countable: *I don't drink coffee / Would you like a coffee?*; *shake with fear / a fear of flying*."
+    ],
+    "use": [
+     "*the* + plural or uncountable = a particular group: *The computers have arrived.*"
+    ],
+    "signals": "*only one, in general, a kind of, a cup of*",
+    "example": "*I don't drink coffee. I'll have a coffee, though.*"
+   },
+   "rule_lv": {
+    "form": [
+     "**the**, ja ir tikai viens: **the sky, the internet, the environment, the climate, the future**; vispārīgas vietas: **the beach, the countryside**.",
+     "**a / an** + īpašības vārds vienam *veidam*: **a clear blue sky, a better future**.",
+     "Bez artikula, runājot par jēdzienu vispār: **Climate affects farming.* *Tomatoes need sun*.*",
+     "*Visa grupa*: **the** + vienskaitlis (**The smartphone has changed travel**) vai daudzskaitlis (**Smartphones have changed travel**); nevis **A smartphone has changed travel**.",
+     "Ko kaut kas ir: **a / an**: **A tape measure is a tool for measuring length*.*",
+     "Gan neskaitāms, gan skaitāms: **I don't drink coffee / Would you like a coffee*?*; **shake with fear / a fear of flying**."
+    ],
+    "use": [
+     "**the** + daudzskaitlis vai neskaitāms lietvārds = konkrēta *grupa*: **The computers have arrived*.*"
+    ],
+    "signals": "*only one, in general, a kind of, a cup of*"
+   },
+   "card": "C1"
+  },
+  {
+   "id": "adv_art_names",
+   "label": "Articles with people and names",
+   "area": "nouns",
+   "levels": [
+    "C1"
+   ],
+   "rule": {
+    "form": [
+     "A job: *a / an*: *She's an engineer.* The only one in that role: *the* or no article: *She was elected (the) mayor. He's head of sales.* After *the role / position of*: no article.",
+     "Names: no article, but *the* for one of two with one name, the famous one (stressed), a description before the name (*the late singer*), a whole family (*the Johnsons*).",
+     "*a* + name: someone we do not know (*There's a Mr Brown at reception*), someone like a famous person (*He'll never be an Einstein*), a product or a work (*a Volvo, a Picasso*).",
+     "In a story, *this* instead of *a*: *So this man walks into a café…*",
+     "*the* + superlative; with no noun after it, *the* can go in speech: *This one was (the) cheapest.*"
+    ],
+    "use": [
+     "*the* says which one; *a* says one of many or one we do not know."
+    ],
+    "signals": "*a + job, head of, the role of, the Johnsons, a Picasso, this guy*",
+    "example": "*My cat thinks he's a Picasso. The walls disagree.*"
+   },
+   "rule_lv": {
+    "form": [
+     "*Profesija*: **a / an**: **She's an engineer*.* Vienīgais šajā amatā: **the** vai bez artikula: **She was elected* (*the*) *mayor*. *He's head of sales*.* Pēc **the role / position of**: bez artikula.",
+     "Vārdi bez artikula, bet **the**: viens no *diviem* ar vienu vārdu, *slavenais* (uzsvērts), *apraksts* pirms vārda (**the late singer**), *visa* ģimene (**the Johnsons**).",
+     "**a** + vārds: cilvēks, ko nepazīstam (**There's a Mr Brown at reception**), kāds līdzīgs slavenībai (**He'll never be an Einstein**), izstrādājums vai darbs (**a Volvo, a Picasso**).",
+     "Stāstā **this** vietā **a**: **So this* man *walks into a caf*é…*",
+     "**the** + pārākā pakāpe; ja aiz tās nav lietvārda, sarunā **the** var izlaist: **This one was* (*the*) *cheapest*.*"
+    ],
+    "use": [
+     "**the** *pasaka*, kurš tieši; **a**: viens no daudziem vai kāds, ko nepazīstam."
+    ],
+    "signals": "*a + job, head of, the role of, the Johnsons, a Picasso, this guy*"
+   },
+   "card": "C1"
+  },
+  {
+   "id": "adv_art_time",
+   "label": "Articles with time and transport",
+   "area": "nouns",
+   "levels": [
+    "C1"
+   ],
+   "rule": {
+    "form": [
+     "Days, months, holidays: no article: *on Monday, in May, at Easter*. *a Monday* = some Monday; *the Monday after the party* = a particular one.",
+     "Seasons: *in summer* or *in the summer*; *the* when we say which: *in the summer of 2019*. *in the New Year* = early next year.",
+     "*It was a winter I'll never forget* (special); *It was the winter we moved* (which one).",
+     "Times of day: *at midnight, by noon, at dawn*; *in the morning, by the afternoon*; *all morning*; *a long morning* (compared with others).",
+     "*by* + no article: *by car, by train, by email, by post*; but *take the bus, in my car, on the 8:15 train*."
+    ],
+    "use": [
+     "*the* when we say which day, season or time we mean."
+    ],
+    "signals": "*on Monday, a Monday, the Monday after, in (the) summer, at midnight, all morning, by bus*",
+    "example": "*I go to work by bike. Well, by bus. OK, by car.*"
+   },
+   "rule_lv": {
+    "form": [
+     "*Dienas*, mēneši, svētki bez artikula: **on Monday, in May, at Easter**. **a Monday** = kāda *pirmdiena*; **the Monday after the party** = konkrēta.",
+     "*Gadalaiki*: **in summer** vai **in the summer**; **the**, ja sakām, kurš: **in the summer of 2019**. **in the New Year** = nākamā *gada* sākumā.",
+     "**It was a winter I'll never forget** (īpaša); **It was the winter we moved** (*kura*).",
+     "*Diennakts laiki*: **at midnight, by noon, at dawn**; **in the morning, by the afternoon**; **all morning**; **a long morning** (salīdzinot ar *citiem*).",
+     "**by** + bez artikula: **by car, by train, by email, by post**; bet **take the bus, in my car, on the 8:15 train**."
+    ],
+    "use": [
+     "**the**, ja sakām, kuru dienu, *gadalaiku* vai laiku domājam."
+    ],
+    "signals": "*on Monday, a Monday, the Monday after, in* (*the*) *summer, at midnight, all morning, by bus*"
+   },
+   "card": "C1"
   }
  ],
  "bloom": {

@@ -1,0 +1,297 @@
+[
+{
+"id": "art1-2-001",
+"answer": "She's on a 8-hour shift at the hospital today.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Digit read as a vowel sound (eight) is standard B1/B2 a/an material; little C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-002",
+"answer": "an",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-003",
+"answer": "an",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-004",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'a unanimous' (/ju:/) is a classic B1 a/an item; not C1.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-005",
+"answer": "Could you send me an URL for the booking page?",
+"other_correct": "",
+"wrong_options_that_fit": "'an URL' is used by speakers who pronounce URL as 'earl' (a minority but attested variant, both BrE and AmE); strictly, the key relies on the U-R-L spelling pronunciation. Also 'a URL' would sound more natural than 'the URL' only marginally: the sentence would more naturally say 'the link'.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Better to choose an abbreviation with only one pronunciation (e.g. 'an UN report' -> mistake)."
+},
+{
+"id": "art1-2-006",
+"answer": "one",
+"other_correct": "",
+"wrong_options_that_fit": "'a' is also heard in informal speech ('I ordered a pizza, not two!'), less natural than 'one' but not clearly wrong.",
+"instruction_problem": "",
+"level_problem": "one vs a for number contrast is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-007",
+"answer": "Every year an European city becomes the capital of culture.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Model sentence slightly odd: in fact usually two or more cities a year are European Capitals of Culture, and 'the capital of culture' would need 'European'; minor."
+},
+{
+"id": "art1-2-008",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-009",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-010",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'a one-...' is B1/B2 level; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-011",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Silent h in 'honorary' is close to the B1 'an hour/an honour' rule.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-012",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-013",
+"answer": "I've booked a one-week holiday in a European city.",
+"other_correct": [
+"I have booked a one-week holiday in a European city."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-014",
+"answer": "He's an MP and a university lecturer.",
+"other_correct": [
+"He is an MP and a university lecturer."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-015",
+"answer": "We need a week or two to decide.",
+"other_correct": [
+"We need one or two weeks to decide.",
+"We need a week or so to decide."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "The original 'one week or two' is unidiomatic but hardly a grammar mistake; the correction is not uniquely 'a week or two': 'one or two weeks' is equally correct and must be accepted."
+},
+{
+"id": "art1-2-016",
+"answer": [
+"an",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Both gaps need the same card ('an'); if cards are used once only, the task is unsolvable. Make clear cards can be reused.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-017",
+"answer": [
+"an",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-018",
+"answer": [
+"one",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "'a' in the first gap ('I asked for a sandwich, not two') is informal but heard; less natural.",
+"instruction_problem": "",
+"level_problem": "one vs a contrast is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-019",
+"answer": [
+"an",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-020",
+"answer": [
+"a",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Both gaps take the same card ('a'); confirm reuse is allowed.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-021",
+"answer": [
+"a",
+"of"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Double genitive is off-topic for a/an/one; 'an' and 'the' are the only article distractors. Fine otherwise."
+},
+{
+"id": "art1-2-022",
+"answer": [
+"An",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Capitalised cards show which card goes in the sentence-initial gap, halving the decision.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-023",
+"answer": "he was offered a one-year contract at an NGO",
+"other_correct": [
+"at an NGO he was offered a one-year contract (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-024",
+"answer": "it was an honour to work with such a unique team",
+"other_correct": [
+"it was such an honour to work with a unique team"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Second order 'it was such an honour to work with a unique team' is fully correct; must be accepted or a card changed."
+},
+{
+"id": "art1-2-025",
+"answer": "an old friend of mine knocked on the door one evening",
+"other_correct": [
+"one evening an old friend of mine knocked on the door"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-026",
+"answer": [
+[
+"She works as an",
+"HR manager in a bank."
+],
+[
+"He's training to be a",
+"UN interpreter."
+],
+[
+"We spent the night in an",
+"18th-century inn."
+],
+[
+"They've bought a",
+"one-bedroom flat in Riga."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Meaning alone ('spent the night in' -> inn, 'bought' -> flat) solves most pairs without any a/an knowledge; easy for B1.",
+"sense_problem": ""
+}
+]

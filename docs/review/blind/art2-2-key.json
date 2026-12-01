@@ -1,0 +1,1019 @@
+{
+ "art2-2-001": {
+  "hash": "f74f3d7b943545cd",
+  "gate_key": "adv_art_gen | C1 | mcq | Which sentence has a mistake? | A smartphone has completely changed the way we travel.",
+  "src": "zz-blind-c1-art-gen-1.csv:2",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "A smartphone has completely changed the way we travel.",
+   "wrong": [
+    "The internet has made remote work possible for millions.",
+    "Fear of failure stops many people from trying.",
+    "We spent the whole afternoon at the beach."
+   ]
+  },
+  "item": {
+   "id": "c-2187",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "About an invention or a whole class of things and what it has done: *the* + singular (*The smartphone has changed…*) or a plural (*Smartphones have changed…*), not *a*.",
+   "why_lv": "Par *izgudrojumu* vai *visu lietu grupu* un to, ko tā *paveikusi*: *the* + vienskaitlis (*The smartphone has changed*…) vai daudzskaitlis (*Smartphones have changed*…), nevis *a*.",
+   "correct": "A smartphone has completely changed the way we travel.",
+   "wrong": [
+    "The internet has made remote work possible for millions.",
+    "Fear of failure stops many people from trying.",
+    "We spent the whole afternoon at the beach."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:2"
+  }
+ },
+ "art2-2-002": {
+  "hash": "1697cef98a77eb64",
+  "gate_key": "adv_art_gen | C1 | mcq | Choose the correct option: Tomatoes need plenty of ___ sun, so keep them on the balcony. | —",
+  "src": "zz-blind-c1-art-gen-1.csv:3",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "—",
+   "wrong": [
+    "the",
+    "a"
+   ]
+  },
+  "item": {
+   "id": "c-2188",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: Tomatoes need plenty of ___ sun, so keep them on the balcony.",
+   "why": "*sun* = sunshine, the idea in general: no article (*plenty of sun*). *the sun* is the star in the sky.",
+   "why_lv": "*sun = saules gaisma*, jēdziens vispār: bez *artikula* (*plenty of sun*). *the sun* ir *zvaigzne* debesīs.",
+   "correct": "—",
+   "wrong": [
+    "the",
+    "a"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:3"
+  }
+ },
+ "art2-2-003": {
+  "hash": "9e9296c63a5ee124",
+  "gate_key": "adv_art_gen | C1 | mcq | Which sentence has a mistake? | My parents moved to a countryside after they retired.",
+  "src": "zz-blind-c1-art-gen-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "My parents moved to a countryside after they retired.",
+   "wrong": [
+    "She dreams of a job where she works four days a week.",
+    "Would you like a tea while you wait?",
+    "It was a pleasure to meet you."
+   ]
+  },
+  "item": {
+   "id": "c-2189",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*the countryside* = the land outside towns, like *the beach, the seaside*: *They moved to the countryside.*",
+   "why_lv": "*the countryside = lauki* ārpus pilsētām, tāpat kā *the beach, the seaside*: *They moved to the countryside.*",
+   "correct": "My parents moved to a countryside after they retired.",
+   "wrong": [
+    "She dreams of a job where she works four days a week.",
+    "Would you like a tea while you wait?",
+    "It was a pleasure to meet you."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:4"
+  }
+ },
+ "art2-2-004": {
+  "hash": "4a2f1c2aea9221bf",
+  "gate_key": "adv_art_gen | C1 | mcq | Choose the correct option: ___ good manager listens more than she talks. | A",
+  "src": "zz-blind-c1-art-gen-1.csv:5",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "A",
+   "wrong": [
+    "The",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2190",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ good manager listens more than she talks.",
+   "why": "What is typical of any member of a group: *a / an*: *A good manager listens…* (= any good manager).",
+   "why_lv": "Kas raksturīgs *jebkuram grupas loceklim*: *a / an*: *A good manager listens*… (= jebkurš *labs* vadītājs).",
+   "correct": "A",
+   "wrong": [
+    "The",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:5"
+  }
+ },
+ "art2-2-005": {
+  "hash": "60d2b1866ad93dd8",
+  "gate_key": "adv_art_gen | C1 | mcq | Choose the correct option: Spinach is said to be full of ___ iron. | —",
+  "src": "zz-blind-c1-art-gen-1.csv:6",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "—",
+   "wrong": [
+    "an",
+    "the"
+   ]
+  },
+  "item": {
+   "id": "c-2191",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: Spinach is said to be full of ___ iron.",
+   "why": "*iron* the metal (in food) is uncountable: no article. *an iron* is the thing you iron clothes with.",
+   "why_lv": "*iron* kā metāls (pārtikā) ir neskaitāms: bez *artikula*. *an iron* ir *gludeklis*.",
+   "correct": "—",
+   "wrong": [
+    "an",
+    "the"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:6"
+  }
+ },
+ "art2-2-006": {
+  "hash": "ab8df43b81a09ca8",
+  "gate_key": "adv_art_gen | C1 | mcq | Which sentence has a mistake? | I never drink the coffee after six in the evening.",
+  "src": "zz-blind-c1-art-gen-1.csv:7",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "I never drink the coffee after six in the evening.",
+   "wrong": [
+    "The computers we ordered have finally arrived.",
+    "Most people work better after a good night's sleep.",
+    "Is there life on other planets?"
+   ]
+  },
+  "item": {
+   "id": "c-2192",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "Coffee in general, no article: *I never drink coffee after six.* *the coffee* = a particular coffee (*the coffee you made*).",
+   "why_lv": "*Kafija* vispār, bez *artikula*: *I never drink coffee after six.* *the coffee* = konkrēta *kafija* (*the coffee you made*).",
+   "correct": "I never drink the coffee after six in the evening.",
+   "wrong": [
+    "The computers we ordered have finally arrived.",
+    "Most people work better after a good night's sleep.",
+    "Is there life on other planets?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:7"
+  }
+ },
+ "art2-2-007": {
+  "hash": "a9559435c803d4f8",
+  "gate_key": "adv_art_gen | C1 | mcq | Choose the correct option: In the last fifty years, ___ mobile phone has changed how we communicate. | the",
+  "src": "zz-blind-c1-art-gen-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2193",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: In the last fifty years, ___ mobile phone has changed how we communicate.",
+   "why": "The whole class and what it has done: *the mobile phone has changed…* (or *mobile phones have changed…*).",
+   "why_lv": "*Visa* grupa un tas, ko tā *paveikusi*: *the mobile phone has changed*… (vai *mobile phones have changed*…).",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:8"
+  }
+ },
+ "art2-2-008": {
+  "hash": "104dbfc045526bca",
+  "gate_key": "adv_art_gen | C1 | gap | Write *a*, *an* or *the*: Rents are rising all over ___ country, not only in the capital. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2194",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: Rents are rising all over ___ country, not only in the capital.",
+   "why": "*the country* = the country we live in, the only one meant here.",
+   "why_lv": "*the country = valsts*, kurā dzīvojam, vienīgā, kas *te* domāta.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:9"
+  }
+ },
+ "art2-2-009": {
+  "hash": "2cd804feaf436ec2",
+  "gate_key": "adv_art_gen | C1 | gap | Write *a*, *an* or *the*: He's always had ___ fear of deep water. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2195",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: He's always had ___ fear of deep water.",
+   "why": "*fear* in general has no article (*shake with fear*); a particular fear of something is countable: *a fear of deep water*.",
+   "why_lv": "*fear* vispār ir bez *artikula* (*shake with fear*); konkrētas bailes no kaut kā ir skaitāmas: *a fear of deep water*.",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:10"
+  }
+ },
+ "art2-2-010": {
+  "hash": "242dd8dea235dff3",
+  "gate_key": "adv_art_gen | C1 | gap | Write *a*, *an* or *the*: Some say ___ internet has changed us more than ___ printing press did. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:11",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2196",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: Some say ___ internet has changed us more than ___ printing press did.",
+   "why": "*the internet* is the only one; *the printing press* = the invention as a whole.",
+   "why_lv": "*the internet* ir tikai viens; *the printing press = izgudrojums* kopumā.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:11"
+  }
+ },
+ "art2-2-011": {
+  "hash": "08bacf611fccf12d",
+  "gate_key": "adv_art_gen | C1 | gap | Use the word in brackets: Can we have two ___ and a slice of cake, please? (coffee) | ",
+  "src": "zz-blind-c1-art-gen-1.csv:12",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "coffees"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2197",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Use the word in brackets: Can we have two ___ and a slice of cake, please? (coffee)",
+   "why": "*coffee* as a drink in a cup is countable: *two coffees* (= two cups of coffee).",
+   "why_lv": "*coffee* kā dzēriens tasē ir skaitāms: *two coffees* (= divas *tases kafijas*).",
+   "answers": [
+    [
+     "coffees"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:12"
+  }
+ },
+ "art2-2-012": {
+  "hash": "513283a3c926d826",
+  "gate_key": "adv_art_gen | C1 | gap | Write *a*, *an* or *the*: She's got ___ excellent knowledge of local history. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:13",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2198",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: She's got ___ excellent knowledge of local history.",
+   "why": "*knowledge* is uncountable, but *a good / an excellent knowledge of* something is a fixed pattern.",
+   "why_lv": "*knowledge* ir neskaitāms, bet *a good / an excellent knowledge of* ir nemainīgs *modelis*.",
+   "answers": [
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:13"
+  }
+ },
+ "art2-2-013": {
+  "hash": "4043e76bc2431e04",
+  "gate_key": "adv_art_gen | C1 | text | Correct the sentence: A bicycle was invented in the 19th century. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:14",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The bicycle was invented in the 19th century.",
+     "The bicycle was invented in the nineteenth century."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2199",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: A bicycle was invented in the 19th century.",
+   "why": "An invention as a whole: *the* + singular: *The bicycle was invented…*",
+   "why_lv": "*Izgudrojums* kopumā: *the* + vienskaitlis: *The bicycle was invented*…",
+   "answers": [
+    [
+     "The bicycle was invented in the 19th century.",
+     "The bicycle was invented in the nineteenth century."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:14"
+  }
+ },
+ "art2-2-014": {
+  "hash": "3f9505ef0b38e605",
+  "gate_key": "adv_art_gen | C1 | text | Correct the sentence: The life is too short to drink bad coffee. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:15",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Life is too short to drink bad coffee.",
+     "Life's too short to drink bad coffee."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2200",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: The life is too short to drink bad coffee.",
+   "why": "*life* in general has no article: *Life is too short.*",
+   "why_lv": "*life* vispār ir bez *artikula*: *Life is too short.*",
+   "answers": [
+    [
+     "Life is too short to drink bad coffee.",
+     "Life's too short to drink bad coffee."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:15"
+  }
+ },
+ "art2-2-015": {
+  "hash": "49157ba4f9746086",
+  "gate_key": "adv_art_gen | C1 | text | Correct the sentence: Experience I had in Japan changed my life. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:16",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The experience I had in Japan changed my life.",
+     "An experience I had in Japan changed my life.",
+     "The experience that I had in Japan changed my life.",
+     "An experience that I had in Japan changed my life."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2201",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: Experience I had in Japan changed my life.",
+   "why": "One particular event is countable and needs an article: *The experience I had in Japan…* (*An experience* = one of several).",
+   "why_lv": "Viens konkrēts notikums ir skaitāms, un vajag *artikulu*: *The experience I had in Japan*… (*An experience* = viens no vairākiem).",
+   "answer_notes": [
+    [
+     "An experience I had in Japan changed my life.",
+     "Also correct: one of several experiences there.",
+     "Arī pareizi: viens no vairākiem piedzīvojumiem."
+    ]
+   ],
+   "answers": [
+    [
+     "The experience I had in Japan changed my life.",
+     "An experience I had in Japan changed my life.",
+     "The experience that I had in Japan changed my life.",
+     "An experience that I had in Japan changed my life."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:16"
+  }
+ },
+ "art2-2-016": {
+  "hash": "300531224855ef88",
+  "gate_key": "adv_art_gen | C1 | gap | We lay on the grass and looked up at ___ sky. It was ___ perfect, cloudless one. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:17",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2202",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We lay on the grass and looked up at ___ sky. It was ___ perfect, cloudless one.",
+   "why": "*the sky* is the only one; *a perfect, cloudless one* describes one kind of sky.",
+   "why_lv": "*the sky* ir tikai viens; *a perfect, cloudless one* apraksta vienu *debesu veidu*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "—",
+    "an"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:17"
+  }
+ },
+ "art2-2-017": {
+  "hash": "81db46f3bb9361bf",
+  "gate_key": "adv_art_gen | C1 | gap | Historians say ___ printing press changed ___ world more than any other invention. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:18",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2203",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Historians say ___ printing press changed ___ world more than any other invention.",
+   "why": "The invention as a whole: *the printing press*; *the world* is the only one.",
+   "why_lv": "*Izgudrojums* kopumā: *the printing press; the world* ir tikai viena.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "—"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:18"
+  }
+ },
+ "art2-2-018": {
+  "hash": "7c9e0c8c5e5ba9f7",
+  "gate_key": "adv_art_gen | C1 | gap | I love ___ jazz, but ___ jazz they played last night was awful. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:19",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2204",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I love ___ jazz, but ___ jazz they played last night was awful.",
+   "why": "Jazz in general: no article. The particular jazz of last night: *the jazz they played*.",
+   "why_lv": "Džezs vispār: bez *artikula*. Konkrētais *vakardienas* džezs: *the jazz they played*.",
+   "answers": [
+    [
+     "—"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:19"
+  }
+ },
+ "art2-2-019": {
+  "hash": "59d87c733baf0dc7",
+  "gate_key": "adv_art_gen | C1 | gap | I usually buy ___ books online, but ___ books you ordered came from a local shop. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:20",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2205",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I usually buy ___ books online, but ___ books you ordered came from a local shop.",
+   "why": "Books in general: no article. The particular books: *the books you ordered*.",
+   "why_lv": "Grāmatas vispār: bez *artikula*. Konkrētās grāmatas: *the books you ordered*.",
+   "answers": [
+    [
+     "—"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:20"
+  }
+ },
+ "art2-2-020": {
+  "hash": "f1a0908b69312a76",
+  "gate_key": "adv_art_gen | C1 | gap | She shook with ___ fear when she saw the spider in the bath. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:21",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2206",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "She shook with ___ fear when she saw the spider in the bath.",
+   "why": "*shake with fear*: fear in general, no article. A particular fear of something is countable: *a fear of spiders*.",
+   "why_lv": "*shake with fear*: bailes vispār, bez *artikula*. Konkrētas bailes no kaut kā ir skaitāmas: *a fear of spiders*.",
+   "answers": [
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "a",
+    "the"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:21"
+  }
+ },
+ "art2-2-021": {
+  "hash": "899fcfef4f089b83",
+  "gate_key": "adv_art_gen | C1 | gap | Did you know that ___ sound travels faster through water than through air? | ",
+  "src": "zz-blind-c1-art-gen-1.csv:22",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2207",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Did you know that ___ sound travels faster through water than through air?",
+   "why": "*sound* in general (the physical idea) has no article. *a sound* = one noise (*I heard a strange sound*).",
+   "why_lv": "*sound* vispār (fizikāls jēdziens) ir bez *artikula*. *a sound* = viens *troksnis* (*I heard a strange sound*).",
+   "answers": [
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:22"
+  }
+ },
+ "art2-2-022": {
+  "hash": "e2e313fab3939ead",
+  "gate_key": "adv_art_gen | C1 | gap | We need to protect ___ environment, or ___ human race won't survive. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:23",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2208",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "We need to protect ___ environment, or ___ human race won't survive.",
+   "why": "Things there is only one of: *the environment, the human race*.",
+   "why_lv": "Lietas, kas ir tikai vienas: *the environment, the human race*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "an",
+    "a",
+    "—"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:23"
+  }
+ },
+ "art2-2-023": {
+  "hash": "29ec1587253f8683",
+  "gate_key": "adv_art_gen | C1 | gap | ___ climate here is mild, but ___ climate change is already affecting it. | ",
+  "src": "zz-blind-c1-art-gen-1.csv:24",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "The"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2209",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "___ climate here is mild, but ___ climate change is already affecting it.",
+   "why": "*The climate here* = the climate of this place. *climate change* is a name for the idea: no article.",
+   "why_lv": "*The climate here* = šīs *vietas klimats*. *climate change* ir jēdziena *nosaukums*: bez *artikula*.",
+   "answers": [
+    [
+     "The"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "The",
+    "—",
+    "the",
+    "A"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:24"
+  }
+ },
+ "art2-2-024": {
+  "hash": "327a27aa5ba49255",
+  "gate_key": "adv_art_gen | C1 | order | Put the words in order. | what are your plans for the future",
+  "src": "zz-blind-c1-art-gen-1.csv:25",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "what are your plans for the future",
+   "also": [
+    "what are the plans for your future"
+   ]
+  },
+  "item": {
+   "id": "c-2210",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*the future* is the only one: *plans for the future*. In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "*the future* ir tikai viena: *plans for the future*. Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "what are your plans for the future",
+   "answers": [
+    [
+     "what are your plans for the future",
+     "what are the plans for your future"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:25"
+  }
+ },
+ "art2-2-025": {
+  "hash": "851a5339301e299c",
+  "gate_key": "adv_art_gen | C1 | order | Put the words in order. | would you like a coffee before we start",
+  "src": "zz-blind-c1-art-gen-1.csv:26",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "would you like a coffee before we start",
+   "also": [
+    "before we start would you like a coffee",
+    "you would like a coffee before we start",
+    "before we start you would like a coffee"
+   ]
+  },
+  "item": {
+   "id": "c-2211",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a coffee* = a cup of coffee (countable). In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "*a coffee* = tase *kafijas* (skaitāms). Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "would you like a coffee before we start",
+   "answers": [
+    [
+     "would you like a coffee before we start",
+     "before we start would you like a coffee",
+     "you would like a coffee before we start",
+     "before we start you would like a coffee"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:26"
+  }
+ },
+ "art2-2-026": {
+  "hash": "7305d9add32436af",
+  "gate_key": "adv_art_gen | C1 | order | Put the words in order. | the car has changed the shape of our cities",
+  "src": "zz-blind-c1-art-gen-1.csv:27",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "the car has changed the shape of our cities",
+   "also": []
+  },
+  "item": {
+   "id": "c-2212",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "The whole class: *the car* (= cars in general).",
+   "why_lv": "*Visa* grupa: *the car* (= automašīnas vispār).",
+   "sentence": "the car has changed the shape of our cities",
+   "answers": [
+    [
+     "the car has changed the shape of our cities"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:27"
+  }
+ },
+ "art2-2-027": {
+  "hash": "81c96821710eb6d0",
+  "gate_key": "adv_art_gen | C1 | match | Match each sentence with its meaning. | I don't drink coffee. = coffee in general ; Would you like a coffee? = one cup of it ; The coffee was cold. = the coffee we were served",
+  "src": "zz-blind-c1-art-gen-1.csv:28",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "I don't drink coffee.",
+     "coffee in general"
+    ],
+    [
+     "Would you like a coffee?",
+     "one cup of it"
+    ],
+    [
+     "The coffee was cold.",
+     "the coffee we were served"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2213",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "why": "*coffee* = coffee in general; *a coffee* = one cup; *the coffee* = a particular coffee.",
+   "why_lv": "*coffee = kafija* vispār; *a coffee* = viena tase; *the coffee* = konkrēta *kafija*.",
+   "pairs": [
+    [
+     "I don't drink coffee.",
+     "coffee in general"
+    ],
+    [
+     "Would you like a coffee?",
+     "one cup of it"
+    ],
+    [
+     "The coffee was cold.",
+     "the coffee we were served"
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-c1-art-gen-1.csv:28"
+  }
+ }
+}

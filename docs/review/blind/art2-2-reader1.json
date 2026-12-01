@@ -1,0 +1,303 @@
+[
+{
+"id": "art2-2-001",
+"answer": "A smartphone has completely changed the way we travel.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-002",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Fairly easy (plenty of + uncountable); a B1 learner could probably solve it.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-003",
+"answer": "My parents moved to a countryside after they retired.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable: 'the countryside' is a set phrase taught at B1.",
+"sense_problem": "'Would you like a tea' is correct (countable 'a tea' = a cup) but learners may think it the mistake; fine as a distractor, just make sure the key accepts only option 1."
+},
+{
+"id": "art2-2-004",
+"answer": "A",
+"other_correct": "",
+"wrong_options_that_fit": "'The' fits in a formal/generic register: 'The good manager listens more than she talks' (definite generic, as in management writing). Less natural but not wrong.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-005",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-006",
+"answer": "I never drink the coffee after six in the evening.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable: 'the coffee' for coffee in general is a classic B1 error.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-007",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-008",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable: 'all over the country' is a fixed phrase.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-009",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-010",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Same content as 017 (printing press, 'the' for inventions)."
+},
+{
+"id": "art2-2-011",
+"answer": [
+"coffees"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable (two coffees).",
+"sense_problem": ""
+},
+{
+"id": "art2-2-012",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-013",
+"answer": "The bicycle was invented in the 19th century.",
+"other_correct": [
+"The bicycle was invented in the nineteenth century.",
+"Bicycles were invented in the 19th century. (correct but changes more than the article)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-014",
+"answer": "Life is too short to drink bad coffee.",
+"other_correct": [
+"Life's too short to drink bad coffee."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-015",
+"answer": "The experience I had in Japan changed my life.",
+"other_correct": [
+"An experience I had in Japan changed my life.",
+"One experience I had in Japan changed my life. (changes the word)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'An experience I had...' is fully correct (one of several experiences); the key must accept it."
+},
+{
+"id": "art2-2-016",
+"answer": [
+"the",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable: 'the sky' and 'a ... one' are basic.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-017",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Repeats 010 (printing press)."
+},
+{
+"id": "art2-2-018",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable: general vs specific uncountable is a B1 point.",
+"sense_problem": "Same pattern as 019."
+},
+{
+"id": "art2-2-019",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable: general vs specific plural.",
+"sense_problem": "Same pattern as 018; near-duplicate."
+},
+{
+"id": "art2-2-020",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-021",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-022",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-023",
+"answer": [
+"The",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Capitalised cards 'The'/'A' signal which card goes in the first gap, which narrows the first gap to two options.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-024",
+"answer": "what are your plans for the future?",
+"other_correct": [
+"what are the plans for your future? (less natural but correct)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-025",
+"answer": "would you like a coffee before we start?",
+"other_correct": [
+"before we start, would you like a coffee? (less natural; needs a comma)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Too easy for C1: 'would you like a coffee' is an A2 phrase.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-026",
+"answer": "the car has changed the shape of our cities.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Grammatical but illogical alternative: 'the shape of our cities has changed the car'; not a real second answer."
+},
+{
+"id": "art2-2-027",
+"answer": [
+[
+"I don't drink coffee.",
+"coffee in general"
+],
+[
+"Would you like a coffee?",
+"one cup of it"
+],
+[
+"The coffee was cold.",
+"the coffee we were served"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-solvable: three items, one-to-one obvious.",
+"sense_problem": ""
+}
+]

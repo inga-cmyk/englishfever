@@ -1,0 +1,304 @@
+[
+ {
+  "id": "art3-1-001",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "He was elected mayor in 2022.",
+   "There's a Ms Patel waiting at reception.",
+   "The Wilsons are coming for dinner on Friday.",
+   "She has taken on the position of the Head of Marketing."
+  ]
+ },
+ {
+  "id": "art3-1-002",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: She's ___ project manager at a big IT firm. They have about twenty.",
+  "options": [
+   "the",
+   "—",
+   "a"
+  ]
+ },
+ {
+  "id": "art3-1-003",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely?",
+  "options": [
+   "the",
+   "an",
+   "a"
+  ]
+ },
+ {
+  "id": "art3-1-004",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "The Hendersons have bought the house next door.",
+   "Late Queen Elizabeth was on the throne for seventy years.",
+   "He's no Einstein, but he works hard.",
+   "My neighbour has just bought a Tesla."
+  ]
+ },
+ {
+  "id": "art3-1-005",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We've bought ___ second-hand Volvo, and it runs perfectly.",
+  "options": [
+   "—",
+   "a",
+   "the"
+  ]
+ },
+ {
+  "id": "art3-1-006",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: That's not ___ Tom Baker I went to school with. He was much taller.",
+  "options": [
+   "—",
+   "the",
+   "a"
+  ]
+ },
+ {
+  "id": "art3-1-007",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "The young actor Ben Hall has won his first award.",
+   "He works as a nurse at a children's hospital.",
+   "She's been appointed a head of the company.",
+   "There was a Sarah Brown in my class at school."
+  ]
+ },
+ {
+  "id": "art3-1-008",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: There's ___ Dr Rossi on the phone. Do you know her?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art3-1-009",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: ___ Johnsons next door have three dogs and no fence.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art3-1-010",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: He'll never be ___ Messi, but he's the best player in our team.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art3-1-011",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: Is it really ___ Van Gogh? It looks like a print to me.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art3-1-012",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: That's ___ Steve I told you about, the one who fixed my bike.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art3-1-013",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: She has been offered the position of the Head of Sales.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art3-1-014",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: Smiths have invited us to their wedding anniversary.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art3-1-015",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: There's the Ms Clark at reception who says she has an appointment.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art3-1-016",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "She used to be ___ nurse, and now she's ___ GP in a small town.",
+  "word_cards": [
+   "the",
+   "a",
+   "an"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-017",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "So ___ man walks into a bar and orders a glass of milk.",
+  "word_cards": [
+   "this",
+   "that",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-018",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "We've got two Peter Clarks at work. I mean ___ Peter Clark in sales, not ___ one in IT.",
+  "word_cards": [
+   "the",
+   "a",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-019",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Her new film stars ___ legendary actor Michael Caine.",
+  "word_cards": [
+   "the",
+   "a",
+   "an"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-020",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "He's been given ___ role of ___ team leader.",
+  "word_cards": [
+   "a",
+   "—",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-021",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Is that ___ Rolex? It must have cost ___ fortune.",
+  "word_cards": [
+   "an",
+   "—",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-022",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "At 34, our CEO is ___ youngest in the industry, and she's ___ economist by training.",
+  "word_cards": [
+   "an",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-023",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "If you want to know about the old days, ask ___ Taylors. They've lived on this street for forty years.",
+  "word_cards": [
+   "a",
+   "—",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art3-1-024",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "phone",
+   "dr",
+   "a",
+   "for",
+   "the",
+   "there's",
+   "on",
+   "lee",
+   "you"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art3-1-025",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "appointed",
+   "been",
+   "the",
+   "she",
+   "has",
+   "head",
+   "department",
+   "of"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art3-1-026",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "a",
+   "guy",
+   "so",
+   "this",
+   "with",
+   "parrot",
+   "into",
+   "café",
+   "walks",
+   "a"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art3-1-027",
+  "level": "C1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "There's a Mr Brown at the door.",
+   "The Browns are at the door.",
+   "Is that the Mr Brown, the famous chef?"
+  ],
+  "right": [
+   "the whole family",
+   "someone I don't know",
+   "the well-known one"
+  ]
+ }
+]

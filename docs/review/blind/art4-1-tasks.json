@@ -1,0 +1,301 @@
+[
+ {
+  "id": "art4-1-001",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "We met on a Tuesday, I think, but I'm not sure which.",
+   "She was born in the spring of 1990.",
+   "I'll see you again in the New Year.",
+   "I'll have the report finished by afternoon."
+  ]
+ },
+ {
+  "id": "art4-1-002",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: They got married on ___ Saturday after her graduation.",
+  "options": [
+   "a",
+   "—",
+   "the"
+  ]
+ },
+ {
+  "id": "art4-1-003",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I can't remember which week it was, but it was ___ Monday, because the shops were closed.",
+  "options": [
+   "a",
+   "—",
+   "the"
+  ]
+ },
+ {
+  "id": "art4-1-004",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "I waited all morning for the plumber.",
+   "We'll go skiing in a January, as usual.",
+   "It was a summer full of surprises.",
+   "We usually travel by train."
+  ]
+ },
+ {
+  "id": "art4-1-005",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: It's been ___ long morning, and it's only half past ten.",
+  "options": [
+   "—",
+   "a",
+   "the"
+  ]
+ },
+ {
+  "id": "art4-1-006",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I'll send you the signed contract by ___ post tomorrow.",
+  "options": [
+   "a",
+   "—",
+   "the"
+  ]
+ },
+ {
+  "id": "art4-1-007",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "Let's take the bus; it's quicker.",
+   "She came on the 8:15 train.",
+   "He goes to work by his car every day.",
+   "We'll be home by midday."
+  ]
+ },
+ {
+  "id": "art4-1-008",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: I first went to Rome in ___ summer of 2015.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art4-1-009",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: Business is quiet now, but we'll be busy again in ___ New Year.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art4-1-010",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: That was ___ Christmas I'll never forget: the turkey caught fire.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art4-1-011",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: We arrived on ___ Friday before the festival started.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art4-1-012",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: Sorry I'm late. I've had ___ terrible morning.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art4-1-013",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: I'll finish it by afternoon, I promise.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art4-1-014",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: We usually go to the coast by the train.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art4-1-015",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: Our shop is closed at the Easter.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art4-1-016",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "We met on ___ Saturday in June, but I can't remember which one.",
+  "word_cards": [
+   "—",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-017",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "In ___ autumn of 2020, we travelled round Spain by ___ car.",
+  "word_cards": [
+   "the",
+   "a",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-018",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "I waited ___ morning for a call, and it finally came at ___ midnight.",
+  "word_cards": [
+   "all",
+   "—",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-019",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "You can contact us by ___ email or by ___ phone.",
+  "word_cards": [
+   "an",
+   "the",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-020",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Don't worry, I'll have it finished by ___ afternoon.",
+  "word_cards": [
+   "—",
+   "an",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-021",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "My grandparents always went to church at ___ Christmas and at ___ Easter.",
+  "word_cards": [
+   "the",
+   "a",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-022",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "I usually go by ___ bike, but today I took ___ 7:40 train because of the rain.",
+  "word_cards": [
+   "the",
+   "a",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-023",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "He works best in ___ morning, and he's useless after ___ lunch.",
+  "word_cards": [
+   "—",
+   "the",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art4-1-024",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "by",
+   "usually",
+   "go",
+   "the",
+   "to",
+   "airport",
+   "taxi",
+   "we"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art4-1-025",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "again",
+   "you",
+   "new",
+   "i'll",
+   "see",
+   "in",
+   "year",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art4-1-026",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "we'll",
+   "it",
+   "never",
+   "summer",
+   "was",
+   "a",
+   "forget"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art4-1-027",
+  "level": "C1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "I'll see you on Saturday.",
+   "We met on a Saturday.",
+   "They came on the Saturday after the party."
+  ],
+  "right": [
+   "a Saturday, I don't know which",
+   "one Saturday that I say exactly",
+   "next Saturday"
+  ]
+ }
+]

@@ -1,0 +1,603 @@
+[
+{
+"id": "art23-3-001",
+"answer": "A smartphone has completely changed the way we travel.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-002",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-003",
+"answer": "My parents moved to a countryside after they retired.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-004",
+"answer": "an",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-005",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Zero article with a mass noun (full of iron) is B1/B2; little C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-006",
+"answer": "I never drink the coffee after six in the evening.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-007",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-008",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'all over the country' is a fixed phrase, B1-level; not really C1.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-009",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-010",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-011",
+"answer": [
+"coffees"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Countable 'two coffees' is B1; 'two' gives it away, so not C1.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-012",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Zero article ('She's got excellent knowledge of local history') is also correct English, but the instruction excludes it; a learner may be confused.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-013",
+"answer": "The bicycle was invented in the 19th century.",
+"other_correct": [
+"The bicycle was invented in the nineteenth century.",
+"Bicycles were invented in the 19th century."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-014",
+"answer": "Life is too short to drink bad coffee.",
+"other_correct": [
+"Life's too short to drink bad coffee."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-015",
+"answer": "The experience I had in Japan changed my life.",
+"other_correct": [
+"An experience I had in Japan changed my life."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'An experience I had in Japan...' is also correct (one of several experiences); the sentence does not force 'the'."
+},
+{
+"id": "art23-3-016",
+"answer": [
+"the",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-017",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-018",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-019",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-020",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-021",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-022",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-023",
+"answer": [
+"the",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-024",
+"answer": "what are your plans for the future",
+"other_correct": [
+"what are the plans for your future"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Short question, B1 word order; the article point is minimal for C1.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-025",
+"answer": "would you like a coffee before we start",
+"other_correct": [
+"before we start would you like a coffee (less natural, needs a comma)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 sentence; little C1 article nuance.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-026",
+"answer": "the car has changed the shape of our cities",
+"other_correct": [
+"our car has changed the shape of the cities (grammatical but odd sense)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-027",
+"answer": [
+[
+"I don't drink coffee.",
+"coffee in general"
+],
+[
+"Would you like a coffee?",
+"one cup of it"
+],
+[
+"The coffee was cold.",
+"the coffee we were served"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1-level contrast; easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-028",
+"answer": "She has taken on the position of the Head of Marketing.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-029",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'that has about twenty of them' all but gives the answer away.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-030",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-031",
+"answer": "Late Queen Elizabeth was on the throne for seventy years.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-032",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Brand name as countable product with 'a' after an adjective is B1/B2; easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-033",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-034",
+"answer": "She's been appointed a head of the company.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-035",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-036",
+"answer": [
+"The"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-037",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-038",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-039",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-040",
+"answer": "My dad has just bought a Ford Focus.",
+"other_correct": [
+"My dad's just bought a Ford Focus."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-041",
+"answer": "The Smiths have invited us to their wedding anniversary party.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-042",
+"answer": "There's a Ms Clark at reception who says she has an appointment.",
+"other_correct": [
+"There's Ms Clark at reception, who says she has an appointment. (less natural; loses the 'someone I don't know' sense)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-043",
+"answer": [
+"a",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Jobs with a/an is A2/B1; not C1.",
+"sense_problem": ""
+},
+{
+"id": "art23-3-044",
+"answer": [
+"this"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Only two cards, one gap: a 50/50 guess.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-045",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-046",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-047",
+"answer": [
+"the",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-048",
+"answer": [
+"a",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-049",
+"answer": [
+"the",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-050",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-051",
+"answer": "there's a dr lee on the phone for you",
+"other_correct": [
+"there's a dr lee for you on the phone"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-052",
+"answer": "she has been appointed head of the department",
+"other_correct": [
+"she has been appointed the head of department",
+"has she been appointed head of the department (question)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-053",
+"answer": "so this guy walks into a café with a parrot",
+"other_correct": [
+"so this guy with a parrot walks into a café",
+"so a guy walks into a café with this parrot (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art23-3-054",
+"answer": [
+[
+"There's a Mr Brown at the door.",
+"someone I don't know"
+],
+[
+"The Browns are here.",
+"Mr and Mrs Brown"
+],
+[
+"Is that the Mr Brown?",
+"the famous one"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+}
+]

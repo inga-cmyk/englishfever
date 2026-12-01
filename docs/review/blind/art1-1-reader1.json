@@ -1,0 +1,349 @@
+[
+{
+"id": "art1-1-001",
+"answer": "She's got a place at an university in Leeds.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'an university' is a standard A2/B1 a/an point; a B1 learner solves it.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-002",
+"answer": "Ben is old friend of mine from school.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Missing article before a singular noun is A2/B1; a B1 learner spots it at once.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-003",
+"answer": "one",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'one more' is B1; 'a more email' and 'an' are obviously impossible, so the task is easy at C1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-004",
+"answer": "an",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-006",
+"answer": "An one-way ticket to Glasgow, please.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B2 at most ('a one-way' is a known pronunciation point); 'an X-ray'/'an honour' are B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-007",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'900 euros a month' (rate) is A2/B1; 'one' and 'an' are clearly wrong. Not C1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-008",
+"answer": "The bus to the airport takes a half of an hour.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'half an hour' is A2/B1; the other three sentences are elementary. Could be solved by a B1 learner.",
+"sense_problem": "'a half of an hour' is a rather unlikely, double-error form; 'a half an hour' or 'half of an hour' would be more believable learner mistakes."
+},
+{
+"id": "art1-1-009",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-010",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-011",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'one ... the other' is B1; a B1 learner solves it.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-012",
+"answer": [
+"another"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1/B2 rather than C1 ('from one ... to another' is a fixed pattern).",
+"sense_problem": ""
+},
+{
+"id": "art1-1-013",
+"answer": [
+"per"
+],
+"other_correct": [
+[
+"a"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Rate expression 'per person / a person' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-014",
+"answer": "Sam is an old friend of mine.",
+"other_correct": [
+"Sam's an old friend of mine."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'an old friend of mine' is B1.",
+"sense_problem": "'one of my old friends' and 'an old friend of mine' are not quite the same (old friend = long-standing friend vs one of several); acceptable but note."
+},
+{
+"id": "art1-1-015",
+"answer": "The flight takes half an hour.",
+"other_correct": [
+"The flight takes a half hour. (AmE)",
+"The flight takes a half-hour. (AmE)",
+"The flight's half an hour.",
+"The flight is half an hour.",
+"It takes half an hour."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'half an hour' is A2/B1; trivial at C1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-016",
+"answer": "I go swimming three times a week.",
+"other_correct": [
+"I go swimming three days a week.",
+"I go swimming three times weekly.",
+"I go swimming on three days a week.",
+"I go swimming every Tuesday, Thursday and Saturday.",
+"I go swimming three times every week."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction 'Say it another way' does not say what to express (frequency with 'a week'); many rewrites are correct, e.g. 'every Tuesday, Thursday and Saturday', 'three days a week'. Specify the target (e.g. use *times* and *week*).",
+"level_problem": "'three times a week' is A2.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-017",
+"answer": [
+"One",
+"the",
+"other"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'One ... the other' is B1; distractors 'A'/'another' are easy to reject.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-018",
+"answer": [
+"One",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "'An evening last week' is marginally possible but unnatural; probably fine.",
+"instruction_problem": "",
+"level_problem": "'One evening' and 'half an hour' are B1; a B1 learner solves it.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-019",
+"answer": [
+"an",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-020",
+"answer": [
+"a",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-021",
+"answer": [
+"a",
+"of"
+],
+"other_correct": [
+[
+"the",
+"of"
+]
+],
+"wrong_options_that_fit": "'the' in gap 1: 'she's the colleague of mine from my first job' is grammatical (definite, identifying which colleague, e.g. answering 'Clara?') though less natural than 'a'.",
+"instruction_problem": "",
+"level_problem": "'a colleague of mine' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-022",
+"answer": [
+"a",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-023",
+"answer": [
+"one",
+"another"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'from one ... to another' is B1/B2, same point as 012.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-024",
+"answer": "he's an old friend of mine from university",
+"other_correct": [
+"from university, he's an old friend of mine (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 sentence; 'an old friend of mine' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-025",
+"answer": "one day i'd like to live by the sea",
+"other_correct": [
+"i'd like to live by the sea one day"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 sentence and vocabulary.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-026",
+"answer": "i'll be with you in a quarter of an hour",
+"other_correct": [
+"in a quarter of an hour i'll be with you (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'a quarter of an hour' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-027",
+"answer": [
+[
+"She was elected an",
+"MP for Bristol."
+],
+[
+"He teaches at a",
+"university in Leeds."
+],
+[
+"We waited an",
+"hour for the bus."
+],
+[
+"Our hotel was on a",
+"one-way street."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "The a/an cue makes it easy: 'an' pairs with MP/hour by sound; then meaning decides. B2 rather than C1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-028",
+"answer": [
+[
+"twice a week",
+"two times every week"
+],
+[
+"a week or two",
+"between one and two weeks"
+],
+[
+"a day or so",
+"about one day"
+],
+[
+"a quarter of an hour",
+"fifteen minutes"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "All four phrases are B1; the meanings are near-transparent (twice/two times, quarter/fifteen). Not C1.",
+"sense_problem": ""
+}
+]

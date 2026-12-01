@@ -1,0 +1,604 @@
+[
+ {
+  "id": "art23-3-001",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "The internet has made remote work possible for millions.",
+   "Fear of failure stops many people from trying.",
+   "We spent the whole afternoon at the beach.",
+   "A smartphone has completely changed the way we travel."
+  ]
+ },
+ {
+  "id": "art23-3-002",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Tomatoes need plenty of ___ sun, so keep them on the balcony.",
+  "options": [
+   "the",
+   "a",
+   "—"
+  ]
+ },
+ {
+  "id": "art23-3-003",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "My parents moved to a countryside after they retired.",
+   "She dreams of a job where she works four days a week.",
+   "Would you like a tea while you wait?",
+   "It was a pleasure to meet you."
+  ]
+ },
+ {
+  "id": "art23-3-004",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I've bought ___ excellent Spanish grammar with lots of exercises.",
+  "options": [
+   "an",
+   "the",
+   "—"
+  ]
+ },
+ {
+  "id": "art23-3-005",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Spinach is said to be full of ___ iron.",
+  "options": [
+   "an",
+   "—",
+   "the"
+  ]
+ },
+ {
+  "id": "art23-3-006",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "Is there life on other planets?",
+   "The computers we ordered have finally arrived.",
+   "I never drink the coffee after six in the evening.",
+   "Most people work better after a good night's sleep."
+  ]
+ },
+ {
+  "id": "art23-3-007",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: In the last fifty years, ___ mobile phone has changed how we communicate.",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ]
+ },
+ {
+  "id": "art23-3-008",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: Rents are rising all over ___ country, not only in the capital.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-009",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: He's always had ___ fear of deep water.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-010",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: Some say ___ internet has changed us more than ___ wheel did.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-011",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Use the word in brackets: Can we have two ___ and a slice of cake, please? (coffee)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-012",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: She's got ___ excellent knowledge of local history.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-013",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: A bicycle was invented in the 19th century.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art23-3-014",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: The life is too short to drink bad coffee.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art23-3-015",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: Experience I had in Japan changed my life.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art23-3-016",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "We lay on the grass and looked up at ___ sky. It was ___ perfect, cloudless one.",
+  "word_cards": [
+   "an",
+   "a",
+   "the",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-017",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Historians say ___ printing press changed ___ world more than any other invention.",
+  "word_cards": [
+   "—",
+   "the",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-018",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "I love ___ jazz, but ___ jazz they played last night was awful.",
+  "word_cards": [
+   "—",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-019",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Our neighbours keep ___ bees, and ___ honey they make is delicious.",
+  "word_cards": [
+   "—",
+   "the",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-020",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "She shook with ___ fear when she saw the spider in the bath.",
+  "word_cards": [
+   "—",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-021",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Did you know that ___ sound travels faster through water than through air?",
+  "word_cards": [
+   "a",
+   "the",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-022",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "We need to protect ___ environment, or ___ human race won't survive.",
+  "word_cards": [
+   "—",
+   "a",
+   "the",
+   "an"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-023",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Here ___ climate is mild, but ___ climate change is already affecting it.",
+  "word_cards": [
+   "—",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-024",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "plans",
+   "what",
+   "your",
+   "future",
+   "the",
+   "for",
+   "are"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art23-3-025",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "start",
+   "you",
+   "like",
+   "coffee",
+   "a",
+   "before",
+   "we",
+   "would"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art23-3-026",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "the",
+   "our",
+   "car",
+   "changed",
+   "the",
+   "cities",
+   "of",
+   "has",
+   "shape"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art23-3-027",
+  "level": "C1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "I don't drink coffee.",
+   "Would you like a coffee?",
+   "The coffee was cold."
+  ],
+  "right": [
+   "one cup of it",
+   "coffee in general",
+   "the coffee we were served"
+  ]
+ },
+ {
+  "id": "art23-3-028",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "He was elected mayor in 2022.",
+   "She has taken on the position of the Head of Marketing.",
+   "There's a Ms Patel waiting at reception.",
+   "The Wilsons are coming for dinner on Friday."
+  ]
+ },
+ {
+  "id": "art23-3-029",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: She's ___ project manager at a big IT firm that has about twenty of them.",
+  "options": [
+   "the",
+   "—",
+   "a"
+  ]
+ },
+ {
+  "id": "art23-3-030",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely?",
+  "options": [
+   "a",
+   "the",
+   "an"
+  ]
+ },
+ {
+  "id": "art23-3-031",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "The Hendersons have bought the house next door.",
+   "My neighbour has just bought a Tesla.",
+   "Late Queen Elizabeth was on the throne for seventy years.",
+   "He's no Einstein, but he works hard."
+  ]
+ },
+ {
+  "id": "art23-3-032",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We've bought ___ second-hand Volvo, and it runs perfectly.",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ]
+ },
+ {
+  "id": "art23-3-033",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: That's not ___ Tom Baker I went to school with. He was much taller.",
+  "options": [
+   "the",
+   "—",
+   "a"
+  ]
+ },
+ {
+  "id": "art23-3-034",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "The young actor Ben Hall has won his first award.",
+   "There was a Sarah Brown in my class at school.",
+   "He works as a nurse at a children's hospital.",
+   "She's been appointed a head of the company."
+  ]
+ },
+ {
+  "id": "art23-3-035",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: There's ___ Dr Rossi on the phone. Do you know her?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-036",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: ___ Johnsons next door have three dogs and no fence.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-037",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: He'll never be ___ Messi, but he's the best player in our team.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-038",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: A man at the market sold my uncle ___ Van Gogh for 50 euros. It's obviously fake.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-039",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: That's ___ Steve I told you about, the one who fixed my bike.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art23-3-040",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: My dad has just bought Ford Focus.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art23-3-041",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: Smiths have invited us to their wedding anniversary party.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art23-3-042",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: There's the Ms Clark at reception who says she has an appointment.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art23-3-043",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "She used to be ___ nurse, and now she's ___ GP with her own practice.",
+  "word_cards": [
+   "the",
+   "a",
+   "an"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-044",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "So ___ man walks into a bar and orders a glass of milk.",
+  "word_cards": [
+   "the",
+   "this"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-045",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "We've got two Peter Clarks at work. I mean ___ Peter Clark in sales, not ___ one in IT.",
+  "word_cards": [
+   "an",
+   "the",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-046",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Her new film stars ___ legendary actor Michael Caine.",
+  "word_cards": [
+   "a",
+   "an",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-047",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "He's been given ___ role of ___ team leader.",
+  "word_cards": [
+   "—",
+   "the",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-048",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Is that ___ Rolex? It must have cost ___ fortune.",
+  "word_cards": [
+   "—",
+   "an",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-049",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "At 34, our CEO is ___ youngest in the industry, and she's ___ economist by training.",
+  "word_cards": [
+   "an",
+   "the",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-050",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "If you want to know about the old days, ask ___ Taylors. They've lived on this street for forty years.",
+  "word_cards": [
+   "the",
+   "a",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art23-3-051",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "lee",
+   "you",
+   "for",
+   "the",
+   "on",
+   "dr",
+   "there's",
+   "phone",
+   "a"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art23-3-052",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "head",
+   "appointed",
+   "has",
+   "she",
+   "of",
+   "the",
+   "been",
+   "department"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art23-3-053",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "with",
+   "into",
+   "so",
+   "guy",
+   "walks",
+   "this",
+   "parrot",
+   "café",
+   "a",
+   "a"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art23-3-054",
+  "level": "C1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "There's a Mr Brown at the door.",
+   "The Browns are here.",
+   "Is that the Mr Brown?"
+  ],
+  "right": [
+   "Mr and Mrs Brown",
+   "the famous one",
+   "someone I don't know"
+  ]
+ }
+]

@@ -1,0 +1,1090 @@
+{
+ "art1-1-001": {
+  "hash": "99e2a5ab524a91e0",
+  "gate_key": "adv_art_one | C1 | mcq | Which sentence has a mistake? | She's got a place at an university in Leeds.",
+  "src": "zz-blind-c1-art-one-1.csv:2",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "She's got a place at an university in Leeds.",
+   "wrong": [
+    "It was an honest mistake, so don't worry.",
+    "He works for a European bank in Frankfurt.",
+    "I'll be back in half an hour."
+   ]
+  },
+  "item": {
+   "id": "c-2187",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*university* starts with the sound /j/ (like *you*), so *a university*. The letter *u* does not decide; the sound does.",
+   "why_lv": "*university* sākas ar skaņu /*j*/ (kā *you*), tāpēc *a university*. Izšķir nevis *burts u*, bet skaņa.",
+   "correct": "She's got a place at an university in Leeds.",
+   "wrong": [
+    "It was an honest mistake, so don't worry.",
+    "He works for a European bank in Frankfurt.",
+    "I'll be back in half an hour."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:2"
+  }
+ },
+ "art1-1-002": {
+  "hash": "e239a72c4b05394f",
+  "gate_key": "adv_art_one | C1 | mcq | Which sentence has a mistake? | Ben is old friend of mine from school.",
+  "src": "zz-blind-c1-art-one-1.csv:3",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "Ben is old friend of mine from school.",
+   "wrong": [
+    "We get paid once a month.",
+    "Close one eye and look through the lens.",
+    "The museum is a short walk from the station."
+   ]
+  },
+  "item": {
+   "id": "c-2188",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*a* + noun + *of mine*: *Ben is an old friend of mine.* A singular job or person word is never left without *a / an*.",
+   "why_lv": "*a* + lietvārds + *of mine*: *Ben is an old friend of mine.* Vienskaitļa lietvārdu bez *a / an* neatstāj.",
+   "correct": "Ben is old friend of mine from school.",
+   "wrong": [
+    "We get paid once a month.",
+    "Close one eye and look through the lens.",
+    "The museum is a short walk from the station."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:3"
+  }
+ },
+ "art1-1-003": {
+  "hash": "c61960cf3a3b28b1",
+  "gate_key": "adv_art_one | C1 | mcq | Choose the correct option: Just ___ more email and I'm done for the day. | one",
+  "src": "zz-blind-c1-art-one-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "one",
+   "wrong": [
+    "a",
+    "an"
+   ]
+  },
+  "item": {
+   "id": "c-2189",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Just ___ more email and I'm done for the day.",
+   "why": "*one more* = only one, not two or three: *Just one more email.* *a* is not used before *more* like this.",
+   "why_lv": "*one more = tikai* vēl viens, ne divi vai trīs: *Just one more email.* *a* šādi pirms *more* nelieto.",
+   "correct": "one",
+   "wrong": [
+    "a",
+    "an"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:4"
+  }
+ },
+ "art1-1-004": {
+  "hash": "e2af8738fb86fa05",
+  "gate_key": "adv_art_one | C1 | mcq | Choose the correct option: She's applying for ___ MBA at a business school in Madrid. | an",
+  "src": "zz-blind-c1-art-one-1.csv:5",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "an",
+   "wrong": [
+    "a",
+    "one"
+   ]
+  },
+  "item": {
+   "id": "c-2190",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: She's applying for ___ MBA at a business school in Madrid.",
+   "why": "*MBA* is said letter by letter, and *M* starts with a vowel sound (/em/): *an MBA*.",
+   "why_lv": "*MBA* izrunā pa burtiem, un *M* sākas ar patskaņa skaņu (/*em*/): *an MBA*.",
+   "correct": "an",
+   "wrong": [
+    "a",
+    "one"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:5"
+  }
+ },
+ "art1-1-005": {
+  "hash": "7603155d2a0935f3",
+  "gate_key": "adv_art_one | C1 | mcq | Choose the correct option: The old town is ___ UNESCO World Heritage Site. | a",
+  "src": "zz-blind-c1-art-one-1.csv:6",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "a",
+   "wrong": [
+    "an",
+    "one"
+   ]
+  },
+  "item": {
+   "id": "c-2191",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: The old town is ___ UNESCO World Heritage Site.",
+   "why": "*UNESCO* is said as a word, /juːˈneskəʊ/, so it starts with the sound /j/: *a UNESCO site*. Compare *an MBA* (said as letters).",
+   "why_lv": "*UNESCO* izrunā kā vārdu, /*ju*ːˈ*nesk*əʊ/, tātad tas sākas ar skaņu /*j*/: *a UNESCO site*. Salīdzini: *an MBA* (izrunā pa burtiem).",
+   "correct": "a",
+   "wrong": [
+    "an",
+    "one"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:6"
+  }
+ },
+ "art1-1-006": {
+  "hash": "cee5d646b983877f",
+  "gate_key": "adv_art_one | C1 | mcq | Which sentence has a mistake? | An one-way ticket to Glasgow, please.",
+  "src": "zz-blind-c1-art-one-1.csv:7",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "An one-way ticket to Glasgow, please.",
+   "wrong": [
+    "It was an honour to work with her.",
+    "The doctor sent me for an X-ray.",
+    "We need a used car, nothing fancy."
+   ]
+  },
+  "item": {
+   "id": "c-2192",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*one* starts with the sound /w/, so *a one-way ticket*. *an honour* (silent *h*) and *an X-ray* (/eks/) start with a vowel sound.",
+   "why_lv": "*one* sākas ar skaņu /*w*/, tāpēc *a one-way ticket*. *an honour* (*h* neizrunā) un *an X-ray* (/*eks*/) sākas ar patskaņa skaņu.",
+   "correct": "An one-way ticket to Glasgow, please.",
+   "wrong": [
+    "It was an honour to work with her.",
+    "The doctor sent me for an X-ray.",
+    "We need a used car, nothing fancy."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:7"
+  }
+ },
+ "art1-1-007": {
+  "hash": "183d10c21ea264f8",
+  "gate_key": "adv_art_one | C1 | mcq | Choose the correct option: The flat costs 900 euros ___ month, bills included. | a",
+  "src": "zz-blind-c1-art-one-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "a",
+   "wrong": [
+    "one",
+    "an"
+   ]
+  },
+  "item": {
+   "id": "c-2193",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The flat costs 900 euros ___ month, bills included.",
+   "why": "Prices and how often: *a / an* = each, every: *900 euros a month, twice a week*. Not *one*.",
+   "why_lv": "Cenas un biežums: *a / an = katrs*: 900 *euros a month, twice a week*. Nevis *one*.",
+   "correct": "a",
+   "wrong": [
+    "one",
+    "an"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:8"
+  }
+ },
+ "art1-1-008": {
+  "hash": "14c377ed4a259f37",
+  "gate_key": "adv_art_one | C1 | mcq | Which sentence has a mistake? | The bus to the airport takes a half of an hour.",
+  "src": "zz-blind-c1-art-one-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "The bus to the airport takes a half of an hour.",
+   "wrong": [
+    "One day I'd like to sail around the world.",
+    "She calls her mother three times a week.",
+    "That's a useful tip, thanks."
+   ]
+  },
+  "item": {
+   "id": "c-2194",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*half an hour*, without *of*: *The bus takes half an hour.*",
+   "why_lv": "*half an hour* bez *of*: *The bus takes half an hour.*",
+   "correct": "The bus to the airport takes a half of an hour.",
+   "wrong": [
+    "One day I'd like to sail around the world.",
+    "She calls her mother three times a week.",
+    "That's a useful tip, thanks."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:9"
+  }
+ },
+ "art1-1-009": {
+  "hash": "0b9d47509bc801ed",
+  "gate_key": "adv_art_one | C1 | gap | Write *a* or *an*: The report was written by ___ MP from Bristol. | ",
+  "src": "zz-blind-c1-art-one-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2195",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a* or *an*: The report was written by ___ MP from Bristol.",
+   "why": "*MP* is said letter by letter, /em piː/, so it starts with a vowel sound: *an MP*.",
+   "why_lv": "*MP* izrunā pa burtiem, /*em pi*ː/, tāpēc tas sākas ar patskaņa skaņu: *an MP*.",
+   "answers": [
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:10"
+  }
+ },
+ "art1-1-010": {
+  "hash": "98b4f812efbd33d1",
+  "gate_key": "adv_art_one | C1 | gap | Write *a* or *an*: She works for ___ NGO that builds schools in rural areas. | ",
+  "src": "zz-blind-c1-art-one-1.csv:11",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2196",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a* or *an*: She works for ___ NGO that builds schools in rural areas.",
+   "why": "*NGO* is said letter by letter, and *N* starts with a vowel sound (/en/): *an NGO*.",
+   "why_lv": "*NGO* izrunā pa burtiem, un *N* sākas ar patskaņa skaņu (/*en*/): *an NGO*.",
+   "answers": [
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:11"
+  }
+ },
+ "art1-1-011": {
+  "hash": "184925fa5948328e",
+  "gate_key": "adv_art_one | C1 | gap | Complete with one word: I've got two brothers. One is a pilot and ___ other is a nurse. | ",
+  "src": "zz-blind-c1-art-one-1.csv:12",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2197",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word: I've got two brothers. One is a pilot and ___ other is a nurse.",
+   "why": "Two people or things: *one … the other*. *the other* = the second one of two.",
+   "why_lv": "Divi cilvēki vai lietas: *one* … *the other*. *the other* = otrais no *diviem*.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:12"
+  }
+ },
+ "art1-1-012": {
+  "hash": "c346e6fec797c614",
+  "gate_key": "adv_art_one | C1 | gap | Complete with one word: Our cat wanders from one neighbour's garden to ___ all day. | ",
+  "src": "zz-blind-c1-art-one-1.csv:13",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "another"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2198",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word: Our cat wanders from one neighbour's garden to ___ all day.",
+   "why": "*from one … to another* = from one to a different one, again and again. *another* is one word.",
+   "why_lv": "*from one* … *to another* = no viena uz citu, *atkal* un *atkal*. *another* ir viens vārds.",
+   "answers": [
+    [
+     "another"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:13"
+  }
+ },
+ "art1-1-013": {
+  "hash": "478afebce8b2a1fb",
+  "gate_key": "adv_art_one | C1 | gap | Complete with one word: The museum tickets cost 15 euros ___ person. | ",
+  "src": "zz-blind-c1-art-one-1.csv:14",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a",
+     "per"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2199",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word: The museum tickets cost 15 euros ___ person.",
+   "why": "*15 euros a person* = for each person (*per person* is more formal). Not *one person*.",
+   "why_lv": "15 *euros a person = katram* cilvēkam (*per person* ir oficiālāk). Nevis *one person*.",
+   "answer_notes": [
+    [
+     "per",
+     "Also correct, a little more formal.",
+     "Arī pareizi, nedaudz oficiālāk."
+    ]
+   ],
+   "answers": [
+    [
+     "a",
+     "per"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:14"
+  }
+ },
+ "art1-1-014": {
+  "hash": "4f6bf0b18c3d569d",
+  "gate_key": "adv_art_one | C1 | text | Rewrite with *of mine*: Sam is one of my old friends. | ",
+  "src": "zz-blind-c1-art-one-1.csv:15",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Sam is an old friend of mine.",
+     "Sam's an old friend of mine."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2200",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with *of mine*: Sam is one of my old friends.",
+   "why": "*a / an* + noun + *of mine*: *Sam is an old friend of mine.* *old* starts with a vowel sound, so *an*.",
+   "why_lv": "*a / an* + lietvārds + *of mine*: *Sam is an old friend of mine.* *old* sākas ar patskaņa skaņu, tāpēc *an*.",
+   "answers": [
+    [
+     "Sam is an old friend of mine.",
+     "Sam's an old friend of mine."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:15"
+  }
+ },
+ "art1-1-015": {
+  "hash": "f2ca1f5f68081fdb",
+  "gate_key": "adv_art_one | C1 | text | Say it another way with *half*: The flight takes thirty minutes. | ",
+  "src": "zz-blind-c1-art-one-1.csv:16",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The flight takes half an hour.",
+     "The flight takes only half an hour.",
+     "The flight only takes half an hour."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2201",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say it another way with *half*: The flight takes thirty minutes.",
+   "why": "*half an hour* = thirty minutes; *hour* starts with a vowel sound (silent *h*), so *an*.",
+   "why_lv": "*half an hour* = trīsdesmit minūtes; *hour* sākas ar patskaņa skaņu (*h* neizrunā), tāpēc *an*.",
+   "answers": [
+    [
+     "The flight takes half an hour.",
+     "The flight takes only half an hour.",
+     "The flight only takes half an hour."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:16"
+  }
+ },
+ "art1-1-016": {
+  "hash": "4ea71cb7848cd843",
+  "gate_key": "adv_art_one | C1 | text | Say it another way. Start with *I go swimming*: I go swimming on Tuesdays, Thursdays and Saturdays. | ",
+  "src": "zz-blind-c1-art-one-1.csv:17",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I go swimming three times a week.",
+     "I go swimming on three days a week.",
+     "I go swimming three days a week."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2202",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say it another way. Start with *I go swimming*: I go swimming on Tuesdays, Thursdays and Saturdays.",
+   "why": "How often: number + *times a week* (*a* = each): *I go swimming three times a week.*",
+   "why_lv": "Cik bieži: *skaitlis + times a week* (*a* = katrā): *I go swimming three times a week.*",
+   "answers": [
+    [
+     "I go swimming three times a week.",
+     "I go swimming on three days a week.",
+     "I go swimming three days a week."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:17"
+  }
+ },
+ "art1-1-017": {
+  "hash": "bb19b15976638da8",
+  "gate_key": "adv_art_one | C1 | gap | I've got two job offers. ___ is in Berlin and ___ ___ is in Vienna. | ",
+  "src": "zz-blind-c1-art-one-1.csv:18",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "One"
+    ],
+    [
+     "the"
+    ],
+    [
+     "other"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2203",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I've got two job offers. ___ is in Berlin and ___ ___ is in Vienna.",
+   "why": "Two things: *one … the other*: *One is in Berlin and the other is in Vienna.*",
+   "why_lv": "Divas lietas: *one* … *the other*: *One is in Berlin and the other is in Vienna.*",
+   "answers": [
+    [
+     "One"
+    ],
+    [
+     "the"
+    ],
+    [
+     "other"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "One",
+    "the",
+    "other",
+    "A",
+    "another"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:18"
+  }
+ },
+ "art1-1-018": {
+  "hash": "b07186a19ce7ec78",
+  "gate_key": "adv_art_one | C1 | gap | ___ evening last week, while I was cooking, the lights went out for about half ___ hour. | ",
+  "src": "zz-blind-c1-art-one-1.csv:19",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "One"
+    ],
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2204",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ evening last week, while I was cooking, the lights went out for about half ___ hour.",
+   "why": "*One evening* = an evening, without saying which (a story). *half an hour*: *hour* starts with a vowel sound.",
+   "why_lv": "*One evening* = kādā vakarā, *nesakot* kurā (stāstā). *half an hour*: *hour* sākas ar patskaņa skaņu.",
+   "answers": [
+    [
+     "One"
+    ],
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "One",
+    "an",
+    "A",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:19"
+  }
+ },
+ "art1-1-019": {
+  "hash": "fa441e8fc45d7c33",
+  "gate_key": "adv_art_one | C1 | gap | She used to be ___ MP, and now she's ___ UN adviser on climate. | ",
+  "src": "zz-blind-c1-art-one-1.csv:20",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "an"
+    ],
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2205",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "She used to be ___ MP, and now she's ___ UN adviser on climate.",
+   "why": "*MP* said as letters starts with /e/: *an MP*. *UN* said as letters starts with /j/ (*you*): *a UN adviser*.",
+   "why_lv": "*MP*, izrunājot pa burtiem, sākas ar /*e*/: *an MP*. UN, izrunājot pa burtiem, sākas ar /*j*/ (*you*): *a* UN *adviser*.",
+   "answers": [
+    [
+     "an"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "an",
+    "a",
+    "one"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:20"
+  }
+ },
+ "art1-1-020": {
+  "hash": "4d3241cf2bc3e590",
+  "gate_key": "adv_art_one | C1 | gap | It's ___ one-off offer, and it ends in half ___ hour. | ",
+  "src": "zz-blind-c1-art-one-1.csv:21",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2206",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "It's ___ one-off offer, and it ends in half ___ hour.",
+   "why": "*one* starts with the sound /w/: *a one-off offer*. *hour* starts with a vowel sound: *half an hour*.",
+   "why_lv": "*one* sākas ar skaņu /*w*/: *a one-off offer*. *hour* sākas ar patskaņa skaņu: *half an hour*.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "an",
+    "one"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:21"
+  }
+ },
+ "art1-1-021": {
+  "hash": "be7c11dec825e0bd",
+  "gate_key": "adv_art_one | C1 | gap | Clara? Yes, she's ___ colleague ___ mine from my first job. | ",
+  "src": "zz-blind-c1-art-one-1.csv:22",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "of"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2207",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Clara? Yes, she's ___ colleague ___ mine from my first job.",
+   "why": "*a* + noun + *of mine*: *a colleague of mine*.",
+   "why_lv": "*a* + lietvārds + *of mine*: *a colleague of mine*.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "of"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "of",
+    "an",
+    "the"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:22"
+  }
+ },
+ "art1-1-022": {
+  "hash": "c07068a85d87d142",
+  "gate_key": "adv_art_one | C1 | gap | It's ___ European rule, and Latvia is ___ EU country, so it applies here too. | ",
+  "src": "zz-blind-c1-art-one-1.csv:23",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2208",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "It's ___ European rule, and Latvia is ___ EU country, so it applies here too.",
+   "why": "*European* starts with the sound /j/: *a European rule*. *EU* said as letters starts with /iː/: *an EU country*.",
+   "why_lv": "*European* sākas ar skaņu /*j*/: *a European rule*. *EU*, izrunājot pa burtiem, sākas ar /*i*ː/: *an EU country*.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "an",
+    "one"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:23"
+  }
+ },
+ "art1-1-023": {
+  "hash": "66e6ef255b2e4f87",
+  "gate_key": "adv_art_one | C1 | gap | The sales team keeps moving from ___ office to ___ . | ",
+  "src": "zz-blind-c1-art-one-1.csv:24",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "one"
+    ],
+    [
+     "another"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2209",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "The sales team keeps moving from ___ office to ___ .",
+   "why": "*from one … to another* = from one to a different one, again and again.",
+   "why_lv": "*from one* … *to another* = no viena uz citu, *atkal* un *atkal*.",
+   "answers": [
+    [
+     "one"
+    ],
+    [
+     "another"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "one",
+    "another",
+    "an",
+    "the",
+    "other"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:24"
+  }
+ },
+ "art1-1-024": {
+  "hash": "23caab535fb63018",
+  "gate_key": "adv_art_one | C1 | order | Put the words in order. | he's an old friend of mine from university",
+  "src": "zz-blind-c1-art-one-1.csv:25",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "he's an old friend of mine from university",
+   "also": []
+  },
+  "item": {
+   "id": "c-2210",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a / an* + noun + *of mine*: *He's an old friend of mine.*",
+   "why_lv": "*a / an* + lietvārds + *of mine*: *He's an old friend of mine.*",
+   "sentence": "he's an old friend of mine from university",
+   "answers": [
+    [
+     "he's an old friend of mine from university"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:25"
+  }
+ },
+ "art1-1-025": {
+  "hash": "9df50eda59bce106",
+  "gate_key": "adv_art_one | C1 | order | Put the words in order. | one day i'd like to live by the sea",
+  "src": "zz-blind-c1-art-one-1.csv:26",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "one day i'd like to live by the sea",
+   "also": [
+    "i'd like to live by the sea one day"
+   ]
+  },
+  "item": {
+   "id": "c-2211",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*one day* = some day in the future, without saying which.",
+   "why_lv": "*one day* = kādu dienu nākotnē, *nesakot* kuru.",
+   "sentence": "one day i'd like to live by the sea",
+   "answers": [
+    [
+     "one day i'd like to live by the sea",
+     "i'd like to live by the sea one day"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:26"
+  }
+ },
+ "art1-1-026": {
+  "hash": "b5467ace74f4dd5f",
+  "gate_key": "adv_art_one | C1 | order | Put the words in order. | i'll be with you in a quarter of an hour",
+  "src": "zz-blind-c1-art-one-1.csv:27",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "i'll be with you in a quarter of an hour",
+   "also": [
+    "in a quarter of an hour i'll be with you"
+   ]
+  },
+  "item": {
+   "id": "c-2212",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a quarter of an hour* = fifteen minutes: *a* before *quarter*, *an* before *hour*.",
+   "why_lv": "*a quarter of an hour = piecpadsmit* minūtes: *a* pirms *quarter, an* pirms *hour*.",
+   "sentence": "i'll be with you in a quarter of an hour",
+   "answers": [
+    [
+     "i'll be with you in a quarter of an hour",
+     "in a quarter of an hour i'll be with you"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:27"
+  }
+ },
+ "art1-1-027": {
+  "hash": "442ca5b269c3da1b",
+  "gate_key": "adv_art_one | C1 | match | Match each beginning with its ending. | She was elected an = MP for Bristol. ; He teaches at a = university in Leeds. ; We waited an = hour for the bus. ; Our hotel was on a = one-way street.",
+  "src": "zz-blind-c1-art-one-1.csv:28",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "She was elected an",
+     "MP for Bristol."
+    ],
+    [
+     "He teaches at a",
+     "university in Leeds."
+    ],
+    [
+     "We waited an",
+     "hour for the bus."
+    ],
+    [
+     "Our hotel was on a",
+     "one-way street."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2213",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each beginning with its ending.",
+   "why": "*an* before a vowel sound (*an MP, an hour*), *a* before a consonant sound, also /j/ and /w/ (*a university, a one-way street*).",
+   "why_lv": "*an* pirms patskaņa skaņas (*an MP, an hour*), *a* pirms līdzskaņa skaņas, arī /*j*/ un /*w*/ (*a university, a one-way street*).",
+   "pairs": [
+    [
+     "She was elected an",
+     "MP for Bristol."
+    ],
+    [
+     "He teaches at a",
+     "university in Leeds."
+    ],
+    [
+     "We waited an",
+     "hour for the bus."
+    ],
+    [
+     "Our hotel was on a",
+     "one-way street."
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:28"
+  }
+ },
+ "art1-1-028": {
+  "hash": "fa5a98b9f0b1eaa4",
+  "gate_key": "adv_art_one | C1 | match | Match each phrase with its meaning. | twice a week = two times every week ; a week or two = between one and two weeks ; a day or so = about one day ; a quarter of an hour = fifteen minutes",
+  "src": "zz-blind-c1-art-one-1.csv:29",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "twice a week",
+     "two times every week"
+    ],
+    [
+     "a week or two",
+     "between one and two weeks"
+    ],
+    [
+     "a day or so",
+     "about one day"
+    ],
+    [
+     "a quarter of an hour",
+     "fifteen minutes"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2214",
+   "skill": "adv_art_one",
+   "level": "C1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each phrase with its meaning.",
+   "why": "Quantity phrases take *a / an*, not *one*: *twice a week, a week or two, a day or so, a quarter of an hour*.",
+   "why_lv": "*Daudzuma izteicienos* lieto *a / an*, nevis *one*: *twice a week, a week or two, a day or so, a quarter of an hour*.",
+   "pairs": [
+    [
+     "twice a week",
+     "two times every week"
+    ],
+    [
+     "a week or two",
+     "between one and two weeks"
+    ],
+    [
+     "a day or so",
+     "about one day"
+    ],
+    [
+     "a quarter of an hour",
+     "fifteen minutes"
+    ]
+   ],
+   "practice_only": true,
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-c1-art-one-1.csv:29"
+  }
+ }
+}

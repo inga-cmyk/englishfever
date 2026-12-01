@@ -1,0 +1,310 @@
+[
+{
+"id": "art2-1-001",
+"answer": "A smartphone has completely changed the way we travel.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Borderline: 'A smartphone has completely changed the way we travel' can be read as 'having a smartphone' and many native speakers would accept it; the error is not clear-cut. Option 'The internet...' with 'the' is a B1 point, fine as a distractor."
+},
+{
+"id": "art2-1-002",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Fixed phrase 'a better future' is B1 vocabulary/chunk; little C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-003",
+"answer": "My parents moved to a countryside after they retired.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'Would you like a tea' is correct BrE (a cup of tea) but many learners will pick it as the mistake; fine as a C1 trap, just ensure the key accepts only option 1."
+},
+{
+"id": "art2-1-004",
+"answer": "A",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A vs An vs zero before a consonant is A2; generic 'A dishwasher is a machine...' is a B1 definition pattern. Not C1.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "First mention 'a strange experience' is A2/B1. Not C1.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-006",
+"answer": "I never drink the coffee after six in the evening.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Classic B1 error; a B1 learner can find it.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-007",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-008",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'all over the country' is a B1 chunk.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-009",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Zero article ('had fear of') is not offered by the instruction, which is fine, but a learner may think no word is needed; 'a fear of' is the only correct option given.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-010",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-011",
+"answer": [
+"coffees"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction: only '(coffee)' in brackets. Say e.g. 'Write the right form of the word in brackets.'",
+"level_problem": "Countable 'two coffees' (= cups) is a B1 point.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-012",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-013",
+"answer": "The smartphone has changed how we take photos.",
+"other_correct": [
+"The smartphone's changed how we take photos.",
+"The smartphone has changed the way we take photos."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Gives the answer away: 'Say it about all smartphones. Start with The smartphone' names the target form; the learner only copies and changes 'have' to 'has'. No article decision is left.",
+"level_problem": "Only subject-verb agreement is tested; B1 can do it.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-014",
+"answer": "Life is too short to drink bad coffee.",
+"other_correct": [
+"Life's too short to drink bad coffee."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-015",
+"answer": "The experience I had in Japan changed my life.",
+"other_correct": [
+"An experience I had in Japan changed my life.",
+"The experience that I had in Japan changed my life.",
+"An experience that I had in Japan changed my life."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'An experience I had in Japan changed my life' is also correct (one of several experiences); key must accept it."
+},
+{
+"id": "art2-1-016",
+"answer": [
+"the",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-017",
+"answer": [
+"The",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Capitalised cards show which card goes in the first gap (A/The) and second (a/the), halving the choice.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-018",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-019",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Slightly odd logic: general prices rising but 'the books you ordered are still cheap'; acceptable."
+},
+{
+"id": "art2-1-020",
+"answer": [
+"—",
+"a"
+],
+"other_correct": [
+[
+"—",
+"the"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'when the huge spider ran across the floor' is correct if the spider is already known; less natural with no context, but correct English."
+},
+{
+"id": "art2-1-021",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "With '—' the sentence starts with lower-case 'sound'; display issue.",
+"level_problem": "Zero article with uncountable general noun is B1.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-022",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'the environment' and 'the human race' are fixed B1/B2 chunks.",
+"sense_problem": ""
+},
+{
+"id": "art2-1-023",
+"answer": [
+"The",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-1-024",
+"answer": "what are your plans for the future",
+"other_correct": [
+"what are the plans for your future"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'What are the plans for your future?' uses all cards and is correct English (less natural)."
+},
+{
+"id": "art2-1-025",
+"answer": "would you like a coffee before we start",
+"other_correct": [
+"before we start would you like a coffee"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Word order of a simple question; B1 can do it; the article point is not tested (only 'a' card).",
+"sense_problem": ""
+},
+{
+"id": "art2-1-026",
+"answer": "the smartphone has changed the way we travel",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'the way we travel has changed the smartphone' is grammatical but nonsensical; no real second answer."
+},
+{
+"id": "art2-1-027",
+"answer": [
+[
+"I don't drink coffee.",
+"never any coffee at all"
+],
+[
+"Would you like a coffee?",
+"one cup of it"
+],
+[
+"The coffee was cold.",
+"the coffee we were served"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Easy B1 matching; meanings are near-transparent.",
+"sense_problem": "'never any coffee at all' is an awkward gloss for a habit ('I don't drink coffee as a rule')."
+}
+]

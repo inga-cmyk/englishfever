@@ -1,0 +1,994 @@
+{
+ "art4-1-001": {
+  "hash": "d3fb95f611a97edd",
+  "gate_key": "adv_art_time | C1 | mcq | Which sentence has a mistake? | I'll have the report finished by afternoon.",
+  "src": "zz-blind-c1-art-time-1.csv:2",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "I'll have the report finished by afternoon.",
+   "wrong": [
+    "We met on a Tuesday, I think, but I'm not sure which.",
+    "She was born in the spring of 1990.",
+    "I'll see you again in the New Year."
+   ]
+  },
+  "item": {
+   "id": "c-2267",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*by (the) morning* and *by (the) evening* are both fine, but only *by the afternoon*.",
+   "why_lv": "*by* (*the*) *morning* un *by* (*the*) *evening* abi der, bet *tikai by the afternoon*.",
+   "correct": "I'll have the report finished by afternoon.",
+   "wrong": [
+    "We met on a Tuesday, I think, but I'm not sure which.",
+    "She was born in the spring of 1990.",
+    "I'll see you again in the New Year."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:2"
+  }
+ },
+ "art4-1-002": {
+  "hash": "e5e29bab4c242797",
+  "gate_key": "adv_art_time | C1 | mcq | Choose the correct option: They got married on ___ Saturday after her graduation. | the",
+  "src": "zz-blind-c1-art-time-1.csv:3",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2268",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: They got married on ___ Saturday after her graduation.",
+   "why": "A particular day that we specify: *the Saturday after her graduation*.",
+   "why_lv": "Konkrēta diena, ko precizējam: *the Saturday after her graduation*.",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:3"
+  }
+ },
+ "art4-1-003": {
+  "hash": "c22b3f6e1b886c31",
+  "gate_key": "adv_art_time | C1 | mcq | Choose the correct option: I can't remember which week it was, but it was ___ Monday, because the shops were closed. | a",
+  "src": "zz-blind-c1-art-time-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2269",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: I can't remember which week it was, but it was ___ Monday, because the shops were closed.",
+   "why": "*a Monday* = one Monday, we don't know or don't care which. *on Monday* = last or next Monday.",
+   "why_lv": "*a Monday* = kāda *pirmdiena*, nezinām vai nav svarīgi, kura. *on Monday* = pagājušā vai nākamā *pirmdiena*.",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:4"
+  }
+ },
+ "art4-1-004": {
+  "hash": "bc4d97d71b4d0e78",
+  "gate_key": "adv_art_time | C1 | mcq | Which sentence has a mistake? | We'll go skiing in a January, as usual.",
+  "src": "zz-blind-c1-art-time-1.csv:5",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "We'll go skiing in a January, as usual.",
+   "wrong": [
+    "I waited all morning for the plumber.",
+    "We usually travel by train.",
+    "It was a summer full of surprises."
+   ]
+  },
+  "item": {
+   "id": "c-2270",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "Months have no article: *in January*. *a January* would mean one January among many.",
+   "why_lv": "Mēnešiem *artikula* nav: *in January*. *a January* nozīmētu kādu janvāri no *daudziem*.",
+   "correct": "We'll go skiing in a January, as usual.",
+   "wrong": [
+    "I waited all morning for the plumber.",
+    "We usually travel by train.",
+    "It was a summer full of surprises."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:5"
+  }
+ },
+ "art4-1-005": {
+  "hash": "e72c740319611881",
+  "gate_key": "adv_art_time | C1 | mcq | Choose the correct option: It's been ___ long morning, and it's only half past ten. | a",
+  "src": "zz-blind-c1-art-time-1.csv:6",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2271",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: It's been ___ long morning, and it's only half past ten.",
+   "why": "*a* + adjective + *morning* = this morning compared with other mornings: *It's been a long morning.*",
+   "why_lv": "*a* + īpašības vārds + *morning* = šis rīts salīdzinājumā ar *citiem*: *It's been a long morning.*",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:6"
+  }
+ },
+ "art4-1-006": {
+  "hash": "38d8df449bc3c16f",
+  "gate_key": "adv_art_time | C1 | mcq | Choose the correct option: I'll send you the signed contract by ___ post tomorrow. | —",
+  "src": "zz-blind-c1-art-time-1.csv:7",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "—",
+   "wrong": [
+    "the",
+    "a"
+   ]
+  },
+  "item": {
+   "id": "c-2272",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: I'll send you the signed contract by ___ post tomorrow.",
+   "why": "*by* + means of communication or transport, no article: *by post, by email, by train*.",
+   "why_lv": "*by* + saziņas vai *transporta veids*, bez *artikula*: *by post, by email, by train*.",
+   "correct": "—",
+   "wrong": [
+    "the",
+    "a"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:7"
+  }
+ },
+ "art4-1-007": {
+  "hash": "0ce9f31180d173fb",
+  "gate_key": "adv_art_time | C1 | mcq | Which sentence has a mistake? | He goes to work by his car every day.",
+  "src": "zz-blind-c1-art-time-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "He goes to work by his car every day.",
+   "wrong": [
+    "She came on the 8:15 train.",
+    "We'll be home by midday.",
+    "Let's take the bus; it's quicker."
+   ]
+  },
+  "item": {
+   "id": "c-2273",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*by car* has no article and no *his*: *He goes to work by car* (or *in his car*).",
+   "why_lv": "*by car* ir bez *artikula* un bez *his*: *He goes to work by car* (vai *in his car*).",
+   "correct": "He goes to work by his car every day.",
+   "wrong": [
+    "She came on the 8:15 train.",
+    "We'll be home by midday.",
+    "Let's take the bus; it's quicker."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:8"
+  }
+ },
+ "art4-1-008": {
+  "hash": "91cbd5a17bb977ab",
+  "gate_key": "adv_art_time | C1 | gap | Write *a*, *an* or *the*: I first went to Rome in ___ summer of 2015. | ",
+  "src": "zz-blind-c1-art-time-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2274",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: I first went to Rome in ___ summer of 2015.",
+   "why": "A season that we specify: *the summer of 2015*.",
+   "why_lv": "Gadalaiks, ko precizējam: *the summer of 2015*.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:9"
+  }
+ },
+ "art4-1-009": {
+  "hash": "a488a32efcccb8f5",
+  "gate_key": "adv_art_time | C1 | gap | Write *a*, *an* or *the*: Business is quiet now, but we'll be busy again in ___ New Year. | ",
+  "src": "zz-blind-c1-art-time-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2275",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: Business is quiet now, but we'll be busy again in ___ New Year.",
+   "why": "*in the New Year* = early next year.",
+   "why_lv": "*in the New Year* = nākamā *gada* sākumā.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:10"
+  }
+ },
+ "art4-1-010": {
+  "hash": "9cd08b58afe796e4",
+  "gate_key": "adv_art_time | C1 | gap | Write *a*, *an* or *the*: That was ___ Christmas I'll never forget: the turkey caught fire. | ",
+  "src": "zz-blind-c1-art-time-1.csv:11",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2276",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: That was ___ Christmas I'll never forget: the turkey caught fire.",
+   "why": "*It / That was a* + noun + description = special compared with others: *That was a Christmas I'll never forget.*",
+   "why_lv": "*It / That was a* + lietvārds + *apraksts* = īpašs salīdzinājumā ar *citiem*: *That was a Christmas I'll never forget.*",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:11"
+  }
+ },
+ "art4-1-011": {
+  "hash": "3be08f4ad2f873c4",
+  "gate_key": "adv_art_time | C1 | gap | Write *a*, *an* or *the*: We arrived on ___ Friday before the festival started. | ",
+  "src": "zz-blind-c1-art-time-1.csv:12",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2277",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: We arrived on ___ Friday before the festival started.",
+   "why": "A particular day that we specify: *the Friday before the festival*.",
+   "why_lv": "Konkrēta diena, ko precizējam: *the Friday before the festival*.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:12"
+  }
+ },
+ "art4-1-012": {
+  "hash": "08ffb1001379502a",
+  "gate_key": "adv_art_time | C1 | gap | Write *a*, *an* or *the*: Sorry I'm late. I've had ___ terrible morning. | ",
+  "src": "zz-blind-c1-art-time-1.csv:13",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2278",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: Sorry I'm late. I've had ___ terrible morning.",
+   "why": "*a terrible morning* = this morning compared with others.",
+   "why_lv": "*a terrible morning* = šis rīts salīdzinājumā ar *citiem*.",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:13"
+  }
+ },
+ "art4-1-013": {
+  "hash": "3ad844d63136c39c",
+  "gate_key": "adv_art_time | C1 | text | Correct the sentence: I'll finish it by afternoon, I promise. | ",
+  "src": "zz-blind-c1-art-time-1.csv:14",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I'll finish it by the afternoon, I promise.",
+     "I will finish it by the afternoon, I promise."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2279",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: I'll finish it by afternoon, I promise.",
+   "why": "Only *by the afternoon* (but *by (the) morning, by (the) evening*).",
+   "why_lv": "*Tikai by the afternoon* (bet *by* (*the*) *morning, by* (*the*) *evening*).",
+   "answers": [
+    [
+     "I'll finish it by the afternoon, I promise.",
+     "I will finish it by the afternoon, I promise."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:14"
+  }
+ },
+ "art4-1-014": {
+  "hash": "2b1f6e78ecbf2a48",
+  "gate_key": "adv_art_time | C1 | text | Correct the sentence: We usually go to the coast by the train. | ",
+  "src": "zz-blind-c1-art-time-1.csv:15",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We usually go to the coast by train.",
+     "We usually take the train to the coast."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2280",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: We usually go to the coast by the train.",
+   "why": "*by* + transport, no article: *by train*. With *take*: *take the train*.",
+   "why_lv": "*by + transports*, bez *artikula*: *by train*. Ar *take*: *take the train*.",
+   "answers": [
+    [
+     "We usually go to the coast by train.",
+     "We usually take the train to the coast."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:15"
+  }
+ },
+ "art4-1-015": {
+  "hash": "bc4a732b7e8b84ad",
+  "gate_key": "adv_art_time | C1 | text | Correct the sentence: Our shop is closed at the Easter. | ",
+  "src": "zz-blind-c1-art-time-1.csv:16",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Our shop is closed at Easter."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2281",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: Our shop is closed at the Easter.",
+   "why": "Holidays have no article: *at Easter, at Christmas*.",
+   "why_lv": "Svētkiem *artikula* nav: *at Easter, at Christmas*.",
+   "answers": [
+    [
+     "Our shop is closed at Easter."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:16"
+  }
+ },
+ "art4-1-016": {
+  "hash": "5aa5a17525c4456a",
+  "gate_key": "adv_art_time | C1 | gap | We met on ___ Saturday in June, but I can't remember which one. | ",
+  "src": "zz-blind-c1-art-time-1.csv:17",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2282",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "We met on ___ Saturday in June, but I can't remember which one.",
+   "why": "*a Saturday* = one Saturday, we don't know which.",
+   "why_lv": "*a Saturday* = kāda *sestdiena*, nezinām, kura.",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "the",
+    "—"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:17"
+  }
+ },
+ "art4-1-017": {
+  "hash": "9b01b89fd886402b",
+  "gate_key": "adv_art_time | C1 | gap | In ___ autumn of 2020, we travelled round Spain by ___ car. | ",
+  "src": "zz-blind-c1-art-time-1.csv:18",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2283",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "In ___ autumn of 2020, we travelled round Spain by ___ car.",
+   "why": "A season we specify: *the autumn of 2020*. *by car*: no article.",
+   "why_lv": "Gadalaiks, ko precizējam: *the autumn of 2020*. *by car*: bez *artikula*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "—",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:18"
+  }
+ },
+ "art4-1-018": {
+  "hash": "f3caa58e91387b94",
+  "gate_key": "adv_art_time | C1 | gap | I waited ___ morning for a call, and it finally came at ___ midnight. | ",
+  "src": "zz-blind-c1-art-time-1.csv:19",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "all"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2284",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I waited ___ morning for a call, and it finally came at ___ midnight.",
+   "why": "*all morning* (more usual than *all the morning*); *at midnight*: no article.",
+   "why_lv": "*all morning* (biežāk nekā *all the morning*); *at midnight*: bez *artikula*.",
+   "answers": [
+    [
+     "all"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "all",
+    "—",
+    "the",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:19"
+  }
+ },
+ "art4-1-019": {
+  "hash": "6dabbad1e6c7e64d",
+  "gate_key": "adv_art_time | C1 | gap | You can contact us by ___ email or by ___ phone. | ",
+  "src": "zz-blind-c1-art-time-1.csv:20",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2285",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "You can contact us by ___ email or by ___ phone.",
+   "why": "*by* + means of communication, no article: *by email, by phone, by post*.",
+   "why_lv": "*by* + saziņas *veids*, bez *artikula*: *by email, by phone, by post*.",
+   "answers": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "an"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:20"
+  }
+ },
+ "art4-1-020": {
+  "hash": "db080a4c92cfaca2",
+  "gate_key": "adv_art_time | C1 | gap | Don't worry, I'll have it finished by ___ afternoon. | ",
+  "src": "zz-blind-c1-art-time-1.csv:21",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2286",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Don't worry, I'll have it finished by ___ afternoon.",
+   "why": "Only *by the afternoon* (*by afternoon* is not used).",
+   "why_lv": "*Tikai by the afternoon* (*by afternoon* nelieto).",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "—",
+    "an"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:21"
+  }
+ },
+ "art4-1-021": {
+  "hash": "4dffa072b9d6a1b9",
+  "gate_key": "adv_art_time | C1 | gap | My grandparents always went to church at ___ Christmas and at ___ Easter. | ",
+  "src": "zz-blind-c1-art-time-1.csv:22",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2287",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "My grandparents always went to church at ___ Christmas and at ___ Easter.",
+   "why": "Holidays have no article: *at Christmas, at Easter*.",
+   "why_lv": "Svētkiem *artikula* nav: *at Christmas, at Easter*.",
+   "answers": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:22"
+  }
+ },
+ "art4-1-022": {
+  "hash": "371abacf5f66ab5f",
+  "gate_key": "adv_art_time | C1 | gap | I usually go by ___ bike, but today I took ___ 7:40 train because of the rain. | ",
+  "src": "zz-blind-c1-art-time-1.csv:23",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2288",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I usually go by ___ bike, but today I took ___ 7:40 train because of the rain.",
+   "why": "*by bike*: no article. A particular train: *the 7:40 train*.",
+   "why_lv": "*by bike*: bez *artikula*. Konkrēts *vilciens*: *the 7:40 train*.",
+   "answers": [
+    [
+     "—"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:23"
+  }
+ },
+ "art4-1-023": {
+  "hash": "bcb70e6fd49017c4",
+  "gate_key": "adv_art_time | C1 | gap | He works best in ___ morning, and he's useless after ___ lunch. | ",
+  "src": "zz-blind-c1-art-time-1.csv:24",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2289",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "He works best in ___ morning, and he's useless after ___ lunch.",
+   "why": "*in the morning*; meals have no article: *after lunch*.",
+   "why_lv": "*in the morning*; ēdienreizēm *artikula* nav: *after lunch*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "—",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:24"
+  }
+ },
+ "art4-1-024": {
+  "hash": "7217cec1609fdf9b",
+  "gate_key": "adv_art_time | C1 | order | Put the words in order. | we usually go to the airport by taxi",
+  "src": "zz-blind-c1-art-time-1.csv:25",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "we usually go to the airport by taxi",
+   "also": [
+    "we usually go by taxi to the airport"
+   ]
+  },
+  "item": {
+   "id": "c-2290",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*by taxi*: no article.",
+   "why_lv": "*by taxi*: bez *artikula*.",
+   "sentence": "we usually go to the airport by taxi",
+   "answers": [
+    [
+     "we usually go to the airport by taxi",
+     "we usually go by taxi to the airport"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:25"
+  }
+ },
+ "art4-1-025": {
+  "hash": "e9017acf1485fc2b",
+  "gate_key": "adv_art_time | C1 | order | Put the words in order. | i'll see you again in the new year",
+  "src": "zz-blind-c1-art-time-1.csv:26",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "i'll see you again in the new year",
+   "also": [
+    "in the new year i'll see you again"
+   ]
+  },
+  "item": {
+   "id": "c-2291",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*in the New Year* = early next year.",
+   "why_lv": "*in the New Year* = nākamā *gada* sākumā.",
+   "sentence": "i'll see you again in the new year",
+   "answers": [
+    [
+     "i'll see you again in the new year",
+     "in the new year i'll see you again"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:26"
+  }
+ },
+ "art4-1-026": {
+  "hash": "48d53e4c16df9706",
+  "gate_key": "adv_art_time | C1 | order | Put the words in order. | it was a summer we'll never forget",
+  "src": "zz-blind-c1-art-time-1.csv:27",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "it was a summer we'll never forget",
+   "also": []
+  },
+  "item": {
+   "id": "c-2292",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*It was a* + noun + description = special compared with others.",
+   "why_lv": "*It was a* + lietvārds + *apraksts* = īpašs salīdzinājumā ar *citiem*.",
+   "sentence": "it was a summer we'll never forget",
+   "answers": [
+    [
+     "it was a summer we'll never forget"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:27"
+  }
+ },
+ "art4-1-027": {
+  "hash": "3b5d67e70747eabb",
+  "gate_key": "adv_art_time | C1 | match | Match each sentence with its meaning. | I'll see you on Saturday. = next Saturday ; We met on a Saturday. = a Saturday, I don't know which ; They came on the Saturday after the party. = one Saturday that I say exactly",
+  "src": "zz-blind-c1-art-time-1.csv:28",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "I'll see you on Saturday.",
+     "next Saturday"
+    ],
+    [
+     "We met on a Saturday.",
+     "a Saturday, I don't know which"
+    ],
+    [
+     "They came on the Saturday after the party.",
+     "one Saturday that I say exactly"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2293",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "why": "*on Saturday* = next or last; *a Saturday* = we don't know which; *the Saturday after …* = a particular one.",
+   "why_lv": "*on Saturday* = nākamā vai pagājušā; *a Saturday* = nezinām, kura; *the Saturday after* … = konkrēta.",
+   "pairs": [
+    [
+     "I'll see you on Saturday.",
+     "next Saturday"
+    ],
+    [
+     "We met on a Saturday.",
+     "a Saturday, I don't know which"
+    ],
+    [
+     "They came on the Saturday after the party.",
+     "one Saturday that I say exactly"
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-c1-art-time-1.csv:28"
+  }
+ }
+}

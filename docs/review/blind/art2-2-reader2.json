@@ -1,0 +1,307 @@
+[
+{
+"id": "art2-2-001",
+"answer": "A smartphone has completely changed the way we travel.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Mistake is weakly wrong: 'a smartphone' can be read as 'having a smartphone' (esp. with 'I'/'my'); generic-'the' for inventions is the point but the error is not glaring. Acceptable."
+},
+{
+"id": "art2-2-002",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 learner could solve it: basic no-article/uncountable rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-003",
+"answer": "My parents moved to a countryside after they retired.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'the countryside' is a B1 collocation; easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-004",
+"answer": "A",
+"other_correct": "",
+"wrong_options_that_fit": "'The': 'The good manager listens more than she talks' is possible formal generic 'the' (singular class noun, as in 'The good teacher knows...'). Less natural but not wrong.",
+"instruction_problem": "",
+"level_problem": "Generic 'a' here is B1-B2.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-005",
+"answer": "—",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 learner could solve it: basic no-article/uncountable rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-006",
+"answer": "I never drink the coffee after six in the evening.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 learner could solve it: basic no-article/uncountable rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-007",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-008",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'all over the country' is a fixed B1 phrase.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-009",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No article ('had fear of deep water') is also English but excluded by the instruction; fine.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-010",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-011",
+"answer": [
+"coffees"
+],
+"other_correct": [
+[
+"cups of coffee"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "A learner may type 'cups of coffee' (uses the word, correct English); accept it or say one word.",
+"level_problem": "'two coffees' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-012",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-013",
+"answer": "The bicycle was invented in the 19th century.",
+"other_correct": [
+"The bicycle was invented in the nineteenth century.",
+"Bicycles were invented in the 19th century. (less natural, but correct)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-014",
+"answer": "Life is too short to drink bad coffee.",
+"other_correct": [
+"Life's too short to drink bad coffee."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-015",
+"answer": "The experience I had in Japan changed my life.",
+"other_correct": [
+"An experience I had in Japan changed my life.",
+"The experiences I had in Japan changed my life."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'An experience I had in Japan...' is fully correct (one of several); must be accepted."
+},
+{
+"id": "art2-2-016",
+"answer": [
+"the",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'the sky' + 'a ... one' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-017",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-018",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "General vs specific uncountable: B1-B2 textbook contrast.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-019",
+"answer": [
+"—",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Same pattern as 018 with plural; B1.",
+"sense_problem": "Near-duplicate of 018."
+},
+{
+"id": "art2-2-020",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 learner could solve it: basic no-article/uncountable rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-021",
+"answer": [
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 learner could solve it: basic no-article/uncountable rule, no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-022",
+"answer": [
+"the",
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-023",
+"answer": [
+"The",
+"—"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Both 'the' and 'The' cards: capital marks the first gap, so the first gap only needs choosing between 'The' and 'A'.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art2-2-024",
+"answer": "what are your plans for the future",
+"other_correct": [
+"what are the plans for your future (less natural, correct)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Short A2/B1 question; little article content.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-025",
+"answer": "would you like a coffee before we start",
+"other_correct": [
+"before we start would you like a coffee (needs a comma; less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A2/B1 order task; 'a coffee' is the only article point.",
+"sense_problem": ""
+},
+{
+"id": "art2-2-026",
+"answer": "the car has changed the shape of our cities",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'the shape of our cities has changed the car' is grammatical but nonsense; no real second answer."
+},
+{
+"id": "art2-2-027",
+"answer": [
+[
+"I don't drink coffee.",
+"coffee in general"
+],
+[
+"Would you like a coffee?",
+"one cup of it"
+],
+[
+"The coffee was cold.",
+"the coffee we were served"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "B1 contrast; not C1.",
+"sense_problem": ""
+}
+]

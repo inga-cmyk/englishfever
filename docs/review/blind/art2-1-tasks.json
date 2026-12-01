@@ -1,0 +1,304 @@
+[
+ {
+  "id": "art2-1-001",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "The internet has made remote work possible for millions.",
+   "Fear of failure stops many people from trying.",
+   "We spent the whole afternoon at the beach.",
+   "A smartphone has completely changed the way we travel."
+  ]
+ },
+ {
+  "id": "art2-1-002",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: After years of hard work, they're hoping for ___ better future.",
+  "options": [
+   "the",
+   "—",
+   "a"
+  ]
+ },
+ {
+  "id": "art2-1-003",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "My parents moved to a countryside after they retired.",
+   "She dreams of a job where she works four days a week.",
+   "Would you like a tea while you wait?",
+   "It was a pleasure to meet you."
+  ]
+ },
+ {
+  "id": "art2-1-004",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ dishwasher is a machine that washes your plates and glasses for you.",
+  "options": [
+   "A",
+   "An",
+   "—"
+  ]
+ },
+ {
+  "id": "art2-1-005",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I had ___ really strange experience on the train this morning.",
+  "options": [
+   "the",
+   "a",
+   "—"
+  ]
+ },
+ {
+  "id": "art2-1-006",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "Is there life on other planets?",
+   "The computers we ordered have finally arrived.",
+   "I never drink the coffee after six in the evening.",
+   "Tomatoes grow best in full sun."
+  ]
+ },
+ {
+  "id": "art2-1-007",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: In the last fifty years, ___ mobile phone has changed how we communicate.",
+  "options": [
+   "a",
+   "the",
+   "—"
+  ]
+ },
+ {
+  "id": "art2-1-008",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: Rents are rising all over ___ country, not only in the capital.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art2-1-009",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: He's always had ___ fear of deep water.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art2-1-010",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: Some say ___ internet has changed us more than ___ printing press did.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art2-1-011",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Can we have two ___ and a slice of cake, please? (coffee)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art2-1-012",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a*, *an* or *the*: She's got ___ excellent knowledge of local history.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "art2-1-013",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Say it about all smartphones. Start with *The smartphone*: Smartphones have changed how we take photos.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art2-1-014",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: The life is too short to drink bad coffee.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art2-1-015",
+  "level": "C1",
+  "kind": "text",
+  "instruction_and_task": "Correct the sentence: Experience I had in Japan changed my life.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "art2-1-016",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "We lay on the grass and looked up at ___ sky. It was ___ perfect, cloudless one.",
+  "word_cards": [
+   "an",
+   "a",
+   "the",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-017",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "___ printing press changed ___ world more than any other invention.",
+  "word_cards": [
+   "a",
+   "A",
+   "The",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-018",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "I love ___ jazz, but ___ jazz they played last night was awful.",
+  "word_cards": [
+   "—",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-019",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Prices of ___ books keep rising, but ___ books you ordered are still cheap.",
+  "word_cards": [
+   "—",
+   "the",
+   "a"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-020",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "She shook with ___ fear when ___ huge spider ran across the floor.",
+  "word_cards": [
+   "the",
+   "a",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-021",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "___ sound travels faster through water than through air.",
+  "word_cards": [
+   "The",
+   "A",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-022",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "We need to protect ___ environment, or ___ human race won't survive.",
+  "word_cards": [
+   "—",
+   "a",
+   "the",
+   "an"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-023",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "___ climate here is mild, but ___ climate change is already affecting it.",
+  "word_cards": [
+   "A",
+   "The",
+   "the",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art2-1-024",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "future",
+   "your",
+   "are",
+   "plans",
+   "the",
+   "what",
+   "for"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art2-1-025",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "a",
+   "like",
+   "we",
+   "would",
+   "you",
+   "coffee",
+   "start",
+   "before"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art2-1-026",
+  "level": "C1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "we",
+   "the",
+   "has",
+   "changed",
+   "the",
+   "smartphone",
+   "travel",
+   "way"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "art2-1-027",
+  "level": "C1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "I don't drink coffee.",
+   "Would you like a coffee?",
+   "The coffee was cold."
+  ],
+  "right": [
+   "one cup of it",
+   "the coffee we were served",
+   "never any coffee at all"
+  ]
+ }
+]

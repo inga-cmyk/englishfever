@@ -1,0 +1,345 @@
+[
+{
+"id": "art1-1-001",
+"answer": "She's got a place at an university in Leeds.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'an university' is the classic B1 a/an error; a B1 learner spots it at once. Not C1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-002",
+"answer": "Ben is old friend of mine from school.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Missing article before a singular countable noun is A2/B1; the only C1 element (of mine) is not tested.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-003",
+"answer": "one",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'a more'/'an more' are impossible; 'one more' is A2/B1. Too easy for C1.",
+"sense_problem": "Distractors 'an' and 'a' are not believable C1 mistakes (nobody writes 'a more email')."
+},
+{
+"id": "art1-1-004",
+"answer": "an",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-006",
+"answer": "An one-way ticket to Glasgow, please.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-007",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'900 euros a month' is B1 rate usage; 'one month'/'an month' are easy to reject. Not C1.",
+"sense_problem": "'an month' is not a believable mistake."
+},
+{
+"id": "art1-1-008",
+"answer": "The bus to the airport takes a half of an hour.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Note: 'a half hour' is correct American English, so a learner who knows AmE might hesitate, but 'a half of an hour' is wrong in both varieties."
+},
+{
+"id": "art1-1-009",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-010",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-011",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'One ... the other' with two items is B1. Not C1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-012",
+"answer": [
+"another"
+],
+"other_correct": [
+[
+"another's"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'another's' (= another neighbour's garden) is one word and fully correct, arguably more precise; must be accepted.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-013",
+"answer": [
+"per"
+],
+"other_correct": [
+[
+"a"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Both 'per' and 'a' are correct one-word answers; the key must accept both ('each' after the noun would be fine but not here).",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-014",
+"answer": "Sam is an old friend of mine.",
+"other_correct": [
+"Sam's an old friend of mine."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Close to B1: 'one of my friends' -> 'a friend of mine' is taught at B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-015",
+"answer": "The flight takes half an hour.",
+"other_correct": [
+"The flight's half an hour.",
+"The flight takes a half hour. (American English)",
+"It's a half-hour flight.",
+"The flight is half an hour long.",
+"The flight lasts half an hour."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction does not say to keep 'takes'; 'It's a half-hour flight' and AmE 'a half hour' are correct and must be accepted.",
+"level_problem": "'half an hour' is A2/B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-016",
+"answer": "I go swimming three times a week.",
+"other_correct": [
+"I go swimming three days a week.",
+"I go swimming three times per week.",
+"I go swimming three times every week. (less natural)",
+"I go swimming three times a week, on Tuesdays, Thursdays and Saturdays."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'three days a week' is equally correct and natural; must be accepted.",
+"level_problem": "'three times a week' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-017",
+"answer": [
+"One",
+"the",
+"other"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'One ... the other' is B1; distractors 'A' and 'another' are easy to reject.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-018",
+"answer": [
+"One",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-019",
+"answer": [
+"an",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-020",
+"answer": [
+"a",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-021",
+"answer": [
+"a",
+"of"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Only one card ('of') can go in the second gap and 'mine' makes it obvious: half the task is given away.",
+"level_problem": "'a colleague of mine' is B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-022",
+"answer": [
+"a",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-023",
+"answer": [
+"one",
+"another"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-024",
+"answer": "he's an old friend of mine from university",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-025",
+"answer": "one day i'd like to live by the sea",
+"other_correct": [
+"i'd like to live by the sea one day"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Both orders are natural; end position of 'one day' must be accepted.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-026",
+"answer": "i'll be with you in a quarter of an hour",
+"other_correct": [
+"in a quarter of an hour i'll be with you (less natural but correct)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-1-027",
+"answer": [
+[
+"She was elected an",
+"MP for Bristol."
+],
+[
+"He teaches at a",
+"university in Leeds."
+],
+[
+"We waited an",
+"hour for the bus."
+],
+[
+"Our hotel was on a",
+"one-way street."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "The article on the left halves the choices; pairing is easy for B1.",
+"sense_problem": ""
+},
+{
+"id": "art1-1-028",
+"answer": [
+[
+"twice a week",
+"two times every week"
+],
+[
+"a week or two",
+"between one and two weeks"
+],
+[
+"a day or so",
+"about one day"
+],
+[
+"a quarter of an hour",
+"fifteen minutes"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "All four are transparent B1 phrases; 'twice'/'two times' and 'quarter'/'fifteen' match by word alone. Not C1.",
+"sense_problem": ""
+}
+]

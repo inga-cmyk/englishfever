@@ -1,0 +1,325 @@
+[
+{
+"id": "art3-1-001",
+"answer": "She has taken on the position of the Head of Marketing.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Same point as art3-1-013 (position of the Head of X); near-duplicate.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-002",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Could a B1 learner solve it? Yes: a + job is B1; the 'about twenty' sentence makes it trivial.",
+"sense_problem": "'They have about twenty.' is clumsy (they = the firm?); 'The firm has about twenty of them' would be clearer."
+},
+{
+"id": "art3-1-003",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'an' is not a believable option (no vowel sound follows)."
+},
+{
+"id": "art3-1-004",
+"answer": "Late Queen Elizabeth was on the throne for seventy years.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-005",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Not C1: plain a + singular countable noun after 'bought'; a B1 (even A2) learner gets it. The brand-name point adds nothing.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-006",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-007",
+"answer": "She's been appointed a head of the company.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-008",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-009",
+"answer": [
+"The"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'The Johnsons' (family) is B1 knowledge; easy for C1.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-010",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-011",
+"answer": [
+"a"
+],
+"other_correct": [
+[
+"the"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'Is it really the Van Gogh?' (the painting we were told about) is also possible; marginal without prior mention, but defensible.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-012",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-013",
+"answer": "She has been offered the position of Head of Sales.",
+"other_correct": [
+"She's been offered the position of Head of Sales.",
+"She has been offered the position of head of sales.",
+"She's been offered the position of head of sales."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Same point as art3-1-001; near-duplicate.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-014",
+"answer": "The Smiths have invited us to their wedding anniversary.",
+"other_correct": [
+"The Smiths've invited us to their wedding anniversary. (rare contraction)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Could a B1 learner solve it? Yes: 'the + family name plural' is B1.",
+"sense_problem": "'invited us to their wedding anniversary' is slightly odd; 'anniversary party' is more natural."
+},
+{
+"id": "art3-1-015",
+"answer": "There's a Ms Clark at reception who says she has an appointment.",
+"other_correct": [
+"There is a Ms Clark at reception who says she has an appointment.",
+"There's a Ms. Clark at reception who says she has an appointment. (AmE full stop)",
+"There's Ms Clark at reception who says she has an appointment. (grammatical if she is known, less natural with 'who says she has an appointment')"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-016",
+"answer": [
+"a",
+"a"
+],
+"other_correct": [
+[
+"a",
+"the"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'an' card is a non-option for both gaps (nurse, GP both consonant sounds).",
+"level_problem": "Not C1: a + job twice is A2/B1.",
+"sense_problem": "'now she's the GP in a small town' (the only GP there) is possible, less natural."
+},
+{
+"id": "art3-1-017",
+"answer": [
+"this"
+],
+"other_correct": "",
+"wrong_options_that_fit": "'that' marginally possible if a man already known to the listener ('So that man walks into a bar...'), but unnatural as a joke opening.",
+"instruction_problem": "Topic is articles but the answer is a demonstrative; fine for nuance but note.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-018",
+"answer": [
+"the",
+"the"
+],
+"other_correct": [
+[
+"—",
+"the"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'I mean Peter Clark in sales, not the one in IT' (no article) is common in speech; less natural than 'the' but not wrong."
+},
+{
+"id": "art3-1-019",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Zero article ('stars legendary actor Michael Caine', journalistic) is also correct but no '—' card; fine. 'an' is a non-option.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-020",
+"answer": [
+"the",
+"—"
+],
+"other_correct": [
+[
+"the",
+"a"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'the role of a team leader' is grammatical (role typical of a team leader), less natural here; arguably a second answer."
+},
+{
+"id": "art3-1-021",
+"answer": [
+"a",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Not C1: a + brand noun and 'cost a fortune' are B1.",
+"sense_problem": "'an' only a sound-based distractor; '—' not believable for 'cost ___ fortune'."
+},
+{
+"id": "art3-1-022",
+"answer": [
+"the",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Not C1: the + superlative and an + vowel sound are A2/B1.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-023",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Not C1: 'the Taylors' (family) is B1; 'a' and '—' are easy to rule out.",
+"sense_problem": ""
+},
+{
+"id": "art3-1-024",
+"answer": "there's a dr lee on the phone for you",
+"other_correct": [
+"there's a dr lee for you on the phone"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-025",
+"answer": "she has been appointed head of the department",
+"other_correct": [
+"she has been appointed the head of department (less natural)",
+"has she been appointed head of the department (question)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-026",
+"answer": "so this guy with a parrot walks into a café",
+"other_correct": [
+"so this guy walks into a café with a parrot"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art3-1-027",
+"answer": [
+[
+"There's a Mr Brown at the door.",
+"someone I don't know"
+],
+[
+"The Browns are at the door.",
+"the whole family"
+],
+[
+"Is that the Mr Brown, the famous chef?",
+"the well-known one"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Gives away: 'the famous chef' in the sentence matches 'the well-known one'; plural 'Browns' matches 'whole family'; only copying needed.",
+"level_problem": "Could a B1 learner solve it? Yes, by the giveaways.",
+"sense_problem": ""
+}
+]

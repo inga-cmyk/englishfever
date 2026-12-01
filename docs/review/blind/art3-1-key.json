@@ -1,0 +1,987 @@
+{
+ "art3-1-001": {
+  "hash": "cdec1a59f56d92f0",
+  "gate_key": "adv_art_names | C1 | mcq | Which sentence has a mistake? | She has taken on the position of the Head of Marketing.",
+  "src": "zz-blind-c1-art-names-1.csv:2",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "She has taken on the position of the Head of Marketing.",
+   "wrong": [
+    "He was elected mayor in 2022.",
+    "There's a Ms Patel waiting at reception.",
+    "The Wilsons are coming for dinner on Friday."
+   ]
+  },
+  "item": {
+   "id": "c-2214",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "After *the position / post / role of*, the job title has no article: *the position of Head of Marketing*.",
+   "why_lv": "Pēc *the position / post / role of amata nosaukumam artikula* nav: *the position of Head of Marketing*.",
+   "correct": "She has taken on the position of the Head of Marketing.",
+   "wrong": [
+    "He was elected mayor in 2022.",
+    "There's a Ms Patel waiting at reception.",
+    "The Wilsons are coming for dinner on Friday."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:2"
+  }
+ },
+ "art3-1-002": {
+  "hash": "aa0ae407048b5009",
+  "gate_key": "adv_art_names | C1 | mcq | Choose the correct option: She's ___ project manager at a big IT firm. They have about twenty. | a",
+  "src": "zz-blind-c1-art-names-1.csv:3",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2215",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: She's ___ project manager at a big IT firm. They have about twenty.",
+   "why": "One of several people with that job: *a project manager*. *the* or no article only for the one person in that position (*head of the company*).",
+   "why_lv": "Viens no vairākiem ar šo *amatu*: *a project manager*. *the* vai bez *artikula tikai* vienīgajam šajā amatā (*head of the company*).",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:3"
+  }
+ },
+ "art3-1-003": {
+  "hash": "92ee5ed8c8a0653d",
+  "gate_key": "adv_art_names | C1 | mcq | Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely? | the",
+  "src": "zz-blind-c1-art-names-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "an"
+   ]
+  },
+  "item": {
+   "id": "c-2216",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely?",
+   "why": "A stressed *the* /ðiː/ before a name = the famous person with that name: *THE Paul McCartney?*",
+   "why_lv": "Uzsvērts *the* /ð*i*ː/ pirms vārda = slavenais cilvēks ar šo vārdu: *THE Paul McCartney?*",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "an"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:4"
+  }
+ },
+ "art3-1-004": {
+  "hash": "830839864b190b06",
+  "gate_key": "adv_art_names | C1 | mcq | Which sentence has a mistake? | Late Queen Elizabeth was on the throne for seventy years.",
+  "src": "zz-blind-c1-art-names-1.csv:5",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "Late Queen Elizabeth was on the throne for seventy years.",
+   "wrong": [
+    "The Hendersons have bought the house next door.",
+    "My neighbour has just bought a Tesla.",
+    "He's no Einstein, but he works hard."
+   ]
+  },
+  "item": {
+   "id": "c-2217",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "With a description before a name, we use *the*: *the late Queen Elizabeth, the young actor …*",
+   "why_lv": "Ar *aprakstu* pirms vārda lieto *the*: *the late Queen Elizabeth, the young actor* …",
+   "correct": "Late Queen Elizabeth was on the throne for seventy years.",
+   "wrong": [
+    "The Hendersons have bought the house next door.",
+    "My neighbour has just bought a Tesla.",
+    "He's no Einstein, but he works hard."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:5"
+  }
+ },
+ "art3-1-005": {
+  "hash": "7d3a104c79f93fe3",
+  "gate_key": "adv_art_names | C1 | mcq | Choose the correct option: We've bought ___ second-hand Volvo, and it runs perfectly. | a",
+  "src": "zz-blind-c1-art-names-1.csv:6",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2218",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: We've bought ___ second-hand Volvo, and it runs perfectly.",
+   "why": "One product of a make: *a Volvo, a Rolex* (= a car made by Volvo).",
+   "why_lv": "Viens kāda zīmola izstrādājums: *a Volvo, a Rolex* (= *Volvo* ražota mašīna).",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:6"
+  }
+ },
+ "art3-1-006": {
+  "hash": "51527c3d52cee533",
+  "gate_key": "adv_art_names | C1 | mcq | Choose the correct option: That's not ___ Tom Baker I went to school with. He was much taller. | the",
+  "src": "zz-blind-c1-art-names-1.csv:7",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-2219",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: That's not ___ Tom Baker I went to school with. He was much taller.",
+   "why": "Two people with the same name: *the* says which one: *the Tom Baker I went to school with*.",
+   "why_lv": "Divi cilvēki ar vienu vārdu: *the pasaka*, kurš: *the Tom Baker I went to school with*.",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:7"
+  }
+ },
+ "art3-1-007": {
+  "hash": "6e4539ba09c00f2e",
+  "gate_key": "adv_art_names | C1 | mcq | Which sentence has a mistake? | She's been appointed a head of the company.",
+  "src": "zz-blind-c1-art-names-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "She's been appointed a head of the company.",
+   "wrong": [
+    "He works as a nurse at a children's hospital.",
+    "There was a Sarah Brown in my class at school.",
+    "The young actor Ben Hall has won his first award."
+   ]
+  },
+  "item": {
+   "id": "c-2220",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "The only person in that position: *the* or no article: *She's been appointed (the) head of the company*, not *a*.",
+   "why_lv": "Vienīgais cilvēks šajā amatā: *the* vai bez *artikula*: *She's been appointed* (*the*) *head of the company*, nevis *a*.",
+   "correct": "She's been appointed a head of the company.",
+   "wrong": [
+    "He works as a nurse at a children's hospital.",
+    "There was a Sarah Brown in my class at school.",
+    "The young actor Ben Hall has won his first award."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:8"
+  }
+ },
+ "art3-1-008": {
+  "hash": "9ac049a567cca54d",
+  "gate_key": "adv_art_names | C1 | gap | Write *a*, *an* or *the*: There's ___ Dr Rossi on the phone. Do you know her? | ",
+  "src": "zz-blind-c1-art-names-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2221",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: There's ___ Dr Rossi on the phone. Do you know her?",
+   "why": "*a* + name = someone we do not know: *There's a Dr Rossi on the phone.*",
+   "why_lv": "*a* + vārds = kāds, ko nepazīstam: *There's a Dr Rossi on the phone.*",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:9"
+  }
+ },
+ "art3-1-009": {
+  "hash": "64744748e0c347fb",
+  "gate_key": "adv_art_names | C1 | gap | Write *a*, *an* or *the*: ___ Johnsons next door have three dogs and no fence. | ",
+  "src": "zz-blind-c1-art-names-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "The"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2222",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: ___ Johnsons next door have three dogs and no fence.",
+   "why": "A whole family: *the* + family name + *-s*: *the Johnsons*.",
+   "why_lv": "*Visa* ģimene: *the* + uzvārds + *-s*: *the Johnsons*.",
+   "answers": [
+    [
+     "The"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:10"
+  }
+ },
+ "art3-1-010": {
+  "hash": "d673a49dd0852c37",
+  "gate_key": "adv_art_names | C1 | gap | Write *a*, *an* or *the*: He'll never be ___ Messi, but he's the best player in our team. | ",
+  "src": "zz-blind-c1-art-names-1.csv:11",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2223",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: He'll never be ___ Messi, but he's the best player in our team.",
+   "why": "*a* + famous name = someone with the same great qualities: *He'll never be a Messi.*",
+   "why_lv": "*a + slavens* vārds = kāds ar tādām pašām izcilām īpašībām: *He'll never be a Messi.*",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:11"
+  }
+ },
+ "art3-1-011": {
+  "hash": "cc801aab79e01643",
+  "gate_key": "adv_art_names | C1 | gap | Write *a*, *an* or *the*: Is it really ___ Van Gogh? It looks like a print to me. | ",
+  "src": "zz-blind-c1-art-names-1.csv:12",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2224",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: Is it really ___ Van Gogh? It looks like a print to me.",
+   "why": "*a* + artist = one work by that artist: *a Van Gogh* (= a painting by Van Gogh).",
+   "why_lv": "*a* + mākslinieks = viens šī mākslinieka darbs: *a Van Gogh* (= *Van Goga glezna*).",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:12"
+  }
+ },
+ "art3-1-012": {
+  "hash": "8500c1603b1ae268",
+  "gate_key": "adv_art_names | C1 | gap | Write *a*, *an* or *the*: That's ___ Steve I told you about, the one who fixed my bike. | ",
+  "src": "zz-blind-c1-art-names-1.csv:13",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2225",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *a*, *an* or *the*: That's ___ Steve I told you about, the one who fixed my bike.",
+   "why": "*the* + name says which person of that name: *the Steve I told you about*.",
+   "why_lv": "*the* + vārds *pasaka*, kurš no cilvēkiem ar šo vārdu: *the Steve I told you about*.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:13"
+  }
+ },
+ "art3-1-013": {
+  "hash": "e3e238defdb4938f",
+  "gate_key": "adv_art_names | C1 | text | Correct the sentence: She has been offered the position of the Head of Sales. | ",
+  "src": "zz-blind-c1-art-names-1.csv:14",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "She has been offered the position of Head of Sales.",
+     "She's been offered the position of Head of Sales."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2226",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: She has been offered the position of the Head of Sales.",
+   "why": "After *the position of*, no article before the job title: *the position of Head of Sales*.",
+   "why_lv": "Pēc *the position of* pirms *amata nosaukuma artikula* nav: *the position of Head of Sales*.",
+   "answers": [
+    [
+     "She has been offered the position of Head of Sales.",
+     "She's been offered the position of Head of Sales."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:14"
+  }
+ },
+ "art3-1-014": {
+  "hash": "43eec4b03aef1f57",
+  "gate_key": "adv_art_names | C1 | text | Correct the sentence: Smiths have invited us to their wedding anniversary. | ",
+  "src": "zz-blind-c1-art-names-1.csv:15",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The Smiths have invited us to their wedding anniversary."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2227",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: Smiths have invited us to their wedding anniversary.",
+   "why": "A whole family: *the Smiths*.",
+   "why_lv": "*Visa* ģimene: *the Smiths*.",
+   "answers": [
+    [
+     "The Smiths have invited us to their wedding anniversary."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:15"
+  }
+ },
+ "art3-1-015": {
+  "hash": "ac17578e3951a5bb",
+  "gate_key": "adv_art_names | C1 | text | Correct the sentence: There's the Ms Clark at reception who says she has an appointment. | ",
+  "src": "zz-blind-c1-art-names-1.csv:16",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "There's a Ms Clark at reception who says she has an appointment.",
+     "There is a Ms Clark at reception who says she has an appointment."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2228",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the sentence: There's the Ms Clark at reception who says she has an appointment.",
+   "why": "Someone we do not know: *a* + name: *There's a Ms Clark at reception.*",
+   "why_lv": "Kāds, ko nepazīstam: *a* + vārds: *There's a Ms Clark at reception.*",
+   "answers": [
+    [
+     "There's a Ms Clark at reception who says she has an appointment.",
+     "There is a Ms Clark at reception who says she has an appointment."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:16"
+  }
+ },
+ "art3-1-016": {
+  "hash": "42a1574d511e0759",
+  "gate_key": "adv_art_names | C1 | gap | She used to be ___ nurse, and now she's ___ GP in a small town. | ",
+  "src": "zz-blind-c1-art-names-1.csv:17",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2229",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "She used to be ___ nurse, and now she's ___ GP in a small town.",
+   "why": "A job: *a nurse*; *GP* starts with /dʒ/, so *a GP*.",
+   "why_lv": "*Profesija*: *a nurse; GP* sākas ar /*d*ʒ/, tāpēc *a GP*.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "an",
+    "the"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:17"
+  }
+ },
+ "art3-1-017": {
+  "hash": "7689f594807d4475",
+  "gate_key": "adv_art_names | C1 | gap | So ___ man walks into a bar and orders a glass of milk. | ",
+  "src": "zz-blind-c1-art-names-1.csv:18",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "this"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2230",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "So ___ man walks into a bar and orders a glass of milk.",
+   "why": "In jokes and stories, *this* often introduces a new person: *So this man walks into a bar…* (*a man* is also correct).",
+   "why_lv": "*Jokos* un stāstos *this* bieži ievieš *jaunu* cilvēku: *So this* man *walks into a bar*… (*a* man arī ir *pareizi*).",
+   "answers": [
+    [
+     "this"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "this",
+    "the",
+    "that"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:18"
+  }
+ },
+ "art3-1-018": {
+  "hash": "8c856f9b5744ad8a",
+  "gate_key": "adv_art_names | C1 | gap | We've got two Peter Clarks at work. I mean ___ Peter Clark in sales, not ___ one in IT. | ",
+  "src": "zz-blind-c1-art-names-1.csv:19",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2231",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "We've got two Peter Clarks at work. I mean ___ Peter Clark in sales, not ___ one in IT.",
+   "why": "Two people with one name: *the* + name + description says which one: *the Peter Clark in sales, the one in IT*.",
+   "why_lv": "Divi cilvēki ar vienu vārdu: *the* + vārds + *apraksts pasaka*, kurš: *the Peter Clark in sales, the one in IT*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "—"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:19"
+  }
+ },
+ "art3-1-019": {
+  "hash": "664e0d8f8a7802e4",
+  "gate_key": "adv_art_names | C1 | gap | Her new film stars ___ legendary actor Michael Caine. | ",
+  "src": "zz-blind-c1-art-names-1.csv:20",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2232",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Her new film stars ___ legendary actor Michael Caine.",
+   "why": "A description before a name takes *the*: *the legendary actor Michael Caine*.",
+   "why_lv": "*Apraksts* pirms vārda *prasa the*: *the legendary actor Michael Caine*.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "an"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:20"
+  }
+ },
+ "art3-1-020": {
+  "hash": "5c062a1c364e3e4b",
+  "gate_key": "adv_art_names | C1 | gap | He's been given ___ role of ___ team leader. | ",
+  "src": "zz-blind-c1-art-names-1.csv:21",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2233",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "He's been given ___ role of ___ team leader.",
+   "why": "*the role of* + job title without an article: *the role of team leader*.",
+   "why_lv": "*the role of + amata nosaukums* bez *artikula*: *the role of team leader*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "—",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:21"
+  }
+ },
+ "art3-1-021": {
+  "hash": "c405e4f74fcb2551",
+  "gate_key": "adv_art_names | C1 | gap | Is that ___ Rolex? It must have cost ___ fortune. | ",
+  "src": "zz-blind-c1-art-names-1.csv:22",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2234",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Is that ___ Rolex? It must have cost ___ fortune.",
+   "why": "*a Rolex* = one watch made by Rolex. *cost a fortune* = cost a lot.",
+   "why_lv": "*a Rolex* = viens *Rolex pulkstenis.* *cost a fortune* = maksāt ļoti dārgi.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "an",
+    "—"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:22"
+  }
+ },
+ "art3-1-022": {
+  "hash": "2ba9bc148e380bca",
+  "gate_key": "adv_art_names | C1 | gap | At 34, our CEO is ___ youngest in the industry, and she's ___ economist by training. | ",
+  "src": "zz-blind-c1-art-names-1.csv:23",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2235",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "At 34, our CEO is ___ youngest in the industry, and she's ___ economist by training.",
+   "why": "*the* + superlative: *the youngest*. A job or training: *an economist*.",
+   "why_lv": "*the* + pārākā pakāpe: *the youngest*. *Profesija* vai izglītība: *an economist*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "an",
+    "a"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:23"
+  }
+ },
+ "art3-1-023": {
+  "hash": "f4f83287172c09db",
+  "gate_key": "adv_art_names | C1 | gap | If you want to know about the old days, ask ___ Taylors. They've lived on this street for forty years. | ",
+  "src": "zz-blind-c1-art-names-1.csv:24",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2236",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "If you want to know about the old days, ask ___ Taylors. They've lived on this street for forty years.",
+   "why": "A whole family: *the Taylors*.",
+   "why_lv": "*Visa* ģimene: *the Taylors*.",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "—"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:24"
+  }
+ },
+ "art3-1-024": {
+  "hash": "fe45935ec24d8ee4",
+  "gate_key": "adv_art_names | C1 | order | Put the words in order. | there's a dr lee on the phone for you",
+  "src": "zz-blind-c1-art-names-1.csv:25",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "there's a dr lee on the phone for you",
+   "also": [
+    "there's a dr lee for you on the phone"
+   ]
+  },
+  "item": {
+   "id": "c-2237",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a* + name = someone we do not know: *There's a Dr Lee on the phone.*",
+   "why_lv": "*a* + vārds = kāds, ko nepazīstam: *There's a Dr Lee on the phone.*",
+   "sentence": "there's a dr lee on the phone for you",
+   "answers": [
+    [
+     "there's a dr lee on the phone for you",
+     "there's a dr lee for you on the phone"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:25"
+  }
+ },
+ "art3-1-025": {
+  "hash": "56378909af053d42",
+  "gate_key": "adv_art_names | C1 | order | Put the words in order. | she has been appointed head of the department",
+  "src": "zz-blind-c1-art-names-1.csv:26",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "she has been appointed head of the department",
+   "also": []
+  },
+  "item": {
+   "id": "c-2238",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "The only person in a position: no article (or *the*): *appointed head of the department*.",
+   "why_lv": "Vienīgais cilvēks amatā: bez *artikula* (vai *the*): *appointed head of the department*.",
+   "sentence": "she has been appointed head of the department",
+   "answers": [
+    [
+     "she has been appointed head of the department"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:26"
+  }
+ },
+ "art3-1-026": {
+  "hash": "11baa8a4e68629b0",
+  "gate_key": "adv_art_names | C1 | order | Put the words in order. | so this guy walks into a café with a parrot",
+  "src": "zz-blind-c1-art-names-1.csv:27",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "so this guy walks into a café with a parrot",
+   "also": [
+    "so this guy with a parrot walks into a café"
+   ]
+  },
+  "item": {
+   "id": "c-2239",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "In a story, *this* introduces a new person: *So this guy walks into a café…*",
+   "why_lv": "Stāstā *this* ievieš *jaunu* cilvēku: *So this guy walks into a caf*é…",
+   "sentence": "so this guy walks into a café with a parrot",
+   "answers": [
+    [
+     "so this guy walks into a café with a parrot",
+     "so this guy with a parrot walks into a café"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:27"
+  }
+ },
+ "art3-1-027": {
+  "hash": "f6417e300596291a",
+  "gate_key": "adv_art_names | C1 | match | Match each sentence with its meaning. | There's a Mr Brown at the door. = someone I don't know ; The Browns are at the door. = the whole family ; Is that the Mr Brown, the famous chef? = the well-known one",
+  "src": "zz-blind-c1-art-names-1.csv:28",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "There's a Mr Brown at the door.",
+     "someone I don't know"
+    ],
+    [
+     "The Browns are at the door.",
+     "the whole family"
+    ],
+    [
+     "Is that the Mr Brown, the famous chef?",
+     "the well-known one"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2240",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "why": "*a* + name: someone unknown; *the* + name + *-s*: a family; stressed *the* + name: the famous one.",
+   "why_lv": "*a* + vārds: kāds nepazīstams; *the* + uzvārds + *-s*: ģimene; uzsvērts *the* + vārds: slavenais.",
+   "pairs": [
+    [
+     "There's a Mr Brown at the door.",
+     "someone I don't know"
+    ],
+    [
+     "The Browns are at the door.",
+     "the whole family"
+    ],
+    [
+     "Is that the Mr Brown, the famous chef?",
+     "the well-known one"
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-c1-art-names-1.csv:28"
+  }
+ }
+}

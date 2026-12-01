@@ -1,0 +1,314 @@
+[
+{
+"id": "art1-2-001",
+"answer": "She's on a 8-hour shift at the hospital today.",
+"other_correct": "",
+"wrong_options_that_fit": "Speakers who say 'haitch' (Irish, some British English) say 'a HR manager', so for them option 1 also looks wrong; minor.",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-002",
+"answer": "an",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance. 'one' is a weak distractor.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-003",
+"answer": "an",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-004",
+"answer": "a",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-005",
+"answer": "Could you send me an URL for the booking page?",
+"other_correct": "",
+"wrong_options_that_fit": "'an URL' is correct for speakers who pronounce URL as 'earl' (a minority but attested, incl. some style guides); the key option is not unambiguously wrong.",
+"instruction_problem": "",
+"level_problem": "Acceptable C1 (abbreviation pronunciation), but the 'earl' pronunciation makes it debatable.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-006",
+"answer": "one",
+"other_correct": "",
+"wrong_options_that_fit": "'a': 'I ordered a pizza, not two!' is also heard in informal English (less natural than 'one', but not wrong).",
+"instruction_problem": "'not two' gives away the number contrast; without it 'a' and 'one' both fit.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-007",
+"answer": "Every year an European city becomes the capital of culture.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": "'the capital of culture' is unidiomatic; normally 'the European Capital of Culture' / 'a capital of culture'."
+},
+{
+"id": "art1-2-008",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Fine for C1 (initialism), though a B2 learner could solve it.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-009",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-010",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance. 'one' starting with /w/ is B1-B2 material.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-011",
+"answer": [
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-012",
+"answer": [
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-013",
+"answer": "I've booked a one-week holiday in a European city.",
+"other_correct": [
+"I have booked a one-week holiday in a European city."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Both errors are the same standard sound rule; B1-B2.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-014",
+"answer": "He's an MP and a university lecturer.",
+"other_correct": [
+"He is an MP and a university lecturer."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-015",
+"answer": "We need a week or two to decide.",
+"other_correct": [
+"We need one or two weeks to decide.",
+"We need a week or two weeks to decide. (awkward)",
+"We need one week or two weeks to decide. (awkward)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'one week or two' is unidiomatic but not clearly ungrammatical; many learners would rewrite as 'one or two weeks', which is correct and must be accepted."
+},
+{
+"id": "art1-2-016",
+"answer": [
+"an",
+"an"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Both gaps need the same card ('an'); unclear whether a card can be used twice. The '—' card is a non-believable distractor.",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-017",
+"answer": [
+"an",
+"a"
+],
+"other_correct": [
+[
+"an",
+"one"
+]
+],
+"wrong_options_that_fit": "'one' in gap 2 ('at one university in Madrid') is grammatical though odd without contrast; minor.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-018",
+"answer": [
+"one",
+"an"
+],
+"other_correct": [
+[
+"a",
+"an"
+]
+],
+"wrong_options_that_fit": "'a' in gap 1: 'I asked for a sandwich, not two' is informal but heard (less natural).",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-019",
+"answer": [
+"an",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-020",
+"answer": [
+"a",
+"a"
+],
+"other_correct": [
+[
+"one",
+"a"
+]
+],
+"wrong_options_that_fit": "'one U-turn' grammatical though odd; minor.",
+"instruction_problem": "Both gaps need 'a': card reuse not stated.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-021",
+"answer": [
+"a",
+"of"
+],
+"other_correct": "",
+"wrong_options_that_fit": "'the' in gap 1 ('the friend of my sister's') is grammatical though marked; minor.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Topic drift: this tests the double genitive, not a/an/one; 'an' card is a non-believable distractor."
+},
+{
+"id": "art1-2-022",
+"answer": [
+"An",
+"a"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Capitalised cards give away which card goes in gap 1.",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+},
+{
+"id": "art1-2-023",
+"answer": "he was offered a one-year contract at an NGO",
+"other_correct": [
+"at an NGO he was offered a one-year contract (fronted, less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "art1-2-024",
+"answer": "it was such an honour to work with a unique team",
+"other_correct": [
+"it was an honour to work with such a unique team (equally natural and correct)",
+"to work with such a unique team was an honour (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Two equally natural orders; the second ('an honour ... such a unique team') must be accepted."
+},
+{
+"id": "art1-2-025",
+"answer": "one evening an old friend of mine knocked on the door",
+"other_correct": [
+"an old friend of mine knocked on the door one evening (equally natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "End-position 'one evening' is fully natural and must be accepted."
+},
+{
+"id": "art1-2-026",
+"answer": [
+[
+"She works as an",
+"HR manager in a bank."
+],
+[
+"He's training to be a",
+"UN interpreter."
+],
+[
+"We spent the night in an",
+"18th-century inn."
+],
+[
+"They've bought a",
+"one-bedroom flat in Riga."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "'haitch' speakers say 'a HR manager'; minor.",
+"instruction_problem": "",
+"level_problem": "A B1 learner who knows the a/an-by-sound rule solves this; no C1 nuance.",
+"sense_problem": ""
+}
+]

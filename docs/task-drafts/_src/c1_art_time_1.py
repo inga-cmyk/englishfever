@@ -92,7 +92,7 @@ gp(T, L, 4, "You can contact us by ___ email or by ___ phone.", "— / —",
 gp(T, L, 4, "Don't worry, I'll have it finished by ___ afternoon.", "the",
    "Only *by the afternoon* (*by afternoon* is not used).",
    "Tikai *by the afternoon* (*by afternoon* nelieto).",
-   bank=["the", "—", "an"])
+   bank=["the", "a", "an"])
 gp(T, L, 4, "My grandparents always went to church at ___ Christmas and at ___ Easter.", "— / —",
    "Holidays have no article: *at Christmas, at Easter*.",
    "Svētkiem artikula nav: *at Christmas, at Easter*.",

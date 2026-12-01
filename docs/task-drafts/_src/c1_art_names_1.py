@@ -19,7 +19,7 @@ mc(T, L, 4, "Choose the correct option: She's ___ project manager at a big IT fi
    "One of several people with that job: *a project manager*. *the* or no article only for the one person in that position (*head of the company*).",
    "Viens no vairākiem ar šo amatu: *a project manager*. *the* vai bez artikula tikai vienīgajam šajā amatā (*head of the company*).")
 mc(T, L, 4, "Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely?", "the",
-   ["a", "an"],
+   ["a", "this"],
    "A stressed *the* /ðiː/ before a name = the famous person with that name: *THE Paul McCartney?*",
    "Uzsvērts *the* /ðiː/ pirms vārda = slavenais cilvēks ar šo vārdu: *THE Paul McCartney?*")
 mc(T, L, 4, "Which sentence has a mistake?", "Late Queen Elizabeth was on the throne for seventy years.",

@@ -1,0 +1,22 @@
+[
+{
+"id": "art-final2-001",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "a (marginal: 'a Paul McCartney' = someone called Paul McCartney, possible but less natural); this (only if pointing at a photo, unnatural)",
+"instruction_problem": "No clear signal which Paul McCartney is meant (the famous one vs a namesake), so the answer depends on interpretation. Instruction is only 'Choose the correct option'.",
+"level_problem": "C1 point (stressed 'the' for the famous one) is fine, but 'this' is an easy distractor.",
+"sense_problem": "'a' is a believable and arguably acceptable reading, so the task is ambiguous."
+},
+{
+"id": "art-final2-002",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction line ('Fill the gap'); no hint of language beyond the sentence. 'by afternoon' (no article) is also correct but there is no blank card for it. Cards a/an are trivially wrong.",
+"level_problem": "Too easy for C1: single article choice 'by the afternoon', a basic A2/B1 point, nothing about use or nuance.",
+"sense_problem": "'a' and 'an' are not believable mistakes ('by an afternoon' is just nonsense); 'an' before a vowel sound is a pure form trap."
+}
+]

@@ -889,6 +889,8 @@ def revise(original):
         report_fix(_base, **_ch)
     # learners' flags, 29 November: a mixed conditional (*If I hadn't changed my career, I wouldn't be working there now*) is a
     # correct answer to "imagine you had not made it": the result may be in the past or now (agent proposal, 29 November)
+    # word order with the people swapped is also right (teacher, 2 December: c-0896 and the order-task check)
+    report_fix('rq-B12-3c', answers=[['he asked if I had finished the report', 'I asked if he had finished the report']])
     report_fix('ct-B21-6a',
         must=[[r"\bif\b[^.]*\b(had|hadn't)\b|\bif\b[^.]*\b\w+'d\s+\w+|^\s*had\s+\w+\s+not\b", "The decision you did not make: *If I hadn't …* (or *If I had …* and the other choice)", "Lēmums, ko nepieņēmi: *If I hadn't …* (vai *If I had …* un otra izvēle)"],
               [r"\b(would|wouldn't|could|couldn't|might)\s+(not\s+)?\w+|'d\s+(not\s+)?\w+",

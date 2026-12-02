@@ -8608,7 +8608,7 @@
   },
   {
    "id": "irregular_plurals",
-   "label": "Irregular plurals (children, people, men, teeth)",
+   "label": "Plurals (buses, cities, children, people)",
    "area": "nouns",
    "levels": [
     "A2.1",
@@ -8830,7 +8830,11 @@
      ]
     }
    },
-   "card": "A2"
+   "card": "A2",
+   "aka": [
+    "Irregular plurals (children, people, men, teeth)",
+    "Irregular plurals"
+   ]
   },
   {
    "id": "prep_time_place",
@@ -13278,7 +13282,96 @@
      "*one* stresses the number: *It took one whole hour!*"
     ],
     "signals": "*only, just, half, a week, of mine, the other, another, one day*",
-    "example": "*I'll be ready in a minute. Not one minute, obviously.*"
+    "example": "*I'll be ready in a minute. Not one minute, obviously.*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Form",
+       "Example"
+      ],
+      "rows": [
+       [
+        "The sound decides, not the letter",
+        "*a* before a consonant sound, also /j/ and /w/ (*u, eu, one*); *an* before a vowel sound, also a silent *h*",
+        "*It's [[a]] useful tip and [[an]] honest one.*"
+       ],
+       [
+        "Letters and numbers",
+        "say it aloud: letters one by one (*an SMS, a PDF*), a word (*a NASA project*), a number (*an 80-year-old, a 9-to-5 job*)",
+        "*She sent me [[an]] SMS with [[a]] PDF attached.*"
+       ],
+       [
+        "Amounts, and a friend of mine",
+        "*a / an*, not *one*: *twice a year, half an hour, 3 euros a kilo, a colleague of mine*",
+        "*My dentist wants to see me twice [[a]] year. I see her once [[a]] decade.*"
+       ],
+       [
+        "One, not a",
+        "only one, not two or more; *one … the other / another*; *one day, one evening* (we do not say which)",
+        "*I have two cats: [[one]] sleeps all day, [[the other]] sleeps all night.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "I've got [[an]] USB stick somewhere.",
+       "I've got [[a]] USB stick somewhere."
+      ],
+      [
+       "Check [[a]] FAQ page first.",
+       "Check [[an]] FAQ page first."
+      ],
+      [
+       "I go swimming three times [[one]] week.",
+       "I go swimming three times [[a]] week."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "I asked for [[one]] spoon of sugar, not three.",
+        "Just [[one]] more episode, then bed."
+       ],
+       "s": [
+        "not two",
+        "only",
+        "just"
+       ],
+       "t": "*one* stresses the number: one, not more"
+      },
+      {
+       "ex": [
+        "[[One]] morning the coffee machine simply refused to work."
+       ],
+       "s": [
+        "one day",
+        "one morning",
+        "one evening"
+       ],
+       "t": "A day or time in a story, without saying which"
+      },
+      {
+       "ex": [
+        "[[A]] neighbour [[of]] mine grows tomatoes on the roof."
+       ],
+       "s": [
+        "of mine",
+        "of yours",
+        "of my brother's"
+       ],
+       "t": "One of the people we know"
+      }
+     ],
+     "watch": [
+      "*an historic day* is old-fashioned: today the *h* is said, so *[[a]] historic day*.",
+      "In an amount, *a* is normal; *one* only to compare: *It costs 4 euros [[a]] kilo.* · *[[One]] kilo is enough, not two.*"
+     ]
+    },
+    "watch": [
+     "*an historic day* is old-fashioned: today the *h* is said, so *[[a]] historic day*.",
+     "In an amount, *a* is normal; *one* only to compare: *It costs 4 euros [[a]] kilo.* · *[[One]] kilo is enough, not two.*"
+    ]
    },
    "rule_lv": {
     "form": [
@@ -13290,7 +13383,97 @@
     "use": [
      "**one** *uzsver* skaitu: **It took one whole hour*!*"
     ],
-    "signals": "*only, just, half, a week, of mine, the other, another, one day*"
+    "signals": "*only, just, half, a week, of mine, the other, another, one day*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Forma",
+       "Piemērs"
+      ],
+      "rows": [
+       [
+        "Izšķir skaņa, nevis burts",
+        "*a* pirms līdzskaņa skaņas, arī /j/ un /w/ (*u, eu, one*); *an* pirms patskaņa skaņas, arī ar mēmu *h*",
+        "*It's [[a]] useful tip and [[an]] honest one.*"
+       ],
+       [
+        "Burti un skaitļi",
+        "pasaki skaļi: burti pa vienam (*an SMS, a PDF*), kā vārds (*a NASA project*), skaitlis (*an 80-year-old, a 9-to-5 job*)",
+        "*She sent me [[an]] SMS with [[a]] PDF attached.*"
+       ],
+       [
+        "Daudzumi un a friend of mine",
+        "*a / an*, nevis *one*: *twice a year, half an hour, 3 euros a kilo, a colleague of mine*",
+        "*My dentist wants to see me twice [[a]] year. I see her once [[a]] decade.*"
+       ],
+       [
+        "One, nevis a",
+        "tieši viens, ne divi vai vairāk; *one … the other / another*; *one day, one evening* (nesakām, kurā)",
+        "*I have two cats: [[one]] sleeps all day, [[the other]] sleeps all night.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "I've got [[an]] USB stick somewhere.",
+       "I've got [[a]] USB stick somewhere."
+      ],
+      [
+       "Check [[a]] FAQ page first.",
+       "Check [[an]] FAQ page first."
+      ],
+      [
+       "I go swimming three times [[one]] week.",
+       "I go swimming three times [[a]] week.",
+       "Latviski saka \"trīs reizes nedēļā\" bez skaitļa; angliski vajag *a week*, nevis *one week*."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "I asked for [[one]] spoon of sugar, not three.",
+        "Just [[one]] more episode, then bed."
+       ],
+       "s": [
+        "not two",
+        "only",
+        "just"
+       ],
+       "t": "*one* uzsver skaitu: viens, ne vairāk"
+      },
+      {
+       "ex": [
+        "[[One]] morning the coffee machine simply refused to work."
+       ],
+       "s": [
+        "one day",
+        "one morning",
+        "one evening"
+       ],
+       "t": "Kāda diena vai laiks stāstā, nesakot, kurš"
+      },
+      {
+       "ex": [
+        "[[A]] neighbour [[of]] mine grows tomatoes on the roof."
+       ],
+       "s": [
+        "of mine",
+        "of yours",
+        "of my brother's"
+       ],
+       "t": "Viens no cilvēkiem, ko pazīstam"
+      }
+     ],
+     "watch": [
+      "*an historic day* ir vecmodīgi: mūsdienās *h* izrunā, tāpēc *[[a]] historic day*.",
+      "Daudzumos parasti lieto *a*; *one* tikai salīdzinot: *It costs 4 euros [[a]] kilo.* · *[[One]] kilo is enough, not two.*"
+     ]
+    },
+    "watch": [
+     "*an historic day* ir vecmodīgi: mūsdienās *h* izrunā, tāpēc *[[a]] historic day*.",
+     "Daudzumos parasti lieto *a*; *one* tikai salīdzinot: *It costs 4 euros [[a]] kilo.* · *[[One]] kilo is enough, not two.*"
+    ]
    },
    "card": "C1"
   },
@@ -13314,7 +13497,96 @@
      "*the* + plural or uncountable = a particular group: *The computers have arrived.*"
     ],
     "signals": "*only one, in general, a kind of, a cup of*",
-    "example": "*I don't drink coffee. I'll have a coffee, though.*"
+    "example": "*I don't drink coffee. I'll have a coffee, though.*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Form",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Only one of it",
+        "*the*: *the sky, the sun, the internet, the environment, the future*; also general places: *the countryside, the seaside*",
+        "*Nobody reads [[the]] small print on [[the]] internet.*"
+       ],
+       [
+        "One kind of it",
+        "*a / an* + adjective: *a cloudless sky, a brighter future, a mild climate*",
+        "*My grandad still hopes for [[a]] quieter internet.*"
+       ],
+       [
+        "The idea in general",
+        "no article with an uncountable or plural noun: *music, sleep, cats, tomatoes*",
+        "*[[Sleep]] doesn't solve problems, but neither does [[coffee]].*"
+       ],
+       [
+        "A whole class of things",
+        "*the* + singular in facts and history, or a plural with no article; not *a* + singular",
+        "*[[The]] dishwasher saved more marriages than any therapist.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "[[The]] money cannot buy happiness.",
+       "[[Money]] cannot buy happiness."
+      ],
+      [
+       "[[A]] tiger is in danger of dying out.",
+       "[[The]] tiger is in danger of dying out."
+      ],
+      [
+       "We need [[a]] good weather for the picnic.",
+       "We need [[good weather]] for the picnic."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "I have [[experience]] in sales, and my last job was quite [[an]] experience.",
+        "I don't drink [[coffee]] at night. Well, maybe [[a]] coffee."
+       ],
+       "s": [
+        "a cup of",
+        "an event",
+        "in general"
+       ],
+       "t": "One word, two meanings: in general (no article) or one cup, one event (*a / an*)"
+      },
+      {
+       "ex": [
+        "[[A]] hammock is [[a]] bed that does not want you to get up."
+       ],
+       "s": [
+        "is a kind of",
+        "is a tool for",
+        "is a type of"
+       ],
+       "t": "Saying what something is"
+      },
+      {
+       "ex": [
+        "[[The]] biscuits in the blue tin are not for guests."
+       ],
+       "s": [
+        "the … in",
+        "the … we bought",
+        "the … on the table"
+       ],
+       "t": "A group we know: *the* + plural or uncountable"
+      }
+     ],
+     "watch": [
+      "*the* + adjective for a group of people, with a plural verb: *[[the]] rich, [[the]] unemployed*",
+      "*space* (= the universe) has no article: *a trip into [[space]]*; *the space* = a particular place: *[[the]] space under the stairs*"
+     ]
+    },
+    "watch": [
+     "*the* + adjective for a group of people, with a plural verb: *[[the]] rich, [[the]] unemployed*",
+     "*space* (= the universe) has no article: *a trip into [[space]]*; *the space* = a particular place: *[[the]] space under the stairs*"
+    ]
    },
    "rule_lv": {
     "form": [
@@ -13328,7 +13600,97 @@
     "use": [
      "**the** + daudzskaitlis vai neskaitāms lietvārds = konkrēta *grupa*: **The computers have arrived*.*"
     ],
-    "signals": "*only one, in general, a kind of, a cup of*"
+    "signals": "*only one, in general, a kind of, a cup of*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Forma",
+       "Piemērs"
+      ],
+      "rows": [
+       [
+        "Tas ir tikai viens",
+        "*the*: *the sky, the sun, the internet, the environment, the future*; arī vispārīgas vietas: *the countryside, the seaside*",
+        "*Nobody reads [[the]] small print on [[the]] internet.*"
+       ],
+       [
+        "Viens tā veids",
+        "*a / an* + īpašības vārds: *a cloudless sky, a brighter future, a mild climate*",
+        "*My grandad still hopes for [[a]] quieter internet.*"
+       ],
+       [
+        "Jēdziens vispār",
+        "bez artikula ar neskaitāmu vai daudzskaitļa lietvārdu: *music, sleep, cats, tomatoes*",
+        "*[[Sleep]] doesn't solve problems, but neither does [[coffee]].*"
+       ],
+       [
+        "Visa lietu grupa",
+        "*the* + vienskaitlis faktos un vēsturē vai daudzskaitlis bez artikula; nevis *a* + vienskaitlis",
+        "*[[The]] dishwasher saved more marriages than any therapist.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "[[The]] money cannot buy happiness.",
+       "[[Money]] cannot buy happiness.",
+       "Latviešu valodā artikula nav, tāpēc *the* liek par daudz; par naudu vispār: bez artikula."
+      ],
+      [
+       "[[A]] tiger is in danger of dying out.",
+       "[[The]] tiger is in danger of dying out."
+      ],
+      [
+       "We need [[a]] good weather for the picnic.",
+       "We need [[good weather]] for the picnic."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "I have [[experience]] in sales, and my last job was quite [[an]] experience.",
+        "I don't drink [[coffee]] at night. Well, maybe [[a]] coffee."
+       ],
+       "s": [
+        "a cup of",
+        "an event",
+        "in general"
+       ],
+       "t": "Viens vārds, divas nozīmes: vispār (bez artikula) vai viena tase, viens notikums (*a / an*)"
+      },
+      {
+       "ex": [
+        "[[A]] hammock is [[a]] bed that does not want you to get up."
+       ],
+       "s": [
+        "is a kind of",
+        "is a tool for",
+        "is a type of"
+       ],
+       "t": "Pasakām, kas kaut kas ir"
+      },
+      {
+       "ex": [
+        "[[The]] biscuits in the blue tin are not for guests."
+       ],
+       "s": [
+        "the … in",
+        "the … we bought",
+        "the … on the table"
+       ],
+       "t": "Grupa, ko zinām: *the* + daudzskaitlis vai neskaitāms lietvārds"
+      }
+     ],
+     "watch": [
+      "*the* + īpašības vārds cilvēku grupai, darbības vārds daudzskaitlī: *[[the]] rich, [[the]] unemployed*",
+      "*space* (= kosmoss) bez artikula: *a trip into [[space]]*; *the space* = konkrēta vieta: *[[the]] space under the stairs*"
+     ]
+    },
+    "watch": [
+     "*the* + īpašības vārds cilvēku grupai, darbības vārds daudzskaitlī: *[[the]] rich, [[the]] unemployed*",
+     "*space* (= kosmoss) bez artikula: *a trip into [[space]]*; *the space* = konkrēta vieta: *[[the]] space under the stairs*"
+    ]
    },
    "card": "C1"
   },
@@ -13351,7 +13713,83 @@
      "*the* says which one; *a* says one of many or one we do not know."
     ],
     "signals": "*a + job, head of, the role of, the Johnsons, a Picasso, this guy*",
-    "example": "*My cat thinks he's a Picasso. The walls disagree.*"
+    "example": "*My cat thinks he's a Picasso. The walls disagree.*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Form",
+       "Example"
+      ],
+      "rows": [
+       [
+        "A job",
+        "*a / an* + job",
+        "*He's [[an]] accountant, but only on weekdays.*"
+       ],
+       [
+        "The only one in a role",
+        "*the* or no article after *be, become, elect, appoint*; no article after *the role / post / position of*",
+        "*Last week she was appointed [[head]] of design.*"
+       ],
+       [
+        "The with names",
+        "a whole family (*the Parkers*), one of two with the same name, the famous one (stressed), a description before the name (*the late …, the young …*)",
+        "*[[The]] Parkers have three dogs and no sofa.*"
+       ],
+       [
+        "A with names",
+        "someone we do not know (*a Ms Grant*), someone like a famous person (*a Shakespeare*), a product or a work of art (*a Ford, a Monet*)",
+        "*There is [[a]] Ms Grant on the phone for you.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "He was given the role of [[the]] team captain.",
+       "He was given the role of [[team captain]]."
+      ],
+      [
+       "We're having dinner with [[Lewises]] tonight.",
+       "We're having dinner with [[the Lewises]] tonight."
+      ],
+      [
+       "I've always wanted to own [[the]] Porsche.",
+       "I've always wanted to own [[a]] Porsche."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "So [[this]] man walks into a bakery and asks for a shoe."
+       ],
+       "s": [
+        "so this guy",
+        "this woman",
+        "and then"
+       ],
+       "t": "Telling a story: *this* for someone new, instead of *a*"
+      },
+      {
+       "ex": [
+        "Of all the routes, this one is [[(the)]] quickest.",
+        "She is [[the]] most patient person I know."
+       ],
+       "s": [
+        "the best",
+        "the cheapest",
+        "(the) quickest"
+       ],
+       "t": "*the* + superlative; with no noun after it, *the* can go in speech"
+      }
+     ],
+     "watch": [
+      "A title before a name has no article: *[[Doctor]] Patel, [[President]] Clark*; but *[[the]] doctor, [[the]] president*"
+     ]
+    },
+    "watch": [
+     "A title before a name has no article: *[[Doctor]] Patel, [[President]] Clark*; but *[[the]] doctor, [[the]] president*"
+    ]
    },
    "rule_lv": {
     "form": [
@@ -13364,7 +13802,84 @@
     "use": [
      "**the** *pasaka*, kurš tieši; **a**: viens no daudziem vai kāds, ko nepazīstam."
     ],
-    "signals": "*a + job, head of, the role of, the Johnsons, a Picasso, this guy*"
+    "signals": "*a + job, head of, the role of, the Johnsons, a Picasso, this guy*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Forma",
+       "Piemērs"
+      ],
+      "rows": [
+       [
+        "Profesija",
+        "*a / an* + profesija",
+        "*He's [[an]] accountant, but only on weekdays.*"
+       ],
+       [
+        "Vienīgais šajā amatā",
+        "*the* vai bez artikula pēc *be, become, elect, appoint*; bez artikula pēc *the role / post / position of*",
+        "*Last week she was appointed [[head]] of design.*"
+       ],
+       [
+        "The ar vārdiem",
+        "visa ģimene (*the Parkers*), viens no diviem ar vienu vārdu, slavenais (uzsvērts), apraksts pirms vārda (*the late …, the young …*)",
+        "*[[The]] Parkers have three dogs and no sofa.*"
+       ],
+       [
+        "A ar vārdiem",
+        "kāds, ko nepazīstam (*a Ms Grant*), kāds līdzīgs slavenībai (*a Shakespeare*), izstrādājums vai mākslas darbs (*a Ford, a Monet*)",
+        "*There is [[a]] Ms Grant on the phone for you.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "He was given the role of [[the]] team captain.",
+       "He was given the role of [[team captain]]."
+      ],
+      [
+       "We're having dinner with [[Lewises]] tonight.",
+       "We're having dinner with [[the Lewises]] tonight.",
+       "Latviski saka \"ar Lūisiem\"; angliski visa ģimene ir *the* + uzvārds + *-s*."
+      ],
+      [
+       "I've always wanted to own [[the]] Porsche.",
+       "I've always wanted to own [[a]] Porsche."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "So [[this]] man walks into a bakery and asks for a shoe."
+       ],
+       "s": [
+        "so this guy",
+        "this woman",
+        "and then"
+       ],
+       "t": "Stāsts: *this* par kādu jaunu, *a* vietā"
+      },
+      {
+       "ex": [
+        "Of all the routes, this one is [[(the)]] quickest.",
+        "She is [[the]] most patient person I know."
+       ],
+       "s": [
+        "the best",
+        "the cheapest",
+        "(the) quickest"
+       ],
+       "t": "*the* + pārākā pakāpe; ja aiz tās nav lietvārda, sarunā *the* var izlaist"
+      }
+     ],
+     "watch": [
+      "Titulam pirms vārda artikula nav: *[[Doctor]] Patel, [[President]] Clark*; bet *[[the]] doctor, [[the]] president*"
+     ]
+    },
+    "watch": [
+     "Titulam pirms vārda artikula nav: *[[Doctor]] Patel, [[President]] Clark*; bet *[[the]] doctor, [[the]] president*"
+    ]
    },
    "card": "C1"
   },
@@ -13387,7 +13902,83 @@
      "*the* when we say which day, season or time we mean."
     ],
     "signals": "*on Monday, a Monday, the Monday after, in (the) summer, at midnight, all morning, by bus*",
-    "example": "*I go to work by bike. Well, by bus. OK, by car.*"
+    "example": "*I go to work by bike. Well, by bus. OK, by car.*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Form",
+       "Example"
+      ],
+      "rows": [
+       [
+        "Days, months, holidays",
+        "no article: *on Friday, in March, at Christmas*; *a Friday* = one of many; *the Friday before the wedding* = a particular one",
+        "*My birthday is on [[a]] Sunday this year, so nobody can say they are busy.*"
+       ],
+       [
+        "Seasons and years",
+        "*in winter* or *in the winter*; *the* when we say which: *the winter of 2010*",
+        "*In [[the]] summer of 2018 I learned to surf. Badly.*"
+       ],
+       [
+        "Times of day",
+        "no article: *at night, at noon, at midnight, at dawn, by midday*; but *in the morning, in the evening*",
+        "*I'm a morning person: up at [[dawn]], tired by [[noon]].*"
+       ],
+       [
+        "Transport and messages",
+        "*by* + no article: *by bus, by train, by email*; with *on, in, take*: an article: *on the bus, in my car, take a taxi*",
+        "*I sent it [[by]] email, then [[by]] post, then I gave up and phoned.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "We met on [[the]] Christmas Eve.",
+       "We met on [[Christmas Eve]]."
+      ],
+      [
+       "I came [[by the]] train.",
+       "I came [[by]] train."
+      ],
+      [
+       "It was [[the]] cold Monday in January, and nothing worked.",
+       "It was [[a]] cold Monday in January, and nothing worked."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "It was [[a]] Christmas nobody wanted to repeat.",
+        "That was [[a]] week to remember."
+       ],
+       "s": [
+        "It was a …",
+        "a … I'll never forget",
+        "a … to remember"
+       ],
+       "t": "A special time with a description: *a / an*"
+      },
+      {
+       "ex": [
+        "I've been on hold [[all]] morning."
+       ],
+       "s": [
+        "all morning",
+        "all day",
+        "all week"
+       ],
+       "t": "The whole time: *all* + no article"
+      }
+     ],
+     "watch": [
+      "*in [[the]] New Year* = early next year; *at [[New Year]]* = around 31 December and 1 January"
+     ]
+    },
+    "watch": [
+     "*in [[the]] New Year* = early next year; *at [[New Year]]* = around 31 December and 1 January"
+    ]
    },
    "rule_lv": {
     "form": [
@@ -13400,7 +13991,83 @@
     "use": [
      "**the**, ja sakām, kuru dienu, *gadalaiku* vai laiku domājam."
     ],
-    "signals": "*on Monday, a Monday, the Monday after, in* (*the*) *summer, at midnight, all morning, by bus*"
+    "signals": "*on Monday, a Monday, the Monday after, in* (*the*) *summer, at midnight, all morning, by bus*",
+    "v2": {
+     "choice": {
+      "stack": "rows",
+      "cols": [
+       "Forma",
+       "Piemērs"
+      ],
+      "rows": [
+       [
+        "Dienas, mēneši, svētki",
+        "bez artikula: *on Friday, in March, at Christmas*; *a Friday* = viena no daudzām; *the Friday before the wedding* = konkrēta",
+        "*My birthday is on [[a]] Sunday this year, so nobody can say they are busy.*"
+       ],
+       [
+        "Gadalaiki un gadi",
+        "*in winter* vai *in the winter*; *the*, ja sakām, kurš: *the winter of 2010*",
+        "*In [[the]] summer of 2018 I learned to surf. Badly.*"
+       ],
+       [
+        "Diennakts laiki",
+        "bez artikula: *at night, at noon, at midnight, at dawn, by midday*; bet *in the morning, in the evening*",
+        "*I'm a morning person: up at [[dawn]], tired by [[noon]].*"
+       ],
+       [
+        "Transports un ziņas",
+        "*by* + bez artikula: *by bus, by train, by email*; ar *on, in, take*: artikuls: *on the bus, in my car, take a taxi*",
+        "*I sent it [[by]] email, then [[by]] post, then I gave up and phoned.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "We met on [[the]] Christmas Eve.",
+       "We met on [[Christmas Eve]]."
+      ],
+      [
+       "I came [[by the]] train.",
+       "I came [[by]] train."
+      ],
+      [
+       "It was [[the]] cold Monday in January, and nothing worked.",
+       "It was [[a]] cold Monday in January, and nothing worked."
+      ]
+     ],
+     "uses": [
+      {
+       "ex": [
+        "It was [[a]] Christmas nobody wanted to repeat.",
+        "That was [[a]] week to remember."
+       ],
+       "s": [
+        "It was a …",
+        "a … I'll never forget",
+        "a … to remember"
+       ],
+       "t": "Īpašs laiks ar aprakstu: *a / an*"
+      },
+      {
+       "ex": [
+        "I've been on hold [[all]] morning."
+       ],
+       "s": [
+        "all morning",
+        "all day",
+        "all week"
+       ],
+       "t": "Viss laiks: *all* + bez artikula"
+      }
+     ],
+     "watch": [
+      "*in [[the]] New Year* = nākamā gada sākumā; *at [[New Year]]* = ap 31. decembri un 1. janvāri"
+     ]
+    },
+    "watch": [
+     "*in [[the]] New Year* = nākamā gada sākumā; *at [[New Year]]* = ap 31. decembri un 1. janvāri"
+    ]
    },
    "card": "C1"
   }

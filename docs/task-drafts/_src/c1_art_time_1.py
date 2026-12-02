@@ -89,10 +89,7 @@ gp(T, L, 4, "You can contact us by ___ email or by ___ phone.", "— / —",
    "*by* + means of communication, no article: *by email, by phone, by post*.",
    "*by* + saziņas veids, bez artikula: *by email, by phone, by post*.",
    bank=["—", "the", "an"])
-gp(T, L, 4, "Don't worry, I'll have it finished by ___ afternoon.", "the",
-   "Only *by the afternoon* (*by afternoon* is not used).",
-   "Tikai *by the afternoon* (*by afternoon* nelieto).",
-   bank=["the", "a", "an"])
+# removed 2 December (blind round art-final2): *by afternoon* is also right and the a / an cards are no real choice
 gp(T, L, 4, "My grandparents always went to church at ___ Christmas and at ___ Easter.", "— / —",
    "Holidays have no article: *at Christmas, at Easter*.",
    "Svētkiem artikula nav: *at Christmas, at Easter*.",

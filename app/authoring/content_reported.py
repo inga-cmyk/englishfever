@@ -96,7 +96,7 @@ M(S, "B1.2", 1, "Which sentence reports the request 'Please wait here,' the guar
   ["The guard told me wait there.", "The guard told me that I wait here.", "The guard said me to wait there."],
   "Orders and requests: told / asked + person + to + base verb. Here becomes there.")
 O(S, "B1.2", 3, "Put the words in order.", "she asked me where I lived", "Reported question: asked + question word + subject + verb.")
-O(S, "B1.2", 3, "Put the words in order.", "he asked if I had finished the report", "Yes/no question: asked + if + subject + verb.", ["I asked if he had finished the report"])
+O(S, "B1.2", 3, "Put the words in order.", "he asked if I had finished the report", "Yes/no question: asked + if + subject + verb.")
 
 # B2.1
 M(S, "B2.1", 1, "Which report is correct? 'Can you help me?' she asked.", "She asked if I could help her.",

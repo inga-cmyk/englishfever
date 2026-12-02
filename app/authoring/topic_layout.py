@@ -45,4 +45,5 @@ MOVES = [
 AKA = {
     "conj_linkers": ["However, although, because of, then"],
     "time_clauses": ["Time clauses (when, as soon as, until)"],
+    "irregular_plurals": ["Irregular plurals (children, people, men, teeth)", "Irregular plurals"],   # renamed (teacher, 1 December)
 }

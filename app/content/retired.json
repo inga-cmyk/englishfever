@@ -4854,6 +4854,22 @@
 "why_lv": "Rīkojumi un lūgumi: *told / asked* + persona + to + pamatforma. *Here* kļūst par *there*."
 },
 {
+"id": "rq-B12-3c",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"sentence": "he asked if I had finished the report",
+"answers": [
+[
+"he asked if I had finished the report"
+]
+],
+"why": "Yes/no question: *asked* + *if* + subject + verb.",
+"why_lv": "Jā/nē jautājums: *asked + if* + teik. priekšmets + darbības vārds."
+},
+{
 "id": "rq-B21-1a",
 "skill": "rep_questions",
 "level": "B2.1",

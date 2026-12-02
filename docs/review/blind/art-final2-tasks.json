@@ -1,0 +1,25 @@
+[
+ {
+  "id": "art-final2-001",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely?",
+  "options": [
+   "a",
+   "this",
+   "the"
+  ]
+ },
+ {
+  "id": "art-final2-002",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Don't worry, I'll have it finished by ___ afternoon.",
+  "word_cards": [
+   "a",
+   "the",
+   "an"
+  ],
+  "note": "the learner drags one card into each gap"
+ }
+]

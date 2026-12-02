@@ -419,7 +419,7 @@ LV_CARDS.update({
 SKILLS_NEW.extend([
     ("dep_prepositions", "Prepositions after words (listen to, good at)", "prepositions", ["A2.1", "A2.2", "B1.1"]),
     ("agreement", "Subject and verb (my friend lives, my friends live)", "active", ["A2.1", "A2.2", "B1.2"]),   # B1.2: each / every / all / whole, prepared tasks only (teacher, 15 November)
-    ("irregular_plurals", "Irregular plurals (children, people, men, teeth)", "nouns", ["A2.1", "A2.2"]),
+    ("irregular_plurals", "Plurals (buses, cities, children, people)", "nouns", ["A2.1", "A2.2"]),
 ])
 ABBR_NEW.update({"dep_prepositions": "dpr", "agreement": "agr", "irregular_plurals": "ipl"})
 

@@ -7009,7 +7009,7 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Netiešais jautājums: *asked* + jautājamais vārds + teik. priekšmets + darbības vārds."
 },
 {
-"id": "rq-B12-3c",
+"id": "rq-B12-3c-r2",
 "skill": "rep_questions",
 "level": "B1.2",
 "bloom": 3,
@@ -7018,7 +7018,8 @@ return json_decode(<<<'EF_JSON_END'
 "sentence": "he asked if I had finished the report",
 "answers": [
 [
-"he asked if I had finished the report"
+"he asked if I had finished the report",
+"I asked if he had finished the report"
 ]
 ],
 "why": "Yes/no question: *asked* + *if* + subject + verb.",

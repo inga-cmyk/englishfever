@@ -1,0 +1,22 @@
+[
+{
+"id": "art-final2-001",
+"answer": "the",
+"other_correct": "",
+"wrong_options_that_fit": "a: 'Not a Paul McCartney, surely?' is correct English meaning 'someone called Paul McCartney', but it does not fit the sense of the famous one; ambiguous. 'this' is odd but not impossible.",
+"instruction_problem": "Instruction gives no hint which Paul McCartney (famous one vs. someone with that name), so 'a' and 'the' are both defensible. Reads as a trick of stress/intonation, not grammar a learner can decide from the text.",
+"level_problem": "Name-with-article nuance is C1-ish, but with three options and no context it is guesswork.",
+"sense_problem": "'You met Paul McCartney?' then 'Not the Paul McCartney' is natural; but the wrong option 'a' is a real meaning, so the task is not clear-cut."
+},
+{
+"id": "art-final2-002",
+"answer": [
+"the"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction line, only a sentence; learner is not told what to do beyond the note. 'by afternoon' (no article) and 'by this afternoon' are also correct but not offered, so no problem with cards. 'Don't worry' is not needed to get the answer.",
+"level_problem": "Far too easy for C1: 'by the afternoon' with a/an/the is A2 (an/a is excluded by simple sound rule). No nuance of use.",
+"sense_problem": "Sentence is natural, but 'by the afternoon' is less natural than 'by this afternoon' or 'by the afternoon' meaning a deadline; fine. Wrong cards a/an are not believable mistakes for C1 learners."
+}
+]

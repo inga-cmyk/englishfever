@@ -95,8 +95,8 @@ gp(T, L, 4, "She shook with ___ fear when she saw the spider in the bath.", "—
    "*shake with fear*: bailes vispār, bez artikula. Konkrētas bailes no kaut kā ir skaitāmas: *a fear of spiders*.",
    bank=["—", "a", "the"])
 gp(T, L, 4, "Did you know that ___ sound travels faster through water than through air?", "—",
-   "*sound* in general (the physical idea) has no article. *a sound* = one noise (*I heard a strange sound*).",
-   "*sound* vispār (fizikāls jēdziens) ir bez artikula. *a sound* = viens troksnis (*I heard a strange sound*).",
+   "*sound* in general (the physical idea) has no article. *a sound* = one noise.",
+   "*sound* vispār (fizikāls jēdziens) ir bez artikula. *a sound* = viens troksnis.",
    bank=["—", "the", "a"])
 gp(T, L, 4, "We need to protect ___ environment, or ___ human race won't survive.", "the / the",
    "Things there is only one of: *the environment, the human race*.",

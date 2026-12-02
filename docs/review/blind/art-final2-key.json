@@ -1,0 +1,73 @@
+{
+ "art-final2-001": {
+  "hash": "00a74025502e411b",
+  "gate_key": "adv_art_names | C1 | mcq | Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely? | the",
+  "src": "c1-art-names-1.csv:4",
+  "point": "x_art_people",
+  "key": {
+   "kind": "mcq",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "this"
+   ]
+  },
+  "item": {
+   "id": "c-2216",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: You met Paul McCartney? Not ___ Paul McCartney, surely?",
+   "why": "A stressed *the* /ðiː/ before a name = the famous person with that name: *THE Paul McCartney?*",
+   "why_lv": "Uzsvērts *the* /ð*i*ː/ pirms vārda = slavenais cilvēks ar šo vārdu: *THE Paul McCartney?*",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "this"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "x_art_people",
+   "src": "c1-art-names-1.csv:4"
+  }
+ },
+ "art-final2-002": {
+  "hash": "ecf395f4003d8c39",
+  "gate_key": "adv_art_time | C1 | gap | Don't worry, I'll have it finished by ___ afternoon. | ",
+  "src": "c1-art-time-1.csv:21",
+  "point": "x_art_daytime",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2286",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Don't worry, I'll have it finished by ___ afternoon.",
+   "why": "Only *by the afternoon* (*by afternoon* is not used).",
+   "why_lv": "Tikai *by the afternoon* (*by afternoon* nelieto).",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "an"
+   ],
+   "role": "check",
+   "point": "x_art_daytime",
+   "src": "c1-art-time-1.csv:21"
+  }
+ }
+}

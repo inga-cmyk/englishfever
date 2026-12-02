@@ -114,6 +114,7 @@ will you be at home | when the parcel arrives
 should we leave | before it gets dark"""
 EXTRA = {
     "if you mix oil and vinegar they separate": ["if you mix vinegar and oil they separate", "they separate if you mix vinegar and oil"],   # learner report 23 November (c-0621): the two liquids can swap
+    "i was cooking while my brother was watching tv": ["my brother was cooking while i was watching tv", "while i was watching tv my brother was cooking"],   # people can swap (c-0896 report, 2 December)
     "the man who called you is my boss": ["my boss is the man who called you"],
     "the woman whose car was stolen called the police": ["the police called the woman whose car was stolen"],
     "she didn't use to enjoy cooking but now she loves it": ["she didn't use to enjoy cooking but she loves it now"],

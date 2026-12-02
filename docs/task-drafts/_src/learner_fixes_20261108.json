@@ -542,7 +542,7 @@
         "my brother has been to australia twice but i have never been"
       ],
       "set": {
-        "5": "also accepted: i have never been to australia but my brother has been twice",
+        "5": "also accepted: i have never been to australia but my brother has been twice | my brother has never been to australia but i have been twice | i have been to australia twice but my brother has never been | i have never been but my brother has been to australia twice | my brother has never been but i have been to australia twice",
         "3": "Put all the words in order. More than one answer is possible.",
         "6": "*But* contrasts two experiences. State *to Australia* in either clause; it can be left out of the other clause because the destination is understood.",
         "7": "*But* pretstata divas pieredzes. *To Australia* var minēt jebkurā daļā un izlaist otrā, jo galamērķis ir saprotams."

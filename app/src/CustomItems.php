@@ -351,7 +351,11 @@ final class CustomItems
                     $bank = self::split($m[2], '|');
                     foreach ($groups as $g) if (count($g) > 1) throw new ApiError('A word-bank gap takes one answer per blank.', 400);
                     $firsts = array_map(fn($g) => $g[0], $groups);
-                    if (count(array_unique($bank)) !== count($bank)) throw new ApiError('The word bank has the same word twice.', 400);
+                    // a word twice only when the answer uses it twice (the / the): a card is used up in its gap (teacher's tester, 3 December)
+                    $need = array_count_values($firsts);
+                    $most = max($need);   // then every card may come that many times, so the doubled card does not give the answer away
+                    foreach (array_count_values($bank) as $w => $c) if ($c > 1 && $c > $most) throw new ApiError('The word bank has the same word twice.', 400);
+                    foreach ($need as $w => $c) if ($c > 1 && (array_count_values($bank)[$w] ?? 0) < $c) throw new ApiError("The word bank needs \"$w\" $c times.", 400);
                     foreach ($firsts as $a) if (!in_array($a, $bank, true)) throw new ApiError("The word bank does not contain the answer \"$a\".", 400);
                     if (count($bank) < count($firsts) + 1) throw new ApiError('The word bank needs at least one extra word.', 400);
                     $item['bank'] = $bank;

@@ -1,0 +1,8 @@
+[
+ {"id":"adj3-instr-001","answer":"lovely round wooden","other_correct":"","wrong_options_that_fit":"","instruction_problem":"Single gap but the generic note says 'several gaps: one answer per gap'; the learner may wonder whether commas (e.g. 'lovely, round wooden') are accepted. Checker should accept/ignore an optional comma after 'lovely'.","level_problem":"","sense_problem":""},
+ {"id":"adj3-instr-002","answer":"big old German","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+ {"id":"adj3-instr-003","answer":"long red silk","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+ {"id":"adj3-instr-004","answer":"beautiful little wooden","other_correct":"","wrong_options_that_fit":"","instruction_problem":"Optional comma after 'beautiful' should be tolerated.","level_problem":"","sense_problem":""},
+ {"id":"adj3-instr-005","answer":"lovely old stone","other_correct":"","wrong_options_that_fit":"","instruction_problem":"Optional comma after 'lovely' should be tolerated.","level_problem":"","sense_problem":""},
+ {"id":"adj3-instr-006","answer":"old brown leather","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""}
+]

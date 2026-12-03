@@ -1,0 +1,491 @@
+{
+ "art-fix4-001": {
+  "hash": "3e90325951e42f96",
+  "gate_key": "adv_art_gen | C1 | gap | Historians say ___ printing press changed ___ world more than any other invention. | ",
+  "src": "c1-art-gen-1.csv:18",
+  "point": "x_art_class",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2203",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Historians say ___ printing press changed ___ world more than any other invention.",
+   "why": "The invention as a whole: *the printing press*; *the world* is the only one.",
+   "why_lv": "Izgudrojums kopumā: *the printing press; the world* ir tikai viena.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "—",
+    "the"
+   ],
+   "role": "check",
+   "point": "x_art_class",
+   "src": "c1-art-gen-1.csv:18"
+  }
+ },
+ "art-fix4-002": {
+  "hash": "2d1033a295ac647b",
+  "gate_key": "adv_art_gen | C1 | gap | We need to protect ___ environment, or ___ human race won't survive. | ",
+  "src": "c1-art-gen-1.csv:23",
+  "point": "x_art_unique",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2208",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "We need to protect ___ environment, or ___ human race won't survive.",
+   "why": "Things there is only one of: *the environment, the human race*.",
+   "why_lv": "Lietas, kas ir tikai vienas: *the environment, the human race*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "an",
+    "a",
+    "—",
+    "the"
+   ],
+   "role": "check",
+   "point": "x_art_unique",
+   "src": "c1-art-gen-1.csv:23"
+  }
+ },
+ "art-fix4-003": {
+  "hash": "f89b5081359d86d7",
+  "gate_key": "adv_art_gen | C1 | gap | Is there ___ room for one more person in your car? | ",
+  "src": "c1-art-gen-1.csv:26",
+  "point": "x_art_countable",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2211",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Is there ___ room for one more person in your car?",
+   "why": "*room* = space is uncountable: no article (*Is there room for one more?*). *a room* is a part of a building.",
+   "why_lv": "*room* = vieta, telpa vispār, ir neskaitāms: bez artikula (*Is there room for one more*?). *a room* ir istaba.",
+   "answers": [
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "a",
+    "the"
+   ],
+   "role": "check",
+   "point": "x_art_countable",
+   "src": "c1-art-gen-1.csv:26"
+  }
+ },
+ "art-fix4-004": {
+  "hash": "4a64039f6b193e00",
+  "gate_key": "adv_art_gen | C1 | gap | In the last hundred years, ___ car has changed ___ shape of our cities. | ",
+  "src": "c1-art-gen-1.csv:27",
+  "point": "x_art_class",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2212",
+   "skill": "adv_art_gen",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "In the last hundred years, ___ car has changed ___ shape of our cities.",
+   "why": "The whole class: *the car* (= cars in general). *the shape of our cities*: a particular shape, named by *of*.",
+   "why_lv": "Visa grupa: *the car* (= automašīnas vispār). *the shape of our cities*: konkrēta forma, ko nosaka *of*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "—",
+    "the"
+   ],
+   "role": "check",
+   "point": "x_art_class",
+   "src": "c1-art-gen-1.csv:27"
+  }
+ },
+ "art-fix4-005": {
+  "hash": "461a282573291220",
+  "gate_key": "adv_art_names | C1 | gap | She used to be ___ nurse, and now she's ___ GP with her own practice. | ",
+  "src": "c1-art-names-1.csv:16",
+  "point": "x_art_jobs",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2228",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "She used to be ___ nurse, and now she's ___ GP with her own practice.",
+   "why": "A job: *a nurse*; *GP* starts with /dʒ/, so *a GP*.",
+   "why_lv": "Profesija: *a nurse; GP* sākas ar /*d*ʒ/, tāpēc *a GP*.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "an",
+    "the",
+    "a"
+   ],
+   "role": "check",
+   "point": "x_art_jobs",
+   "src": "c1-art-names-1.csv:16"
+  }
+ },
+ "art-fix4-006": {
+  "hash": "a93527ab5f336c0f",
+  "gate_key": "adv_art_names | C1 | gap | We've got two Peter Clarks at work. I mean ___ Peter Clark in sales, not ___ one in IT. | ",
+  "src": "c1-art-names-1.csv:18",
+  "point": "x_art_people",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2230",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "We've got two Peter Clarks at work. I mean ___ Peter Clark in sales, not ___ one in IT.",
+   "why": "Two people with one name: *the* + name + description says which one: *the Peter Clark in sales, the one in IT*.",
+   "why_lv": "Divi cilvēki ar vienu vārdu: *the* + vārds + apraksts pasaka, kurš: *the Peter Clark in sales, the one in IT*.",
+   "answers": [
+    [
+     "the"
+    ],
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "the",
+    "a",
+    "an",
+    "the"
+   ],
+   "role": "check",
+   "point": "x_art_people",
+   "src": "c1-art-names-1.csv:18"
+  }
+ },
+ "art-fix4-007": {
+  "hash": "f15fcbfcbe104db9",
+  "gate_key": "adv_art_names | C1 | gap | Is that ___ Rolex? It must have cost ___ fortune. | ",
+  "src": "c1-art-names-1.csv:21",
+  "point": "x_art_people",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2233",
+   "skill": "adv_art_names",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Is that ___ Rolex? It must have cost ___ fortune.",
+   "why": "*a Rolex* = one watch made by Rolex. *cost a fortune* = cost a lot.",
+   "why_lv": "*a Rolex* = viens *Rolex* pulkstenis. *cost a fortune* = maksāt ļoti dārgi.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "an",
+    "—",
+    "a"
+   ],
+   "role": "check",
+   "point": "x_art_people",
+   "src": "c1-art-names-1.csv:21"
+  }
+ },
+ "art-fix4-008": {
+  "hash": "073c8bc60efde39a",
+  "gate_key": "adv_art_one | B2.2 | gap | It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip. | ",
+  "src": "c1-art-one-1.csv:17",
+  "point": "x_art_sound",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "an"
+    ],
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2255",
+   "skill": "adv_art_one",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip.",
+   "why": "*eight* and *e-book* (/iː/) both start with a vowel sound: *an 8-hour flight, an e-book*.",
+   "why_lv": "*eight* un *e-book* (/*i*ː/) abi sākas ar patskaņa skaņu: *an 8-hour flight, an e-book*.",
+   "answers": [
+    [
+     "an"
+    ],
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "an",
+    "a",
+    "—",
+    "an"
+   ],
+   "role": "check",
+   "point": "x_art_sound",
+   "src": "c1-art-one-1.csv:17"
+  }
+ },
+ "art-fix4-009": {
+  "hash": "ea403fdc4c0660f4",
+  "gate_key": "adv_art_one | B2.2 | gap | The minister made ___ U-turn: it was ___ one-off decision, she said. | ",
+  "src": "c1-art-one-1.csv:21",
+  "point": "x_art_sound",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2259",
+   "skill": "adv_art_one",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "The minister made ___ U-turn: it was ___ one-off decision, she said.",
+   "why": "*U* is said /juː/ and *one* /wʌn/: both start with a consonant sound, so *a U-turn, a one-off decision*.",
+   "why_lv": "*U* izrunā /*ju*ː/, *one /w*ʌ*n*/: abi sākas ar līdzskaņa skaņu, tāpēc *a U-turn, a one-off decision*.",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "a",
+    "an",
+    "one",
+    "a"
+   ],
+   "role": "check",
+   "point": "x_art_sound",
+   "src": "c1-art-one-1.csv:21"
+  }
+ },
+ "art-fix4-010": {
+  "hash": "b8fac88fb7594b6c",
+  "gate_key": "adv_art_time | C1 | gap | You can contact us by ___ email or by ___ phone. | ",
+  "src": "c1-art-time-1.csv:20",
+  "point": "x_art_transport",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2284",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "You can contact us by ___ email or by ___ phone.",
+   "why": "*by* + means of communication, no article: *by email, by phone, by post*.",
+   "why_lv": "*by* + saziņas veids, bez artikula: *by email, by phone, by post*.",
+   "answers": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "an",
+    "—"
+   ],
+   "role": "check",
+   "point": "x_art_transport",
+   "src": "c1-art-time-1.csv:20"
+  }
+ },
+ "art-fix4-011": {
+  "hash": "44402d085eecf5aa",
+  "gate_key": "adv_art_time | C1 | gap | My grandparents always went to church at ___ Christmas and at ___ Easter. | ",
+  "src": "c1-art-time-1.csv:21",
+  "point": "x_art_days",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2285",
+   "skill": "adv_art_time",
+   "level": "C1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "My grandparents always went to church at ___ Christmas and at ___ Easter.",
+   "why": "Holidays have no article: *at Christmas, at Easter*.",
+   "why_lv": "Svētkiem artikula nav: *at Christmas, at Easter*.",
+   "answers": [
+    [
+     "—"
+    ],
+    [
+     "—"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "—",
+    "the",
+    "a",
+    "—"
+   ],
+   "role": "check",
+   "point": "x_art_days",
+   "src": "c1-art-time-1.csv:21"
+  }
+ }
+}

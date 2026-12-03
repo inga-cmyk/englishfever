@@ -132,6 +132,10 @@ def gp(t, lv, b, q, ok, why, lvw, bank=None):
     if q2 != q: old, q = (old or q), q2
     if not bank and t in GAP_INSTR and not re.match(r"^[A-Z][^.?!_]*:\s", q) and not re.search(r"\([^)]+\)\s*[.?!]?$", q):
         old, q = (old or q), GAP_INSTR[t] + " " + q   # a typed gap with no instruction: say what kind of word goes in (teacher, 27 October); the importer retires the old text
+    if bank:   # a card is used up when it goes into a gap: an answer that needs the same card twice (the / the) gets two (teacher's tester, 3 December)
+        # every card then comes that many times, so the doubled card does not give the answer away (blind round art-fix4)
+        k = max(max([x.strip() for x in alt.split(" / ")].count(w) for w in set(x.strip() for x in alt.split(" / "))) for alt in ok.split(" | "))
+        if k > 1: bank = [w for w in bank for _ in range(k)]
     rows.append([t, lv, "gap", q, ok, ("bank: " + " | ".join(bank)) if bank else "", why, lvw, b] + ([old] if old else []))
 def tx(t, lv, b, q, ok, why, lvw):
     why, lvw = audit_fixes.WHY.get(q, (why, lvw))

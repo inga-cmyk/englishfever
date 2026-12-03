@@ -1,0 +1,69 @@
+[
+ {
+  "id": "art-fix3-001",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "The internet has made remote work possible for millions.",
+   "Fear of failure stops many people from trying.",
+   "We spent the whole afternoon at the beach.",
+   "Since it was invented, a smartphone has completely changed the way we travel."
+  ]
+ },
+ {
+  "id": "art-fix3-002",
+  "level": "C1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "Is there life on other planets?",
+   "Coffee keeps me awake, so I never drink the coffee after six in the evening.",
+   "Most people work better after a good night's sleep.",
+   "The computers we ordered have finally arrived."
+  ]
+ },
+ {
+  "id": "art-fix3-003",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "A fact from physics: ___ sound travels faster through water than through air.",
+  "word_cards": [
+   "—",
+   "a",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art-fix3-004",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "What are your plans for ___ future?",
+  "word_cards": [
+   "the",
+   "a",
+   "—"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art-fix3-005",
+  "level": "C1",
+  "kind": "gap",
+  "instruction_and_task": "Sorry, there's no ___ room for another chair in this office.",
+  "word_cards": [
+   "a",
+   "—",
+   "the"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "art-fix3-006",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "You had a blood test last week, and now you phone the doctor's surgery. Ask politely, starting with *Could you tell me* or *Do you know*: 'Has my test result come back yet?'",
+  "note": "the learner types a whole sentence"
+ }
+]

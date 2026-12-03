@@ -1,0 +1,56 @@
+[
+ {
+  "id": "art-fix3-001",
+  "answer": "Since it was invented, a smartphone has completely changed the way we travel.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Fits C1: generic 'the + invention' / plural vs indefinite 'a' is a subtle point. The other three options are fairly easy to clear (zero article with 'fear of failure', 'the internet', 'the beach'), so the task is mainly about spotting the one odd sentence.",
+  "sense_problem": "The sentence is natural and adult. 'Since it was invented' makes the meaning general: an invention is being discussed, so 'a smartphone' is clearly wrong (correct: 'the smartphone' or 'smartphones ... since they were invented'). Without that clause 'a smartphone' could be read as one particular device, so the clause has to stay. The distractors are all correct and believable."
+ },
+ {
+  "id": "art-fix3-002",
+  "answer": "Coffee keeps me awake, so I never drink the coffee after six in the evening.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Somewhat easy for C1. Generic zero article with uncountable nouns ('coffee', 'life') is B1/B2 material. The first clause 'Coffee keeps me awake' even shows the correct form, which is a strong hint.",
+  "sense_problem": "Natural. 'Coffee keeps me awake, so' makes the general meaning clear, so 'the coffee' is unambiguously wrong. The other options ('Is there life on other planets?', 'a good night's sleep', 'The computers we ordered') are correct and are believable traps."
+ },
+ {
+  "id": "art-fix3-003",
+  "answer": "—",
+  "other_correct": "'A sound travels faster through water than through air' is grammatical as a generic statement about any single sound, but it is clearly less natural than zero article for a physics fact.",
+  "wrong_options_that_fit": "a (marginal, less natural; see other_correct)",
+  "instruction_problem": "'A fact from physics:' is a lead-in that tells you the statement is general. That is useful (it rules out 'the sound' of something specific), but it also strongly points towards the zero article. There is no instruction on what to do; the gap and cards are enough.",
+  "level_problem": "Easy for C1. Zero article with an uncountable noun used generically is B1/B2.",
+  "sense_problem": "Natural, adult and true. 'the' is a believable mistake for learners whose languages mark generics with a definite article."
+ },
+ {
+  "id": "art-fix3-004",
+  "answer": "the",
+  "other_correct": "",
+  "wrong_options_that_fit": "'a' is not wrong English in a different meaning ('plans for a future together', 'a future in music'), but in this bare question it is unnatural. '—' is wrong ('for future' is not idiomatic here; 'future plans' would need reordering).",
+  "instruction_problem": "",
+  "level_problem": "Easy for C1. 'Plans for the future' is a set phrase usually met at A2/B1.",
+  "sense_problem": "Natural and adult. Zero article ('plans for future') is a very believable learner mistake; 'a future' is a weaker distractor."
+ },
+ {
+  "id": "art-fix3-005",
+  "answer": "—",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Acceptable for C1/B2: the point is 'room' as uncountable 'space' versus countable 'a room'. It is still not very hard.",
+  "sense_problem": "Natural office situation. 'no a room' is unlikely as a real learner error because 'no' already acts as a determiner. 'no the room' is even less believable. Most learners will pick '—' just because 'no' cannot combine with another article, without having to understand 'room' = space. To test that point, a frame like 'There isn't ___ room for another chair' (where 'a room' vs 'room' would be a real choice) would work better."
+ },
+ {
+  "id": "art-fix3-006",
+  "answer": "Could you tell me whether my test result has come back yet?",
+  "other_correct": "Could you tell me if my test result has come back yet?; Do you know if/whether my test result has come back yet?; versions with 'please' or 'the results of my blood test'; a paraphrase such as 'Could you tell me whether the results of my blood test are back yet?' is also correct, natural and polite, but it changes the given words and tense (unclear whether it should be accepted).",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The instruction does not say whether the learner must transform the quoted question (keeping its words and present perfect) or may ask in their own words. 'Ask politely ... : Has my test result come back yet?' could be read either way. If only a transformation is accepted, say 'Turn this question into a polite indirect question'; if natural paraphrases are accepted, the checker must accept 'whether ... are back yet' and similar. The situation (blood test, phoning the surgery) is helpful and not needless. 'doctor's surgery' is British; fine but may be unfamiliar.",
+  "level_problem": "Fits B1.2: indirect questions with if/whether and statement word order.",
+  "sense_problem": "Natural, adult and realistic. Typical error 'Could you tell me has my test result come back yet?' is a believable mistake."
+ }
+]

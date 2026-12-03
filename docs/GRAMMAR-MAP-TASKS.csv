@@ -3076,9 +3076,9 @@ adj_order,B1.2,adj_order,B1.1,check,gap,rule,,b1-new-5.csv:11,adj_order | B1.1 |
 adj_order,B1.2,adj_order,B1.1,check,gap,rule,,b1-new-5.csv:12,adj_order | B1.1 | gap | She lives in a ___ old house. | 
 adj_order,B1.2,adj_order,B1.1,check,gap,rule,,b1-new-5.csv:13,adj_order | B1.1 | gap | We stayed in a small ___ hotel. | 
 adj_order,B1.2,adj_order,B1.1,check,gap,rule,,b1-new-5.csv:14,adj_order | B1.1 | gap | He bought a big ___ German car. | 
-adj_order,B1.2,adj_order,B1.1,use,gap,rule,,b1-new-5.csv:18,adj_order | B1.1 | gap | We bought a ___ table. (round / wooden / lovely) | 
-adj_order,B1.2,adj_order,B1.1,use,gap,rule,,b1-new-5.csv:19,adj_order | B1.1 | gap | He has a ___ car. (German / old / big) | 
-adj_order,B1.2,adj_order,B1.1,use,gap,rule,,b1-new-5.csv:20,adj_order | B1.1 | gap | She wore a ___ dress. (silk / red / long) | 
+adj_order,B1.2,adj_order,B1.1,use,gap,rule,,b1-new-5.csv:18,"adj_order | B1.1 | gap | Put all three words in the gap, in the right order: We bought a ___ table. (round / wooden / lovely) | "
+adj_order,B1.2,adj_order,B1.1,use,gap,rule,,b1-new-5.csv:19,"adj_order | B1.1 | gap | Put all three words in the gap, in the right order: He has a ___ car. (German / old / big) | "
+adj_order,B1.2,adj_order,B1.1,use,gap,rule,,b1-new-5.csv:20,"adj_order | B1.1 | gap | Put all three words in the gap, in the right order: She wore a ___ dress. (silk / red / long) | "
 adj_order,B1.2,adj_order,B1.1,check,mcq,read,,b1-new-5.csv:24,adj_order | B1.1 | mcq | Which sentence is correct? | She has a beautiful small house.
 adj_order,B1.2,adj_order,B1.1,check,mcq,read,,b1-new-5.csv:25,adj_order | B1.1 | mcq | Which sentence is NOT correct? | She wore a cotton white dress.
 adj_order,B1.2,adj_order,B1.1,check,mcq,read,,b1-new-5.csv:26,adj_order | B1.1 | mcq | Choose the correct option: We stayed in a ___ hotel. | lovely small
@@ -3095,9 +3095,9 @@ adj_order,B1.2,adj_order,B1.2,check,order,rule,,b1-new-5.csv:10,adj_order | B1.2
 adj_order,B1.2,adj_order,B1.2,check,gap,rule,,b1-new-5.csv:15,adj_order | B1.2 | gap | They live in a ___ ___ stone cottage. | 
 adj_order,B1.2,adj_order,B1.2,check,gap,rule,,b1-new-5.csv:16,adj_order | B1.2 | gap | He drives a ___ ___ car. | 
 adj_order,B1.2,adj_order,B1.2,check,gap,rule,,b1-new-5.csv:17,adj_order | B1.2 | gap | She wore a ___ cotton dress. | 
-adj_order,B1.2,adj_order,B1.2,use,gap,rule,,b1-new-5.csv:21,adj_order | B1.2 | gap | I found a ___ box. (little / wooden / beautiful) | 
-adj_order,B1.2,adj_order,B1.2,use,gap,rule,,b1-new-5.csv:22,adj_order | B1.2 | gap | They live in a ___ house. (stone / old / lovely) | 
-adj_order,B1.2,adj_order,B1.2,use,gap,rule,,b1-new-5.csv:23,adj_order | B1.2 | gap | He wore a ___ jacket. (leather / brown / old) | 
+adj_order,B1.2,adj_order,B1.2,use,gap,rule,,b1-new-5.csv:21,"adj_order | B1.2 | gap | Put all three words in the gap, in the right order: I found a ___ box. (little / wooden / beautiful) | "
+adj_order,B1.2,adj_order,B1.2,use,gap,rule,,b1-new-5.csv:22,"adj_order | B1.2 | gap | Put all three words in the gap, in the right order: They live in a ___ house. (stone / old / lovely) | "
+adj_order,B1.2,adj_order,B1.2,use,gap,rule,,b1-new-5.csv:23,"adj_order | B1.2 | gap | Put all three words in the gap, in the right order: His ___ jacket was hanging by the door. (leather / brown / old) | "
 adj_order,B1.2,adj_order,B1.2,check,mcq,read,,b1-new-5.csv:30,adj_order | B1.2 | mcq | Which sentence is NOT correct? | She bought a leather black jacket.
 adj_order,B1.2,adj_order,B1.2,check,mcq,read,,b1-new-5.csv:31,adj_order | B1.2 | mcq | Choose the correct option: They bought a ___ car. | big old German
 adj_order,B1.2,adj_order,B1.2,check,mcq,read,,b1-new-5.csv:32,adj_order | B1.2 | mcq | Which sentence is correct? | He wore a nice old brown jacket.
@@ -4273,17 +4273,16 @@ x_always_cont,C1,adv_present,C1,use,text,read,,c1-pres-1.csv:5,"adv_present | C1
 x_always_cont,C1,adv_present,C1,use,gap,read,,c1-pres-1.csv:6,adv_present | C1 | gap | Write one word in each gap: Don't phone me at half past eight: I ___ usually ___ to work then. (drive) | 
 x_always_cont,C1,adv_present,C1,check,mcq,read,,c1-pres-1.csv:7,adv_present | C1 | mcq | Which sentence has a mistake? | My neighbour forever is borrowing my tools.
 x_always_cont,C1,adv_present,C1,check,order,read,,c1-pres-1.csv:8,adv_present | C1 | order | Put the words in order. | you're constantly interrupting me when I'm speaking
-x_art_class,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:2,adv_art_gen | C1 | mcq | Which sentence has a mistake? | A smartphone has completely changed the way we travel.
+x_art_class,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:2,"adv_art_gen | C1 | mcq | Which sentence has a mistake? | Since it was invented, a smartphone has completely changed the way we travel."
 x_art_class,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:3,"adv_art_gen | C1 | mcq | Choose the correct option: Tomatoes need plenty of ___ sun, so keep them on the balcony. | —"
-x_art_class,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:7,adv_art_gen | C1 | mcq | Which sentence has a mistake? | I never drink the coffee after six in the evening.
+x_art_class,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:7,"adv_art_gen | C1 | mcq | Which sentence has a mistake? | Coffee keeps me awake, so I never drink the coffee after six in the evening."
 x_art_class,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:8,"adv_art_gen | C1 | mcq | Choose the correct option: In the last fifty years, ___ mobile phone has changed how we communicate. | the"
 x_art_class,C1,adv_art_gen,C1,use,text,read,,c1-art-gen-1.csv:14,adv_art_gen | C1 | text | Correct the sentence: A bicycle was invented in the 19th century. | 
 x_art_class,C1,adv_art_gen,C1,use,text,read,,c1-art-gen-1.csv:15,adv_art_gen | C1 | text | Correct the sentence: The life is too short to drink bad coffee. | 
 x_art_class,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:18,adv_art_gen | C1 | gap | Historians say ___ printing press changed ___ world more than any other invention. | 
 x_art_class,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:19,"adv_art_gen | C1 | gap | I love ___ jazz, but ___ jazz they played last night was awful. | "
 x_art_class,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:20,"adv_art_gen | C1 | gap | Our neighbours keep ___ bees, and ___ honey they make is delicious. | "
-x_art_class,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:22,adv_art_gen | C1 | gap | Did you know that ___ sound travels faster through water than through air? | 
-x_art_class,C1,adv_art_gen,C1,check,order,read,,c1-art-gen-1.csv:27,adv_art_gen | C1 | order | Put the words in order. | the car has changed the shape of our cities
+x_art_class,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:22,adv_art_gen | C1 | gap | A fact from physics: ___ sound travels faster through water than through air. | 
 x_art_countable,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:5,adv_art_gen | C1 | mcq | Choose the correct option: I've bought ___ excellent Spanish grammar with lots of exercises. | an
 x_art_countable,C1,adv_art_gen,C1,check,mcq,read,,c1-art-gen-1.csv:6,adv_art_gen | C1 | mcq | Choose the correct option: Spinach is said to be full of ___ iron. | —
 x_art_countable,C1,adv_art_gen,C1,use,gap,read,,c1-art-gen-1.csv:10,"adv_art_gen | C1 | gap | Write *a*, *an* or *the*: He's always had ___ fear of deep water. | "
@@ -4291,7 +4290,7 @@ x_art_countable,C1,adv_art_gen,C1,use,gap,read,,c1-art-gen-1.csv:12,"adv_art_gen
 x_art_countable,C1,adv_art_gen,C1,use,gap,read,,c1-art-gen-1.csv:13,"adv_art_gen | C1 | gap | Write *a*, *an* or *the*: She's got ___ excellent knowledge of local history. | "
 x_art_countable,C1,adv_art_gen,C1,use,text,read,,c1-art-gen-1.csv:16,adv_art_gen | C1 | text | Correct the sentence: Experience I had in Japan changed my life. | 
 x_art_countable,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:21,adv_art_gen | C1 | gap | She shook with ___ fear when she saw the spider in the bath. | 
-x_art_countable,C1,adv_art_gen,C1,check,order,read,,c1-art-gen-1.csv:26,adv_art_gen | C1 | order | Put the words in order. | would you like a coffee before we start
+x_art_countable,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:26,adv_art_gen | C1 | gap | Is there ___ room for one more person in your car? | 
 x_art_countable,C1,adv_art_gen,C1,learn,match,read,,c1-art-gen-1.csv:28,adv_art_gen | C1 | match | Match each sentence with its meaning. | I don't drink coffee. = coffee in general ; Would you like a coffee? = one cup of it ; The coffee was cold. = the coffee we were served
 x_art_days,C1,adv_art_time,C1,check,mcq,read,,c1-art-time-1.csv:2,adv_art_time | C1 | mcq | Which sentence has a mistake? | She was born in spring of 1990.
 x_art_days,C1,adv_art_time,C1,check,mcq,read,,c1-art-time-1.csv:3,adv_art_time | C1 | mcq | Choose the correct option: They got married on ___ first Saturday after her graduation. | the
@@ -4351,7 +4350,8 @@ x_art_unique,C1,adv_art_gen,C1,use,gap,read,,c1-art-gen-1.csv:11,"adv_art_gen | 
 x_art_unique,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:17,"adv_art_gen | C1 | gap | We lay on the grass and looked up at ___ sky. It was ___ perfect, cloudless one. | "
 x_art_unique,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:23,"adv_art_gen | C1 | gap | We need to protect ___ environment, or ___ human race won't survive. | "
 x_art_unique,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:24,"adv_art_gen | C1 | gap | Here ___ climate is mild, but ___ climate change is already affecting it. | "
-x_art_unique,C1,adv_art_gen,C1,check,order,read,,c1-art-gen-1.csv:25,adv_art_gen | C1 | order | Put the words in order. | what are your plans for the future
+x_art_unique,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:25,adv_art_gen | C1 | gap | What are your plans for ___ future? | 
+x_art_unique,C1,adv_art_gen,C1,check,gap,read,,c1-art-gen-1.csv:27,adv_art_gen | C1 | gap | ___ moon was so bright last night that we didn't need ___ torch. | 
 x_can_could,C1,adv_can,C1,check,order,read,,c1-drag-1.csv:29,adv_can | C1 | order | Put the words in order. | he can't have been at home last night
 x_can_typical,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:10,adv_can | C1 | mcq | Which sentence has a mistake? | Winters here are able to be very long.
 x_can_typical,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:12,"adv_can | C1 | mcq | Choose the correct option: The forecast says snow until April, so this winter ___ unusually long. | may be"

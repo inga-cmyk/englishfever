@@ -323,6 +323,40 @@ final class Grader
         return $out;
     }
 
+    /**
+     * An indirect question asked politely (teacher, 3 December: "Could you tell me whether the results ..." was marked wrong).
+     * The start the task allows (Could you tell me / Do you know ...) is read apart from the rest: Excuse me, please and
+     * happen to are free, and whether = if, so the task lists each core once and any accepted start goes with any core.
+     * The learner's start must be one the accepted answers use; the rest must be an accepted rest.
+     */
+    private const POLITE = '/^(?:(?:excuse me|sorry|hello|hi) )?(?:(could|can|would) you (?:please )?tell me|do you (?:happen to )?know|i (?:was )?wonder(?:ing)?|i would like to know)(?: please)? (.+?)(?: please)?$/u';
+
+    private static function politeSplit(string $s): ?array
+    {
+        if (!preg_match(self::POLITE, $s, $m, PREG_OFFSET_CAPTURE)) return null;
+        $start = substr($s, 0, $m[2][1]);
+        $start = preg_replace(['/^(?:excuse me|sorry|hello|hi) /u', '/ (?:please|happen to)\b/u', '/^i (?:was )?wonder(?:ing)?\b/u'], ['', '', 'i wonder'], trim($start));
+        $m[2] = $m[2][0];
+        $rest = preg_replace('/\bwhether(?! or\b| to\b)/u', 'if', $m[2]);
+        return [$start, $rest];
+    }
+
+    private static function politeMatch(string $g, array $acc): bool
+    {
+        $mine = self::politeSplit($g);
+        if ($mine === null) return false;
+        $starts = []; $rests = [];
+        foreach ($acc as $a) {
+            $p = self::politeSplit($a);
+            if ($p === null) continue;
+            $starts[$p[0]] = true;
+            foreach (self::forms($p[1]) as $f) $rests[$f] = true;
+        }
+        if (!isset($starts[$mine[0]])) return false;
+        foreach (self::forms($mine[1]) as $f) if (isset($rests[$f])) return true;
+        return false;
+    }
+
     private static function matchBlank(string $given, array $accepted, bool $isGap, array $prompt): ?array
     {
         $g = self::norm($given);
@@ -348,6 +382,7 @@ final class Grader
         foreach ($variants($g) as $v) {
             if ($hit($v)) return [];
         }
+        if (!$isGap && self::politeMatch($g, $acc)) return [];
         if (!self::forgiving()) {
             return null;
         }

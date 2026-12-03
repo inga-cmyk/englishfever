@@ -2,14 +2,14 @@
 (3rd ed.), "A / an, the and zero article 1" (unique things, a + adjective + unique noun, the whole class, definitions,
 nouns both countable and uncountable) and "3" A (general and particular). Our own sentences. Options only from the card
 (a, an, the, no article)."""
-from lib import gp, mc, mt, od, tx, note, save, LV_BY_FILE
+from lib import gp, mc, mt, od, tx, note, save, LV_BY_FILE, rows
 T = "The or a: the sky, a coffee"
 L = "C1"
 ORD = "Put the words in order."
-LV_BY_FILE["c1-art-gen-1.csv"] = set("""bites visa jokos profesija diennakts goga kopumā abiem burts cipariem diviem izruna nesakot skaitli uzsver Bites Izgudrojums Kafija Visa artikula artikulu debesu veidu gludeklis gramatikas izgudrojumu kafija kafijas likumi medus modelis nosaukums paveikusi saules gaisma tases te troksnis valsts lauki vakardienas vietas klimats visu lietu grupu zvaigzne Apraksts Jokos Profesija pulkstenis Goga glezna slavens amatu apraksts pasaka aprakstu tikai jaunu noteikta pareizi prasa amata nosaukumam Diennakts Tikai citiem gada pirmdiena transports transporta veids vilciens izgudrojums neizrunā viens tikai vienīgais veids visi visas konkrēta konkrēts vispār jēdziens tase krūze bailes grupa""".split())
+LV_BY_FILE["c1-art-gen-1.csv"] = set("""bites visa jokos profesija diennakts goga kopumā abiem burts cipariem diviem izruna nesakot skaitli uzsver Bites Izgudrojums Kafija Visa artikula artikulu debesu veidu gludeklis gramatikas izgudrojumu kafija kafijas likumi medus modelis nosaukums paveikusi saules gaisma tases te troksnis valsts lauki vakardienas vietas klimats visu lietu grupu zvaigzne Apraksts Jokos Profesija pulkstenis Goga glezna slavens amatu apraksts pasaka aprakstu tikai jaunu noteikta pareizi prasa amata nosaukumam Diennakts Tikai citiem gada pirmdiena transports transporta veids vilciens izgudrojums neizrunā viens tikai vienīgais veids visi visas konkrēta konkrēts vispār jēdziens tase krūze bailes grupa nemainīgs izteiciens laiks nāk īpašības vārdu var istaba telpa vieta automašīnas forma nosaka konkrētā mēness lukturis minēts pirmo reizi daudziem""".split())
 
 # ── choose (7) ──
-mc(T, L, 4, "Which sentence has a mistake?", "A smartphone has completely changed the way we travel.",
+mc(T, L, 4, "Which sentence has a mistake?", "Since it was invented, a smartphone has completely changed the way we travel.",
    ["The internet has made remote work possible for millions.", "Fear of failure stops many people from trying.",
     "We spent the whole afternoon at the beach."],
    "About an invention or a whole class of things and what it has done: *the* + singular (*The smartphone has changed…*) or a plural (*Smartphones have changed…*), not *a*.",
@@ -31,7 +31,7 @@ mc(T, L, 4, "Choose the correct option: Spinach is said to be full of ___ iron."
    ["an", "the"],
    "*iron* the metal (in food) is uncountable: no article. *an iron* is the thing you iron clothes with.",
    "*iron* kā metāls (pārtikā) ir neskaitāms: bez artikula. *an iron* ir gludeklis.")
-mc(T, L, 4, "Which sentence has a mistake?", "I never drink the coffee after six in the evening.",
+mc(T, L, 4, "Which sentence has a mistake?", "Coffee keeps me awake, so I never drink the coffee after six in the evening.",
    ["The computers we ordered have finally arrived.", "Most people work better after a good night's sleep.",
     "Is there life on other planets?"],
    "Coffee in general, no article: *I never drink coffee after six.* *the coffee* = a particular coffee (*the coffee you made*).",
@@ -94,7 +94,7 @@ gp(T, L, 4, "She shook with ___ fear when she saw the spider in the bath.", "—
    "*shake with fear*: fear in general, no article. A particular fear of something is countable: *a fear of spiders*.",
    "*shake with fear*: bailes vispār, bez artikula. Konkrētas bailes no kaut kā ir skaitāmas: *a fear of spiders*.",
    bank=["—", "a", "the"])
-gp(T, L, 4, "Did you know that ___ sound travels faster through water than through air?", "—",
+gp(T, L, 4, "A fact from physics: ___ sound travels faster through water than through air.", "—",
    "*sound* in general (the physical idea) has no article. *a sound* = one noise.",
    "*sound* vispār (fizikāls jēdziens) ir bez artikula. *a sound* = viens troksnis.",
    bank=["—", "the", "a"])
@@ -107,18 +107,22 @@ gp(T, L, 4, "Here ___ climate is mild, but ___ climate change is already affecti
    "*the climate here* = šīs vietas klimats. *climate change* ir jēdziena nosaukums: bez artikula.",
    bank=["the", "—", "a"])
 
-# ── drag: word order (3) ──
-od(T, L, 3, ORD, "what are your plans for the future",
-   "In this question, *the future* is the only one: *plans for the future*.",
-   "*the future* ir tikai viena: *plans for the future*.",
-   also=["what are the plans for your future"])
-od(T, L, 3, ORD, "would you like a coffee before we start",
-   "In this question, *a coffee* = a cup of coffee (countable).",
-   "*a coffee* = tase kafijas (skaitāms).",
-   also=["before we start would you like a coffee"])
-od(T, L, 3, ORD, "the car has changed the shape of our cities",
-   "The whole class: *the car* (= cars in general).",
-   "Visa grupa: *the car* (= automašīnas vispār).")
+# ── drag: word cards in place of the word order (3): the article is chosen, not given on a card (teacher's tester, 3 December) ──
+gp(T, L, 3, "What are your plans for ___ future?", "the",
+   "*plans for the future* is a fixed phrase: *the future* = the time that is coming. With an adjective it can take *a*: *a brighter future*.",
+   "*plans for the future* ir nemainīgs izteiciens: *the future* = laiks, kas nāk. Ar īpašības vārdu var būt *a*: *a brighter future*.",
+   bank=["the", "a", "—"])
+rows[-1].append("what are your plans for the future")
+gp(T, L, 4, "Is there ___ room for one more person in your car?", "—",
+   "*room* = space is uncountable: no article (*Is there room for one more?*). *a room* is a part of a building.",
+   "*room* = vieta, telpa vispār, ir neskaitāms: bez artikula (*Is there room for one more?*). *a room* ir istaba.",
+   bank=["—", "a", "the"])
+rows[-1].append("would you like a coffee before we start")
+gp(T, L, 4, "___ moon was so bright last night that we didn't need ___ torch.", "the / a",
+   "*the moon* is the only one; *a torch* = one of many, mentioned for the first time.",
+   "*the moon* ir tikai viens; *a torch* = viens no daudziem, minēts pirmo reizi.",
+   bank=["the", "a", "—"])
+rows[-1].append("the car has changed the shape of our cities")
 
 # ── drag: matching (1) ──
 mt(T, L, 3, "Match each sentence with its meaning.",

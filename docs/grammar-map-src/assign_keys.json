@@ -7651,27 +7651,27 @@
 "adj_order",
 "rule"
 ],
-"adj_order | B1.1 | gap | We bought a ___ table. (round / wooden / lovely) | ": [
+"adj_order | B1.1 | gap | Put all three words in the gap, in the right order: We bought a ___ table. (round / wooden / lovely) | ": [
 "adj_order",
 "rule"
 ],
-"adj_order | B1.1 | gap | He has a ___ car. (German / old / big) | ": [
+"adj_order | B1.1 | gap | Put all three words in the gap, in the right order: He has a ___ car. (German / old / big) | ": [
 "adj_order",
 "rule"
 ],
-"adj_order | B1.1 | gap | She wore a ___ dress. (silk / red / long) | ": [
+"adj_order | B1.1 | gap | Put all three words in the gap, in the right order: She wore a ___ dress. (silk / red / long) | ": [
 "adj_order",
 "rule"
 ],
-"adj_order | B1.2 | gap | I found a ___ box. (little / wooden / beautiful) | ": [
+"adj_order | B1.2 | gap | Put all three words in the gap, in the right order: I found a ___ box. (little / wooden / beautiful) | ": [
 "adj_order",
 "rule"
 ],
-"adj_order | B1.2 | gap | They live in a ___ house. (stone / old / lovely) | ": [
+"adj_order | B1.2 | gap | Put all three words in the gap, in the right order: They live in a ___ house. (stone / old / lovely) | ": [
 "adj_order",
 "rule"
 ],
-"adj_order | B1.2 | gap | He wore a ___ jacket. (leather / brown / old) | ": [
+"adj_order | B1.2 | gap | Put all three words in the gap, in the right order: His ___ jacket was hanging by the door. (leather / brown / old) | ": [
 "adj_order",
 "rule"
 ],
@@ -19055,7 +19055,7 @@
 "pas_past",
 "read"
 ],
-"adv_art_gen | C1 | mcq | Which sentence has a mistake? | A smartphone has completely changed the way we travel.": [
+"adv_art_gen | C1 | mcq | Which sentence has a mistake? | Since it was invented, a smartphone has completely changed the way we travel.": [
 "x_art_class",
 "read"
 ],
@@ -19075,7 +19075,7 @@
 "x_art_countable",
 "read"
 ],
-"adv_art_gen | C1 | mcq | Which sentence has a mistake? | I never drink the coffee after six in the evening.": [
+"adv_art_gen | C1 | mcq | Which sentence has a mistake? | Coffee keeps me awake, so I never drink the coffee after six in the evening.": [
 "x_art_class",
 "read"
 ],
@@ -19135,7 +19135,7 @@
 "x_art_countable",
 "read"
 ],
-"adv_art_gen | C1 | gap | Did you know that ___ sound travels faster through water than through air? | ": [
+"adv_art_gen | C1 | gap | A fact from physics: ___ sound travels faster through water than through air. | ": [
 "x_art_class",
 "read"
 ],
@@ -19147,16 +19147,16 @@
 "x_art_unique",
 "read"
 ],
-"adv_art_gen | C1 | order | Put the words in order. | what are your plans for the future": [
+"adv_art_gen | C1 | gap | What are your plans for ___ future? | ": [
 "x_art_unique",
 "read"
 ],
-"adv_art_gen | C1 | order | Put the words in order. | would you like a coffee before we start": [
+"adv_art_gen | C1 | gap | Is there ___ room for one more person in your car? | ": [
 "x_art_countable",
 "read"
 ],
-"adv_art_gen | C1 | order | Put the words in order. | the car has changed the shape of our cities": [
-"x_art_class",
+"adv_art_gen | C1 | gap | ___ moon was so bright last night that we didn't need ___ torch. | ": [
+"x_art_unique",
 "read"
 ],
 "adv_art_gen | C1 | match | Match each sentence with its meaning. | I don't drink coffee. = coffee in general ; Would you like a coffee? = one cup of it ; The coffee was cold. = the coffee we were served": [

@@ -1,0 +1,35 @@
+{
+ "adj3-instr2-001": {
+  "hash": "ba87054b77306651",
+  "gate_key": "adj_order | B1.2 | gap | Put all three words in the gap, in the right order: His ___ jacket was hanging by the door. (leather / brown / old) | ",
+  "src": "b1-new-5.csv:23",
+  "point": "adj_order",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "old brown leather"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1518",
+   "skill": "adj_order",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Put all three words in the gap, in the right order: His ___ jacket was hanging by the door. (leather / brown / old)",
+   "why": "Opinion, size, age, shape, colour, origin, material, then the noun: *an old brown leather jacket*.",
+   "why_lv": "Viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds: *an old brown leather jacket*.",
+   "answers": [
+    [
+     "old brown leather"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:23"
+  }
+ }
+}

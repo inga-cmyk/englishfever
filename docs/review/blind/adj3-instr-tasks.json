@@ -1,0 +1,44 @@
+[
+ {
+  "id": "adj3-instr-001",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Put all three words in the gap, in the right order: We bought a ___ table. (round / wooden / lovely)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "adj3-instr-002",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Put all three words in the gap, in the right order: He has a ___ car. (German / old / big)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "adj3-instr-003",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Put all three words in the gap, in the right order: She wore a ___ dress. (silk / red / long)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "adj3-instr-004",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Put all three words in the gap, in the right order: I found a ___ box. (little / wooden / beautiful)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "adj3-instr-005",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Put all three words in the gap, in the right order: They live in a ___ house. (stone / old / lovely)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "adj3-instr-006",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Put all three words in the gap, in the right order: He wore a ___ jacket. (leather / brown / old)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

@@ -86,7 +86,16 @@ L = "B1.2"
 
 tx(T, L, 4, ask("You had a blood test last week, and now you phone the doctor's surgery.", "Has my test result come back yet?"),
    forms(yn([f"{s} {v}" for s in ("my test result has", "my test result's", "my result has", "my result's", "my test results have", "my results have", "my blood test result has", "my blood test results have")
-             for v in ("come back yet", "come back", "arrived yet", "arrived")])),
+             for v in ("come back yet", "come back", "arrived yet", "arrived")]))
+   # the same question in the learner's own natural words (teacher, 3 December: "Could you tell me whether the results of my
+   # blood test are back yet?" was marked wrong). The grader reads every allowed start and whether = if, so each rest is listed once.
+   + [f"Could you tell me if {s} {v}{y}?" for s, one in (("my test result", 1), ("my result", 1), ("my blood test result", 1),
+                                                         ("the result of my blood test", 1), ("the result of my test", 1),
+                                                         ("my test results", 0), ("my results", 0), ("my blood test results", 0),
+                                                         ("the results of my blood test", 0), ("the results of my test", 0))
+      for v in (("is back", "is ready", "has come back", "has arrived") if one else ("are back", "are ready", "have come back", "have arrived"))
+      for y in (" yet", "")
+      if f"{s} {v}" not in [f"{a} {b}" for a in ("my test result has", "my result has", "my test results have", "my results have", "my blood test result has", "my blood test results have") for b in ("come back", "arrived")]],
    "*Has my test result come back yet?* becomes *if my test result has come back yet*: *if* (or *whether*), "
    "then the subject before *has*.",
    "*Has my test result come back yet?* kļūst par *if my test result has come back yet*: *if* (vai *whether*), "

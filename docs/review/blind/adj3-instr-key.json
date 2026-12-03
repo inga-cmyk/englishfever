@@ -1,0 +1,200 @@
+{
+ "adj3-instr-001": {
+  "hash": "3972e12ec868c926",
+  "gate_key": "adj_order | B1.1 | gap | Put all three words in the gap, in the right order: We bought a ___ table. (round / wooden / lovely) | ",
+  "src": "b1-new-5.csv:18",
+  "point": "adj_order",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "lovely round wooden"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1513",
+   "skill": "adj_order",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Put all three words in the gap, in the right order: We bought a ___ table. (round / wooden / lovely)",
+   "why": "Opinion, size, age, shape, colour, origin, material, then the noun: *a lovely round wooden table*.",
+   "why_lv": "Viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds: *a lovely round wooden table*.",
+   "answers": [
+    [
+     "lovely round wooden"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:18"
+  }
+ },
+ "adj3-instr-002": {
+  "hash": "cb7b7d07b66e79e7",
+  "gate_key": "adj_order | B1.1 | gap | Put all three words in the gap, in the right order: He has a ___ car. (German / old / big) | ",
+  "src": "b1-new-5.csv:19",
+  "point": "adj_order",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "big old German"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1514",
+   "skill": "adj_order",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Put all three words in the gap, in the right order: He has a ___ car. (German / old / big)",
+   "why": "Opinion, size, age, shape, colour, origin, material, then the noun: *a big old German car*.",
+   "why_lv": "Viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds: *a big old German car*.",
+   "answers": [
+    [
+     "big old German"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:19"
+  }
+ },
+ "adj3-instr-003": {
+  "hash": "3ec8cf5376664340",
+  "gate_key": "adj_order | B1.1 | gap | Put all three words in the gap, in the right order: She wore a ___ dress. (silk / red / long) | ",
+  "src": "b1-new-5.csv:20",
+  "point": "adj_order",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "long red silk"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1515",
+   "skill": "adj_order",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Put all three words in the gap, in the right order: She wore a ___ dress. (silk / red / long)",
+   "why": "Size and shape (*long*) come before colour (*red*), and colour before material (*silk*): *a long red silk dress*. The full order: opinion, size, age, shape, colour, origin, material, then the noun.",
+   "why_lv": "Izmērs un forma (*long*) ir pirms krāsas (*red*), bet krāsa pirms materiāla (*silk*): *a long red silk dress*. Pilnā secība: viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds.",
+   "answers": [
+    [
+     "long red silk"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:20"
+  }
+ },
+ "adj3-instr-004": {
+  "hash": "783b46c1c2d00d1b",
+  "gate_key": "adj_order | B1.2 | gap | Put all three words in the gap, in the right order: I found a ___ box. (little / wooden / beautiful) | ",
+  "src": "b1-new-5.csv:21",
+  "point": "adj_order",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "beautiful little wooden"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1516",
+   "skill": "adj_order",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Put all three words in the gap, in the right order: I found a ___ box. (little / wooden / beautiful)",
+   "why": "Opinion, size, age, shape, colour, origin, material, then the noun: *a beautiful little wooden box*.",
+   "why_lv": "Viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds: *a beautiful little wooden box*.",
+   "answers": [
+    [
+     "beautiful little wooden"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:21"
+  }
+ },
+ "adj3-instr-005": {
+  "hash": "0908ed97339af2f9",
+  "gate_key": "adj_order | B1.2 | gap | Put all three words in the gap, in the right order: They live in a ___ house. (stone / old / lovely) | ",
+  "src": "b1-new-5.csv:22",
+  "point": "adj_order",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "lovely old stone"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1517",
+   "skill": "adj_order",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Put all three words in the gap, in the right order: They live in a ___ house. (stone / old / lovely)",
+   "why": "Opinion, size, age, shape, colour, origin, material, then the noun: *a lovely old stone house*.",
+   "why_lv": "Viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds: *a lovely old stone house*.",
+   "answers": [
+    [
+     "lovely old stone"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:22"
+  }
+ },
+ "adj3-instr-006": {
+  "hash": "da3ec0351d40f774",
+  "gate_key": "adj_order | B1.2 | gap | Put all three words in the gap, in the right order: He wore a ___ jacket. (leather / brown / old) | ",
+  "src": "b1-new-5.csv:23",
+  "point": "adj_order",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "old brown leather"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1518",
+   "skill": "adj_order",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Put all three words in the gap, in the right order: He wore a ___ jacket. (leather / brown / old)",
+   "why": "Opinion, size, age, shape, colour, origin, material, then the noun: *an old brown leather jacket*.",
+   "why_lv": "Viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds: *an old brown leather jacket*.",
+   "answers": [
+    [
+     "old brown leather"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:23"
+  }
+ }
+}

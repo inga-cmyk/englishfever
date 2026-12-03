@@ -1,0 +1,56 @@
+[
+ {
+  "id": "art-fix3-001",
+  "answer": "Since it was invented, a smartphone has completely changed the way we travel.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "The clause 'Since it was invented' now forces the generic reading, so 'a smartphone' is clearly wrong (correct: 'the smartphone' or 'smartphones'). The explanation should accept both corrections. The other three sentences are natural and correct, and the error is a believable learner mistake."
+ },
+ {
+  "id": "art-fix3-002",
+  "answer": "Coffee keeps me awake, so I never drink the coffee after six in the evening.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "The target (no article with uncountable nouns used generally) is B1 rather than C1. It is fine as a C1 review item, but it is not a C1 challenge.",
+  "sense_problem": "'Coffee keeps me awake' sets up the general sense, so 'the coffee' is now clearly wrong. The other options are correct and natural."
+ },
+ {
+  "id": "art-fix3-003",
+  "answer": "—",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The lead-in 'A fact from physics:' is acceptable because it marks the general meaning, which rules out 'The sound'. It does not give the answer away.",
+  "level_problem": "Zero article with a generic uncountable noun is B1/B2 rather than C1, so this is easy for C1.",
+  "sense_problem": "'The sound' is a believable error. 'A sound' is grammatical only in a different sense ('a sound travels faster...' as any single sound), but it does not fit a stated general fact about sound as a phenomenon. It is less natural rather than plainly impossible, so the explanation should cover it."
+ },
+ {
+  "id": "art-fix3-004",
+  "answer": "the",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "'Plans for the future' is a fixed phrase met at A2/B1. It is easy for C1.",
+  "sense_problem": "The distractors are believable ('plans for future' is a common learner error). The explanation should present 'plans for the future' as a fixed phrase and not claim that 'future' always takes 'the', because 'a brighter future' and 'a future in music' exist."
+ },
+ {
+  "id": "art-fix3-005",
+  "answer": "—",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "The point (uncountable 'room' = space) is reasonable for C1, but the item does not really test it, because no article can follow 'no' anyway.",
+  "sense_problem": "The distractors are not believable: 'no a room' and 'no the room' are impossible after the determiner 'no', whatever 'room' means. A learner gets it right without knowing the countable/uncountable distinction. A better frame would test it, for example 'Is there ___ room for one more person in the car?' (— vs a)."
+ },
+ {
+  "id": "art-fix3-006",
+  "answer": "Could you tell me whether my test result has come back yet?",
+  "other_correct": "Could you tell me if my test result has come back yet? / Do you know whether (or if) my test result has come back yet? / variants with 'please', with 'my blood test result(s)', 'the results of my blood test', 'is back' or 'are back' instead of 'has come back', or without 'yet' (all correct and natural; dropping 'yet' is slightly less exact but correct)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The instruction does not say whether the learner must keep the given words and tense or may rephrase naturally. The checker must accept if/whether, Could you tell me / Do you know, and natural paraphrases such as 'are the results of my blood test back'. Otherwise state 'keep the words of the question'. The situation is short and justified because it sets up the polite register.",
+  "level_problem": "",
+  "sense_problem": "The sentence is natural and adult. In British English 'doctor's surgery' is fine; American learners may know it as 'doctor's office'."
+ }
+]

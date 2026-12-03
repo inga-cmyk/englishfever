@@ -64,7 +64,7 @@ tx(T, L, 4, "Say it another way with *for*: I took a short walk after lunch.",
 # word order (5)
 od(T, L, 3, "Put the words in order.", "we go cycling every saturday", *ING, also=["every saturday we go cycling"])
 od(T, L, 3, "Put the words in order.", "my dad goes for a bike ride every sunday", *FOR, also=["every sunday my dad goes for a bike ride"])
-od(T, L, 3, "Put the words in order.", "she goes to the gym before work", *TO, also=["before work she goes to the gym"])
+od(T, L, 3, "Put the words in order.", "she goes to the gym before work", *TO, also=["before work she goes to the gym", "she goes to work before the gym", "before the gym she goes to work"])   # the cards also make this order (teacher, 3 December)
 od(T, L, 3, "Put the words in order.", "we're going on holiday next week", *ON, also=["next week we're going on holiday"])
 od(T, L, 3, "Put the words in order.", "he went home after the meeting", *HOME, also=["after the meeting he went home"])
 

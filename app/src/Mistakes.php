@@ -64,6 +64,7 @@ final class Mistakes
             $best = null; $bestD = 99;
             foreach ($open as $mid => $m) {
                 if (!self::similar($m, $r)) continue;
+                if ((int) $r['psession_id'] === (int) $m['ses']) continue;   // a mistake is fixed by a later try, not by a similar task in the same practice (teacher's tester, 3 December: "2 mistakes fixed" with no retry)
                 $dist = abs(self::levelIdx($m['level']) - self::levelIdx($r['level'])) + abs((int) $m['bloom'] - (int) $r['bloom']);
                 if ($dist < $bestD) { $bestD = $dist; $best = $mid; }
             }

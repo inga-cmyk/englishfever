@@ -1,10 +1,10 @@
-"""C1 articles, topic 1 of 4: A, an or one (teacher, 1 December 2026). Hewings, Advanced Grammar in Use (3rd ed.), unit
+"""Articles: A, an or one (B2 since 3 December; written as C1 topic 1 of 4) (teacher, 1 December 2026). Hewings, Advanced Grammar in Use (3rd ed.), unit
 "A / an and one" (the teacher's pages): a / an by the first sound, also abbreviations said as letters or as a word; a / an,
 not one, in quantity phrases and a ... of mine; one for only one, one ... the other / another, one day / one evening.
 Our own sentences. Options only from the card (a, an, one, the other, another, of)."""
 from lib import gp, mc, mt, od, tx, note, save, learning_task, LV_BY_FILE
 T = "A, an or one"
-L = "C1"
+L = "B2.2"   # B2 (teacher, 3 December)
 ORD = "Put the words in order."
 LV_BY_FILE["c1-art-one-1.csv"] = set("""bites visa jokos profesija diennakts goga kopumā abiem burts cipariem diviem izruna nesakot skaitli uzsver Bites Izgudrojums Kafija Visa artikula artikulu debesu veidu gludeklis gramatikas izgudrojumu kafija kafijas likumi medus modelis nosaukums paveikusi saules gaisma tases te troksnis valsts lauki vakardienas vietas klimats visu lietu grupu zvaigzne Apraksts Jokos Profesija pulkstenis Goga glezna slavens amatu apraksts pasaka aprakstu tikai jaunu noteikta pareizi prasa amata nosaukumam Diennakts Tikai citiem gada pirmdiena transports transporta veids vilciens izgudrojums neizrunā tieši viens skaitu skan izrunā burtiem burtu vārdu vārds otru otrais citu
 daudzumi kādu kāda nosaucot kuru reize nedēļā mēnesī cilvēkam pusstunda draugs kolēģis""".split())

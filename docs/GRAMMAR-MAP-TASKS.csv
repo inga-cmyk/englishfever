@@ -4221,6 +4221,32 @@ reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,conjunctions-1.csv:101,conj_b2 
 reason_result_b2,B2.2,conj_b2,B2.2,use,text,read,,conjunctions-1.csv:107,conj_b2 | B2.2 | text | Rewrite with *owing to*: The flight was late because the weather was bad. | 
 reason_result_b2,B2.2,conj_b2,B2.2,check,gap,read,,conjunctions-1.csv:108,"conj_b2 | B2.2 | gap | The company lost its biggest client. ___, it had to cut twenty jobs. | "
 reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,typical-b2c1-1.csv:25,"conj_b2 | B2.2 | gap | Sales fell sharply; ___ , the company cut its prices. | "
+x_art_one,B2.2,adv_art_one,B2.2,check,mcq,read,,c1-art-one-1.csv:7,"adv_art_one | B2.2 | mcq | Choose the correct option: I ordered ___ pizza, not two! Why are there two boxes? | one"
+x_art_one,B2.2,adv_art_one,B2.2,use,text,read,,c1-art-one-1.csv:16,adv_art_one | B2.2 | text | Correct the sentence: We need one week or two to decide. | 
+x_art_one,B2.2,adv_art_one,B2.2,check,gap,read,,c1-art-one-1.csv:19,"adv_art_one | B2.2 | gap | I asked for ___ sandwich, not two, and they still charged me for ___ extra one. | "
+x_art_one,B2.2,adv_art_one,B2.2,check,gap,read,,c1-art-one-1.csv:22,adv_art_one | B2.2 | gap | That painting belongs to ___ friend ___ my sister's. | 
+x_art_one,B2.2,adv_art_one,B2.2,check,order,read,,c1-art-one-1.csv:26,adv_art_one | B2.2 | order | Put the words in order. | one evening an old friend of mine knocked on the door
+x_art_sound,B2.2,adv_art_one,B2.2,check,mcq,read,,c1-art-one-1.csv:2,adv_art_one | B2.2 | mcq | Which sentence has a mistake? | She's on a 8-hour shift at the hospital today.
+x_art_sound,B2.2,adv_art_one,B2.2,check,mcq,read,,c1-art-one-1.csv:3,adv_art_one | B2.2 | mcq | Choose the correct option: They've bought ___ 18th-century farmhouse and want to restore it. | an
+x_art_sound,B2.2,adv_art_one,B2.2,check,mcq,read,,c1-art-one-1.csv:4,adv_art_one | B2.2 | mcq | Choose the correct option: He drives ___ SUV that's far too big for the city centre. | an
+x_art_sound,B2.2,adv_art_one,B2.2,check,mcq,read,,c1-art-one-1.csv:5,"adv_art_one | B2.2 | mcq | Choose the correct option: After two hours of discussion, the board reached ___ unanimous decision. | a"
+x_art_sound,B2.2,adv_art_one,B2.2,check,mcq,read,,c1-art-one-1.csv:6,adv_art_one | B2.2 | mcq | Which sentence has a mistake? | Could you send me an URL for the booking page?
+x_art_sound,B2.2,adv_art_one,B2.2,check,mcq,read,,c1-art-one-1.csv:8,adv_art_one | B2.2 | mcq | Which sentence has a mistake? | Every year an European city becomes the capital of culture.
+x_art_sound,B2.2,adv_art_one,B2.2,use,gap,read,,c1-art-one-1.csv:9,adv_art_one | B2.2 | gap | Write *a* or *an*: He's ___ NHS doctor in Manchester. | 
+x_art_sound,B2.2,adv_art_one,B2.2,use,gap,read,,c1-art-one-1.csv:10,adv_art_one | B2.2 | gap | Write *a* or *an*: We were stuck in ___ 11-hour queue at the border. | 
+x_art_sound,B2.2,adv_art_one,B2.2,use,gap,read,,c1-art-one-1.csv:11,"adv_art_one | B2.2 | gap | Write *a* or *an*: It's only ___ one-bedroom flat, but the view is amazing. | "
+x_art_sound,B2.2,adv_art_one,B2.2,use,gap,read,,c1-art-one-1.csv:12,adv_art_one | B2.2 | gap | Write *a* or *an*: She was made ___ honorary member of the sailing club. | 
+x_art_sound,B2.2,adv_art_one,B2.2,use,gap,read,,c1-art-one-1.csv:13,adv_art_one | B2.2 | gap | Write *a* or *an*: My uncle swears he saw ___ UFO over the lake last summer. | 
+x_art_sound,B2.2,adv_art_one,B2.2,use,text,read,,c1-art-one-1.csv:14,adv_art_one | B2.2 | text | Correct the sentence: I've booked an one-week holiday in an European city. | 
+x_art_sound,B2.2,adv_art_one,B2.2,use,text,read,,c1-art-one-1.csv:15,adv_art_one | B2.2 | text | Correct the sentence: He's a MP and an university lecturer. | 
+x_art_sound,B2.2,adv_art_one,B2.2,check,gap,read,,c1-art-one-1.csv:17,"adv_art_one | B2.2 | gap | It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip. | "
+x_art_sound,B2.2,adv_art_one,B2.2,check,gap,read,,c1-art-one-1.csv:18,adv_art_one | B2.2 | gap | She's ___ MBA student at ___ university in Madrid. | 
+x_art_sound,B2.2,adv_art_one,B2.2,check,gap,read,,c1-art-one-1.csv:20,adv_art_one | B2.2 | gap | He was ___ FBI agent before he became ___ TV presenter. | 
+x_art_sound,B2.2,adv_art_one,B2.2,check,gap,read,,c1-art-one-1.csv:21,"adv_art_one | B2.2 | gap | The minister made ___ U-turn: it was ___ one-off decision, she said. | "
+x_art_sound,B2.2,adv_art_one,B2.2,check,gap,read,,c1-art-one-1.csv:23,adv_art_one | B2.2 | gap | ___ 11-year-old girl and ___ 7-year-old boy were the first to finish the race. | 
+x_art_sound,B2.2,adv_art_one,B2.2,check,order,read,,c1-art-one-1.csv:24,adv_art_one | B2.2 | order | Put the words in order. | he was offered a one-year contract at an NGO
+x_art_sound,B2.2,adv_art_one,B2.2,check,order,read,,c1-art-one-1.csv:25,adv_art_one | B2.2 | order | Put the words in order. | it was an honour to work with such a unique team
+x_art_sound,B2.2,adv_art_one,B2.2,learn,match,read,,c1-art-one-1.csv:27,adv_art_one | B2.2 | match | Match each beginning with its ending. | She works as an = HR manager in a bank. ; He's training to be a = UN interpreter. ; We spent the night in an = 18th-century inn. ; They've bought a = one-bedroom flat in Riga.
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:2,"adv_can | C1 | mcq | Which sentence has a mistake? | Despite the traffic, we could catch the last bus."
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:3,"adv_can | C1 | mcq | Choose the correct option: After driving round for three hours, we ___ find a parking space. | were able to"
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:4,adv_can | C1 | mcq | Which sentence has a mistake? | The forms are able to be filled in online.
@@ -4294,11 +4320,6 @@ x_art_jobs,C1,adv_art_names,C1,check,gap,read,,c1-art-names-1.csv:16,"adv_art_na
 x_art_jobs,C1,adv_art_names,C1,check,gap,read,,c1-art-names-1.csv:20,adv_art_names | C1 | gap | He's been given ___ role of ___ team leader. | 
 x_art_jobs,C1,adv_art_names,C1,check,gap,read,,c1-art-names-1.csv:22,"adv_art_names | C1 | gap | At 34, our CEO is ___ youngest in the industry, and she's ___ economist by training. | "
 x_art_jobs,C1,adv_art_names,C1,check,order,read,,c1-art-names-1.csv:25,adv_art_names | C1 | order | Put the words in order. | she has been appointed head of the department
-x_art_one,C1,adv_art_one,C1,check,mcq,read,,c1-art-one-1.csv:7,"adv_art_one | C1 | mcq | Choose the correct option: I ordered ___ pizza, not two! Why are there two boxes? | one"
-x_art_one,C1,adv_art_one,C1,use,text,read,,c1-art-one-1.csv:16,adv_art_one | C1 | text | Correct the sentence: We need one week or two to decide. | 
-x_art_one,C1,adv_art_one,C1,check,gap,read,,c1-art-one-1.csv:19,"adv_art_one | C1 | gap | I asked for ___ sandwich, not two, and they still charged me for ___ extra one. | "
-x_art_one,C1,adv_art_one,C1,check,gap,read,,c1-art-one-1.csv:22,adv_art_one | C1 | gap | That painting belongs to ___ friend ___ my sister's. | 
-x_art_one,C1,adv_art_one,C1,check,order,read,,c1-art-one-1.csv:26,adv_art_one | C1 | order | Put the words in order. | one evening an old friend of mine knocked on the door
 x_art_people,C1,adv_art_names,C1,check,mcq,read,,c1-art-names-1.csv:4,adv_art_names | C1 | mcq | Which sentence has a mistake? | Late Queen Elizabeth was on the throne for seventy years.
 x_art_people,C1,adv_art_names,C1,check,mcq,read,,c1-art-names-1.csv:5,"adv_art_names | C1 | mcq | Choose the correct option: We've bought ___ second-hand Volvo, and it runs perfectly. | a"
 x_art_people,C1,adv_art_names,C1,check,mcq,read,,c1-art-names-1.csv:6,adv_art_names | C1 | mcq | Choose the correct option: That's not ___ Tom Baker I went to school with. He was much taller. | the
@@ -4318,27 +4339,6 @@ x_art_people,C1,adv_art_names,C1,check,gap,read,,c1-art-names-1.csv:23,"adv_art_
 x_art_people,C1,adv_art_names,C1,check,order,read,,c1-art-names-1.csv:24,adv_art_names | C1 | order | Put the words in order. | there's a dr lee on the phone for you
 x_art_people,C1,adv_art_names,C1,check,order,read,,c1-art-names-1.csv:26,adv_art_names | C1 | order | Put the words in order. | so this guy walks into a café with a parrot
 x_art_people,C1,adv_art_names,C1,learn,match,read,,c1-art-names-1.csv:27,adv_art_names | C1 | match | Match each sentence with its meaning. | There's a Mr Brown at the door. = someone I don't know ; The Browns are here. = Mr and Mrs Brown ; Is that the Mr Brown? = the famous one
-x_art_sound,C1,adv_art_one,C1,check,mcq,read,,c1-art-one-1.csv:2,adv_art_one | C1 | mcq | Which sentence has a mistake? | She's on a 8-hour shift at the hospital today.
-x_art_sound,C1,adv_art_one,C1,check,mcq,read,,c1-art-one-1.csv:3,adv_art_one | C1 | mcq | Choose the correct option: They've bought ___ 18th-century farmhouse and want to restore it. | an
-x_art_sound,C1,adv_art_one,C1,check,mcq,read,,c1-art-one-1.csv:4,adv_art_one | C1 | mcq | Choose the correct option: He drives ___ SUV that's far too big for the city centre. | an
-x_art_sound,C1,adv_art_one,C1,check,mcq,read,,c1-art-one-1.csv:5,"adv_art_one | C1 | mcq | Choose the correct option: After two hours of discussion, the board reached ___ unanimous decision. | a"
-x_art_sound,C1,adv_art_one,C1,check,mcq,read,,c1-art-one-1.csv:6,adv_art_one | C1 | mcq | Which sentence has a mistake? | Could you send me an URL for the booking page?
-x_art_sound,C1,adv_art_one,C1,check,mcq,read,,c1-art-one-1.csv:8,adv_art_one | C1 | mcq | Which sentence has a mistake? | Every year an European city becomes the capital of culture.
-x_art_sound,C1,adv_art_one,C1,use,gap,read,,c1-art-one-1.csv:9,adv_art_one | C1 | gap | Write *a* or *an*: He's ___ NHS doctor in Manchester. | 
-x_art_sound,C1,adv_art_one,C1,use,gap,read,,c1-art-one-1.csv:10,adv_art_one | C1 | gap | Write *a* or *an*: We were stuck in ___ 11-hour queue at the border. | 
-x_art_sound,C1,adv_art_one,C1,use,gap,read,,c1-art-one-1.csv:11,"adv_art_one | C1 | gap | Write *a* or *an*: It's only ___ one-bedroom flat, but the view is amazing. | "
-x_art_sound,C1,adv_art_one,C1,use,gap,read,,c1-art-one-1.csv:12,adv_art_one | C1 | gap | Write *a* or *an*: She was made ___ honorary member of the sailing club. | 
-x_art_sound,C1,adv_art_one,C1,use,gap,read,,c1-art-one-1.csv:13,adv_art_one | C1 | gap | Write *a* or *an*: My uncle swears he saw ___ UFO over the lake last summer. | 
-x_art_sound,C1,adv_art_one,C1,use,text,read,,c1-art-one-1.csv:14,adv_art_one | C1 | text | Correct the sentence: I've booked an one-week holiday in an European city. | 
-x_art_sound,C1,adv_art_one,C1,use,text,read,,c1-art-one-1.csv:15,adv_art_one | C1 | text | Correct the sentence: He's a MP and an university lecturer. | 
-x_art_sound,C1,adv_art_one,C1,check,gap,read,,c1-art-one-1.csv:17,"adv_art_one | C1 | gap | It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip. | "
-x_art_sound,C1,adv_art_one,C1,check,gap,read,,c1-art-one-1.csv:18,adv_art_one | C1 | gap | She's ___ MBA student at ___ university in Madrid. | 
-x_art_sound,C1,adv_art_one,C1,check,gap,read,,c1-art-one-1.csv:20,adv_art_one | C1 | gap | He was ___ FBI agent before he became ___ TV presenter. | 
-x_art_sound,C1,adv_art_one,C1,check,gap,read,,c1-art-one-1.csv:21,"adv_art_one | C1 | gap | The minister made ___ U-turn: it was ___ one-off decision, she said. | "
-x_art_sound,C1,adv_art_one,C1,check,gap,read,,c1-art-one-1.csv:23,adv_art_one | C1 | gap | ___ 11-year-old girl and ___ 7-year-old boy were the first to finish the race. | 
-x_art_sound,C1,adv_art_one,C1,check,order,read,,c1-art-one-1.csv:24,adv_art_one | C1 | order | Put the words in order. | he was offered a one-year contract at an NGO
-x_art_sound,C1,adv_art_one,C1,check,order,read,,c1-art-one-1.csv:25,adv_art_one | C1 | order | Put the words in order. | it was an honour to work with such a unique team
-x_art_sound,C1,adv_art_one,C1,learn,match,read,,c1-art-one-1.csv:27,adv_art_one | C1 | match | Match each beginning with its ending. | She works as an = HR manager in a bank. ; He's training to be a = UN interpreter. ; We spent the night in an = 18th-century inn. ; They've bought a = one-bedroom flat in Riga.
 x_art_transport,C1,adv_art_time,C1,check,mcq,read,,c1-art-time-1.csv:7,adv_art_time | C1 | mcq | Choose the correct option: I'll send you the signed contract by ___ post tomorrow. | —
 x_art_transport,C1,adv_art_time,C1,check,mcq,read,,c1-art-time-1.csv:8,adv_art_time | C1 | mcq | Which sentence has a mistake? | He goes to work by his car every day.
 x_art_transport,C1,adv_art_time,C1,use,text,read,,c1-art-time-1.csv:15,adv_art_time | C1 | text | Correct the sentence: We usually go to the coast by the train. | 

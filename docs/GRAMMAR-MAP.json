@@ -5923,8 +5923,8 @@
     "indef_form",
     "art_general",
     "unc_nouns",
-    "so_such_basic",
     "x_art_one",
+    "so_such_basic",
     "x_art_countable"
    ],
    "typical_errors": "*a water; an advice; I have any friends; There aren't some eggs; a money*",
@@ -6411,10 +6411,10 @@
    "leads_to": [
     "count_unc",
     "a_the",
-    "quite_rather",
-    "so_such_basic",
     "x_art_sound",
     "x_art_one",
+    "quite_rather",
+    "so_such_basic",
     "x_art_jobs"
    ],
    "typical_errors": "ARTICLE: *She is teacher; We have new colleague; a apple; an university*",
@@ -6902,6 +6902,63 @@
     "learn": 0
    },
    "task_levels": []
+  },
+  {
+   "id": "x_art_sound",
+   "name": "A or an by the sound: an MBA, a URL, an 8-hour day, a one-way street",
+   "level": "B2.2",
+   "area": "Nouns, articles and pronouns",
+   "can_do": "Chooses a or an by the first sound, not the letter, also with letters said one by one (an MP, a UFO), words read as words (a NATO base), numbers (an 11-hour queue) and u / eu / one said /j/ or /w/ (a unique chance, a European city).",
+   "needs": [
+    "a_an"
+   ],
+   "contrasts": [
+    "a_an"
+   ],
+   "leads_to": [],
+   "typical_errors": "*a 8-hour shift; an URL; an European city; a MP; an one-way street*",
+   "sources": "AGU A / an and one · TE Hewings AGU unit \"A / an and one\" (teacher's pages, 1 December) · EGP: C1 indefinite article with abbreviations (not a separate EGP entry)",
+   "topics": [
+    "adv_art_one"
+   ],
+   "card": "yes",
+   "tasks": {
+    "check": 13,
+    "use": 7,
+    "learn": 1
+   },
+   "task_levels": [
+    "B2.2"
+   ]
+  },
+  {
+   "id": "x_art_one",
+   "name": "A / an or one: one, not two; one day; a friend of mine; twice a week",
+   "level": "B2.2",
+   "area": "Nouns, articles and pronouns",
+   "can_do": "Uses one to stress the number or to contrast with two, one day / one evening for a time not named, and a / an in amounts and in a friend of mine (a week or two, half an hour, 3 euros a kilo).",
+   "needs": [
+    "a_an",
+    "count_unc"
+   ],
+   "contrasts": [
+    "x_art_sound"
+   ],
+   "leads_to": [],
+   "typical_errors": "*one week or two; three times one week; I ordered a pizza, not two; a friend of mine's*",
+   "sources": "AGU A / an and one · TE Hewings AGU unit \"A / an and one\" (teacher's pages, 1 December) · EGP: B2 one for contrast; C1 a … of mine",
+   "topics": [
+    "adv_art_one"
+   ],
+   "card": "yes",
+   "tasks": {
+    "check": 4,
+    "use": 1,
+    "learn": 0
+   },
+   "task_levels": [
+    "B2.2"
+   ]
   },
   {
    "id": "adj_basic",
@@ -12006,63 +12063,6 @@
     "learn": 0
    },
    "task_levels": []
-  },
-  {
-   "id": "x_art_sound",
-   "name": "A or an by the sound: an MBA, a URL, an 8-hour day, a one-way street",
-   "level": "C1",
-   "area": "C1 · 11 Articles: a, an, one, the and no article",
-   "can_do": "Chooses a or an by the first sound, not the letter, also with letters said one by one (an MP, a UFO), words read as words (a NATO base), numbers (an 11-hour queue) and u / eu / one said /j/ or /w/ (a unique chance, a European city).",
-   "needs": [
-    "a_an"
-   ],
-   "contrasts": [
-    "a_an"
-   ],
-   "leads_to": [],
-   "typical_errors": "*a 8-hour shift; an URL; an European city; a MP; an one-way street*",
-   "sources": "AGU A / an and one · TE Hewings AGU units \"A / an and one\" and \"A / an, the and zero article 1-3\" (teacher's pages, 1 December) · EGP: C1 indefinite article with abbreviations (not a separate EGP entry)",
-   "topics": [
-    "adv_art_one"
-   ],
-   "card": "yes",
-   "tasks": {
-    "check": 13,
-    "use": 7,
-    "learn": 1
-   },
-   "task_levels": [
-    "C1"
-   ]
-  },
-  {
-   "id": "x_art_one",
-   "name": "A / an or one: one, not two; one day; a friend of mine; twice a week",
-   "level": "C1",
-   "area": "C1 · 11 Articles: a, an, one, the and no article",
-   "can_do": "Uses one to stress the number or to contrast with two, one day / one evening for a time not named, and a / an in amounts and in a friend of mine (a week or two, half an hour, 3 euros a kilo).",
-   "needs": [
-    "a_an",
-    "count_unc"
-   ],
-   "contrasts": [
-    "x_art_sound"
-   ],
-   "leads_to": [],
-   "typical_errors": "*one week or two; three times one week; I ordered a pizza, not two; a friend of mine's*",
-   "sources": "AGU A / an and one · TE Hewings AGU units \"A / an and one\" and \"A / an, the and zero article 1-3\" (teacher's pages, 1 December) · EGP: B2 one for contrast; C1 a … of mine",
-   "topics": [
-    "adv_art_one"
-   ],
-   "card": "yes",
-   "tasks": {
-    "check": 4,
-    "use": 1,
-    "learn": 0
-   },
-   "task_levels": [
-    "C1"
-   ]
   },
   {
    "id": "x_art_unique",

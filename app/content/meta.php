@@ -13272,7 +13272,7 @@ return json_decode(<<<'EF_JSON_END'
    "label": "A, an or one",
    "area": "nouns",
    "levels": [
-    "C1"
+    "B2.2"
    ],
    "rule": {
     "form": [
@@ -13478,7 +13478,7 @@ return json_decode(<<<'EF_JSON_END'
      "Daudzumos parasti lieto *a*; *one* tikai salīdzinot: *It costs 4 euros [[a]] kilo.* · *[[One]] kilo is enough, not two.*"
     ]
    },
-   "card": "C1"
+   "card": "B2"
   },
   {
    "id": "adv_art_gen",

@@ -168,6 +168,12 @@ P('compound_nouns', "Noun + noun, 's or of: a bus driver, my sister's car, the e
 P('poss_time', "'s with time and distance: two hours' walk, yesterday's news", 'B2.1', "Uses the possessive with time expressions: a week's holiday, in three days' time, today's paper.",
   n='poss_s', v='compound_adj_num', e="*two hours walk; a two hour's walk; yesterday news; three day's time*", m='81', t="B2: Possessive 's with time (two hours' walk)", g="B2 plural noun + s'", topic='new')
 
+# B2 (teacher, 3 December): a or an by the sound, one or a (topic A, an or one; first written as C1)
+P('x_art_sound', 'A or an by the sound: an MBA, a URL, an 8-hour day, a one-way street', 'B2.2', "Chooses a or an by the first sound, not the letter, also with letters said one by one (an MP, a UFO), words read as words (a NATO base), numbers (an 11-hour queue) and u / eu / one said /j/ or /w/ (a unique chance, a European city).",
+  n='a_an', v='a_an', e="*a 8-hour shift; an URL; an European city; a MP; an one-way street*", m='AGU A / an and one', t='Hewings AGU unit "A / an and one" (teacher\'s pages, 1 December)', g='C1 indefinite article with abbreviations (not a separate EGP entry)', topic='adv_art_one')
+P('x_art_one', "A / an or one: one, not two; one day; a friend of mine; twice a week", 'B2.2', "Uses one to stress the number or to contrast with two, one day / one evening for a time not named, and a / an in amounts and in a friend of mine (a week or two, half an hour, 3 euros a kilo).",
+  n='a_an count_unc', v='x_art_sound', e="*one week or two; three times one week; I ordered a pizza, not two; a friend of mine's*", m='AGU A / an and one', t='Hewings AGU unit "A / an and one" (teacher\'s pages, 1 December)', g='B2 one for contrast; C1 a … of mine', topic='adv_art_one')
+
 AREA('Adjectives, adverbs and comparison')
 P('adj_basic', 'Adjectives: before the noun, after be, no plural', 'A2.1', "Puts the adjective before the noun or after be and never adds -s to it: a big house, The houses are big.",
   n='be_pres', e="*a house big; two smalls boxes; the news interesting; She is a girl tall*", m='99', t='A1: Adjectives', g='A1 attributive, predicative with be', topic='adj_order', rx=r"\bsmalls\b|no plural|bigs\b|olds\b|news\b", s='On the adj_order card as one form line')

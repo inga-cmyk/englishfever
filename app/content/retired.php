@@ -10280,6 +10280,24 @@ return json_decode(<<<'EF_JSON_END'
 ]
 ],
 "display_answer": "Whether the plan will work remains uncertain."
+},
+{
+"id": "pa-A21-5a-r3",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "I bought a new phone yesterday.",
+"wrong": [
+"I have bought a new phone yesterday.",
+"I buy a new phone yesterday.",
+"I am buying a new phone yesterday."
+],
+"why": "*yesterday* is a finished time: past simple. *Buy* is irregular: *buy, bought*.",
+"wrong_why": [],
+"why_lv": "*yesterday* ir pabeigts laiks: Past Simple. *Buy* ir neregulārs: *buy, bought*.",
+"wrong_why_lv": []
 }
 ]
 EF_JSON_END

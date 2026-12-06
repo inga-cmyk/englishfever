@@ -1,0 +1,45 @@
+{
+ "irr1206-001": {
+  "hash": "c130b57f7423499a",
+  "gate_key": "past_simple | A2.1 | mcq | Choose the correct option: I ___ a new phone yesterday. | bought",
+  "src": "built-in",
+  "point": "pst_irr",
+  "key": {
+   "kind": "mcq",
+   "correct": "bought",
+   "wrong": [
+    "buys",
+    "buyed",
+    "boughted"
+   ]
+  },
+  "item": {
+   "id": "pa-A21-5a-r4",
+   "skill": "past_simple",
+   "level": "A2.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ a new phone yesterday.",
+   "correct": "bought",
+   "wrong": [
+    "buys",
+    "buyed",
+    "boughted"
+   ],
+   "why": "*Buy* is irregular: *buy, bought, bought*. Not *buyed* or *boughted*.",
+   "wrong_why": [],
+   "why_lv": "*Buy* ir neregulārs: *buy, bought, bought*. Nevis *buyed* vai *boughted*.",
+   "wrong_why_lv": [],
+   "d": 1.8,
+   "scaffold": 0,
+   "err": [
+    "PAST-FORM",
+    "DO",
+    "BASE"
+   ],
+   "role": "check",
+   "point": "pst_irr",
+   "src": "built-in"
+  }
+ }
+}

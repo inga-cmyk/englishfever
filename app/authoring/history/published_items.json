@@ -15529,5 +15529,4312 @@
 ]
 ],
 "display_answer": "Whether the plan will work remains uncertain."
+},
+{
+"id": "ps-A21-5a-r3",
+"skill": "present_simple",
+"level": "A2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "Does he work here?",
+"wrong": [
+"Does he works here?",
+"Do he work here?",
+"Is he work here?"
+],
+"why": "After *does* we use the base verb: *work*, not *works.* *Does he work here?*",
+"wrong_why": [],
+"why_lv": "Pēc *does* lieto pamatformu: *work*, nevis *works*. *Does he work here?*",
+"wrong_why_lv": []
+},
+{
+"id": "ps-B11-2a-r5",
+"skill": "present_simple",
+"level": "B1.1",
+"bloom": 2,
+"kind": "mcq",
+"q": "Choose the correct option: I ___ what you mean, but I don't agree with you.",
+"correct": "know",
+"wrong": [
+"am knowing",
+"knows"
+],
+"why": "*Know* is a state verb: it stays simple even about this moment: *I know what you mean.*",
+"wrong_why": {},
+"why_lv": "*Know* apzīmē stāvokli, tāpēc paliek vienkāršajā formā arī par šo brīdi: *I know what you mean.*"
+},
+{
+"id": "ps-B11-4a-r4",
+"skill": "present_simple",
+"level": "B1.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "My uncle is owning a shop.",
+"wrong": [
+"The museum opens at nine.",
+"How much does it cost now?",
+"He doesn't speak French."
+],
+"why": "*Own* is a state verb, so we use the present simple: *My uncle owns a shop.*",
+"wrong_why": {},
+"why_lv": "*Own* ir stāvokļa darbības vārds, tāpēc lieto Present Simple: *My uncle owns a shop.*",
+"wrong_why_lv": {}
+},
+{
+"id": "ps-B11-5a-r3",
+"skill": "present_simple",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "I want a coffee.",
+"wrong": [
+"I'm wanting a coffee.",
+"I am want a coffee."
+],
+"why": "*want* is a state verb, so it stays simple: *I want a coffee.*",
+"wrong_why": {},
+"why_lv": "*want* ir stāvokļa darbības vārds, tāpēc paliek Present Simple: *I want a coffee.*"
+},
+{
+"id": "pc-A22-5a-r4",
+"skill": "present_continuous",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Your home is in Liepaja, but this month you have a short job in Riga. Choose the best sentence about your flat in Riga.",
+"correct": "I'm living in a small flat this month.",
+"wrong": [
+"I live in a small flat this month.",
+"I usually live in a small flat.",
+"I was living in a small flat this month."
+],
+"why": "A situation for a short time only: *am / is / are* + *-ing*: *I'm living in a small flat this month.* *I live* is for your usual, permanent home.",
+"wrong_why": {},
+"why_lv": "Situācija tikai uz īsu laiku: *am / is / are* + *-ing*: *I'm living in a small flat this month.* *I live* ir par tavām pastāvīgajām mājām."
+},
+{
+"id": "pc-B11-5a-r4",
+"skill": "present_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence sounds more temporary?",
+"correct": "I'm living with my parents.",
+"wrong": [
+"I live with my parents.",
+"Both sound the same.",
+"Both sound permanent."
+],
+"why": "*I'm living with my parents* sounds temporary (for now, not for ever). *I live with my parents* sounds permanent.",
+"wrong_why": {},
+"why_lv": "*I'm living with my parents* izklausās pēc pagaidu situācijas (pagaidām, ne uz visiem laikiem). *I live with my parents* izklausās pastāvīgi.",
+"wrong_why_lv": {}
+},
+{
+"id": "pa-A21-3b-r2",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 3,
+"kind": "text",
+"q": "Make a yes/no question: He played football.",
+"answers": [
+[
+"Did he play football?"
+]
+],
+"why": "Question: *Did* + subject + base verb.",
+"hints": [
+[
+"\\bplayed\\b",
+"After *did* we use the base verb: *play*, not *played.*",
+"Pēc *did* lieto pamatformu: *play*, nevis *played*."
+]
+],
+"why_lv": "Jautājums: *Did* + teik. priekšmets + pamatforma."
+},
+{
+"id": "pa-A21-5a-r3",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "I bought a new phone yesterday.",
+"wrong": [
+"I have bought a new phone yesterday.",
+"I buy a new phone yesterday.",
+"I am buying a new phone yesterday."
+],
+"why": "*yesterday* is a finished time: past simple. *Buy* is irregular: *buy, bought*.",
+"wrong_why": [],
+"why_lv": "*yesterday* ir pabeigts laiks: Past Simple. *Buy* ir neregulārs: *buy, bought*.",
+"wrong_why_lv": []
+},
+{
+"id": "pa-B11-2a-r4",
+"skill": "past_simple",
+"level": "B1.1",
+"bloom": 2,
+"kind": "mcq",
+"q": "Choose the correct option: Yesterday she ___ the door and walked in.",
+"correct": "opened",
+"wrong": [
+"was opening",
+"has opened",
+"opens"
+],
+"why": "A series of finished actions in the past (*yesterday*): past simple: *Yesterday she opened the door and walked in.*",
+"wrong_why": {},
+"why_lv": "Pabeigtu darbību virkne pagātnē (*yesterday*): Past Simple: *Yesterday she opened the door and walked in.*"
+},
+{
+"id": "pa-B11-3a-r2",
+"skill": "past_simple",
+"level": "B1.1",
+"bloom": 3,
+"kind": "gap",
+"q": "I ___ Tom at the party, so I called him later. (not / see)",
+"answers": [
+[
+"didn't see",
+"did not see",
+"hadn't seen",
+"had not seen"
+]
+],
+"why": "Negative: *didn't* + base verb.",
+"hints": [],
+"why_lv": "Noliegums: *didn't* + pamatforma."
+},
+{
+"id": "pa-B11-3b-r2",
+"skill": "past_simple",
+"level": "B1.1",
+"bloom": 3,
+"kind": "text",
+"q": "Make a question with When: She moved to London.",
+"answers": [
+[
+"When did she move to London?",
+"When did she move?"
+]
+],
+"why": "Question word + *did* + subject + base verb.",
+"hints": [
+[
+"\\bmoved\\b",
+"After *did* we use the base verb: *move.*",
+"Pēc *did* lieto pamatformu: *move*."
+]
+],
+"why_lv": "Jautājamais vārds + *did* + teik. priekšmets + pamatforma."
+},
+{
+"id": "pa-B11-5a-r3",
+"skill": "past_simple",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: I ___ my report last week.",
+"correct": "finished",
+"wrong": [
+"have finished",
+"finish",
+"am finishing"
+],
+"why": "*last week* is a finished time: past simple *finished*.",
+"wrong_why": {},
+"why_lv": "*last week* ir pabeigts laiks: Past Simple *finished*.",
+"wrong_why_lv": {}
+},
+{
+"id": "pac-B11-1a-r4",
+"skill": "past_continuous",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: I ___ along the street when I saw an old friend.",
+"correct": "was walking",
+"wrong": [
+"was walk",
+"am walking",
+"were walking"
+],
+"why": "The walk was already going on when I saw my friend: *I was walking along the street when I saw an old friend.* The short action (*saw*) interrupts it.",
+"wrong_why": {},
+"why_lv": "Pastaiga jau notika, kad ieraudzīju draugu: *I was walking along the street when I saw an old friend.* Īsā darbība (*saw*) to pārtrauc."
+},
+{
+"id": "pac-B11-5a-r5",
+"skill": "past_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: I was walking home. Suddenly a dog ___ out of the garden.",
+"correct": "ran",
+"wrong": [
+"was running",
+"runs",
+"has run"
+],
+"why": "A sudden, short action that interrupts uses the past simple.",
+"wrong_why": {},
+"why_lv": "Pēkšņai īsai darbībai, kas pārtrauc citu darbību, lieto Past Simple."
+},
+{
+"id": "pac-B12-4a-r2",
+"skill": "past_continuous",
+"level": "B1.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "We are going to stay longer last summer, but the hotel was full.",
+"wrong": [
+"I was going to call you, but I lost your number.",
+"She was going to leave when he arrived.",
+"They were going to meet us, but their train was late."
+],
+"why": "A plan in the past needs *was / were going to*; *are going to* is for plans now: *We were going to stay longer last summer, but the hotel was full.*",
+"wrong_why": {},
+"why_lv": "Plānam pagātnē vajag *was / were going to*; *are going to* lieto tagadnes plāniem: *We were going to stay longer last summer, but the hotel was full.*"
+},
+{
+"id": "pac-B12-5a-r2",
+"skill": "past_continuous",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "We were going to travel to Italy, but we cancelled.",
+"wrong": [
+"We are going to travel to Italy, but we cancelled.",
+"We travel to Italy, but we cancelled.",
+"We have travelled to Italy, but we cancelled."
+],
+"why": "Past tense + *but* shows the plan changed: *were going to.*",
+"wrong_why": {},
+"why_lv": "Pagātnes forma + *but* rāda, ka plāns mainījās: *were going to*."
+},
+{
+"id": "pp-B11-1a-r2",
+"skill": "present_perfect",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "I've worked here ___ five years.",
+"correct": "for",
+"wrong": [
+"since",
+"already"
+],
+"why": "*for* + a period of time: *I've worked here for five years.* *since* + a starting point (*since 2020*). *already* does not go before a period of time.",
+"wrong_why": {},
+"why_lv": "*for* + laika posms: *I've worked here for five years.* *since* + sākuma brīdis (*since 2020*). *already* nelieto pirms laika posma."
+},
+{
+"id": "pp-B11-3a-r2",
+"skill": "present_perfect",
+"level": "B1.1",
+"bloom": 3,
+"kind": "gap",
+"q": "My grandparents ___ married for 50 years, and they still go dancing together. (be)",
+"answers": [
+[
+"have been"
+]
+],
+"why": "Unfinished period: *have been* + *for 20 years.*",
+"hints": [
+[
+"\\bare\\b|\\bwere\\b",
+"With *for/since* and a situation that continues, use the present perfect: *have been.*",
+"Ar *for/since* un situāciju, kas turpinās, lieto Present Perfect: *have been*."
+]
+],
+"why_lv": "Nebeigts laika posms: *have been + for 20 years*."
+},
+{
+"id": "pp-B11-4a-r2",
+"skill": "present_perfect",
+"level": "B1.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "We have visited Rome in 2019.",
+"wrong": [
+"She has lived here since 2015.",
+"He has just left the office.",
+"Have you finished yet?"
+],
+"why": "*In 2019* is a finished time, so use the past simple: *We visited Rome in 2019.*",
+"wrong_why": {},
+"why_lv": "*In 2019* ir pabeigts laiks, tāpēc lieto Past Simple: *We visited Rome in 2019.*"
+},
+{
+"id": "pp-B11-5a-r5",
+"skill": "present_perfect",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: I can't open the door. I ___ my keys.",
+"correct": "have lost",
+"wrong": [
+"lose",
+"am losing",
+"had lost"
+],
+"why": "The loss was in the past, the problem is now: *have lost*.",
+"wrong_why": {},
+"why_lv": "Zaudējums bija pagātnē, problēma ir tagad: Present Perfect *have lost*.",
+"wrong_why_lv": {}
+},
+{
+"id": "pp-B12-2a-r3",
+"skill": "present_perfect",
+"level": "B1.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "Choose the correct option: Have you seen the new Italian film? Yes, I ___ it at the cinema last night.",
+"correct": "saw",
+"wrong": [
+"have seen",
+"have saw",
+"had seen"
+],
+"why": "The question asks about experience, but the answer gives a finished time (*last night*): *I saw it at the cinema last night.*",
+"wrong_why": {},
+"why_lv": "Jautājums ir par pieredzi, bet atbildē ir pabeigts laiks (*last night*): *I saw it at the cinema last night.*",
+"wrong_why_lv": {}
+},
+{
+"id": "pp-B12-5a-r3",
+"skill": "present_perfect",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: I ___ the email yesterday, but the client hasn't answered yet.",
+"correct": "sent",
+"wrong": [
+"have sent",
+"have just sent"
+],
+"why": "*Yesterday* is a finished time, so it needs the past simple: *I sent the email yesterday*. *Hasn't answered yet* is the present perfect: the situation now.",
+"wrong_why": {},
+"why_lv": "*Yesterday* ir pabeigts laiks, tāpēc vajag Past Simple: *I sent the email yesterday*. *Hasn't answered yet* ir Present Perfect: situācija tagad."
+},
+{
+"id": "ppc-B11-1a-r5",
+"skill": "present_perfect_continuous",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: I'm tired and I'm still at my desk. I ___ all day.",
+"correct": "have been working",
+"wrong": [
+"have been work",
+"have working",
+"had been working"
+],
+"why": "Present perfect continuous = *have/has been* + verb-ing. It shows an activity over a period up to now.",
+"wrong_why": {},
+"why_lv": "Present Perfect Continuous = *have/has been* + darbības vārds ar *-ing*. Tas rāda darbību laika posmā līdz šim brīdim.",
+"wrong_why_lv": {}
+},
+{
+"id": "ppc-B11-2a-r3",
+"skill": "present_perfect_continuous",
+"level": "B1.1",
+"bloom": 2,
+"kind": "mcq",
+"q": "What does 'I've been waiting for an hour' tell us?",
+"correct": "I started an hour ago and I'm still waiting.",
+"wrong": [
+"I waited for an hour last week, then left.",
+"I wait for an hour every day.",
+"I waited an hour, but that was years ago."
+],
+"why": "The present perfect continuous shows how long an activity has been happening up to now.",
+"wrong_why": {},
+"why_lv": "Present Perfect Continuous rāda, cik ilgi darbība norit līdz šim brīdim.",
+"wrong_why_lv": {}
+},
+{
+"id": "ppc-B11-5a-r4",
+"skill": "present_perfect_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Your friend is out of breath, but she isn't running now. Why is she out of breath?",
+"correct": "She has been running.",
+"wrong": [
+"She is running.",
+"She runs."
+],
+"why": "She stopped running a moment ago and we can see the result now: *She has been running.* *She is running* would mean she is still running.",
+"wrong_why": {},
+"why_lv": "Viņa nupat beidza skriet, un rezultāts ir redzams tagad: *She has been running.* *She is running* nozīmētu, ka viņa joprojām skrien.",
+"wrong_why_lv": {}
+},
+{
+"id": "ppc-B12-3a-r2",
+"skill": "present_perfect_continuous",
+"level": "B1.2",
+"bloom": 3,
+"kind": "mcq",
+"q": "Choose the correct option: The children are washing their hands now. Look at the floor! They ___ with paint.",
+"answers": null,
+"why": "They have stopped (they are washing their hands now), but the floor shows what they were doing: *They have been playing with paint.* *Are playing* would mean they are still playing.",
+"hints": [],
+"why_lv": "Viņi ir beiguši (tagad viņi mazgā rokas), bet grīda rāda, ko viņi darīja: *They have been playing with paint.* *Are playing* nozīmētu, ka viņi joprojām spēlējas.",
+"correct": "have been playing",
+"wrong": [
+"are playing",
+"have been play"
+]
+},
+{
+"id": "ppc-B12-5a-r2",
+"skill": "present_perfect_continuous",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: Sorry I'm late. I ___ in traffic since eight.",
+"correct": "have been sitting",
+"wrong": [
+"sit",
+"am sitting",
+"sat"
+],
+"why": "From eight until now, and it explains why you are late: *have been sitting*.",
+"wrong_why": {},
+"why_lv": "No astoņiem līdz tagadnei, un tas izskaidro kavēšanos: Present Perfect Continuous *have been sitting*.",
+"wrong_why_lv": {}
+},
+{
+"id": "ppf-B12-1a-r3",
+"skill": "past_perfect",
+"level": "B1.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: The bus left at 8.00. We got to the stop at 8.05. When we got there, the bus ___ already ___.",
+"correct": "had ... left",
+"wrong": [
+"has ... left",
+"was ... leaving",
+"did ... leave"
+],
+"why": "The bus left before we got there, so the earlier action is past perfect: *the bus had already left.*",
+"wrong_why": {},
+"why_lv": "Autobuss aizbrauca pirms mēs atnācām, tāpēc agrākajai darbībai lieto Past Perfect: *the bus had already left.*"
+},
+{
+"id": "ppf-B12-4a-r2",
+"skill": "past_perfect",
+"level": "B1.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "When I arrived, she already has left.",
+"wrong": [
+"By the time the taxi came, we had finished dinner.",
+"I had never tried sushi before that trip.",
+"He told me that he had lost his keys."
+],
+"why": "For an earlier past action use *had* + past participle: *she had already left.*",
+"wrong_why": {},
+"why_lv": "Agrākai pagātnes darbībai lieto *had* + 3. forma: *she had already left*."
+},
+{
+"id": "ppf-B12-5a-r2",
+"skill": "past_perfect",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "When Tom arrived, the meeting had already started.",
+"wrong": [
+"When Tom arrived, the meeting has already started.",
+"When Tom arrived, the meeting would already start.",
+"When Tom arrived, the meeting is already started."
+],
+"why": "The meeting started before Tom arrived, so we use the past perfect for the meeting.",
+"wrong_why": {},
+"why_lv": "Sapulce sākās pirms Toma ierašanās, tāpēc sapulcei lieto Past Perfect."
+},
+{
+"id": "fu-A21-3c-r2",
+"skill": "future",
+"level": "A2.1",
+"bloom": 3,
+"kind": "text",
+"q": "Make a yes/no question: You are going to travel by train.",
+"answers": [
+[
+"Are you going to travel by train?"
+]
+],
+"why": "Question: *Are* + *you* + *going to* + base verb?",
+"hints": [],
+"why_lv": "Jautājums: *Are + you + going to* + pamatforma?"
+},
+{
+"id": "fu-B11-5a-r5",
+"skill": "future",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "'Are you free this evening?' 'Sorry, ___ Anna at 6. We booked a table yesterday.'",
+"correct": "I'm meeting",
+"wrong": [
+"I'll meet",
+"I meet",
+"I've met"
+],
+"why": "An arrangement made earlier, with a time: present continuous (*I'm meeting*). *I'll meet* is a decision made now; *I meet* is for timetables.",
+"wrong_why": {
+"I'll meet": "*will* is for a decision made now; this was arranged yesterday."
+},
+"why_lv": "Iepriekš norunāta lieta ar laiku: Present Continuous (*I'm meeting*). *I'll meet* ir lēmums runāšanas brīdī; *I meet* lieto sarakstiem un grafikiem.",
+"wrong_why_lv": {
+"I'll meet": "*will* lieto lēmumam šajā brīdī; šis tika norunāts vakar."
+}
+},
+{
+"id": "fu-B12-1a-r2",
+"skill": "future",
+"level": "B1.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: Hurry up! The film ___ start.",
+"correct": "is about to",
+"wrong": [
+"will to",
+"about to",
+"is about"
+],
+"why": "*Be about to* + base verb = very soon: *The film is about to start.*",
+"wrong_why": {},
+"why_lv": "*Be about to* + pamatforma = pavisam drīz: *The film is about to start.*"
+},
+{
+"id": "fu-B12-4a-r3",
+"skill": "future",
+"level": "B1.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "My sister going to start a new job next month.",
+"wrong": [
+"She is about to leave the office.",
+"Will you help me with this box?",
+"It's going to rain, look at the sky."
+],
+"why": "*Going to* needs *am / is / are* before it: *My sister is going to start a new job next month.*",
+"wrong_why": {},
+"why_lv": "Pirms *going to* vajag *am / is / are*: *My sister is going to start a new job next month.*",
+"wrong_why_lv": {}
+},
+{
+"id": "fu-B12-6a-r3",
+"skill": "future",
+"level": "B1.2",
+"bloom": 6,
+"kind": "write",
+"q": "The sky is full of dark clouds, and your friend has no umbrella. Write two sentences to your friend: what you expect to happen, and an offer of your umbrella.",
+"must": [
+[
+"\\b(?:going\\s+to|about\\s+to)\\s+\\w+",
+"Say what the clouds show with *going to* (or *about to*) + base verb.",
+"Ko rāda mākoņi, saki ar *going to* (vai *about to*) + pamatforma."
+],
+[
+"\\b(i'll|i’ll|i will|shall i)\\b",
+"Offer your umbrella with *I'll* (or *Shall I …?*).",
+"Lietussargu piedāvā ar *I'll* (vai *Shall I …?*)."
+]
+],
+"model": "It is going to rain. I'll lend you my umbrella.",
+"why": "The clouds support a prediction: *It is going to rain*. *I will lend you my umbrella* offers help now.",
+"why_lv": "Mākoņi pamato prognozi: *It is going to rain*. *I will lend you my umbrella* ir palīdzības piedāvājums tagad."
+},
+{
+"id": "psp-A22-3b-r2",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "These cars ___ in Germany, and they are sold all over the world. (build)",
+"answers": [
+[
+"are built"
+]
+],
+"why": "*These cars* = *they*, so *are built.*",
+"hints": [],
+"why_lv": "*These cars = they*, tāpēc *are built*."
+},
+{
+"id": "psp-A22-5a-r3",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Why do we say 'Tickets are sold here'?",
+"correct": "The action matters, not who sells them.",
+"wrong": [
+"Someone is selling tickets right now.",
+"We want to say who sells the tickets.",
+"The sentence is about the past."
+],
+"why": "We use the passive when the action or the object is more important than the person who does it.",
+"wrong_why": {},
+"why_lv": "Ciešamo kārtu lieto, kad svarīgāka ir darbība vai objekts, nevis darītājs.",
+"wrong_why_lv": {}
+},
+{
+"id": "psp-B11-5a-r6",
+"skill": "present_simple_passive",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: The invoices ___ every Friday, so please send me yours by Thursday.",
+"correct": "are sent",
+"wrong": [
+"are send",
+"send"
+],
+"why": "The invoices do not send themselves: someone sends them. So we use *are* + 3rd form: *The invoices are sent every Friday*.",
+"wrong_why": {},
+"why_lv": "Rēķini paši sevi nesūta: tos kāds nosūta. Tāpēc lieto *are* + 3. forma: *The invoices are sent every Friday*."
+},
+{
+"id": "pasp-A22-5a-r2",
+"skill": "past_simple_passive",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "My bike was stolen.",
+"wrong": [
+"My bike stole.",
+"My bike was stealing.",
+"My bike were stolen."
+],
+"why": "Passive past: *was/were* + past participle. *Bike* = singular, so *was stolen.*",
+"wrong_why": {},
+"why_lv": "Ciešamā kārta pagātnē: *was/were* + 3. forma. *Bike* = vienskaitlis, tāpēc *was stolen*."
+},
+{
+"id": "pasp-B11-5a-r2",
+"skill": "past_simple_passive",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "A car was stolen last night.",
+"wrong": [
+"Someone stealing a car last night.",
+"A car steals last night.",
+"A car were stolen last night."
+],
+"why": "The passive is common in news reports when the doer is unknown.",
+"wrong_why": {},
+"why_lv": "Ziņās bieži lieto ciešamo kārtu, ja darītājs nav zināms."
+},
+{
+"id": "pcp-B12-1a-r2",
+"skill": "present_continuous_passive",
+"level": "B1.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: The new bridge ___ at the moment.",
+"correct": "is being built",
+"wrong": [
+"is building",
+"is built",
+"was being built"
+],
+"why": "Present continuous passive: *am/is/are being* + past participle.",
+"wrong_why": {},
+"why_lv": "Present Continuous ciešamajā kārtā: *am/is/are being* + 3. forma."
+},
+{
+"id": "ppp-B11-2a-r3",
+"skill": "present_perfect_passive",
+"level": "B1.1",
+"bloom": 2,
+"kind": "mcq",
+"q": "Which sentence says the same as 'They have finished the project'?",
+"correct": "The project has been finished.",
+"wrong": [
+"The project have been finished.",
+"The project has being finished.",
+"The project is being finished."
+],
+"why": "*has been* + 3rd form: *The project has been finished.* *Project* is singular, so *has*; and *been*, not *being*.",
+"wrong_why": {},
+"why_lv": "*has been* + 3. forma: *The project has been finished.* *Project* ir vienskaitlī, tāpēc *has*; un *been*, nevis *being*."
+},
+{
+"id": "ppp-B11-5a-r4",
+"skill": "present_perfect_passive",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Tell a colleague the news: the email is now sent. Which sentence is correct?",
+"correct": "The email has just been sent.",
+"wrong": [
+"The email was just send.",
+"The email will be sent.",
+"The email is sending."
+],
+"why": "*The email has been sent* uses *has been + past participle* to announce completion. *The email was sent* is also grammatical, but uses the past simple.",
+"wrong_why": {},
+"why_lv": "*The email has been sent* izmanto *has been +* 3. formu, lai paziņotu par paveiktu darbību. Arī *The email was sent* ir pareizs teikums, bet tajā lietots Past Simple.",
+"wrong_why_lv": {}
+},
+{
+"id": "fup-B11-5a-r5",
+"skill": "future_passive",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "The files will be checked on Monday.",
+"wrong": [
+"The files will checked on Monday.",
+"The files will be check on Monday.",
+"The files check on Monday."
+],
+"why": "*will be* + 3rd form: *The files will be checked on Monday.* We do not say who checks them.",
+"wrong_why": {},
+"why_lv": "*will be* + 3. forma: *The files will be checked on Monday.* Mēs nesakām, kas tos pārbaudīs."
+},
+{
+"id": "fup-B12-3a-r4",
+"skill": "future_passive",
+"level": "B1.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Don't worry. Everything ___ before the guests arrive. (prepare)",
+"answers": [
+[
+"will be prepared",
+"will have been prepared",
+"is going to be prepared"
+]
+],
+"why": "*will be* + past participle.",
+"hints": [],
+"why_lv": "*will be* + 3. forma.",
+"answer_notes": [
+[
+"will have been prepared",
+"Correct too: *will have been prepared* = ready before they arrive.",
+"Arī pareizi: *will have been prepared* = viss būs gatavs, pirms viesi ieradīsies."
+],
+[
+"is going to be prepared",
+"Correct too: *be going to* = it is the plan.",
+"Arī pareizi: *be going to* = tā ir ieplānots."
+]
+]
+},
+{
+"id": "fup-B12-5a-r2",
+"skill": "future_passive",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "Passengers will be informed of any changes.",
+"wrong": [
+"Passengers informing of any changes.",
+"Passengers inform of any changes.",
+"Passengers are informing of any changes."
+],
+"why": "Announcements often use the passive: *will be informed.*",
+"wrong_why": {},
+"why_lv": "Paziņojumos bieži lieto ciešamo kārtu: *will be informed*."
+},
+{
+"id": "cz-B11-1a-r5",
+"skill": "cond_zero",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: Every time my neighbour ___ the piano, my dog starts to howl.",
+"correct": "plays",
+"wrong": [
+"will play",
+"play"
+],
+"why": "A sentence about what always happens: the *every time* part has the present simple, never *will*: *Every time my neighbour plays the piano, my dog starts to howl.*",
+"wrong_why": {},
+"why_lv": "Teikums par to, kas notiek vienmēr: *every time* daļā lieto Present Simple, nekad *will*: *Every time my neighbour plays the piano, my dog starts to howl.*"
+},
+{
+"id": "cz-B11-4a-r2",
+"skill": "cond_zero",
+"level": "B1.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If people don't sleep enough, they would be grumpy.",
+"wrong": [
+"Whenever I forget my umbrella, it rains.",
+"If the printer jams, everybody panics.",
+"If you press this button, the machine stops."
+],
+"why": "A general truth uses the present simple in both parts: *they get grumpy.*",
+"wrong_why": {},
+"why_lv": "Vispārējai patiesībai abās daļās lieto Present Simple: *they get grumpy*."
+},
+{
+"id": "cz-B11-5a-r2",
+"skill": "cond_zero",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If a visitor arrives, sign them in at reception.",
+"wrong": [
+"If a visitor would arrive, sign them in at reception.",
+"If a visitor arrived, sign them in at reception.",
+"If a visitor will arrive, signing them in at reception."
+],
+"why": "A rule uses *if* + present simple, then an instruction. We do not use *will* after *if.*",
+"wrong_why": {},
+"why_lv": "Noteikumam lieto *if* + Present Simple, tad norādījumu. Pēc *if* nelieto *will*."
+},
+{
+"id": "cf-A22-5a-r3",
+"skill": "cond_first",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If I have time, I'll call you.",
+"wrong": [
+"If I would have time, I will call you.",
+"If I had time, I will call you.",
+"If I will have time, I will call you."
+],
+"why": "After *if* we use the present simple: *If I have time, I'll call you.*",
+"wrong_why": {},
+"why_lv": "Pēc *if* lieto Present Simple: *If I have time, I'll call you.*"
+},
+{
+"id": "cf-A22-3c-r2",
+"skill": "cond_first",
+"level": "A2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Hurry up! If you miss the bus, you ___ ___ late.",
+"answers": [
+[
+"will"
+],
+[
+"be"
+]
+],
+"why": "First conditional: *if* + present simple (*miss*), *will* + base verb (*will be*). *would be* goes with *if you missed*.",
+"hints": [],
+"why_lv": "First conditional: *if* + Present Simple (*miss*), *will* + pamatforma (*will be*). *would be* iet kopā ar *if you missed*.",
+"bank": [
+"will",
+"be",
+"would",
+"are",
+"being"
+]
+},
+{
+"id": "cf-B11-1a-r3",
+"skill": "cond_first",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: We won't finish on time ___ someone helps us.",
+"correct": "unless",
+"wrong": [
+"if",
+"when"
+],
+"why": "*Unless* = *if ... not*: *We won't finish on time unless someone helps us* (= if nobody helps us).",
+"wrong_why": {},
+"why_lv": "*Unless* = *if ... not*: *We won't finish on time unless someone helps us* (= ja neviens mums nepalīdzēs)."
+},
+{
+"id": "cf-B11-3b-r3",
+"skill": "cond_first",
+"level": "B1.1",
+"bloom": 3,
+"kind": "gap",
+"q": "I'll call you as soon as I ___ at the station. (arrive)",
+"answers": [
+[
+"arrive",
+"have arrived",
+"'ve arrived"
+]
+],
+"why": "After *as soon as, when* and *before* we use the present simple for the future.",
+"hints": [
+[
+"will",
+"After *as soon as* we use the present simple: *... as soon as I arrive.*",
+"Pēc *as soon as* lieto Present Simple: ... *as soon as I arrive*."
+]
+],
+"why_lv": "Pēc *as soon as, when* un *before* nākotnei lieto Present Simple.",
+"answer_notes": [
+[
+"have arrived",
+"Correct too: *have arrived* = after you have arrived. Not *will* after *when / as soon as*.",
+"Arī pareizi: *have arrived* = kad būsi ieradies. Pēc *when / as soon as* nelieto *will*."
+]
+]
+},
+{
+"id": "cf-B11-5a-r3",
+"skill": "cond_first",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: If Tom ___ his password again, he'll be locked out of his account.",
+"correct": "forgets",
+"wrong": [
+"will forget",
+"forget"
+],
+"why": "After *if* we use the present simple, also for the future, with *-s* after *he*: *If Tom forgets his password again, he'll be locked out*.",
+"wrong_why": {},
+"why_lv": "Pēc *if* lieto Present Simple arī nākotnei, ar *-s* aiz *he*: *If Tom forgets his password again, he'll be locked out*."
+},
+{
+"id": "cf-B11-1b-r5",
+"skill": "cond_first",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If it snows tonight, the office will close.",
+"wrong": [
+"If it will snow tonight, the office closes.",
+"If it snowed tonight, the office will close.",
+"If it snows tonight, the office would close."
+],
+"why": "First conditional: *if* + present simple, *will* + base verb.",
+"wrong_why": {},
+"why_lv": "First conditional: *if* + Present Simple, *will* + pamatforma."
+},
+{
+"id": "cf-B12-5a-r2",
+"skill": "cond_first",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If you send us the documents today, we will process your request by Friday.",
+"wrong": [
+"If you will sending us the documents today, we will process your request by Friday.",
+"If you send us the documents today, we will processing your request by Friday.",
+"If you send us the documents today, we would process your request by Friday."
+],
+"why": "Real future condition: *if* + present simple, *will* + base verb.",
+"wrong_why": {},
+"why_lv": "Reāls nākotnes nosacījums: *if* + Present Simple, *will* + pamatforma."
+},
+{
+"id": "cs-B11-3a-r2",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 3,
+"kind": "gap",
+"q": "I'm not the boss. If I ___ (be) the boss, I ___ (cancel) all Monday meetings.",
+"answers": [
+[
+"were",
+"was"
+],
+[
+"would cancel",
+"'d cancel",
+"could cancel"
+]
+],
+"why": "Second conditional: *if* + past simple (*were*), *would* + base verb.",
+"hints": [],
+"why_lv": "Second conditional: *if* + Past Simple (*were*), *would* + pamatforma.",
+"answer_notes": [
+[
+"were / could cancel",
+"Correct too: *could* = would be able to. *Would* says what you would do; *could* says what would be possible.",
+"Arī pareizi: *could* = varētu. *Would* saka, ko tu darītu; *could*, kas būtu iespējams."
+],
+[
+"was / could cancel",
+"Correct too: *could* = would be able to. *Would* says what you would do; *could* says what would be possible.",
+"Arī pareizi: *could* = varētu. *Would* saka, ko tu darītu; *could*, kas būtu iespējams."
+]
+]
+},
+{
+"id": "cs-B11-4a-r2",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If I will win the lottery, I would buy an island.",
+"wrong": [
+"If she had more time, she would learn Italian.",
+"What would you do if you saw a ghost?",
+"If I were you, I wouldn't do that."
+],
+"why": "The if-part uses the past simple, not *will*: *If I won the lottery, ...*",
+"wrong_why": {},
+"why_lv": "*If* daļā lieto Past Simple, nevis *will*: *If I won the lottery*, ..."
+},
+{
+"id": "cs-B11-5a-r2",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If I were you, I would talk to a few bakers first.",
+"wrong": [
+"If I am you, I will talk to a few bakers first.",
+"If I would be you, I talk to a few bakers first.",
+"If I was you, I will talk to a few bakers first."
+],
+"why": "For advice we say: *If I were you, I would* + base verb.",
+"wrong_why": {},
+"why_lv": "Padomam saka: *If I were you, I would* + pamatforma."
+},
+{
+"id": "cs-B11-3b-r3",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 3,
+"kind": "gap",
+"q": "If I ___ a cat, I ___ sleep all day.",
+"answers": [
+[
+"were"
+],
+[
+"would"
+]
+],
+"why": "Second conditional: *if* + *were* / past simple, *would* + base verb.",
+"hints": [],
+"bank": [
+"were",
+"would",
+"am",
+"will"
+],
+"why_lv": "Second conditional: *if + were* / Past Simple, *would* + pamatforma."
+},
+{
+"id": "cs-B12-2a-r3",
+"skill": "cond_second",
+"level": "B1.2",
+"bloom": 2,
+"kind": "match",
+"q": "Match each sentence with its meaning.",
+"pairs": [
+[
+"If I had a car, I would drive to work.",
+"I don't have a car."
+],
+[
+"If I had had a car, I would have driven to work.",
+"I didn't have a car."
+],
+[
+"If there is no traffic, I get to work in ten minutes.",
+"This is what usually happens."
+],
+[
+"If the trains are on strike, I'll take a taxi.",
+"It is possible in the future."
+]
+],
+"why": "Every time: *if* + present, present. Possible future: *if* + present, *will*. Unreal now: *if* + past, *would*. Unreal past: *if* + *had* + 3rd form, *would have* + 3rd form.",
+"why_lv": "Katru reizi: *if* + tagadne, tagadne. Iespējama nākotne: *if* + tagadne, *will*. Nereāls tagad: *if* + pagātne, *would*. Nereāls pagātnē: *if* + *had* + 3. forma, *would have* + 3. forma."
+},
+{
+"id": "cs-B12-4a-r2",
+"skill": "cond_second",
+"level": "B1.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If I would have more free time, I would join a choir.",
+"wrong": [
+"She would travel more if she didn't have a dog.",
+"What would you say if your boss offered you a promotion?",
+"If we had a garden, we could grow vegetables."
+],
+"why": "Do not use *would* in the if-part. Say: *If I had more free time, ...*",
+"wrong_why": {},
+"why_lv": "*If* daļā nelieto *would*. Saki: *If I had more free time*, ..."
+},
+{
+"id": "cs-B12-5a-r2",
+"skill": "cond_second",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If I were you, I would speak to the team before the meeting.",
+"wrong": [
+"If I were you, I will speak to the team before the meeting.",
+"If I am you, I would speak to the team before the meeting.",
+"If you were me, I would speak to the team before the meeting."
+],
+"why": "Advice: *If I were you, I would* + base verb.",
+"wrong_why": {},
+"why_lv": "Padoms: *If I were you, I would* + pamatforma."
+},
+{
+"id": "cs-B21-3a-r3",
+"skill": "cond_second",
+"level": "B2.1",
+"bloom": 3,
+"kind": "gap",
+"q": "Our company will never change its fixed hours. If it ___ more flexible hours, people ___ happier. (offer / be)",
+"answers": [
+[
+"offered",
+"were to offer",
+"were offering"
+],
+[
+"would be",
+"'d be",
+"might be",
+"could be"
+]
+],
+"why": "Second conditional: *if* + past simple (or *were to* + base verb), *would* + base verb.",
+"hints": []
+},
+{
+"id": "cs-B21-4a-r2",
+"skill": "cond_second",
+"level": "B2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence has a mistake?",
+"correct": "If I would know the answer, I would tell you.",
+"wrong": [
+"If I lived closer to work, I'd cycle every day.",
+"What would you do if you lost your job?",
+"If she were here, she would know what to do."
+],
+"why": "*Would* does not go in the if-part. Say: *If I knew the answer, I would tell you.*",
+"wrong_why": {}
+},
+{
+"id": "cs-B21-5a-r2",
+"skill": "cond_second",
+"level": "B2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "I would be grateful if you could send me the report by Friday.",
+"wrong": [
+"I would be grateful if you will send me the report by Friday.",
+"I would grateful if you could send me the report by Friday.",
+"I would be grateful if you could to send me the report by Friday."
+],
+"why": "A polite request: *I would be grateful if you could* + base verb.",
+"wrong_why": {}
+},
+{
+"id": "ct-B12-2a-r4",
+"skill": "cond_third",
+"level": "B1.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "'If we had booked earlier, we would have got a cheaper flight.' What really happened?",
+"correct": "We didn't book early.",
+"wrong": [
+"We booked early.",
+"We will book early.",
+"We got a cheaper flight."
+],
+"why": "The third conditional imagines a different past. We did not book earlier, and the imagined earlier booking would have been cheaper.",
+"wrong_why": {},
+"why_lv": "Third conditional izsaka iedomātu pagātnes situāciju. Mēs nerezervējām agrāk; ja būtu rezervējuši agrāk, cena būtu bijusi zemāka.",
+"wrong_why_lv": {}
+},
+{
+"id": "ct-B12-3a-r2",
+"skill": "cond_third",
+"level": "B1.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Nobody told me about the meeting, so I missed it. If you ___ me about it, I ___ there. (tell / be)",
+"answers": [
+[
+"had told",
+"'d told"
+],
+[
+"would have been",
+"'d have been"
+]
+],
+"why": "Third conditional: *if* + *had* + past participle, *would have* + past participle.",
+"hints": [
+[
+"^told\\b",
+"In the if-part use *had* + past participle: *had told.*",
+"*If* daļā lieto *had* + 3. forma: *had told*."
+]
+],
+"why_lv": "Third conditional: *if + had* + 3. forma, *would have* + 3. forma."
+},
+{
+"id": "ct-B12-4a-r2",
+"skill": "cond_third",
+"level": "B1.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If I would have seen the message, I would have replied.",
+"wrong": [
+"If it hadn't rained, we would have eaten outside.",
+"She wouldn't have got lost if she had taken a map.",
+"What would you have done if the bank had said no?"
+],
+"why": "Do not use *would* in the if-part: *If I had seen the message, I would have replied.*",
+"wrong_why": {},
+"why_lv": "*If* daļā nelieto *would*: *If I had seen the message, I would have replied.*"
+},
+{
+"id": "ct-B12-5a-r3",
+"skill": "cond_third",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If you had saved it every ten minutes, you wouldn't have lost so much work.",
+"wrong": [
+"If you had save it every ten minutes, you wouldn't have lost so much work.",
+"If you had saved it every ten minutes, you won't lose so much work.",
+"If you would have saved it every ten minutes, you wouldn't have lost so much work."
+],
+"why": "Third conditional: *if* + past perfect, *would have* + past participle.",
+"wrong_why": {},
+"why_lv": "Third conditional: *if* + Past Perfect, *would have* + 3. forma."
+},
+{
+"id": "ct-B21-2a-r3",
+"skill": "cond_third",
+"level": "B2.1",
+"bloom": 2,
+"kind": "mcq",
+"q": "'If he hadn't been so rude, we might have signed the deal.' What does 'might have' show?",
+"correct": "The deal was possible, not certain.",
+"wrong": [
+"The deal would certainly have been signed.",
+"The deal was impossible from the start.",
+"The deal was signed in the end."
+],
+"why": "*Might have* and *could have* show a possible result of the imagined past. *Would have* shows a certain one.",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "ct-B21-3a-r6",
+"skill": "cond_third",
+"level": "B2.1",
+"bloom": 3,
+"kind": "text",
+"q": "Imagine it happened differently. Start with *If I*: I didn't see the sign, so I got a parking fine.",
+"answers": [
+[
+"If I had seen the sign, I wouldn't have got a parking fine.",
+"If I had seen the sign, I wouldn't have gotten a parking fine.",
+"If I had seen the sign, I wouldn't have got a fine.",
+"If I had seen the sign, I wouldn't have gotten a fine.",
+"If I had seen the sign, I wouldn't have been fined.",
+"If I had noticed the sign, I wouldn't have got a parking fine.",
+"If I had noticed the sign, I wouldn't have got a fine.",
+"If I had seen the sign, I wouldn't have been given a parking fine.",
+"If I had seen the sign, I wouldn't have had to pay a parking fine."
+]
+],
+"why": "Third conditional: *if* + *had seen*, *would not have* + past participle.",
+"hints": [],
+"answer_notes": [
+[
+"If I had noticed the sign, I wouldn't have got a parking fine.",
+"Correct too: *noticed* = saw.",
+"Arī pareizi: *noticed* = pamanīju."
+],
+[
+"If I had noticed the sign, I wouldn't have got a fine.",
+"Correct too: *noticed* = saw.",
+"Arī pareizi: *noticed* = pamanīju."
+]
+]
+},
+{
+"id": "ct-B21-4a-r2",
+"skill": "cond_third",
+"level": "B2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence has a mistake?",
+"correct": "If the team has been better prepared, we would have won.",
+"wrong": [
+"If you had called me, I would have picked you up.",
+"We could have saved money if we had booked earlier.",
+"If it hadn't rained, the concert wouldn't have been cancelled."
+],
+"why": "The if-part needs the past perfect: *had been*, not *has been.*",
+"wrong_why": {}
+},
+{
+"id": "ct-B21-5a-r3",
+"skill": "cond_third",
+"level": "B2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If you had told us earlier, we could have adjusted the schedule.",
+"wrong": [
+"If you told us earlier, we could have adjusted the schedule.",
+"If you had told us earlier, we could have adjust the schedule.",
+"If you would tell us earlier, we could have adjusted the schedule."
+],
+"why": "Third conditional with *could have*: *if* + past perfect, *could have* + past participle.",
+"wrong_why": {}
+},
+{
+"id": "ct-B21-6a-r4",
+"skill": "cond_third",
+"level": "B2.1",
+"bloom": 6,
+"kind": "write",
+"q": "Write one sentence about a decision that changed your life: imagine you had not made it.",
+"must": [
+[
+"\\bif\\b[^.]*\\b(had|hadn't)\\b|\\bif\\b[^.]*\\b\\w+'d\\s+\\w+|^\\s*had\\s+\\w+\\s+not\\b",
+"The decision you did not make: *If I hadn't …* (or *If I had …* and the other choice)",
+"Lēmums, ko nepieņēmi: *If I hadn't …* (vai *If I had …* un otra izvēle)"
+],
+[
+"\\b(would|wouldn't|could|couldn't|might)\\s+(not\\s+)?\\w+|'d\\s+(not\\s+)?\\w+",
+"The result: *would have* + 3rd form (*I wouldn't have met …*), or *would* + verb for how things are now (*I wouldn't be working here now*).",
+"Rezultāts: *would have* + 3. forma (*I wouldn't have met …*) vai *would* + darbības vārds, ja runa ir par tagadni (*I wouldn't be working here now*)."
+]
+],
+"model": "If I hadn't joined that course, I wouldn't have met my best friend.",
+"why": "Compare your sentence with the model answer. The result can be in the past (*would have* + 3rd form) or about now (*would* + verb): both are correct.",
+"why_lv": "Salīdzini savu teikumu ar paraugu. Rezultāts var būt pagātnē (*would have* + 3. forma) vai tagadnē (*would* + darbības vārds): abi ir pareizi."
+},
+{
+"id": "ct-B22-2a-r4",
+"skill": "cond_third",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "What is the difference? A: 'If you had asked, I would have helped.' B: 'If you asked, I would help.'",
+"correct": "A is about the past, B about now or the future.",
+"wrong": [
+"A is about now, B about the past.",
+"A is about the future, B the past.",
+"There is no difference in meaning."
+],
+"why": "Third conditional (A) = an unreal past. Second conditional (B) = an unreal present or future.",
+"wrong_why": {},
+"wrong_why_lv": {},
+"why_lv": "Third conditional (A) izsaka nereālu pagātni. Second conditional (B) izsaka nereālu tagadni vai nākotni."
+},
+{
+"id": "ct-B22-3a-r4",
+"skill": "cond_third",
+"level": "B2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "He drove too fast just once and lost his licence. If he ___ (not / drive) so fast that day, he ___ (not / lose) it.",
+"answers": [
+[
+"hadn't been driving",
+"had not been driving",
+"hadn't driven",
+"had not driven"
+],
+[
+"wouldn't have lost",
+"would not have lost",
+"'d not have lost",
+"might not have lost",
+"mightn't have lost"
+]
+],
+"why": "Negative third conditional: *hadn't been driving* (or *hadn't driven*), then *wouldn't have lost*.",
+"hints": []
+},
+{
+"id": "ct-B22-4a-r7",
+"skill": "cond_third",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If I'd have known about the traffic, I would've left earlier.",
+"wrong": [
+"Had we checked the forecast, we wouldn't have gone sailing.",
+"If she'd asked me, I'd have helped her.",
+"They wouldn't have got lost if they had taken a map."
+],
+"why": "In standard written English use *had + past participle* in this if-clause: *If I had known*. *Had I known* is a correct inverted alternative. *If I'd have known* occurs informally but is not the standard form.",
+"wrong_why": {}
+},
+{
+"id": "ct-B22-5a-r3",
+"skill": "cond_third",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If I had realised the impact of my decision, I would have acted differently.",
+"wrong": [
+"If I realised the impact of my decision, I would have acted differently.",
+"If I would have realised the impact of my decision, I would have acted differently."
+],
+"why": "Formal regret about the past: *if* + past perfect, *would have* + past participle.",
+"wrong_why": {}
+},
+{
+"id": "cm-B21-3a-r3",
+"skill": "cond_mixed",
+"level": "B2.1",
+"bloom": 3,
+"kind": "gap",
+"q": "I didn't learn English at school. If I ___ it then, I ___ fluent now. (learn / be)",
+"answers": [
+[
+"had learned",
+"had learnt",
+"'d learned",
+"'d learnt"
+],
+[
+"would be",
+"'d be",
+"might be",
+"could be"
+]
+],
+"why": "Mixed conditional: *if* + *had* + past participle, *would* + base verb.",
+"hints": [],
+"answer_notes": [
+[
+"had learned / might be",
+"Correct too: *might be* = perhaps I would be fluent; *would be* is sure.",
+"Arī pareizi: *might be* = varbūt es tagad runātu brīvi; *would be* = noteikti."
+],
+[
+"had learned / could be",
+"Correct too: *could be* = it would be possible for me to be fluent.",
+"Arī pareizi: *could be* = es tagad varētu runāt brīvi."
+],
+[
+"had learnt / might be",
+"Correct too: *might be* = perhaps I would be fluent; *would be* is sure.",
+"Arī pareizi: *might be* = varbūt es tagad runātu brīvi; *would be* = noteikti."
+],
+[
+"had learnt / could be",
+"Correct too: *could be* = it would be possible for me to be fluent.",
+"Arī pareizi: *could be* = es tagad varētu runāt brīvi."
+],
+[
+"'d learned / might be",
+"Correct too: *might be* = perhaps I would be fluent; *would be* is sure.",
+"Arī pareizi: *might be* = varbūt es tagad runātu brīvi; *would be* = noteikti."
+],
+[
+"'d learned / could be",
+"Correct too: *could be* = it would be possible for me to be fluent.",
+"Arī pareizi: *could be* = es tagad varētu runāt brīvi."
+],
+[
+"'d learnt / might be",
+"Correct too: *might be* = perhaps I would be fluent; *would be* is sure.",
+"Arī pareizi: *might be* = varbūt es tagad runātu brīvi; *would be* = noteikti."
+],
+[
+"'d learnt / could be",
+"Correct too: *could be* = it would be possible for me to be fluent.",
+"Arī pareizi: *could be* = es tagad varētu runāt brīvi."
+]
+]
+},
+{
+"id": "cm-B21-4a-r2",
+"skill": "cond_mixed",
+"level": "B2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If I would have studied medicine, I would be a doctor now.",
+"wrong": [
+"If I hadn't missed the train, I'd be at home by now.",
+"If she had saved more, she wouldn't be worried about money now.",
+"We'd know the results now if they had sent the email."
+],
+"why": "Do not use *would* in the if-part: *If I had studied medicine, ...*",
+"wrong_why": {}
+},
+{
+"id": "cm-B21-5a-r3",
+"skill": "cond_mixed",
+"level": "B2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If I hadn't stayed up so late, I wouldn't be so tired now.",
+"wrong": [
+"If I didn't stay up so late, I wouldn't have been so tired now.",
+"If I hadn't stayed up so late, I wouldn't have been so tired now.",
+"If I wouldn't have stayed up so late, I wouldn't be so tired now."
+],
+"why": "Past cause, present result: *if* + past perfect, *would* + base verb.",
+"wrong_why": {}
+},
+{
+"id": "cm-B22-3a-r4",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Imagine the past was different, and say how things would be now. Start with *If he*: He didn't take the job, so he isn't living in Paris now.",
+"answers": [
+[
+"If he had taken the job, he would be living in Paris now.",
+"If he'd taken the job, he'd be living in Paris now.",
+"He would be living in Paris now if he had taken the job.",
+"He'd be living in Paris now if he'd taken the job.",
+"If he had taken the job, he would live in Paris now.",
+"If he'd taken the job, he'd live in Paris now.",
+"He would live in Paris now if he had taken the job.",
+"If he had taken the job, he would be in Paris now.",
+"If he'd taken the job, he'd be in Paris now.",
+"He would be in Paris now if he had taken the job.",
+"If he had taken the job, he might be living in Paris now.",
+"If he'd taken the job, he might be living in Paris now."
+]
+],
+"why": "Mixed conditional: *if* + *had* + past participle, *would* + base verb.",
+"hints": []
+},
+{
+"id": "cm-B22-4a-r2",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If I am more careful, I wouldn't have lost my keys.",
+"wrong": [
+"If she spoke French, she would have got the job in Paris.",
+"If I hadn't eaten so much, I wouldn't feel sick now.",
+"If he weren't so shy, he would have asked her to dance."
+],
+"why": "Do not use *am* in an unreal condition. Say: *If I were more careful, ...*",
+"wrong_why": {}
+},
+{
+"id": "cm-B22-5a-r3",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "A colleague says: 'If I had a better memory, I would have remembered your birthday.' What does the sentence say?",
+"correct": "The colleague's memory is poor, and that is why they forgot your birthday.",
+"wrong": [
+"The colleague's memory was poor in the past, but it is fine now.",
+"The colleague remembered your birthday.",
+"The colleague will remember your birthday next year."
+],
+"why": "The if-part is past simple: a quality now (the colleague's memory is poor). The result is *would have* + past participle: the past (the birthday was forgotten). The poor memory is the reason.",
+"wrong_why": {},
+"wrong_why_lv": {},
+"why_lv": "*If* daļā ir Past Simple: īpašība tagad (kolēģim ir slikta atmiņa). Otrajā daļā ir *would have* + 3. forma: pagātne (dzimšanas diena tika aizmirsta). Slikta atmiņa ir iemesls."
+},
+{
+"id": "cm-C11-1a-r6",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the sentence that keeps the meaning: I did not take that job, so I am not rich now.",
+"correct": "Had I taken that job, I would be rich now.",
+"wrong": [
+"Had I taken that job, I would have been rich then.",
+"Had I not taken that job, I would be rich now.",
+"Were I rich now, I would have taken that job."
+],
+"why": "The past decision has a result now: *Had I taken* + *I would be rich now*. The other options change the time or reverse the situation.",
+"wrong_why": {},
+"why_lv": "Pagātnes lēmumam ir sekas tagad: *Had I taken* + *I would be rich now*. Pārējie varianti maina laiku vai apgriež situāciju."
+},
+{
+"id": "cm-C11-2a-r2",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "'Were I more experienced, I would have applied for the director role last year.' What does 'Were I' replace?",
+"correct": "If I were",
+"wrong": [
+"If I had been",
+"If I will be",
+"Unless I was"
+],
+"why": "*Were I* = *If I were.* It is formal.",
+"wrong_why": {}
+},
+{
+"id": "cm-C11-3a-r4",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Say it in a more formal way, without *if*: If I had listened to my accountant, I wouldn't be in this mess now.",
+"answers": [
+[
+"Had I listened to my accountant, I wouldn't be in this mess now.",
+"Had I listened to my accountant, I'd not be in this mess now.",
+"I wouldn't be in this mess now had I listened to my accountant.",
+"I'd not be in this mess now had I listened to my accountant."
+]
+],
+"why": "Inversion: *Had* + subject + past participle replaces *if I had* + past participle.",
+"hints": []
+},
+{
+"id": "cm-C11-4a-r4",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "Hadn't I moved here, I'd be in Riga now.",
+"wrong": [
+"Had she known, she would have stayed.",
+"Had the train been on time, we would be home by now.",
+"Were I braver, I would have said no."
+],
+"why": "Negative inversion is *Had I not ...*, not *Hadn't I ...*",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "cm-C11-5a-r3",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "Had the contract been checked properly, we would not be facing these penalties now.",
+"wrong": [
+"If the contract had checked properly, we would not be facing these penalties now.",
+"Had the contract been checked properly, we wouldn't facing these penalties now.",
+"Had checked the contract properly, we would not be facing these penalties now."
+],
+"why": "Passive inversion: *Had* + object + *been* + past participle.",
+"wrong_why": {}
+},
+{
+"id": "cm-C11-6a-r3",
+"skill": "cond_mixed",
+"level": "B2.2",
+"bloom": 6,
+"kind": "write",
+"q": "Write one sentence about a decision in your past and how your life would be different today. Start with *Had I*.",
+"must": [
+[
+"^\\s*had i\\b",
+"Start with *Had I.*"
+],
+[
+"\\b(would|wouldn't|'d)\\b",
+"Use *would* in the second part."
+]
+],
+"model": "Had I saved more when I was young, I would be more relaxed about money today.",
+"why": "Compare your sentence with the model answer."
+},
+{
+"id": "ca-C11-1a-r2",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which sentence means the same as 'If you should need any help, call me'?",
+"correct": "Should you need any help, call me.",
+"wrong": [
+"Did you need any help, call me.",
+"Would you need any help, call me.",
+"Need you any help, call me."
+],
+"why": "*Should* + subject + base verb is a formal way to say *if you should ...*",
+"wrong_why": {}
+},
+{
+"id": "ca-C11-2a-r2",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "What does 'unless' mean in 'We'll start unless it rains'?",
+"correct": "if it does not rain",
+"wrong": [
+"if it rains",
+"because it rains",
+"although it rains"
+],
+"why": "*Unless* = *if ... not.*",
+"wrong_why": {}
+},
+{
+"id": "ca-C11-3a-r2",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Rewrite with unless: You will not get a refund if you don't have a receipt.",
+"answers": [
+[
+"You will not get a refund unless you have a receipt.",
+"Unless you have a receipt, you will not get a refund."
+]
+],
+"why": "*Unless* replaces *if ... not*, so the verb after *unless* is positive.",
+"hints": [
+[
+"unless you don't",
+"After *unless* we do not use a negative: *... unless you have a receipt.*"
+]
+]
+},
+{
+"id": "ca-C11-4a-r5",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence means the same as: 'If you don't hurry, we will miss the flight.'?",
+"correct": "Unless you hurry, we will miss the flight.",
+"wrong": [
+"If you hurry, we will miss the flight.",
+"Unless you hurry, we will catch the flight.",
+"We will catch the flight unless you hurry."
+],
+"why": "*Unless you hurry* means *if you do not hurry*, so the warning stays the same: we will miss the flight. The other sentences change who must hurry or what happens.",
+"wrong_why": {}
+},
+{
+"id": "ca-C11-5a-r3",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the most formal option.",
+"correct": "Should you need more details, contact us.",
+"wrong": [
+"If you want more info, just give us a ring.",
+"If you need any more information, call us.",
+"Call us if you need more info about it."
+],
+"why": "*Should* + subject + verb is formal and common in business letters.",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "ca-C11-6a-r2",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 6,
+"kind": "write",
+"q": "Write a sentence with 'provided that' or 'as long as' to give a condition for a favour.",
+"must": [
+[
+"\\b(provided that|providing that|as long as|so long as)\\b",
+"Use *provided that* or *as long as.*"
+]
+],
+"model": "You can borrow my laptop as long as you bring it back by Friday.",
+"why": "Compare your sentence with the model answer."
+},
+{
+"id": "ca-C12-1a-r2",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which sentence expresses regret about the present?",
+"correct": "I wish I lived closer to the sea.",
+"wrong": [
+"I wish I had lived closer to the sea.",
+"I wish I will live closer to the sea.",
+"I wish I would live closer to the sea."
+],
+"why": "*wish* + past simple = regret about a present situation.",
+"wrong_why": {}
+},
+{
+"id": "ca-C12-2a-r3",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "I wish you ___ clicking your pen. It's driving me mad.",
+"correct": "would stop",
+"wrong": [
+"will stop",
+"would stopping",
+"to stop"
+],
+"why": "*wish* + *would* + base form: something someone keeps doing that annoys us.",
+"wrong_why": {}
+},
+{
+"id": "ca-C12-3a-r2",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "I wish I ___ that email yesterday. Now everyone knows.",
+"answers": [
+[
+"hadn't sent"
+]
+],
+"why": "*wish* + past perfect = regret about the past.",
+"hints": [],
+"bank": [
+"hadn't sent",
+"didn't send",
+"wouldn't send",
+"haven't sent"
+]
+},
+{
+"id": "ca-C12-4a-r4",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence has a mistake?",
+"correct": "If only I would have saved more money.",
+"wrong": [
+"I wish I had chosen a different course at university.",
+"If only I had a bit more free time now.",
+"If only you had told me about it earlier."
+],
+"why": "*If only* + past perfect is used for regret about the past. Not *would have.*",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "ca-C12-5a-r3",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If only we had listened to the warning signs last year, we would not be in this position now.",
+"wrong": [
+"If only we would have listened to the warning signs last year, we would not be in this position now.",
+"If only we listened to the warning signs last year, we would not be in this position now."
+],
+"why": "*If only* + *had* + 3rd form for a regret about the past (*last year*), then *would* + base form for the result now. Not *would have listened*, and not *listened*, which is about now.",
+"wrong_why": {},
+"why_lv": "*If only* + *had* + 3. forma izsaka nožēlu par pagātni (*last year*), tad *would* + pamatforma rezultātam tagad. Nav pareizi *would have listened*, un arī *listened*, kas attiecas uz tagadni."
+},
+{
+"id": "ca-C12-6a-r2",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 6,
+"kind": "write",
+"q": "Write a sentence with 'I wish' or 'If only' about something you regret from last year.",
+"must": [
+[
+"\\b(i wish|if only)\\b",
+"Use *I wish* or *If only.*"
+],
+[
+"\\bhad(n't| not)?\\b",
+"For a regret about the past use the past perfect (*had / hadn't*)."
+]
+],
+"model": "I wish I had started learning Spanish last year.",
+"why": "Compare your sentence with the model answer."
+},
+{
+"id": "rs-B11-1a-r4",
+"skill": "rep_statements",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Last night Anna said: 'I am tired.' Now she feels fine. → Anna said she ___ tired.",
+"correct": "was",
+"wrong": [
+"is",
+"am",
+"will be"
+],
+"why": "In reported speech the verb usually goes one step back in time: *am / is → was.*",
+"wrong_why": {
+"is": "*Is* can stay when the information is still true now, but this task asks you to move the verb one step back: *was*.",
+"am": "*Am* agrees with *I*, not *she*.",
+"will be": "This changes the statement to a future meaning; it does not backshift *am*."
+},
+"why_lv": "Netiešajā runā darbības vārds parasti iet vienu soli atpakaļ laikā: *am / is → was*.",
+"wrong_why_lv": {
+"is": "*Is* var saglabāt, ja informācija joprojām ir aktuāla, bet šajā uzdevumā jāveic laiku saskaņošana uz *was*.",
+"am": "*Am* lieto ar *I*, nevis *she*.",
+"will be": "Tas maina nozīmi uz nākotni, nevis saskaņo *am* pagātnē."
+}
+},
+{
+"id": "rs-B11-2a-r3",
+"skill": "rep_statements",
+"level": "B1.1",
+"bloom": 2,
+"kind": "match",
+"q": "Match what she said with the sentences that start \"She said\".",
+"pairs": [
+[
+"'I work in a bank.'",
+"She said she worked in a bank."
+],
+[
+"'I'm working in a bank.'",
+"She said she was working in a bank."
+],
+[
+"'I will work in a bank.'",
+"She said she would work in a bank."
+],
+[
+"'I have worked in a bank.'",
+"She said she had worked in a bank."
+]
+],
+"why": "Reported later, each tense goes one step back: *work → worked, am working → was working, will work → would work, have worked → had worked*.",
+"why_lv": "Atstāstot vēlāk, katrs laiks iet soli atpakaļ: *work → worked, am working → was working, will work → would work, have worked → had worked*."
+},
+{
+"id": "rs-B11-3a-r2",
+"skill": "rep_statements",
+"level": "B1.1",
+"bloom": 3,
+"kind": "gap",
+"q": "Ten years ago Mark said: 'I don't like coffee.' Now he drinks it every day. → Mark said he ___ coffee. (not / like)",
+"answers": [
+[
+"didn't like",
+"did not like"
+]
+],
+"why": "The present simple moves back to the past simple: *don't like → didn't like.*",
+"hints": [
+[
+"doesn't|does not|don't|do not",
+"In reported speech the present simple becomes the past simple: *he didn't like.*",
+"Netiešajā runā Present Simple kļūst par Past Simple: *he didn't like*."
+]
+],
+"why_lv": "Present Simple pāriet uz Past Simple: *don't like → didn't like*."
+},
+{
+"id": "rs-B11-4a-r2",
+"skill": "rep_statements",
+"level": "B1.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "She said me that the meeting was cancelled.",
+"wrong": [
+"He told us he had found a new job.",
+"They said they would call back later.",
+"Anna told me she was moving abroad."
+],
+"why": "After *said* we do not put a person directly: *She told me that the meeting was cancelled* or *She said to me that ...*",
+"wrong_why": {},
+"why_lv": "Pēc *said* personu tieši nelieto: *She told me that the meeting was cancelled* vai *She said to me that ...*"
+},
+{
+"id": "rs-B11-5a-r2",
+"skill": "rep_statements",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Last month Jon said: 'I can't come to the meeting.' In the end, he came. Which sentence reports Jon's words?",
+"correct": "Jon said he couldn't come to the meeting.",
+"wrong": [
+"Jon said I couldn't come to the meeting.",
+"Jon said he can't came to the meeting.",
+"Jon said he couldn't to come to the meeting."
+],
+"why": "*can't → couldn't*, and *I → he* (Jon is talking about himself).",
+"wrong_why": {},
+"why_lv": "*can't → couldn't*, un *I → he* (Jons runā par sevi)."
+},
+{
+"id": "rs-B11-6a-r2",
+"skill": "rep_statements",
+"level": "B1.1",
+"bloom": 6,
+"kind": "gap",
+"q": "'I'm learning Spanish.' → Elena said ___.",
+"must": [],
+"model": null,
+"why": "After a past reporting verb (*said, told, asked*) the tense goes one step back (*am → was, will → would, have done → had done*). This is always correct. While something is still true, the present is also heard in everyday English, but here we practise the rule.",
+"why_lv": "Pēc atstāstījuma darbības vārda pagātnē (*said, told, asked*) laiks iet soli atpakaļ (*am → was, will → would, have done → had done*). Tas vienmēr ir pareizi. Kamēr kaut kas joprojām ir patiess, sarunvalodā dzird arī tagadni, bet šeit mēs trenējam likumu.",
+"answers": [
+[
+"she was learning Spanish",
+"that she was learning Spanish"
+]
+],
+"hints": []
+},
+{
+"id": "rs-B12-1a-r4",
+"skill": "rep_statements",
+"level": "B1.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "On Monday Tom said: 'I have finished the report.' Later he found mistakes in it. → Tom said he ___ finished the report.",
+"correct": "had",
+"wrong": [
+"has",
+"have",
+"was"
+],
+"why": "The present perfect (*have finished*) goes back to the past perfect (*had finished*).",
+"wrong_why": {},
+"why_lv": "Present Perfect (*have finished*) pāriet uz Past Perfect (*had finished*)."
+},
+{
+"id": "rs-B12-2a-r4",
+"skill": "rep_statements",
+"level": "B1.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "Last week Ann said: 'I'm busy now. I'll call you tomorrow.' When you report it a week later, what happens to *tomorrow* and *now*?",
+"correct": "They change to 'the next day' and 'then'.",
+"wrong": [
+"They stay 'tomorrow' and 'now'.",
+"They change to 'yesterday' and 'always'.",
+"They change to 'today' and 'soon'."
+],
+"why": "Time words move too: *now → then, today → that day, tomorrow → the next day, yesterday → the day before.*",
+"wrong_why": {},
+"why_lv": "Mainās arī laika vārdi: *now → then, today → that day, tomorrow → the next day, yesterday → the day before*.",
+"wrong_why_lv": {}
+},
+{
+"id": "rs-B12-3a-r3",
+"skill": "rep_statements",
+"level": "B1.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Yesterday at five: 'I'm leaving now.' → Kate said ___.",
+"answers": [
+[
+"she was leaving",
+"that she was leaving",
+"she was leaving then",
+"that she was leaving then",
+"she was leaving at that moment",
+"that she was leaving at that moment",
+"she was leaving right then",
+"that she was leaving right then"
+]
+],
+"why": "After a past reporting verb (*said, told, asked*) the tense goes one step back (*am → was, will → would, have done → had done*). This is always correct. While something is still true, the present is also heard in everyday English, but here we practise the rule.",
+"hints": [
+[
+"\\bnow\\b",
+"*Now* usually becomes *then* or *at that moment.*",
+"*Now* parasti kļūst par *then* vai *at that moment*."
+]
+],
+"why_lv": "Pēc atstāstījuma darbības vārda pagātnē (*said, told, asked*) laiks iet soli atpakaļ (*am → was, will → would, have done → had done*). Tas vienmēr ir pareizi. Kamēr kaut kas joprojām ir patiess, sarunvalodā dzird arī tagadni, bet šeit mēs trenējam likumu."
+},
+{
+"id": "rs-B12-5a-r2",
+"skill": "rep_statements",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Yesterday the team said: 'We are almost ready.' Today the work is finished. Which sentence reports the team's message to you?",
+"correct": "The team told me they were almost ready.",
+"wrong": [
+"The team told me we were almost ready.",
+"The team said me they were almost ready.",
+"The team told they were almost ready."
+],
+"why": "*told* needs a person (*told me*). *We* becomes *they*, and *are* goes back to *were.*",
+"wrong_why": {},
+"why_lv": "*told* vajag personu (*told me*). *We* kļūst par *they*, un *are* pāriet uz *were*."
+},
+{
+"id": "rs-B21-2a-r5",
+"skill": "rep_statements",
+"level": "B2.1",
+"bloom": 2,
+"kind": "mcq",
+"q": "The teacher's words: 'The Earth goes round the Sun.' Why can we report them as 'The teacher said the Earth goes round the Sun'?",
+"correct": "Because it is still true.",
+"wrong": [
+"Because said is in the past.",
+"Because the tense never changes.",
+"Because goes is an irregular verb."
+],
+"why": "When a fact is still true, the tense does not have to go back: *The teacher said the Earth goes round the Sun.*",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "rs-B21-3a-r4",
+"skill": "rep_statements",
+"level": "B2.1",
+"bloom": 3,
+"kind": "gap",
+"q": "'You must finish by Friday.' → My boss told me ___.",
+"answers": [
+[
+"I had to finish by Friday",
+"that I had to finish by Friday",
+"I must finish by Friday",
+"that I must finish by Friday",
+"I would have to finish by Friday",
+"that I would have to finish by Friday",
+"to finish by Friday"
+]
+],
+"why": "*must* can become *had to.* It can also stay *must* when the duty is still there.",
+"hints": [],
+"answer_notes": [
+[
+"I would have to finish by Friday",
+"Correct too: *would have to* looks at the obligation from that moment in the past.",
+"Arī pareizi: *would have to* skatās uz pienākumu no šī brīža pagātnē."
+],
+[
+"to finish by Friday",
+"Correct too: *told me to* + verb reports an order. With *that* the verb steps back: *told me that I had to finish*.",
+"Arī pareizi: *told me to* + darbības vārds atstāsta rīkojumu. Ar *that* darbības vārds pāriet pagātnē: *told me that I had to finish*."
+]
+]
+},
+{
+"id": "rs-B21-4a-r2",
+"skill": "rep_statements",
+"level": "B2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "She told that she would be late.",
+"wrong": [
+"He said he was working from home.",
+"They told us the shop was closed.",
+"She told me she had lost her keys."
+],
+"why": "*tell* is always followed by a person: *She told me / us ...*",
+"wrong_why": {}
+},
+{
+"id": "rs-B21-5a-r2",
+"skill": "rep_statements",
+"level": "B2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Last week the client said: 'I won't sign it until the lawyer reads it.' Yesterday he signed it. Which sentence reports the client's words?",
+"correct": "The client said he wouldn't sign it until the lawyer had read it.",
+"wrong": [
+"The client said he won't sign it until the lawyer will read it.",
+"The client said I wouldn't sign it until the lawyer reads it.",
+"The client told he wouldn't sign it until the lawyer read it."
+],
+"why": "*won't → wouldn't, I → he*, and the earlier action goes back to the past perfect.",
+"wrong_why": {}
+},
+{
+"id": "rq-B12-1a-r3",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: 'Where do you work?' She asked me ___.",
+"correct": "where I worked",
+"wrong": [
+"where did I work",
+"where do I work",
+"if I worked"
+],
+"why": "In a reported question we use normal word order (subject + verb) and no *do / does / did.*",
+"wrong_why": {},
+"why_lv": "Netiešajā jautājumā lieto parasto vārdu secību (teik. priekšmets + darbības vārds) un bez *do / does / did*."
+},
+{
+"id": "rq-B12-2a-r3",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "Which sentence reports this question: 'Do you like jazz?'",
+"correct": "He asked me if I liked jazz.",
+"wrong": [
+"He asked me do I like jazz.",
+"He asked me if did I like jazz."
+],
+"why": "A question without a question word is reported with *if* (or *whether*) and statement word order, no *do / did*: *He asked me if I liked jazz.*",
+"wrong_why": {},
+"why_lv": "Jautājumu bez jautājamā vārda netiešajā runā ievada ar *if* (vai *whether*), vārdu secība ir kā apgalvojumā, bez *do / did*: *He asked me if I liked jazz.*",
+"wrong_why_lv": {}
+},
+{
+"id": "rq-B12-4a-r2",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "The receptionist asked me how long would I stay.",
+"wrong": [
+"He asked if I wanted a coffee.",
+"She asked whether it was true.",
+"She wanted to know what time the shop closed."
+],
+"why": "A reported question has statement word order: *how long I would stay*, not *how long would I stay*.",
+"wrong_why": {},
+"why_lv": "Netiešajam jautājumam ir apgalvojuma vārdu secība: *how long I would stay*, nevis *how long would I stay*."
+},
+{
+"id": "rq-B12-5a-r2",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "The guest asked whether breakfast was included.",
+"wrong": [
+"The guest asked was breakfast included.",
+"The guest asked that breakfast was included.",
+"The guest asked is breakfast included."
+],
+"why": "Yes/no question: *asked* + *if / whether* + subject + verb.",
+"wrong_why": {},
+"why_lv": "Jā/nē jautājums: *asked + if / whether* + teik. priekšmets + darbības vārds."
+},
+{
+"id": "rq-B12-1b-r3",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which sentence reports the guard's request: 'Please wait here.'",
+"correct": "The guard told me to wait there.",
+"wrong": [
+"The guard told me wait there.",
+"The guard told me waiting there.",
+"The guard asked if I wait there."
+],
+"why": "Orders and requests: *told / asked* + person + *to* + base verb. *Here* becomes *there.*",
+"wrong_why": {},
+"why_lv": "Rīkojumi un lūgumi: *told / asked* + persona + to + pamatforma. *Here* kļūst par *there*."
+},
+{
+"id": "rq-B12-3c-r2",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"sentence": "he asked if I had finished the report",
+"answers": [
+[
+"he asked if I had finished the report",
+"I asked if he had finished the report"
+]
+],
+"why": "Yes/no question: *asked* + *if* + subject + verb.",
+"why_lv": "Jā/nē jautājums: *asked + if* + teik. priekšmets + darbības vārds."
+},
+{
+"id": "rq-B21-1a-r2",
+"skill": "rep_questions",
+"level": "B2.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Anna's question to you: 'Can you help me?' Which sentence reports it?",
+"correct": "She asked if I could help her.",
+"wrong": [
+"She asked if could I help her.",
+"She asked can I help her.",
+"She asked that I could help her."
+],
+"why": "*can → could, you → I, me → her*, and statement word order after *if.*",
+"wrong_why": {}
+},
+{
+"id": "rq-B21-3a-r3",
+"skill": "rep_questions",
+"level": "B2.1",
+"bloom": 3,
+"kind": "gap",
+"q": "'Could you send me the invoice?' → Lena asked me ___.",
+"answers": [
+[
+"to send her the invoice",
+"if I could send her the invoice",
+"whether I could send her the invoice"
+]
+],
+"why": "A request can be reported with *asked* + person + *to* + base verb, or with *if / whether* + *could.*",
+"hints": []
+},
+{
+"id": "rq-B21-4a-r2",
+"skill": "rep_questions",
+"level": "B2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "He asked me what time was it.",
+"wrong": [
+"She asked if I wanted a coffee.",
+"They asked where we had parked the car.",
+"He wanted to know how long the trip would take."
+],
+"why": "In a reported question the subject comes before the verb: *what time it was.*",
+"wrong_why": {}
+},
+{
+"id": "rq-B21-5a-r2",
+"skill": "rep_questions",
+"level": "B2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence reports the customer's question: 'How long will the repair take?'",
+"correct": "The customer asked how long the repair would take.",
+"wrong": [
+"The customer asked how long would the repair take.",
+"The customer asked how long will the repair take.",
+"The customer asked how long did the repair take."
+],
+"why": "Normal word order, and *will* goes back to *would.*",
+"wrong_why": {}
+},
+{
+"id": "rq-B22-1a-r4",
+"skill": "rep_questions",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Tom's question to you: 'What should I do?' Which sentence reports it?",
+"correct": "He asked me what to do.",
+"wrong": [
+"He asked me what should he do.",
+"He asked me what he does."
+],
+"why": "A reported question has statement word order, so *what should he do* is wrong. The report *what to do* is correct here; *what he should do* is also possible.",
+"wrong_why": {}
+},
+{
+"id": "rq-B22-2a-r4",
+"skill": "rep_questions",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "Eva's question to you: 'Where should I park?' Which sentence reports it?",
+"correct": "She asked me where she should park.",
+"wrong": [
+"She asked me where should she park.",
+"She asked me where she should to park."
+],
+"why": "Statement word order after the question word: *where she should park*. *I* becomes *she*, because she asks about herself.",
+"wrong_why": {}
+},
+{
+"id": "rq-B22-3a-r4",
+"skill": "rep_questions",
+"level": "B2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "'Where should we meet?' → They asked me ___.",
+"answers": [
+[
+"where they should meet",
+"where we should meet",
+"where to meet",
+"where we were to meet",
+"where they were to meet",
+"where we ought to meet",
+"where they ought to meet"
+]
+],
+"why": "Statement word order: *where they should meet*. They ask about themselves, so *we* becomes *they*.",
+"hints": []
+},
+{
+"id": "rq-B22-4a-r3",
+"skill": "rep_questions",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "She asked me whether or not did I agree.",
+"wrong": [
+"He asked me if I was ready.",
+"They asked whether we had eaten.",
+"He wanted to know whether the hotel had a pool."
+],
+"why": "After *whether* we use statement word order: *whether or not I agreed.*",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "rq-B22-5a-r2",
+"skill": "rep_questions",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "Ms Novak asked whether the budget had been approved.",
+"wrong": [
+"Ms Novak asked has the budget been approved.",
+"Ms Novak asked whether had the budget been approved.",
+"Ms Novak asked that the budget had been approved."
+],
+"why": "Yes/no question: *asked* + *whether* + subject + verb. The present perfect goes back to the past perfect.",
+"wrong_why": {}
+},
+{
+"id": "rq-B22-6a-r3",
+"skill": "rep_questions",
+"level": "B2.2",
+"bloom": 6,
+"kind": "gap",
+"q": "'Is the data accurate?' → The editor asked me ___.",
+"must": [],
+"model": null,
+"why": "A yes/no question is reported with *whether* or *if* and statement word order: *whether the data was accurate*.",
+"answers": [
+[
+"whether the data was accurate",
+"whether the data were accurate",
+"if the data was accurate",
+"if the data were accurate",
+"whether or not the data was accurate",
+"whether or not the data were accurate"
+]
+],
+"hints": [],
+"why_lv": "Jā/nē jautājumu atstāsta ar *whether* vai *if* un apgalvojuma vārdu secību: *whether the data was accurate*."
+},
+{
+"id": "rv-B22-1a-r4",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "The driver apologised for blocking the exit.",
+"wrong": [
+"The driver apologised to block the exit.",
+"The driver apologised of blocking the exit.",
+"The driver apologised blocking the exit."
+],
+"why": "*apologise for* + -ing: *apologised for blocking*.",
+"wrong_why": {},
+"why_lv": "*apologise for* + *-ing* forma: *apologised for blocking*."
+},
+{
+"id": "rv-B22-2a-r3",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 2,
+"kind": "match",
+"q": "Match each sentence with the word that says what the speaker did.",
+"pairs": [
+[
+"'I'll definitely be there on time.'",
+"promised"
+],
+[
+"'Don't touch the red button!'",
+"warned"
+],
+[
+"'Why don't we try the new café?'",
+"suggested"
+],
+[
+"'Yes, I broke the vase.'",
+"admitted"
+]
+],
+"why": "A reporting verb shows what the speaker did: *promise, warn, suggest, admit.*"
+},
+{
+"id": "rv-B22-3a-r6",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Anna: 'Did you take my phone?'\nMax: 'No, I didn't take your phone.'\nFinish the sentence: Max denied …",
+"answers": [
+[
+"Max denied it.",
+"it.",
+"Max denied taking her phone.",
+"taking her phone.",
+"Max denied having taken her phone.",
+"having taken her phone.",
+"Max denied that he had taken her phone.",
+"that he had taken her phone.",
+"Max denied that he took her phone.",
+"that he took her phone.",
+"Max denied he had taken her phone.",
+"he had taken her phone.",
+"Max denied he took her phone.",
+"he took her phone.",
+"Max denied taking Anna's phone.",
+"taking Anna's phone.",
+"Max denied having taken Anna's phone.",
+"having taken Anna's phone.",
+"Max denied that he had taken Anna's phone.",
+"that he had taken Anna's phone.",
+"Max denied that he took Anna's phone.",
+"that he took Anna's phone.",
+"Max denied he had taken Anna's phone.",
+"he had taken Anna's phone.",
+"Max denied he took Anna's phone.",
+"he took Anna's phone.",
+"Max denied taking it.",
+"taking it.",
+"Max denied having taken it.",
+"having taken it.",
+"Max denied that he had taken it.",
+"that he had taken it.",
+"Max denied that he took it.",
+"that he took it.",
+"Max denied he had taken it.",
+"he had taken it.",
+"Max denied he took it.",
+"he took it.",
+"Max denied taking the phone.",
+"taking the phone.",
+"Max denied having taken the phone.",
+"having taken the phone.",
+"Max denied that he had taken the phone.",
+"that he had taken the phone.",
+"Max denied that he took the phone.",
+"that he took the phone.",
+"Max denied he had taken the phone.",
+"he had taken the phone.",
+"Max denied he took the phone.",
+"he took the phone."
+]
+],
+"why": "*deny* + -ing, or *deny* + *that* + clause.",
+"hints": [],
+"answer_notes": [
+[
+"Max denied it.",
+"Correct. You can also say what he denied: *Max denied taking her phone.*",
+"Pareizi. Var pateikt arī, ko viņš noliedza: *Max denied taking her phone.*"
+],
+[
+"it.",
+"Correct. You can also say what he denied: *Max denied taking her phone.*",
+"Pareizi. Var pateikt arī, ko viņš noliedza: *Max denied taking her phone.*"
+]
+]
+},
+{
+"id": "rv-B22-4a-r2",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "She suggested to go by train.",
+"wrong": [
+"He denied taking the money.",
+"My doctor advised me to rest.",
+"They promised that they would call back."
+],
+"why": "*suggest* is not followed by *to* + base verb. Use -ing or *that* + clause.",
+"wrong_why": {}
+},
+{
+"id": "rv-B22-5a-r2",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence reports Sam's answer: 'No, I won't work this weekend.'",
+"correct": "Sam refused to work that weekend.",
+"wrong": [
+"Sam refused working that weekend.",
+"Sam refused that he works this weekend.",
+"Sam refused me to work that weekend."
+],
+"why": "*refuse* + *to* + base verb.",
+"wrong_why": {}
+},
+{
+"id": "rv-B22-6a-r3",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 6,
+"kind": "gap",
+"q": "'Sorry I forgot the meeting.' → Dana apologised ___.",
+"must": [],
+"model": null,
+"why": "*apologise for* + *-ing*: *apologised for forgetting the meeting*.",
+"answers": [
+[
+"for forgetting the meeting",
+"for having forgotten the meeting",
+"for forgetting about the meeting",
+"to me for forgetting the meeting",
+"to me for forgetting about the meeting",
+"for having forgotten about the meeting",
+"to me for having forgotten the meeting",
+"to me for having forgotten about the meeting"
+]
+],
+"hints": [],
+"why_lv": "*apologise for* + *-ing*: *apologised for forgetting the meeting*."
+},
+{
+"id": "rv-C11-1a-r3",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which sentence reports this: 'You broke the printer!'",
+"correct": "She accused me of breaking the printer.",
+"wrong": [
+"She accused me to break the printer.",
+"She accused me that I broke the printer.",
+"She accused me for breaking the printer."
+],
+"why": "*accuse* + person + *of* + -ing.",
+"wrong_why": {}
+},
+{
+"id": "rv-C11-2a-r3",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "What is the difference? A: 'He insisted on paying.' B: 'He offered to pay.'",
+"correct": "A: he wouldn't let others pay. B: an offer.",
+"wrong": [
+"A: a polite offer. B: a strong demand.",
+"A and B mean exactly the same thing.",
+"A is about the past, B the future."
+],
+"why": "*insist on* = refuse to accept a different decision. *offer* = suggest you will do something.",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "rv-C11-3a-r6",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "'Congratulations, Jo! You've finally passed the exam!' I congratulated Jo ___ passing the exam.",
+"answers": [
+[
+"on"
+]
+],
+"why": "*congratulate* + person + *on* + -ing: *I congratulated Jo on passing the exam.*",
+"hints": [],
+"bank": [
+"on",
+"of",
+"to"
+]
+},
+{
+"id": "rv-C11-4a-r3",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "My manager accused me for losing the file.",
+"wrong": [
+"She apologised for being late.",
+"He insisted on paying for dinner.",
+"They congratulated us on our new home."
+],
+"why": "*accuse* + person + *of* + -ing: *My manager accused me of losing the file.*",
+"wrong_why": {},
+"why_lv": "*accuse* + persona + *of* + darbības vārds ar -ing: *My manager accused me of losing the file.*"
+},
+{
+"id": "rv-C11-5a-r4",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence reports this: 'I'm very sorry for the delay, and I will make sure it never happens again.'",
+"correct": "The manager apologised for the delay and promised that it would not happen again.",
+"wrong": [
+"The manager apologised the delay and promised that it would not happen again.",
+"The manager apologised for the delay and promised it not to happen again."
+],
+"why": "A reporting verb says what the speaker did. *apologise for* + noun, *promise* + *that* + clause.",
+"wrong_why": {}
+},
+{
+"id": "rv-C11-6a-r5",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 6,
+"kind": "write",
+"q": "Say what Leo did, in one sentence, without his words in quotes. Leo said: 'It wasn't me who broke it!'",
+"must": [
+[
+"\\b(denied|insisted|claimed|protested)\\b",
+"Use a reporting verb such as *denied* or *insisted.*"
+]
+],
+"model": "Leo denied breaking it.",
+"why": "Compare your sentence with the model answer."
+},
+{
+"id": "rv-C12-1a-r4",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which sentence reports this: 'If I were you, I'd take the earlier train.'",
+"correct": "She advised me to take the earlier train.",
+"wrong": [
+"She suggested me to take the earlier train.",
+"She insisted me to take the earlier train.",
+"She advised to take the earlier train."
+],
+"why": "*advise* + person + *to* + base verb.",
+"wrong_why": {}
+},
+{
+"id": "rv-C12-2a-r4",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "The officer's words: 'I'm not going to tell you who did it.' Which word says what the officer did?",
+"correct": "refused",
+"wrong": [
+"promised",
+"admitted",
+"suggested"
+],
+"why": "*refuse (to* + base verb*)* means to say no.",
+"wrong_why": {}
+},
+{
+"id": "rv-C12-3a-r11",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Peter: 'I don't feel very well.'\nSarah: 'You should see a doctor.'\nFinish the sentence: Sarah advised …",
+"answers": [
+[
+"Sarah advised him to go and see a doctor.",
+"him to go and see a doctor.",
+"Sarah advised him to go to a doctor.",
+"him to go to a doctor.",
+"Sarah advised him to go to the doctor.",
+"him to go to the doctor.",
+"Sarah advised Peter to go and see a doctor.",
+"Peter to go and see a doctor.",
+"Sarah advised Peter to go to a doctor.",
+"Peter to go to a doctor.",
+"Sarah advised Peter to go to the doctor.",
+"Peter to go to the doctor.",
+"Sarah advised that Peter should see a doctor.",
+"that Peter should see a doctor.",
+"Sarah advised that Peter see a doctor.",
+"that Peter see a doctor.",
+"Sarah advised him to see a doctor.",
+"him to see a doctor.",
+"Sarah advised Peter to see a doctor.",
+"Peter to see a doctor.",
+"Sarah advised him that he should see a doctor.",
+"him that he should see a doctor.",
+"Sarah advised Peter that he should see a doctor.",
+"Peter that he should see a doctor.",
+"Sarah advised him he should see a doctor.",
+"him he should see a doctor.",
+"Sarah advised Peter he should see a doctor.",
+"Peter he should see a doctor.",
+"Sarah advised that he should see a doctor.",
+"that he should see a doctor.",
+"Sarah advised that he see a doctor.",
+"that he see a doctor.",
+"Sarah advised seeing a doctor.",
+"seeing a doctor."
+]
+],
+"why": "*advise* + person + *to* + base verb: *Sarah advised him to see a doctor.*",
+"hints": [],
+"answer_notes": [
+[
+"Sarah advised that Peter should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"that Peter should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised that Peter see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"that Peter see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised him that he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"him that he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised Peter that he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Peter that he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised him he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"him he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised Peter he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Peter he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised that he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"that he should see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised that he see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"that he see a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"Sarah advised seeing a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+],
+[
+"seeing a doctor.",
+"Correct too; the most common pattern is *advise* + person + *to*: *advised him to see*.",
+"Arī pareizi; visbiežāk saka *advise* + persona + *to*: *advised him to see*."
+]
+],
+"why_lv": "*advise* + persona + *to* + pamatforma: *Sarah advised him to see a doctor.*"
+},
+{
+"id": "rv-C12-4a-r4",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence has a mistake?",
+"correct": "She suggested me to book the tickets early.",
+"wrong": [
+"He recommended trying the fish soup.",
+"My doctor advised me to rest for a week.",
+"They suggested that we meet at the station."
+],
+"why": "*suggest* is not followed by a person + *to*: *She suggested (that) I book the tickets early* or *She suggested booking the tickets early*. *advise* can take a person + *to*: *advised me to rest*.",
+"wrong_why": {},
+"why_lv": "Aiz *suggest* nelieto personu + *to*: *She suggested (that) I book the tickets early* vai *She suggested booking the tickets early*. Aiz *advise* var būt persona + *to*: *advised me to rest*."
+},
+{
+"id": "rv-C12-5a-r5",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence reports the customer's words: 'The service was terrible.'",
+"correct": "The customer complained that the service had been terrible.",
+"wrong": [
+"The customer complained that the service has been terrible.",
+"The customer complained me that the service was terrible."
+],
+"why": "*complain* + *that* + clause. The past goes back to the past perfect.",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "rv-C12-6a-r5",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 6,
+"kind": "write",
+"q": "Say what Mia did, in one sentence, without her words in quotes. Mia said to the team: 'Thank you for everything you've done.'",
+"must": [
+[
+"\\b(thanked|expressed)\\b",
+"Use *thanked* (or *expressed thanks*)."
+]
+],
+"model": "Mia thanked the team for everything they had done.",
+"why": "Compare your sentence with the model answer."
+},
+{
+"id": "ip-B11-1a-r2",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct sentence.",
+"correct": "Could you tell me when the next train leaves?",
+"wrong": [
+"Could you tell me when does the next train leave?",
+"Could you tell me when leaves the next train?",
+"Could you tell me when the next train leave?"
+],
+"why": "After *Could you tell me* there is no *does*, and the verb gets its *-s* back: *when the next train leaves.*",
+"wrong_why": {},
+"why_lv": "Pēc *Could you tell me* nelieto *does*, un darbības vārds atkal saņem *-s*: *when the next train leaves.*"
+},
+{
+"id": "ip-B11-2a-r2",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 2,
+"kind": "match",
+"q": "Match each question with its polite form.",
+"pairs": [
+[
+"Where does Anna work?",
+"Do you know where Anna works?"
+],
+[
+"Where did Anna work?",
+"Do you know where Anna worked?"
+],
+[
+"Where is Anna working?",
+"Do you know where Anna is working?"
+],
+[
+"Where will Anna work?",
+"Do you know where Anna will work?"
+]
+],
+"why": "The question word stays; *do / does / did* go, and the verb itself shows the time: *does … work* → *works*, *did … work* → *worked*.",
+"why_lv": "Jautājamais vārds paliek; *do / does / did* pazūd, un laiku rāda pats darbības vārds: *does … work* → *works*, *did … work* → *worked*."
+},
+{
+"id": "ip-B11-4a-r2",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "Do you know what time does the film start?",
+"wrong": [
+"Can you tell me if this seat is free?",
+"Could you tell me where she lives?",
+"I wonder how much it costs."
+],
+"why": "No *does* after the question word in an indirect question: *what time the film starts.*",
+"wrong_why": {},
+"why_lv": "Netiešajā jautājumā pēc jautājamā vārda nav *does*: *what time the film starts*."
+},
+{
+"id": "ip-B11-5a-r3",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: Do you know how long ___ to get to the airport by taxi?",
+"correct": "it takes",
+"wrong": [
+"does it take",
+"it take",
+"takes it"
+],
+"why": "No *does* in an indirect question, so the verb itself takes *-s*: *how long it takes*.",
+"wrong_why": {},
+"why_lv": "Netiešajā jautājumā nav *does*, tāpēc *-s* ir pašam darbības vārdam: *how long it takes*.",
+"wrong_why_lv": {}
+},
+{
+"id": "ip-B11-6a-r4",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 6,
+"kind": "write",
+"q": "You have just joined a gym and want to swim, but you can't find the swimming pool. Ask the person at the desk politely. Start with *Could you tell me* or *Do you know*.",
+"must": [
+[
+"\\b(could|can|would) you (please )?tell me\\b|\\bdo you (happen to )?know\\b",
+"A polite start: *Could you tell me …?* / *Do you know …?*",
+"Pieklājīgs sākums: *Could you tell me …?* / *Do you know …?*"
+],
+[
+"\\b(tell me|know)\\s+(where|how|which|what|if|whether)\\b",
+"Then a question word: *… where the pool is*.",
+"Tad jautājamais vārds: *… where the pool is*."
+],
+[
+"^(?!.*\\b(where|how|which \\w+|what \\w+)\\s+(is|are|does|do|can|could|should|will)\\s+(the|it|i|we|they|you|this|that|my)\\b)",
+"After *where* the subject comes first: *where the pool is*, *where I can swim*, not *where is the pool*.",
+"Pēc *where* vispirms ir teikuma priekšmets: *where the pool is*, *where I can swim*, nevis *where is the pool*."
+]
+],
+"model": "Could you tell me where the swimming pool is?",
+"why": "Compare your sentence with the model answer.",
+"why_lv": "Salīdzini savu teikumu ar piemēra atbildi."
+},
+{
+"id": "ip-B12-2a-r4",
+"skill": "ind_polite",
+"level": "B1.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "Choose the correct option: Could you tell me when ___ ?",
+"correct": "you bought this laptop",
+"wrong": [
+"did you buy this laptop",
+"did you bought this laptop",
+"you have bought this laptop"
+],
+"why": "*When did you buy this laptop?* becomes *when you bought this laptop*: no *did*, and the verb itself is in the past. With *when* (a finished time) we do not use the present perfect.",
+"wrong_why": {},
+"why_lv": "*When did you buy this laptop?* kļūst par *when you bought this laptop*: bez *did*, un pagātnē ir pats darbības vārds. Ar *when* (pabeigts laiks) Present Perfect nelieto.",
+"wrong_why_lv": {}
+},
+{
+"id": "ip-B12-4a-r2",
+"skill": "ind_polite",
+"level": "B1.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "I wonder what does she want.",
+"wrong": [
+"I wonder why she left the party so early.",
+"Do you know who she is?",
+"Could you tell me if he's here?"
+],
+"why": "After *I wonder* we use statement word order: *what she wants.*",
+"wrong_why": {},
+"why_lv": "Pēc *I wonder* lieto teikuma vārdu secību: *what she wants*."
+},
+{
+"id": "ip-B12-5a-r2",
+"skill": "ind_polite",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "Could you let me know whether the contract has been signed?",
+"wrong": [
+"Could you let me know has the contract been signed?",
+"Could you let me know if has the contract been signed?",
+"Could you let me know whether has been the contract signed?"
+],
+"why": "*Could you let me know* + *whether / if* + subject + verb.",
+"wrong_why": {},
+"why_lv": "*Could you let me know + whether / if* + teik. priekšmets + darbības vārds."
+},
+{
+"id": "ip-B12-6a-r4",
+"skill": "ind_polite",
+"level": "B1.2",
+"bloom": 6,
+"kind": "write",
+"q": "Last week you emailed your landlord about the broken heater in your flat, but he hasn't answered. Write him one polite question. Start with *Could you tell me* or *I'd like to know*.",
+"must": [
+[
+"\\b(could|can|would) you (please )?(tell me|let me know)\\b|\\bi[\\'’]?d like to know\\b|\\bi would like to know\\b|\\bdo you (happen to )?know\\b|\\bi (was )?wonder(ing)?\\b",
+"A polite start: *Could you tell me …?* / *I'd like to know …*",
+"Pieklājīgs sākums: *Could you tell me …?* / *I'd like to know …*"
+],
+[
+"\\b(tell me|let me know|know|wonder|wondering)\\s+(if|whether|when|what|why|how|who)\\b",
+"Then *if* or a question word: *… if you got my email*, *… when someone can repair the heater*.",
+"Tad *if* vai jautājamais vārds: *… if you got my email*, *… when someone can repair the heater*."
+],
+[
+"^(?!.*\\b(if|whether|when|why|how(?:\\s+(?:long|soon|much))?|what(?:\\s+time)?)\\s+(did|does|do|has|have|is|are|was|were|will|can|could)\\s+(you|he|she|it|they|the|my|someone|somebody|anyone|anybody|we|i)\\b)",
+"After *if* or the question word the subject comes first, with no *did*: *if you got my email*, *when the heater will be repaired*.",
+"Pēc *if* vai jautājamā vārda vispirms ir teikuma priekšmets, bez *did*: *if you got my email*, *when the heater will be repaired*."
+]
+],
+"model": "Could you tell me if you got my email about the heater?",
+"why": "Compare your sentence with the model answer.",
+"why_lv": "Salīdzini savu teikumu ar piemēra atbildi."
+},
+{
+"id": "ip-B21-3a-r6",
+"skill": "ind_polite",
+"level": "B2.1",
+"bloom": 3,
+"kind": "text",
+"q": "Ask politely. Start with *Could you tell me*: Why hasn't the order arrived?",
+"answers": [
+[
+"Could you tell me why the order hasn't arrived?",
+"Could you please tell me why the order hasn't arrived?",
+"Could you tell me why the order hasn't arrived, please?",
+"Could you tell me why the order hasn't arrived yet?",
+"Could you tell me why the order has not arrived?",
+"Could you tell me why my order hasn't arrived?",
+"Could you please tell me why my order hasn't arrived?",
+"Could you tell me why my order hasn't arrived, please?",
+"Could you tell me why my order hasn't arrived yet?"
+]
+],
+"why": "Polite phrase + *why* + subject + verb in statement order: *why the order hasn't arrived*, not *why hasn't the order arrived*.",
+"hints": [
+[
+"\\bhas the order\\b",
+"Use statement order after *why*: *… why the order hasn't arrived.*",
+"Pēc *why* lieto apgalvojuma vārdu secību: *… why the order hasn't arrived.*"
+]
+],
+"why_lv": "Pieklājīga frāze + *why* + teikuma priekšmets + darbības vārds apgalvojuma secībā: *why the order hasn't arrived*, nevis *why hasn't the order arrived*."
+},
+{
+"id": "ip-B21-4a-r3",
+"skill": "ind_polite",
+"level": "B2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "I'd like to know where did you go.",
+"wrong": [
+"Do you remember where you parked?",
+"I wonder where I left my phone.",
+"I'd like to know what time it is."
+],
+"why": "Statement word order after *I'd like to know*: *I'd like to know where you went.*",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "ip-B21-5a-r3",
+"skill": "ind_polite",
+"level": "B2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "I was wondering if you could tell me when my order will be delivered.",
+"wrong": [
+"I was wondering when will my order be delivered?",
+"I was wondering if you could tell me when will my order be delivered?",
+"I was wondering that you could tell me when my order will be delivered."
+],
+"why": "*I was wondering if you could tell me* + *when* + subject + verb.",
+"wrong_why": {}
+},
+{
+"id": "ia-B22-1a-r2",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Which is correct? 'The instructions don't explain ___ the new printer.'",
+"correct": "how to set up",
+"wrong": [
+"how should we set up",
+"how set up"
+],
+"why": "Question word + *to* + base verb: *how to set up*.",
+"wrong_why": {},
+"why_lv": "Jautājuma vārds + *to* + pamatforma: *how to set up*."
+},
+{
+"id": "ia-B22-3a-r2",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Say it shorter with *to*: Can you tell me how I can get to the museum?",
+"answers": [
+[
+"Can you tell me how to get to the museum?"
+]
+],
+"why": "*how* + *to* + base form: *how to get*.",
+"hints": [],
+"why_lv": "*how* + *to* + pamatforma: *how to get*."
+},
+{
+"id": "ia-B22-4a-r2",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "We still can't decide whether moving to a bigger flat.",
+"wrong": [
+"I don't know what to say to him.",
+"Why the meeting was cancelled is still a mystery.",
+"Do you know whether the museum is open on Mondays?"
+],
+"why": "After *whether* use *to* + base verb or a full clause: *whether to move* or *whether we should move* to a bigger flat.",
+"wrong_why": {},
+"why_lv": "Aiz *whether* lieto *to* + pamatforma vai pilnu palīgteikumu: *whether to move* vai *whether we should move* to a bigger flat."
+},
+{
+"id": "ia-B22-5a-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "It remains unclear who is responsible for the delay.",
+"wrong": [
+"It remains unclear who is the responsible for the delay.",
+"It remains unclear who responsible is for the delay."
+],
+"why": "Embedded question: *who + is + responsible* (statement order).",
+"wrong_why": {}
+},
+{
+"id": "ia-C11-1a-r4",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct option: ___ remains unclear.",
+"correct": "Whether he will attend",
+"wrong": [
+"Will he attend",
+"Whether will he attend",
+"That will he attend"
+],
+"why": "A question inside a sentence has the order of a statement: *Whether he will attend* remains unclear.",
+"wrong_why": {},
+"why_lv": "Jautājumam teikuma iekšienē ir apgalvojuma vārdu secība: *Whether he will attend* remains unclear.",
+"wrong_why_lv": {}
+},
+{
+"id": "ia-C11-2a-r6",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "The decision depends on ___ the budget is approved.",
+"correct": "whether",
+"wrong": [
+"if",
+"that",
+"what"
+],
+"why": "After *on*, use *whether*: *depends on whether the budget is approved*.",
+"wrong_why": {},
+"wrong_why_lv": {},
+"why_lv": "Pēc *on* lieto *whether*: *depends on whether the budget is approved*."
+},
+{
+"id": "ia-C11-3a-r8",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Combine the two sentences without changing their meaning: Who made the decision? It's not clear.",
+"answers": [
+[
+"It's not clear who made the decision.",
+"It is not clear who made the decision.",
+"Who made the decision is not clear.",
+"It's unclear who made the decision.",
+"It is unclear who made the decision.",
+"It remains unclear who made the decision.",
+"Who made the decision is unclear."
+]
+],
+"why": "Keep the meaning of *It's not clear*. *Who* is the subject of *made*, so use *who made the decision*. *I wonder who made the decision* is grammatical but changes the main idea.",
+"hints": []
+},
+{
+"id": "ia-C11-4a-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "We talked about how could we cut costs.",
+"wrong": [
+"I'm not sure where to park.",
+"Whether the shop is open on Sunday is still unclear.",
+"It depends on whether the flight is on time."
+],
+"why": "No question order after *about*: *how we could cut costs* (or *how to cut costs*).",
+"wrong_why": {},
+"why_lv": "Aiz *about* nav jautājuma vārdu secības: *how we could cut costs* (vai *how to cut costs*)."
+},
+{
+"id": "ia-C11-5a-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: The question is ___.",
+"correct": "whether the project is worth the cost",
+"wrong": [
+"is the project worth the cost",
+"if is the project worth the cost",
+"whether is the project worth the cost"
+],
+"why": "The question is + *whether* + subject + verb.",
+"wrong_why": {}
+},
+{
+"id": "ia-C11-6a-r4",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 6,
+"kind": "write",
+"q": "Your team wants to launch the new app next month, but the tests are not finished, and a delay will cost money. Write a sentence that starts with *The question is whether*, *The question is how* or *The question is why*.",
+"must": [
+[
+"^(?!\\s*the\\s+questions\\s+is\\b)",
+"*Questions is* does not agree: one question, so *The question is*.",
+"*Questions is* nesaskan: viens jautājums, tāpēc *The question is*."
+],
+[
+"^\\s*the questions?\\s+is\\b",
+"Start with *The question is*.",
+"Sāc ar *The question is*."
+],
+[
+"^\\s*the questions?\\s+(is|are)\\s+(whether|how|why|what|who|where|when|which)\\b",
+"After *The question is* put *whether*, *how*, *why* or another question word.",
+"Aiz *The question is* liec *whether*, *how*, *why* vai citu jautājuma vārdu."
+],
+[
+"^(?!\\s*the questions?\\s+(?:is|are)\\s+(?:whether|how|why|where|when)\\s+(?:do|does|did|can|could|should|will|would|is|are|was|were|have|has|must|shall)\\s+(?:i|you|we|they|he|she|it|the|our|my|your|their|his|her|this|that|these|those|people)\\b)",
+"After *how*, *why* or *whether* use statement word order: *how we can…*, not *how can we…*.",
+"Aiz *how*, *why* vai *whether* lieto stāstījuma vārdu secību: *how we can…*, nevis *how can we…*."
+]
+],
+"model": "The question is whether we can afford the delay.",
+"why": "Compare your sentence with the model answer."
+},
+{
+"id": "ia-C12-1a-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 1,
+"kind": "mcq",
+"q": "Choose the correct word: ___ booked the meeting room should cancel it if plans change.",
+"correct": "Whoever",
+"wrong": [
+"Whomever",
+"Whatever",
+"Wherever"
+],
+"why": "*Whoever* is the subject of *booked*. It means *the person who*.",
+"wrong_why": {},
+"why_lv": "*Whoever* ir teikuma priekšmets darbības vārdam *booked*. Tas nozīmē *tas, kurš*."
+},
+{
+"id": "ia-C12-2a-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "'Whatever he says, don't sign it.' What does 'whatever' mean here?",
+"correct": "it does not matter what he says",
+"wrong": [
+"he says everything he thinks",
+"it matters a lot what he says",
+"he never says what he means"
+],
+"why": "*whatever / whoever / wherever* + clause: it does not matter what / who / where.",
+"wrong_why": {},
+"wrong_why_lv": {}
+},
+{
+"id": "ia-C12-3a-r5",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "text",
+"q": "Make it one sentence that starts with *Who…*: It doesn't matter who calls. Don't answer.",
+"answers": [
+[
+"Whoever calls, don't answer.",
+"Whoever calls, do not answer.",
+"Whoever it is, don't answer.",
+"Whoever it is, do not answer.",
+"Who calls doesn't matter, so don't answer.",
+"Who calls does not matter, so do not answer.",
+"Whoever may call, don't answer.",
+"Whoever may call, do not answer.",
+"Who calls doesn't matter; don't answer.",
+"Who calls does not matter; do not answer."
+]
+],
+"why": "*Whoever* + verb = it does not matter who: *Whoever calls, don't answer.* *Who calls doesn't matter, so don't answer* (the question as the subject) is correct too.",
+"hints": [],
+"why_lv": "*Whoever* + darbības vārds = nav svarīgi, kas: *Whoever calls, don't answer.* Arī *Who calls doesn't matter, so don't answer* ir pareizi (jautājums kā teikuma priekšmets)."
+},
+{
+"id": "ia-C12-4a-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "Whomever wins the contract will celebrate.",
+"wrong": [
+"Whatever you decide, I'll support you.",
+"You can sit wherever you like.",
+"I'll talk to whoever is at the front desk."
+],
+"why": "*Whoever wins*: *whoever* is the subject of *wins*, so *whomever* is wrong here.",
+"wrong_why": {},
+"why_lv": "*Whoever wins*: *whoever* ir teikuma priekšmets darbības vārdam *wins*, tāpēc *whomever* šeit nav pareizi."
+},
+{
+"id": "ia-C12-5a-r4",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "How the funds were spent remains to be investigated.",
+"wrong": [
+"How were the funds spent remains to be investigated.",
+"How the funds were spent it remains to be investigated.",
+"How the funds were spent remain to be investigated."
+],
+"why": "A question clause used as the subject keeps statement word order (*how the funds were spent*), needs no extra *it*, and counts as one thing, so the verb is singular: *remains*.",
+"wrong_why": {}
+},
+{
+"id": "ia-C12-6a-r2",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 6,
+"kind": "write",
+"q": "Write a sentence with 'whoever', 'whatever' or 'wherever' to describe a flexible rule at your workplace.",
+"must": [
+[
+"\\b(whoever|whatever|wherever|whenever|whichever|however)\\b",
+"Use *whoever, whatever, wherever* or similar."
+]
+],
+"model": "You can sit wherever you like.",
+"why": "Compare your sentence with the model answer."
+},
+{
+"id": "var-ps-a21-order-01-r2",
+"skill": "present_simple",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "Use *works* with *my brother* (= *he*). Put the subject before the verb: *My brother works*.",
+"sentence": "My brother works in a hospital",
+"answers": [
+[
+"My brother works in a hospital"
+]
+],
+"display_answer": "My brother works in a hospital.",
+"why_lv": "Ar *my brother* (= *he*) lieto *works*. Teikuma priekšmetu liek pirms darbības vārda: *My brother works*."
+},
+{
+"id": "var-pc-a21-order-01-r2",
+"skill": "present_continuous",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "The present continuous uses *am/is/are + verb-ing*. With *they*, use *are waiting*.",
+"sentence": "They are waiting for the bus",
+"answers": [
+[
+"They are waiting for the bus"
+]
+],
+"display_answer": "They are waiting for the bus.",
+"why_lv": "Present Continuous veido ar *am/is/are* un darbības vārdu ar *-ing*. Ar *they* lieto *are waiting*."
+},
+{
+"id": "var-pa-a21-order-01-r2",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Make a question. Put *yesterday* at the end.",
+"why": "Past-simple questions use *did + subject + base verb*: *Did you watch*, not *Did you watched*.",
+"sentence": "Did you watch the film yesterday",
+"answers": [
+[
+"Did you watch the film yesterday"
+]
+],
+"display_answer": "Did you watch the film yesterday?",
+"why_lv": "Jautājumā lieto *did*, teikuma priekšmetu un darbības vārda pamatformu: *Did you watch*, nevis *Did you watched*."
+},
+{
+"id": "var-pac-a22-order-01-r2",
+"skill": "past_continuous",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "*Was reading* describes the activity already in progress. *Rang* is the past-simple event that happened during it.",
+"sentence": "She was reading when the phone rang",
+"answers": [
+[
+"She was reading when the phone rang"
+]
+],
+"display_answer": "She was reading when the phone rang.",
+"why_lv": "*Was reading* apraksta darbību, kura jau norisinājās. *Rang* ir Past Simple darbība, kas notika tās laikā."
+},
+{
+"id": "var-pp-a22-order-01-r2",
+"skill": "present_perfect",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Ask about life experience.",
+"why": "Use *Have you ever + past participle* to ask about experience without naming a finished past time.",
+"sentence": "Have you ever visited this museum",
+"answers": [
+[
+"Have you ever visited this museum"
+]
+],
+"display_answer": "Have you ever visited this museum?",
+"why_lv": "Lai jautātu par pieredzi, nenorādot konkrētu pabeigtu laiku pagātnē, lieto *Have you ever* un darbības vārda 3. formu."
+},
+{
+"id": "var-ppc-b11-order-01-r2",
+"skill": "present_perfect_continuous",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Make a duration question. Put *here* at the end.",
+"why": "*How long have you been waiting?* asks about the duration of an activity continuing to now or just finished.",
+"sentence": "How long have you been waiting here",
+"answers": [
+[
+"How long have you been waiting here"
+]
+],
+"display_answer": "How long have you been waiting here?",
+"why_lv": "*How long have you been waiting?* jautā par darbības ilgumu. Darbība turpinās līdz tagadnei vai tikko beigusies."
+},
+{
+"id": "var-ppf-b12-order-01-r2",
+"skill": "past_perfect",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "*Had left* places the departure before the past arrival. *Before* also makes the sequence clear.",
+"sentence": "The train had left before we arrived",
+"answers": [
+[
+"The train had left before we arrived"
+]
+],
+"display_answer": "The train had left before we arrived.",
+"why_lv": "*Had left* parāda, ka vilciens aizbrauca pirms mūsu ierašanās pagātnē. Arī *before* skaidri norāda secību."
+},
+{
+"id": "var-fu-a21-order-01-r2",
+"skill": "future",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Describe a plan. Put *tonight* at the end.",
+"why": "Use *am going to + base verb* for a plan: *I am going to cook*.",
+"sentence": "I am going to cook dinner tonight",
+"answers": [
+[
+"I am going to cook dinner tonight"
+]
+],
+"display_answer": "I am going to cook dinner tonight.",
+"why_lv": "Plānu izsaka ar *am going to* un darbības vārda pamatformu: *I am going to cook*."
+},
+{
+"id": "var-psp-a22-order-01-r4",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "The bicycles receive the action. A plural subject needs *are + past participle*: *are made*.",
+"sentence": "These bicycles are made in Italy",
+"answers": [
+[
+"These bicycles are made in Italy"
+]
+],
+"display_answer": "These bicycles are made in Italy.",
+"why_lv": "Velosipēdi ir tas, ar ko kaut kas tiek darīts. Daudzskaitlī lieto *are* un 3. formu: *are made*."
+},
+{
+"id": "var-pasp-a22-order-01-r3",
+"skill": "past_simple_passive",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "The past passive uses *was/were + past participle*. With *the window*, use *was broken*.",
+"sentence": "The window was broken during the storm",
+"answers": [
+[
+"The window was broken during the storm"
+]
+],
+"display_answer": "The window was broken during the storm.",
+"why_lv": "Pagātnes ciešamo kārtu veido ar *was/were* un 3. formu. Ar *the window* lieto *was broken*."
+},
+{
+"id": "var-pcp-b12-order-01-r3",
+"skill": "present_continuous_passive",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Describe work in progress. Put *this week* at the end.",
+"why": "*Is being repaired* is the present continuous passive. The work is in progress, and the road receives the action.",
+"sentence": "The road is being repaired this week",
+"answers": [
+[
+"The road is being repaired this week"
+]
+],
+"display_answer": "The road is being repaired this week.",
+"why_lv": "*Is being repaired* ir Present Continuous ciešamajā kārtā. Darbs norisinās, un ceļš ir tas, ar ko kaut kas tiek darīts."
+},
+{
+"id": "var-ppp-b11-order-01-r2",
+"skill": "present_perfect_passive",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Ask whether an action is complete.",
+"why": "A present-perfect passive question uses *has/have + subject + been + past participle*.",
+"sentence": "Has the parcel been delivered yet",
+"answers": [
+[
+"Has the parcel been delivered yet"
+]
+],
+"display_answer": "Has the parcel been delivered yet?",
+"why_lv": "Present Perfect ciešamās kārtas jautājumā lieto *has/have*, teikuma priekšmetu, *been* un 3. formu."
+},
+{
+"id": "var-fup-b11-order-01-r3",
+"skill": "future_passive",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "Use *will be + past participle* for a future passive: *will be announced*. The results are the focus.",
+"sentence": "The results will be announced on Friday",
+"answers": [
+[
+"The results will be announced on Friday"
+]
+],
+"display_answer": "The results will be announced on Friday.",
+"why_lv": "Nākotnes ciešamo kārtu veido ar *will be* un 3. formu: *will be announced*. Uzmanība ir pievērsta rezultātiem."
+},
+{
+"id": "var-cz-a22-order-01-r2",
+"skill": "cond_zero",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Make a general rule.",
+"why": "For this general cause-and-effect rule, both clauses use the present simple. In writing: *If you heat butter, it melts.*",
+"sentence": "If you heat butter it melts",
+"answers": [
+[
+"If you heat butter it melts"
+]
+],
+"display_answer": "If you heat butter, it melts.",
+"why_lv": "Šajā vispārīgajā cēloņa un seku sakarībā abās daļās lieto Present Simple. Rakstot: *If you heat butter, it melts.*"
+},
+{
+"id": "var-cf-a22-order-01-r3",
+"skill": "cond_first",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "Use *if + present simple* and *will + base verb* for a possible future: *If it rains, we will stay indoors.*",
+"sentence": "If it rains we will stay indoors",
+"answers": [
+[
+"If it rains we will stay indoors"
+]
+],
+"display_answer": "If it rains, we will stay indoors.",
+"why_lv": "Iespējamu nākotnes situāciju izsaka ar *if +* Present Simple un *will* ar pamatformu: *If it rains, we will stay indoors.*"
+},
+{
+"id": "var-cs-b11-order-01-r2",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Imagine a different present.",
+"why": "*Had* describes an imagined present condition, not a past event here. The imagined result uses *would drive*.",
+"sentence": "If I had a car I would drive",
+"answers": [
+[
+"If I had a car I would drive"
+]
+],
+"display_answer": "If I had a car, I would drive.",
+"why_lv": "*Had* šeit izsaka iedomātu tagadnes nosacījumu, nevis pagātnes notikumu. Iedomāto rezultātu izsaka *would drive*."
+},
+{
+"id": "var-ct-b12-order-01-r2",
+"skill": "cond_third",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Imagine a different past.",
+"why": "Use *had left* for the unreal past condition and *would have caught* for its imagined past result.",
+"sentence": "If I had left earlier I would have caught the bus",
+"answers": [
+[
+"If I had left earlier I would have caught the bus"
+]
+],
+"display_answer": "If I had left earlier, I would have caught the bus.",
+"why_lv": "Nereālu pagātnes nosacījumu izsaka *had left*, bet tā iedomāto pagātnes rezultātu — *would have caught*."
+},
+{
+"id": "var-cm-b21-order-01-r2",
+"skill": "cond_mixed",
+"level": "B2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "*If I had studied* imagines a different past decision; *I would be a doctor now* is the result now. *now* can also stand before *a doctor*, and the *if*-part can come second.",
+"sentence": "if I had studied medicine I would be a doctor now",
+"answers": [
+[
+"if I had studied medicine I would be a doctor now",
+"if I had studied medicine I would now be a doctor",
+"I would be a doctor now if I had studied medicine",
+"I would now be a doctor if I had studied medicine"
+]
+],
+"display_answer": "If I had studied medicine, I would be a doctor now.",
+"why_lv": "*If I had studied* iztēlojas citādu lēmumu pagātnē; *I would be a doctor now* ir rezultāts tagad. *now* var stāvēt arī pirms *a doctor*, un *if* daļa var būt otrā."
+},
+{
+"id": "var-ca-c11-order-01-r5",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "*Had I known* means *If I had known*. Inversion removes *if* and puts *had* before the subject. The *had I* part can also come second: *I would have called you had I known about the delay.*",
+"sentence": "had I known about the delay I would have called you",
+"answers": [
+[
+"had I known about the delay I would have called you",
+"I would have called you had I known about the delay"
+]
+],
+"display_answer": "Had I known about the delay, I would have called you."
+},
+{
+"id": "var-rq-b12-order-01-r2",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Make a reported yes/no question.",
+"why": "After *whether*, use statement word order: *I needed help*, not *did I need help*.",
+"sentence": "He asked me whether I needed help",
+"answers": [
+[
+"He asked me whether I needed help"
+]
+],
+"display_answer": "He asked me whether I needed help.",
+"why_lv": "Pēc *whether* lieto apgalvojuma vārdu secību: *I needed help*, nevis *did I need help*."
+},
+{
+"id": "var-rv-b22-order-01-r2",
+"skill": "rep_verbs",
+"level": "B2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "The pattern is *apologise for + noun or -ing form*: *apologised for missing the meeting*.",
+"sentence": "she apologised for missing the meeting",
+"answers": [
+[
+"she apologised for missing the meeting"
+]
+],
+"display_answer": "She apologised for missing the meeting."
+},
+{
+"id": "var-ip-b11-order-01-r3",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order to ask politely.",
+"why": "Inside the indirect question, put the subject before the verb: *where the bank is*.",
+"sentence": "Could you tell me where the bank is",
+"answers": [
+[
+"Could you tell me where the bank is"
+]
+],
+"display_answer": "Could you tell me where the bank is?",
+"why_lv": "Netiešā jautājuma daļā teikuma priekšmets ir pirms darbības vārda: *where the bank is*."
+},
+{
+"id": "var-ia-c11-order-01-r4",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order.",
+"why": "*Whether the plan will work* is the subject of *remains uncertain*. The embedded question uses statement word order.",
+"sentence": "Whether the plan will work remains uncertain",
+"answers": [
+[
+"Whether the plan will work remains uncertain"
+]
+],
+"display_answer": "Whether the plan will work remains uncertain."
+},
+{
+"id": "var-pc-a21-bank-01-r2",
+"skill": "present_continuous",
+"level": "A2.1",
+"bloom": 3,
+"kind": "gap",
+"q": "Look! Anna ___ dinner and we ___ the table.",
+"why": "Both actions are happening now. Use *is cooking* with *Anna* and *are setting* with *we*.",
+"answers": [
+[
+"is cooking"
+],
+[
+"are setting"
+]
+],
+"bank": [
+"is cooking",
+"are setting",
+"cooks",
+"set"
+],
+"hints": [],
+"why_lv": "Abas darbības notiek tagad. Ar *Anna* lieto *is cooking*, bet ar *we* — *are setting*."
+},
+{
+"id": "var-fu-a22-bank-01-r2",
+"skill": "future",
+"level": "A2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "I decided yesterday: I ___ a course next month. The phone is ringing — I ___ it!",
+"why": "*Am going to start* expresses an existing plan. *I will answer* is an offer made at the moment of speaking.",
+"answers": [
+[
+"am going to start"
+],
+[
+"will answer"
+]
+],
+"bank": [
+"am going to start",
+"will answer",
+"started",
+"answer"
+],
+"hints": [],
+"why_lv": "*Am going to start* izsaka iepriekš pieņemtu plānu. *I will answer* ir piedāvājums, kas izteikts runāšanas brīdī."
+},
+{
+"id": "var-psp-a22-bank-01-r3",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Complete: This room ___ every day. The windows ___ once a month.",
+"why": "Use *is* for one room and *are* for several windows: *is cleaned*, *are washed*.",
+"answers": [
+[
+"is cleaned"
+],
+[
+"are washed"
+]
+],
+"bank": [
+"is cleaned",
+"are washed",
+"cleans",
+"wash"
+],
+"hints": [],
+"why_lv": "Vienai istabai lieto *is*, bet vairākiem logiem — *are*. Ciešamajā kārtā vajadzīgas 3. formas *cleaned* un *washed*."
+},
+{
+"id": "var-pasp-a22-bank-01-r3",
+"skill": "past_simple_passive",
+"level": "A2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Complete: The parcel ___ yesterday, and the documents ___ this morning.",
+"why": "*The parcel* is singular, so use *was delivered*. *The documents* is plural, so use *were signed*.",
+"answers": [
+[
+"was delivered"
+],
+[
+"were signed"
+]
+],
+"bank": [
+"was delivered",
+"were signed",
+"delivered",
+"signed"
+],
+"hints": [],
+"why_lv": "*The parcel* ir vienskaitlī, tāpēc lieto *was delivered*. *The documents* ir daudzskaitlī, tāpēc lieto *were signed*."
+},
+{
+"id": "var-cf-a22-bank-01-r3",
+"skill": "cond_first",
+"level": "A2.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Complete: If she ___ early, we ___ the bus.",
+"why": "After *if*, use the present simple *arrives*. The possible future result is *will catch*.",
+"answers": [
+[
+"arrives"
+],
+[
+"will catch"
+]
+],
+"bank": [
+"arrives",
+"will catch",
+"will arrive",
+"caught"
+],
+"hints": [],
+"why_lv": "Pēc *if* lieto Present Simple formu *arrives*. Iespējamo nākotnes rezultātu izsaka *will catch*."
+},
+{
+"id": "var-pasp-b12-match-01-r4",
+"skill": "past_simple_passive",
+"level": "B1.2",
+"bloom": 4,
+"kind": "match",
+"q": "Match each sentence with what it means.",
+"why": "In the passive the subject gets the action and the person after *by* does it: *The manager was interviewed by the student* = the student asked, the manager answered. In the active the subject does it: *Tom invited Kate* = Kate got the invitation.",
+"pairs": [
+[
+"The manager interviewed the student.",
+"The student answered the questions."
+],
+[
+"The manager was interviewed by the student.",
+"The manager answered the questions."
+],
+[
+"Tom invited Kate to the party.",
+"Kate got the invitation."
+],
+[
+"Tom was invited to the party by Kate.",
+"Tom got the invitation."
+]
+],
+"why_lv": "Ciešamajā kārtā teikuma priekšmets darbību saņem, bet to veic tas, kurš ir aiz *by*: *The manager was interviewed by the student* = jautāja students, atbildēja vadītājs. Darāmajā kārtā darbību veic teikuma priekšmets: *Tom invited Kate* = ielūgumu saņēma Kate."
+},
+{
+"id": "var-fu-b11-match-01-r2",
+"skill": "future",
+"level": "B1.1",
+"bloom": 5,
+"kind": "match",
+"q": "Match each situation with what you would say.",
+"why": "Choose the form for the purpose: *will* for this immediate offer, present continuous for the arrangement, and *going to* to highlight visible evidence.",
+"pairs": [
+[
+"You decide now to help a colleague with a heavy bag.",
+"I'll carry that for you."
+],
+[
+"You describe a confirmed appointment for tomorrow.",
+"I'm seeing the dentist at ten."
+],
+[
+"You predict rain because you can see dark clouds.",
+"It's going to rain."
+]
+],
+"why_lv": "Izvēlies formu atbilstoši nolūkam: *will* šim tūlītējam piedāvājumam, Present Continuous norunai un *going to*, lai uzsvērtu redzamās pazīmes."
+},
+{
+"id": "var-cf-b11-match-01-r2",
+"skill": "cond_first",
+"level": "B1.1",
+"bloom": 2,
+"kind": "match",
+"q": "Match each sentence with its meaning.",
+"why": "*If* introduces the condition for the promise. *Unless* means *if not*. *In case* gives the reason for taking a precaution in advance.",
+"pairs": [
+[
+"If you help me, I'll buy you lunch.",
+"A promise depending on your help."
+],
+[
+"We won't start unless everyone is here.",
+"Everyone being present is necessary for us to start."
+],
+[
+"I'll take water in case the shop is closed.",
+"A precaution against a possible problem."
+]
+],
+"why_lv": "*If* ievada solījuma nosacījumu. *Unless* nozīmē *if not*. *In case* pamato iepriekš veiktu piesardzības pasākumu."
+},
+{
+"id": "var-cs-b12-match-01-r2",
+"skill": "cond_second",
+"level": "B1.2",
+"bloom": 4,
+"kind": "match",
+"q": "Match each sentence with its time and meaning.",
+"why": "*Had ... would buy* imagines the present; *have ... will buy* concerns a possible future; *had had ... would have bought* imagines a different past.",
+"pairs": [
+[
+"If I had enough money now, I'd buy a car.",
+"An imagined present situation."
+],
+[
+"If I have enough money next month, I'll buy a car.",
+"A possible future situation."
+],
+[
+"If I had had enough money yesterday, I'd have bought a car.",
+"An imagined alternative to the past."
+]
+],
+"why_lv": "*Had ... would buy* izsaka iedomātu tagadni, *have ... will buy* — iespējamu nākotni, bet *had had ... would have bought* — iedomātu pagātni."
+},
+{
+"id": "var-rs-b12-match-01-r3",
+"skill": "rep_statements",
+"level": "B1.2",
+"bloom": 3,
+"kind": "match",
+"q": "Match Eva's words with the sentences that start \"Eva said\".",
+"why": "Reported later, each tense goes one step back: *am → was*, *have been → had been*, *will be → would be*.",
+"pairs": [
+[
+"'I am tired.'",
+"Eva said she was tired."
+],
+[
+"'I have been tired.'",
+"Eva said she had been tired."
+],
+[
+"'I will be tired.'",
+"Eva said she would be tired."
+]
+],
+"why_lv": "Atstāstot vēlāk, katrs laiks iet soli atpakaļ: *am → was*, *have been → had been*, *will be → would be*."
+},
+{
+"id": "ipw-B11-1",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 6,
+"kind": "write",
+"q": "Last night you had dinner at a restaurant, and this morning you can't find your scarf. You phone the restaurant. Write one polite question.",
+"why": "A polite start, then *if* and the order of a statement: *Could you tell me if my scarf is still at the restaurant?* A question mark after *Could you tell me…?* / *Do you know…?*, a full stop after *I'd like to know…*.",
+"must": [
+[
+"\\b(could|can|would) you (please )?(tell me|let me know|check|find out|confirm)\\b|\\bwould you mind (telling me|checking)\\b|\\bdo you (happen to )?know\\b|\\bi[\\'’]?d like to know\\b|\\bi would like to know\\b|\\bi (was )?wonder(ing)?\\b",
+"Start politely: *Could you tell me …?*, *Do you know …?* or *I'd like to know …*",
+"Sāc pieklājīgi: *Could you tell me …?*, *Do you know …?* vai *I'd like to know …*"
+],
+[
+"\\b(tell me|let me know|check|find out|confirm|telling me|checking|know|wonder|wondering),?\\s+(please,?\\s+)?(if|whether|when|what|where|why|how|who|which)\\b",
+"Then *if* (or *whether*) or a question word: *… if my scarf is still there*.",
+"Tad *if* (vai *whether*) vai jautājamais vārds: *… if my scarf is still there*."
+],
+[
+"^(?!.*\\b(if|whether|when|where|why|who|how(?:\\s+(?:long|soon|much|many|often|far)(?:\\s+\\w+)?)?|what(?:\\s+\\w+)?|which(?:\\s+\\w+)?)\\s+(?:(?:do|does|did|is|are|was|were|has|have|had|could|would|should)(?:n[\\'’]t)?|will|won[\\'’]t|can|can[\\'’]t|cannot)\\s+(you|he|she|it|they|we|i|the|my|your|our|his|her|their|this|that|these|those|someone|somebody|anyone|anybody|there|mine)\\b)",
+"After *if* the subject comes first: *if my scarf is still there*, not *if is my scarf*; no *do / does* either.",
+"Pēc *if* sākumā ir teikuma priekšmets: *if my scarf is still there*, nevis *if is my scarf*; arī *do / does* nav."
+]
+],
+"model": "Could you tell me if my scarf is still at the restaurant?",
+"why_lv": "Pieklājīgs sākums, tad *if* un vārdu secība kā apgalvojumā: *Could you tell me if my scarf is still at the restaurant?* Pēc *Could you tell me…?* / *Do you know…?* ir jautājuma zīme, pēc *I'd like to know…* ir punkts."
+},
+{
+"id": "ipw-B11-2",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 6,
+"kind": "write",
+"q": "You want to join an evening Italian course at a language school, but the website shows no start date. Write one polite question to the school.",
+"why": "A polite start, then *when* and the order of a statement, with no *does*: *Could you tell me when the next Italian course starts?*",
+"must": [
+[
+"\\b(could|can|would) you (please |possibly |kindly |just )?(tell me|let me know|check|find out|confirm)\\b|\\bwould you be able to (tell me|let me know|check|find out|confirm)\\b|\\bwould you mind (telling me|checking)\\b|\\bdo you (happen to )?know\\b|\\b(do you have|have you got|have you) any idea\\b|\\b(can|could|may) i ask\\b|\\bi[\\'’]?d like to (know|ask)\\b|\\bi would like to (know|ask)\\b|\\bi (was )?wonder(ing)?\\b",
+"Start politely: *Could you tell me …?*, *Do you know …?* or *I'd like to know …*",
+"Sāc pieklājīgi: *Could you tell me …?*, *Do you know …?* vai *I'd like to know …*"
+],
+[
+"\\b(tell me|let me know|check|find out|confirm|telling me|checking|know|wonder|wondering|ask|idea),?\\s+(please,?\\s+)?((on|at|in|from) )?(if|whether|when|what|where|why|how|who|which)\\b",
+"Then a question word or *if*: *… when the next course starts*.",
+"Tad jautājamais vārds vai *if*: *… when the next course starts*."
+],
+[
+"^(?!.*\\b(if|whether|when|where|why|who|how(?:\\s+(?:long|soon|much|many|often|far)(?:\\s+\\w+)?)?|what(?:\\s+\\w+)?|which(?:\\s+\\w+)?)\\s+(?:(?:do|does|did|is|are|was|were|has|have|had|could|would|should)(?:n[\\'’]t)?|will|won[\\'’]t|can|can[\\'’]t|cannot)\\s+(you|he|she|it|they|we|i|the|my|your|our|his|her|their|this|that|these|those|someone|somebody|anyone|anybody|there|mine)\\b)",
+"After the question word the subject comes first, with no *do / does*: *when the course starts*, not *when does the course start*.",
+"Pēc jautājamā vārda sākumā ir teikuma priekšmets, bez *do / does*: *when the course starts*, nevis *when does the course start*."
+],
+[
+"^(?!.*\\b(?:when|where|why|what time|what day|what date|how much|how long|how soon|how often)\\s+(?!(?:is|was|has|does)\\b)\\w+s\\s+(?:the|my|your|our|his|her|their|this|that)\\b)",
+"Put the subject before the verb: *when the course starts*, not *when starts the course*.",
+"Teikuma priekšmets ir pirms darbības vārda: *when the course starts*, nevis *when starts the course*."
+]
+],
+"model": "Could you tell me when the next Italian course starts?",
+"why_lv": "Pieklājīgs sākums, tad *when* un vārdu secība kā apgalvojumā, bez *does*: *Could you tell me when the next Italian course starts?*"
+},
+{
+"id": "ipw-B12-1",
+"skill": "ind_polite",
+"level": "B1.2",
+"bloom": 6,
+"kind": "write",
+"q": "You ordered a printer online ten days ago, and you are still waiting. Write one polite question to the shop's customer service.",
+"why": "A polite start, then *if* and the order of a statement: *Could you tell me if you have sent my order yet?* With *did* in the direct question, the verb itself is in the past: *if you sent my order*.",
+"must": [
+[
+"\\b(could|can|would) you (please |possibly |kindly |just )?(tell me|let me know|check|find out|confirm)\\b|\\bwould you be able to (tell me|let me know|check|find out|confirm)\\b|\\bwould you mind (telling me|checking)\\b|\\bdo you (happen to )?know\\b|\\b(do you have|have you got|have you) any idea\\b|\\b(can|could|may) i ask\\b|\\bi[\\'’]?d like to (know|ask)\\b|\\bi would like to (know|ask)\\b|\\bi (was )?wonder(ing)?\\b",
+"Start politely: *Could you tell me …?*, *Do you know …?* or *I'd like to know …*",
+"Sāc pieklājīgi: *Could you tell me …?*, *Do you know …?* vai *I'd like to know …*"
+],
+[
+"\\b(tell me|let me know|check|find out|confirm|telling me|checking|know|wonder|wondering|ask|idea),?\\s+(please,?\\s+)?((on|at|in|from) )?(if|whether|when|what|where|why|how|who|which)\\b",
+"Then *if* (or *whether*) or a question word: *… if you have sent my order*, *… when my printer will arrive*.",
+"Tad *if* (vai *whether*) vai jautājamais vārds: *… if you have sent my order*, *… when my printer will arrive*."
+],
+[
+"^(?!.*\\b(if|whether|when|where|why|who|how(?:\\s+(?:long|soon|much|many|often|far)(?:\\s+\\w+)?)?|what(?:\\s+\\w+)?|which(?:\\s+\\w+)?)\\s+(?:(?:do|does|did|is|are|was|were|has|have|had|could|would|should)(?:n[\\'’]t)?|will|won[\\'’]t|can|can[\\'’]t|cannot)\\s+(you|he|she|it|they|we|i|the|my|your|our|his|her|their|this|that|these|those|someone|somebody|anyone|anybody|there|mine)\\b)",
+"After *if* or the question word the subject comes first, with no *did*: *if you sent my order*, *when my printer will arrive*.",
+"Pēc *if* vai jautājamā vārda sākumā ir teikuma priekšmets, bez *did*: *if you sent my order*, *when my printer will arrive*."
+],
+[
+"^(?!.*\\b(?:when|where|why|what time|what day|what date|how much|how long|how soon|how often)\\s+(?!(?:is|was|has|does)\\b)\\w+s\\s+(?:the|my|your|our|his|her|their|this|that)\\b)",
+"Put the subject before the verb: *when my printer arrives*, not *when arrives my printer*.",
+"Teikuma priekšmets ir pirms darbības vārda: *when my printer arrives*, nevis *when arrives my printer*."
+]
+],
+"model": "Could you tell me if you have sent my order yet?",
+"why_lv": "Pieklājīgs sākums, tad *if* un vārdu secība kā apgalvojumā: *Could you tell me if you have sent my order yet?* Ja tiešajā jautājumā ir *did*, pagātni rāda darbības vārds: *if you sent my order*."
 }
 ]

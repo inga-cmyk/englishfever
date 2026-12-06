@@ -732,6 +732,11 @@ def revise(original):
         wrong=['I have bought a new phone yesterday.', 'I buy a new phone yesterday.', 'I am buying a new phone yesterday.'],
         why='*yesterday* is a finished time: past simple. *Buy* is irregular: *buy, bought*.',
         why_lv='*yesterday* ir pabeigts laiks: Past Simple. *Buy* ir neregulārs: *buy, bought*.', wrong_why=[], wrong_why_lv=[])
+    # teacher, 6 December (later): this one teaches the irregular form, so sentence + 4 forms, made-up forms included
+    report_fix('pa-A21-5a', q='Choose the correct option: I ___ a new phone yesterday.', correct='bought',
+        wrong=['buys', 'buyed', 'boughted'],
+        why='*Buy* is irregular: *buy, bought, bought*. Not *buyed* or *boughted*.',
+        why_lv='*Buy* ir neregulārs: *buy, bought, bought*. Nevis *buyed* vai *boughted*.', wrong_why=[], wrong_why_lv=[])
     # Part A of 14 November: the situation before a choice goes where only one option is possible English anyway
     # (teacher: Choose the correct option / Which sentence is correct? is enough); docs/review/choice-with-situation-2026-11-14.csv
     report_fix('cf-A22-5a', q='Which sentence is correct?')

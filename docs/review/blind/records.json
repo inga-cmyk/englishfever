@@ -9794,6 +9794,11 @@
 "round": "r11",
 "task": "answers added"
 },
+"c130b57f7423499a": {
+"gate_key": "past_simple | A2.1 | mcq | Choose the correct option: I ___ a new phone yesterday. | bought",
+"round": "irr1206",
+"task": "irr1206-001"
+},
 "c15ebe9dbcacf043": {
 "gate_key": "past_simple | A2.1 | gap | ___ your parents at the wedding? | ",
 "round": "r13",

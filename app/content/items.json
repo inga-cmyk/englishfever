@@ -917,21 +917,21 @@
 "why_lv": "Pēc *didn't* lieto pamatformu: *I didn't go to school.*"
 },
 {
-"id": "pa-A21-5a-r3",
+"id": "pa-A21-5a-r4",
 "skill": "past_simple",
 "level": "A2.1",
 "bloom": 5,
 "kind": "mcq",
-"q": "Which sentence is correct?",
-"correct": "I bought a new phone yesterday.",
+"q": "Choose the correct option: I ___ a new phone yesterday.",
+"correct": "bought",
 "wrong": [
-"I have bought a new phone yesterday.",
-"I buy a new phone yesterday.",
-"I am buying a new phone yesterday."
+"buys",
+"buyed",
+"boughted"
 ],
-"why": "*yesterday* is a finished time: past simple. *Buy* is irregular: *buy, bought*.",
+"why": "*Buy* is irregular: *buy, bought, bought*. Not *buyed* or *boughted*.",
 "wrong_why": [],
-"why_lv": "*yesterday* ir pabeigts laiks: Past Simple. *Buy* ir neregulārs: *buy, bought*.",
+"why_lv": "*Buy* ir neregulārs: *buy, bought, bought*. Nevis *buyed* vai *boughted*.",
 "wrong_why_lv": []
 },
 {

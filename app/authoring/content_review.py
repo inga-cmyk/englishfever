@@ -721,6 +721,8 @@ def revise(original):
     # Reports of 13 November: a short instruction; the time word decides the form (teacher: context only where the form depends on it)
     report_fix('pa-B11-5a', q='Choose the correct option: I ___ my report last March.', correct='finished', wrong=['have finished', 'finish', 'am finishing'],
         why='*last March* is a finished time: past simple *finished*.', why_lv='*last March* ir pabeigts laiks: Past Simple *finished*.', wrong_why={}, wrong_why_lv={})
+    report_fix('pa-B11-5a', q='Choose the correct option: I ___ my report last week.',   # teacher, 6 December: last week, not last March
+        why='*last week* is a finished time: past simple *finished*.', why_lv='*last week* ir pabeigts laiks: Past Simple *finished*.')
     report_fix('pa-B11-3b', answers=[['When did she move to London?', 'When did she move?']])
     # Part A of 14 November: the situation before a choice goes where only one option is possible English anyway
     # (teacher: Choose the correct option / Which sentence is correct? is enough); docs/review/choice-with-situation-2026-11-14.csv
@@ -823,6 +825,12 @@ def revise(original):
                                    ["If the trains are on strike tomorrow, I'll borrow my dad's car.", "It is possible in the future."]],
         why='Every time: *if* + present, present. Possible future: *if* + present, *will*. Unreal now: *if* + past, *would*. Unreal past: *if* + *had* + 3rd form, *would have* + 3rd form.',
         why_lv='Katru reizi: *if* + tagadne, tagadne. Iespējama nākotne: *if* + tagadne, *will*. Nereāls tagad: *if* + pagātne, *would*. Nereāls pagātnē: *if* + *had* + 3. forma, *would have* + 3. forma.')
+    # teacher, 6 December: "I have no car / I had no car" echoed the verb forms, and "tomorrow" gave the future away without any grammar
+    # blind round cond1206: "then" pointed at the past line, and the borrowed car also meant "I don't have a car"
+    report_fix('cs-B12-2a', pairs=[["If I had a car, I would drive to work.", "I don't have a car."],
+                                   ["If I had had a car, I would have driven to work.", "I didn't have a car."],
+                                   ["If there is no traffic, I get to work in ten minutes.", "This is what usually happens."],
+                                   ["If the trains are on strike, I'll take a taxi.", "It is possible in the future."]])
     report_fix('rs-B21-3a', answers=[opt_that('I had to finish by Friday', 'I must finish by Friday', 'I would have to finish by Friday') + ['to finish by Friday']],
         answer_notes=[['I would have to finish by Friday', 'Correct too: *would have to* looks at the obligation from that moment in the past.',
                        'Arī pareizi: *would have to* skatās uz pienākumu no šī brīža pagātnē.'],

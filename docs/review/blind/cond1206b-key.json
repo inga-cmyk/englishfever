@@ -1,0 +1,109 @@
+{
+ "cond1206b-001": {
+  "hash": "f9d802ee3f62c449",
+  "gate_key": "past_simple | B1.1 | mcq | Choose the correct option: I ___ my report last week. | finished",
+  "src": "built-in",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "finished",
+   "wrong": [
+    "have finished",
+    "finish",
+    "am finishing"
+   ]
+  },
+  "item": {
+   "id": "pa-B11-5a-r3",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ my report last week.",
+   "correct": "finished",
+   "wrong": [
+    "have finished",
+    "finish",
+    "am finishing"
+   ],
+   "why": "*last week* is a finished time: past simple *finished*.",
+   "wrong_why": [],
+   "why_lv": "*last week* ir pabeigts laiks: Past Simple *finished*.",
+   "wrong_why_lv": [],
+   "practice_only": true,
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [
+    "PAST-FORM",
+    "DO",
+    "BASE"
+   ],
+   "role": "learn",
+   "point": "pp_ps",
+   "src": "built-in"
+  }
+ },
+ "cond1206b-002": {
+  "hash": "8cc88bf2dc865dc6",
+  "gate_key": "cond_second | B1.2 | match | Match each sentence with its meaning. | If I had a car, I would drive to work. = I don't have a car. ; If I had had a car, I would have driven to work. = I didn't have a car. ; If there is no traffic, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike, I'll take a taxi. = It is possible in the future.",
+  "src": "built-in",
+  "point": "c2",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "If I had a car, I would drive to work.",
+     "I don't have a car."
+    ],
+    [
+     "If I had had a car, I would have driven to work.",
+     "I didn't have a car."
+    ],
+    [
+     "If there is no traffic, I get to work in ten minutes.",
+     "This is what usually happens."
+    ],
+    [
+     "If the trains are on strike, I'll take a taxi.",
+     "It is possible in the future."
+    ]
+   ]
+  },
+  "item": {
+   "id": "cs-B12-2a-r3",
+   "skill": "cond_second",
+   "level": "B1.2",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "pairs": [
+    [
+     "If I had a car, I would drive to work.",
+     "I don't have a car."
+    ],
+    [
+     "If I had had a car, I would have driven to work.",
+     "I didn't have a car."
+    ],
+    [
+     "If there is no traffic, I get to work in ten minutes.",
+     "This is what usually happens."
+    ],
+    [
+     "If the trains are on strike, I'll take a taxi.",
+     "It is possible in the future."
+    ]
+   ],
+   "why": "Every time: *if* + present, present. Possible future: *if* + present, *will*. Unreal now: *if* + past, *would*. Unreal past: *if* + *had* + 3rd form, *would have* + 3rd form.",
+   "why_lv": "Katru reizi: *if* + tagadne, tagadne. Iespējama nākotne: *if* + tagadne, *will*. Nereāls tagad: *if* + pagātne, *would*. Nereāls pagātnē: *if* + *had* + 3. forma, *would have* + 3. forma.",
+   "d": 4.2,
+   "scaffold": 0,
+   "err": [
+    "IF-WOULD"
+   ],
+   "role": "learn",
+   "point": "c2",
+   "src": "built-in"
+  }
+ }
+}

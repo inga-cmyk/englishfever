@@ -1,0 +1,20 @@
+[
+ {
+  "id": "cond1206b-001",
+  "answer": "finished",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Past simple with a finished time ('last week') against present perfect is easy for B1.1 (more A2), but acceptable as revision.",
+  "sense_problem": "'am finishing' is a weak distractor (no learner would pair it with 'last week'); the other wrong options are believable mistakes."
+ },
+ {
+  "id": "cond1206b-002",
+  "answer": "If I had a car, I would drive to work. = I don't have a car. ; If I had had a car, I would have driven to work. = I didn't have a car. ; If there is no traffic, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike, I'll take a taxi. = It is possible in the future.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Partial giveaway by word overlap: only the two 'car' sentences can go with the two 'car' meanings, so the learner only has to choose between two lines there; 'I'll' points to 'in the future' and the present-tense 'get' plus 'usually' points to the habit line without much grammar knowledge. The real test is only first vs second conditional's time reference (had -> don't have, had had -> didn't have). 'It is possible in the future.' is vague: it does not say what is possible (better e.g. 'A strike is possible; I'm talking about the future.').",
+  "level_problem": "",
+  "sense_problem": "'It is possible in the future' could loosely be read for line 1 too (second conditional can refer to an unlikely future), but 'I don't have a car' is clearly the better fit for line 1, so the matching stays unique. Meanings otherwise natural and adult."
+ }
+]

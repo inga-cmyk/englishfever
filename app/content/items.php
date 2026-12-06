@@ -1179,21 +1179,21 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Pēc *did* lieto pamatformu: *Why did you go home early?*"
 },
 {
-"id": "pa-B11-5a-r2",
+"id": "pa-B11-5a-r3",
 "skill": "past_simple",
 "level": "B1.1",
 "bloom": 5,
 "kind": "mcq",
-"q": "Choose the correct option: I ___ my report last March.",
+"q": "Choose the correct option: I ___ my report last week.",
 "correct": "finished",
 "wrong": [
 "have finished",
 "finish",
 "am finishing"
 ],
-"why": "*last March* is a finished time: past simple *finished*.",
+"why": "*last week* is a finished time: past simple *finished*.",
 "wrong_why": {},
-"why_lv": "*last March* ir pabeigts laiks: Past Simple *finished*.",
+"why_lv": "*last week* ir pabeigts laiks: Past Simple *finished*.",
 "wrong_why_lv": {},
 "practice_only": true
 },
@@ -5269,7 +5269,7 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Second conditional jautājums: *What would you do if you* + Past Simple?"
 },
 {
-"id": "cs-B12-2a-r2",
+"id": "cs-B12-2a-r3",
 "skill": "cond_second",
 "level": "B1.2",
 "bloom": 2,
@@ -5278,18 +5278,18 @@ return json_decode(<<<'EF_JSON_END'
 "pairs": [
 [
 "If I had a car, I would drive to work.",
-"I have no car."
+"I don't have a car."
 ],
 [
 "If I had had a car, I would have driven to work.",
-"I had no car then."
+"I didn't have a car."
 ],
 [
-"If I borrow my dad's car, I get to work in ten minutes.",
+"If there is no traffic, I get to work in ten minutes.",
 "This is what usually happens."
 ],
 [
-"If the trains are on strike tomorrow, I'll borrow my dad's car.",
+"If the trains are on strike, I'll take a taxi.",
 "It is possible in the future."
 ]
 ],

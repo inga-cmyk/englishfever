@@ -1,0 +1,32 @@
+[
+ {
+  "id": "cond1206b-001",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ___ my report last week.",
+  "options": [
+   "have finished",
+   "finish",
+   "am finishing",
+   "finished"
+  ]
+ },
+ {
+  "id": "cond1206b-002",
+  "level": "B1.2",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "If I had a car, I would drive to work.",
+   "If I had had a car, I would have driven to work.",
+   "If there is no traffic, I get to work in ten minutes.",
+   "If the trains are on strike, I'll take a taxi."
+  ],
+  "right": [
+   "It is possible in the future.",
+   "I don't have a car.",
+   "This is what usually happens.",
+   "I didn't have a car."
+  ]
+ }
+]

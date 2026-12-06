@@ -1,0 +1,20 @@
+[
+ {
+  "id": "cond1206-001",
+  "level": "B1.2",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "If I had a car, I would drive to work.",
+   "If I had had a car, I would have driven to work.",
+   "If I borrow my dad's car, I get to work in ten minutes.",
+   "If the trains are on strike, I'll borrow my dad's car."
+  ],
+  "right": [
+   "I didn't have a car then.",
+   "This is what usually happens.",
+   "It is possible in the future.",
+   "I don't have a car."
+  ]
+ }
+]

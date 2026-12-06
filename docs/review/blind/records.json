@@ -6909,6 +6909,11 @@
 "round": "art234-final",
 "task": "art234-final-040"
 },
+"8cc88bf2dc865dc6": {
+"gate_key": "cond_second | B1.2 | match | Match each sentence with its meaning. | If I had a car, I would drive to work. = I don't have a car. ; If I had had a car, I would have driven to work. = I didn't have a car. ; If there is no traffic, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike, I'll take a taxi. = It is possible in the future.",
+"round": "cond1206b",
+"task": "cond1206b-002"
+},
 "8cf5b41c0718429a": {
 "gate_key": "conj_linkers | A2.2 | gap | ___ we had dinner, we went for a walk by the sea. | ",
 "round": "r13",
@@ -12678,6 +12683,11 @@
 "gate_key": "verb_patterns | A2.2 | text | Make it negative: Flying makes me nervous. | ",
 "round": "r9",
 "task": "r9-148"
+},
+"f9d802ee3f62c449": {
+"gate_key": "past_simple | B1.1 | mcq | Choose the correct option: I ___ my report last week. | finished",
+"round": "cond1206b",
+"task": "cond1206b-001"
 },
 "f9dd77a9b6b132da": {
 "gate_key": "adv_can | C1 | gap | He didn't sound serious about leaving. He ___ . (might / joke) | ",

@@ -1,0 +1,11 @@
+[
+ {
+  "id": "cond1206-001",
+  "answer": "If I had a car, I would drive to work. = I don't have a car. ; If I had had a car, I would have driven to work. = I didn't have a car then. ; If I borrow my dad's car, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike, I'll borrow my dad's car. = It is possible in the future.",
+  "other_correct": "Only by one-to-one elimination. Taken alone, 'I don't have a car.' is also a true reading of lines 3 and 4 (the speaker borrows his dad's car, so he probably has none), and line 3 could be read as one future occasion ('If I borrow my dad's car [tomorrow], I get to work in ten minutes'), so it could also take 'It is possible in the future.' Line 4 never fits 'usually'.",
+  "wrong_options_that_fit": "'I don't have a car.' fits lines 3 and 4 by content (borrowing dad's car), not only line 1. All meanings are used once, so the full set still has one solution.",
+  "instruction_problem": "Clues give answers away without conditional knowledge: 'then' in 'I didn't have a car then.' matches the only line with past perfect / 'would have' by simple past-time matching; 'I'll' (future) points straight at 'possible in the future'; 'had a car' vs 'don't have a car' can be matched by the word 'car' plus elimination. The instruction itself is clear and natural.",
+  "level_problem": "",
+  "sense_problem": "Meaning 'I don't have a car.' is not specific to the second conditional, because lines 3 and 4 imply the same fact; a sharper meaning (e.g. 'I don't have a car, so I don't drive to work.' / 'imaginary present') would separate it. 'This is what usually happens' for line 3 is fine but slightly odd with a borrowed car (does he usually borrow it?)."
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "id": "cond1206-001",
+  "answer": "If I had a car, I would drive to work. = I don't have a car. ; If I had had a car, I would have driven to work. = I didn't have a car then. ; If I borrow my dad's car, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike, I'll borrow my dad's car. = It is possible in the future.",
+  "other_correct": "Line 3 (\"If I borrow my dad's car, I get to work in ten minutes.\") could also be read as \"It is possible in the future\" (a learner may see present simple after if as a future condition), and nothing in it strictly rules that out; the key contrast rests only on get vs 'll get. The intended matching is the best one, but lines 3 and 4 are the weakest pair.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Partial give-away by surface clues: only lines 1-2 are about having a car of one's own, and only two meanings mention 'a car', so the pair 3/4 vs 1/2 can be split without grammar knowledge; 'didn't ... then' can be matched to the line with more past forms (had had / would have driven) by tense-spotting alone. Within the pairs the grammar is still needed (line 1 'had' is a believable trap for 'didn't have').",
+  "level_problem": "",
+  "sense_problem": "'I didn't have a car then.' - 'then' has no time reference in the sentence; acceptable but slightly vague. 'This is what usually happens' for borrowing one's dad's car to commute is a little odd for an adult (it implies doing it regularly), but logical."
+ }
+]

@@ -9858,6 +9858,53 @@ return json_decode(<<<'EF_JSON_END'
 ]
 ],
 "display_answer": "Had I known about the delay, I would have called you."
+},
+{
+"id": "cs-B12-2a-r2",
+"skill": "cond_second",
+"level": "B1.2",
+"bloom": 2,
+"kind": "match",
+"q": "Match each sentence with its meaning.",
+"pairs": [
+[
+"If I had a car, I would drive to work.",
+"I have no car."
+],
+[
+"If I had had a car, I would have driven to work.",
+"I had no car then."
+],
+[
+"If I borrow my dad's car, I get to work in ten minutes.",
+"This is what usually happens."
+],
+[
+"If the trains are on strike tomorrow, I'll borrow my dad's car.",
+"It is possible in the future."
+]
+],
+"why": "Every time: *if* + present, present. Possible future: *if* + present, *will*. Unreal now: *if* + past, *would*. Unreal past: *if* + *had* + 3rd form, *would have* + 3rd form.",
+"why_lv": "Katru reizi: *if* + tagadne, tagadne. Iespējama nākotne: *if* + tagadne, *will*. Nereāls tagad: *if* + pagātne, *would*. Nereāls pagātnē: *if* + *had* + 3. forma, *would have* + 3. forma."
+},
+{
+"id": "pa-B11-5a-r2",
+"skill": "past_simple",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: I ___ my report last March.",
+"correct": "finished",
+"wrong": [
+"have finished",
+"finish",
+"am finishing"
+],
+"why": "*last March* is a finished time: past simple *finished*.",
+"wrong_why": {},
+"why_lv": "*last March* ir pabeigts laiks: Past Simple *finished*.",
+"wrong_why_lv": {},
+"practice_only": true
 }
 ]
 EF_JSON_END

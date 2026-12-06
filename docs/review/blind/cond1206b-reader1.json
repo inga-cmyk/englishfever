@@ -1,0 +1,20 @@
+[
+ {
+  "id": "cond1206b-001",
+  "answer": "finished",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The time phrase 'last week' is the only clue, so this is a straight recognition item; that is acceptable, and no extra situation is needed.",
+  "level_problem": "Too easy for B1.1: past simple versus present perfect with a finished-time marker ('last week') is an A2 point, and the sentence is a short single clause (6 words) at A2 length, not B1 length (10-16 words, two clauses).",
+  "sense_problem": "'finish' and 'am finishing' are weak distractors because almost no B1 learner would pick them with 'last week'. Only 'have finished' is a believable mistake."
+ },
+ {
+  "id": "cond1206b-002",
+  "answer": "If I had a car, I would drive to work. = I don't have a car. ; If I had had a car, I would have driven to work. = I didn't have a car. ; If there is no traffic, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike, I'll take a taxi. = It is possible in the future.",
+  "other_correct": "Not strictly another full matching, but 'I don't have a car.' could also be true of line 2, because a person who didn't have a car in the past may still not have one. 'I didn't have a car.' is clearly the better match, but the two car meanings overlap. Line 3 (zero conditional) could also be read as a possible future situation, for example tomorrow if there is no traffic, so 'It is possible in the future.' is arguable for it. Line 4 then has nowhere else to go, so the one-to-one matching still forces the key.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Elimination gives part of the answer away: lines 1 and 2 are the only ones about a car, and the meanings 'I don't have a car' and 'I didn't have a car' are the only ones about a car, so the task becomes two choices between two options. 'This is what usually happens' versus 'It is possible in the future' can be matched from 'I get' (present habit) and 'I'll' without any knowledge of conditionals. So a learner only has to decide whether 'had' or 'had had' goes with past time. The instruction itself is clear.",
+  "level_problem": "",
+  "sense_problem": "'It is possible in the future.' is vague and sounds unnatural as a meaning statement; 'This may happen in the future.' or 'It's a real possibility.' would be clearer. 'I don't have a car.' captures only the fact behind line 1, not the unreal or hypothetical meaning. That is acceptable but thin. The sentences are natural and suitable for adults."
+ }
+]

@@ -1,0 +1,321 @@
+[
+ {
+  "id": "cap1206-001",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "a",
+   "works",
+   "in",
+   "hospital",
+   "brother",
+   "My"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-002",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "They",
+   "are",
+   "waiting",
+   "bus",
+   "the",
+   "for"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-003",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Make a question. Put *yesterday* at the end.",
+  "word_cards": [
+   "the",
+   "you",
+   "yesterday",
+   "watch",
+   "Did",
+   "film"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-004",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "reading",
+   "She",
+   "when",
+   "was",
+   "phone",
+   "rang",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-005",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Ask about life experience.",
+  "word_cards": [
+   "visited",
+   "you",
+   "Have",
+   "this",
+   "ever",
+   "museum"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-006",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Make a duration question. Put *here* at the end.",
+  "word_cards": [
+   "How",
+   "long",
+   "waiting",
+   "have",
+   "been",
+   "you",
+   "here"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-007",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "before",
+   "we",
+   "left",
+   "arrived",
+   "train",
+   "had",
+   "The"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-008",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Describe a plan. Put *tonight* at the end.",
+  "word_cards": [
+   "to",
+   "dinner",
+   "going",
+   "cook",
+   "am",
+   "I",
+   "tonight"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-009",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "Italy",
+   "bicycles",
+   "are",
+   "in",
+   "made",
+   "These"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-010",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "broken",
+   "The",
+   "storm",
+   "window",
+   "during",
+   "the",
+   "was"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-011",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Describe work in progress. Put *this week* at the end.",
+  "word_cards": [
+   "The",
+   "week",
+   "repaired",
+   "road",
+   "this",
+   "is",
+   "being"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-012",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Ask whether an action is complete.",
+  "word_cards": [
+   "been",
+   "parcel",
+   "Has",
+   "the",
+   "yet",
+   "delivered"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-013",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "Friday",
+   "on",
+   "will",
+   "results",
+   "be",
+   "The",
+   "announced"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-014",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Make a general rule.",
+  "word_cards": [
+   "If",
+   "butter",
+   "you",
+   "heat",
+   "melts",
+   "it"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-015",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "rains",
+   "stay",
+   "it",
+   "indoors",
+   "we",
+   "If",
+   "will"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-016",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Imagine a different present.",
+  "word_cards": [
+   "car",
+   "would",
+   "drive",
+   "If",
+   "I",
+   "I",
+   "a",
+   "had"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-017",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Imagine a different past.",
+  "word_cards": [
+   "caught",
+   "bus",
+   "I",
+   "left",
+   "would",
+   "If",
+   "have",
+   "the",
+   "had",
+   "earlier",
+   "I"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-018",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Make a reported yes/no question.",
+  "word_cards": [
+   "help",
+   "needed",
+   "asked",
+   "whether",
+   "He",
+   "me",
+   "I"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-019",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order to ask politely.",
+  "word_cards": [
+   "me",
+   "you",
+   "is",
+   "the",
+   "bank",
+   "Could",
+   "tell",
+   "where"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cap1206-020",
+  "level": "B2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "plan",
+   "Whether",
+   "uncertain",
+   "remains",
+   "the",
+   "will",
+   "work"
+  ],
+  "note": "the learner puts all the cards in order"
+ }
+]

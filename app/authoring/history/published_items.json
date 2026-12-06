@@ -15513,5 +15513,21 @@
 "why_lv": "*last March* ir pabeigts laiks: Past Simple *finished*.",
 "wrong_why_lv": {},
 "practice_only": true
+},
+{
+"id": "var-ia-c11-order-01-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with *Whether*.",
+"why": "*Whether the plan will work* is the subject of *remains uncertain*. The embedded question uses statement word order.",
+"sentence": "whether the plan will work remains uncertain",
+"answers": [
+[
+"whether the plan will work remains uncertain"
+]
+],
+"display_answer": "Whether the plan will work remains uncertain."
 }
 ]

@@ -15,14 +15,14 @@ def add(id, skill, level, bloom, kind, q, why, lv=None, **fields):
 
 def order(id, skill, level, q, sentence, why, lv=None, alternatives=()):
     punctuated = {
-        'var-cz-a22-order-01': 'If you heat butter, it melts.',
-        'var-cf-a22-order-01-r2': 'If it rains, we will stay indoors.',
-        'var-cs-b11-order-01': 'If I had a car, I would drive.',
-        'var-ct-b12-order-01': 'If I had left earlier, I would have caught the bus.',
+        'var-cz-a22-order-01-r2': 'If you heat butter, it melts.',
+        'var-cf-a22-order-01-r3': 'If it rains, we will stay indoors.',
+        'var-cs-b11-order-01-r2': 'If I had a car, I would drive.',
+        'var-ct-b12-order-01-r2': 'If I had left earlier, I would have caught the bus.',
         'var-cm-b21-order-01-r2': 'If I had studied medicine, I would be a doctor now.',
         'var-ca-c11-order-01-r4': 'Had I known about the delay, I would have called you.',
     }
-    question = sentence.split()[0] in {'did', 'have', 'has', 'how', 'could'}
+    question = sentence.split()[0].lower() in {'did', 'have', 'has', 'how', 'could'}
     display = punctuated.get(id, sentence[0].upper() + sentence[1:] + ('?' if question else '.'))
     add(id, skill, level, 3, 'order', q, why, lv,
         sentence=sentence, answers=[[sentence, *alternatives]], display_answer=display)
@@ -38,73 +38,73 @@ def match(id, skill, level, bloom, q, pairs, why, lv=None):
 
 
 # Word order: one additional task in each of the 24 existing topics.
-order('var-ps-a21-order-01', 'present_simple', 'A2.1',
-      'Put the words in order. Start with My brother.',
-      'my brother works in a hospital',
+order('var-ps-a21-order-01-r2', 'present_simple', 'A2.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.',
+      'My brother works in a hospital',
       'Use *works* with *my brother* (= *he*). Put the subject before the verb: *My brother works*.',
       'Ar *my brother* (= *he*) lieto *works*. Teikuma priekšmetu liek pirms darbības vārda: *My brother works*.')
-order('var-pc-a21-order-01', 'present_continuous', 'A2.1',
-      'Put the words in order. Start with They.', 'they are waiting for the bus',
+order('var-pc-a21-order-01-r2', 'present_continuous', 'A2.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'They are waiting for the bus',
       'The present continuous uses *am/is/are + verb-ing*. With *they*, use *are waiting*.',
       'Present Continuous veido ar *am/is/are* un darbības vārdu ar *-ing*. Ar *they* lieto *are waiting*.')
-order('var-pa-a21-order-01', 'past_simple', 'A2.1',
-      'Make a question. Start with Did and put yesterday at the end.', 'did you watch the film yesterday',
+order('var-pa-a21-order-01-r2', 'past_simple', 'A2.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Make a question. Put *yesterday* at the end.', 'Did you watch the film yesterday',
       'Past-simple questions use *did + subject + base verb*: *Did you watch*, not *Did you watched*.',
       'Jautājumā lieto *did*, teikuma priekšmetu un darbības vārda pamatformu: *Did you watch*, nevis *Did you watched*.')
-order('var-pac-a22-order-01', 'past_continuous', 'A2.2',
-      'Put the words in order. Start with She.', 'she was reading when the phone rang',
+order('var-pac-a22-order-01-r2', 'past_continuous', 'A2.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'She was reading when the phone rang',
       '*Was reading* describes the activity already in progress. *Rang* is the past-simple event that happened during it.',
       '*Was reading* apraksta darbību, kura jau norisinājās. *Rang* ir Past Simple darbība, kas notika tās laikā.')
-order('var-pp-a22-order-01', 'present_perfect', 'A2.2',
-      'Ask about life experience. Start with Have you ever.', 'have you ever visited this museum',
+order('var-pp-a22-order-01-r2', 'present_perfect', 'A2.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Ask about life experience.', 'Have you ever visited this museum',
       'Use *Have you ever + past participle* to ask about experience without naming a finished past time.',
       'Lai jautātu par pieredzi, nenorādot konkrētu pabeigtu laiku pagātnē, lieto *Have you ever* un darbības vārda 3. formu.')
-order('var-ppc-b11-order-01', 'present_perfect_continuous', 'B1.1',
-      'Make a duration question. Start with How long and put here at the end.', 'how long have you been waiting here',
+order('var-ppc-b11-order-01-r2', 'present_perfect_continuous', 'B1.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Make a duration question. Put *here* at the end.', 'How long have you been waiting here',
       '*How long have you been waiting?* asks about the duration of an activity continuing to now or just finished.',
       '*How long have you been waiting?* jautā par darbības ilgumu. Darbība turpinās līdz tagadnei vai tikko beigusies.')
-order('var-ppf-b12-order-01', 'past_perfect', 'B1.2',
-      'Put the words in order. Start with The train.', 'the train had left before we arrived',
+order('var-ppf-b12-order-01-r2', 'past_perfect', 'B1.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'The train had left before we arrived',
       '*Had left* places the departure before the past arrival. *Before* also makes the sequence clear.',
       '*Had left* parāda, ka vilciens aizbrauca pirms mūsu ierašanās pagātnē. Arī *before* skaidri norāda secību.')
-order('var-fu-a21-order-01', 'future', 'A2.1',
-      'Describe a plan. Start with I am going to and put tonight at the end.', 'I am going to cook dinner tonight',
+order('var-fu-a21-order-01-r2', 'future', 'A2.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Describe a plan. Put *tonight* at the end.', 'I am going to cook dinner tonight',
       'Use *am going to + base verb* for a plan: *I am going to cook*.',
       'Plānu izsaka ar *am going to* un darbības vārda pamatformu: *I am going to cook*.')
-order('var-psp-a22-order-01-r3', 'present_simple_passive', 'A2.2',
-      'Put the words in order. Start with *These bicycles*.', 'these bicycles are made in Italy',
+order('var-psp-a22-order-01-r4', 'present_simple_passive', 'A2.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'These bicycles are made in Italy',
       'The bicycles receive the action. A plural subject needs *are + past participle*: *are made*.',
       'Velosipēdi ir tas, ar ko kaut kas tiek darīts. Daudzskaitlī lieto *are* un 3. formu: *are made*.')
-order('var-pasp-a22-order-01-r2', 'past_simple_passive', 'A2.2',
-      'Put the words in order. Start with *The window*.', 'the window was broken during the storm',
+order('var-pasp-a22-order-01-r3', 'past_simple_passive', 'A2.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'The window was broken during the storm',
       'The past passive uses *was/were + past participle*. With *the window*, use *was broken*.',
       'Pagātnes ciešamo kārtu veido ar *was/were* un 3. formu. Ar *the window* lieto *was broken*.')
-order('var-pcp-b12-order-01-r2', 'present_continuous_passive', 'B1.2',
-      'Describe work in progress. Start with The road and put this week at the end.', 'the road is being repaired this week',
+order('var-pcp-b12-order-01-r3', 'present_continuous_passive', 'B1.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Describe work in progress. Put *this week* at the end.', 'The road is being repaired this week',
       '*Is being repaired* is the present continuous passive. The work is in progress, and the road receives the action.',
       '*Is being repaired* ir Present Continuous ciešamajā kārtā. Darbs norisinās, un ceļš ir tas, ar ko kaut kas tiek darīts.')
-order('var-ppp-b11-order-01', 'present_perfect_passive', 'B1.1',
-      'Ask whether an action is complete. Start with Has and put yet at the end.', 'has the parcel been delivered yet',
+order('var-ppp-b11-order-01-r2', 'present_perfect_passive', 'B1.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Ask whether an action is complete.', 'Has the parcel been delivered yet',
       'A present-perfect passive question uses *has/have + subject + been + past participle*.',
       'Present Perfect ciešamās kārtas jautājumā lieto *has/have*, teikuma priekšmetu, *been* un 3. formu.')
-order('var-fup-b11-order-01-r2', 'future_passive', 'B1.1',
-      'Put the words in order. Start with *The results*.', 'the results will be announced on Friday',
+order('var-fup-b11-order-01-r3', 'future_passive', 'B1.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'The results will be announced on Friday',
       'Use *will be + past participle* for a future passive: *will be announced*. The results are the focus.',
       'Nākotnes ciešamo kārtu veido ar *will be* un 3. formu: *will be announced*. Uzmanība ir pievērsta rezultātiem.')
-order('var-cz-a22-order-01', 'cond_zero', 'A2.2',
-      'Make a general rule. Start with If.', 'if you heat butter it melts',
+order('var-cz-a22-order-01-r2', 'cond_zero', 'A2.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Make a general rule.', 'If you heat butter it melts',
       'For this general cause-and-effect rule, both clauses use the present simple. In writing: *If you heat butter, it melts.*',
       'Šajā vispārīgajā cēloņa un seku sakarībā abās daļās lieto Present Simple. Rakstot: *If you heat butter, it melts.*')
-order('var-cf-a22-order-01-r2', 'cond_first', 'A2.2',
-      'Put the words in order. Start with *If*.', 'if it rains we will stay indoors',
+order('var-cf-a22-order-01-r3', 'cond_first', 'A2.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'If it rains we will stay indoors',
       'Use *if + present simple* and *will + base verb* for a possible future: *If it rains, we will stay indoors.*',
       'Iespējamu nākotnes situāciju izsaka ar *if +* Present Simple un *will* ar pamatformu: *If it rains, we will stay indoors.*')
-order('var-cs-b11-order-01', 'cond_second', 'B1.1',
-      'Imagine a different present. Start with If I.', 'if I had a car I would drive',
+order('var-cs-b11-order-01-r2', 'cond_second', 'B1.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Imagine a different present.', 'If I had a car I would drive',
       '*Had* describes an imagined present condition, not a past event here. The imagined result uses *would drive*.',
       '*Had* šeit izsaka iedomātu tagadnes nosacījumu, nevis pagātnes notikumu. Iedomāto rezultātu izsaka *would drive*.')
-order('var-ct-b12-order-01', 'cond_third', 'B1.2',
-      'Imagine a different past. Start with If I had.', 'if I had left earlier I would have caught the bus',
+order('var-ct-b12-order-01-r2', 'cond_third', 'B1.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Imagine a different past.', 'If I had left earlier I would have caught the bus',
       'Use *had left* for the unreal past condition and *would have caught* for its imagined past result.',
       'Nereālu pagātnes nosacījumu izsaka *had left*, bet tā iedomāto pagātnes rezultātu — *would have caught*.')
 order('var-cm-b21-order-01-r2', 'cond_mixed', 'B2.1',   # the instruction gave the order away (blind round r20, 22 November)
@@ -121,19 +121,19 @@ order('var-rs-b11-order-01-r2', 'rep_statements', 'B1.1',   # no grammar terms i
       'Put the words in order to report what she said.', 'she said that she was tired',
       'Reported later, *I am tired* becomes *she was tired*. *That* can introduce what she said.',
       'Atstāstot vēlāk, *I am tired* kļūst par *she was tired*. Ar *that* var ievadīt to, ko viņa teica.')
-order('var-rq-b12-order-01', 'rep_questions', 'B1.2',
-      'Make a reported yes/no question. Start with He asked me.', 'he asked me whether I needed help',
+order('var-rq-b12-order-01-r2', 'rep_questions', 'B1.2',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Make a reported yes/no question.', 'He asked me whether I needed help',
       'After *whether*, use statement word order: *I needed help*, not *did I need help*.',
       'Pēc *whether* lieto apgalvojuma vārdu secību: *I needed help*, nevis *did I need help*.')
 order('var-rv-b22-order-01-r2', 'rep_verbs', 'B2.2',   # the start was given away; practice only (blind round r20, 22 November)
       'Put the words in order.', 'she apologised for missing the meeting',
       'The pattern is *apologise for + noun or -ing form*: *apologised for missing the meeting*.')
-order('var-ip-b11-order-01-r2', 'ind_polite', 'B1.1',
-      'Put the words in order to ask politely. Start with *Could you tell me*.', 'could you tell me where the bank is',
+order('var-ip-b11-order-01-r3', 'ind_polite', 'B1.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order to ask politely.', 'Could you tell me where the bank is',
       'Inside the indirect question, put the subject before the verb: *where the bank is*.',
       'Netiešā jautājuma daļā teikuma priekšmets ir pirms darbības vārda: *where the bank is*.')
-order('var-ia-c11-order-01-r2', 'ind_advanced', 'C1.1',
-      'Put the words in order. Start with *Whether*.', 'whether the plan will work remains uncertain',
+order('var-ia-c11-order-01-r3', 'ind_advanced', 'C1.1',   # first word shown with a capital, not named in the task (teacher, 6 December)
+      'Put the words in order.', 'Whether the plan will work remains uncertain',
       '*Whether the plan will work* is the subject of *remains uncertain*. The embedded question uses statement word order.')
 
 # Word-bank gaps: every card is a whole answer for one slot; decoys do not

@@ -7052,6 +7052,142 @@
 "hints": []
 },
 {
+"id": "var-ps-a21-order-01",
+"skill": "present_simple",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with My brother.",
+"why": "Use *works* with *my brother* (= *he*). Put the subject before the verb: *My brother works*.",
+"sentence": "my brother works in a hospital",
+"answers": [
+[
+"my brother works in a hospital"
+]
+],
+"display_answer": "My brother works in a hospital.",
+"why_lv": "Ar *my brother* (= *he*) lieto *works*. Teikuma priekšmetu liek pirms darbības vārda: *My brother works*."
+},
+{
+"id": "var-pc-a21-order-01",
+"skill": "present_continuous",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with They.",
+"why": "The present continuous uses *am/is/are + verb-ing*. With *they*, use *are waiting*.",
+"sentence": "they are waiting for the bus",
+"answers": [
+[
+"they are waiting for the bus"
+]
+],
+"display_answer": "They are waiting for the bus.",
+"why_lv": "Present Continuous veido ar *am/is/are* un darbības vārdu ar *-ing*. Ar *they* lieto *are waiting*."
+},
+{
+"id": "var-pa-a21-order-01",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Make a question. Start with Did and put yesterday at the end.",
+"why": "Past-simple questions use *did + subject + base verb*: *Did you watch*, not *Did you watched*.",
+"sentence": "did you watch the film yesterday",
+"answers": [
+[
+"did you watch the film yesterday"
+]
+],
+"display_answer": "Did you watch the film yesterday?",
+"why_lv": "Jautājumā lieto *did*, teikuma priekšmetu un darbības vārda pamatformu: *Did you watch*, nevis *Did you watched*."
+},
+{
+"id": "var-pac-a22-order-01",
+"skill": "past_continuous",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with She.",
+"why": "*Was reading* describes the activity already in progress. *Rang* is the past-simple event that happened during it.",
+"sentence": "she was reading when the phone rang",
+"answers": [
+[
+"she was reading when the phone rang"
+]
+],
+"display_answer": "She was reading when the phone rang.",
+"why_lv": "*Was reading* apraksta darbību, kura jau norisinājās. *Rang* ir Past Simple darbība, kas notika tās laikā."
+},
+{
+"id": "var-pp-a22-order-01",
+"skill": "present_perfect",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Ask about life experience. Start with Have you ever.",
+"why": "Use *Have you ever + past participle* to ask about experience without naming a finished past time.",
+"sentence": "have you ever visited this museum",
+"answers": [
+[
+"have you ever visited this museum"
+]
+],
+"display_answer": "Have you ever visited this museum?",
+"why_lv": "Lai jautātu par pieredzi, nenorādot konkrētu pabeigtu laiku pagātnē, lieto *Have you ever* un darbības vārda 3. formu."
+},
+{
+"id": "var-ppc-b11-order-01",
+"skill": "present_perfect_continuous",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Make a duration question. Start with How long and put here at the end.",
+"why": "*How long have you been waiting?* asks about the duration of an activity continuing to now or just finished.",
+"sentence": "how long have you been waiting here",
+"answers": [
+[
+"how long have you been waiting here"
+]
+],
+"display_answer": "How long have you been waiting here?",
+"why_lv": "*How long have you been waiting?* jautā par darbības ilgumu. Darbība turpinās līdz tagadnei vai tikko beigusies."
+},
+{
+"id": "var-ppf-b12-order-01",
+"skill": "past_perfect",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with The train.",
+"why": "*Had left* places the departure before the past arrival. *Before* also makes the sequence clear.",
+"sentence": "the train had left before we arrived",
+"answers": [
+[
+"the train had left before we arrived"
+]
+],
+"display_answer": "The train had left before we arrived.",
+"why_lv": "*Had left* parāda, ka vilciens aizbrauca pirms mūsu ierašanās pagātnē. Arī *before* skaidri norāda secību."
+},
+{
+"id": "var-fu-a21-order-01",
+"skill": "future",
+"level": "A2.1",
+"bloom": 3,
+"kind": "order",
+"q": "Describe a plan. Start with I am going to and put tonight at the end.",
+"why": "Use *am going to + base verb* for a plan: *I am going to cook*.",
+"sentence": "I am going to cook dinner tonight",
+"answers": [
+[
+"I am going to cook dinner tonight"
+]
+],
+"display_answer": "I am going to cook dinner tonight.",
+"why_lv": "Plānu izsaka ar *am going to* un darbības vārda pamatformu: *I am going to cook*."
+},
+{
 "id": "var-psp-a22-order-01",
 "skill": "present_simple_passive",
 "level": "A2.2",
@@ -7103,6 +7239,23 @@
 "why_lv": "*Is being repaired* ir Present Continuous ciešamajā kārtā. Darbs norisinās, un darbība tiek veikta ar ceļu."
 },
 {
+"id": "var-ppp-b11-order-01",
+"skill": "present_perfect_passive",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Ask whether an action is complete. Start with Has and put yet at the end.",
+"why": "A present-perfect passive question uses *has/have + subject + been + past participle*.",
+"sentence": "has the parcel been delivered yet",
+"answers": [
+[
+"has the parcel been delivered yet"
+]
+],
+"display_answer": "Has the parcel been delivered yet?",
+"why_lv": "Present Perfect ciešamās kārtas jautājumā lieto *has/have*, teikuma priekšmetu, *been* un 3. formu."
+},
+{
 "id": "var-fup-b11-order-01",
 "skill": "future_passive",
 "level": "B1.1",
@@ -7120,6 +7273,23 @@
 "why_lv": "Nākotnes ciešamo kārtu veido ar *will be* un 3. formu: *will be announced*. Uzmanība ir pievērsta rezultātiem."
 },
 {
+"id": "var-cz-a22-order-01",
+"skill": "cond_zero",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Make a general rule. Start with If.",
+"why": "For this general cause-and-effect rule, both clauses use the present simple. In writing: *If you heat butter, it melts.*",
+"sentence": "if you heat butter it melts",
+"answers": [
+[
+"if you heat butter it melts"
+]
+],
+"display_answer": "If you heat butter, it melts.",
+"why_lv": "Šajā vispārīgajā cēloņa un seku sakarībā abās daļās lieto Present Simple. Rakstot: *If you heat butter, it melts.*"
+},
+{
 "id": "var-cf-a22-order-01",
 "skill": "cond_first",
 "level": "A2.2",
@@ -7135,6 +7305,40 @@
 ],
 "display_answer": "If it rains, we will stay indoors.",
 "why_lv": "Iespējamu nākotnes situāciju izsaka ar *if +* Present Simple un *will* ar pamatformu: *If it rains, we will stay indoors.*"
+},
+{
+"id": "var-cs-b11-order-01",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Imagine a different present. Start with If I.",
+"why": "*Had* describes an imagined present condition, not a past event here. The imagined result uses *would drive*.",
+"sentence": "if I had a car I would drive",
+"answers": [
+[
+"if I had a car I would drive"
+]
+],
+"display_answer": "If I had a car, I would drive.",
+"why_lv": "*Had* šeit izsaka iedomātu tagadnes nosacījumu, nevis pagātnes notikumu. Iedomāto rezultātu izsaka *would drive*."
+},
+{
+"id": "var-ct-b12-order-01",
+"skill": "cond_third",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Imagine a different past. Start with If I had.",
+"why": "Use *had left* for the unreal past condition and *would have caught* for its imagined past result.",
+"sentence": "if I had left earlier I would have caught the bus",
+"answers": [
+[
+"if I had left earlier I would have caught the bus"
+]
+],
+"display_answer": "If I had left earlier, I would have caught the bus.",
+"why_lv": "Nereālu pagātnes nosacījumu izsaka *had left*, bet tā iedomāto pagātnes rezultātu — *would have caught*."
 },
 {
 "id": "var-cm-b21-order-01",
@@ -7184,6 +7388,23 @@
 ],
 "display_answer": "She said that she was tired.",
 "why_lv": "Ja jāveic laiku saskaņošana, *I am tired* kļūst par *she was tired*. *That* ievada atstāstīto izteikumu."
+},
+{
+"id": "var-rq-b12-order-01",
+"skill": "rep_questions",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Make a reported yes/no question. Start with He asked me.",
+"why": "After *whether*, use statement word order: *I needed help*, not *did I need help*.",
+"sentence": "he asked me whether I needed help",
+"answers": [
+[
+"he asked me whether I needed help"
+]
+],
+"display_answer": "He asked me whether I needed help.",
+"why_lv": "Pēc *whether* lieto apgalvojuma vārdu secību: *I needed help*, nevis *did I need help*."
 },
 {
 "id": "var-rv-b22-order-01",
@@ -9705,6 +9926,91 @@
 "hints": []
 },
 {
+"id": "var-psp-a22-order-01-r3",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with *These bicycles*.",
+"why": "The bicycles receive the action. A plural subject needs *are + past participle*: *are made*.",
+"sentence": "these bicycles are made in Italy",
+"answers": [
+[
+"these bicycles are made in Italy"
+]
+],
+"display_answer": "These bicycles are made in Italy.",
+"why_lv": "Velosipēdi ir tas, ar ko kaut kas tiek darīts. Daudzskaitlī lieto *are* un 3. formu: *are made*."
+},
+{
+"id": "var-pasp-a22-order-01-r2",
+"skill": "past_simple_passive",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with *The window*.",
+"why": "The past passive uses *was/were + past participle*. With *the window*, use *was broken*.",
+"sentence": "the window was broken during the storm",
+"answers": [
+[
+"the window was broken during the storm"
+]
+],
+"display_answer": "The window was broken during the storm.",
+"why_lv": "Pagātnes ciešamo kārtu veido ar *was/were* un 3. formu. Ar *the window* lieto *was broken*."
+},
+{
+"id": "var-pcp-b12-order-01-r2",
+"skill": "present_continuous_passive",
+"level": "B1.2",
+"bloom": 3,
+"kind": "order",
+"q": "Describe work in progress. Start with The road and put this week at the end.",
+"why": "*Is being repaired* is the present continuous passive. The work is in progress, and the road receives the action.",
+"sentence": "the road is being repaired this week",
+"answers": [
+[
+"the road is being repaired this week"
+]
+],
+"display_answer": "The road is being repaired this week.",
+"why_lv": "*Is being repaired* ir Present Continuous ciešamajā kārtā. Darbs norisinās, un ceļš ir tas, ar ko kaut kas tiek darīts."
+},
+{
+"id": "var-fup-b11-order-01-r2",
+"skill": "future_passive",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with *The results*.",
+"why": "Use *will be + past participle* for a future passive: *will be announced*. The results are the focus.",
+"sentence": "the results will be announced on Friday",
+"answers": [
+[
+"the results will be announced on Friday"
+]
+],
+"display_answer": "The results will be announced on Friday.",
+"why_lv": "Nākotnes ciešamo kārtu veido ar *will be* un 3. formu: *will be announced*. Uzmanība ir pievērsta rezultātiem."
+},
+{
+"id": "var-cf-a22-order-01-r2",
+"skill": "cond_first",
+"level": "A2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with *If*.",
+"why": "Use *if + present simple* and *will + base verb* for a possible future: *If it rains, we will stay indoors.*",
+"sentence": "if it rains we will stay indoors",
+"answers": [
+[
+"if it rains we will stay indoors"
+]
+],
+"display_answer": "If it rains, we will stay indoors.",
+"why_lv": "Iespējamu nākotnes situāciju izsaka ar *if +* Present Simple un *will* ar pamatformu: *If it rains, we will stay indoors.*"
+},
+{
 "id": "var-ca-c11-order-01-r3",
 "skill": "cond_advanced",
 "level": "C1.1",
@@ -9719,6 +10025,23 @@
 ]
 ],
 "display_answer": "Had I known about the delay, I would have called you."
+},
+{
+"id": "var-ip-b11-order-01-r2",
+"skill": "ind_polite",
+"level": "B1.1",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order to ask politely. Start with *Could you tell me*.",
+"why": "Inside the indirect question, put the subject before the verb: *where the bank is*.",
+"sentence": "could you tell me where the bank is",
+"answers": [
+[
+"could you tell me where the bank is"
+]
+],
+"display_answer": "Could you tell me where the bank is?",
+"why_lv": "Netiešā jautājuma daļā teikuma priekšmets ir pirms darbības vārda: *where the bank is*."
 },
 {
 "id": "var-ia-c11-order-01-r2",
@@ -9938,5 +10261,21 @@
 "why_lv": "*last March* ir pabeigts laiks: Past Simple *finished*.",
 "wrong_why_lv": {},
 "practice_only": true
+},
+{
+"id": "var-ia-c11-order-01-r3",
+"skill": "ind_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with *Whether*.",
+"why": "*Whether the plan will work* is the subject of *remains uncertain*. The embedded question uses statement word order.",
+"sentence": "whether the plan will work remains uncertain",
+"answers": [
+[
+"whether the plan will work remains uncertain"
+]
+],
+"display_answer": "Whether the plan will work remains uncertain."
 }
 ]

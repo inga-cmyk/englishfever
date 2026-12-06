@@ -1069,6 +1069,11 @@
 "round": "r21-6",
 "task": "r21-6-045"
 },
+"14debac9b6b7e7f2": {
+"gate_key": "future | A2.1 | order | Describe a plan. Put *tonight* at the end. | I am going to cook dinner tonight",
+"round": "cap1206",
+"task": "cap1206-008"
+},
 "14dec876e79346fe": {
 "gate_key": "articles | A2.1 | gap | Complete with *a*, *an* or *the*: My sister has ___ new job. ___ job is in Riga. | ",
 "round": "r13",
@@ -2349,6 +2354,11 @@
 "round": "r9",
 "task": "r9-113"
 },
+"2f5deef48d3e6bab": {
+"gate_key": "present_simple | A2.1 | order | Put the words in order. | My brother works in a hospital",
+"round": "cap1206",
+"task": "cap1206-001"
+},
 "2f79210b601168d1": {
 "gate_key": "unreal_time | B1.2 | gap | I'd rather not ___ about it. (talk) | ",
 "round": "r8",
@@ -2823,6 +2833,11 @@
 "gate_key": "cond_mixed | B2.2 | text | Imagine the past was different, and say how things would be now. Start with *If he*: He didn't take the job, so he isn't living in Paris now. | ",
 "round": "r20-1",
 "task": "r20-1-025"
+},
+"38f4a1be9dfe643c": {
+"gate_key": "past_simple | A2.1 | order | Make a question. Put *yesterday* at the end. | Did you watch the film yesterday",
+"round": "cap1206",
+"task": "cap1206-003"
 },
 "38fac55d587c628d": {
 "gate_key": "present_continuous | B1.1 | gap | Anna ___ for a new flat at the moment because her rent is too high. | ",
@@ -3354,6 +3369,11 @@
 "round": "c1-18",
 "task": "c1-18-059"
 },
+"4249daa3b4558bd6": {
+"gate_key": "present_perfect | A2.2 | order | Ask about life experience. | Have you ever visited this museum",
+"round": "cap1206",
+"task": "cap1206-005"
+},
 "427f9b77526f05d1": {
 "gate_key": "adv_past | C1 | gap | Write one word in each gap: My old flatmate ___ always ___ the lights on. It drove me mad. (leave) | ",
 "round": "c1-3",
@@ -3778,6 +3798,11 @@
 "gate_key": "adv_agree | C1 | gap | Politics ___ never interested me much. (have) | ",
 "round": "c1-6",
 "task": "answers added"
+},
+"4c9ef7fbf12451cb": {
+"gate_key": "cond_second | B1.1 | order | Imagine a different present. | If I had a car I would drive",
+"round": "cap1206",
+"task": "cap1206-016"
 },
 "4cb647fc25e5be2f": {
 "gate_key": "adv_art_one | C1 | text | Correct the sentence: We need one week or two to decide. | ",
@@ -4284,6 +4309,11 @@
 "round": "r21-1",
 "task": "r21-1-029"
 },
+"578359a19cafcdfa": {
+"gate_key": "ind_polite | B1.1 | order | Put the words in order to ask politely. | Could you tell me where the bank is",
+"round": "cap1206",
+"task": "cap1206-019"
+},
 "579db1c653a639db": {
 "gate_key": "verb_patterns | B1.1 | gap | My parents love ___ in the mountains, so they go there every summer. | ",
 "round": "r10",
@@ -4493,6 +4523,11 @@
 "gate_key": "quantity | A2.1 | gap | Write *a few* or *a little*: Can I have ___ milk in my tea? | ",
 "round": "r13",
 "task": "r13-043"
+},
+"5c70e002e1b59131": {
+"gate_key": "present_perfect_continuous | B1.1 | order | Make a duration question. Put *here* at the end. | How long have you been waiting here",
+"round": "cap1206",
+"task": "cap1206-006"
 },
 "5c8595f7fd90d8b1": {
 "gate_key": "ind_polite | B1.1 | write | You have just joined a gym and want to swim, but you can't find the swimming pool. Ask the person at the desk politely. Start with *Could you tell me* or *Do you know*. | ",
@@ -4998,6 +5033,11 @@
 "gate_key": "narrative_b2 | B2.1 | gap | Anna's hands were dirty when she came in. She ___ in the garden all afternoon. (work) | ",
 "round": "r20b-2",
 "task": "r20b-2-017"
+},
+"6526cfa73fe8f3d1": {
+"gate_key": "cond_third | B1.2 | order | Imagine a different past. | If I had left earlier I would have caught the bus",
+"round": "cap1206",
+"task": "cap1206-017"
 },
 "653d1db5d9c5a76f": {
 "gate_key": "adv_art_names | C1 | gap | She used to be ___ nurse, and now she's ___ GP with her own practice. | ",
@@ -6804,6 +6844,11 @@
 "round": "art-fix3",
 "task": "art-fix3-002"
 },
+"8a2064a2035b9991": {
+"gate_key": "past_perfect | B1.2 | order | Put the words in order. | The train had left before we arrived",
+"round": "cap1206",
+"task": "cap1206-007"
+},
 "8a245f0362a6dda5": {
 "gate_key": "present_simple | B1.1 | text | Make a question with How often: He visits his parents. | ",
 "round": "r21-5",
@@ -7689,6 +7734,11 @@
 "round": "r20d",
 "task": "answers added"
 },
+"9b05b96f05c2a201": {
+"gate_key": "present_continuous | A2.1 | order | Put the words in order. | They are waiting for the bus",
+"round": "cap1206",
+"task": "cap1206-002"
+},
 "9b0ddedf41d75ce5": {
 "gate_key": "unreal_time | B2.2 | text | Write one sentence that starts with *I'd rather you*: Please don't bring your dog to the office. | ",
 "round": "r20-6",
@@ -8163,6 +8213,11 @@
 "gate_key": "future_passive | B1.2 | mcq | Which sentence is NOT correct? | The winner will announced on Friday.",
 "round": "r21-2",
 "task": "r21-2-044"
+},
+"a3c6c8e2df51a146": {
+"gate_key": "future_passive | B1.1 | order | Put the words in order. | The results will be announced on Friday",
+"round": "cap1206",
+"task": "cap1206-013"
 },
 "a3c6d5406838a253": {
 "gate_key": "present_simple_passive | A2.2 | order | Put the words in order. | this song is played on the radio",
@@ -9204,6 +9259,11 @@
 "round": "r21b-2",
 "task": "r21b-2-046"
 },
+"b664fe47d61ebc2a": {
+"gate_key": "present_simple_passive | A2.2 | order | Put the words in order. | These bicycles are made in Italy",
+"round": "cap1206",
+"task": "cap1206-009"
+},
 "b68362368253d178": {
 "gate_key": "unreal_time | B1.2 | text | Start with *I'd rather*: I don't want to go to the beach. I want to go to the mountains. | ",
 "round": "r8b",
@@ -9333,6 +9393,11 @@
 "gate_key": "used_to | B1.2 | mcq | Which sentence is correct? | When my children were small, I would sing to them every night.",
 "round": "r11",
 "task": "r11-029"
+},
+"b8f24a19180d8f60": {
+"gate_key": "past_simple_passive | A2.2 | order | Put the words in order. | The window was broken during the storm",
+"round": "cap1206",
+"task": "cap1206-010"
 },
 "b927c83281ae46be": {
 "gate_key": "conj_clauses | A2.2 | order | Put the words in order. | he uses his phone to pay for everything",
@@ -10034,6 +10099,11 @@
 "round": "r13",
 "task": "r13-099"
 },
+"c8a8c7fd6a2c1066": {
+"gate_key": "rep_questions | B1.2 | order | Make a reported yes/no question. | He asked me whether I needed help",
+"round": "cap1206",
+"task": "cap1206-018"
+},
 "c8b80065f2fb31db": {
 "gate_key": "adverbs | B1.2 | mcq | Choose the correct option: The soup wasn't hot ___ to eat. | enough",
 "round": "r21-1",
@@ -10058,6 +10128,11 @@
 "gate_key": "active_passive | B1.1 | gap | All our bread ___ by hand in a small kitchen behind the shop. (make) | ",
 "round": "ap-1",
 "task": "ap-1-021"
+},
+"c914a8fdbb98a043": {
+"gate_key": "cond_zero | A2.2 | order | Make a general rule. | If you heat butter it melts",
+"round": "cap1206",
+"task": "cap1206-014"
 },
 "c9459ba93fd6c5e3": {
 "gate_key": "cond_advanced | B2.2 | gap | We'll start at nine unless the speaker ___ late. (be) | ",
@@ -10674,6 +10749,11 @@
 "round": "art1-2",
 "task": "art1-2-002"
 },
+"d38d4319d2a47199": {
+"gate_key": "ind_advanced | B2.2 | order | Put the words in order. | Whether the plan will work remains uncertain",
+"round": "cap1206",
+"task": "cap1206-020"
+},
 "d3a75585296f341b": {
 "gate_key": "past_simple_passive | A2.2 | order | Put the words in order. | my phone was stolen on the bus",
 "round": "order-fixes-2026-12-02",
@@ -11084,6 +11164,11 @@
 "round": "cm-2",
 "task": "cm-2-014"
 },
+"db2ee666ccc95854": {
+"gate_key": "cond_first | A2.2 | order | Put the words in order. | If it rains we will stay indoors",
+"round": "cap1206",
+"task": "cap1206-015"
+},
 "db3d68c6817b3265": {
 "gate_key": "used_to | B1.2 | match | Match each sentence with what follows from it. | I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.",
 "round": "rep1206",
@@ -11393,6 +11478,11 @@
 "gate_key": "narrative | B1.2 | gap | Leo didn't answer my call. He ___ in a meeting at that moment. (be) | ",
 "round": "r21-5",
 "task": "r21-5-060"
+},
+"e0f6e2c09d6efd5a": {
+"gate_key": "past_continuous | A2.2 | order | Put the words in order. | She was reading when the phone rang",
+"round": "cap1206",
+"task": "cap1206-004"
 },
 "e0f9ac1958445388": {
 "gate_key": "more_modals | A2.2 | text | Make it negative: We might finish the project today. | ",
@@ -12249,6 +12339,11 @@
 "round": "r21-4",
 "task": "r21-4-023"
 },
+"f0730f6c2d7c52f3": {
+"gate_key": "present_perfect_passive | B1.1 | order | Ask whether an action is complete. | Has the parcel been delivered yet",
+"round": "cap1206",
+"task": "cap1206-012"
+},
 "f0990bd78517325c": {
 "gate_key": "rep_questions | B2.2 | mcq | Which sentence is correct? | She asked me how to start.",
 "round": "r20-5",
@@ -12828,6 +12923,11 @@
 "gate_key": "conj_b2 | B2.1 | text | Correct the mistake. Keep *for*: These boxes are for store old documents. | ",
 "round": "r20b-3",
 "task": "r20b-3-022"
+},
+"fc9aa25377e7de9e": {
+"gate_key": "present_continuous_passive | B1.2 | order | Describe work in progress. Put *this week* at the end. | The road is being repaired this week",
+"round": "cap1206",
+"task": "cap1206-011"
 },
 "fc9f18afb4ec2f98": {
 "gate_key": "adv_art_time | C1 | gap | My grandparents always went to church at ___ Christmas and at ___ Easter. | ",

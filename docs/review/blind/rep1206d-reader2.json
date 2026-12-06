@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rep1206d-001",
+    "answer": "I didn't went to school.",
+    "other_correct": "",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "",
+    "level_problem": "",
+    "sense_problem": ""
+  },
+  {
+    "id": "rep1206d-002",
+    "answer": "I went hiking with my brother.",
+    "other_correct": "",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "",
+    "level_problem": "",
+    "sense_problem": ""
+  },
+  {
+    "id": "rep1206d-003",
+    "answer": "She didn't liked the film.",
+    "other_correct": "",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "",
+    "level_problem": "",
+    "sense_problem": ""
+  },
+  {
+    "id": "rep1206d-004",
+    "answer": "I love cooking.",
+    "other_correct": "I love to cook. / I really love cooking. / I love cooking more than anything. / I love cooking more than any other hobby. / I love cooking the most. / I love cooking most of all. / Cooking is what I love most. / I really love to cook.",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "",
+    "level_problem": "",
+    "sense_problem": "Plain 'I love cooking.' does not fully keep 'favourite hobby' (most of all); if the key only takes 'I love cooking.', longer versions such as 'I love cooking more than anything.' should also be accepted."
+  }
+]

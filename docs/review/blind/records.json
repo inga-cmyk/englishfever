@@ -1219,6 +1219,11 @@
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
 },
+"16dca571ba40bb23": {
+"gate_key": "verb_patterns | A2.1 | text | Say it another way in one sentence with *love*: Cooking is my favourite hobby. | ",
+"round": "rep1206d",
+"task": "rep1206d-004"
+},
 "16e33376bd152fdf": {
 "gate_key": "verb_patterns | A2.1 | mcq | Choose the correct option: My brother hates ___ early. | getting up",
 "round": "r13",
@@ -4229,6 +4234,11 @@
 "round": "r20b-3",
 "task": "r20b-3-046"
 },
+"560617880dd02fae": {
+"gate_key": "verb_patterns | A2.1 | text | Say it another way in one sentence with *love*: Cooking is my favourite hobby. | ",
+"round": "rep1206d",
+"task": "answers added"
+},
 "56070318cc83f58f": {
 "gate_key": "articles | A2.1 | gap | ___ are cheaper than laptops. (tablet) | ",
 "round": "r9",
@@ -4368,6 +4378,11 @@
 "gate_key": "adv_can | C1 | gap | This time next week I ___ ___ ___ on a beach in Crete. | ",
 "round": "c1-10",
 "task": "c1-10-005"
+},
+"588b489cd8e8785a": {
+"gate_key": "past_simple | A2.2 | mcq | A colleague asks: 'What did you do at the weekend?' Choose the correct option. | I went hiking with my brother.",
+"round": "rep1206d",
+"task": "rep1206d-002"
 },
 "589ec4b8df1840d0": {
 "gate_key": "cmp_ps_pc | B1.1 | gap | My brother ___ a lot of books when he was off work with a broken leg last winter. (read) | ",
@@ -8684,6 +8699,11 @@
 "round": "r20c",
 "task": "r20c-018"
 },
+"ac34f721732e2e10": {
+"gate_key": "past_simple | A2.1 | mcq | Which sentence is NOT correct? | She didn't liked the film.",
+"round": "rep1206d",
+"task": "rep1206d-003"
+},
 "ac439eb74dc65691": {
 "gate_key": "future | A2.1 | gap | What ___ ___ watch tonight? | ",
 "round": "r9",
@@ -9698,6 +9718,11 @@
 "gate_key": "quantity | B1.1 | gap | Write *no* or *any*: My new phone has ___ headphone jack, so I use wireless earbuds. | ",
 "round": "r10",
 "task": "r10-058"
+},
+"bf4f5ae94555f4fa": {
+"gate_key": "past_simple | A2.1 | mcq | Which sentence is NOT correct? | I didn't went to school.",
+"round": "rep1206d",
+"task": "rep1206d-001"
 },
 "bf5743412bd83bff": {
 "gate_key": "cond_mixed | B2.2 | gap | If I ___ so shy, I would have spoken to her at the party. (not / be) | ",

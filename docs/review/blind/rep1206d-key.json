@@ -1,0 +1,164 @@
+{
+ "rep1206d-001": {
+  "hash": "bf4f5ae94555f4fa",
+  "gate_key": "past_simple | A2.1 | mcq | Which sentence is NOT correct? | I didn't went to school.",
+  "src": "built-in",
+  "point": "pst_negq",
+  "key": {
+   "kind": "mcq",
+   "correct": "I didn't went to school.",
+   "wrong": [
+    "She didn't visit her aunt.",
+    "We didn't watch a film.",
+    "He didn't have breakfast at 7."
+   ]
+  },
+  "item": {
+   "id": "pa-A21-4a-r2",
+   "skill": "past_simple",
+   "level": "A2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "correct": "I didn't went to school.",
+   "wrong": [
+    "She didn't visit her aunt.",
+    "We didn't watch a film.",
+    "He didn't have breakfast at 7."
+   ],
+   "why": "After *didn't* use the base verb: *I didn't go to school.*",
+   "wrong_why": [],
+   "why_lv": "Pēc *didn't* lieto pamatformu: *I didn't go to school.*",
+   "wrong_why_lv": [],
+   "d": 1.6,
+   "scaffold": 0,
+   "err": [
+    "PAST-FORM",
+    "DO",
+    "BASE"
+   ],
+   "role": "check",
+   "point": "pst_negq",
+   "src": "built-in"
+  }
+ },
+ "rep1206d-002": {
+  "hash": "588b489cd8e8785a",
+  "gate_key": "past_simple | A2.2 | mcq | A colleague asks: 'What did you do at the weekend?' Choose the correct option. | I went hiking with my brother.",
+  "src": "built-in",
+  "point": "pst_irr",
+  "key": {
+   "kind": "mcq",
+   "correct": "I went hiking with my brother.",
+   "wrong": [
+    "I was go hiking with my brother.",
+    "I have gone hiking with my brother.",
+    "I did went hiking with my brother."
+   ]
+  },
+  "item": {
+   "id": "pa-A22-5a-r2",
+   "skill": "past_simple",
+   "level": "A2.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "A colleague asks: 'What did you do at the weekend?' Choose the correct option.",
+   "correct": "I went hiking with my brother.",
+   "wrong": [
+    "I was go hiking with my brother.",
+    "I have gone hiking with my brother.",
+    "I did went hiking with my brother."
+   ],
+   "why": "The question is in the past simple, so we answer about a finished time with the past simple.",
+   "wrong_why": [],
+   "why_lv": "Jautājums ir Past Simple, tāpēc par pabeigtu laiku atbild ar Past Simple.",
+   "wrong_why_lv": [],
+   "d": 2.8,
+   "scaffold": 0,
+   "err": [
+    "PAST-FORM",
+    "DO",
+    "BASE"
+   ],
+   "role": "check",
+   "point": "pst_irr",
+   "src": "built-in"
+  }
+ },
+ "rep1206d-003": {
+  "hash": "ac34f721732e2e10",
+  "gate_key": "past_simple | A2.1 | mcq | Which sentence is NOT correct? | She didn't liked the film.",
+  "src": "a2-extras-1.csv:46",
+  "point": "pst_negq",
+  "key": {
+   "kind": "mcq",
+   "correct": "She didn't liked the film.",
+   "wrong": [
+    "She didn't like the film.",
+    "She liked the film.",
+    "She didn't enjoy the film."
+   ]
+  },
+  "item": {
+   "id": "c-0307",
+   "skill": "past_simple",
+   "level": "A2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "After *didn't* the verb stays in the base form: *like*.",
+   "why_lv": "Pēc *didn't* darbības vārds paliek pamatformā: *like*.",
+   "correct": "She didn't liked the film.",
+   "wrong": [
+    "She didn't like the film.",
+    "She liked the film.",
+    "She didn't enjoy the film."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pst_negq",
+   "src": "a2-extras-1.csv:46"
+  }
+ },
+ "rep1206d-004": {
+  "hash": "16dca571ba40bb23",
+  "gate_key": "verb_patterns | A2.1 | text | Say it another way in one sentence with *love*: Cooking is my favourite hobby. | ",
+  "src": "gap-fill-a2-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I love cooking.",
+     "I love to cook.",
+     "I really love cooking.",
+     "I really love to cook.",
+     "I love cooking very much."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2748",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say it another way in one sentence with *love*: Cooking is my favourite hobby.",
+   "why": "*like, love, hate* + *-ing* (or *to* + verb): *I like cooking.* Not the base verb: not *I like cook*.",
+   "why_lv": "*like, love, hate* + darbības vārds ar *-ing* (vai to + pamatforma): *I like cooking.* Nevis pamatforma: nevis *I like cook.*",
+   "answers": [
+    [
+     "I love cooking.",
+     "I love to cook.",
+     "I really love cooking.",
+     "I really love to cook.",
+     "I love cooking very much."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "gap-fill-a2-1.csv:10"
+  }
+ }
+}

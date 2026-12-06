@@ -569,6 +569,23 @@
 "why_lv": "Jautājums: *Did* + teik. priekšmets + pamatforma."
 },
 {
+"id": "pa-A21-4a",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "I didn't went to school.",
+"wrong": [
+"She visited her aunt.",
+"We watched a film.",
+"He had breakfast at 7."
+],
+"why": "After *didn't* use the base verb: *I didn't go to school.*",
+"wrong_why": {},
+"why_lv": "Pēc *didn't* lieto pamatformu: *I didn't go to school.*"
+},
+{
 "id": "pa-A21-5a",
 "skill": "past_simple",
 "level": "A2.1",
@@ -643,6 +660,23 @@
 "why": "Both verbs are irregular: *wake - woke, have - had.*",
 "hints": [],
 "why_lv": "Abi darbības vārdi ir neregulāri: *wake - woke, have - had*."
+},
+{
+"id": "pa-A22-5a",
+"skill": "past_simple",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "A colleague asks: 'What did you do at the weekend?' Choose the correct option.",
+"correct": "I went hiking with my brother.",
+"wrong": [
+"I go hiking with my brother.",
+"I am going hiking with my brother.",
+"I have gone hiking with my brother."
+],
+"why": "The question is in the past simple, so we answer about a finished time with the past simple.",
+"wrong_why": {},
+"why_lv": "Jautājums ir Past Simple, tāpēc par pabeigtu laiku atbild ar Past Simple."
 },
 {
 "id": "pa-A22-6a",

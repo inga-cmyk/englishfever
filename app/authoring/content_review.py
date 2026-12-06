@@ -724,6 +724,10 @@ def revise(original):
     report_fix('pa-B11-5a', q='Choose the correct option: I ___ my report last week.',   # teacher, 6 December: last week, not last March
         why='*last week* is a finished time: past simple *finished*.', why_lv='*last week* ir pabeigts laiks: Past Simple *finished*.')
     report_fix('pa-B11-3b', answers=[['When did she move to London?', 'When did she move?']])
+    # teacher, 6 December: at A2 the typical mistake *I was go* is a wrong option; the present form stood out as wrong
+    report_fix('pa-A22-5a', wrong=['I was go hiking with my brother.', 'I have gone hiking with my brother.', 'I did went hiking with my brother.'], wrong_why=[], wrong_why_lv=[])
+    # teacher, 6 December: all four sentences of one kind, so only the mistake differs
+    report_fix('pa-A21-4a', wrong=["She didn't visit her aunt.", "We didn't watch a film.", "He didn't have breakfast at 7."], wrong_why=[], wrong_why_lv=[])
     # teacher, 6 December: "Is this sentence correct? Yes: ... / No: ..." is the same as "Which sentence is correct?" but harder to read;
     # wrong options are real forms only (no *buyed*, *boughted*)
     report_fix('ps-A21-5a', q='Which sentence is correct?', correct='Does he work here?',

@@ -16199,6 +16199,10 @@
 "vp_like_ing",
 "read"
 ],
+"verb_patterns | A2.1 | text | Say it another way in one sentence with *love*: Cooking is my favourite hobby. | ": [
+"vp_like_ing",
+"read"
+],
 "irregular_plurals | A2.1 | mcq | Choose the correct option: We visited three ___ on our trip. | countries": [
 "plural_reg",
 "read"

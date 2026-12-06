@@ -234,7 +234,7 @@ going_to,A2.1,future,A2.1,use,text,read,fu-A21-3c-r2,built-in,future | A2.1 | te
 going_to,A2.1,future,A2.1,check,mcq,read,fu-A21-4a,built-in,future | A2.1 | mcq | Which sentence is NOT correct? | I going to buy a bike.
 going_to,A2.1,future,A2.1,check,mcq,read,fu-A21-5a,built-in,future | A2.1 | mcq | A friend asks: 'What are you going to do at the weekend?' Choose the correct option. | I'm going to visit my parents.
 going_to,A2.1,future,A2.1,use,write,read,fu-A21-6a-r2,built-in,future | A2.1 | write | What are you planning to do tomorrow? Write one sentence. | 
-going_to,A2.1,future,A2.1,check,order,read,var-fu-a21-order-01,built-in,future | A2.1 | order | Describe a plan. Start with I am going to and put tonight at the end. | I am going to cook dinner tonight
+going_to,A2.1,future,A2.1,check,order,rule (new or changed task),var-fu-a21-order-01-r2,built-in,future | A2.1 | order | Describe a plan. Put *tonight* at the end. | I am going to cook dinner tonight
 going_to,A2.1,future,A2.1,check,order,read,,a2-big-1.csv:107,future | A2.1 | order | Put all the words in order. More than one answer is possible. | we are going to buy a new sofa
 going_to,A2.1,future,A2.1,check,order,read,,a2-big-1.csv:108,future | A2.1 | order | Put the words in order. | what are you going to do tonight
 going_to,A2.1,future,A2.1,check,order,read,,a2-big-1.csv:109,future | A2.1 | order | Put the words in order. | i'm not going to watch tv this evening
@@ -307,7 +307,7 @@ pc_form,A2.1,present_continuous,A2.1,use,gap,read,pc-A21-3b,built-in,present_con
 pc_form,A2.1,present_continuous,A2.1,check,mcq,read,pc-A21-4a,built-in,present_continuous | A2.1 | mcq | Which sentence is NOT correct? | They are play football.
 pc_form,A2.1,present_continuous,A2.1,check,mcq,read,pc-A21-5a-r2,built-in,present_continuous | A2.1 | mcq | Choose the correct question. | What are you doing now?
 pc_form,A2.1,present_continuous,A2.1,use,write,read,pc-A21-6a-r2,built-in,present_continuous | A2.1 | write | Look around you. Write two sentences about what is going on around you at the moment. | 
-pc_form,A2.1,present_continuous,A2.1,check,order,read,var-pc-a21-order-01,built-in,present_continuous | A2.1 | order | Put the words in order. Start with They. | they are waiting for the bus
+pc_form,A2.1,present_continuous,A2.1,check,order,rule (new or changed task),var-pc-a21-order-01-r2,built-in,present_continuous | A2.1 | order | Put the words in order. | They are waiting for the bus
 pc_form,A2.1,present_continuous,A2.1,check,gap,read,var-pc-a21-bank-01-r2,built-in,present_continuous | A2.1 | gap | Look! Anna ___ dinner and we ___ the table. | 
 pc_form,A2.1,present_continuous,A2.1,check,order,read,,a2-big-1.csv:15,present_continuous | A2.1 | order | Put all the words in order. More than one answer is possible. | the children are playing in the garden
 pc_form,A2.1,present_continuous,A2.1,check,order,read,,a2-big-1.csv:16,present_continuous | A2.1 | order | Put the words in order. | we are waiting for the bus
@@ -471,7 +471,7 @@ prep_time,A2.1,prep_time_place,A2.2,use,gap,read,,a2-prepositions-1.csv:38,"prep
 prep_time,A2.1,prep_time_place,A2.2,use,text,read,,a2-prepositions-1.csv:39,prep_time_place | A2.2 | text | Correct the mistake: We usually go shopping in the weekend. | 
 ps_form,A2.1,present_simple,A2.1,check,mcq,read,ps-A21-1a,built-in,present_simple | A2.1 | mcq | Choose the correct form: She ___ in a bank. | works
 ps_form,A2.1,present_simple,A2.1,use,write,read,ps-A21-6a-r4,built-in,present_simple | A2.1 | write | Write one sentence about something a friend or colleague does every day. | 
-ps_form,A2.1,present_simple,A2.1,check,order,read,var-ps-a21-order-01,built-in,present_simple | A2.1 | order | Put the words in order. Start with My brother. | my brother works in a hospital
+ps_form,A2.1,present_simple,A2.1,check,order,rule (new or changed task),var-ps-a21-order-01-r2,built-in,present_simple | A2.1 | order | Put the words in order. | My brother works in a hospital
 ps_form,A2.1,present_simple,A2.1,check,gap,read,var-ps-a21-bank-01-r2,built-in,"present_simple | A2.1 | gap | Complete: My sister ___ here, but her friends ___ in another office. | "
 ps_form,A2.1,present_simple,A2.1,check,order,read,,a2-big-1.csv:2,present_simple | A2.1 | order | Put the words in order. | my sister walks to school every day
 ps_form,A2.1,present_simple,A2.1,check,gap,read,,a2-big-1.csv:6,present_simple | A2.1 | gap | My dad ___ the dishes after dinner. | 
@@ -518,7 +518,7 @@ ps_form,A2.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:10,"presen
 ps_negq,A2.1,present_simple,A2.1,use,gap,read,ps-A21-3a-r4,built-in,present_simple | A2.1 | gap | My brother ___ football. He never watches it. (not / like) | 
 ps_negq,A2.1,present_simple,A2.1,use,text,read,ps-A21-3b-r2,built-in,present_simple | A2.1 | text | Make it negative: They play tennis on Sundays. | 
 ps_negq,A2.1,present_simple,A2.1,check,mcq,read,ps-A21-4a,built-in,present_simple | A2.1 | mcq | Which sentence is NOT correct? | She don't work on Sunday.
-ps_negq,A2.1,present_simple,A2.1,check,mcq,read,ps-A21-5a-r2,built-in,present_simple | A2.1 | mcq | Is this sentence correct? 'Does he works here?' | No: Does he work here?
+ps_negq,A2.1,present_simple,A2.1,check,mcq,rule (new or changed task),ps-A21-5a-r3,built-in,present_simple | A2.1 | mcq | Which sentence is correct? | Does he work here?
 ps_negq,A2.1,present_simple,A2.1,check,order,read,,a2-big-1.csv:4,present_simple | A2.1 | order | Put the words in order. | he doesn't eat meat on fridays
 ps_negq,A2.1,present_simple,A2.1,check,gap,read,,a2-big-1.csv:7,present_simple | A2.1 | gap | ___ your cousins live near you? | 
 ps_negq,A2.1,present_simple,A2.1,check,gap,read,,a2-big-1.csv:8,present_simple | A2.1 | gap | Tom ___ like spicy food. | 
@@ -596,7 +596,7 @@ ps_pc,A2.1,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:78,"present_c
 ps_pc,A2.1,present_continuous,B1.1,use,gap,read,,b1-upgrades-1.csv:8,present_continuous | B1.1 | gap | Why ___ so much coffee these days? You usually only drink tea. (you / drink) | 
 ps_pc,A2.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:9,"present_simple | B1.1 | text | Correct the mistake: Light is travelling faster than sound, so you see the lightning before you hear the thunder. | "
 pst_irr,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-1a,built-in,past_simple | A2.1 | mcq | Yesterday I ___ to the cinema. | went
-pst_irr,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-5a-r2,built-in,past_simple | A2.1 | mcq | Is this sentence correct? 'I buyed a new phone yesterday.' | No: I bought a new phone yesterday.
+pst_irr,A2.1,past_simple,A2.1,check,mcq,rule (new or changed task),pa-A21-5a-r4,built-in,past_simple | A2.1 | mcq | Choose the correct option: I ___ a new phone yesterday. | bought
 pst_irr,A2.1,past_simple,A2.1,check,gap,read,var-pa-a21-bank-01,built-in,past_simple | A2.1 | gap | Yesterday I ___ a bus and ___ to the museum. | 
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,a2-big-1.csv:38,past_simple | A2.1 | gap | Yesterday we ___ a taxi to the station. (take) | 
 pst_irr,A2.1,past_simple,A2.1,check,mcq,read,,a2-extras-1.csv:39,past_simple | A2.1 | mcq | Choose the correct form: Lisa ___ her bag on the bus yesterday. | lost
@@ -620,7 +620,7 @@ pst_irr,A2.1,past_simple,A2.1,check,mcq,read,,more-1.csv:77,past_simple | A2.1 |
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,more-1.csv:81,past_simple | A2.1 | gap | I ___ a new phone last week. (buy) | 
 pst_irr,A2.1,past_simple,A2.1,use,gap,read,,more-1.csv:82,past_simple | A2.1 | gap | They ___ dinner at nine yesterday. (have) | 
 pst_irr,A2.1,past_simple,A2.2,use,gap,read,pa-A22-3b-r2,built-in,past_simple | A2.2 | gap | Yesterday he ___ at 7 and ___ a shower. (wake up / have) | 
-pst_irr,A2.1,past_simple,A2.2,check,mcq,read,pa-A22-5a,built-in,past_simple | A2.2 | mcq | A colleague asks: 'What did you do at the weekend?' Choose the correct option. | I went hiking with my brother.
+pst_irr,A2.1,past_simple,A2.2,check,mcq,read,pa-A22-5a-r2,built-in,past_simple | A2.2 | mcq | A colleague asks: 'What did you do at the weekend?' Choose the correct option. | I went hiking with my brother.
 pst_irr,A2.1,past_simple,A2.2,learn,match,read,var-pa-a22-match-01-r2,built-in,past_simple | A2.2 | match | Match each word with the form that fits 'Yesterday I ___.' | bring = brought ; choose = chose ; leave = left ; meet = met
 pst_irr,A2.1,past_simple,A2.2,check,gap,read,,a2-big-1.csv:36,past_simple | A2.2 | gap | Yesterday she ___ a cake and ___ it to her friend. | 
 pst_irr,A2.1,past_simple,A2.2,check,mcq,read,,a2-relabelled-1.csv:4,"past_simple | A2.2 | mcq | Last year, they ___ married in Paris. | got"
@@ -636,8 +636,8 @@ pst_irr,A2.1,past_simple,B1.1,check,mcq,read,,b1-upgrades-1.csv:10,"past_simple 
 pst_irr,A2.1,past_simple,B1.1,use,text,read,,correct-mistake-1.csv:19,"past_simple | B1.1 | text | Correct the mistake: The meeting finished late, so I catched the last bus home. | "
 pst_negq,A2.1,past_simple,A2.1,use,gap,read,pa-A21-3a,built-in,past_simple | A2.1 | gap | She ___ TV last night. (not / watch) | 
 pst_negq,A2.1,past_simple,A2.1,use,text,read,pa-A21-3b-r2,built-in,past_simple | A2.1 | text | Make a yes/no question: He played football. | 
-pst_negq,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-4a,built-in,past_simple | A2.1 | mcq | Which sentence is NOT correct? | I didn't went to school.
-pst_negq,A2.1,past_simple,A2.1,check,order,read,var-pa-a21-order-01,built-in,past_simple | A2.1 | order | Make a question. Start with Did and put yesterday at the end. | did you watch the film yesterday
+pst_negq,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-4a-r2,built-in,past_simple | A2.1 | mcq | Which sentence is NOT correct? | I didn't went to school.
+pst_negq,A2.1,past_simple,A2.1,check,order,rule (new or changed task),var-pa-a21-order-01-r2,built-in,past_simple | A2.1 | order | Make a question. Put *yesterday* at the end. | Did you watch the film yesterday
 pst_negq,A2.1,past_simple,A2.1,check,order,read,,a2-big-1.csv:32,past_simple | A2.1 | order | Put the words in order. | she didn't answer the phone
 pst_negq,A2.1,past_simple,A2.1,use,gap,read,,a2-big-1.csv:39,past_simple | A2.1 | gap | I ___ the news on TV last night. (not / see) | 
 pst_negq,A2.1,past_simple,A2.1,use,text,read,,a2-big-1.csv:41,past_simple | A2.1 | text | Make it negative: She bought a new bag. | 
@@ -694,6 +694,7 @@ pst_reg,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:14,past_simpl
 pst_reg,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:16,past_simple | A2.2 | text | Correct the mistake: We moved to this city before three years. | 
 pst_reg,A2.1,past_simple,A2.2,use,gap,read,,more-1.csv:85,past_simple | A2.2 | gap | We ___ in the park for two hours yesterday. (walk) | 
 pst_reg,A2.1,past_simple,B1.1,check,mcq,read,pa-B11-2a-r4,built-in,past_simple | B1.1 | mcq | Choose the correct option: Yesterday she ___ the door and walked in. | opened
+pst_reg,A2.1,past_simple,B1.1,learn,mcq,rule (new or changed task),pa-B11-5a-r3,built-in,past_simple | B1.1 | mcq | Choose the correct option: I ___ my report last week. | finished
 pst_reg,A2.1,past_simple,B1.1,learn,write,read,pa-B11-6a-r3,built-in,past_simple | B1.1 | write | Write two sentences that start a story. Say what happened first and what happened next (use Then or After that). | 
 pst_reg,A2.1,past_simple,B1.1,check,gap,read,,b1-tenses-1.csv:88,"past_simple | B1.1 | gap | I ___ the report on Monday, but I ___ it to my boss until Friday. | "
 pst_reg,A2.1,past_simple,B1.1,check,gap,read,,b1-tenses-1.csv:89,past_simple | B1.1 | gap | Last night the thieves ___ through the window and ___ the jewellery. | 
@@ -790,7 +791,7 @@ vp_like_ing,A2.1,verb_patterns,A2.1,check,gap,read,,gap-fill-a2-1.csv:6,verb_pat
 vp_like_ing,A2.1,verb_patterns,A2.1,check,mcq,read,,gap-fill-a2-1.csv:7,verb_patterns | A2.1 | mcq | Which sentence has a mistake? | Ben likes play tennis on Sundays.
 vp_like_ing,A2.1,verb_patterns,A2.1,use,gap,read,,gap-fill-a2-1.csv:8,verb_patterns | A2.1 | gap | Does your partner like ___ computer games? (play) | 
 vp_like_ing,A2.1,verb_patterns,A2.1,use,text,read,,gap-fill-a2-1.csv:9,verb_patterns | A2.1 | text | Correct the mistake: Maria wants take a taxi to the airport. | 
-vp_like_ing,A2.1,verb_patterns,A2.1,use,text,read,,gap-fill-a2-1.csv:10,verb_patterns | A2.1 | text | Say it another way with *love*: Cooking is my favourite hobby. | 
+vp_like_ing,A2.1,verb_patterns,A2.1,use,text,read,,gap-fill-a2-1.csv:10,verb_patterns | A2.1 | text | Say it another way in one sentence with *love*: Cooking is my favourite hobby. | 
 vp_like_ing,A2.1,verb_patterns,A2.1,check,order,read,,gap-fill-a2-1.csv:11,verb_patterns | A2.1 | order | Put the words in order. | my son doesn't want to learn to drive
 vp_like_ing,A2.1,verb_patterns,A2.1,check,mcq,read,,gap-fill-a2-1.csv:12,verb_patterns | A2.1 | mcq | Choose the correct option: Tom wants ___ a bigger flat. | to find
 vp_like_ing,A2.1,verb_patterns,A2.1,check,gap,read,,gap-fill-a2-1.csv:13,verb_patterns | A2.1 | gap | My grandma loves ___ photos to the family. | 
@@ -844,7 +845,7 @@ c0,A2.2,cond_zero,A2.2,use,gap,read,cz-A22-3a,built-in,"cond_zero | A2.2 | gap |
 c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-4a,built-in,"cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will heat ice, it melts."
 c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-5a-r2,built-in,"cond_zero | A2.2 | mcq | A learner wrote: 'If you will mix blue and yellow, you get green.' Choose the correct option. | Remove will before mix."
 c0,A2.2,cond_zero,A2.2,use,write,read,cz-A22-6a-r2,built-in,cond_zero | A2.2 | write | What always happens at home or at work in a certain situation? Write one sentence with *if*. | 
-c0,A2.2,cond_zero,A2.2,check,order,rule,var-cz-a22-order-01,built-in,cond_zero | A2.2 | order | Make a general rule. Start with If. | if you heat butter it melts
+c0,A2.2,cond_zero,A2.2,check,order,rule (new or changed task),var-cz-a22-order-01-r2,built-in,cond_zero | A2.2 | order | Make a general rule. | If you heat butter it melts
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:191,cond_zero | A2.2 | order | Put the words in order. | if you heat ice it melts
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:192,cond_zero | A2.2 | order | Put the words in order. | if i drink coffee at night i can't sleep
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:193,cond_zero | A2.2 | order | Put all the words in order. More than one answer is possible. | plants die if they don't get water
@@ -945,7 +946,7 @@ c1,A2.2,cond_first,A2.2,check,mcq,read,cf-A22-5a-r3,built-in,"cond_first | A2.2 
 c1,A2.2,cond_first,A2.2,use,write,read,cf-A22-6a-r2,built-in,cond_first | A2.2 | write | Promise a colleague something with *if*. | 
 c1,A2.2,cond_first,A2.2,check,order,rule,cf-A22-3b,built-in,cond_first | A2.2 | order | Put the words in order. | if you ask nicely I will help you
 c1,A2.2,cond_first,A2.2,check,gap,read,cf-A22-3c-r2,built-in,"cond_first | A2.2 | gap | Hurry up! If you miss the bus, you ___ ___ late. | "
-c1,A2.2,cond_first,A2.2,check,order,rule,var-cf-a22-order-01-r2,built-in,cond_first | A2.2 | order | Put the words in order. Start with *If*. | if it rains we will stay indoors
+c1,A2.2,cond_first,A2.2,check,order,rule (new or changed task),var-cf-a22-order-01-r3,built-in,cond_first | A2.2 | order | Put the words in order. | If it rains we will stay indoors
 c1,A2.2,cond_first,A2.2,check,gap,read,var-cf-a22-bank-01-r3,built-in,"cond_first | A2.2 | gap | Complete: If she ___ early, we ___ the bus. | "
 c1,A2.2,cond_first,A2.2,check,order,rule,,a2-big-1.csv:230,cond_first | A2.2 | order | Put the words in order. | if it snows we will build a snowman
 c1,A2.2,cond_first,A2.2,check,order,rule,,a2-big-1.csv:231,cond_first | A2.2 | order | Put the words in order. | i will lend you my book if you ask
@@ -1386,7 +1387,7 @@ pas_past,A2.2,past_simple_passive,A2.2,check,mcq,read,pasp-A22-1a,built-in,past_
 pas_past,A2.2,past_simple_passive,A2.2,use,gap,read,pasp-A22-3a,built-in,past_simple_passive | A2.2 | gap | The letters ___ yesterday. (send) | 
 pas_past,A2.2,past_simple_passive,A2.2,use,gap,read,pasp-A22-3b,built-in,past_simple_passive | A2.2 | gap | This picture ___ by Picasso. (paint) | 
 pas_past,A2.2,past_simple_passive,A2.2,use,write,read,pasp-A22-6a-r2,built-in,past_simple_passive | A2.2 | write | Write one sentence about when or where a famous building or invention was created. | 
-pas_past,A2.2,past_simple_passive,A2.2,check,order,read,var-pasp-a22-order-01-r2,built-in,past_simple_passive | A2.2 | order | Put the words in order. Start with *The window*. | the window was broken during the storm
+pas_past,A2.2,past_simple_passive,A2.2,check,order,rule (new or changed task),var-pasp-a22-order-01-r3,built-in,past_simple_passive | A2.2 | order | Put the words in order. | The window was broken during the storm
 pas_past,A2.2,past_simple_passive,A2.2,check,gap,read,var-pasp-a22-bank-01-r3,built-in,"past_simple_passive | A2.2 | gap | Complete: The parcel ___ yesterday, and the documents ___ this morning. | "
 pas_past,A2.2,past_simple_passive,A2.2,check,order,read,,a2-big-1.csv:159,past_simple_passive | A2.2 | order | Put the words in order. | the car was repaired yesterday
 pas_past,A2.2,past_simple_passive,A2.2,check,order,read,,a2-big-1.csv:160,past_simple_passive | A2.2 | order | Put the words in order. | my phone was stolen on the bus
@@ -1446,7 +1447,7 @@ pas_pres,A2.2,present_simple_passive,A2.2,use,gap,read,psp-A22-3a,built-in,prese
 pas_pres,A2.2,present_simple_passive,A2.2,use,gap,read,psp-A22-3b-r2,built-in,"present_simple_passive | A2.2 | gap | These cars ___ in Germany, and they are sold all over the world. (build) | "
 pas_pres,A2.2,present_simple_passive,A2.2,learn,mcq,read,psp-A22-5a-r3,built-in,"present_simple_passive | A2.2 | mcq | Why do we say 'Tickets are sold here'? | The action matters, not who sells them."
 pas_pres,A2.2,present_simple_passive,A2.2,use,write,read,psp-A22-6a-r2,built-in,present_simple_passive | A2.2 | write | Write one sentence about a product from your country and where or how it is produced. | 
-pas_pres,A2.2,present_simple_passive,A2.2,check,order,read,var-psp-a22-order-01-r3,built-in,present_simple_passive | A2.2 | order | Put the words in order. Start with *These bicycles*. | these bicycles are made in Italy
+pas_pres,A2.2,present_simple_passive,A2.2,check,order,rule (new or changed task),var-psp-a22-order-01-r4,built-in,present_simple_passive | A2.2 | order | Put the words in order. | These bicycles are made in Italy
 pas_pres,A2.2,present_simple_passive,A2.2,check,gap,read,var-psp-a22-bank-01-r3,built-in,present_simple_passive | A2.2 | gap | Complete: This room ___ every day. The windows ___ once a month. | 
 pas_pres,A2.2,present_simple_passive,A2.2,check,order,read,,a2-big-1.csv:127,present_simple_passive | A2.2 | order | Put the words in order. | milk is sold in every shop
 pas_pres,A2.2,present_simple_passive,A2.2,check,order,read,,a2-big-1.csv:128,present_simple_passive | A2.2 | order | Put the words in order. | the rooms are cleaned every morning
@@ -1541,7 +1542,7 @@ pastc_form,A2.2,past_continuous,B1.2,check,order,read,,b1-tenses-1.csv:118,past_
 pastc_form,A2.2,past_continuous,B1.2,use,gap,read,,b1-tenses-1.csv:128,"past_continuous | B1.2 | gap | I ___ to tell you, but you were busy. (try) | "
 pastc_form,A2.2,past_continuous,B1.2,use,text,read,,b1-tenses-1.csv:131,past_continuous | B1.2 | text | Make it negative: I was planning to come. | 
 pastc_when,A2.2,past_continuous,A2.2,use,gap,read,pac-A22-3a-r3,built-in,"past_continuous | A2.2 | gap | When I arrived, they ___ TV. They were in the middle of a film. (watch) | "
-pastc_when,A2.2,past_continuous,A2.2,check,order,read,var-pac-a22-order-01,built-in,past_continuous | A2.2 | order | Put the words in order. Start with She. | she was reading when the phone rang
+pastc_when,A2.2,past_continuous,A2.2,check,order,rule (new or changed task),var-pac-a22-order-01-r2,built-in,past_continuous | A2.2 | order | Put the words in order. | She was reading when the phone rang
 pastc_when,A2.2,past_continuous,A2.2,check,order,read,,a2-big-1.csv:44,past_continuous | A2.2 | order | Put all the words in order. More than one answer is possible. | it was raining when we left the house
 pastc_when,A2.2,past_continuous,A2.2,check,order,read,,a2-big-1.csv:49,past_continuous | A2.2 | order | Put all the words in order. More than one answer is possible. | were you sleeping when i called
 pastc_when,A2.2,past_continuous,A2.2,check,order,read,,a2-big-1.csv:51,past_continuous | A2.2 | order | Put the words in order. | we were walking home when it started to rain
@@ -1604,7 +1605,7 @@ pastc_when,A2.2,narrative,B1.1,check,order,read,,twins-2.csv:50,narrative | B1.1
 pastc_when,A2.2,past_continuous,B1.2,check,mcq,read,,b1-tenses-1.csv:139,past_continuous | B1.2 | mcq | Choose the correct option: We ___ about moving house when we got the news. | were thinking
 pastc_when,A2.2,past_continuous,B1.2,check,mcq,read,,b1-upgrades-1.csv:17,past_continuous | B1.2 | mcq | Choose the correct option: What ___ when the fire alarm went off? | were you doing
 pc_temp,A2.2,present_continuous,A2.2,check,mcq,read,pc-A22-1a-r3,built-in,"present_continuous | A2.2 | mcq | My brother ___ for an exam this week, so he is very busy. | is studying"
-pc_temp,A2.2,present_continuous,A2.2,check,mcq,rule (new or changed task),pc-A22-5a-r4,built-in,present_continuous | A2.2 | mcq | You came to Riga for one month only. Choose the best sentence about your flat. | I'm living in a small flat this month.
+pc_temp,A2.2,present_continuous,A2.2,check,mcq,rule (new or changed task),pc-A22-5a-r4,built-in,"present_continuous | A2.2 | mcq | Your home is in Liepaja, but this month you have a short job in Riga. Choose the best sentence about your flat in Riga. | I'm living in a small flat this month."
 pc_temp,A2.2,present_continuous,A2.2,learn,match,read,var-pc-a22-match-01,built-in,present_continuous | A2.2 | match | Match each sentence to what it expresses. | I work in the office every Monday. = My regular routine. ; I am working from home this week only. = A temporary situation around now. ; I am meeting Eva at the café at six tomorrow. = An arrangement for tomorrow.
 pc_temp,A2.2,present_continuous,A2.2,learn,mcq,read,,a2-extras-1.csv:30,present_continuous | A2.2 | mcq | Which sentence is about a temporary situation? | I'm staying with my uncle this week.
 pc_temp,A2.2,present_continuous,A2.2,check,mcq,read,,a2-extras-1.csv:35,present_continuous | A2.2 | mcq | Choose the correct option: My English ___ better these days. | is getting
@@ -1650,7 +1651,6 @@ pp_been_gone,A2.2,present_perfect,A2.2,check,gap,read,,gap-fill-a2-1.csv:74,pres
 pp_been_gone,A2.2,present_perfect,A2.2,use,text,read,,gap-fill-a2-1.csv:75,"present_perfect | A2.2 | text | Start with *Rita has* and use *go*: Rita went to Tokyo, and she is still there. | "
 pp_exp,A2.2,present_perfect,A2.2,learn,mcq,read,pp-A22-2a,built-in,present_perfect | A2.2 | mcq | Which sentence is about life experience (no exact time)? | I've been to Spain.
 pp_exp,A2.2,present_perfect,A2.2,use,write,read,pp-A22-6a-r2,built-in,present_perfect | A2.2 | write | What have you never done but would like to do? Write one sentence. | 
-pp_exp,A2.2,present_perfect,A2.2,check,order,read,var-pp-a22-order-01,built-in,present_perfect | A2.2 | order | Ask about life experience. Start with Have you ever. | have you ever visited this museum
 pp_exp,A2.2,present_perfect,A2.2,check,order,read,,a2-big-1.csv:76,present_perfect | A2.2 | order | Put the words in order. | i have never eaten snails
 pp_exp,A2.2,present_perfect,A2.2,check,order,read,,a2-big-1.csv:78,present_perfect | A2.2 | order | Put the words in order. | have you ever been to london
 pp_exp,A2.2,present_perfect,A2.2,check,gap,read,,a2-big-1.csv:84,present_perfect | A2.2 | gap | They ___ never ___ to Italy. | 
@@ -1752,7 +1752,6 @@ pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:29,"cmp_pp_ps | A2.2 
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:12,present_perfect | A2.2 | mcq | Which sentence is correct? | I saw that film last week.
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:13,present_perfect | A2.2 | mcq | Which sentence does not say when? | I've lost my keys again.
 pp_ps,A2.2,present_perfect,A2.2,use,text,read,,contrast-1.csv:15,present_perfect | A2.2 | text | Correct the mistake: I have finished the report yesterday. | 
-pp_ps,A2.2,past_simple,B1.1,learn,mcq,read,pa-B11-5a-r2,built-in,past_simple | B1.1 | mcq | Choose the correct option: I ___ my report last March. | finished
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,pp-B11-4a-r2,built-in,present_perfect | B1.1 | mcq | Which sentence is NOT correct? | We have visited Rome in 2019.
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,,b1-tenses-2.csv:31,present_perfect | B1.1 | mcq | Choose the correct option: They moved to Rome three years ___ . | ago
 pp_ps,A2.2,cmp_pp_ps,B1.1,learn,gap,read,,compare-past-1.csv:27,cmp_pp_ps | B1.1 | gap | ___ you ___ Anna yesterday? (see) | 
@@ -2318,7 +2317,7 @@ c2,B1.1,cond_second,B1.1,check,mcq,read,cs-B11-1a,built-in,"cond_second | B1.1 |
 c2,B1.1,cond_second,B1.1,check,mcq,read,cs-B11-4a-r2,built-in,"cond_second | B1.1 | mcq | Which sentence is NOT correct? | If I will win the lottery, I would buy an island."
 c2,B1.1,cond_second,B1.1,use,write,read,cs-B11-6a-r2,built-in,cond_second | B1.1 | write | Imagine you won a free holiday. What would you do? Write one sentence. | 
 c2,B1.1,cond_second,B1.1,check,order,rule,cs-B11-3c,built-in,cond_second | B1.1 | order | Put the words in order. | if I had more time I would learn the piano
-c2,B1.1,cond_second,B1.1,check,order,rule,var-cs-b11-order-01,built-in,cond_second | B1.1 | order | Imagine a different present. Start with If I. | if I had a car I would drive
+c2,B1.1,cond_second,B1.1,check,order,rule (new or changed task),var-cs-b11-order-01-r2,built-in,cond_second | B1.1 | order | Imagine a different present. | If I had a car I would drive
 c2,B1.1,cond_second,B1.1,check,gap,read,var-cs-b11-bank-01-r2,built-in,"cond_second | B1.1 | gap | Imagine it is different. Complete: If I ___ more free time, I ___ a new language. | "
 c2,B1.1,cond_second,B1.1,check,order,rule,,b1-cond-rep-1.csv:77,cond_second | B1.1 | order | Put the words in order. | if i had more free time i would learn to play the piano
 c2,B1.1,cond_second,B1.1,check,order,rule,,b1-cond-rep-1.csv:78,cond_second | B1.1 | order | Put the words in order. | she would travel the world if she won the lottery
@@ -2337,7 +2336,7 @@ c2,B1.1,cond_second,B1.1,check,mcq,read,,b1-upgrades-1.csv:48,"cond_second | B1.
 c2,B1.1,cond_second,B1.1,use,gap,read,,b1-upgrades-1.csv:49,"cond_second | B1.1 | gap | She can't get the job: she doesn't speak German. If she ___ it, she ___ to Berlin. (get / move) | "
 c2,B1.1,cond_second,B1.1,use,text,read,,b1-upgrades-1.csv:50,"cond_second | B1.1 | text | Imagine it is different. Start with *If I*: I don't have a car, so I can't drive to work. | "
 c2,B1.1,cond_second,B1.2,check,mcq,read,cs-B12-1a,built-in,cond_second | B1.2 | mcq | Which question is correct? '___ you do if you lost your passport abroad?' | What would
-c2,B1.1,cond_second,B1.2,learn,match,rule (new or changed task),cs-B12-2a-r2,built-in,"cond_second | B1.2 | match | Match each sentence with its meaning. | If I had a car, I would drive to work. = I have no car. ; If I had had a car, I would have driven to work. = I had no car then. ; If I borrow my dad's car, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike tomorrow, I'll borrow my dad's car. = It is possible in the future."
+c2,B1.1,cond_second,B1.2,learn,match,rule (new or changed task),cs-B12-2a-r3,built-in,"cond_second | B1.2 | match | Match each sentence with its meaning. | If I had a car, I would drive to work. = I don't have a car. ; If I had had a car, I would have driven to work. = I didn't have a car. ; If there is no traffic, I get to work in ten minutes. = This is what usually happens. ; If the trains are on strike, I'll take a taxi. = It is possible in the future."
 c2,B1.1,cond_second,B1.2,use,text,read,cs-B12-3a-r3,built-in,"cond_second | B1.2 | text | Imagine it is different. Start with *If I*: I don't have enough money, so I can't buy a new laptop. | "
 c2,B1.1,cond_second,B1.2,check,mcq,read,cs-B12-4a-r2,built-in,"cond_second | B1.2 | mcq | Which sentence is NOT correct? | If I would have more free time, I would join a choir."
 c2,B1.1,cond_second,B1.2,use,write,read,cs-B12-6a-r2,built-in,cond_second | B1.2 | write | Write one sentence about an unlikely job you would like and what you would do. | 
@@ -2681,7 +2680,7 @@ pas_perf,B1.1,present_perfect_passive,B1.1,use,text,rule,ppp-B11-3b-r3,built-in,
 pas_perf,B1.1,present_perfect_passive,B1.1,check,mcq,rule,ppp-B11-4a,built-in,present_perfect_passive | B1.1 | mcq | Which sentence is NOT correct? | The rooms has been prepared.
 pas_perf,B1.1,present_perfect_passive,B1.1,check,mcq,rule,ppp-B11-5a-r4,built-in,present_perfect_passive | B1.1 | mcq | Tell a colleague the news: the email is now sent. Which sentence is correct? | The email has just been sent.
 pas_perf,B1.1,present_perfect_passive,B1.1,use,write,rule,ppp-B11-6a-r3,built-in,present_perfect_passive | B1.1 | write | What has been done at your home or office this week? Write one sentence. You do not need to say who did it. | 
-pas_perf,B1.1,present_perfect_passive,B1.1,check,order,rule,var-ppp-b11-order-01,built-in,present_perfect_passive | B1.1 | order | Ask whether an action is complete. Start with Has and put yet at the end. | has the parcel been delivered yet
+pas_perf,B1.1,present_perfect_passive,B1.1,check,order,rule (new or changed task),var-ppp-b11-order-01-r2,built-in,present_perfect_passive | B1.1 | order | Ask whether an action is complete. | Has the parcel been delivered yet
 pas_perf,B1.1,present_perfect_passive,B1.1,check,order,rule,,b1-passives-1.csv:113,present_perfect_passive | B1.1 | order | Put the words in order. | the new library has been opened by the mayor
 pas_perf,B1.1,present_perfect_passive,B1.1,check,order,rule,,b1-passives-1.csv:114,present_perfect_passive | B1.1 | order | Put the words in order. | my phone has been stolen so i can't call you
 pas_perf,B1.1,present_perfect_passive,B1.1,check,order,rule,,b1-passives-1.csv:115,present_perfect_passive | B1.1 | order | Put the words in order. | have the tickets been sold yet
@@ -2730,7 +2729,7 @@ pas_will,B1.1,future_passive,B1.1,use,text,rule,fup-B11-3b-r2,built-in,future_pa
 pas_will,B1.1,future_passive,B1.1,check,mcq,rule,fup-B11-4a,built-in,future_passive | B1.1 | mcq | Which sentence is NOT correct? | The prize will be giving to the winner.
 pas_will,B1.1,future_passive,B1.1,check,mcq,rule,fup-B11-5a-r5,built-in,future_passive | B1.1 | mcq | Which sentence is correct? | The files will be checked on Monday.
 pas_will,B1.1,future_passive,B1.1,use,write,rule,fup-B11-6a-r3,built-in,future_passive | B1.1 | write | What will be done in your city or company next year? Write one sentence. | 
-pas_will,B1.1,future_passive,B1.1,check,order,rule,var-fup-b11-order-01-r2,built-in,future_passive | B1.1 | order | Put the words in order. Start with *The results*. | the results will be announced on Friday
+pas_will,B1.1,future_passive,B1.1,check,order,rule (new or changed task),var-fup-b11-order-01-r3,built-in,future_passive | B1.1 | order | Put the words in order. | The results will be announced on Friday
 pas_will,B1.1,passive_modals,B1.1,check,gap,read,,b1-new-4.csv:58,passive_modals | B1.1 | gap | Dinner will ___ served at eight. | 
 pas_will,B1.1,future_passive,B1.1,check,order,rule,,b1-passives-1.csv:145,future_passive | B1.1 | order | Put the words in order. | the winner will be announced on friday evening
 pas_will,B1.1,future_passive,B1.1,check,order,rule,,b1-passives-1.csv:146,future_passive | B1.1 | order | Put the words in order. | your order will be delivered within two days
@@ -2796,7 +2795,7 @@ pastp_form,B1.1,narrative,B1.1,use,gap,read,,compare-past-1.csv:44,narrative | B
 pastp_form,B1.1,past_perfect,B1.2,learn,mcq,read,ppf-B12-2a-r2,built-in,"past_perfect | B1.2 | mcq | In 'When I got to the station, the train had left', which happened first? | The train left."
 pastp_form,B1.1,past_perfect,B1.2,use,gap,read,ppf-B12-3a-r4,built-in,past_perfect | B1.2 | gap | She was upset because she ___ her phone. (lose) | 
 pastp_form,B1.1,past_perfect,B1.2,use,text,read,ppf-B12-3c-r3,built-in,"past_perfect | B1.2 | text | Join with *After*, and show which came first: I finished work. Then I went home. | "
-pastp_form,B1.1,past_perfect,B1.2,check,order,read,var-ppf-b12-order-01,built-in,past_perfect | B1.2 | order | Put the words in order. Start with The train. | the train had left before we arrived
+pastp_form,B1.1,past_perfect,B1.2,check,order,rule (new or changed task),var-ppf-b12-order-01-r2,built-in,past_perfect | B1.2 | order | Put the words in order. | The train had left before we arrived
 pastp_form,B1.1,past_perfect,B1.2,check,order,read,,b1-tenses-2.csv:68,past_perfect | B1.2 | order | Put the words in order. | she was tired because she had worked all night
 pastp_form,B1.1,past_perfect,B1.2,check,order,read,,b1-tenses-2.csv:69,past_perfect | B1.2 | order | Put the words in order. | they had left before we got to the party
 pastp_form,B1.1,past_perfect,B1.2,check,order,read,,b1-tenses-2.csv:71,past_perfect | B1.2 | order | Put the words in order. | he realised that he had forgotten his wallet
@@ -2839,7 +2838,7 @@ ppc_form,B1.1,present_perfect_continuous,B1.1,learn,mcq,read,ppc-B11-2a-r3,built
 ppc_form,B1.1,present_perfect_continuous,B1.1,use,gap,read,ppc-B11-3a-r3,built-in,present_perfect_continuous | B1.1 | gap | She started six months ago and she still goes to class. She ___ Spanish for six months. (learn) | 
 ppc_form,B1.1,present_perfect_continuous,B1.1,use,text,read,ppc-B11-3b,built-in,present_perfect_continuous | B1.1 | text | Make a question with How long: They have been waiting. | 
 ppc_form,B1.1,present_perfect_continuous,B1.1,use,write,read,ppc-B11-6a,built-in,present_perfect_continuous | B1.1 | write | Write one sentence about something you have been doing a lot lately. | 
-ppc_form,B1.1,present_perfect_continuous,B1.1,check,order,read,var-ppc-b11-order-01,built-in,present_perfect_continuous | B1.1 | order | Make a duration question. Start with How long and put here at the end. | how long have you been waiting here
+ppc_form,B1.1,present_perfect_continuous,B1.1,check,order,rule (new or changed task),var-ppc-b11-order-01-r2,built-in,present_perfect_continuous | B1.1 | order | Make a duration question. Put *here* at the end. | How long have you been waiting here
 ppc_form,B1.1,aux_verbs,B1.1,check,order,read,,aux-verbs-1.csv:33,aux_verbs | B1.1 | order | Put the words in order. | what have you been doing all day
 ppc_form,B1.1,present_perfect,B1.1,use,text,read,,b1-tenses-2.csv:22,"present_perfect | B1.1 | text | Rewrite with *since*: I started learning English in 2019, and I'm still learning it. | "
 ppc_form,B1.1,present_perfect_continuous,B1.1,check,order,read,,b1-tenses-2.csv:36,present_perfect_continuous | B1.1 | order | Put all the words in order. More than one answer is possible. | i have been waiting for the bus for twenty minutes
@@ -2980,6 +2979,7 @@ some_offers,B1.1,indefinite_pronouns,B1.1,check,gap,read,,b1-new-5.csv:152,indef
 some_offers,B1.1,indefinite_pronouns,B1.1,check,mcq,read,,b1-new-5.csv:160,indefinite_pronouns | B1.1 | mcq | Choose the correct option: Would you like ___ to drink? | something
 stative2,B1.1,present_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:62,"present_continuous | B1.1 | gap | They ___ about moving to the coast at the moment, but they haven't decided yet. (think) | "
 stative2,B1.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:8,"present_simple | B1.1 | text | Correct the mistake: I'm thinking this plan is too expensive for us, so let's look for another one. | "
+sup_ever,B1.1,present_perfect,A2.2,check,order,rule (new or changed task),var-pp-a22-order-01-r2,built-in,present_perfect | A2.2 | order | Ask about life experience. | Have you ever visited this museum
 sup_ever,B1.1,comparison,A2.2,use,gap,read,,comparison-1.csv:23,comparison | A2.2 | gap | This is ___ film I have ever seen. (bad) | 
 sup_ever,B1.1,comparison,B1.2,check,mcq,read,,comparison-1.csv:40,comparison | B1.2 | mcq | Choose the correct option: It is the ___ meal I have ever eaten. | best
 tag_basic,B1.1,question_tags,A2.2,check,order,read,,b1-new-3.csv:2,question_tags | A2.2 | order | Put the words in order. | you are from latvia aren't you
@@ -3136,7 +3136,7 @@ c3,B1.2,cond_third,B1.2,use,gap,read,ct-B12-3a-r2,built-in,"cond_third | B1.2 | 
 c3,B1.2,cond_third,B1.2,check,mcq,read,ct-B12-4a-r2,built-in,"cond_third | B1.2 | mcq | Which sentence is NOT correct? | If I would have seen the message, I would have replied."
 c3,B1.2,cond_third,B1.2,use,write,read,ct-B12-6a-r3,built-in,cond_third | B1.2 | write | Write one sentence about a mistake you once made and what would have been different without it. | 
 c3,B1.2,cond_third,B1.2,check,order,rule,ct-B12-3b,built-in,cond_third | B1.2 | order | Put the words in order. | if I had known about the party I would have bought a gift
-c3,B1.2,cond_third,B1.2,check,order,rule,var-ct-b12-order-01,built-in,cond_third | B1.2 | order | Imagine a different past. Start with If I had. | if I had left earlier I would have caught the bus
+c3,B1.2,cond_third,B1.2,check,order,rule (new or changed task),var-ct-b12-order-01-r2,built-in,cond_third | B1.2 | order | Imagine a different past. | If I had left earlier I would have caught the bus
 c3,B1.2,cond_third,B1.2,check,gap,read,var-ct-b12-bank-01-r2,built-in,"cond_third | B1.2 | gap | Imagine it happened differently. Complete: If we ___ earlier, we ___ the train. | "
 c3,B1.2,cond_third,B1.2,check,order,rule,,b1-cond-rep-1.csv:108,cond_third | B1.2 | order | Put the words in order. | if i had known about the problem i would have helped you
 c3,B1.2,cond_third,B1.2,check,order,rule,,b1-cond-rep-1.csv:109,cond_third | B1.2 | order | Put the words in order. | she would have passed the exam if she had studied harder
@@ -3312,7 +3312,7 @@ iq_wh,B1.2,ind_polite,B1.1,check,mcq,rule (new or changed task),ip-B11-5a-r3,bui
 iq_wh,B1.2,ind_polite,B1.1,use,write,rule (new or changed task),ip-B11-6a-r4,built-in,"ind_polite | B1.1 | write | You have just joined a gym and want to swim, but you can't find the swimming pool. Ask the person at the desk politely. Start with *Could you tell me* or *Do you know*. | "
 iq_wh,B1.2,ind_polite,B1.1,learn,order,rule,ip-B11-3b-r3,built-in,ind_polite | B1.1 | order | Put the words in order. | could you tell me where the station is
 iq_wh,B1.2,ind_polite,B1.1,check,order,rule,ip-B11-3c,built-in,ind_polite | B1.1 | order | Put the words in order. | do you know what time the bank opens
-iq_wh,B1.2,ind_polite,B1.1,learn,order,rule,var-ip-b11-order-01-r2,built-in,ind_polite | B1.1 | order | Put the words in order to ask politely. Start with *Could you tell me*. | could you tell me where the bank is
+iq_wh,B1.2,ind_polite,B1.1,check,order,rule (new or changed task),var-ip-b11-order-01-r3,built-in,ind_polite | B1.1 | order | Put the words in order to ask politely. | Could you tell me where the bank is
 iq_wh,B1.2,ind_polite,B1.1,learn,match,read,var-ip-b11-match-01-r2,built-in,ind_polite | B1.1 | match | Match each question with the polite question that means the same. | Where is the meeting room? = Could you tell me where the meeting room is? ; What time does the café close? = Do you know what time the café closes? ; Does this bus stop at the station? = Could you tell me if this bus stops at the station?
 iq_wh,B1.2,ind_polite,B1.1,use,write,read,ipw-B11-2,built-in,"ind_polite | B1.1 | write | You want to join an evening Italian course at a language school, but the website shows no start date. Write one polite question to the school. | "
 iq_wh,B1.2,ind_polite,B1.1,learn,order,rule,,b1-cond-rep-1.csv:220,ind_polite | B1.1 | order | Put the words in order. | could you tell me where the nearest bank is
@@ -3465,7 +3465,7 @@ pas_cont,B1.2,present_continuous_passive,B1.2,use,gap,rule,pcp-B12-3b,built-in,p
 pas_cont,B1.2,present_continuous_passive,B1.2,check,mcq,rule,pcp-B12-4a,built-in,present_continuous_passive | B1.2 | mcq | Which sentence is NOT correct? | The report is being write.
 pas_cont,B1.2,present_continuous_passive,B1.2,learn,mcq,rule,pcp-B12-5a,built-in,present_continuous_passive | B1.2 | mcq | A technician is still working on your computer. Choose the correct option. | Your computer is being fixed.
 pas_cont,B1.2,present_continuous_passive,B1.2,use,write,rule,pcp-B12-6a-r2,built-in,"present_continuous_passive | B1.2 | write | What is being built, repaired or changed in your area at the moment? Write one sentence. | "
-pas_cont,B1.2,present_continuous_passive,B1.2,check,order,rule,var-pcp-b12-order-01-r2,built-in,present_continuous_passive | B1.2 | order | Describe work in progress. Start with The road and put this week at the end. | the road is being repaired this week
+pas_cont,B1.2,present_continuous_passive,B1.2,check,order,rule (new or changed task),var-pcp-b12-order-01-r3,built-in,present_continuous_passive | B1.2 | order | Describe work in progress. Put *this week* at the end. | The road is being repaired this week
 pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,var-pcp-b12-bank-01-r3,built-in,"present_continuous_passive | B1.2 | gap | Complete: Your order ___ now, and the tables ___. | "
 pas_cont,B1.2,present_continuous_passive,B1.2,check,order,rule,,b1-passives-1.csv:76,present_continuous_passive | B1.2 | order | Put the words in order. | the road is being repaired so we have to take another way
 pas_cont,B1.2,present_continuous_passive,B1.2,check,order,rule,,b1-passives-1.csv:77,present_continuous_passive | B1.2 | order | Put the words in order. | our house is being painted at the moment
@@ -3713,7 +3713,7 @@ rep_q_wh,B1.2,rep_questions,B2.2,use,text,read,,twins-3.csv:15,rep_questions | B
 rep_q_yn,B1.2,rep_questions,B1.2,check,mcq,read,rq-B12-2a-r3,built-in,rep_questions | B1.2 | mcq | Which sentence reports this question: 'Do you like jazz?' | He asked me if I liked jazz.
 rep_q_yn,B1.2,rep_questions,B1.2,check,mcq,read,rq-B12-5a-r2,built-in,rep_questions | B1.2 | mcq | Which sentence is correct? | The guest asked whether breakfast was included.
 rep_q_yn,B1.2,rep_questions,B1.2,check,order,read,rq-B12-3c-r2,built-in,rep_questions | B1.2 | order | Put the words in order. | he asked if I had finished the report
-rep_q_yn,B1.2,rep_questions,B1.2,check,order,read,var-rq-b12-order-01,built-in,rep_questions | B1.2 | order | Make a reported yes/no question. Start with He asked me. | he asked me whether I needed help
+rep_q_yn,B1.2,rep_questions,B1.2,check,order,rule (new or changed task),var-rq-b12-order-01-r2,built-in,rep_questions | B1.2 | order | Make a reported yes/no question. | He asked me whether I needed help
 rep_q_yn,B1.2,rep_questions,B1.2,check,order,read,,b1-cond-rep-1.csv:183,rep_questions | B1.2 | order | Put the words in order. | he asked if i could help him with the bags
 rep_q_yn,B1.2,rep_questions,B1.2,check,order,read,,b1-cond-rep-1.csv:184,rep_questions | B1.2 | order | Put the words in order. | the teacher asked us whether we had finished
 rep_q_yn,B1.2,rep_questions,B1.2,check,order,read,,b1-cond-rep-1.csv:191,rep_questions | B1.2 | order | Put the words in order. | he asked her whether she liked her new job
@@ -4202,7 +4202,7 @@ iq_subject,B2.2,ind_advanced,B2.2,check,mcq,read,ia-B22-5a-r3,built-in,ind_advan
 iq_subject,B2.2,ind_advanced,B2.2,check,mcq,read,ia-C11-1a-r4,built-in,ind_advanced | B2.2 | mcq | Choose the correct option: ___ remains unclear. | Whether he will attend
 iq_subject,B2.2,ind_advanced,B2.2,use,text,read,ia-C11-3a-r8,built-in,ind_advanced | B2.2 | text | Combine the two sentences without changing their meaning: Who made the decision? It's not clear. | 
 iq_subject,B2.2,ind_advanced,B2.2,check,mcq,read,ia-C12-5a-r4,built-in,ind_advanced | B2.2 | mcq | Which sentence is correct? | How the funds were spent remains to be investigated.
-iq_subject,B2.2,ind_advanced,B2.2,check,order,rule,var-ia-c11-order-01-r3,built-in,ind_advanced | B2.2 | order | Put the words in order. Start with *Whether*. | whether the plan will work remains uncertain
+iq_subject,B2.2,ind_advanced,B2.2,check,order,rule (new or changed task),var-ia-c11-order-01-r4,built-in,ind_advanced | B2.2 | order | Put the words in order. | Whether the plan will work remains uncertain
 iq_subject,B2.2,ind_advanced,B2.2,learn,order,rule,,learn-drag-3.csv:25,ind_advanced | B2.2 | order | Put the words in order. | it remains unclear how we will pay for the repairs
 iq_subject,B2.2,ind_advanced,B2.2,check,order,rule,,twins-2.csv:15,ind_advanced | B2.2 | order | Put the words in order. | whether the payment has arrived remains unclear
 iq_subject,B2.2,ind_advanced,B2.2,use,text,read,,twins-2.csv:18,ind_advanced | B2.2 | text | Combine the sentences. Start with *It is unclear*: Which route should we take? It is unclear. | 

@@ -1,0 +1,45 @@
+[
+ {
+  "id": "rep1206d-001",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "She didn't visit her aunt.",
+   "We didn't watch a film.",
+   "He didn't have breakfast at 7.",
+   "I didn't went to school."
+  ]
+ },
+ {
+  "id": "rep1206d-002",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "A colleague asks: 'What did you do at the weekend?' Choose the correct option.",
+  "options": [
+   "I did went hiking with my brother.",
+   "I went hiking with my brother.",
+   "I have gone hiking with my brother.",
+   "I was go hiking with my brother."
+  ]
+ },
+ {
+  "id": "rep1206d-003",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "She didn't liked the film.",
+   "She didn't like the film.",
+   "She liked the film.",
+   "She didn't enjoy the film."
+  ]
+ },
+ {
+  "id": "rep1206d-004",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Say it another way in one sentence with *love*: Cooking is my favourite hobby.",
+  "note": "the learner types a whole sentence"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "rep1206d-001",
+  "answer": "I didn't went to school.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1206d-002",
+  "answer": "I went hiking with my brother.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1206d-003",
+  "answer": "She didn't liked the film.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1206d-004",
+  "answer": "I love cooking.",
+  "other_correct": "I love to cook. | I really love cooking. | I really love to cook. | I love cooking more than anything. | I love cooking more than any other hobby. | I love cooking the most. (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'I love cooking' does not say quite the same as 'favourite hobby' (it does not say it is the top hobby); acceptable as a paraphrase, but longer versions like 'I love cooking more than any other hobby' should be accepted."
+ }
+]

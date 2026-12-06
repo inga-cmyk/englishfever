@@ -1,0 +1,20 @@
+[
+  {
+    "id": "yesno1206-001",
+    "answer": "Does he work here?",
+    "other_correct": "",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "",
+    "level_problem": "",
+    "sense_problem": ""
+  },
+  {
+    "id": "yesno1206-002",
+    "answer": "I bought a new phone yesterday.",
+    "other_correct": "",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "",
+    "level_problem": "",
+    "sense_problem": ""
+  }
+]

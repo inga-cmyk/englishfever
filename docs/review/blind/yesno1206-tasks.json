@@ -1,0 +1,26 @@
+[
+ {
+  "id": "yesno1206-001",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "Does he works here?",
+   "Do he work here?",
+   "Is he work here?",
+   "Does he work here?"
+  ]
+ },
+ {
+  "id": "yesno1206-002",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "I am buying a new phone yesterday.",
+   "I bought a new phone yesterday.",
+   "I buy a new phone yesterday.",
+   "I have bought a new phone yesterday."
+  ]
+ }
+]

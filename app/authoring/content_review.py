@@ -724,6 +724,14 @@ def revise(original):
     report_fix('pa-B11-5a', q='Choose the correct option: I ___ my report last week.',   # teacher, 6 December: last week, not last March
         why='*last week* is a finished time: past simple *finished*.', why_lv='*last week* ir pabeigts laiks: Past Simple *finished*.')
     report_fix('pa-B11-3b', answers=[['When did she move to London?', 'When did she move?']])
+    # teacher, 6 December: "Is this sentence correct? Yes: ... / No: ..." is the same as "Which sentence is correct?" but harder to read;
+    # wrong options are real forms only (no *buyed*, *boughted*)
+    report_fix('ps-A21-5a', q='Which sentence is correct?', correct='Does he work here?',
+        wrong=['Does he works here?', 'Do he work here?', 'Is he work here?'], wrong_why=[], wrong_why_lv=[])
+    report_fix('pa-A21-5a', q='Which sentence is correct?', correct='I bought a new phone yesterday.',
+        wrong=['I have bought a new phone yesterday.', 'I buy a new phone yesterday.', 'I am buying a new phone yesterday.'],
+        why='*yesterday* is a finished time: past simple. *Buy* is irregular: *buy, bought*.',
+        why_lv='*yesterday* ir pabeigts laiks: Past Simple. *Buy* ir neregulārs: *buy, bought*.', wrong_why=[], wrong_why_lv=[])
     # Part A of 14 November: the situation before a choice goes where only one option is possible English anyway
     # (teacher: Choose the correct option / Which sentence is correct? is enough); docs/review/choice-with-situation-2026-11-14.csv
     report_fix('cf-A22-5a', q='Which sentence is correct?')

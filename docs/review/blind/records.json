@@ -4119,6 +4119,11 @@
 "round": "r21-2",
 "task": "r21-2-031"
 },
+"52df02314e71f485": {
+"gate_key": "present_simple | A2.1 | mcq | Which sentence is correct? | Does he work here?",
+"round": "yesno1206",
+"task": "yesno1206-001"
+},
 "5322a98f2515aa31": {
 "gate_key": "past_simple | B1.1 | gap | How long ___ the drive to the airport ___ yesterday? (take) | ",
 "round": "r21b-3",
@@ -7098,6 +7103,11 @@
 "gate_key": "rep_statements | B2.1 | mcq | Which sentence is NOT correct? | She told that she would be late.",
 "round": "r20b-1",
 "task": "r20b-1-007"
+},
+"90ab4aebd13acc7d": {
+"gate_key": "past_simple | A2.1 | mcq | Which sentence is correct? | I bought a new phone yesterday.",
+"round": "yesno1206",
+"task": "yesno1206-002"
 },
 "90b7070f4544d1e4": {
 "gate_key": "present_perfect_continuous | B1.1 | text | Make a question with How long: She has been learning Chinese. | ",

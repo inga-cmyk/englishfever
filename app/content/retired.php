@@ -8220,6 +8220,24 @@ return json_decode(<<<'EF_JSON_END'
 "wrong_why_lv": {}
 },
 {
+"id": "ps-A21-5a-r2",
+"skill": "present_simple",
+"level": "A2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Is this sentence correct? 'Does he works here?'",
+"correct": "No: Does he work here?",
+"wrong": [
+"Yes: Does he works here?",
+"No: Do he works here?",
+"No: Is he works here?"
+],
+"why": "After *does* we use the base verb: *work*, not *works.* *Does he work here?*",
+"wrong_why": {},
+"why_lv": "Pēc *does* lieto pamatformu: *work*, nevis *works*. *Does he work here?*",
+"wrong_why_lv": {}
+},
+{
 "id": "ps-B11-2a-r4",
 "skill": "present_simple",
 "level": "B1.1",
@@ -8270,6 +8288,24 @@ return json_decode(<<<'EF_JSON_END'
 "why": "The present continuous often shows that something is temporary or changing.",
 "wrong_why": {},
 "why_lv": "Present Continuous bieži rāda, ka kaut kas ir pagaidu vai mainās.",
+"wrong_why_lv": {}
+},
+{
+"id": "pa-A21-5a-r2",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Is this sentence correct? 'I buyed a new phone yesterday.'",
+"correct": "No: I bought a new phone yesterday.",
+"wrong": [
+"Yes: I buyed a new phone yesterday.",
+"No: I buy a new phone yesterday.",
+"No: I boughted a new phone yesterday."
+],
+"why": "*Buy* is an irregular verb. The past form is *bought*, not *buyed.*",
+"wrong_why": {},
+"why_lv": "*Buy* ir neregulārs darbības vārds. Pagātnes forma ir *bought*, nevis *buyed*.",
 "wrong_why_lv": {}
 },
 {

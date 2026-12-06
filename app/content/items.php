@@ -112,22 +112,22 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Ar *she* saka *doesn't*: *She doesn't work on Sunday.*"
 },
 {
-"id": "ps-A21-5a-r2",
+"id": "ps-A21-5a-r3",
 "skill": "present_simple",
 "level": "A2.1",
 "bloom": 5,
 "kind": "mcq",
-"q": "Is this sentence correct? 'Does he works here?'",
-"correct": "No: Does he work here?",
+"q": "Which sentence is correct?",
+"correct": "Does he work here?",
 "wrong": [
-"Yes: Does he works here?",
-"No: Do he works here?",
-"No: Is he works here?"
+"Does he works here?",
+"Do he work here?",
+"Is he work here?"
 ],
 "why": "After *does* we use the base verb: *work*, not *works.* *Does he work here?*",
-"wrong_why": {},
+"wrong_why": [],
 "why_lv": "Pēc *does* lieto pamatformu: *work*, nevis *works*. *Does he work here?*",
-"wrong_why_lv": {}
+"wrong_why_lv": []
 },
 {
 "id": "ps-A21-6a-r4",
@@ -920,22 +920,22 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Pēc *didn't* lieto pamatformu: *I didn't go to school.*"
 },
 {
-"id": "pa-A21-5a-r2",
+"id": "pa-A21-5a-r3",
 "skill": "past_simple",
 "level": "A2.1",
 "bloom": 5,
 "kind": "mcq",
-"q": "Is this sentence correct? 'I buyed a new phone yesterday.'",
-"correct": "No: I bought a new phone yesterday.",
+"q": "Which sentence is correct?",
+"correct": "I bought a new phone yesterday.",
 "wrong": [
-"Yes: I buyed a new phone yesterday.",
-"No: I buy a new phone yesterday.",
-"No: I boughted a new phone yesterday."
+"I have bought a new phone yesterday.",
+"I buy a new phone yesterday.",
+"I am buying a new phone yesterday."
 ],
-"why": "*Buy* is an irregular verb. The past form is *bought*, not *buyed.*",
-"wrong_why": {},
-"why_lv": "*Buy* ir neregulārs darbības vārds. Pagātnes forma ir *bought*, nevis *buyed*.",
-"wrong_why_lv": {}
+"why": "*yesterday* is a finished time: past simple. *Buy* is irregular: *buy, bought*.",
+"wrong_why": [],
+"why_lv": "*yesterday* ir pabeigts laiks: Past Simple. *Buy* ir neregulārs: *buy, bought*.",
+"wrong_why_lv": []
 },
 {
 "id": "pa-A21-6a-r4",

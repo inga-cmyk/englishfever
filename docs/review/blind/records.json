@@ -144,6 +144,11 @@
 "round": "r20-5",
 "task": "r20-5-018"
 },
+"029c2c8088f241e0": {
+"gate_key": "present_continuous | A2.2 | mcq | You came to Riga for one month only. Choose the best sentence about your flat. | I'm living in a small flat this month.",
+"round": "rep1206",
+"task": "rep1206-001"
+},
 "02c2f75d0280abc5": {
 "gate_key": "present_simple | B1.1 | order | Put the words in order. | what does this word mean in your language",
 "round": "r21-5",
@@ -563,6 +568,11 @@
 "gate_key": "aux_verbs | A2.1 | mcq | Choose the correct short answer: 'Have you got a bike?' | Yes, I have.",
 "round": "r9b",
 "task": "r9b-001"
+},
+"0a4d571e1900fd27": {
+"gate_key": "present_continuous | A2.2 | mcq | You are in Riga now, for one month only. Choose the best sentence about your flat. | I'm living in a small flat this month.",
+"round": "rep1206b",
+"task": "rep1206b-001"
 },
 "0a937dc410ac6495": {
 "gate_key": "cond_advanced | B2.2 | gap | I wish I ___ more time to travel this year. (have) | ",
@@ -4403,6 +4413,11 @@
 "gate_key": "comparison | B1.2 | mcq | Which sentence is NOT correct? | He is by far the more experienced player in the team.",
 "round": "r21-1",
 "task": "r21-1-056"
+},
+"5afd267d729a7cfc": {
+"gate_key": "cond_advanced | B2.2 | order | Put the words in order. | had I known about the delay I would have called you",
+"round": "rep1206",
+"task": "rep1206-002"
 },
 "5afdb6f0e1920fb2": {
 "gate_key": "narrative_b2 | B2.1 | gap | James was out of breath when he came in. He ___. (run) | ",
@@ -11054,6 +11069,11 @@
 "round": "cm-2",
 "task": "cm-2-014"
 },
+"db3d68c6817b3265": {
+"gate_key": "used_to | B1.2 | match | Match each sentence with what follows from it. | I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.",
+"round": "rep1206",
+"task": "rep1206-003"
+},
 "db6e42567d2c95dc": {
 "gate_key": "articles | A2.2 | order | Put the words in order. | the sun is hot in july",
 "round": "order-fixes-2026-12-02",
@@ -11138,6 +11158,11 @@
 "gate_key": "agreement | B1.2 | mcq | Which sentence is NOT correct? | Every player in our club get a free shirt in spring.",
 "round": "r11",
 "task": "r11-081"
+},
+"dd4c5f2ff45d5ebc": {
+"gate_key": "present_continuous | A2.2 | mcq | Your home is in Liepaja, but this month you have a short job in Riga. Choose the best sentence about your flat in Riga. | I'm living in a small flat this month.",
+"round": "rep1206c",
+"task": "rep1206c-001"
 },
 "dd79c82b58fe9d53": {
 "gate_key": "past_simple_passive | B1.1 | text | Start with *This factory*: The company built this factory in 1990. | ",

@@ -1,0 +1,44 @@
+{
+ "rep1206b-001": {
+  "hash": "0a4d571e1900fd27",
+  "gate_key": "present_continuous | A2.2 | mcq | You are in Riga now, for one month only. Choose the best sentence about your flat. | I'm living in a small flat this month.",
+  "src": "built-in",
+  "point": "pc_temp",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm living in a small flat this month.",
+   "wrong": [
+    "I live in a small flat this month.",
+    "I usually live in a small flat.",
+    "I was living in a small flat this month."
+   ]
+  },
+  "item": {
+   "id": "pc-A22-5a-r4",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "You are in Riga now, for one month only. Choose the best sentence about your flat.",
+   "correct": "I'm living in a small flat this month.",
+   "wrong": [
+    "I live in a small flat this month.",
+    "I usually live in a small flat.",
+    "I was living in a small flat this month."
+   ],
+   "why": "A situation for a short time only: *am / is / are* + *-ing*: *I'm living in a small flat this month.* *I live* is for your usual, permanent home.",
+   "wrong_why": [],
+   "why_lv": "Situācija tikai uz īsu laiku: *am / is / are* + *-ing*: *I'm living in a small flat this month.* *I live* ir par tavām pastāvīgajām mājām.",
+   "d": 2.8,
+   "scaffold": 0,
+   "err": [
+    "BE",
+    "NOW-HABIT",
+    "STATE-ING"
+   ],
+   "role": "check",
+   "point": "pc_temp",
+   "src": "built-in"
+  }
+ }
+}

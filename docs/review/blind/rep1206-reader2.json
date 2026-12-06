@@ -1,0 +1,29 @@
+[
+ {
+  "id": "rep1206-001",
+  "answer": "I'm living in a small flat this month.",
+  "other_correct": "",
+  "wrong_options_that_fit": "'I live in a small flat this month.' is grammatical, so some learners and teachers would accept it. With 'this month' and a one-month stay, the continuous form is clearly the better answer, and 'best' in the instruction covers this.",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1206-002",
+  "answer": "Had I known about the delay, I would have called you.",
+  "other_correct": "I would have called you had I known about the delay.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "There are no comma or punctuation cards, so the learner cannot show whether the clauses are separated. The fronted and end-placed inverted conditional both use every card, so the key must accept both orders.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1206-003",
+  "answer": "I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

@@ -1,0 +1,139 @@
+{
+ "rep1206-001": {
+  "hash": "029c2c8088f241e0",
+  "gate_key": "present_continuous | A2.2 | mcq | You came to Riga for one month only. Choose the best sentence about your flat. | I'm living in a small flat this month.",
+  "src": "built-in",
+  "point": "pc_temp",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm living in a small flat this month.",
+   "wrong": [
+    "I live in a small flat this month.",
+    "I'm live in a small flat this month.",
+    "I living in a small flat this month."
+   ]
+  },
+  "item": {
+   "id": "pc-A22-5a-r4",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "You came to Riga for one month only. Choose the best sentence about your flat.",
+   "correct": "I'm living in a small flat this month.",
+   "wrong": [
+    "I live in a small flat this month.",
+    "I'm live in a small flat this month.",
+    "I living in a small flat this month."
+   ],
+   "why": "A situation for a short time only: *am / is / are* + *-ing*: *I'm living in a small flat this month.* *I live* is for your usual, permanent home.",
+   "wrong_why": [],
+   "why_lv": "Situācija tikai uz īsu laiku: *am / is / are* + *-ing*: *I'm living in a small flat this month.* *I live* ir par tavām pastāvīgajām mājām.",
+   "d": 2.8,
+   "scaffold": 0,
+   "err": [
+    "BE",
+    "NOW-HABIT",
+    "STATE-ING"
+   ],
+   "role": "check",
+   "point": "pc_temp",
+   "src": "built-in"
+  }
+ },
+ "rep1206-002": {
+  "hash": "5afd267d729a7cfc",
+  "gate_key": "cond_advanced | B2.2 | order | Put the words in order. | had I known about the delay I would have called you",
+  "src": "built-in",
+  "point": "c_inv",
+  "key": {
+   "kind": "order",
+   "sentence": "had I known about the delay I would have called you",
+   "also": [
+    "I would have called you had I known about the delay"
+   ]
+  },
+  "item": {
+   "id": "var-ca-c11-order-01-r5",
+   "skill": "cond_advanced",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*Had I known* means *If I had known*. Inversion removes *if* and puts *had* before the subject. The *had I* part can also come second: *I would have called you had I known about the delay.*",
+   "sentence": "had I known about the delay I would have called you",
+   "answers": [
+    [
+     "had I known about the delay I would have called you",
+     "I would have called you had I known about the delay"
+    ]
+   ],
+   "display_answer": "Had I known about the delay, I would have called you.",
+   "practice_only": true,
+   "d": 6.4,
+   "scaffold": 1,
+   "err": [],
+   "role": "learn",
+   "point": "c_inv",
+   "src": "built-in"
+  }
+ },
+ "rep1206-003": {
+  "hash": "db3d68c6817b3265",
+  "gate_key": "used_to | B1.2 | match | Match each sentence with what follows from it. | I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.",
+  "src": "b1-new-1.csv:39",
+  "point": "be_used_to",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "I used to drink coffee.",
+     "I stopped years ago."
+    ],
+    [
+     "I'm used to drinking coffee late.",
+     "It doesn't keep me awake."
+    ],
+    [
+     "I'm getting used to drinking coffee black.",
+     "Each cup tastes a little better."
+    ],
+    [
+     "I didn't use to drink coffee.",
+     "Now I have three cups a day."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0980",
+   "skill": "used_to",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each sentence with what follows from it.",
+   "why": "*used to* + base form: a past habit that has stopped. *be used to* + *-ing*: it is normal for me. *get used to* + *-ing*: it is becoming normal. *didn't use to*: it was not true in the past.",
+   "why_lv": "*used to* + pamatforma: pagātnes paradums, kas beidzies. *be used to* + *-ing*: tas man ir ierasts. *get used to* + *-ing*: tas kļūst ierasts. *didn't use to*: pagātnē tā nebija.",
+   "pairs": [
+    [
+     "I used to drink coffee.",
+     "I stopped years ago."
+    ],
+    [
+     "I'm used to drinking coffee late.",
+     "It doesn't keep me awake."
+    ],
+    [
+     "I'm getting used to drinking coffee black.",
+     "Each cup tastes a little better."
+    ],
+    [
+     "I didn't use to drink coffee.",
+     "Now I have three cups a day."
+    ]
+   ],
+   "role": "learn",
+   "point": "be_used_to",
+   "src": "b1-new-1.csv:39"
+  }
+ }
+}

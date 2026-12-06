@@ -746,6 +746,11 @@ def revise(original):
     report_fix('pasp-A22-5a', q='Which sentence is correct?')
     report_fix('pasp-B11-5a', q='Which sentence is correct?')
     report_fix('pc-A22-5a', q='You are in Riga for one month only. Which sentence is correct?')
+    # 6 December (learner report): the question did not say what to describe, and "I lived ... this month" can be correct
+    report_fix('pc-A22-5a', q='Your home is in Liepaja, but this month you have a short job in Riga. Choose the best sentence about your flat in Riga.',
+        wrong=['I live in a small flat this month.', 'I usually live in a small flat.', 'I was living in a small flat this month.'],   # real forms only: a broken form gives the answer away (teacher, 6 December)
+        why='A situation for a short time only: *am / is / are* + *-ing*: *I\'m living in a small flat this month.* *I live* is for your usual, permanent home.',
+        why_lv='Situācija tikai uz īsu laiku: *am / is / are* + *-ing*: *I\'m living in a small flat this month.* *I live* ir par tavām pastāvīgajām mājām.')
     report_fix('ppp-B11-5a', q='Tell a colleague the news: the email is now sent. Which sentence is correct?')
     report_fix('rq-B12-5a', q='Which sentence is correct?')
     report_fix('rq-B22-5a', q='Which sentence is correct?')

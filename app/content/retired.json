@@ -9822,5 +9822,38 @@
 ]
 ],
 "why_lv": "Saskaņojot laikus šajos teikumos, *am → was*, *have finished → had finished* un *can → could*. Evas vietā lieto *she*."
+},
+{
+"id": "pc-A22-5a-r3",
+"skill": "present_continuous",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "You are in Riga for one month only. Which sentence is correct?",
+"correct": "I'm living in a small flat this month.",
+"wrong": [
+"I live in a small flat this month.",
+"I lived in a small flat this month.",
+"I will living in a small flat."
+],
+"why": "The continuous shows a temporary situation.",
+"wrong_why": {},
+"why_lv": "Continuous rāda pagaidu situāciju."
+},
+{
+"id": "var-ca-c11-order-01-r4",
+"skill": "cond_advanced",
+"level": "B2.2",
+"bloom": 3,
+"kind": "order",
+"q": "Put the words in order. Start with *Had I*.",
+"why": "*Had I known* means *If I had known*. Inversion removes *if* and puts *had* before the subject.",
+"sentence": "had I known about the delay I would have called you",
+"answers": [
+[
+"had I known about the delay I would have called you"
+]
+],
+"display_answer": "Had I known about the delay, I would have called you."
 }
 ]

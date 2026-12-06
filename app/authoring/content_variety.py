@@ -20,7 +20,7 @@ def order(id, skill, level, q, sentence, why, lv=None, alternatives=()):
         'var-cs-b11-order-01': 'If I had a car, I would drive.',
         'var-ct-b12-order-01': 'If I had left earlier, I would have caught the bus.',
         'var-cm-b21-order-01-r2': 'If I had studied medicine, I would be a doctor now.',
-        'var-ca-c11-order-01-r3': 'Had I known about the delay, I would have called you.',
+        'var-ca-c11-order-01-r4': 'Had I known about the delay, I would have called you.',
     }
     question = sentence.split()[0] in {'did', 'have', 'has', 'how', 'could'}
     display = punctuated.get(id, sentence[0].upper() + sentence[1:] + ('?' if question else '.'))
@@ -113,9 +113,10 @@ order('var-cm-b21-order-01-r2', 'cond_mixed', 'B2.1',   # the instruction gave t
       "*If I had studied* imagines a different past decision; *I would be a doctor now* is the result now. *now* can also stand before *a doctor*, and the *if*-part can come second.",
       "*If I had studied* iztēlojas citādu lēmumu pagātnē; *I would be a doctor now* ir rezultāts tagad. *now* var stāvēt arī pirms *a doctor*, un *if* daļa var būt otrā.",
       alternatives=('if I had studied medicine I would now be a doctor', 'I would be a doctor now if I had studied medicine', 'I would now be a doctor if I had studied medicine'))
-order('var-ca-c11-order-01-r3', 'cond_advanced', 'C1.1',
-      'Put the words in order. Start with *Had I*.', 'had I known about the delay I would have called you',
-      '*Had I known* means *If I had known*. Inversion removes *if* and puts *had* before the subject.')
+order('var-ca-c11-order-01-r4', 'cond_advanced', 'C1.1',   # 6 December (learner report): no forced start, both orders are right
+      'Put the words in order.', 'had I known about the delay I would have called you',
+      '*Had I known* means *If I had known*. Inversion removes *if* and puts *had* before the subject. The *had I* part can also come second: *I would have called you had I known about the delay.*',
+      alternatives=('I would have called you had I known about the delay',))
 order('var-rs-b11-order-01-r2', 'rep_statements', 'B1.1',   # no grammar terms in the task (teacher, 6 November)
       'Put the words in order to report what she said.', 'she said that she was tired',
       'Reported later, *I am tired* becomes *she was tired*. *That* can introduce what she said.',

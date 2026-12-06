@@ -1,0 +1,14 @@
+[
+ {
+  "id": "rep1206b-001",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "You are in Riga now, for one month only. Choose the best sentence about your flat.",
+  "options": [
+   "I live in a small flat this month.",
+   "I usually live in a small flat.",
+   "I was living in a small flat this month.",
+   "I'm living in a small flat this month."
+  ]
+ }
+]

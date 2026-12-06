@@ -6666,7 +6666,7 @@ return json_decode(<<<'EF_JSON_END'
 "used_to | mcq | Choose the correct option: At first I hated the food, but now I ___ it. | am used to": "be_used_to",
 "used_to | mcq | Which sentence means the same as 'It is normal for me to live alone'? | I'm used to living alone.": "be_used_to",
 "used_to | mcq | Which sentence is NOT correct? | She is used to get up early.": "be_used_to",
-"used_to | match | Match each sentence with what follows from it. | I used to drink coffee. = but I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.": "be_used_to",
+"used_to | match | Match each sentence with what follows from it. | I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.": "be_used_to",
 "conj_linkers | mcq | Choose the correct option: The flight was late ___ the snow. | because of": "because_of",
 "conj_linkers | mcq | Choose the correct option: The flight was late ___ it was snowing. | because": "because_of",
 "conj_linkers | mcq | Choose the correct option: We arrived late ___ the traffic. | because of": "because_of",

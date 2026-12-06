@@ -3842,9 +3842,9 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 10,
+    "check": 9,
     "use": 6,
-    "learn": 7
+    "learn": 8
    },
    "task_levels": [
     "B2.2"

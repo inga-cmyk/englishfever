@@ -1,0 +1,29 @@
+[
+ {
+  "id": "rep1206-001",
+  "answer": "I'm living in a small flat this month.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1206-002",
+  "answer": "I would have called you had I known about the delay.",
+  "other_correct": "Had I known about the delay, I would have called you.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Two orders work: the inverted 'had I known' clause can come first or second. Both must be accepted, or the task needs a capital letter or a comma card to fix the order.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1206-003",
+  "answer": "I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

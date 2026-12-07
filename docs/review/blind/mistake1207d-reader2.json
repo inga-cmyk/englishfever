@@ -1,0 +1,121 @@
+[
+{
+"id": "mistake1207d-001",
+"answer": [
+"mix",
+"get"
+],
+"other_correct": [
+[
+"mix",
+"will get"
+],
+[
+"mix",
+"'ll get"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction does not say zero (general truth) or first conditional (future), so both tenses are correct; the verb in brackets does not fix the tense. Mixing colours is a general truth, so present/present is the intended one, but will get is also correct English.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207d-002",
+"answer": [
+"don't get",
+"die"
+],
+"other_correct": [
+[
+"do not get",
+"die"
+],
+[
+"don't get",
+"will die"
+],
+[
+"don't get",
+"'ll die"
+],
+[
+"do not get",
+"will die"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction does not say zero (general truth) or first conditional (future), so both tenses are correct; the verb in brackets does not fix the tense. Also don't/do not both accepted; learner may type 'not get' with the negative form unclear.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207d-003",
+"answer": [
+"gets",
+"turns"
+],
+"other_correct": [
+[
+"gets",
+"will turn"
+],
+[
+"gets",
+"'ll turn"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction does not say zero (general truth) or first conditional (future), so both tenses are correct; the verb in brackets does not fix the tense.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207d-004",
+"answer": "If you help me, I'll help you.",
+"other_correct": [
+"If you help me, I will help you.",
+"If you help me, I help you.",
+"I'll help you if you help me.",
+"I will help you if you help me."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Fine, but the original is already nearly in if-form, so little is needed beyond rearranging; order of the two clauses is free, make sure both are accepted.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207d-005",
+"answer": "If you are late, we'll start without you.",
+"other_correct": [
+"If you're late, we'll start without you.",
+"If you are late, we will start without you.",
+"If you're late, we will start without you.",
+"We'll start without you if you are late.",
+"We'll start without you if you're late.",
+"If you are late, we start without you."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Learner must turn the negative imperative into a positive if-clause (Don't be late -> If you are late); fine but accept all contractions and clause orders.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207d-006",
+"answer": "If you don't wear a coat, you'll get cold.",
+"other_correct": [
+"If you do not wear a coat, you will get cold.",
+"If you don't wear a coat, you will get cold.",
+"If you do not wear a coat, you'll get cold.",
+"You'll get cold if you don't wear a coat.",
+"You will get cold if you don't wear a coat.",
+"If you don't wear a coat, you get cold.",
+"If you don't wear a coat, you'll be cold.",
+"If you don't wear a coat, you will be cold."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Must be negative in the if-clause; 'get cold' vs 'be cold'/'catch a cold' are possible variants.",
+"level_problem": "",
+"sense_problem": ""
+}
+]

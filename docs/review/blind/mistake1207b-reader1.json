@@ -1,0 +1,190 @@
+[
+{
+"id": "mistake1207b-001",
+"answer": "If you mix red and blue, you get purple.",
+"other_correct": [
+"If you mix red and blue, they make purple.",
+"If you mix red and blue, you make purple.",
+"If red and blue mix, they make purple.",
+"If red and blue mix, you get purple.",
+"You get purple if you mix red and blue.",
+"If you mix red and blue you get purple."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cue (mix) leaves many correct sentences open (subject, verb after the if-clause, clause order); a typed answer will be marked wrong unfairly unless all are accepted.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-002",
+"answer": "If plants don't have water, they die.",
+"other_correct": [
+"If you don't water plants, they die.",
+"If you don't water them, plants die.",
+"If plants have no water, they die.",
+"If there is no water, plants die.",
+"If plants don't get water, they die.",
+"Plants die if they don't have water.",
+"If a plant doesn't have water, it dies."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cue (water) is ambiguous: noun or verb, so very many correct answers; the intended one is not guessable.",
+"level_problem": "",
+"sense_problem": "Without water is negative: learner must invent the negative, quite hard for A2.2 with such an open cue."
+},
+{
+"id": "mistake1207b-003",
+"answer": "If it gets cold, water turns into ice.",
+"other_correct": [
+"If water gets cold, it turns into ice.",
+"If it gets cold, water becomes ice.",
+"If water gets very cold, it turns into ice.",
+"Water turns into ice if it gets cold.",
+"If it gets cold, water freezes.",
+"If it's cold, water turns into ice."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cue (get) does not show who gets cold (it / water); several correct subjects.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-004",
+"answer": "When the sun comes up, it gets warmer.",
+"other_correct": [
+"It gets warmer when the sun comes up.",
+"When the sun comes up it gets warmer.",
+"When the sun rises, it gets warmer.",
+"When the sun comes up, it becomes warmer.",
+"When the sun comes up, it gets warm.",
+"When the sun comes up, it's warmer."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Phrasal verb 'come up' is a bit hard; 'rises' accepted too.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-005",
+"answer": "If you help me, I'll help you.",
+"other_correct": [
+"If you help me, I will help you.",
+"I'll help you if you help me.",
+"I will help you if you help me.",
+"If you help me, I help you."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "No cue; fine.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-006",
+"answer": "If you are late, we'll start without you.",
+"other_correct": [
+"If you're late, we'll start without you.",
+"If you are late, we will start without you.",
+"We'll start without you if you are late.",
+"If you are late, we start without you.",
+"If you aren't on time, we'll start without you.",
+"If you are late, we are going to start without you."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Needs a negative-to-positive switch (Don't be late -> if you are late); no hint, could confuse A2.2.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-007",
+"answer": "If you don't wear a coat, you'll get cold.",
+"other_correct": [
+"If you don't wear a coat, you will get cold.",
+"If you don't wear a coat, you'll be cold.",
+"If you don't wear a coat, you get cold.",
+"You'll get cold if you don't wear a coat.",
+"If you do not wear a coat, you will get cold."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-008",
+"answer": "If you press this button, the door opens.",
+"other_correct": [
+"If you press this button, the door will open.",
+"If you press this button, the door'll open.",
+"The door opens if you press this button.",
+"If you press this button the door opens."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction 'say the same with if' hides that this is zero conditional while 5-7 are first; fine but answer with 'will open' is also correct, so both must be accepted.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-009",
+"answer": "If you mix red and white, you gets pink.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Learner at A2.2 could plausibly write 'you gets' (3rd person -s overgeneralised); fine."
+},
+{
+"id": "mistake1207b-010",
+"answer": "If you work hard, you'll pass the test.",
+"other_correct": [
+"If you work hard, you will pass the test.",
+"If you work hard, you pass the test.",
+"You'll pass the test if you work hard.",
+"You will pass the test if you work hard."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207b-011",
+"answer": "I was so boring in the long lesson.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'I was so boring' is grammatical English (meaning I was a dull person), so the sentence is not strictly wrong; only intended meaning (bored) makes it wrong. Common learner mistake, but ambiguous without context."
+},
+{
+"id": "mistake1207b-012",
+"answer": "He arrives always late.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Fine, very common learner error."
+},
+{
+"id": "mistake1207b-013",
+"answer": "This book is more better than the film.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'taller than me' is correct (informal, standard British); some teachers prefer 'than I am' but not wrong. Fine."
+},
+{
+"id": "mistake1207b-014",
+"answer": "Although he was ill, he went to work.",
+"other_correct": [
+"He went to work although he was ill.",
+"Although he was ill he went to work.",
+"Although he was sick, he went to work.",
+"Although he was ill, he still went to work."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cue gives nothing; 'although' is rather high for A2.2 but acceptable. Last-clause reversal 'He went to work although he was ill' must be accepted.",
+"level_problem": "'although' is typically B1; A2.2 borderline.",
+"sense_problem": ""
+}
+]

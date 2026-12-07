@@ -334,6 +334,11 @@
 "round": "r21-4",
 "task": "r21-4-043"
 },
+"059f1889c70fa076": {
+"gate_key": "cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will heat ice, it melts.",
+"round": "mistake1207",
+"task": "mistake1207-002"
+},
 "05c6acc21b523096": {
 "gate_key": "cond_zero | B1.1 | mcq | Which sentence is NOT correct? | If metal gets hot, it expand.",
 "round": "r21c",
@@ -398,6 +403,11 @@
 "gate_key": "adv_past | C1 | gap | Write one word in each gap: The smoke alarm ___ off as soon as he ___ the candle underneath it. (go, light) | ",
 "round": "c1-3",
 "task": "c1-3-001"
+},
+"06e041d0e56869a5": {
+"gate_key": "future | A2.2 | mcq | Which sentence is NOT correct? | She going to have a baby.",
+"round": "mistake1207",
+"task": "mistake1207-001"
 },
 "07283149c4a5d237": {
 "gate_key": "past_simple | A2.2 | text | Correct the mistake: We moved to this city before three years. | ",
@@ -1034,6 +1044,11 @@
 "round": "r21-4",
 "task": "r21-4-020"
 },
+"148f06cce98c6178": {
+"gate_key": "present_simple | A2.1 | mcq | Which sentence is NOT correct? | He don't like his new job.",
+"round": "mistake1207",
+"task": "mistake1207-013"
+},
 "1496b3a159fd6663": {
 "gate_key": "more_modals | B1.2 | gap | I ___ so much at the wedding. I felt terrible the next morning. (should / not / drink) | ",
 "round": "r11",
@@ -1103,6 +1118,11 @@
 "gate_key": "present_simple | A2.1 | text | Correct the mistake: My neighbour walk her dog every morning before work. | ",
 "round": "cm-2",
 "task": "cm-2-001"
+},
+"150868ff8b258858": {
+"gate_key": "unreal_time | B1.2 | mcq | Which sentence is NOT correct? | I'd rather to work from home.",
+"round": "mistake1207",
+"task": "mistake1207-036"
 },
 "1514a556aee5ace8": {
 "gate_key": "adv_prep | C1 | mcq | Choose the correct option: Nobody ___ the owner has a key to the safe. | other than",
@@ -1828,6 +1848,11 @@
 "gate_key": "cond_mixed | B2.2 | gap | If I had learned to drive at eighteen, I ___ so much on taxis now. (not / spend) | ",
 "round": "r20b-2",
 "task": "r20b-2-046"
+},
+"246ff8c8dddee562": {
+"gate_key": "past_continuous | A2.2 | mcq | Which sentence is NOT correct? | He were running with his dog.",
+"round": "mistake1207",
+"task": "mistake1207-018"
 },
 "249e9565d7471bcf": {
 "gate_key": "conj_clauses | B2.1 | gap | They walked quietly so as ___ ___ wake the baby. | ",
@@ -4274,6 +4299,11 @@
 "round": "r1",
 "task": "r1-059"
 },
+"5665acf28c517bbc": {
+"gate_key": "past_continuous | A2.2 | mcq | Which sentence is NOT correct? | We was watching a film.",
+"round": "mistake1207",
+"task": "mistake1207-003"
+},
 "569f569830cb22a9": {
 "gate_key": "present_simple | A2.1 | mcq | Choose the correct option: What time ___ you usually finish work? | do",
 "round": "r13",
@@ -4889,6 +4919,11 @@
 "round": "r20-4",
 "task": "r20-4-037"
 },
+"6278cdabf9174f75": {
+"gate_key": "present_continuous | A2.1 | mcq | Which sentence is NOT correct? | She is wait for the bus.",
+"round": "mistake1207",
+"task": "mistake1207-015"
+},
 "6293ec0433a45c28": {
 "gate_key": "modal_verbs | A2.2 | order | Put the words in order to make a question. | could you speak more slowly",
 "round": "r9",
@@ -5183,6 +5218,11 @@
 "gate_key": "agreement | B1.2 | gap | Write *each* or *every*: We tried three new apps for learning Spanish, and ___ of them was useful. | ",
 "round": "r11",
 "task": "r11-083"
+},
+"67a261a1a7faad8d": {
+"gate_key": "past_simple | A2.2 | mcq | Which question is NOT correct? | Did you went to the gym?",
+"round": "mistake1207",
+"task": "mistake1207-017"
 },
 "67a489225b9528c9": {
 "gate_key": "relative_clauses | A2.2 | mcq | Choose the correct option: The bus which ___ to the airport leaves at six. | goes",
@@ -5743,6 +5783,11 @@
 "gate_key": "adv_agree | C1 | gap | The manager, together with two of her assistants, ___ coming to the meeting. (be) | ",
 "round": "c1-6",
 "task": "c1-6-003"
+},
+"712a3ff13f1e0839": {
+"gate_key": "present_simple_passive | A2.2 | mcq | Which sentence is NOT correct? | The boxes is packed by hand.",
+"round": "mistake1207",
+"task": "mistake1207-021"
 },
 "7139dc9b9aba34cd": {
 "gate_key": "cond_third | B2.1 | mcq | Which sentence has a mistake? | If the team has been better prepared, we would have won.",
@@ -6934,6 +6979,11 @@
 "round": "r10",
 "task": "r10-054"
 },
+"8c213d901335ef14": {
+"gate_key": "future | A2.2 | mcq | Which sentence is NOT correct? | Don't worry, I call you tomorrow after work.",
+"round": "mistake1207",
+"task": "mistake1207-005"
+},
 "8c381d300dad2a01": {
 "gate_key": "cond_advanced | B2.2 | write | Write a sentence with 'I wish' or 'If only' about something you regret from last year. | ",
 "round": "r20-2",
@@ -7324,6 +7374,11 @@
 "round": "r20-2",
 "task": "r20-2-021"
 },
+"933e08de40f4ea1c": {
+"gate_key": "dep_prepositions | A2.2 | mcq | Which sentence is NOT correct? | She joined to the team last year.",
+"round": "mistake1207",
+"task": "mistake1207-027"
+},
 "9341533d630b85c5": {
 "gate_key": "more_modals | B1.2 | gap | You ___ me back last night. Your phone was with you all evening! (could / call) | ",
 "round": "r11",
@@ -7343,6 +7398,11 @@
 "gate_key": "adv_present | C1 | mcq | Which sentence has a mistake? | So this man is walking into a café and he orders a glass of milk.",
 "round": "c1-2b",
 "task": "c1-2b-002"
+},
+"938a933c41bf38b9": {
+"gate_key": "dep_prepositions | A2.2 | mcq | Which sentence is NOT correct? | It depends from the weather.",
+"round": "mistake1207",
+"task": "mistake1207-028"
 },
 "93b7176042a59d10": {
 "gate_key": "rep_verbs | B2.2 | mcq | Which sentence is NOT correct? | He suggested to meet on Friday.",
@@ -7869,6 +7929,11 @@
 "round": "r4",
 "task": "r4-015"
 },
+"9d0e75a70863922a": {
+"gate_key": "agreement | A2.1 | mcq | Which sentence is NOT correct? | My friends lives near the school.",
+"round": "mistake1207",
+"task": "mistake1207-029"
+},
 "9d1a5e0fb79aee5b": {
 "gate_key": "more_modals | A2.2 | mcq | Choose the correct option: I'm not sure yet. We ___ go to the beach on Saturday. | might",
 "round": "r1",
@@ -7963,6 +8028,11 @@
 "gate_key": "past_continuous | A2.2 | order | Put the words in order. | she wasn't listening to the teacher",
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
+},
+"9e5b95717d14ae8d": {
+"gate_key": "past_simple | A2.1 | mcq | Which sentence is NOT correct? | She didn't liked the film.",
+"round": "mistake1207",
+"task": "mistake1207-016"
 },
 "9e82c32acc0497ee": {
 "gate_key": "ind_polite | B1.1 | order | Put the words in order. | i wonder why my laptop is so slow",
@@ -8073,6 +8143,11 @@
 "gate_key": "cond_first | A2.2 | order | Put the words in order. | she will be happy if you call her",
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
+},
+"a07ffb25b4b26f4d": {
+"gate_key": "cond_first | A2.2 | mcq | Which sentence is NOT correct? | If we will go by train, we will arrive early.",
+"round": "mistake1207",
+"task": "mistake1207-026"
 },
 "a0a0ac0871cbf967": {
 "gate_key": "cond_advanced | B2.2 | mcq | Choose the correct option: ___ for your help, we would never have finished on time. | But",
@@ -9414,6 +9489,11 @@
 "round": "r11",
 "task": "r11-147"
 },
+"b8cf7af728496b24": {
+"gate_key": "used_to | B1.2 | mcq | Which sentence is NOT correct? | She is used to get up early.",
+"round": "mistake1207",
+"task": "mistake1207-030"
+},
 "b8dade297988ef9b": {
 "gate_key": "ind_advanced | B2.2 | text | Join the sentences, using *to*: She didn't know. Who should she ask? | ",
 "round": "r20-5",
@@ -9433,6 +9513,11 @@
 "gate_key": "conj_clauses | A2.2 | order | Put the words in order. | he uses his phone to pay for everything",
 "round": "r13",
 "task": "r13-132"
+},
+"b93cc17e4a06e2e4": {
+"gate_key": "present_perfect | A2.2 | mcq | Which sentence is NOT correct? | I have seen that film last week.",
+"round": "mistake1207",
+"task": "mistake1207-004"
 },
 "b95debe3e25b89cb": {
 "gate_key": "articles | A2.1 | gap | In big cities, ___ are often faster than cars. (bike) | ",
@@ -10024,6 +10109,11 @@
 "round": "r21b-2",
 "task": "r21b-2-050"
 },
+"c5aeaa15afad5083": {
+"gate_key": "future | A2.1 | mcq | Which sentence is NOT correct? | He going to play tennis tomorrow.",
+"round": "mistake1207",
+"task": "mistake1207-020"
+},
 "c60ef4894e52b88d": {
 "gate_key": "modal_verbs | B1.1 | mcq | Choose the correct option: I ___ finish the report before the meeting yesterday. | had to",
 "round": "r21-5",
@@ -10318,6 +10408,11 @@
 "gate_key": "verb_patterns | A2.1 | gap | My grandma loves ___ photos to the family. | ",
 "round": "r14",
 "task": "r14-003"
+},
+"cb85f1d42f14e896": {
+"gate_key": "present_perfect | A2.2 | mcq | Which sentence is NOT correct? | I have been to Spain last year.",
+"round": "mistake1207",
+"task": "mistake1207-019"
 },
 "cbb38199c55eeb8f": {
 "gate_key": "ind_polite | B1.1 | write | You want to join an evening Italian course at a language school, but the website shows no start date. Write one polite question to the school. | ",
@@ -10768,6 +10863,11 @@
 "gate_key": "ind_advanced | B2.2 | text | Say it shorter with *to*: Can you tell me how I can get to the museum? | ",
 "round": "r20-2",
 "task": "r20-2-038"
+},
+"d2c42995c6108001": {
+"gate_key": "indefinite_pronouns | A2.2 | mcq | Which sentence is NOT correct? | She didn't say nothing.",
+"round": "mistake1207",
+"task": "mistake1207-033"
 },
 "d2fce75941f26596": {
 "gate_key": "past_continuous | B1.2 | mcq | Which sentence is NOT correct? | We are going to stay longer last summer, but the hotel was full.",
@@ -11879,6 +11979,11 @@
 "round": "r21-3",
 "task": "r21-3-011"
 },
+"e709222d050110c1": {
+"gate_key": "present_simple | A2.2 | mcq | Which question is NOT correct? | Where does your brother works?",
+"round": "mistake1207",
+"task": "mistake1207-014"
+},
 "e72c740319611881": {
 "gate_key": "adv_art_time | C1 | mcq | Choose the correct option: It's been ___ long morning, and it's only half past ten. | a",
 "round": "art234-final",
@@ -12508,6 +12613,11 @@
 "gate_key": "relative_clauses | A2.2 | match | Match each beginning with its ending. | A baker is a person = who makes bread. ; A fridge is a machine = which keeps food cold. ; A tourist is someone = who travels for fun. ; A map is a drawing = which shows roads and towns.",
 "round": "r1b",
 "task": "r1b-010"
+},
+"f30bdcc8e33d3bc0": {
+"gate_key": "past_simple_passive | A2.2 | mcq | Which sentence is NOT correct? | The castle was build in 1200.",
+"round": "mistake1207",
+"task": "mistake1207-022"
 },
 "f366fcdd6263915f": {
 "gate_key": "adv_art_one | B2.2 | gap | The minister made ___ U-turn: it was ___ one-off decision, she said. | ",

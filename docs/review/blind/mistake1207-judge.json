@@ -1,0 +1,316 @@
+[
+ {
+  "task": "mistake1207-004",
+  "src": "a2-big-1.csv:100",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Believable A2 mistake (present perfect + finished time); the overlap with 019 is across two files and both are valid; three right sentences differ."
+ },
+ {
+  "task": "mistake1207-006",
+  "src": "a2-big-1.csv:213",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "q": "Say the same with *if*: Red and blue make purple. (mix)",
+   "answers": [
+    "If you mix red and blue, you get purple.",
+    "You get purple if you mix red and blue.",
+    "If you mix blue and red, you get purple.",
+    "You get purple if you mix blue and red.",
+    "If you mix red and blue, they make purple.",
+    "They make purple if you mix red and blue.",
+    "If you mix red and blue, it makes purple.",
+    "It makes purple if you mix red and blue.",
+    "If you mix red and blue, you'll get purple.",
+    "You'll get purple if you mix red and blue.",
+    "If red and blue are mixed, they make purple.",
+    "They make purple if red and blue are mixed.",
+    "If you mix red and blue, you make purple.",
+    "You make purple if you mix red and blue."
+   ]
+  },
+  "reason": "No verb given, so the verb had to be guessed; give (mix) and accept the natural results, including will and the passive."
+ },
+ {
+  "task": "mistake1207-007",
+  "src": "a2-big-1.csv:214",
+  "decision": "add_answers",
+  "add_answers": [
+   "If plants don't have water, they die.",
+   "They die if plants don't have water.",
+   "If plants have no water, they die.",
+   "They die if plants have no water.",
+   "If plants don't get any water, they die.",
+   "They die if plants don't get any water.",
+   "If plants get no water, they die.",
+   "They die if plants get no water.",
+   "If a plant doesn't get water, it dies.",
+   "It dies if a plant doesn't get water.",
+   "If you don't give plants water, they die.",
+   "They die if you don't give plants water.",
+   "If there is no water, plants die.",
+   "Plants die if there is no water.",
+   "Plants die if they don't get water."
+  ],
+  "new": null,
+  "reason": "All reader answers are correct English with the same meaning; the set is finite."
+ },
+ {
+  "task": "mistake1207-008",
+  "src": "a2-big-1.csv:215",
+  "decision": "add_answers",
+  "add_answers": [
+   "If it gets cold, water becomes ice.",
+   "Water becomes ice if it gets cold.",
+   "If the water gets cold, it turns into ice.",
+   "It turns into ice if the water gets cold.",
+   "If it gets cold, water turns to ice.",
+   "Water turns to ice if it gets cold.",
+   "If it gets cold, water will turn into ice.",
+   "Water will turn into ice if it gets cold.",
+   "If it's cold, water turns into ice.",
+   "Water turns into ice if it's cold.",
+   "If the weather gets cold, water turns into ice.",
+   "Water turns into ice if the weather gets cold.",
+   "If it gets cold, water freezes.",
+   "Water freezes if it gets cold."
+  ],
+  "new": null,
+  "reason": "Correct English, same meaning; 'freezes'/'becomes' are fine."
+ },
+ {
+  "task": "mistake1207-009",
+  "src": "a2-big-1.csv:228",
+  "decision": "add_answers",
+  "add_answers": [
+   "When the sun rises, it gets warmer.",
+   "It gets warmer when the sun rises.",
+   "When the sun comes up, it gets warm.",
+   "It gets warm when the sun comes up.",
+   "When the sun comes up, it becomes warmer.",
+   "It becomes warmer when the sun comes up.",
+   "When the sun comes up, it's warmer.",
+   "It's warmer when the sun comes up."
+  ],
+  "new": null,
+  "reason": "Correct English, same meaning ('it gets warm' slightly different but fine)."
+ },
+ {
+  "task": "mistake1207-010",
+  "src": "a2-big-1.csv:248",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you help me, I help you.",
+   "I help you if you help me."
+  ],
+  "new": null,
+  "reason": "Present in both halves is correct English (a general deal); accept with note: 'I'll help you' is the usual promise. Level is the teacher's decision."
+ },
+ {
+  "task": "mistake1207-011",
+  "src": "a2-big-1.csv:249",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you're not on time, we'll start without you.",
+   "We'll start without you if you're not on time.",
+   "If you aren't on time, we'll start without you.",
+   "We'll start without you if you aren't on time.",
+   "If you don't come on time, we'll start without you.",
+   "We'll start without you if you don't come on time.",
+   "If you're late, we start without you.",
+   "We start without you if you're late."
+  ],
+  "new": null,
+  "reason": "Correct English, same meaning; present 'we start' accepted with note (will is usual for this one meeting). Level is the teacher's decision."
+ },
+ {
+  "task": "mistake1207-012",
+  "src": "a2-big-1.csv:262",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you don't wear a coat, you'll be cold.",
+   "You'll be cold if you don't wear a coat.",
+   "If you don't wear a coat, you'll feel cold.",
+   "You'll feel cold if you don't wear a coat.",
+   "If you don't put on a coat, you'll get cold.",
+   "You'll get cold if you don't put on a coat.",
+   "If you don't put a coat on, you'll get cold.",
+   "You'll get cold if you don't put a coat on.",
+   "If you don't wear a coat, you'll catch a cold.",
+   "You'll catch a cold if you don't wear a coat."
+  ],
+  "new": null,
+  "reason": "Correct English; 'catch a cold' accepted with note (it means get ill, not feel cold)."
+ },
+ {
+  "task": "mistake1207-015",
+  "src": "a2-extras-1.csv:29",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "'is wait' (be + bare verb, -ing left out) is a frequent real A2.1 mistake of Latvian learners."
+ },
+ {
+  "task": "mistake1207-019",
+  "src": "a2-extras-1.csv:70",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Same as 004: a real mistake; the two tasks are in different files and use different sentences."
+ },
+ {
+  "task": "mistake1207-021",
+  "src": "a2-extras-1.csv:94",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Plural subject + 'is' in the passive is a real mistake; passive at A2.2 is the teacher's decision."
+ },
+ {
+  "task": "mistake1207-022",
+  "src": "a2-extras-1.csv:103",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "'was build' (base form for 3rd form) is one of the commonest passive mistakes; level is the teacher's decision."
+ },
+ {
+  "task": "mistake1207-023",
+  "src": "a2-extras-1.csv:109",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you press this button, the door will open.",
+   "The door will open if you press this button.",
+   "If you push this button, the door opens.",
+   "The door opens if you push this button.",
+   "If you push this button, the door will open.",
+   "The door will open if you push this button.",
+   "If this button is pressed, the door opens.",
+   "The door opens if this button is pressed."
+  ],
+  "new": null,
+  "reason": "Correct English, same meaning."
+ },
+ {
+  "task": "mistake1207-024",
+  "src": "a2-extras-1.csv:110",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "correct": "If you mix red and white, you gets pink.",
+   "wrong": [
+    "If you heat water, it boils.",
+    "If I drink coffee at night, I can't sleep.",
+    "If it rains, we stay at home."
+   ]
+  },
+  "reason": "Three right sentences were near-copies of the wrong one (colour mixing, same frame); now three different situations."
+ },
+ {
+  "task": "mistake1207-025",
+  "src": "a2-extras-1.csv:116",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you work hard, you pass the test.",
+   "You pass the test if you work hard."
+  ],
+  "new": null,
+  "reason": "Present 'you pass' is correct English, accepted with note. 'study hard' changes the content (rewrite keeps the content, r21d-005), not added."
+ },
+ {
+  "task": "mistake1207-027",
+  "src": "a2-mistakes-1.csv:9",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "'joined to the team' is a real Latvian learner mistake (pievienoties + preposition); words are everyday."
+ },
+ {
+  "task": "mistake1207-028",
+  "src": "a2-mistakes-1.csv:10",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "'depends from' is a classic Latvian learner mistake (atkarīgs no)."
+ },
+ {
+  "task": "mistake1207-029",
+  "src": "a2-mistakes-1.csv:39",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Plural subject + -s is a real A2.1 mistake; repeating a point across tasks is fine."
+ },
+ {
+  "task": "mistake1207-031",
+  "src": "b1-new-4.csv:197",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "correct": "I was so boring in the long lesson.",
+   "wrong": [
+    "I was really tired after the trip.",
+    "The film was very exciting.",
+    "Are you interested in art?"
+   ]
+  },
+  "reason": "'found the museum bored' is above the frame learners use; the real mistake is 'I was boring' for 'bored'."
+ },
+ {
+  "task": "mistake1207-032",
+  "src": "b1-new-5.csv:69",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "correct": "He arrives always late.",
+   "wrong": [
+    "She never drinks coffee.",
+    "We usually eat at seven.",
+    "I am often tired in the evening."
+   ]
+  },
+  "reason": "'He late always arrives' is a scramble nobody writes; the real mistake is the adverb after the verb."
+ },
+ {
+  "task": "mistake1207-033",
+  "src": "b1-new-5.csv:156",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Double negative is a real mistake (Latvian uses it: neko neteica); level is the teacher's decision."
+ },
+ {
+  "task": "mistake1207-034",
+  "src": "comparison-1.csv:21",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "correct": "This book is more better than the film.",
+   "wrong": [
+    "My brother is taller than me.",
+    "It's the best café in town.",
+    "This bag is as heavy as that one."
+   ]
+  },
+  "reason": "'the more interesting book in the shop' can be defended; use a mistake learners really make (double comparative)."
+ },
+ {
+  "task": "mistake1207-035",
+  "src": "conjunctions-1.csv:48",
+  "decision": "add_answers",
+  "add_answers": [
+   "Although he felt ill, he went to work.",
+   "He went to work although he felt ill.",
+   "Although he was sick, he went to work.",
+   "He went to work although he was sick.",
+   "Though he was ill, he went to work.",
+   "He went to work though he was ill.",
+   "Even though he was ill, he went to work.",
+   "He went to work even though he was ill."
+  ],
+  "new": null,
+  "reason": "Correct English, same meaning. The change (drop but, move although) is the task; 'Say the same' is exempt from the copy gate. Level is the teacher's decision."
+ }
+]

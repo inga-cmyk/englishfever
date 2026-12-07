@@ -1,0 +1,120 @@
+[
+ {
+  "id": "mistake1207b-001",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Red and blue make purple. (mix)",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-002",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Plants die without water. (water)",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-003",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: In the cold, water turns into ice. (get)",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-004",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *when*: After sunrise, it gets warmer. (the sun / come up)",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-005",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Help me and I'll help you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-006",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Don't be late, or we'll start without you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-007",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Wear a coat, or you'll get cold.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-008",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Press this button and the door opens.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-009",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "If you heat water, it boils.",
+   "If I drink coffee at night, I can't sleep.",
+   "If it rains, we stay at home.",
+   "If you mix red and white, you gets pink."
+  ]
+ },
+ {
+  "id": "mistake1207b-010",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Work hard and you'll pass the test.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207b-011",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "Are you interested in art?",
+   "I was so boring in the long lesson.",
+   "The film was very exciting.",
+   "I was really tired after the trip."
+  ]
+ },
+ {
+  "id": "mistake1207b-012",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "He arrives always late.",
+   "She never drinks coffee.",
+   "We usually eat at seven.",
+   "I am often tired in the evening."
+  ]
+ },
+ {
+  "id": "mistake1207b-013",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "My brother is taller than me.",
+   "This book is more better than the film.",
+   "This bag is as heavy as that one.",
+   "It's the best café in town."
+  ]
+ },
+ {
+  "id": "mistake1207b-014",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *although*: He was ill, but he went to work.",
+  "note": "the learner types a whole sentence"
+ }
+]

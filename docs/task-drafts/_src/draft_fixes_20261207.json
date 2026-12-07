@@ -43,8 +43,8 @@
    ],
    "line": 213,
    "set": {
-    "3": "Say the same with *if*: Red and blue make purple.",
-    "4": "If you mix red and blue, you get purple. | You get purple if you mix red and blue. | If you mix blue and red, you get purple. | If you mix red and blue, it makes purple. | If you mix red and blue, they make purple.",
+    "3": "Say the same with *if*: Red and blue make purple. (mix)",
+    "4": "If you mix red and blue, you get purple. | You get purple if you mix red and blue. | If you mix blue and red, you get purple. | You get purple if you mix blue and red. | If you mix red and blue, they make purple. | They make purple if you mix red and blue. | If you mix red and blue, it makes purple. | It makes purple if you mix red and blue. | If you mix red and blue, you'll get purple. | You'll get purple if you mix red and blue. | If red and blue are mixed, they make purple. | They make purple if red and blue are mixed. | If you mix red and blue, you make purple. | You make purple if you mix red and blue.",
     "9": "Join with if: You mix red and blue. You get purple."
    }
   },
@@ -57,7 +57,7 @@
    "line": 214,
    "set": {
     "3": "Say the same with *if*: Plants die without water. (water)",
-    "4": "If you don't water plants, they die. | Plants die if you don't water them. | If you don't water them, plants die. | If plants don't get water, they die.",
+    "4": "If you don't water plants, they die. | Plants die if you don't water them. | If you don't water them, plants die. | If plants don't get water, they die. | If plants don't have water, they die. | They die if plants don't have water. | If plants have no water, they die. | They die if plants have no water. | If plants don't get any water, they die. | They die if plants don't get any water. | If plants get no water, they die. | They die if plants get no water. | If a plant doesn't get water, it dies. | It dies if a plant doesn't get water. | If you don't give plants water, they die. | They die if you don't give plants water. | If there is no water, plants die. | Plants die if there is no water. | Plants die if they don't get water.",
     "9": "Join with if: You don't water plants. They die."
    }
   },
@@ -70,7 +70,7 @@
    "line": 215,
    "set": {
     "3": "Say the same with *if*: In the cold, water turns into ice. (get)",
-    "4": "If it gets cold, water turns into ice. | Water turns into ice if it gets cold. | If water gets cold, it turns into ice.",
+    "4": "If it gets cold, water turns into ice. | Water turns into ice if it gets cold. | If water gets cold, it turns into ice. | If it gets cold, water becomes ice. | Water becomes ice if it gets cold. | If the water gets cold, it turns into ice. | It turns into ice if the water gets cold. | If it gets cold, water turns to ice. | Water turns to ice if it gets cold. | If it gets cold, water will turn into ice. | Water will turn into ice if it gets cold. | If it's cold, water turns into ice. | Water turns into ice if it's cold. | If the weather gets cold, water turns into ice. | Water turns into ice if the weather gets cold. | If it gets cold, water freezes. | Water freezes if it gets cold.",
     "9": "Join with if: It gets cold. Water turns into ice."
    }
   },
@@ -83,7 +83,7 @@
    "line": 228,
    "set": {
     "3": "Say the same with *when*: After sunrise, it gets warmer. (the sun / come up)",
-    "4": "When the sun comes up, it gets warmer. | It gets warmer when the sun comes up.",
+    "4": "When the sun comes up, it gets warmer. | It gets warmer when the sun comes up. | When the sun rises, it gets warmer. | It gets warmer when the sun rises. | When the sun comes up, it gets warm. | It gets warm when the sun comes up. | When the sun comes up, it becomes warmer. | It becomes warmer when the sun comes up. | When the sun comes up, it's warmer. | It's warmer when the sun comes up.",
     "9": "Join with when: The sun comes up. It gets warmer."
    }
   },
@@ -96,8 +96,9 @@
    "line": 248,
    "set": {
     "3": "Say the same with *if*: Help me and I'll help you.",
-    "4": "If you help me, I'll help you. | I'll help you if you help me.",
-    "9": "Join with if: You help me. I will help you."
+    "4": "If you help me, I'll help you. | I'll help you if you help me. | If you help me, I help you. | I help you if you help me.",
+    "9": "Join with if: You help me. I will help you.",
+    "13": "If you help me, I help you. :: Correct too. *I'll help you* is the usual promise; the present makes it a general deal. :: Arī pareizi. *I'll help you* ir parastais solījums; tagadne padara to par vispārēju vienošanos."
    }
   },
   {
@@ -109,8 +110,9 @@
    "line": 249,
    "set": {
     "3": "Say the same with *if*: Don't be late, or we'll start without you.",
-    "4": "If you're late, we'll start without you. | We'll start without you if you're late.",
-    "9": "Join with if: You are late. We will start without you."
+    "4": "If you're late, we'll start without you. | We'll start without you if you're late. | If you're not on time, we'll start without you. | We'll start without you if you're not on time. | If you aren't on time, we'll start without you. | We'll start without you if you aren't on time. | If you don't come on time, we'll start without you. | We'll start without you if you don't come on time. | If you're late, we start without you. | We start without you if you're late.",
+    "9": "Join with if: You are late. We will start without you.",
+    "13": "If you're late, we start without you. :: Correct too as a general rule. For this one meeting *we'll start* is usual. :: Arī pareizi kā vispārējs noteikums. Šai vienai tikšanās reizei parasti saka *we'll start*."
    }
   },
   {
@@ -122,8 +124,9 @@
    "line": 262,
    "set": {
     "3": "Say the same with *if*: Wear a coat, or you'll get cold.",
-    "4": "If you don't wear a coat, you'll get cold. | You'll get cold if you don't wear a coat.",
-    "9": "Join with if: You are ill. You will stay at home."
+    "4": "If you don't wear a coat, you'll get cold. | You'll get cold if you don't wear a coat. | If you don't wear a coat, you'll be cold. | You'll be cold if you don't wear a coat. | If you don't wear a coat, you'll feel cold. | You'll feel cold if you don't wear a coat. | If you don't put on a coat, you'll get cold. | You'll get cold if you don't put on a coat. | If you don't put a coat on, you'll get cold. | You'll get cold if you don't put a coat on. | If you don't wear a coat, you'll catch a cold. | You'll catch a cold if you don't wear a coat.",
+    "9": "Join with if: You are ill. You will stay at home.",
+    "13": "If you don't wear a coat, you'll catch a cold. :: Correct too, but *catch a cold* means you get ill, not only that you feel cold. :: Arī pareizi, bet *catch a cold* nozīmē saslimt, ne tikai sajust aukstumu."
    }
   }
  ],
@@ -246,7 +249,7 @@
    ],
    "line": 110,
    "set": {
-    "5": "If you heat water, it boils. | If you mix blue and yellow, you get green. | When you mix black and white, you get grey."
+    "5": "If you heat water, it boils. | If I drink coffee at night, I can't sleep. | If it rains, we stay at home."
    }
   },
   {
@@ -269,7 +272,7 @@
    "line": 109,
    "set": {
     "3": "Say the same with *if*: Press this button and the door opens.",
-    "4": "If you press this button, the door opens. | The door opens if you press this button.",
+    "4": "If you press this button, the door opens. | The door opens if you press this button. | If you press this button, the door will open. | The door will open if you press this button. | If you push this button, the door opens. | The door opens if you push this button. | If you push this button, the door will open. | The door will open if you push this button. | If this button is pressed, the door opens. | The door opens if this button is pressed.",
     "9": "Join with If: You press this button. The door opens."
    }
   },
@@ -282,8 +285,9 @@
    "line": 116,
    "set": {
     "3": "Say the same with *if*: Work hard and you'll pass the test.",
-    "4": "If you work hard, you'll pass the test. | You'll pass the test if you work hard.",
-    "9": "Join with If: You work hard. You will pass the test."
+    "4": "If you work hard, you'll pass the test. | You'll pass the test if you work hard. | If you work hard, you pass the test. | You pass the test if you work hard.",
+    "9": "Join with If: You work hard. You will pass the test.",
+    "13": "If you work hard, you pass the test. :: Correct too as a general rule. For one test *you'll pass* is usual. :: Arī pareizi kā vispārējs noteikums. Vienam testam parasti saka *you'll pass*."
    }
   }
  ],
@@ -344,7 +348,9 @@
    ],
    "line": 197,
    "set": {
-    "5": "I was really tired after the trip. | The film was very exciting. | Are you interested in art?"
+    "5": "I was really tired after the trip. | The film was very exciting. | Are you interested in art?",
+    "4": "I was so boring in the long lesson.",
+    "9": "The children found the museum bored."
    }
   }
  ],
@@ -357,7 +363,9 @@
    ],
    "line": 69,
    "set": {
-    "5": "She never drinks coffee. | We usually eat at seven. | I am often tired in the evening."
+    "5": "She never drinks coffee. | We usually eat at seven. | I am often tired in the evening.",
+    "4": "He arrives always late.",
+    "9": "He late always arrives."
    }
   },
   {
@@ -381,7 +389,9 @@
    ],
    "line": 21,
    "set": {
-    "5": "My brother is taller than me. | It's the best café in town. | This bag is as heavy as that one."
+    "5": "My brother is taller than me. | It's the best café in town. | This bag is as heavy as that one.",
+    "4": "This book is more better than the film.",
+    "9": "This is the more interesting book in the shop."
    }
   }
  ],
@@ -408,7 +418,7 @@
    "line": 48,
    "set": {
     "3": "Say the same with *although*: He was ill, but he went to work.",
-    "4": "Although he was ill, he went to work. | He went to work although he was ill.",
+    "4": "Although he was ill, he went to work. | He went to work although he was ill. | Although he felt ill, he went to work. | He went to work although he felt ill. | Although he was sick, he went to work. | He went to work although he was sick. | Though he was ill, he went to work. | He went to work though he was ill. | Even though he was ill, he went to work. | He went to work even though he was ill.",
     "9": "Join with *although*: He was ill. He went to work."
    }
   }

@@ -1,0 +1,165 @@
+[
+ {
+  "task": "mistake1207b-001",
+  "src": "a2-big-1.csv:213",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "q": "Say the same with *if*: Red and blue make purple. Start with *If you mix*:",
+   "answers": [
+    "If you mix red and blue, you get purple.",
+    "If you mix blue and red, you get purple.",
+    "If you mix red with blue, you get purple.",
+    "If you mix red and blue, you'll get purple.",
+    "If you mix red and blue, they make purple.",
+    "If you mix red and blue, it makes purple.",
+    "If you mix red and blue, you make purple."
+   ]
+  },
+  "reason": "Readers keep finding new subjects; a given start fixes the subject and order, leaving a small set."
+ },
+ {
+  "task": "mistake1207b-002",
+  "src": "a2-big-1.csv:214",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "q": "Say the same with *if*: Plants die without water. Start with *If plants don't*:",
+   "answers": [
+    "If plants don't get water, they die.",
+    "If plants don't have water, they die.",
+    "If plants don't get any water, they die.",
+    "If plants don't have any water, they die.",
+    "If plants don't get water, they'll die.",
+    "If plants don't have water, they'll die."
+   ]
+  },
+  "reason": "'(water)' was ambiguous (noun or verb); the start fixes subject and the negative frame, the learner adds the verb and result."
+ },
+ {
+  "task": "mistake1207b-003",
+  "src": "a2-big-1.csv:215",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "q": "Say the same with *if*: In the cold, water turns into ice. Start with *If water*:",
+   "answers": [
+    "If water gets cold, it turns into ice.",
+    "If water gets very cold, it turns into ice.",
+    "If water gets cold, it turns to ice.",
+    "If water gets cold, it becomes ice.",
+    "If water gets cold, it freezes.",
+    "If water gets cold, it will turn into ice.",
+    "If water is cold, it turns into ice."
+   ]
+  },
+  "reason": "The subject of 'get' was open; the start fixes it."
+ },
+ {
+  "task": "mistake1207b-004",
+  "src": "a2-big-1.csv:228",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "No new answer; 'rises' is already accepted."
+ },
+ {
+  "task": "mistake1207b-005",
+  "src": "a2-big-1.csv:248",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you will help me, I'll help you.",
+   "I'll help you if you will help me."
+  ],
+  "new": null,
+  "reason": "'If you will help me' is correct English (will = are willing); accept with note that 'If you help me' is the usual form."
+ },
+ {
+  "task": "mistake1207b-006",
+  "src": "a2-big-1.csv:249",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you're late, we're going to start without you.",
+   "We're going to start without you if you're late."
+  ],
+  "new": null,
+  "reason": "'going to' is correct with the same meaning."
+ },
+ {
+  "task": "mistake1207b-007",
+  "src": "a2-big-1.csv:262",
+  "decision": "add_answers",
+  "add_answers": [
+   "If you don't wear a coat, you get cold.",
+   "You get cold if you don't wear a coat."
+  ],
+  "new": null,
+  "reason": "Present result is correct English (general truth); accept with note."
+ },
+ {
+  "task": "mistake1207b-008",
+  "src": "a2-extras-1.csv:109",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Both 'opens' and 'will open' are already accepted."
+ },
+ {
+  "task": "mistake1207b-009",
+  "src": "a2-extras-1.csv:110",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Both readers: believable mistake, fine."
+ },
+ {
+  "task": "mistake1207b-010",
+  "src": "a2-extras-1.csv:116",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "'study hard' changes the content; a rewrite keeps the content (r21d-005)."
+ },
+ {
+  "task": "mistake1207b-011",
+  "src": "b1-new-4.csv:197",
+  "decision": "rewrite",
+  "add_answers": [],
+  "new": {
+   "correct": "I was boring with the long lesson.",
+   "wrong": [
+    "I was really tired after the trip.",
+    "The film was very exciting.",
+    "Are you interested in art?"
+   ]
+  },
+  "reason": "'I was so boring' is grammatical (I was dull), so it cannot be the wrong sentence. 'boring with' is wrong in any meaning and is the -ed/-ing mistake learners make."
+ },
+ {
+  "task": "mistake1207b-012",
+  "src": "b1-new-5.csv:69",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Reader confirms a very common learner mistake."
+ },
+ {
+  "task": "mistake1207b-013",
+  "src": "comparison-1.csv:21",
+  "decision": "keep",
+  "add_answers": [],
+  "new": null,
+  "reason": "Both readers fine; 'taller than me' is standard."
+ },
+ {
+  "task": "mistake1207b-014",
+  "src": "conjunctions-1.csv:48",
+  "decision": "add_answers",
+  "add_answers": [
+   "Although he was ill, he still went to work.",
+   "He still went to work although he was ill."
+  ],
+  "new": null,
+  "reason": "Adding 'still' is correct and keeps the meaning. Level is the teacher's decision."
+ }
+]

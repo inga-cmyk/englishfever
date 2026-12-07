@@ -404,6 +404,11 @@
 "round": "c1-3",
 "task": "c1-3-001"
 },
+"0690294aa6ae1d49": {
+"gate_key": "adverbs | A2.2 | mcq | Which sentence is NOT correct? | He arrives always late.",
+"round": "mistake1207b",
+"task": "mistake1207b-012"
+},
 "06e041d0e56869a5": {
 "gate_key": "future | A2.2 | mcq | Which sentence is NOT correct? | She going to have a baby.",
 "round": "mistake1207",
@@ -5699,6 +5704,11 @@
 "round": "r9",
 "task": "r9-162"
 },
+"7028391828be9946": {
+"gate_key": "cond_zero | A2.2 | text | Say the same with *when*: After sunrise, it gets warmer. (the sun / come up) | ",
+"round": "mistake1207b",
+"task": "mistake1207b-004"
+},
 "702a69e769a73911": {
 "gate_key": "adv_art_names | C1 | match | Match each sentence with its meaning. | There's a Mr Brown at the door. = someone I don't know ; The Browns are here. = Mr and Mrs Brown ; Is that the Mr Brown? = the famous one",
 "round": "art234-final",
@@ -7113,6 +7123,11 @@
 "gate_key": "rep_questions | B2.2 | mcq | Which sentence is NOT correct? | She asked me whether or not did I agree.",
 "round": "r20b-3",
 "task": "r20b-3-008"
+},
+"8e65aea5b73c3290": {
+"gate_key": "cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you mix red and white, you gets pink.",
+"round": "mistake1207b",
+"task": "mistake1207b-009"
 },
 "8e77477bbd944788": {
 "gate_key": "cond_advanced | B2.2 | gap | ___ she ___ earlier, she would have caught the train. | ",
@@ -10179,6 +10194,11 @@
 "round": "r13",
 "task": "r13-077"
 },
+"c759c33175eed5e0": {
+"gate_key": "cond_first | A2.2 | text | Say the same with *if*: Work hard and you'll pass the test. | ",
+"round": "mistake1207b",
+"task": "mistake1207b-010"
+},
 "c7a1cbc95abff507": {
 "gate_key": "present_continuous | B1.2 | gap | My phone ___ constantly ___ me to update my apps, and I keep ignoring it. | ",
 "round": "r11",
@@ -12754,6 +12774,11 @@
 "round": "r11",
 "task": "r11-052"
 },
+"f63eeda8b40a6d78": {
+"gate_key": "comparison | A2.2 | mcq | Which sentence is NOT correct? | This book is more better than the film.",
+"round": "mistake1207b",
+"task": "mistake1207b-013"
+},
 "f67ae93c6a74fdca": {
 "gate_key": "adv_order | C1 | text | Put the focus on *the noise*. Start with *What*: The noise really annoys me. | ",
 "round": "c1-12",
@@ -13198,6 +13223,11 @@
 "gate_key": "quantity | B1.1 | mcq | Choose the correct option: I can't concentrate. There are ___ people here. | too many",
 "round": "r21-2",
 "task": "r21-2-058"
+},
+"ff0fe9cda1e26af4": {
+"gate_key": "cond_zero | A2.2 | text | Say the same with *if*: Press this button and the door opens. | ",
+"round": "mistake1207b",
+"task": "mistake1207b-008"
 },
 "ff35d74d99a6726e": {
 "gate_key": "present_continuous | B1.1 | mcq | Which sentence is NOT correct? | I'm not understanding the instructions.",

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "mistake1207c-001",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Red and blue make purple. Start with *If you mix*:",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207c-002",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Plants die without water. Start with *If plants don't*:",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207c-003",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: In the cold, water turns into ice. Start with *If water*:",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207c-004",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Help me and I'll help you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207c-005",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Don't be late, or we'll start without you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207c-006",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Wear a coat, or you'll get cold.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207c-007",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I was really tired after the trip.",
+   "The film was very exciting.",
+   "Are you interested in art?",
+   "I was boring with the long lesson."
+  ]
+ },
+ {
+  "id": "mistake1207c-008",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *although*: He was ill, but he went to work.",
+  "note": "the learner types a whole sentence"
+ }
+]

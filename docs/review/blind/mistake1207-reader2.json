@@ -1,0 +1,406 @@
+[
+{
+"id": "mistake1207-001",
+"answer": "She going to have a baby.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-002",
+"answer": "If you will heat ice, it melts.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-003",
+"answer": "We was watching a film.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-004",
+"answer": "I have seen that film last week.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-005",
+"answer": "Don't worry, I call you tomorrow after work.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-006",
+"answer": "If you mix red and blue, you get purple.",
+"other_correct": [
+"If you mix red and blue, it makes purple.",
+"If you mix red and blue, they make purple.",
+"If you put red and blue together, you get purple.",
+"If red and blue are mixed, they make purple.",
+"If red and blue mix, they make purple.",
+"If you mix blue and red, you get purple."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open task: the source sentence has no verb to copy (mix/put together/get), so many correct sentences are possible; the checker cannot predict them all. 'Say the same' is unnatural, and the learner must invent the verb.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-007",
+"answer": [
+"If plants don't get water, they die."
+],
+"other_correct": [
+[
+"If plants don't have water, they die."
+],
+[
+"If plants have no water, they die."
+],
+[
+"If plants don't get any water, they die."
+],
+[
+"If there is no water, plants die."
+],
+[
+"If you don't give plants water, they die."
+],
+[
+"If a plant doesn't get water, it dies."
+],
+[
+"Plants die if they don't get water."
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "The cue '(water)' does not say which verb to use (get/have/give); many answers fit. Learner must also remember to make it negative.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-008",
+"answer": "If it gets cold, water turns into ice.",
+"other_correct": [
+"If it's cold, water turns into ice.",
+"If water gets cold, it turns into ice.",
+"If the weather gets cold, water turns into ice.",
+"If it gets cold, water freezes.",
+"If it gets cold, water turns to ice.",
+"Water turns into ice if it gets cold.",
+"If it gets cold, water will turn into ice."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "The cue (get) is clear, but 'it' vs 'water' as subject both work.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-009",
+"answer": "When the sun comes up, it gets warmer.",
+"other_correct": [
+"When the sun comes up, it becomes warmer.",
+"When the sun comes up, it gets warm.",
+"It gets warmer when the sun comes up.",
+"When the sun comes up, it's warmer.",
+"When the sun comes up, it gets warmer."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'comes up' for sunrise is natural; fine for A2.2.",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-010",
+"answer": "If you help me, I'll help you.",
+"other_correct": [
+"If you help me, I will help you.",
+"I'll help you if you help me.",
+"I will help you if you help me.",
+"If you help me, I help you."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-011",
+"answer": "If you're late, we'll start without you.",
+"other_correct": [
+"If you are late, we will start without you.",
+"If you are late, we'll start without you.",
+"We'll start without you if you're late.",
+"If you aren't on time, we'll start without you.",
+"If you're not on time, we'll start without you.",
+"If you don't come on time, we'll start without you.",
+"If you're late, we start without you."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "The learner must turn a negative imperative into a positive 'if you're late', not obvious at A2.2; 'if you are late' vs 'if you aren't on time' both fine.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-012",
+"answer": "If you don't wear a coat, you'll get cold.",
+"other_correct": [
+"If you don't wear a coat, you will get cold.",
+"If you don't wear a coat, you'll be cold.",
+"If you don't wear a coat, you'll feel cold.",
+"If you don't put on a coat, you'll get cold.",
+"You'll get cold if you don't wear a coat.",
+"If you don't wear a coat, you'll catch a cold."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-013",
+"answer": "He don't like his new job.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-014",
+"answer": "Where does your brother works?",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-015",
+"answer": "She is wait for the bus.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'is wait' is an unlikely learner error; more typical is 'She wait for the bus' or 'She is waiting for the bus'. Mildly artificial."
+},
+{
+"id": "mistake1207-016",
+"answer": "She didn't liked the film.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-017",
+"answer": "Did you went to the gym?",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-018",
+"answer": "He were running with his dog.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-019",
+"answer": "I have been to Spain last year.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-020",
+"answer": "He going to play tennis tomorrow.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-021",
+"answer": "The boxes is packed by hand.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Present passive at A2.2 is above level (usually B1); 'packed by hand' vocabulary is also B1-ish.",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-022",
+"answer": "The castle was build in 1200.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Past passive at A2.2 is above level (usually B1); 'castle', 'bridge', 'walls' fine.",
+"sense_problem": "'was build' is a plausible error but is closer to a spelling/form slip than a grammar-point error."
+},
+{
+"id": "mistake1207-023",
+"answer": "If you press this button, the door opens.",
+"other_correct": [
+"The door opens if you press this button.",
+"If you push this button, the door opens.",
+"If this button is pressed, the door opens.",
+"If you press this button, the door will open."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-024",
+"answer": "If you mix red and white, you gets pink.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Option 1 uses 'When' where the others use 'If'; harmless but may distract. Plausible error."
+},
+{
+"id": "mistake1207-025",
+"answer": "If you work hard, you'll pass the test.",
+"other_correct": [
+"If you work hard, you will pass the test.",
+"You'll pass the test if you work hard.",
+"If you work hard, you pass the test.",
+"If you study hard, you'll pass the test."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-026",
+"answer": "If we will go by train, we will arrive early.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-027",
+"answer": "She joined to the team last year.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'discussed', 'joined', 'belongs to' are B1 vocabulary; A2.2 borderline.",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-028",
+"answer": "It depends from the weather.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'depends' is B1 vocabulary; A2.2 borderline.",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-029",
+"answer": "My friends lives near the school.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-030",
+"answer": "She is used to get up early.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-031",
+"answer": "The children found the museum bored.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'found + object + adjective' is B1+, above A2.2; 'bored/boring' contrast is also usually B1.",
+"sense_problem": "Unusual construction; a learner is more likely to write 'The museum was bored' or 'I am boring'. Slightly contrived."
+},
+{
+"id": "mistake1207-032",
+"answer": "He late always arrives.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Nobody writes this: it is scrambled word order, not a believable learner mistake (typical error is 'He arrives always late'). Option 'He late always arrives' is also nearly ungrammatical gibberish."
+},
+{
+"id": "mistake1207-033",
+"answer": "She didn't say nothing.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-034",
+"answer": "This is the more interesting book in the shop.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-035",
+"answer": "Although he was ill, he went to work.",
+"other_correct": [
+"Although he was ill he went to work.",
+"He went to work although he was ill.",
+"Even though he was ill, he went to work.",
+"Though he was ill, he went to work."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Nearly a mechanical swap (drop 'but', add 'although', reorder); answer is almost given.",
+"level_problem": "'although' is B1, above A2.2.",
+"sense_problem": ""
+},
+{
+"id": "mistake1207-036",
+"answer": "I'd rather to work from home.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+}
+]

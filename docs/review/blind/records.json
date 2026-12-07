@@ -169,6 +169,11 @@
 "round": "r10",
 "task": "r10-059"
 },
+"031a282c9a94238e": {
+"gate_key": "adj_ed_ing | A2.2 | mcq | Which sentence is NOT correct? | I was boring with the long lesson.",
+"round": "mistake1207c",
+"task": "mistake1207c-007"
+},
 "0346357dde55547d": {
 "gate_key": "ind_polite | B1.1 | text | You've forgotten your work password and call the IT help desk. Ask politely, starting with *Could you tell me* or *Do you know*: 'How can I reset my password?' | ",
 "round": "r21b-4",
@@ -10258,6 +10263,11 @@
 "gate_key": "adverbs | B1.2 | mcq | Choose the correct option: The soup wasn't hot ___ to eat. | enough",
 "round": "r21-1",
 "task": "r21-1-030"
+},
+"c8b856ebcb2cf305": {
+"gate_key": "conj_linkers | A2.2 | text | Say the same with *although*: He was ill, but he went to work. | ",
+"round": "mistake1207c",
+"task": "mistake1207c-008"
 },
 "c8c2f13c751a952e": {
 "gate_key": "narrative_b2 | B2.1 | mcq | Choose the correct option: Her feet were sore. She ___ around the city all day. | had been walking",

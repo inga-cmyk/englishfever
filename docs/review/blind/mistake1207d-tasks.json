@@ -1,0 +1,44 @@
+[
+ {
+  "id": "mistake1207d-001",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "If you ___ red and blue, you ___ purple. (mix / get)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "mistake1207d-002",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "If plants ___ water, they ___. (not get / die)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "mistake1207d-003",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "If water ___ very cold, it ___ into ice. (get / turn)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "mistake1207d-004",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Help me and I'll help you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207d-005",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Don't be late, or we'll start without you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207d-006",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Wear a coat, or you'll get cold.",
+  "note": "the learner types a whole sentence"
+ }
+]

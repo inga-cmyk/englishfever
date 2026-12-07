@@ -6889,6 +6889,11 @@
 "round": "r21-5",
 "task": "r21-5-001"
 },
+"8af976596a02f711": {
+"gate_key": "cond_mixed | B2.2 | mcq | Which sentence without *if* is correct? | Had we booked earlier, we would be on the beach now.",
+"round": "cond1207",
+"task": "cond1207-001"
+},
 "8b29b4486687fb24": {
 "gate_key": "conj_b2 | B2.1 | order | Put the words in order. | the train was cancelled and as a result we missed the meeting",
 "round": "r20-3",

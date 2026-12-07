@@ -1,0 +1,37 @@
+{
+ "cond1207-001": {
+  "hash": "8af976596a02f711",
+  "gate_key": "cond_mixed | B2.2 | mcq | Which sentence without *if* is correct? | Had we booked earlier, we would be on the beach now.",
+  "src": "twins-3.csv:6",
+  "point": "c_inv",
+  "key": {
+   "kind": "mcq",
+   "correct": "Had we booked earlier, we would be on the beach now.",
+   "wrong": [
+    "Had we book earlier, we would be on the beach now.",
+    "Had we booked earlier, we will be on the beach now.",
+    "Did we book earlier, we would be on the beach now."
+   ]
+  },
+  "item": {
+   "id": "c-3865",
+   "skill": "cond_mixed",
+   "level": "B2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence without *if* is correct?",
+   "why": "*Had* + subject + 3rd form = *If* + subject + *had* + 3rd form; the result is about now.",
+   "why_lv": "*Had* + teikuma priekšmets + 3. forma = *If* + teikuma priekšmets + *had* + 3. forma; sekas ir par tagadni.",
+   "correct": "Had we booked earlier, we would be on the beach now.",
+   "wrong": [
+    "Had we book earlier, we would be on the beach now.",
+    "Had we booked earlier, we will be on the beach now.",
+    "Did we book earlier, we would be on the beach now."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c_inv",
+   "src": "twins-3.csv:6"
+  }
+ }
+}

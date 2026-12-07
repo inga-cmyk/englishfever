@@ -148,9 +148,9 @@ check($hit === 0, "practice-only tasks never appear in a placement test ($hit)")
 
 // 7. spaced review: a mistake fixed 2 or more days ago comes back once in Second Chance, in a new sentence; right = locked in
 $uid5 = (int) Db::insert('users', ['provider' => 'guest', 'nickname' => 'Review', 'nickname_key' => 'review', 'created_at' => time()]);
-$at5 = function (string $item, bool $ok, int $t) use ($uid5) {
+$at5 = function (string $item, bool $ok, int $t, int $ses = 0) use ($uid5) {   // a mistake is fixed only in a later practice (3 December): the fix gets its own session
     $i = Content::item($item);
-    Db::insert('attempts', ['user_id' => $uid5, 'psession_id' => 0, 'item_id' => $item, 'skill' => $i['skill'], 'level' => $i['level'], 'bloom' => $i['bloom'],
+    Db::insert('attempts', ['user_id' => $uid5, 'psession_id' => $ses, 'item_id' => $item, 'skill' => $i['skill'], 'level' => $i['level'], 'bloom' => $i['bloom'],
         'correct' => $ok ? 1 : 0, 'answer' => '', 'time_ms' => 1000, 'xp' => 0, 'created_at' => $t]);
 };
 // since 16 November a mistake is fixed only by a task of the same grammar point: take a mistake whose point has another task
@@ -161,7 +161,7 @@ foreach (Content::items() as $c) {
     if ($t) { $m5 = $c['id']; $tw = $t; break; }
 }
 $at5($m5, false, time() - 5 * 86400);
-$at5($tw['id'], true, time() - 5 * 86400 + 60);   // fixed by a different sentence five days ago
+$at5($tw['id'], true, time() - 5 * 86400 + 60, 1);   // fixed by a different sentence five days ago, in a later practice
 check(Mistakes::reviewDue($uid5) === [$m5], 'a mistake fixed five days ago is due for a check');
 $r = Engine::start($uid5, 'comeback', [], null, 0);
 check($r['session']['comeback'] && $r['session']['length'] === 1, 'Second Chance starts with only the check (no open mistakes)');

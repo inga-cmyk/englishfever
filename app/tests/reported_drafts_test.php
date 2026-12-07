@@ -10,9 +10,10 @@ $new=[]; $old=[];
 foreach(['compare-past-1.csv','unreal-time-1.csv'] as $file) {
     $f=fopen(__DIR__.'/../../docs/task-drafts/'.$file,'r'); $head=fgetcsv($f,0,',','"','\\'); $head[0]=ltrim($head[0],"\xEF\xBB\xBF");
     while(($r=fgetcsv($f,0,',','"','\\'))!==false) {
-        if(!str_contains($r[3],'We ___ tennis for half an hour') && !str_contains($r[3],'At last the bus came.') && !str_contains($r[3],"It's high time we ___ home")) continue;
+        if(!str_contains($r[3],'I ___ the report for three hours') && !str_contains($r[3],'When the doctor finally called my name') && !str_contains($r[3],"It's high time we ___ the tickets")) continue;   // the three reported tasks as they read now (rewritten later)
         $new[]=$r; $o=$r; $o[3]=$r[9]; $o[9]='';
         $o[5]=str_contains($r[3],"It's high time") ? 'bank: went | will go | going | to going' : '';
+        if(str_contains($r[3],"It's high time")) $o[4]='went';   // the old prompt's own answer (the task was rewritten later)
         $old[]=$o;
     }
     fclose($f);

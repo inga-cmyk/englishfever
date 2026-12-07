@@ -1464,6 +1464,11 @@
 "round": "r21b-3",
 "task": "r21b-3-011"
 },
+"1c0fa0ce608f9179": {
+"gate_key": "cond_first | A2.2 | text | Say the same with *if*: Don't be late, or we'll start without you. | ",
+"round": "mistake1207d",
+"task": "mistake1207d-005"
+},
 "1c223d4c84f6141e": {
 "gate_key": "rep_questions | B1.2 | gap | At school, years ago: 'Do you like jazz?' → He asked me ___. | ",
 "round": "r21-6",
@@ -7379,6 +7384,11 @@
 "round": "art234-final",
 "task": "art234-final-030"
 },
+"92f9d090808f30a2": {
+"gate_key": "cond_zero | A2.2 | gap | If plants ___ water, they ___. (not get / die) | ",
+"round": "mistake1207d",
+"task": "mistake1207d-002"
+},
 "9315e3f8fde82095": {
 "gate_key": "rep_questions | B1.2 | mcq | Which word(s) do we use to report a yes/no question? | if or whether",
 "round": "r21-1",
@@ -8714,6 +8724,11 @@
 "round": "c1-6",
 "task": "c1-6-009"
 },
+"aa3a6ed1dbf99eb1": {
+"gate_key": "cond_first | A2.2 | text | Say the same with *if*: Help me and I'll help you. | ",
+"round": "mistake1207d",
+"task": "mistake1207d-004"
+},
 "aa44de30ac0652c2": {
 "gate_key": "adv_part | C1 | gap | ___ prices going up every month, many families are struggling. | ",
 "round": "c1-7",
@@ -9528,6 +9543,11 @@
 "gate_key": "past_simple_passive | A2.2 | order | Put the words in order. | The window was broken during the storm",
 "round": "cap1206",
 "task": "cap1206-010"
+},
+"b91a384b0077bf8c": {
+"gate_key": "cond_first | A2.2 | text | Say the same with *if*: Wear a coat, or you'll get cold. | ",
+"round": "mistake1207d",
+"task": "mistake1207d-006"
 },
 "b927c83281ae46be": {
 "gate_key": "conj_clauses | A2.2 | order | Put the words in order. | he uses his phone to pay for everything",
@@ -10528,6 +10548,11 @@
 "gate_key": "aux_verbs | A2.1 | mcq | Choose the correct option: ___ your neighbours got a dog? | Have",
 "round": "r9",
 "task": "r9-001"
+},
+"cd61fd20feac11ee": {
+"gate_key": "cond_zero | A2.2 | gap | If water ___ very cold, it ___ into ice. (get / turn) | ",
+"round": "mistake1207d",
+"task": "mistake1207d-003"
 },
 "cd6359d9eec9a498": {
 "gate_key": "present_continuous | B1.1 | gap | My neighbour ___ his house this month, so there is a lot of noise. (paint) | ",
@@ -12818,6 +12843,11 @@
 "gate_key": "adv_perfect | C1 | mcq | Choose the correct option: Since she ___ the team, sales have doubled. | joined",
 "round": "c1-4",
 "task": "c1-4-003"
+},
+"f72c95fb96485189": {
+"gate_key": "cond_zero | A2.2 | gap | If you ___ red and blue, you ___ purple. (mix / get) | ",
+"round": "mistake1207d",
+"task": "mistake1207d-001"
 },
 "f73d36f71f31c108": {
 "gate_key": "cond_mixed | B2.2 | gap | If I had studied medicine, I ___ a doctor now. (be) | ",

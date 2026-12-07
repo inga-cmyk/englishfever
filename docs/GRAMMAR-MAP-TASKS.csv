@@ -73,7 +73,7 @@ adj_basic,A2.1,adj_order,A2.1,check,gap,read,,gap-fill-a2-1.csv:30,adj_order | A
 adj_basic,A2.1,adj_order,A2.1,use,text,read,,gap-fill-a2-1.csv:31,adj_order | A2.1 | text | Start with *Our*: We have very nice neighbours. | 
 adj_basic,A2.1,adj_order,B1.1,check,mcq,read,,b1-new-5.csv:29,adj_order | B1.1 | mcq | Which sentence is correct? | She has two small boxes.
 adv_freq,A2.1,adverbs,A2.2,check,order,read,,b1-new-5.csv:44,adverbs | A2.2 | order | Put the words in order. | he always arrives late
-adv_freq,A2.1,adverbs,A2.2,check,mcq,read,,b1-new-5.csv:69,adverbs | A2.2 | mcq | Which sentence is NOT correct? | He late always arrives.
+adv_freq,A2.1,adverbs,A2.2,check,mcq,read,,b1-new-5.csv:69,adverbs | A2.2 | mcq | Which sentence is NOT correct? | He arrives always late.
 adv_freq,A2.1,adverbs,A2.2,check,mcq,read,,more-1.csv:102,adverbs | A2.2 | mcq | Choose the correct option: I ___ late for work. | am never
 adv_freq,A2.1,adverbs,A2.2,check,order,read,,more-1.csv:110,adverbs | A2.2 | order | Put the words in order. | we usually have breakfast at seven
 adv_freq,A2.1,adverbs,B1.1,check,order,read,,b1-new-5.csv:47,adverbs | B1.1 | order | Put the words in order. | we rarely eat out on weekdays
@@ -774,7 +774,7 @@ sup,A2.1,comparison,A2.1,check,mcq,read,,more-1.csv:125,comparison | A2.1 | mcq 
 sup,A2.1,comparison,A2.1,check,mcq,read,,twins-1.csv:11,comparison | A2.1 | mcq | Choose the correct option: This is the ___ day of my holiday. | best
 sup,A2.1,comparison,A2.1,check,mcq,read,,twins-1.csv:15,comparison | A2.1 | mcq | Choose the correct option: Who is the ___ person in your family? | oldest
 sup,A2.1,comparison,A2.2,check,mcq,read,,comparison-1.csv:18,comparison | A2.2 | mcq | Choose the correct word: She is the tallest girl ___ her class. | in
-sup,A2.1,comparison,A2.2,check,mcq,read,,comparison-1.csv:21,comparison | A2.2 | mcq | Which sentence is NOT correct? | This is the more interesting book in the shop.
+sup,A2.1,comparison,A2.2,check,mcq,read,,comparison-1.csv:21,comparison | A2.2 | mcq | Which sentence is NOT correct? | This book is more better than the film.
 sup,A2.1,comparison,A2.2,learn,match,read,,comparison-1.csv:27,comparison | A2.2 | match | Match each word with the form that fits 'It is ___ of all.' | long = the longest ; easy = the easiest ; expensive = the most expensive ; bad = the worst
 sup,A2.1,comparison,A2.2,use,gap,read,,more-1.csv:130,comparison | A2.2 | gap | This is the ___ day of the year. (hot) | 
 sup,A2.1,comparison,B1.2,check,mcq,read,,comparison-1.csv:44,comparison | B1.2 | mcq | Which sentence is NOT correct? | She is the more experienced player in the team.
@@ -868,9 +868,9 @@ c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:209,"cond_zero | A2.2 | gap | 
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:210,cond_zero | A2.2 | gap | Birds ___ south if the winter is cold. (fly) | 
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:211,"cond_zero | A2.2 | gap | If you ___ a lot, you feel better. (exercise) | "
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:212,"cond_zero | A2.2 | gap | If the lights ___ off, the room gets dark. (go) | "
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:213,cond_zero | A2.2 | text | Say the same with *if*: Red and blue make purple. | 
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:214,cond_zero | A2.2 | text | Say the same with *if*: Plants die without water. (water) | 
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:215,"cond_zero | A2.2 | text | Say the same with *if*: In the cold, water turns into ice. (get) | "
+c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:213,"cond_zero | A2.2 | gap | If you ___ red and blue, you ___ purple. (mix / get) | "
+c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:214,"cond_zero | A2.2 | gap | If plants ___ water, they ___. (not get / die) | "
+c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:215,"cond_zero | A2.2 | gap | If water ___ very cold, it ___ into ice. (get / turn) | "
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:216,"cond_zero | A2.2 | mcq | Choose the correct form: If you ___ ice, it melts. | heat"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:217,"cond_zero | A2.2 | mcq | Choose the correct form: If the sun ___ , the day gets warmer. | shines"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:218,cond_zero | A2.2 | mcq | Choose the correct form: Plants ___ if you don't give them water. | die
@@ -2451,7 +2451,7 @@ eding,B1.1,adj_ed_ing,A2.2,check,gap,read,,b1-new-4.csv:190,adj_ed_ing | A2.2 | 
 eding,B1.1,adj_ed_ing,A2.2,check,mcq,read,,b1-new-4.csv:194,adj_ed_ing | A2.2 | mcq | Choose the correct option: The lesson was ___. | boring
 eding,B1.1,adj_ed_ing,A2.2,check,mcq,read,,b1-new-4.csv:195,adj_ed_ing | A2.2 | mcq | Choose the correct option: I'm ___ in modern art. | interested
 eding,B1.1,adj_ed_ing,A2.2,check,mcq,read,,b1-new-4.csv:196,adj_ed_ing | A2.2 | mcq | Which sentence is correct? | I was surprised by the news.
-eding,B1.1,adj_ed_ing,A2.2,check,mcq,read,,b1-new-4.csv:197,adj_ed_ing | A2.2 | mcq | Which sentence is NOT correct? | The children found the museum bored.
+eding,B1.1,adj_ed_ing,A2.2,check,mcq,read,,b1-new-4.csv:197,adj_ed_ing | A2.2 | mcq | Which sentence is NOT correct? | I was boring with the long lesson.
 eding,B1.1,adj_ed_ing,A2.2,learn,mcq,read,,b1-new-4.csv:198,adj_ed_ing | A2.2 | mcq | Which sentence means he makes other people feel bored? | He is boring.
 eding,B1.1,adj_ed_ing,A2.2,use,text,read,,b1-new-4.csv:204,adj_ed_ing | A2.2 | text | Rewrite with bored: The film bored me. | 
 eding,B1.1,adj_ed_ing,A2.2,use,text,read,,b1-new-4.csv:205,adj_ed_ing | A2.2 | text | Say it another way and keep the meaning: The film bored me. | 

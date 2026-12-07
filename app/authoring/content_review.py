@@ -832,6 +832,12 @@ def revise(original):
         [r"^(?!\s*the questions?\s+(?:is|are)\s+(?:whether|how|why|where|when)\s+(?:do|does|did|can|could|should|will|would|is|are|was|were|have|has|must|shall)\s+(?:i|you|we|they|he|she|it|the|our|my|your|their|his|her|this|that|these|those|people)\b)",
          "After *how*, *why* or *whether* use statement word order: *how we can…*, not *how can we…*.", "Aiz *how*, *why* vai *whether* lieto stāstījuma vārdu secību: *how we can…*, nevis *how can we…*."]])
     report_fix('psp-A22-5a', wrong=['Someone is selling tickets right now.', 'We want to say who sells the tickets.', 'The sentence is about the past.'])
+    # no "why do we say" question with an explanation as the answer (teacher, 7 December): a situation instead
+    report_fix('psp-A22-5a',
+        q="A friend asks where to buy tickets for the concert. You answer: 'Tickets ___ at the door.' Choose the correct option.",
+        correct='are sold', wrong=['is sold', 'were sold', 'are selling'],
+        why="This is how it usually works, and who sells the tickets is not important: present simple passive, *are* + 3rd form: *Tickets are sold at the door.* *Tickets* is plural, so *are*, not *is*.",
+        why_lv="Tā tas notiek parasti, un nav svarīgi, kas pārdod: Present Simple ciešamā kārta, *are* + 3. forma: *Tickets are sold at the door.* *Tickets* ir daudzskaitlī, tāpēc *are*, nevis *is*.")
     report_fix('rv-C12-4a', correct='She suggested me to book the tickets early.',
         wrong=['He recommended trying the fish soup.', 'My doctor advised me to rest for a week.', 'They suggested that we meet at the station.'],
         why='*suggest* is not followed by a person + *to*: *She suggested (that) I book the tickets early* or *She suggested booking the tickets early*. *advise* can take a person + *to*: *advised me to rest*.',

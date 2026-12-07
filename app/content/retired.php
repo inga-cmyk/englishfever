@@ -10332,6 +10332,24 @@ return json_decode(<<<'EF_JSON_END'
 "wrong_why": [],
 "why_lv": "*yesterday* ir pabeigts laiks: Past Simple. *Buy* ir neregulārs: *buy, bought*.",
 "wrong_why_lv": []
+},
+{
+"id": "psp-A22-5a-r3",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Why do we say 'Tickets are sold here'?",
+"correct": "The action matters, not who sells them.",
+"wrong": [
+"Someone is selling tickets right now.",
+"We want to say who sells the tickets.",
+"The sentence is about the past."
+],
+"why": "We use the passive when the action or the object is more important than the person who does it.",
+"wrong_why": {},
+"why_lv": "Ciešamo kārtu lieto, kad svarīgāka ir darbība vai objekts, nevis darītājs.",
+"wrong_why_lv": {}
 }
 ]
 EF_JSON_END

@@ -5499,6 +5499,11 @@
 "round": "r9",
 "task": "r9-108"
 },
+"6d7f91e8c761e1e0": {
+"gate_key": "present_simple_passive | A2.2 | mcq | A friend asks where to buy tickets for the concert. You answer: 'Tickets ___ at the door.' Choose the correct option. | are sold",
+"round": "pass1207",
+"task": "pass1207-001"
+},
 "6d98c519b40bd0d5": {
 "gate_key": "more_modals | A2.2 | gap | Write the missing word: I'm not sure, but I ___ visit my aunt this weekend. | ",
 "round": "r1",

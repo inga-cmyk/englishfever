@@ -12349,6 +12349,11 @@
 "round": "c1-1d",
 "task": "answers added"
 },
+"ef582bd052e25c9c": {
+"gate_key": "present_simple_passive | A2.2 | mcq | 'Where can I buy tickets?' 'They ___ at the door.' Choose the correct option. | are sold",
+"round": "pass1207b",
+"task": "pass1207b-001"
+},
 "ef7f442adb10a3db": {
 "gate_key": "quantity | B1.1 | gap | We haven't got ___ coffee left, so I'll buy some on the way home. | ",
 "round": "r10",

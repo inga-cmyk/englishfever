@@ -3064,7 +3064,7 @@ return json_decode(<<<'EF_JSON_END'
 "level": "A2.2",
 "bloom": 5,
 "kind": "mcq",
-"q": "A friend asks where to buy tickets for the concert. You answer: 'Tickets ___ at the door.' Choose the correct option.",
+"q": "'Where can I buy tickets?' 'They ___ at the door.' Choose the correct option.",
 "correct": "are sold",
 "wrong": [
 "is sold",

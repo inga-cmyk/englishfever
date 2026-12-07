@@ -934,6 +934,10 @@ def revise(original):
                "Rezultāts: *would have* + 3. forma (*I wouldn't have met …*) vai *would* + darbības vārds, ja runa ir par tagadni (*I wouldn't be working here now*)."]],
         why="Compare your sentence with the model answer. The result can be in the past (*would have* + 3rd form) or about now (*would* + verb): both are correct.",
         why_lv="Salīdzini savu teikumu ar paraugu. Rezultāts var būt pagātnē (*would have* + 3. forma) vai tagadnē (*would* + darbības vārds): abi ir pareizi.")
+    # Gates mistake (7 December): no right sentence that is a near-copy of the wrong one, no mistake nobody makes
+    report_fix('fu-A22-4a', correct='She going to have a baby.', wrong=["I'm going to visit my aunt.", 'It will be sunny tomorrow.', "I'll help you with your bag."],
+        why='*Going to* needs *am / is / are*: *She is going to have a baby.*', why_lv='*Going to* vajag *am / is / are*: *She is going to have a baby.*', wrong_why={}, wrong_why_lv={})
+    report_fix('cz-A22-4a', wrong=['If you leave milk in the sun, it goes bad.', "If I drink coffee at night, I can't sleep.", "If people don't eat, they get hungry."])
     # A rebuild must not allocate new IDs to unchanged published corrections.
     # Some earlier passes choose an unused revision before the final wording is
     # known; reuse the recorded final version when its content is identical.

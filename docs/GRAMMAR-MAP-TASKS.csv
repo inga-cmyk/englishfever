@@ -807,10 +807,10 @@ was_were,A2.1,past_simple,A2.2,use,gap,read,pa-A22-3a,built-in,past_simple | A2.
 was_were,A2.1,past_simple,A2.2,check,mcq,read,,a2-extras-1.csv:48,past_simple | A2.2 | mcq | Choose the correct option: We ___ very tired after the long walk. | were
 was_were,A2.1,past_simple,A2.2,use,gap,read,,a2-extras-1.csv:49,"past_simple | A2.2 | gap | It ___ cold yesterday, so we ___ inside. (be / stay) | "
 was_were,A2.1,past_simple,A2.2,check,mcq,read,,more-1.csv:79,past_simple | A2.2 | mcq | Choose the correct option: ___ you at home yesterday evening? | Were
-will_form,A2.1,future,A2.2,check,mcq,read,fu-A22-4a-r2,built-in,future | A2.2 | mcq | Which sentence is NOT correct? | I will to help you with it.
+will_form,A2.1,future,A2.2,check,mcq,read,fu-A22-4a-r3,built-in,future | A2.2 | mcq | Which sentence is NOT correct? | She going to have a baby.
 will_form,A2.1,future,A2.2,check,order,read,,a2-big-1.csv:110,future | A2.2 | order | Put the words in order. | it will be sunny tomorrow
 will_form,A2.1,future,A2.2,use,gap,read,,a2-big-1.csv:118,future | A2.2 | gap | I think the test ___ difficult. (not / be) | 
-will_form,A2.1,future,A2.2,check,mcq,read,,a2-big-1.csv:126,future | A2.2 | mcq | Which sentence is NOT correct? | I will to call you tomorrow.
+will_form,A2.1,future,A2.2,check,mcq,read,,a2-big-1.csv:126,"future | A2.2 | mcq | Which sentence is NOT correct? | Don't worry, I call you tomorrow after work."
 will_form,A2.1,future,A2.2,use,gap,read,,a2-extras-1.csv:82,future | A2.2 | gap | I think the match ___ very exciting. (be) | 
 will_form,A2.1,future,A2.2,use,text,read,,a2-extras-1.csv:84,future | A2.2 | text | Make it negative: It will rain tomorrow. | 
 will_form,A2.1,future,B1.1,check,order,read,,b1-tenses-2.csv:108,future | B1.1 | order | Put the words in order. | she says she will probably come to the party
@@ -842,7 +842,7 @@ aux_mix,A2.2,aux_verbs,B1.1,use,text,read,,twins-2.csv:33,aux_verbs | B1.1 | tex
 c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-1a-r3,built-in,"cond_zero | A2.2 | mcq | This is always true: If you heat ice, it ___. | melts"
 c0,A2.2,cond_zero,A2.2,learn,match,read,cz-A22-2a-r2,built-in,"cond_zero | A2.2 | match | Match each beginning with the right ending. These are things that are always true. | If you heat pure water to its boiling point, = it boils. ; If you don't sleep enough, = you feel tired. ; If the traffic light is red, = cars stop. ; If you mix red and blue paint, = you get purple."
 c0,A2.2,cond_zero,A2.2,use,gap,read,cz-A22-3a,built-in,"cond_zero | A2.2 | gap | If you ___ the button, the coffee machine ___. (press / start) | "
-c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-4a,built-in,"cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will heat ice, it melts."
+c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-4a-r2,built-in,"cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will heat ice, it melts."
 c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-5a-r2,built-in,"cond_zero | A2.2 | mcq | A learner wrote: 'If you will mix blue and yellow, you get green.' Choose the correct option. | Remove will before mix."
 c0,A2.2,cond_zero,A2.2,use,write,read,cz-A22-6a-r2,built-in,cond_zero | A2.2 | write | What always happens at home or at work in a certain situation? Write one sentence with *if*. | 
 c0,A2.2,cond_zero,A2.2,check,order,rule (new or changed task),var-cz-a22-order-01-r2,built-in,cond_zero | A2.2 | order | Make a general rule. | If you heat butter it melts
@@ -868,9 +868,9 @@ c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:209,"cond_zero | A2.2 | gap | 
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:210,cond_zero | A2.2 | gap | Birds ___ south if the winter is cold. (fly) | 
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:211,"cond_zero | A2.2 | gap | If you ___ a lot, you feel better. (exercise) | "
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:212,"cond_zero | A2.2 | gap | If the lights ___ off, the room gets dark. (go) | "
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:213,cond_zero | A2.2 | text | Join with if: You mix red and blue. You get purple. | 
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:214,cond_zero | A2.2 | text | Join with if: You don't water plants. They die. | 
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:215,cond_zero | A2.2 | text | Join with if: It gets cold. Water turns into ice. | 
+c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:213,cond_zero | A2.2 | text | Say the same with *if*: Red and blue make purple. | 
+c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:214,cond_zero | A2.2 | text | Say the same with *if*: Plants die without water. (water) | 
+c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:215,"cond_zero | A2.2 | text | Say the same with *if*: In the cold, water turns into ice. (get) | "
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:216,"cond_zero | A2.2 | mcq | Choose the correct form: If you ___ ice, it melts. | heat"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:217,"cond_zero | A2.2 | mcq | Choose the correct form: If the sun ___ , the day gets warmer. | shines"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:218,cond_zero | A2.2 | mcq | Choose the correct form: Plants ___ if you don't give them water. | die
@@ -882,13 +882,13 @@ c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:224,cond_zero | A2.2 | ord
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:225,cond_zero | A2.2 | order | Put the words in order. | the soup gets cold if you leave it
 c0,A2.2,cond_zero,A2.2,check,gap,read,,a2-big-1.csv:226,"cond_zero | A2.2 | gap | If a baby ___ hungry, it cries. | "
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:227,"cond_zero | A2.2 | gap | If you ___ the cat's tail, it gets angry. (pull) | "
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:228,cond_zero | A2.2 | text | Join with when: The sun comes up. It gets warmer. | 
+c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:228,"cond_zero | A2.2 | text | Say the same with *when*: After sunrise, it gets warmer. (the sun / come up) | "
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:229,"cond_zero | A2.2 | mcq | Choose the correct form: If I ___ sad, I listen to music. | feel"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-extras-1.csv:105,"cond_zero | A2.2 | mcq | Choose the correct form: If water gets very cold, it ___ . | freezes"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-extras-1.csv:106,"cond_zero | A2.2 | mcq | Choose the correct form: If I ___ tired, I go to bed early. | am"
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-extras-1.csv:107,"cond_zero | A2.2 | gap | If you ___ a plant, it dies. (not / water) | "
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-extras-1.csv:108,"cond_zero | A2.2 | gap | When the sun ___ , the snow melts. (come out) | "
-c0,A2.2,cond_zero,A2.2,use,text,read,,a2-extras-1.csv:109,cond_zero | A2.2 | text | Join with If: You press this button. The door opens. | 
+c0,A2.2,cond_zero,A2.2,use,text,read,,a2-extras-1.csv:109,cond_zero | A2.2 | text | Say the same with *if*: Press this button and the door opens. | 
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-extras-1.csv:110,"cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you mix red and white, you gets pink."
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-extras-1.csv:111,cond_zero | A2.2 | order | Put the words in order. | if people don't sleep they feel tired
 c0,A2.2,cond_zero,B1.1,check,mcq,read,cz-B11-1a-r5,built-in,"cond_zero | B1.1 | mcq | Choose the correct option: Every time my neighbour ___ the piano, my dog starts to howl. | plays"
@@ -966,8 +966,8 @@ c1,A2.2,cond_first,A2.2,use,gap,read,,a2-big-1.csv:244,"cond_first | A2.2 | gap 
 c1,A2.2,cond_first,A2.2,use,gap,read,,a2-big-1.csv:245,cond_first | A2.2 | gap | They ___ angry if we forget their birthday. (be) | 
 c1,A2.2,cond_first,A2.2,use,gap,read,,a2-big-1.csv:246,"cond_first | A2.2 | gap | If he ___ his phone, he will call us. (find) | "
 c1,A2.2,cond_first,A2.2,check,mcq,read,,a2-big-1.csv:247,cond_first | A2.2 | mcq | Choose the correct option: What ___ you do if the shop is closed tomorrow? | will
-c1,A2.2,cond_first,A2.2,use,text,read,,a2-big-1.csv:248,cond_first | A2.2 | text | Join with if: You help me. I will help you. | 
-c1,A2.2,cond_first,A2.2,use,text,read,,a2-big-1.csv:249,cond_first | A2.2 | text | Join with if: You are late. We will start without you. | 
+c1,A2.2,cond_first,A2.2,use,text,read,,a2-big-1.csv:248,cond_first | A2.2 | text | Say the same with *if*: Help me and I'll help you. | 
+c1,A2.2,cond_first,A2.2,use,text,read,,a2-big-1.csv:249,"cond_first | A2.2 | text | Say the same with *if*: Don't be late, or we'll start without you. | "
 c1,A2.2,cond_first,A2.2,use,text,read,,a2-big-1.csv:250,"cond_first | A2.2 | text | Make only the result negative. Keep 'If she comes': If she comes, I will stay. | "
 c1,A2.2,cond_first,A2.2,check,mcq,read,,a2-big-1.csv:251,"cond_first | A2.2 | mcq | Choose the correct form: If we ___ the film, we will tell you about it. | see"
 c1,A2.2,cond_first,A2.2,check,mcq,read,,a2-big-1.csv:252,"cond_first | A2.2 | mcq | Choose the correct form: If you ___ now, you'll catch the early train. | leave"
@@ -980,13 +980,13 @@ c1,A2.2,cond_first,A2.2,check,order,rule,,a2-big-1.csv:258,cond_first | A2.2 | o
 c1,A2.2,cond_first,A2.2,check,order,rule,,a2-big-1.csv:259,cond_first | A2.2 | order | Put the words in order. | we won't go if it's too cold
 c1,A2.2,cond_first,A2.2,check,gap,read,,a2-big-1.csv:260,"cond_first | A2.2 | gap | If you ___ me, I'll tell you a secret. | "
 c1,A2.2,cond_first,A2.2,use,gap,read,,a2-big-1.csv:261,"cond_first | A2.2 | gap | If the shop ___ closed, we will try another one. (be) | "
-c1,A2.2,cond_first,A2.2,use,text,read,,a2-big-1.csv:262,cond_first | A2.2 | text | Join with if: You are ill. You will stay at home. | 
+c1,A2.2,cond_first,A2.2,use,text,read,,a2-big-1.csv:262,"cond_first | A2.2 | text | Say the same with *if*: Wear a coat, or you'll get cold. | "
 c1,A2.2,cond_first,A2.2,check,mcq,read,,a2-big-1.csv:263,"cond_first | A2.2 | mcq | Choose the correct form: If it ___ cold tomorrow, I'll wear a coat. | is"
 c1,A2.2,cond_first,A2.2,check,mcq,read,,a2-extras-1.csv:112,"cond_first | A2.2 | mcq | Choose the correct form: If we hurry, we ___ the bus. | will catch"
 c1,A2.2,cond_first,A2.2,check,mcq,read,,a2-extras-1.csv:113,"cond_first | A2.2 | mcq | Choose the correct form: If the weather ___ good, we will have a picnic. | is"
 c1,A2.2,cond_first,A2.2,use,gap,read,,a2-extras-1.csv:114,"cond_first | A2.2 | gap | If you ___ me your number, I'll call you tonight. (give) | "
 c1,A2.2,cond_first,A2.2,use,gap,read,,a2-extras-1.csv:115,cond_first | A2.2 | gap | She ___ angry if you break her phone. (be) | 
-c1,A2.2,cond_first,A2.2,use,text,read,,a2-extras-1.csv:116,cond_first | A2.2 | text | Join with If: You work hard. You will pass the test. | 
+c1,A2.2,cond_first,A2.2,use,text,read,,a2-extras-1.csv:116,cond_first | A2.2 | text | Say the same with *if*: Work hard and you'll pass the test. | 
 c1,A2.2,cond_first,A2.2,check,mcq,read,,a2-extras-1.csv:117,"cond_first | A2.2 | mcq | Which sentence is NOT correct? | If we will go by train, we will arrive early."
 c1,A2.2,cond_first,A2.2,check,order,rule,,a2-extras-1.csv:118,cond_first | A2.2 | order | Put the words in order. | if you help me i will help you
 c1,A2.2,cond_first,A2.2,learn,match,read,,a2-extras-1.csv:119,"cond_first | A2.2 | match | Match each beginning with its ending. | If you study, = you will pass. ; If it rains, = we will stay inside. ; If you are late, = the teacher will be angry. ; If I see her, = I will tell her."
@@ -1208,7 +1208,7 @@ link_however,A2.2,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:30,"conj_
 link_however,A2.2,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:36,"conj_linkers | A2.2 | mcq | Which sentence is correct? | Although it was late, we stayed."
 link_however,A2.2,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:38,"conj_linkers | A2.2 | mcq | Choose the correct option: The phone was cheap. ___, it broke after a week. | However"
 link_however,A2.2,conj_linkers,A2.2,use,gap,read,,conjunctions-1.csv:42,"conj_linkers | A2.2 | gap | Complete with one word: I was very tired. ___, I finished the report. | "
-link_however,A2.2,conj_linkers,A2.2,use,text,read,,conjunctions-1.csv:48,conj_linkers | A2.2 | text | Join with *although*: He was ill. He went to work. | 
+link_however,A2.2,conj_linkers,A2.2,use,text,read,,conjunctions-1.csv:48,"conj_linkers | A2.2 | text | Say the same with *although*: He was ill, but he went to work. | "
 link_however,A2.2,conj_linkers,A2.2,use,text,read,,conjunctions-1.csv:49,conj_linkers | A2.2 | text | Join with *however*: I'd love a dog. My flat is too small. | 
 link_however,A2.2,conj_linkers,A2.2,check,order,read,,conjunctions-1.csv:53,conj_linkers | A2.2 | order | Put the words in order. | although it was expensive we bought it
 link_however,A2.2,conj_linkers,A2.2,learn,match,read,,conjunctions-1.csv:56,"conj_linkers | A2.2 | match | Match each beginning with its ending. | The plane was late = because of the fog. ; Although the hotel was cheap, = it was very clean. ; I'll send you the photos = as soon as I get home. ; We had lunch. = Then we visited the castle."
@@ -1338,6 +1338,7 @@ pas_by,A2.2,past_simple_passive,B1.1,learn,match,read,,b1-passives-1.csv:66,past
 pas_by,A2.2,past_simple_passive,B1.2,learn,match,rule (new or changed task),var-pasp-b12-match-01-r4,built-in,past_simple_passive | B1.2 | match | Match each sentence with what it means. | The manager interviewed the student. = The student answered the questions. ; The manager was interviewed by the student. = The manager answered the questions. ; Tom invited Kate to the party. = Kate got the invitation. ; Tom was invited to the party by Kate. = Tom got the invitation.
 pas_by,A2.2,past_simple_passive,B1.2,check,order,read,,b1-passives-1.csv:44,past_simple_passive | B1.2 | order | Put the words in order. | this book was written by a young teacher
 pas_by,A2.2,past_simple_passive,B1.2,check,order,read,,b1-passives-1.csv:45,past_simple_passive | B1.2 | order | Put the words in order. | the thieves were caught by the police the next day
+pas_negq,A2.2,present_simple_passive,A2.2,check,mcq,rule (new or changed task),psp-A22-5a-r4,built-in,present_simple_passive | A2.2 | mcq | 'Where can I buy tickets?' 'They ___ at the door.' Choose the correct option. | are sold
 pas_negq,A2.2,present_simple_passive,A2.2,check,order,read,,a2-big-1.csv:130,present_simple_passive | A2.2 | order | Put the words in order. | is this road used by many cars
 pas_negq,A2.2,present_simple_passive,A2.2,check,order,read,,a2-big-1.csv:132,present_simple_passive | A2.2 | order | Put the words in order. | bread isn't made here
 pas_negq,A2.2,present_simple_passive,A2.2,check,gap,read,,a2-big-1.csv:135,present_simple_passive | A2.2 | gap | ___ the shops closed on Sundays? | 
@@ -1445,7 +1446,6 @@ pas_past,A2.2,past_simple_passive,B1.2,check,mcq,read,,b1-passives-1.csv:75,past
 pas_pres,A2.2,present_simple_passive,A2.2,check,mcq,read,psp-A22-1a,built-in,present_simple_passive | A2.2 | mcq | English ___ in many countries. | is spoken
 pas_pres,A2.2,present_simple_passive,A2.2,use,gap,read,psp-A22-3a,built-in,present_simple_passive | A2.2 | gap | Bread ___ from flour. (make) | 
 pas_pres,A2.2,present_simple_passive,A2.2,use,gap,read,psp-A22-3b-r2,built-in,"present_simple_passive | A2.2 | gap | These cars ___ in Germany, and they are sold all over the world. (build) | "
-pas_pres,A2.2,present_simple_passive,A2.2,learn,mcq,read,psp-A22-5a-r3,built-in,"present_simple_passive | A2.2 | mcq | Why do we say 'Tickets are sold here'? | The action matters, not who sells them."
 pas_pres,A2.2,present_simple_passive,A2.2,use,write,read,psp-A22-6a-r2,built-in,present_simple_passive | A2.2 | write | Write one sentence about a product from your country and where or how it is produced. | 
 pas_pres,A2.2,present_simple_passive,A2.2,check,order,rule (new or changed task),var-psp-a22-order-01-r4,built-in,present_simple_passive | A2.2 | order | Put the words in order. | These bicycles are made in Italy
 pas_pres,A2.2,present_simple_passive,A2.2,check,gap,read,var-psp-a22-bank-01-r3,built-in,present_simple_passive | A2.2 | gap | Complete: This room ___ every day. The windows ___ once a month. | 

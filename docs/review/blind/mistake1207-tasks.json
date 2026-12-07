@@ -1,0 +1,384 @@
+[
+ {
+  "id": "mistake1207-001",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I'm going to visit my aunt.",
+   "It will be sunny tomorrow.",
+   "I'll help you with your bag.",
+   "She going to have a baby."
+  ]
+ },
+ {
+  "id": "mistake1207-002",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "If people don't eat, they get hungry.",
+   "If you will heat ice, it melts.",
+   "If I drink coffee at night, I can't sleep.",
+   "If you leave milk in the sun, it goes bad."
+  ]
+ },
+ {
+  "id": "mistake1207-003",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We was watching a film.",
+   "My parents were sleeping when I got home.",
+   "I was sleeping at midnight.",
+   "They were talking on the phone."
+  ]
+ },
+ {
+  "id": "mistake1207-004",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I've already read this book.",
+   "I have seen that film last week.",
+   "Have you ever been to London?",
+   "We went to the cinema on Friday."
+  ]
+ },
+ {
+  "id": "mistake1207-005",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "The train leaves at 6.15.",
+   "I'll carry that bag for you.",
+   "Don't worry, I call you tomorrow after work.",
+   "We're going to paint the kitchen."
+  ]
+ },
+ {
+  "id": "mistake1207-006",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Red and blue make purple.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-007",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Plants die without water. (water)",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-008",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: In the cold, water turns into ice. (get)",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-009",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *when*: After sunrise, it gets warmer. (the sun / come up)",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-010",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Help me and I'll help you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-011",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Don't be late, or we'll start without you.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-012",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Wear a coat, or you'll get cold.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-013",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We don't work on Sundays.",
+   "He don't like his new job.",
+   "Tom likes his new boss.",
+   "My sister doesn't eat meat."
+  ]
+ },
+ {
+  "id": "mistake1207-014",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which question is NOT correct?",
+  "options": [
+   "Does she like jazz?",
+   "Where does your brother works?",
+   "Where do your parents live?",
+   "What time do the shops open?"
+  ]
+ },
+ {
+  "id": "mistake1207-015",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "She is wait for the bus.",
+   "I'm reading a good book.",
+   "They are watching TV.",
+   "Is it raining outside?"
+  ]
+ },
+ {
+  "id": "mistake1207-016",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "Did you like the concert?",
+   "We didn't go out last night.",
+   "She didn't liked the film.",
+   "He watched two films on Sunday."
+  ]
+ },
+ {
+  "id": "mistake1207-017",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which question is NOT correct?",
+  "options": [
+   "Did she call you?",
+   "Where did you go?",
+   "Did you went to the gym?",
+   "Did you sleep well last night?"
+  ]
+ },
+ {
+  "id": "mistake1207-018",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We were walking in the park.",
+   "She was cooking when I called.",
+   "Were you working at eight?",
+   "He were running with his dog."
+  ]
+ },
+ {
+  "id": "mistake1207-019",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "Have you ever been to Italy?",
+   "I have been to Spain last year.",
+   "She visited Rome in May.",
+   "We've lived here for five years."
+  ]
+ },
+ {
+  "id": "mistake1207-020",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I'm not going to buy a new phone.",
+   "We're going to visit Grandma on Sunday.",
+   "Is it going to rain?",
+   "He going to play tennis tomorrow."
+  ]
+ },
+ {
+  "id": "mistake1207-021",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "The boxes is packed by hand.",
+   "These shirts are made in Portugal.",
+   "The machine is turned off at night.",
+   "These cars are tested every week."
+  ]
+ },
+ {
+  "id": "mistake1207-022",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "My bike was stolen yesterday.",
+   "The castle was build in 1200.",
+   "The bridge was opened in May.",
+   "The walls were painted white."
+  ]
+ },
+ {
+  "id": "mistake1207-023",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Press this button and the door opens.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-024",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "When you mix black and white, you get grey.",
+   "If you mix blue and yellow, you get green.",
+   "If you heat water, it boils.",
+   "If you mix red and white, you gets pink."
+  ]
+ },
+ {
+  "id": "mistake1207-025",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *if*: Work hard and you'll pass the test.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-026",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "If it rains, we'll stay at home.",
+   "If we will go by train, we will arrive early.",
+   "If you're tired, you can go to bed.",
+   "I'll call you if I have time."
+  ]
+ },
+ {
+  "id": "mistake1207-027",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We discussed the plan at lunch.",
+   "She joined to the team last year.",
+   "We are waiting for Anna.",
+   "This bag belongs to me."
+  ]
+ },
+ {
+  "id": "mistake1207-028",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We talked about the trip.",
+   "I paid for the tickets.",
+   "He is good at tennis.",
+   "It depends from the weather."
+  ]
+ },
+ {
+  "id": "mistake1207-029",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "Our teacher lives in Riga.",
+   "My parents work in a bank.",
+   "Anna goes to the gym every day.",
+   "My friends lives near the school."
+  ]
+ },
+ {
+  "id": "mistake1207-030",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "He's getting used to his new job.",
+   "She is used to get up early.",
+   "We're used to the cold winters.",
+   "I used to play the piano as a child."
+  ]
+ },
+ {
+  "id": "mistake1207-031",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "The children found the museum bored.",
+   "Are you interested in art?",
+   "I was really tired after the trip.",
+   "The film was very exciting."
+  ]
+ },
+ {
+  "id": "mistake1207-032",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I am often tired in the evening.",
+   "We usually eat at seven.",
+   "She never drinks coffee.",
+   "He late always arrives."
+  ]
+ },
+ {
+  "id": "mistake1207-033",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I didn't see anybody at the door.",
+   "Is there anything in the fridge?",
+   "She didn't say nothing.",
+   "Nobody called me today."
+  ]
+ },
+ {
+  "id": "mistake1207-034",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "My brother is taller than me.",
+   "It's the best café in town.",
+   "This is the more interesting book in the shop.",
+   "This bag is as heavy as that one."
+  ]
+ },
+ {
+  "id": "mistake1207-035",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *although*: He was ill, but he went to work.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "mistake1207-036",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "He'd rather take the bus.",
+   "She'd prefer not to drive.",
+   "We'd rather eat out tonight.",
+   "I'd rather to work from home."
+  ]
+ }
+]

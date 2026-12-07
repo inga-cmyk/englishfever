@@ -19486,5 +19486,53 @@
 "adv_art_one | B2.2 | match | Match each beginning with its ending. | She works as an = HR manager in a bank. ; He's training to be a = UN interpreter. ; We spent the night in an = 18th-century inn. ; They've bought a = one-bedroom flat in Riga.": [
 "x_art_sound",
 "read"
+],
+"future | A2.2 | mcq | Which sentence is NOT correct? | She going to have a baby.": [
+"will_form",
+"read"
+],
+"future | A2.2 | mcq | Which sentence is NOT correct? | Don't worry, I call you tomorrow after work.": [
+"will_form",
+"read"
+],
+"cond_zero | A2.2 | text | Say the same with *if*: Red and blue make purple. | ": [
+"c0",
+"read"
+],
+"cond_zero | A2.2 | text | Say the same with *if*: Plants die without water. (water) | ": [
+"c0",
+"read"
+],
+"cond_zero | A2.2 | text | Say the same with *if*: In the cold, water turns into ice. (get) | ": [
+"c0",
+"read"
+],
+"cond_zero | A2.2 | text | Say the same with *when*: After sunrise, it gets warmer. (the sun / come up) | ": [
+"c0",
+"read"
+],
+"cond_first | A2.2 | text | Say the same with *if*: Help me and I'll help you. | ": [
+"c1",
+"read"
+],
+"cond_first | A2.2 | text | Say the same with *if*: Don't be late, or we'll start without you. | ": [
+"c1",
+"read"
+],
+"cond_first | A2.2 | text | Say the same with *if*: Wear a coat, or you'll get cold. | ": [
+"c1",
+"read"
+],
+"cond_zero | A2.2 | text | Say the same with *if*: Press this button and the door opens. | ": [
+"c0",
+"read"
+],
+"cond_first | A2.2 | text | Say the same with *if*: Work hard and you'll pass the test. | ": [
+"c1",
+"read"
+],
+"conj_linkers | A2.2 | text | Say the same with *although*: He was ill, but he went to work. | ": [
+"link_however",
+"read"
 ]
 }

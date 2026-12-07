@@ -2890,6 +2890,23 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Zero conditional (*if* + Present Simple, Present Simple) paredzēts faktiem un vispārīgiem noteikumiem."
 },
 {
+"id": "cz-A22-4a",
+"skill": "cond_zero",
+"level": "A2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If you will heat ice, it melts.",
+"wrong": [
+"If you heat ice, it melts.",
+"If I drink coffee at night, I can't sleep.",
+"If people don't eat, they get hungry."
+],
+"why": "We do not use *will* after *if.* Say: *If you heat ice, it melts.*",
+"wrong_why": {},
+"why_lv": "Pēc *if* nelieto *will*. Saki: *If you heat ice, it melts.*"
+},
+{
 "id": "cz-A22-5a",
 "skill": "cond_zero",
 "level": "A2.2",
@@ -8719,6 +8736,24 @@ return json_decode(<<<'EF_JSON_END'
 "why": "Past perfect = *had* + past participle. It shows an earlier past action.",
 "wrong_why": {},
 "why_lv": "Past Perfect = *had* + 3. forma. Tas rāda agrāku pagātnes darbību."
+},
+{
+"id": "fu-A22-4a-r2",
+"skill": "future",
+"level": "A2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "I will to help you with it.",
+"wrong": [
+"I'm going to visit my aunt.",
+"It will be sunny tomorrow.",
+"She is going to have a baby."
+],
+"why": "After *will* we use the base verb without *to*: *I will help you.*",
+"wrong_why": {},
+"why_lv": "Pēc *will* lieto pamatformu bez *to*: *I will help you.*",
+"wrong_why_lv": {}
 },
 {
 "id": "fu-B11-5a-r3",

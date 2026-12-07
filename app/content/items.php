@@ -2638,21 +2638,21 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Jau sarunāts plāns: *are going* (*to*)."
 },
 {
-"id": "fu-A22-4a-r2",
+"id": "fu-A22-4a-r3",
 "skill": "future",
 "level": "A2.2",
 "bloom": 4,
 "kind": "mcq",
 "q": "Which sentence is NOT correct?",
-"correct": "I will to help you with it.",
+"correct": "She going to have a baby.",
 "wrong": [
 "I'm going to visit my aunt.",
 "It will be sunny tomorrow.",
-"She is going to have a baby."
+"I'll help you with your bag."
 ],
-"why": "After *will* we use the base verb without *to*: *I will help you.*",
+"why": "*Going to* needs *am / is / are*: *She is going to have a baby.*",
 "wrong_why": {},
-"why_lv": "Pēc *will* lieto pamatformu bez *to*: *I will help you.*",
+"why_lv": "*Going to* vajag *am / is / are*: *She is going to have a baby.*",
 "wrong_why_lv": {}
 },
 {
@@ -4446,7 +4446,7 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Zero conditional: abās daļās Present Simple."
 },
 {
-"id": "cz-A22-4a",
+"id": "cz-A22-4a-r2",
 "skill": "cond_zero",
 "level": "A2.2",
 "bloom": 4,
@@ -4454,7 +4454,7 @@ return json_decode(<<<'EF_JSON_END'
 "q": "Which sentence is NOT correct?",
 "correct": "If you will heat ice, it melts.",
 "wrong": [
-"If you heat ice, it melts.",
+"If you leave milk in the sun, it goes bad.",
 "If I drink coffee at night, I can't sleep.",
 "If people don't eat, they get hungry."
 ],

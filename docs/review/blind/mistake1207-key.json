@@ -1,0 +1,1323 @@
+{
+ "mistake1207-001": {
+  "hash": "06e041d0e56869a5",
+  "gate_key": "future | A2.2 | mcq | Which sentence is NOT correct? | She going to have a baby.",
+  "src": "built-in",
+  "point": "will_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "She going to have a baby.",
+   "wrong": [
+    "I'm going to visit my aunt.",
+    "It will be sunny tomorrow.",
+    "I'll help you with your bag."
+   ]
+  },
+  "item": {
+   "id": "fu-A22-4a-r3",
+   "skill": "future",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "correct": "She going to have a baby.",
+   "wrong": [
+    "I'm going to visit my aunt.",
+    "It will be sunny tomorrow.",
+    "I'll help you with your bag."
+   ],
+   "why": "*Going to* needs *am / is / are*: *She is going to have a baby.*",
+   "wrong_why": [],
+   "why_lv": "*Going to* vajag *am / is / are*: *She is going to have a baby.*",
+   "wrong_why_lv": [],
+   "d": 2.6,
+   "scaffold": 0,
+   "err": [
+    "FUTURE",
+    "TIME-CLAUSE"
+   ],
+   "role": "check",
+   "point": "will_form",
+   "src": "built-in"
+  }
+ },
+ "mistake1207-002": {
+  "hash": "059f1889c70fa076",
+  "gate_key": "cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will heat ice, it melts.",
+  "src": "built-in",
+  "point": "c0",
+  "key": {
+   "kind": "mcq",
+   "correct": "If you will heat ice, it melts.",
+   "wrong": [
+    "If you leave milk in the sun, it goes bad.",
+    "If I drink coffee at night, I can't sleep.",
+    "If people don't eat, they get hungry."
+   ]
+  },
+  "item": {
+   "id": "cz-A22-4a-r2",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "correct": "If you will heat ice, it melts.",
+   "wrong": [
+    "If you leave milk in the sun, it goes bad.",
+    "If I drink coffee at night, I can't sleep.",
+    "If people don't eat, they get hungry."
+   ],
+   "why": "We do not use *will* after *if.* Say: *If you heat ice, it melts.*",
+   "wrong_why": [],
+   "why_lv": "Pēc *if* nelieto *will*. Saki: *If you heat ice, it melts.*",
+   "d": 2.6,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "c0",
+   "src": "built-in"
+  }
+ },
+ "mistake1207-003": {
+  "hash": "5665acf28c517bbc",
+  "gate_key": "past_continuous | A2.2 | mcq | Which sentence is NOT correct? | We was watching a film.",
+  "src": "a2-big-1.csv:72",
+  "point": "pastc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "We was watching a film.",
+   "wrong": [
+    "My parents were sleeping when I got home.",
+    "I was sleeping at midnight.",
+    "They were talking on the phone."
+   ]
+  },
+  "item": {
+   "id": "c-0071",
+   "skill": "past_continuous",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*We* goes with *were*, not *was*.",
+   "why_lv": "*We* lieto ar *were*, nevis *was*.",
+   "correct": "We was watching a film.",
+   "wrong": [
+    "My parents were sleeping when I got home.",
+    "I was sleeping at midnight.",
+    "They were talking on the phone."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_form",
+   "src": "a2-big-1.csv:72"
+  }
+ },
+ "mistake1207-004": {
+  "hash": "b93cc17e4a06e2e4",
+  "gate_key": "present_perfect | A2.2 | mcq | Which sentence is NOT correct? | I have seen that film last week.",
+  "src": "a2-big-1.csv:100",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "I have seen that film last week.",
+   "wrong": [
+    "I've already read this book.",
+    "We went to the cinema on Friday.",
+    "Have you ever been to London?"
+   ]
+  },
+  "item": {
+   "id": "c-0099",
+   "skill": "present_perfect",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "With *last week* (a finished time) we use the past simple.",
+   "why_lv": "Ar *last week* (pabeigts laiks) lieto Past Simple.",
+   "correct": "I have seen that film last week.",
+   "wrong": [
+    "I've already read this book.",
+    "We went to the cinema on Friday.",
+    "Have you ever been to London?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps",
+   "src": "a2-big-1.csv:100"
+  }
+ },
+ "mistake1207-005": {
+  "hash": "8c213d901335ef14",
+  "gate_key": "future | A2.2 | mcq | Which sentence is NOT correct? | Don't worry, I call you tomorrow after work.",
+  "src": "a2-big-1.csv:126",
+  "point": "will_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "Don't worry, I call you tomorrow after work.",
+   "wrong": [
+    "I'll carry that bag for you.",
+    "We're going to paint the kitchen.",
+    "The train leaves at 6.15."
+   ]
+  },
+  "item": {
+   "id": "c-0125",
+   "skill": "future",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "After *will* we use the base verb, without *to*.",
+   "why_lv": "Pēc *will* lieto pamatformu bez to.",
+   "correct": "Don't worry, I call you tomorrow after work.",
+   "wrong": [
+    "I'll carry that bag for you.",
+    "We're going to paint the kitchen.",
+    "The train leaves at 6.15."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "will_form",
+   "src": "a2-big-1.csv:126"
+  }
+ },
+ "mistake1207-006": {
+  "hash": "46ed752a55124304",
+  "gate_key": "cond_zero | A2.2 | text | Say the same with *if*: Red and blue make purple. | ",
+  "src": "a2-big-1.csv:213",
+  "point": "c0",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If you mix red and blue, you get purple.",
+     "You get purple if you mix red and blue.",
+     "If you mix blue and red, you get purple.",
+     "If you mix red and blue, it makes purple.",
+     "If you mix red and blue, they make purple.",
+     "you get purple if you mix red and blue.",
+     "you get purple if you mix blue and red.",
+     "it makes purple if you mix red and blue.",
+     "they make purple if you mix red and blue."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0212",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: Red and blue make purple.",
+   "why": "Always true: Present Simple in both parts; *if* can start or end the sentence.",
+   "why_lv": "Vienmēr patiesi: abās daļās Present Simple; *if* var būt teikuma sākumā vai beigās.",
+   "answers": [
+    [
+     "If you mix red and blue, you get purple.",
+     "You get purple if you mix red and blue.",
+     "If you mix blue and red, you get purple.",
+     "If you mix red and blue, it makes purple.",
+     "If you mix red and blue, they make purple.",
+     "you get purple if you mix red and blue.",
+     "you get purple if you mix blue and red.",
+     "it makes purple if you mix red and blue.",
+     "they make purple if you mix red and blue."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c0",
+   "src": "a2-big-1.csv:213"
+  }
+ },
+ "mistake1207-007": {
+  "hash": "c19d03d2c42cdbb4",
+  "gate_key": "cond_zero | A2.2 | text | Say the same with *if*: Plants die without water. (water) | ",
+  "src": "a2-big-1.csv:214",
+  "point": "c0",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If you don't water plants, they die.",
+     "Plants die if you don't water them.",
+     "If you don't water them, plants die.",
+     "If plants don't get water, they die.",
+     "they die if you don't water plants.",
+     "plants die if you don't water them.",
+     "they die if plants don't get water."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0213",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: Plants die without water. (water)",
+   "why": "Always true: Present Simple in both parts; *if* can start or end the sentence.",
+   "why_lv": "Vienmēr patiesi: abās daļās Present Simple; *if* var būt teikuma sākumā vai beigās.",
+   "answers": [
+    [
+     "If you don't water plants, they die.",
+     "Plants die if you don't water them.",
+     "If you don't water them, plants die.",
+     "If plants don't get water, they die.",
+     "they die if you don't water plants.",
+     "plants die if you don't water them.",
+     "they die if plants don't get water."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c0",
+   "src": "a2-big-1.csv:214"
+  }
+ },
+ "mistake1207-008": {
+  "hash": "3f1dbf9d00685880",
+  "gate_key": "cond_zero | A2.2 | text | Say the same with *if*: In the cold, water turns into ice. (get) | ",
+  "src": "a2-big-1.csv:215",
+  "point": "c0",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If it gets cold, water turns into ice.",
+     "Water turns into ice if it gets cold.",
+     "If water gets cold, it turns into ice.",
+     "water turns into ice if it gets cold.",
+     "it turns into ice if water gets cold."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0214",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: In the cold, water turns into ice. (get)",
+   "why": "Always true: Present Simple in both parts; *if* can start or end the sentence.",
+   "why_lv": "Vienmēr patiesi: abās daļās Present Simple; *if* var būt teikuma sākumā vai beigās.",
+   "answers": [
+    [
+     "If it gets cold, water turns into ice.",
+     "Water turns into ice if it gets cold.",
+     "If water gets cold, it turns into ice.",
+     "water turns into ice if it gets cold.",
+     "it turns into ice if water gets cold."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c0",
+   "src": "a2-big-1.csv:215"
+  }
+ },
+ "mistake1207-009": {
+  "hash": "40ede9558e08eedf",
+  "gate_key": "cond_zero | A2.2 | text | Say the same with *when*: After sunrise, it gets warmer. (the sun / come up) | ",
+  "src": "a2-big-1.csv:228",
+  "point": "c0",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "When the sun comes up, it gets warmer.",
+     "It gets warmer when the sun comes up.",
+     "it gets warmer when the sun comes up."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0227",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *when*: After sunrise, it gets warmer. (the sun / come up)",
+   "why": "Always true: Present Simple in both parts; *if* can start or end the sentence.",
+   "why_lv": "Vienmēr patiesi: abās daļās Present Simple; *if* var būt teikuma sākumā vai beigās.",
+   "answers": [
+    [
+     "When the sun comes up, it gets warmer.",
+     "It gets warmer when the sun comes up.",
+     "it gets warmer when the sun comes up."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c0",
+   "src": "a2-big-1.csv:228"
+  }
+ },
+ "mistake1207-010": {
+  "hash": "ec7898ffd565365c",
+  "gate_key": "cond_first | A2.2 | text | Say the same with *if*: Help me and I'll help you. | ",
+  "src": "a2-big-1.csv:248",
+  "point": "c1",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If you help me, I'll help you.",
+     "I'll help you if you help me."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0247",
+   "skill": "cond_first",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: Help me and I'll help you.",
+   "why": "Possible future: *if* + Present Simple, *will* + base verb.",
+   "why_lv": "Iespējama nākotne: *if* + Present Simple, *will* + pamatforma.",
+   "answers": [
+    [
+     "If you help me, I'll help you.",
+     "I'll help you if you help me."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c1",
+   "src": "a2-big-1.csv:248"
+  }
+ },
+ "mistake1207-011": {
+  "hash": "428802029a29624c",
+  "gate_key": "cond_first | A2.2 | text | Say the same with *if*: Don't be late, or we'll start without you. | ",
+  "src": "a2-big-1.csv:249",
+  "point": "c1",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If you're late, we'll start without you.",
+     "We'll start without you if you're late.",
+     "we'll start without you if you're late."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0248",
+   "skill": "cond_first",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: Don't be late, or we'll start without you.",
+   "why": "Possible future: *if* + Present Simple, *will* + base verb.",
+   "why_lv": "Iespējama nākotne: *if* + Present Simple, *will* + pamatforma.",
+   "answers": [
+    [
+     "If you're late, we'll start without you.",
+     "We'll start without you if you're late.",
+     "we'll start without you if you're late."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c1",
+   "src": "a2-big-1.csv:249"
+  }
+ },
+ "mistake1207-012": {
+  "hash": "e78bdb77da7c4216",
+  "gate_key": "cond_first | A2.2 | text | Say the same with *if*: Wear a coat, or you'll get cold. | ",
+  "src": "a2-big-1.csv:262",
+  "point": "c1",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If you don't wear a coat, you'll get cold.",
+     "You'll get cold if you don't wear a coat.",
+     "you'll get cold if you don't wear a coat."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0261",
+   "skill": "cond_first",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: Wear a coat, or you'll get cold.",
+   "why": "Possible future: *if* + Present Simple, *will* + base verb.",
+   "why_lv": "Iespējama nākotne: *if* + Present Simple, *will* + pamatforma.",
+   "answers": [
+    [
+     "If you don't wear a coat, you'll get cold.",
+     "You'll get cold if you don't wear a coat.",
+     "you'll get cold if you don't wear a coat."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c1",
+   "src": "a2-big-1.csv:262"
+  }
+ },
+ "mistake1207-013": {
+  "hash": "148f06cce98c6178",
+  "gate_key": "present_simple | A2.1 | mcq | Which sentence is NOT correct? | He don't like his new job.",
+  "src": "a2-extras-1.csv:10",
+  "point": "ps_negq",
+  "key": {
+   "kind": "mcq",
+   "correct": "He don't like his new job.",
+   "wrong": [
+    "My sister doesn't eat meat.",
+    "We don't work on Sundays.",
+    "Tom likes his new boss."
+   ]
+  },
+  "item": {
+   "id": "c-0271",
+   "skill": "present_simple",
+   "level": "A2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "With *he* we use *doesn't*, not *don't*.",
+   "why_lv": "Ar *he* lieto *doesn't*, nevis *don't*.",
+   "correct": "He don't like his new job.",
+   "wrong": [
+    "My sister doesn't eat meat.",
+    "We don't work on Sundays.",
+    "Tom likes his new boss."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "ps_negq",
+   "src": "a2-extras-1.csv:10"
+  }
+ },
+ "mistake1207-014": {
+  "hash": "e709222d050110c1",
+  "gate_key": "present_simple | A2.2 | mcq | Which question is NOT correct? | Where does your brother works?",
+  "src": "a2-extras-1.csv:20",
+  "point": "ps_negq",
+  "key": {
+   "kind": "mcq",
+   "correct": "Where does your brother works?",
+   "wrong": [
+    "Where do your parents live?",
+    "What time do the shops open?",
+    "Does she like jazz?"
+   ]
+  },
+  "item": {
+   "id": "c-0281",
+   "skill": "present_simple",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which question is NOT correct?",
+   "why": "After *does* the verb has no *-s*: *does your brother work*.",
+   "why_lv": "Pēc *does* darbības vārdam nav *-s*: *does your brother work*.",
+   "correct": "Where does your brother works?",
+   "wrong": [
+    "Where do your parents live?",
+    "What time do the shops open?",
+    "Does she like jazz?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "ps_negq",
+   "src": "a2-extras-1.csv:20"
+  }
+ },
+ "mistake1207-015": {
+  "hash": "6278cdabf9174f75",
+  "gate_key": "present_continuous | A2.1 | mcq | Which sentence is NOT correct? | She is wait for the bus.",
+  "src": "a2-extras-1.csv:29",
+  "point": "pc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "She is wait for the bus.",
+   "wrong": [
+    "They are watching TV.",
+    "I'm reading a good book.",
+    "Is it raining outside?"
+   ]
+  },
+  "item": {
+   "id": "c-0290",
+   "skill": "present_continuous",
+   "level": "A2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "After *is* the verb needs *-ing*: *is waiting*.",
+   "why_lv": "Pēc *is* darbības vārdam vajag *-ing*: *is waiting*.",
+   "correct": "She is wait for the bus.",
+   "wrong": [
+    "They are watching TV.",
+    "I'm reading a good book.",
+    "Is it raining outside?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pc_form",
+   "src": "a2-extras-1.csv:29"
+  }
+ },
+ "mistake1207-016": {
+  "hash": "9e5b95717d14ae8d",
+  "gate_key": "past_simple | A2.1 | mcq | Which sentence is NOT correct? | She didn't liked the film.",
+  "src": "a2-extras-1.csv:46",
+  "point": "pst_negq",
+  "key": {
+   "kind": "mcq",
+   "correct": "She didn't liked the film.",
+   "wrong": [
+    "We didn't go out last night.",
+    "Did you like the concert?",
+    "He watched two films on Sunday."
+   ]
+  },
+  "item": {
+   "id": "c-0307",
+   "skill": "past_simple",
+   "level": "A2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "After *didn't* the verb stays in the base form: *like*.",
+   "why_lv": "Pēc *didn't* darbības vārds paliek pamatformā: *like*.",
+   "correct": "She didn't liked the film.",
+   "wrong": [
+    "We didn't go out last night.",
+    "Did you like the concert?",
+    "He watched two films on Sunday."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pst_negq",
+   "src": "a2-extras-1.csv:46"
+  }
+ },
+ "mistake1207-017": {
+  "hash": "67a261a1a7faad8d",
+  "gate_key": "past_simple | A2.2 | mcq | Which question is NOT correct? | Did you went to the gym?",
+  "src": "a2-extras-1.csv:54",
+  "point": "pst_negq",
+  "key": {
+   "kind": "mcq",
+   "correct": "Did you went to the gym?",
+   "wrong": [
+    "Did you sleep well last night?",
+    "Where did you go?",
+    "Did she call you?"
+   ]
+  },
+  "item": {
+   "id": "c-0315",
+   "skill": "past_simple",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which question is NOT correct?",
+   "why": "After *did* the verb is in the base form: *go*.",
+   "why_lv": "Pēc *did* darbības vārds ir pamatformā: *go*.",
+   "correct": "Did you went to the gym?",
+   "wrong": [
+    "Did you sleep well last night?",
+    "Where did you go?",
+    "Did she call you?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pst_negq",
+   "src": "a2-extras-1.csv:54"
+  }
+ },
+ "mistake1207-018": {
+  "hash": "246ff8c8dddee562",
+  "gate_key": "past_continuous | A2.2 | mcq | Which sentence is NOT correct? | He were running with his dog.",
+  "src": "a2-extras-1.csv:61",
+  "point": "pastc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "He were running with his dog.",
+   "wrong": [
+    "We were walking in the park.",
+    "She was cooking when I called.",
+    "Were you working at eight?"
+   ]
+  },
+  "item": {
+   "id": "c-0322",
+   "skill": "past_continuous",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*He* goes with *was*, not *were*.",
+   "why_lv": "*He* lieto ar *was*, nevis *were*.",
+   "correct": "He were running with his dog.",
+   "wrong": [
+    "We were walking in the park.",
+    "She was cooking when I called.",
+    "Were you working at eight?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_form",
+   "src": "a2-extras-1.csv:61"
+  }
+ },
+ "mistake1207-019": {
+  "hash": "cb85f1d42f14e896",
+  "gate_key": "present_perfect | A2.2 | mcq | Which sentence is NOT correct? | I have been to Spain last year.",
+  "src": "a2-extras-1.csv:70",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "I have been to Spain last year.",
+   "wrong": [
+    "We've lived here for five years.",
+    "She visited Rome in May.",
+    "Have you ever been to Italy?"
+   ]
+  },
+  "item": {
+   "id": "c-0331",
+   "skill": "present_perfect",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "With *last year* (a finished time) we use the past simple.",
+   "why_lv": "Ar *last year* (pabeigts laiks) lieto Past Simple.",
+   "correct": "I have been to Spain last year.",
+   "wrong": [
+    "We've lived here for five years.",
+    "She visited Rome in May.",
+    "Have you ever been to Italy?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps",
+   "src": "a2-extras-1.csv:70"
+  }
+ },
+ "mistake1207-020": {
+  "hash": "c5aeaa15afad5083",
+  "gate_key": "future | A2.1 | mcq | Which sentence is NOT correct? | He going to play tennis tomorrow.",
+  "src": "a2-extras-1.csv:79",
+  "point": "going_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "He going to play tennis tomorrow.",
+   "wrong": [
+    "We're going to visit Grandma on Sunday.",
+    "Is it going to rain?",
+    "I'm not going to buy a new phone."
+   ]
+  },
+  "item": {
+   "id": "c-0340",
+   "skill": "future",
+   "level": "A2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "We need *is / am / are* before *going to*.",
+   "why_lv": "Pirms *going to* vajag *is / am / are*.",
+   "correct": "He going to play tennis tomorrow.",
+   "wrong": [
+    "We're going to visit Grandma on Sunday.",
+    "Is it going to rain?",
+    "I'm not going to buy a new phone."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "going_to",
+   "src": "a2-extras-1.csv:79"
+  }
+ },
+ "mistake1207-021": {
+  "hash": "712a3ff13f1e0839",
+  "gate_key": "present_simple_passive | A2.2 | mcq | Which sentence is NOT correct? | The boxes is packed by hand.",
+  "src": "a2-extras-1.csv:94",
+  "point": "pas_pres",
+  "key": {
+   "kind": "mcq",
+   "correct": "The boxes is packed by hand.",
+   "wrong": [
+    "These shirts are made in Portugal.",
+    "The machine is turned off at night.",
+    "These cars are tested every week."
+   ]
+  },
+  "item": {
+   "id": "c-0355",
+   "skill": "present_simple_passive",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*Boxes* is plural: *are packed*.",
+   "why_lv": "*Boxes* ir daudzskaitlī: *are packed*.",
+   "correct": "The boxes is packed by hand.",
+   "wrong": [
+    "These shirts are made in Portugal.",
+    "The machine is turned off at night.",
+    "These cars are tested every week."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pas_pres",
+   "src": "a2-extras-1.csv:94"
+  }
+ },
+ "mistake1207-022": {
+  "hash": "f30bdcc8e33d3bc0",
+  "gate_key": "past_simple_passive | A2.2 | mcq | Which sentence is NOT correct? | The castle was build in 1200.",
+  "src": "a2-extras-1.csv:103",
+  "point": "v3",
+  "key": {
+   "kind": "mcq",
+   "correct": "The castle was build in 1200.",
+   "wrong": [
+    "My bike was stolen yesterday.",
+    "The walls were painted white.",
+    "The bridge was opened in May."
+   ]
+  },
+  "item": {
+   "id": "c-0364",
+   "skill": "past_simple_passive",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "After *was* we need the participle: *built*.",
+   "why_lv": "Pēc *was* vajag 3. formu: *built*.",
+   "correct": "The castle was build in 1200.",
+   "wrong": [
+    "My bike was stolen yesterday.",
+    "The walls were painted white.",
+    "The bridge was opened in May."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "v3",
+   "src": "a2-extras-1.csv:103"
+  }
+ },
+ "mistake1207-023": {
+  "hash": "a98a6c02e716f1d0",
+  "gate_key": "cond_zero | A2.2 | text | Say the same with *if*: Press this button and the door opens. | ",
+  "src": "a2-extras-1.csv:109",
+  "point": "c0",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If you press this button, the door opens.",
+     "The door opens if you press this button.",
+     "the door opens if you press this button."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0370",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: Press this button and the door opens.",
+   "why": "Present simple in both parts.",
+   "why_lv": "Abās daļās Present Simple.",
+   "answers": [
+    [
+     "If you press this button, the door opens.",
+     "The door opens if you press this button.",
+     "the door opens if you press this button."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c0",
+   "src": "a2-extras-1.csv:109"
+  }
+ },
+ "mistake1207-024": {
+  "hash": "9a1a2b9f072a47d4",
+  "gate_key": "cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you mix red and white, you gets pink.",
+  "src": "a2-extras-1.csv:110",
+  "point": "c0",
+  "key": {
+   "kind": "mcq",
+   "correct": "If you mix red and white, you gets pink.",
+   "wrong": [
+    "If you heat water, it boils.",
+    "If you mix blue and yellow, you get green.",
+    "When you mix black and white, you get grey."
+   ]
+  },
+  "item": {
+   "id": "c-0371",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*You* takes *get*, not *gets*.",
+   "why_lv": "*You* lieto ar *get*, nevis *gets*.",
+   "correct": "If you mix red and white, you gets pink.",
+   "wrong": [
+    "If you heat water, it boils.",
+    "If you mix blue and yellow, you get green.",
+    "When you mix black and white, you get grey."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c0",
+   "src": "a2-extras-1.csv:110"
+  }
+ },
+ "mistake1207-025": {
+  "hash": "0b95b9ebfec1b77c",
+  "gate_key": "cond_first | A2.2 | text | Say the same with *if*: Work hard and you'll pass the test. | ",
+  "src": "a2-extras-1.csv:116",
+  "point": "c1",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If you work hard, you'll pass the test.",
+     "You'll pass the test if you work hard.",
+     "you'll pass the test if you work hard."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0377",
+   "skill": "cond_first",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *if*: Work hard and you'll pass the test.",
+   "why": "*If* + present simple, *will* + base verb.",
+   "why_lv": "*If* + Present Simple, *will* + pamatforma.",
+   "answers": [
+    [
+     "If you work hard, you'll pass the test.",
+     "You'll pass the test if you work hard.",
+     "you'll pass the test if you work hard."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c1",
+   "src": "a2-extras-1.csv:116"
+  }
+ },
+ "mistake1207-026": {
+  "hash": "a07ffb25b4b26f4d",
+  "gate_key": "cond_first | A2.2 | mcq | Which sentence is NOT correct? | If we will go by train, we will arrive early.",
+  "src": "a2-extras-1.csv:117",
+  "point": "c1",
+  "key": {
+   "kind": "mcq",
+   "correct": "If we will go by train, we will arrive early.",
+   "wrong": [
+    "If it rains, we'll stay at home.",
+    "I'll call you if I have time.",
+    "If you're tired, you can go to bed."
+   ]
+  },
+  "item": {
+   "id": "c-0378",
+   "skill": "cond_first",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "No *will* after *if*: *If we go*.",
+   "why_lv": "Bez *will* pēc *if*: *If we go.*",
+   "correct": "If we will go by train, we will arrive early.",
+   "wrong": [
+    "If it rains, we'll stay at home.",
+    "I'll call you if I have time.",
+    "If you're tired, you can go to bed."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c1",
+   "src": "a2-extras-1.csv:117"
+  }
+ },
+ "mistake1207-027": {
+  "hash": "933e08de40f4ea1c",
+  "gate_key": "dep_prepositions | A2.2 | mcq | Which sentence is NOT correct? | She joined to the team last year.",
+  "src": "a2-mistakes-1.csv:9",
+  "point": "dep_none",
+  "key": {
+   "kind": "mcq",
+   "correct": "She joined to the team last year.",
+   "wrong": [
+    "We discussed the plan at lunch.",
+    "We are waiting for Anna.",
+    "This bag belongs to me."
+   ]
+  },
+  "item": {
+   "id": "c-0415",
+   "skill": "dep_prepositions",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*join the team*, no preposition. A typical mistake: *join to*.",
+   "why_lv": "*join the team*, bez prievārda. Tipiska kļūda: *join to*.",
+   "correct": "She joined to the team last year.",
+   "wrong": [
+    "We discussed the plan at lunch.",
+    "We are waiting for Anna.",
+    "This bag belongs to me."
+   ],
+   "wrong_why": [],
+   "err": [
+    "DEP-PREP"
+   ],
+   "role": "check",
+   "point": "dep_none",
+   "src": "a2-mistakes-1.csv:9"
+  }
+ },
+ "mistake1207-028": {
+  "hash": "938a933c41bf38b9",
+  "gate_key": "dep_prepositions | A2.2 | mcq | Which sentence is NOT correct? | It depends from the weather.",
+  "src": "a2-mistakes-1.csv:10",
+  "point": "dep_verb",
+  "key": {
+   "kind": "mcq",
+   "correct": "It depends from the weather.",
+   "wrong": [
+    "We talked about the trip.",
+    "He is good at tennis.",
+    "I paid for the tickets."
+   ]
+  },
+  "item": {
+   "id": "c-0416",
+   "skill": "dep_prepositions",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*depend on*, not *from*: *It depends on the weather.*",
+   "why_lv": "Latviski atkarīgs no, angliski *depend on*: *It depends on the weather.*",
+   "correct": "It depends from the weather.",
+   "wrong": [
+    "We talked about the trip.",
+    "He is good at tennis.",
+    "I paid for the tickets."
+   ],
+   "wrong_why": [],
+   "err": [
+    "DEP-PREP"
+   ],
+   "role": "check",
+   "point": "dep_verb",
+   "src": "a2-mistakes-1.csv:10"
+  }
+ },
+ "mistake1207-029": {
+  "hash": "9d0e75a70863922a",
+  "gate_key": "agreement | A2.1 | mcq | Which sentence is NOT correct? | My friends lives near the school.",
+  "src": "a2-mistakes-1.csv:39",
+  "point": "agr_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "My friends lives near the school.",
+   "wrong": [
+    "My parents work in a bank.",
+    "Anna goes to the gym every day.",
+    "Our teacher lives in Riga."
+   ]
+  },
+  "item": {
+   "id": "c-0445",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "More than one: no *-s*: *My friends play.*",
+   "why_lv": "Vairāki: bez *-s*: *My friends play.* Latviski draugs spēlē un draugi spēlē ir viena forma.",
+   "correct": "My friends lives near the school.",
+   "wrong": [
+    "My parents work in a bank.",
+    "Anna goes to the gym every day.",
+    "Our teacher lives in Riga."
+   ],
+   "wrong_why": [],
+   "err": [
+    "AGREE"
+   ],
+   "role": "check",
+   "point": "agr_basic",
+   "src": "a2-mistakes-1.csv:39"
+  }
+ },
+ "mistake1207-030": {
+  "hash": "b8cf7af728496b24",
+  "gate_key": "used_to | B1.2 | mcq | Which sentence is NOT correct? | She is used to get up early.",
+  "src": "b1-new-1.csv:30",
+  "point": "be_used_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "She is used to get up early.",
+   "wrong": [
+    "I used to play the piano as a child.",
+    "We're used to the cold winters.",
+    "He's getting used to his new job."
+   ]
+  },
+  "item": {
+   "id": "c-0971",
+   "skill": "used_to",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*be used to* + *-ing* = something is normal for you: *She is used to getting up early.*",
+   "why_lv": "*be used to + -ing* = kaut kas ir ierasts: *She is used to getting up early.*",
+   "correct": "She is used to get up early.",
+   "wrong": [
+    "I used to play the piano as a child.",
+    "We're used to the cold winters.",
+    "He's getting used to his new job."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "be_used_to",
+   "src": "b1-new-1.csv:30"
+  }
+ },
+ "mistake1207-031": {
+  "hash": "a787be1d6ef71e6b",
+  "gate_key": "adj_ed_ing | A2.2 | mcq | Which sentence is NOT correct? | The children found the museum bored.",
+  "src": "b1-new-4.csv:197",
+  "point": "eding",
+  "key": {
+   "kind": "mcq",
+   "correct": "The children found the museum bored.",
+   "wrong": [
+    "I was really tired after the trip.",
+    "The film was very exciting.",
+    "Are you interested in art?"
+   ]
+  },
+  "item": {
+   "id": "c-1479",
+   "skill": "adj_ed_ing",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*-ing* = what causes the feeling: *a boring film*. *-ed* = how a person feels: *I am bored*.",
+   "why_lv": "*-ing* = kas *izraisa* sajūtu: *a boring film*. *-ed* = kā cilvēks jūtas: *I am bored.*",
+   "correct": "The children found the museum bored.",
+   "wrong": [
+    "I was really tired after the trip.",
+    "The film was very exciting.",
+    "Are you interested in art?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "eding",
+   "src": "b1-new-4.csv:197"
+  }
+ },
+ "mistake1207-032": {
+  "hash": "636fc04be5e37ba7",
+  "gate_key": "adverbs | A2.2 | mcq | Which sentence is NOT correct? | He late always arrives.",
+  "src": "b1-new-5.csv:69",
+  "point": "adv_freq",
+  "key": {
+   "kind": "mcq",
+   "correct": "He late always arrives.",
+   "wrong": [
+    "She never drinks coffee.",
+    "We usually eat at seven.",
+    "I am often tired in the evening."
+   ]
+  },
+  "item": {
+   "id": "c-1564",
+   "skill": "adverbs",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "Manner: *-ly* (*carefully*, but *well, fast, hard*). Frequency: *always, never* go before the verb, after *be*. Degree: *very, quite, too, enough*.",
+   "why_lv": "*Veids*: *-ly* (*carefully*, bet *well, fast, hard*). Biežums: *always, never* ir pirms darbības vārda, aiz *be*. Pakāpe: *very, quite, too, enough*.",
+   "correct": "He late always arrives.",
+   "wrong": [
+    "She never drinks coffee.",
+    "We usually eat at seven.",
+    "I am often tired in the evening."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "adv_freq",
+   "src": "b1-new-5.csv:69"
+  }
+ },
+ "mistake1207-033": {
+  "hash": "d2c42995c6108001",
+  "gate_key": "indefinite_pronouns | A2.2 | mcq | Which sentence is NOT correct? | She didn't say nothing.",
+  "src": "b1-new-5.csv:156",
+  "point": "indef_neg",
+  "key": {
+   "kind": "mcq",
+   "correct": "She didn't say nothing.",
+   "wrong": [
+    "I didn't see anybody at the door.",
+    "Nobody called me today.",
+    "Is there anything in the fridge?"
+   ]
+  },
+  "item": {
+   "id": "c-1651",
+   "skill": "indefinite_pronouns",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*some-* (positive), *any-* (questions, negatives), *no-* (already negative, no *not*), *every-* (all). They take a singular verb.",
+   "why_lv": "*some*- (apgalvojumā), *any*- (jautājumā, noliegumā), no- (jau ir noliegums, bez *not*), *every*- (*visi*). Tiem seko vienskaitļa darbības vārds.",
+   "correct": "She didn't say nothing.",
+   "wrong": [
+    "I didn't see anybody at the door.",
+    "Nobody called me today.",
+    "Is there anything in the fridge?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "indef_neg",
+   "src": "b1-new-5.csv:156"
+  }
+ },
+ "mistake1207-034": {
+  "hash": "30f765978562c727",
+  "gate_key": "comparison | A2.2 | mcq | Which sentence is NOT correct? | This is the more interesting book in the shop.",
+  "src": "comparison-1.csv:21",
+  "point": "sup",
+  "key": {
+   "kind": "mcq",
+   "correct": "This is the more interesting book in the shop.",
+   "wrong": [
+    "My brother is taller than me.",
+    "It's the best café in town.",
+    "This bag is as heavy as that one."
+   ]
+  },
+  "item": {
+   "id": "c-2552",
+   "skill": "comparison",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "For three or more things we use *the most*, not *the more*.",
+   "why_lv": "Trim vai vairāk lietām lieto *the most*, nevis *the more*.",
+   "correct": "This is the more interesting book in the shop.",
+   "wrong": [
+    "My brother is taller than me.",
+    "It's the best café in town.",
+    "This bag is as heavy as that one."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "sup",
+   "src": "comparison-1.csv:21"
+  }
+ },
+ "mistake1207-035": {
+  "hash": "f08167ba66660d2f",
+  "gate_key": "conj_linkers | A2.2 | text | Say the same with *although*: He was ill, but he went to work. | ",
+  "src": "conjunctions-1.csv:48",
+  "point": "link_however",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Although he was ill, he went to work.",
+     "He went to work although he was ill.",
+     "he went to work although he was ill."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2630",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *although*: He was ill, but he went to work.",
+   "why": "*although* + subject + verb, no comma after *although*.",
+   "why_lv": "*although* + teik. priekšmets + darbības vārds, aiz *although komata* nav.",
+   "answers": [
+    [
+     "Although he was ill, he went to work.",
+     "He went to work although he was ill.",
+     "he went to work although he was ill."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "conjunctions-1.csv:48"
+  }
+ },
+ "mistake1207-036": {
+  "hash": "150868ff8b258858",
+  "gate_key": "unreal_time | B1.2 | mcq | Which sentence is NOT correct? | I'd rather to work from home.",
+  "src": "wish-rather-1.csv:31",
+  "point": "would_rather",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'd rather to work from home.",
+   "wrong": [
+    "He'd rather take the bus.",
+    "We'd rather eat out tonight.",
+    "She'd prefer not to drive."
+   ]
+  },
+  "item": {
+   "id": "c-3973",
+   "skill": "unreal_time",
+   "level": "B1.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*I'd prefer* + *to* + verb: *I'd prefer to stay.* *I'd rather* has no *to*: *I'd rather stay.*",
+   "why_lv": "*I'd prefer + to* + darbības vārds: *I'd prefer to stay.* Pēc *I'd rather* nav *to*: *I'd rather stay.*",
+   "correct": "I'd rather to work from home.",
+   "wrong": [
+    "He'd rather take the bus.",
+    "We'd rather eat out tonight.",
+    "She'd prefer not to drive."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "would_rather",
+   "src": "wish-rather-1.csv:31"
+  }
+ }
+}

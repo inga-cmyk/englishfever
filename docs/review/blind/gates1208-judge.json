@@ -1,0 +1,501 @@
+[
+ {
+  "id": "pa-A22-5a-r2",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "the question fixes past simple; 'I have gone hiking' is only wrong because of 'at the weekend' (finished time)"
+ },
+ {
+  "id": "pac-A22-5a",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "'at midnight' fixes past continuous; 'I sleep' / 'I am sleeping' are English only without the question"
+ },
+ {
+  "id": "pp-A22-5a",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "the short answer depends on the question ('Have you...?' -> 'Yes, I have')"
+ },
+ {
+  "id": "fu-A21-5a",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "the question decides the plan form; 'I visited my parents' is correct English without it"
+ },
+ {
+  "id": "fu-B12-5a",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "the heavy boxes make it a spontaneous offer -> will; without them other forms could be fine"
+ },
+ {
+  "id": "pasp-B12-5a-r4",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "fix",
+  "new": {
+   "q": "Choose the correct option.",
+   "correct": "A mistake was made in the report.",
+   "wrong": [
+    "A mistake was make in the report.",
+    "A mistake made in the report.",
+    "A mistake were made in the report."
+   ]
+  },
+  "reason": "the old wrong options were correct English and expressed other ideas; now all are the same passive sentence, the form decides, no situation needed"
+ },
+ {
+  "id": "pcp-B12-5a",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "'still working' decides 'is being fixed' against 'is fixed' / 'was fixed', which are correct English"
+ },
+ {
+  "id": "ppp-B11-5a-r4",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "'now sent' decides present perfect against 'will be sent' (correct English)"
+ },
+ {
+  "id": "cz-A22-5a-r2",
+  "src": "built-in",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "the learner's sentence is the task itself, not a situation"
+ },
+ {
+  "id": "c-0077",
+  "src": "a2-big-1.csv:78",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible"
+ },
+ {
+  "id": "c-0220",
+  "src": "a2-big-1.csv:221",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "q": "Choose the correct option: If you push the button, the door ___.",
+   "correct": "opens",
+   "wrong": [
+    "open",
+    "opening",
+    "to open"
+   ]
+  },
+  "reason": "'When' is also correct in the gap and Unless/Because/Until are not on the card; now it tests the present simple in the result, which the card teaches"
+ },
+ {
+  "id": "c-0595",
+  "src": "a2-relabelled-1.csv:6",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "since",
+    "ago",
+    "yet"
+   ]
+  },
+  "reason": "'from' is not on the card; since/yet are card words, 'ago' is the typical mix-up"
+ },
+ {
+  "id": "c-1224",
+  "src": "b1-new-3.csv:99",
+  "gate": "match_labels",
+  "decision": "keep",
+  "new": null,
+  "reason": "each label names a different person/thing; no swap gives a true pair"
+ },
+ {
+  "id": "c-1380",
+  "src": "b1-new-4.csv:98",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible"
+ },
+ {
+  "id": "c-1412",
+  "src": "b1-new-4.csv:130",
+  "gate": "match_labels",
+  "decision": "keep",
+  "new": null,
+  "reason": "each service has only one matching professional"
+ },
+ {
+  "id": "c-1425",
+  "src": "b1-new-4.csv:143",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "bank": [
+    "to",
+    "for"
+   ]
+  },
+  "reason": "the card teaches to/for; 'show' takes 'to'"
+ },
+ {
+  "id": "c-1537",
+  "src": "b1-new-5.csv:42",
+  "gate": "match_labels",
+  "decision": "keep",
+  "new": null,
+  "reason": "each correct version contains its own noun; no swap possible"
+ },
+ {
+  "id": "c-1627",
+  "src": "b1-new-5.csv:132",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible"
+ },
+ {
+  "id": "c-1653",
+  "src": "b1-new-5.csv:158",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "nowhere",
+    "somewhere",
+    "everywhere"
+   ]
+  },
+  "reason": "all wrong options are now the card's place words"
+ },
+ {
+  "id": "c-1783",
+  "src": "b1-passives-1.csv:115",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible"
+ },
+ {
+  "id": "c-1872",
+  "src": "b1-tenses-1.csv:29",
+  "gate": "match_labels",
+  "decision": "keep",
+  "new": null,
+  "reason": "'The sun rises' is only a general truth, '6.15' only a timetable, 'on Tuesdays' only a habit; one assignment works"
+ },
+ {
+  "id": "c-1890",
+  "src": "b1-tenses-1.csv:47",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "'you are using this chair or can I take it' is not a natural statement; only the question works"
+ },
+ {
+  "id": "c-2054",
+  "src": "b1-tenses-2.csv:70",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible"
+ },
+ {
+  "id": "c-2112",
+  "src": "b1-tenses-2.csv:128",
+  "gate": "match_labels",
+  "decision": "keep",
+  "new": null,
+  "reason": "'I'll help' only an offer, 'It's going to rain' only evidence; 'I'm going to learn to drive' cannot be an arrangement, so no full swap"
+ },
+ {
+  "id": "c-2502",
+  "src": "compare-past-1.csv:31",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible"
+ },
+ {
+  "id": "c-2558",
+  "src": "comparison-1.csv:27",
+  "gate": "match_labels",
+  "decision": "keep",
+  "new": null,
+  "reason": "each superlative contains its own adjective; no swap"
+ },
+ {
+  "id": "c-2619",
+  "src": "conjunctions-1.csv:37",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "because"
+   ]
+  },
+  "reason": "'so' is not on the card (and changes the idea); the point is because vs because of"
+ },
+ {
+  "id": "c-2832",
+  "src": "gap-fill-a2-1.csv:94",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "very",
+    "much",
+    "very well"
+   ]
+  },
+  "reason": "'much very' is not a believable form; 'very well' is a real learner error"
+ },
+ {
+  "id": "c-2835",
+  "src": "gap-fill-a2-1.csv:97",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "bank": [
+    "too",
+    "enough",
+    "very much"
+   ]
+  },
+  "reason": "'enough' before the adjective is a card point; 'too much' was off the card"
+ },
+ {
+  "id": "c-2876",
+  "src": "gap-fill-a2-1.csv:138",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "to",
+    "so that"
+   ]
+  },
+  "reason": "to / so that / for are the card's purpose words"
+ },
+ {
+  "id": "c-2884",
+  "src": "gap-fill-a2-1.csv:146",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "bank": [
+    "by",
+    "from"
+   ]
+  },
+  "reason": "'of' is off the card"
+ },
+ {
+  "id": "c-2930",
+  "src": "gap-points-a2-1.csv:33",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "'Yes, please.' depends on the offer in the question"
+ },
+ {
+  "id": "c-3130",
+  "src": "gap-points-b11-1.csv:58",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "no",
+    "none",
+    "any"
+   ]
+  },
+  "reason": "'any of' is correct-ish off-card; 'any' is a card word and wrong here"
+ },
+ {
+  "id": "c-3256",
+  "src": "gap-points-b12-1.csv:83",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "every",
+    "all"
+   ]
+  },
+  "reason": "'both' is off the card; each/every/all is the card point"
+ },
+ {
+  "id": "c-3484",
+  "src": "modal-verbs-1.csv:48",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "the sign decides 'can't'; the wrong options are correct English without it"
+ },
+ {
+  "id": "c-3669",
+  "src": "pairs-1.csv:26",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "Although",
+    "Even though"
+   ]
+  },
+  "reason": "However is not on this card; even though is"
+ },
+ {
+  "id": "c-3670",
+  "src": "pairs-1.csv:27",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "Despite",
+    "In spite of"
+   ]
+  },
+  "reason": "However is not on this card; in spite of is"
+ },
+ {
+  "id": "c-3671",
+  "src": "pairs-1.csv:28",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "although",
+    "even though"
+   ]
+  },
+  "reason": "however is not on this card"
+ },
+ {
+  "id": "c-3672",
+  "src": "pairs-1.csv:29",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "despite",
+    "in spite of"
+   ]
+  },
+  "reason": "however is not on this card"
+ },
+ {
+  "id": "c-3673",
+  "src": "pairs-1.csv:30",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "Although",
+    "Even though"
+   ]
+  },
+  "reason": "However is not on this card"
+ },
+ {
+  "id": "c-3675",
+  "src": "pairs-1.csv:32",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "because"
+   ]
+  },
+  "reason": "'so' is not on the card (and changes the idea); the point is because vs because of"
+ },
+ {
+  "id": "c-3676",
+  "src": "pairs-1.csv:33",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "because of"
+   ]
+  },
+  "reason": "'so' is not on the card (and changes the idea); the point is because vs because of"
+ },
+ {
+  "id": "c-3678",
+  "src": "pairs-1.csv:35",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "because"
+   ]
+  },
+  "reason": "'so' is not on the card (and changes the idea); the point is because vs because of"
+ },
+ {
+  "id": "c-3679",
+  "src": "pairs-1.csv:36",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "because of"
+   ]
+  },
+  "reason": "'so' is not on the card (and changes the idea); the point is because vs because of"
+ },
+ {
+  "id": "c-3680",
+  "src": "pairs-1.csv:37",
+  "gate": "card_words",
+  "decision": "fix",
+  "new": {
+   "wrong": [
+    "because of"
+   ]
+  },
+  "reason": "'so' is not on the card (and changes the idea); the point is because vs because of"
+ },
+ {
+  "id": "c-3793",
+  "src": "twins-1.csv:60",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "being in hospital (past) decides 'could have come'; 'I wish I could come' is correct English without it"
+ },
+ {
+  "id": "c-3794",
+  "src": "twins-1.csv:61",
+  "gate": "long_frame",
+  "decision": "keep",
+  "new": null,
+  "reason": "'last week' decides the past perfect; 'If only we backed up...' is possible English without it"
+ },
+ {
+  "id": "c-3855",
+  "src": "twins-2.csv:46",
+  "gate": "order",
+  "decision": "keep",
+  "new": null,
+  "reason": "the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible"
+ }
+]

@@ -1,0 +1,185 @@
+[
+ {
+  "id": "gates1208-001",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option.",
+  "options": [
+   "A mistake was make in the report.",
+   "A mistake made in the report.",
+   "A mistake were made in the report.",
+   "A mistake was made in the report."
+  ]
+ },
+ {
+  "id": "gates1208-002",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: If you push the button, the door ___.",
+  "options": [
+   "to open",
+   "opens",
+   "opening",
+   "open"
+  ]
+ },
+ {
+  "id": "gates1208-003",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "I've worked here ___ five years.",
+  "options": [
+   "for",
+   "since",
+   "ago",
+   "yet"
+  ]
+ },
+ {
+  "id": "gates1208-004",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "She showed her photos ___ me.",
+  "word_cards": [
+   "to",
+   "for"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "gates1208-005",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I can't find my phone ___.",
+  "options": [
+   "somewhere",
+   "everywhere",
+   "nowhere",
+   "anywhere"
+  ]
+ },
+ {
+  "id": "gates1208-006",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We enjoyed the cooking class ___.",
+  "options": [
+   "very",
+   "very much",
+   "much",
+   "very well"
+  ]
+ },
+ {
+  "id": "gates1208-007",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "This suitcase is ___ heavy for me.",
+  "word_cards": [
+   "very much",
+   "too",
+   "enough"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "gates1208-008",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: He went to the doctor ___ a check-up.",
+  "options": [
+   "for",
+   "to",
+   "so that"
+  ]
+ },
+ {
+  "id": "gates1208-009",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "In our village, the bread is baked ___ a local family.",
+  "word_cards": [
+   "by",
+   "from"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "gates1208-010",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We asked five language schools about evening courses, but ___ them had a free place.",
+  "options": [
+   "any",
+   "none",
+   "no",
+   "none of"
+  ]
+ },
+ {
+  "id": "gates1208-011",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: She was carrying a heavy bag in ___ hand, so she couldn't open the door.",
+  "options": [
+   "each",
+   "every",
+   "all"
+  ]
+ },
+ {
+  "id": "gates1208-012",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ the long journey, the children were not tired at all.",
+  "options": [
+   "Despite",
+   "Although",
+   "Even though"
+  ]
+ },
+ {
+  "id": "gates1208-013",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ she studied hard, she didn't pass the driving test.",
+  "options": [
+   "In spite of",
+   "Despite",
+   "Although"
+  ]
+ },
+ {
+  "id": "gates1208-014",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We had a great holiday ___ the bad weather.",
+  "options": [
+   "although",
+   "even though",
+   "despite"
+  ]
+ },
+ {
+  "id": "gates1208-015",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: He still goes to work by bike ___ he is seventy.",
+  "options": [
+   "despite",
+   "in spite of",
+   "although"
+  ]
+ },
+ {
+  "id": "gates1208-016",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ having a cold, Anna sang at the concert.",
+  "options": [
+   "Although",
+   "Even though",
+   "Despite"
+  ]
+ }
+]

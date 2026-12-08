@@ -1,0 +1,559 @@
+{
+ "gates1208-001": {
+  "hash": "ce595a52a2288674",
+  "gate_key": "past_simple_passive | B1.2 | mcq | Choose the correct option. | A mistake was made in the report.",
+  "src": "built-in",
+  "point": "pas_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "A mistake was made in the report.",
+   "wrong": [
+    "A mistake was make in the report.",
+    "A mistake made in the report.",
+    "A mistake were made in the report."
+   ]
+  },
+  "item": {
+   "id": "pasp-B12-5a-r5",
+   "skill": "past_simple_passive",
+   "level": "B1.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Choose the correct option.",
+   "correct": "A mistake was made in the report.",
+   "wrong": [
+    "A mistake was make in the report.",
+    "A mistake made in the report.",
+    "A mistake were made in the report."
+   ],
+   "why": "Passive: *was / were* + past participle. *A mistake* is one thing, so *was made*.",
+   "wrong_why": [],
+   "why_lv": "Ciešamā kārta: *was / were* + 3. forma. *A mistake* ir viena lieta, tāpēc *was made*.",
+   "wrong_why_lv": [],
+   "d": 4.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pas_past",
+   "src": "built-in"
+  }
+ },
+ "gates1208-002": {
+  "hash": "8f73a67761a8eab4",
+  "gate_key": "cond_zero | A2.2 | mcq | Choose the correct option: If you push the button, the door ___. | opens",
+  "src": "a2-big-1.csv:221",
+  "point": "c0",
+  "key": {
+   "kind": "mcq",
+   "correct": "opens",
+   "wrong": [
+    "open",
+    "opening",
+    "to open"
+   ]
+  },
+  "item": {
+   "id": "c-0220",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: If you push the button, the door ___.",
+   "why": "Always true: present simple in both parts. *The door* is one thing, so *opens*.",
+   "why_lv": "Vienmēr patiesi: abās daļās Present Simple. *The door* ir viena lieta, tāpēc *opens*.",
+   "correct": "opens",
+   "wrong": [
+    "open",
+    "opening",
+    "to open"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c0",
+   "src": "a2-big-1.csv:221"
+  }
+ },
+ "gates1208-003": {
+  "hash": "70f75bc7de399347",
+  "gate_key": "present_perfect | A2.2 | mcq | I've worked here ___ five years. | for",
+  "src": "a2-relabelled-1.csv:6",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "mcq",
+   "correct": "for",
+   "wrong": [
+    "since",
+    "ago",
+    "yet"
+   ]
+  },
+  "item": {
+   "id": "c-0595",
+   "skill": "present_perfect",
+   "level": "A2.2",
+   "bloom": 1,
+   "kind": "mcq",
+   "q": "I've worked here ___ five years.",
+   "why": "Use *for* + a period of time (*five years*). Use *since* + a starting point (*2020*).",
+   "why_lv": "*For* lieto ar laika posmu (*five years*). *Since* lieto ar sākuma brīdi (2020).",
+   "correct": "for",
+   "wrong": [
+    "since",
+    "ago",
+    "yet"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_for_since",
+   "src": "a2-relabelled-1.csv:6"
+  }
+ },
+ "gates1208-004": {
+  "hash": "d76a85b9cbf738a7",
+  "gate_key": "two_objects | A2.2 | gap | She showed her photos ___ me. | ",
+  "src": "b1-new-4.csv:143",
+  "point": "two_obj",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1425",
+   "skill": "two_objects",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "She showed her photos ___ me.",
+   "why": "*give someone something* = *give something to someone*: *She showed her photos to me*. *to*: give, send, show, tell, lend. *for*: buy, make, cook. *explain, suggest, describe*: thing first, then *to*.",
+   "why_lv": "*give someone something = give something to someone*: *She showed her photos to me*. *to*: *give, send, show, tell, lend*. *for*: *buy, make, cook*. *explain, suggest, describe*: vispirms lieta, tad *to*.",
+   "answers": [
+    [
+     "to"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "to",
+    "for"
+   ],
+   "role": "check",
+   "point": "two_obj",
+   "src": "b1-new-4.csv:143"
+  }
+ },
+ "gates1208-005": {
+  "hash": "8c5a754cb26f82bc",
+  "gate_key": "indefinite_pronouns | A2.2 | mcq | Choose the correct option: I can't find my phone ___. | anywhere",
+  "src": "b1-new-5.csv:158",
+  "point": "indef_neg",
+  "key": {
+   "kind": "mcq",
+   "correct": "anywhere",
+   "wrong": [
+    "nowhere",
+    "somewhere",
+    "everywhere"
+   ]
+  },
+  "item": {
+   "id": "c-1653",
+   "skill": "indefinite_pronouns",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: I can't find my phone ___.",
+   "why": "*some-* (positive), *any-* (questions, negatives), *no-* (already negative, no *not*), *every-* (all). They take a singular verb.",
+   "why_lv": "*some*- (apgalvojumā), *any*- (jautājumā, noliegumā), no- (jau ir noliegums, bez *not*), *every*- (*visi*). Tiem seko vienskaitļa darbības vārds.",
+   "correct": "anywhere",
+   "wrong": [
+    "nowhere",
+    "somewhere",
+    "everywhere"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "indef_neg",
+   "src": "b1-new-5.csv:158"
+  }
+ },
+ "gates1208-006": {
+  "hash": "80e2dc54a5081dd7",
+  "gate_key": "adverbs | A2.2 | mcq | Choose the correct option: We enjoyed the cooking class ___. | very much",
+  "src": "gap-fill-a2-1.csv:94",
+  "point": "adv_degree",
+  "key": {
+   "kind": "mcq",
+   "correct": "very much",
+   "wrong": [
+    "very",
+    "much",
+    "very well"
+   ]
+  },
+  "item": {
+   "id": "c-2831",
+   "skill": "adverbs",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We enjoyed the cooking class ___.",
+   "why": "*very much* goes at the end, after the verb and its object: *We enjoyed the class very much.* Not *very* or *much* alone, and not *much very*.",
+   "why_lv": "*very much* ir teikuma beigās, aiz darbības vārda un tā papildinātāja: *We enjoyed the class very much.* Nevis *very, much* vai *much very*.",
+   "correct": "very much",
+   "wrong": [
+    "very",
+    "much",
+    "very well"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "adv_degree",
+   "src": "gap-fill-a2-1.csv:94"
+  }
+ },
+ "gates1208-007": {
+  "hash": "4c13bd42d5c7941f",
+  "gate_key": "adverbs | A2.2 | gap | This suitcase is ___ heavy for me. | ",
+  "src": "gap-fill-a2-1.csv:97",
+  "point": "adv_degree",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "too"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2834",
+   "skill": "adverbs",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "This suitcase is ___ heavy for me.",
+   "why": "*too* + adjective = more than is good: *too heavy*. Not *too much heavy* or *very much heavy*; *too much* goes with a noun (*too much luggage*).",
+   "why_lv": "*too* + īpašības vārds = vairāk, nekā vajag: *too heavy*. Nevis *too much heavy* vai *very much heavy; too much* lieto ar lietvārdu (*too much luggage*).",
+   "answers": [
+    [
+     "too"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "too",
+    "enough",
+    "very much"
+   ],
+   "role": "check",
+   "point": "adv_degree",
+   "src": "gap-fill-a2-1.csv:97"
+  }
+ },
+ "gates1208-008": {
+  "hash": "f1de3dacd41c6688",
+  "gate_key": "conj_clauses | A2.2 | mcq | Choose the correct option: He went to the doctor ___ a check-up. | for",
+  "src": "gap-fill-a2-1.csv:138",
+  "point": "purpose_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "for",
+   "wrong": [
+    "to",
+    "so that"
+   ]
+  },
+  "item": {
+   "id": "c-2875",
+   "skill": "conj_clauses",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: He went to the doctor ___ a check-up.",
+   "why": "*for* + noun says what somebody goes somewhere for: *go to the doctor for a check-up*. *to* is followed by a verb (*to have a check-up*).",
+   "why_lv": "*for* + lietvārds norāda, pēc kā kāds iet: *go to the doctor for a check-up*. Ar darbības vārdu būtu *to have a check-up*. Kļūda: *to a check-up, on a check-up*.",
+   "correct": "for",
+   "wrong": [
+    "to",
+    "so that"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "purpose_to",
+   "src": "gap-fill-a2-1.csv:138"
+  }
+ },
+ "gates1208-009": {
+  "hash": "30104e8a2132e7ec",
+  "gate_key": "present_simple_passive | A2.2 | gap | In our village, the bread is baked ___ a local family. | ",
+  "src": "gap-fill-a2-1.csv:146",
+  "point": "pas_by",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "by"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2883",
+   "skill": "present_simple_passive",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "In our village, the bread is baked ___ a local family.",
+   "why": "Who bakes it? A local family, so *by a local family*. *from* is for what it is made of.",
+   "why_lv": "Darītājs ir vietējā ģimene, tāpēc *by a local family*. *from* lieto materiālam.",
+   "answers": [
+    [
+     "by"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "by",
+    "from"
+   ],
+   "role": "check",
+   "point": "pas_by",
+   "src": "gap-fill-a2-1.csv:146"
+  }
+ },
+ "gates1208-010": {
+  "hash": "6c2682a91ed597d2",
+  "gate_key": "quantity | B1.1 | mcq | Choose the correct option: We asked five language schools about evening courses, but ___ them had a free place. | none of",
+  "src": "gap-points-b11-1.csv:58",
+  "point": "no_none",
+  "key": {
+   "kind": "mcq",
+   "correct": "none of",
+   "wrong": [
+    "no",
+    "none",
+    "any"
+   ]
+  },
+  "item": {
+   "id": "c-3129",
+   "skill": "quantity",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We asked five language schools about evening courses, but ___ them had a free place.",
+   "why": "Before *the / my / them* use *none of*: *None of them had a free place.* Not *No of*, not *None them*.",
+   "why_lv": "Pirms *the / my / them* lieto *none of*: *None of them had a free place.* Nevis *No of* un nevis *None them*.",
+   "correct": "none of",
+   "wrong": [
+    "no",
+    "none",
+    "any"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "no_none",
+   "src": "gap-points-b11-1.csv:58"
+  }
+ },
+ "gates1208-011": {
+  "hash": "a123f235dcdd8ce0",
+  "gate_key": "agreement | B1.2 | mcq | Choose the correct option: She was carrying a heavy bag in ___ hand, so she couldn't open the door. | each",
+  "src": "gap-points-b12-1.csv:83",
+  "point": "each_every",
+  "key": {
+   "kind": "mcq",
+   "correct": "each",
+   "wrong": [
+    "every",
+    "all"
+   ]
+  },
+  "item": {
+   "id": "c-3255",
+   "skill": "agreement",
+   "level": "B1.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: She was carrying a heavy bag in ___ hand, so she couldn't open the door.",
+   "why": "For two things use *each*, not *every*: *in each hand*, *on each side*. *both* needs a plural noun: *in both hands*.",
+   "why_lv": "Divām lietām lieto *each*, nevis *every*: *in each hand, on each side*. Aiz *both* ir daudzskaitlis: *in both hands*.",
+   "correct": "each",
+   "wrong": [
+    "every",
+    "all"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "each_every",
+   "src": "gap-points-b12-1.csv:83"
+  }
+ },
+ "gates1208-012": {
+  "hash": "d640d0269a600025",
+  "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: ___ the long journey, the children were not tired at all. | Despite",
+  "src": "pairs-1.csv:26",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "mcq",
+   "correct": "Despite",
+   "wrong": [
+    "Although",
+    "Even though"
+   ]
+  },
+  "item": {
+   "id": "c-3668",
+   "skill": "conj_clauses",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ the long journey, the children were not tired at all.",
+   "why": "*although* + a subject and a verb (*although she studied*); *despite* + a noun or *-ing* (*despite the weather, despite having a cold*); *However,* starts a new sentence.",
+   "why_lv": "*although* + teikuma priekšmets un darbības vārds (*although she studied*); *despite* + lietvārds vai *-ing* (*despite the weather, despite having a cold*); *However*, sāk jaunu teikumu.",
+   "correct": "Despite",
+   "wrong": [
+    "Although",
+    "Even though"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "pairs-1.csv:26"
+  }
+ },
+ "gates1208-013": {
+  "hash": "00495e1d75259de9",
+  "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: ___ she studied hard, she didn't pass the driving test. | Although",
+  "src": "pairs-1.csv:27",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "mcq",
+   "correct": "Although",
+   "wrong": [
+    "Despite",
+    "In spite of"
+   ]
+  },
+  "item": {
+   "id": "c-3669",
+   "skill": "conj_clauses",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ she studied hard, she didn't pass the driving test.",
+   "why": "*although* + a subject and a verb (*although she studied*); *despite* + a noun or *-ing* (*despite the weather, despite having a cold*); *However,* starts a new sentence.",
+   "why_lv": "*although* + teikuma priekšmets un darbības vārds (*although she studied*); *despite* + lietvārds vai *-ing* (*despite the weather, despite having a cold*); *However*, sāk jaunu teikumu.",
+   "correct": "Although",
+   "wrong": [
+    "Despite",
+    "In spite of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "pairs-1.csv:27"
+  }
+ },
+ "gates1208-014": {
+  "hash": "1c7ab4ee80c90ed8",
+  "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: We had a great holiday ___ the bad weather. | despite",
+  "src": "pairs-1.csv:28",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "mcq",
+   "correct": "despite",
+   "wrong": [
+    "although",
+    "even though"
+   ]
+  },
+  "item": {
+   "id": "c-3670",
+   "skill": "conj_clauses",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We had a great holiday ___ the bad weather.",
+   "why": "*although* + a subject and a verb (*although she studied*); *despite* + a noun or *-ing* (*despite the weather, despite having a cold*); *However,* starts a new sentence.",
+   "why_lv": "*although* + teikuma priekšmets un darbības vārds (*although she studied*); *despite* + lietvārds vai *-ing* (*despite the weather, despite having a cold*); *However*, sāk jaunu teikumu.",
+   "correct": "despite",
+   "wrong": [
+    "although",
+    "even though"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "pairs-1.csv:28"
+  }
+ },
+ "gates1208-015": {
+  "hash": "1e798f59fbec725c",
+  "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: He still goes to work by bike ___ he is seventy. | although",
+  "src": "pairs-1.csv:29",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "mcq",
+   "correct": "although",
+   "wrong": [
+    "despite",
+    "in spite of"
+   ]
+  },
+  "item": {
+   "id": "c-3671",
+   "skill": "conj_clauses",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: He still goes to work by bike ___ he is seventy.",
+   "why": "*although* + a subject and a verb (*although she studied*); *despite* + a noun or *-ing* (*despite the weather, despite having a cold*); *However,* starts a new sentence.",
+   "why_lv": "*although* + teikuma priekšmets un darbības vārds (*although she studied*); *despite* + lietvārds vai *-ing* (*despite the weather, despite having a cold*); *However*, sāk jaunu teikumu.",
+   "correct": "although",
+   "wrong": [
+    "despite",
+    "in spite of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "pairs-1.csv:29"
+  }
+ },
+ "gates1208-016": {
+  "hash": "8bafcda2f142ddec",
+  "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: ___ having a cold, Anna sang at the concert. | Despite",
+  "src": "pairs-1.csv:30",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "mcq",
+   "correct": "Despite",
+   "wrong": [
+    "Although",
+    "Even though"
+   ]
+  },
+  "item": {
+   "id": "c-3672",
+   "skill": "conj_clauses",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ having a cold, Anna sang at the concert.",
+   "why": "*although* + a subject and a verb (*although she studied*); *despite* + a noun or *-ing* (*despite the weather, despite having a cold*); *However,* starts a new sentence.",
+   "why_lv": "*although* + teikuma priekšmets un darbības vārds (*although she studied*); *despite* + lietvārds vai *-ing* (*despite the weather, despite having a cold*); *However*, sāk jaunu teikumu.",
+   "correct": "Despite",
+   "wrong": [
+    "Although",
+    "Even though"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "pairs-1.csv:30"
+  }
+ }
+}

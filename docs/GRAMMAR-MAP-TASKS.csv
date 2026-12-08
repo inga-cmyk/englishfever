@@ -875,7 +875,7 @@ c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:216,"cond_zero | A2.2 | mcq 
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:217,"cond_zero | A2.2 | mcq | Choose the correct form: If the sun ___ , the day gets warmer. | shines"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:218,cond_zero | A2.2 | mcq | Choose the correct form: Plants ___ if you don't give them water. | die
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:220,"cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will press this button, the door opens."
-c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:221,"cond_zero | A2.2 | mcq | Choose the correct word: ___ you push the button, the door opens. | If"
+c0,A2.2,cond_zero,A2.2,check,mcq,rule (new or changed task),,a2-big-1.csv:221,"cond_zero | A2.2 | mcq | Choose the correct option: If you push the button, the door ___. | opens"
 c0,A2.2,cond_zero,A2.2,learn,match,read,,a2-big-1.csv:222,"cond_zero | A2.2 | match | Match each beginning with its ending. | If you heat ice, = it melts. ; If you cool water, = it freezes. ; If you drop a glass, = it breaks. ; If you press the light switch, = the light goes on."
 c0,A2.2,cond_zero,A2.2,learn,match,read,,a2-big-1.csv:223,"cond_zero | A2.2 | match | Match each beginning with its ending. | If I eat too much, = I feel sick. ; If it rains, = the roads are wet. ; If I don't sleep, = I'm tired all day. ; If I drink coffee at night, = I can't sleep."
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:224,cond_zero | A2.2 | order | Put the words in order. | if i run fast i get hot
@@ -1431,6 +1431,7 @@ pas_past,A2.2,past_simple_passive,B1.1,check,mcq,read,,b1-passives-1.csv:74,past
 pas_past,A2.2,past_simple_passive,B1.1,check,mcq,read,,b1-upgrades-1.csv:35,"past_simple_passive | B1.1 | mcq | Choose the correct option: The bridge ___ in 1932, and it is still used by thousands of cars every day. | was built"
 pas_past,A2.2,past_simple_passive,B1.2,check,mcq,read,pasp-B12-1a,built-in,past_simple_passive | B1.2 | mcq | The documents ___ by the manager yesterday. | were signed
 pas_past,A2.2,past_simple_passive,B1.2,use,gap,read,pasp-B12-3a,built-in,"past_simple_passive | B1.2 | gap | Our flight ___ because of the storm, so we ___ a hotel room. (cancel / give) | "
+pas_past,A2.2,past_simple_passive,B1.2,check,mcq,rule (new or changed task),pasp-B12-5a-r5,built-in,past_simple_passive | B1.2 | mcq | Choose the correct option. | A mistake was made in the report.
 pas_past,A2.2,past_simple_passive,B1.2,use,write,read,pasp-B12-6a-r2,built-in,past_simple_passive | B1.2 | write | A customer complained about a problem. Write two sentences to tell them what was done to fix it. | 
 pas_past,A2.2,past_simple_passive,B1.2,check,order,read,,b1-passives-1.csv:47,past_simple_passive | B1.2 | order | Put the words in order. | all the tickets were sold within an hour
 pas_past,A2.2,past_simple_passive,B1.2,check,gap,read,,b1-passives-1.csv:53,past_simple_passive | B1.2 | gap | The prizes ___ by the mayor last night. | 
@@ -2266,19 +2267,13 @@ be_used_to,B1.1,used_to,B1.2,check,mcq,read,,b1-new-1.csv:30,used_to | B1.2 | mc
 be_used_to,B1.1,used_to,B1.2,learn,match,rule (new or changed task),,b1-new-1.csv:39,used_to | B1.2 | match | Match each sentence with what follows from it. | I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.
 because_of,B1.1,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:31,conj_linkers | A2.2 | mcq | Choose the correct option: The flight was late ___ the snow. | because of
 because_of,B1.1,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:32,conj_linkers | A2.2 | mcq | Choose the correct option: The flight was late ___ it was snowing. | because
-because_of,B1.1,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:37,conj_linkers | A2.2 | mcq | Choose the correct option: We arrived late ___ the traffic. | because of
 because_of,B1.1,conj_linkers,A2.2,use,gap,read,,conjunctions-1.csv:43,conj_linkers | A2.2 | gap | Complete with one word: The match was cancelled because ___ the storm. | 
 because_of,B1.1,conj_linkers,A2.2,use,text,read,,conjunctions-1.csv:51,conj_linkers | A2.2 | text | Correct the mistake: We stayed at home because the rain. | 
 because_of,B1.1,conj_linkers,A2.2,check,order,read,,conjunctions-1.csv:54,conj_linkers | A2.2 | order | Put the words in order. | the game was cancelled because of the rain
 because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,conjunctions-1.csv:39,conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | We cancelled the trip because of it was raining.
 because_of,B1.1,conj_clauses,B1.1,use,gap,read,,conjunctions-1.csv:73,conj_clauses | B1.1 | gap | Complete with one word: We stayed at home ___ we were tired. | 
 because_of,B1.1,conj_linkers,B1.1,learn,order,read,,learn-drag-3.csv:33,conj_linkers | B1.1 | order | Put the words in order. | the match was cancelled because it was snowing
-because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:32,conj_linkers | B1.1 | mcq | Choose the correct option: The trains stopped ___ the strong wind. | because of
-because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:33,conj_linkers | B1.1 | mcq | Choose the correct option: We took a taxi ___ it was raining very hard. | because
 because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:34,"conj_linkers | B1.1 | mcq | Choose the correct option: The museum was closed, ___ we went to a café instead. | so"
-because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:35,conj_linkers | B1.1 | mcq | Choose the correct option: I couldn't sleep ___ the noise from the street. | because of
-because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:36,conj_linkers | B1.1 | mcq | Choose the correct option: He was late for work ___ he overslept. | because
-because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:37,conj_linkers | B1.1 | mcq | Choose the correct option: The concert was cancelled ___ the singer was ill. | because
 because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,twins-3.csv:33,conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | The match was cancelled because of it was snowing.
 because_of,B1.1,conj_clauses,B1.2,check,mcq,read,,conjunctions-1.csv:64,conj_clauses | B1.2 | mcq | Choose the correct option: The event was cancelled ___ a lack of interest. | due to
 because_of,B1.1,conj_clauses,B1.2,use,gap,read,,conjunctions-1.csv:74,conj_clauses | B1.2 | gap | Complete with one word: The flight was delayed due ___ bad weather. | 
@@ -2388,10 +2383,8 @@ contrast_b1,B1.1,conj_clauses,B1.1,use,gap,read,,conjunctions-1.csv:72,"conj_cla
 contrast_b1,B1.1,conj_clauses,B1.1,use,text,read,,conjunctions-1.csv:77,"conj_clauses | B1.1 | text | Rewrite with *despite*: Although it was cold, we swam in the sea. | "
 contrast_b1,B1.1,conj_clauses,B1.1,learn,match,read,,conjunctions-1.csv:85,"conj_clauses | B1.1 | match | Match each beginning with its ending. | Even though I set an alarm, = I overslept. ; She took a taxi = so that she wouldn't be late. ; The concert was cancelled = due to the storm. ; As it was a sunny day, = we had lunch in the garden."
 contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:26,"conj_clauses | B1.1 | mcq | Choose the correct option: ___ the long journey, the children were not tired at all. | Despite"
-contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:27,"conj_clauses | B1.1 | mcq | Choose the correct option: ___ she studied hard, she didn't pass the driving test. | Although"
 contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:28,conj_clauses | B1.1 | mcq | Choose the correct option: We had a great holiday ___ the bad weather. | despite
-contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:29,conj_clauses | B1.1 | mcq | Choose the correct option: He still goes to work by bike ___ he is seventy. | although
-contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:30,"conj_clauses | B1.1 | mcq | Choose the correct option: ___ having a cold, Anna sang at the concert. | Despite"
+contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:30,"conj_clauses | B1.1 | mcq | Choose the correct option: ___ her cold, Anna sang at the concert. | Despite"
 contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:31,"conj_clauses | B1.1 | mcq | Choose the correct option: The flat is quite small. ___, it is very close to the centre. | However"
 contrast_b1,B1.1,conj_clauses,B1.2,check,mcq,read,,conjunctions-1.csv:66,conj_clauses | B1.2 | mcq | Choose the correct option: We enjoyed the trip in spite of ___ lost twice. | getting
 contrast_b1,B1.1,conj_clauses,B1.2,check,mcq,read,,conjunctions-1.csv:68,"conj_clauses | B1.2 | mcq | Which sentence is NOT correct? | Despite it was late, they kept working."
@@ -2640,7 +2633,6 @@ pas_act,B1.1,present_simple_passive,B1.2,check,mcq,read,psp-B12-2a-r2,built-in,p
 pas_act,B1.1,present_simple_passive,B1.2,use,text,read,psp-B12-3b-r3,built-in,"present_simple_passive | B1.2 | text | Start with *The rooms*, and do not say who: Someone cleans the rooms daily. | "
 pas_act,B1.1,past_simple_passive,B1.2,learn,mcq,read,pasp-B12-2a-r2,built-in,past_simple_passive | B1.2 | mcq | Which sentence has the same meaning as 'The police arrested two men'? | Two men were arrested by the police.
 pas_act,B1.1,past_simple_passive,B1.2,use,text,read,pasp-B12-3b-r3,built-in,past_simple_passive | B1.2 | text | Start with *Twenty new workers*: The company hired 20 new workers last year. | 
-pas_act,B1.1,past_simple_passive,B1.2,learn,mcq,read,pasp-B12-5a-r4,built-in,"past_simple_passive | B1.2 | mcq | You want to mention a mistake politely, without blaming anyone. Choose the correct option. | A mistake was made in the report."
 pas_act,B1.1,present_simple_passive,B1.2,learn,mcq,read,,b1-passives-1.csv:34,"present_simple_passive | B1.2 | mcq | Which sentence says that someone empties the bins on Mondays, without saying who? | The bins are emptied on Mondays."
 pas_act,B1.1,past_simple_passive,B1.2,check,mcq,read,,b1-passives-1.csv:72,"past_simple_passive | B1.2 | mcq | Which sentence says that someone stole my phone, without saying who? | My phone was stolen on the bus."
 pas_modal,B1.1,passive_modals,B1.1,check,order,read,,b1-new-4.csv:48,passive_modals | B1.1 | order | Put the words in order. | this form must be signed by the manager

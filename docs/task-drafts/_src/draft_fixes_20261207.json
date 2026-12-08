@@ -134,6 +134,22 @@
     "9": "Join with if: You are ill. You will stay at home.",
     "13": "If you don't wear a coat, you'll catch a cold. :: Correct too, but *catch a cold* means you get ill, not only that you feel cold. :: Arī pareizi, bet *catch a cold* nozīmē saslimt, ne tikai sajust aukstumu. || If you don't wear a coat, you get cold. :: Correct too as a general truth. For today *you'll get cold* is usual. :: Arī pareizi kā vispārēja patiesība. Par šodienu parasti saka *you'll get cold*."
    }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct word: ___ you push the button, the door opens.",
+    "If"
+   ],
+   "line": 221,
+   "set": {
+    "5": "open | opening | to open",
+    "3": "Choose the correct option: If you push the button, the door ___.",
+    "4": "opens",
+    "9": "Choose the correct word: ___ you push the button, the door opens.",
+    "6": "*The door* is one thing, so *opens* (with -s). For something that always happens, use the present in both parts. *Will open* is also possible, but it is not one of the options.",
+    "7": "*The door* ir viena lieta, tāpēc *opens* (ar -s). Tam, kas notiek vienmēr, abās daļās lieto tagadni. *Will open* arī būtu iespējams, bet tā nav starp variantiem."
+   }
   }
  ],
  "a2-extras-1.csv": [
@@ -358,6 +374,17 @@
     "4": "I was boring with the long lesson.",
     "9": "The children found the museum bored."
    }
+  },
+  {
+   "match": [
+    "gap",
+    "She showed her photos ___ me.",
+    "to"
+   ],
+   "line": 143,
+   "set": {
+    "5": "bank: to | for"
+   }
   }
  ],
  "b1-new-5.csv": [
@@ -383,6 +410,17 @@
    "line": 156,
    "set": {
     "5": "I didn't see anybody at the door. | Nobody called me today. | Is there anything in the fridge?"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: I can't find my phone ___.",
+    "anywhere"
+   ],
+   "line": 158,
+   "set": {
+    "5": "nowhere | somewhere | everywhere"
    }
   }
  ],
@@ -426,6 +464,248 @@
     "3": "Say the same with *although*: He was ill, but he went to work.",
     "4": "Although he was ill, he went to work. | He went to work although he was ill. | Although he felt ill, he went to work. | He went to work although he felt ill. | Although he was sick, he went to work. | He went to work although he was sick. | Though he was ill, he went to work. | He went to work though he was ill. | Even though he was ill, he went to work. | He went to work even though he was ill. | Although he was ill, he still went to work. | He still went to work although he was ill.",
     "9": "Join with *although*: He was ill. He went to work."
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: We arrived late ___ the traffic.",
+    "because of"
+   ],
+   "line": 37,
+   "set": {
+    "5": "because"
+   }
+  }
+ ],
+ "a2-relabelled-1.csv": [
+  {
+   "match": [
+    "mcq",
+    "I've worked here ___ five years.",
+    "for"
+   ],
+   "line": 6,
+   "set": {
+    "5": "since | ago | yet"
+   }
+  }
+ ],
+ "gap-fill-a2-1.csv": [
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: We enjoyed the cooking class ___.",
+    "very much"
+   ],
+   "line": 94,
+   "set": {
+    "5": "very | much | very well"
+   }
+  },
+  {
+   "match": [
+    "gap",
+    "This suitcase is ___ heavy for me.",
+    "too"
+   ],
+   "line": 97,
+   "set": {
+    "5": "bank: too | enough | very much"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: He went to the doctor ___ a check-up.",
+    "for"
+   ],
+   "line": 138,
+   "set": {
+    "5": "to | so that"
+   }
+  },
+  {
+   "match": [
+    "gap",
+    "In our village, the bread is baked ___ a local family.",
+    "by"
+   ],
+   "line": 146,
+   "set": {
+    "5": "bank: by | from"
+   }
+  }
+ ],
+ "gap-points-b11-1.csv": [
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: We asked five language schools about evening courses, but ___ them had a free place.",
+    "none of"
+   ],
+   "line": 58,
+   "set": {
+    "5": "no | none | any"
+   }
+  }
+ ],
+ "gap-points-b12-1.csv": [
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: She was carrying a heavy bag in ___ hand, so she couldn't open the door.",
+    "each"
+   ],
+   "line": 83,
+   "set": {
+    "5": "every | all"
+   }
+  }
+ ],
+ "pairs-1.csv": [
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: ___ the long journey, the children were not tired at all.",
+    "Despite"
+   ],
+   "line": 26,
+   "set": {
+    "5": "Although | Even though"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: ___ she studied hard, she didn't pass the driving test.",
+    "Although"
+   ],
+   "line": 27,
+   "set": {
+    "5": "Despite | In spite of"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: We had a great holiday ___ the bad weather.",
+    "despite"
+   ],
+   "line": 28,
+   "set": {
+    "5": "although | even though"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: He still goes to work by bike ___ he is seventy.",
+    "although"
+   ],
+   "line": 29,
+   "set": {
+    "5": "despite | in spite of"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: ___ having a cold, Anna sang at the concert.",
+    "Despite"
+   ],
+   "line": 30,
+   "set": {
+    "5": "Although | Even though"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: The trains stopped ___ the strong wind.",
+    "because of"
+   ],
+   "line": 32,
+   "set": {
+    "5": "because"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: We took a taxi ___ it was raining very hard.",
+    "because"
+   ],
+   "line": 33,
+   "set": {
+    "5": "because of"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: I couldn't sleep ___ the noise from the street.",
+    "because of"
+   ],
+   "line": 35,
+   "set": {
+    "5": "because"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: He was late for work ___ he overslept.",
+    "because"
+   ],
+   "line": 36,
+   "set": {
+    "5": "because of"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: The concert was cancelled ___ the singer was ill.",
+    "because"
+   ],
+   "line": 37,
+   "set": {
+    "5": "because of"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: ___ she studied hard, she didn't pass the driving test.",
+    "Although"
+   ],
+   "line": 27,
+   "set": {
+    "5": "Despite"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: He still goes to work by bike ___ he is seventy.",
+    "although"
+   ],
+   "line": 29,
+   "set": {
+    "5": "despite"
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: ___ having a cold, Anna sang at the concert.",
+    "Despite"
+   ],
+   "line": 30,
+   "set": {
+    "3": "Choose the correct option: ___ her cold, Anna sang at the concert.",
+    "9": "Choose the correct option: ___ having a cold, Anna sang at the concert."
    }
   }
  ]

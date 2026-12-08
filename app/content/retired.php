@@ -8849,6 +8849,24 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Ciešamā kārta uzmanību patur uz darbību, un cilvēks nav minēts."
 },
 {
+"id": "pasp-B12-5a-r4",
+"skill": "past_simple_passive",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "You want to mention a mistake politely, without blaming anyone. Choose the correct option.",
+"correct": "A mistake was made in the report.",
+"wrong": [
+"You made a mistake in the report.",
+"Your report is full of mistakes.",
+"You always make mistakes in reports."
+],
+"why": "The passive hides the doer and sounds more neutral.",
+"wrong_why": {},
+"why_lv": "Ciešamā kārta neuzsver, kas darbību veica, un skan neitrālāk.",
+"wrong_why_lv": {}
+},
+{
 "id": "ppp-B11-2a-r2",
 "skill": "present_perfect_passive",
 "level": "B1.1",

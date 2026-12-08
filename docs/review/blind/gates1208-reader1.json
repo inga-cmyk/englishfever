@@ -1,0 +1,152 @@
+[
+{
+"id": "gates1208-001",
+"answer": "A mistake was made in the report.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-002",
+"answer": "opens",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-003",
+"answer": "for",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-004",
+"answer": [
+"to"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction: the learner is not told what to do (drag a card into the gap).",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-005",
+"answer": "anywhere",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-006",
+"answer": "very much",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-007",
+"answer": [
+"too"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction: the learner is not told what to do (drag a card into the gap).",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-008",
+"answer": "for",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'so that' is above A2 and only there as a filler distractor.",
+"sense_problem": ""
+},
+{
+"id": "gates1208-009",
+"answer": [
+"by"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction: the learner is not told what to do (drag a card into the gap).",
+"level_problem": "Present passive ('is baked') is above A2.2; closer to B1.",
+"sense_problem": ""
+},
+{
+"id": "gates1208-010",
+"answer": "none of",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'none' and 'none of' differ only by 'of', so the task tests 'of' before 'them' rather than a real choice."
+},
+{
+"id": "gates1208-011",
+"answer": "each",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-012",
+"answer": "Despite",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-013",
+"answer": "Although",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'In spite of' and 'Despite' are synonyms with identical grammar, so a learner eliminates both together; tasks 012-016 repeat the same point five times."
+},
+{
+"id": "gates1208-014",
+"answer": "despite",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-015",
+"answer": "although",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'despite' and 'in spite of' are synonyms, eliminated together."
+},
+{
+"id": "gates1208-016",
+"answer": "Despite",
+"other_correct": "",
+"wrong_options_that_fit": "Although: 'Although having a cold, Anna sang' is correct (reduced participle clause, a little formal). 'Even though having a cold' is also grammatical but less natural.",
+"instruction_problem": "Not clear that a participle clause after 'although' is excluded; two options can be defended.",
+"level_problem": "",
+"sense_problem": ""
+}
+]

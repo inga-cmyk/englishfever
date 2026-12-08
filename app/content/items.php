@@ -3698,21 +3698,21 @@ return json_decode(<<<'EF_JSON_END'
 "wrong_why_lv": {}
 },
 {
-"id": "pasp-B12-5a-r4",
+"id": "pasp-B12-5a-r5",
 "skill": "past_simple_passive",
 "level": "B1.2",
 "bloom": 5,
 "kind": "mcq",
-"q": "You want to mention a mistake politely, without blaming anyone. Choose the correct option.",
+"q": "Choose the correct option.",
 "correct": "A mistake was made in the report.",
 "wrong": [
-"You made a mistake in the report.",
-"Your report is full of mistakes.",
-"You always make mistakes in reports."
+"A mistake was make in the report.",
+"A mistake made in the report.",
+"A mistake were made in the report."
 ],
-"why": "The passive hides the doer and sounds more neutral.",
+"why": "Passive: *was / were* + past participle. *A mistake* is one thing, so *was made*.",
 "wrong_why": {},
-"why_lv": "Ciešamā kārta neuzsver, kas darbību veica, un skan neitrālāk.",
+"why_lv": "Ciešamā kārta: *was / were* + 3. forma. *A mistake* ir viena lieta, tāpēc *was made*.",
 "wrong_why_lv": {}
 },
 {

@@ -2846,7 +2846,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 43,
+    "check": 44,
     "use": 14,
     "learn": 2
    },
@@ -2949,7 +2949,7 @@
    "tasks": {
     "check": 20,
     "use": 28,
-    "learn": 8
+    "learn": 7
    },
    "task_levels": [
     "A2.2",
@@ -7975,7 +7975,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 13,
+    "check": 7,
     "use": 5,
     "learn": 1
    },
@@ -8012,7 +8012,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 15,
+    "check": 13,
     "use": 6,
     "learn": 7
    },

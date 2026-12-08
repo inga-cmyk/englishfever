@@ -34,7 +34,6 @@
   "modal_verbs | A2.2 | mcq | A sign says: 'Photos are not allowed.' Which sentence is correct? | You can't take photos here.",
   "past_continuous | A2.2 | mcq | A friend asks: 'What were you doing at midnight?' Choose the correct option. | I was sleeping.",
   "past_simple | A2.2 | mcq | A colleague asks: 'What did you do at the weekend?' Choose the correct option. | I went hiking with my brother.",
-  "past_simple_passive | B1.2 | mcq | You want to mention a mistake politely, without blaming anyone. Choose the correct option. | A mistake was made in the report.",
   "present_continuous_passive | B1.2 | mcq | A technician is still working on your computer. Choose the correct option. | Your computer is being fixed.",
   "present_perfect | A2.2 | mcq | Someone asks you: 'Have you ever been to Rome?' Choose the correct option. | Yes, I have.",
   "present_perfect_passive | B1.1 | mcq | Tell a colleague the news: the email is now sent. Which sentence is correct? | The email has just been sent."
@@ -43,29 +42,7 @@
  "blind": [],
  "copy": [],
  "mistake": [],
- "card_words": [
-  "adverbs | A2.2 | gap | This suitcase is ___ heavy for me. | ",
-  "adverbs | A2.2 | mcq | Choose the correct option: We enjoyed the cooking class ___. | very much",
-  "agreement | B1.2 | mcq | Choose the correct option: She was carrying a heavy bag in ___ hand, so she couldn't open the door. | each",
-  "cond_zero | A2.2 | mcq | Choose the correct word: ___ you push the button, the door opens. | If",
-  "conj_clauses | A2.2 | mcq | Choose the correct option: He went to the doctor ___ a check-up. | for",
-  "conj_clauses | B1.1 | mcq | Choose the correct option: He still goes to work by bike ___ he is seventy. | although",
-  "conj_clauses | B1.1 | mcq | Choose the correct option: We had a great holiday ___ the bad weather. | despite",
-  "conj_clauses | B1.1 | mcq | Choose the correct option: ___ having a cold, Anna sang at the concert. | Despite",
-  "conj_clauses | B1.1 | mcq | Choose the correct option: ___ she studied hard, she didn't pass the driving test. | Although",
-  "conj_clauses | B1.1 | mcq | Choose the correct option: ___ the long journey, the children were not tired at all. | Despite",
-  "conj_linkers | A2.2 | mcq | Choose the correct option: We arrived late ___ the traffic. | because of",
-  "conj_linkers | B1.1 | mcq | Choose the correct option: He was late for work ___ he overslept. | because",
-  "conj_linkers | B1.1 | mcq | Choose the correct option: I couldn't sleep ___ the noise from the street. | because of",
-  "conj_linkers | B1.1 | mcq | Choose the correct option: The concert was cancelled ___ the singer was ill. | because",
-  "conj_linkers | B1.1 | mcq | Choose the correct option: The trains stopped ___ the strong wind. | because of",
-  "conj_linkers | B1.1 | mcq | Choose the correct option: We took a taxi ___ it was raining very hard. | because",
-  "indefinite_pronouns | A2.2 | mcq | Choose the correct option: I can't find my phone ___. | anywhere",
-  "present_perfect | A2.2 | mcq | I've worked here ___ five years. | for",
-  "present_simple_passive | A2.2 | gap | In our village, the bread is baked ___ a local family. | ",
-  "quantity | B1.1 | mcq | Choose the correct option: We asked five language schools about evening courses, but ___ them had a free place. | none of",
-  "two_objects | A2.2 | gap | She showed her photos ___ me. | "
- ],
+ "card_words": [],
  "example": [
   "articles | A2.1 | mcq | Choose the correct option: My sister teaches ___ maths in Riga. | —"
  ]

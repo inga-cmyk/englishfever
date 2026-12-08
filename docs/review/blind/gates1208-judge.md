@@ -1,0 +1,76 @@
+# Gate findings 8 December: judge decisions
+
+Counts: {'keep': 26, 'fix': 22}
+
+Note: the because/because of tasks now have two options (the card has no third word with the same idea).
+
+- **pa-A22-5a-r2** (built-in, long_frame) — **keep**: the question fixes past simple; 'I have gone hiking' is only wrong because of 'at the weekend' (finished time)
+- **pac-A22-5a** (built-in, long_frame) — **keep**: 'at midnight' fixes past continuous; 'I sleep' / 'I am sleeping' are English only without the question
+- **pp-A22-5a** (built-in, long_frame) — **keep**: the short answer depends on the question ('Have you...?' -> 'Yes, I have')
+- **fu-A21-5a** (built-in, long_frame) — **keep**: the question decides the plan form; 'I visited my parents' is correct English without it
+- **fu-B12-5a** (built-in, long_frame) — **keep**: the heavy boxes make it a spontaneous offer -> will; without them other forms could be fine
+- **pasp-B12-5a-r4** (built-in, long_frame) — **fix**: the old wrong options were correct English and expressed other ideas; now all are the same passive sentence, the form decides, no situation needed
+  - new: `{"q": "Choose the correct option.", "correct": "A mistake was made in the report.", "wrong": ["A mistake was make in the report.", "A mistake made in the report.", "A mistake were made in the report."]}`
+- **pcp-B12-5a** (built-in, long_frame) — **keep**: 'still working' decides 'is being fixed' against 'is fixed' / 'was fixed', which are correct English
+- **ppp-B11-5a-r4** (built-in, long_frame) — **keep**: 'now sent' decides present perfect against 'will be sent' (correct English)
+- **cz-A22-5a-r2** (built-in, long_frame) — **keep**: the learner's sentence is the task itself, not a situation
+- **c-0077** (a2-big-1.csv:78, order) — **keep**: the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible
+- **c-0220** (a2-big-1.csv:221, card_words) — **fix**: 'When' is also correct in the gap and Unless/Because/Until are not on the card; now it tests the present simple in the result, which the card teaches
+  - new: `{"q": "Choose the correct option: If you push the button, the door ___.", "correct": "opens", "wrong": ["open", "opening", "to open"]}`
+- **c-0595** (a2-relabelled-1.csv:6, card_words) — **fix**: 'from' is not on the card; since/yet are card words, 'ago' is the typical mix-up
+  - new: `{"wrong": ["since", "ago", "yet"]}`
+- **c-1224** (b1-new-3.csv:99, match_labels) — **keep**: each label names a different person/thing; no swap gives a true pair
+- **c-1380** (b1-new-4.csv:98, order) — **keep**: the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible
+- **c-1412** (b1-new-4.csv:130, match_labels) — **keep**: each service has only one matching professional
+- **c-1425** (b1-new-4.csv:143, card_words) — **fix**: the card teaches to/for; 'show' takes 'to'
+  - new: `{"bank": ["to", "for"]}`
+- **c-1537** (b1-new-5.csv:42, match_labels) — **keep**: each correct version contains its own noun; no swap possible
+- **c-1627** (b1-new-5.csv:132, order) — **keep**: the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible
+- **c-1653** (b1-new-5.csv:158, card_words) — **fix**: all wrong options are now the card's place words
+  - new: `{"wrong": ["nowhere", "somewhere", "everywhere"]}`
+- **c-1783** (b1-passives-1.csv:115, order) — **keep**: the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible
+- **c-1872** (b1-tenses-1.csv:29, match_labels) — **keep**: 'The sun rises' is only a general truth, '6.15' only a timetable, 'on Tuesdays' only a habit; one assignment works
+- **c-1890** (b1-tenses-1.csv:47, order) — **keep**: 'you are using this chair or can I take it' is not a natural statement; only the question works
+- **c-2054** (b1-tenses-2.csv:70, order) — **keep**: the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible
+- **c-2112** (b1-tenses-2.csv:128, match_labels) — **keep**: 'I'll help' only an offer, 'It's going to rain' only evidence; 'I'm going to learn to drive' cannot be an arrangement, so no full swap
+- **c-2502** (compare-past-1.csv:31, order) — **keep**: the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible
+- **c-2558** (comparison-1.csv:27, match_labels) — **keep**: each superlative contains its own adjective; no swap
+- **c-2619** (conjunctions-1.csv:37, card_words) — **fix**: 'so' is not on the card (and changes the idea); the point is because vs because of
+  - new: `{"wrong": ["because"]}`
+- **c-2832** (gap-fill-a2-1.csv:94, card_words) — **fix**: 'much very' is not a believable form; 'very well' is a real learner error
+  - new: `{"wrong": ["very", "much", "very well"]}`
+- **c-2835** (gap-fill-a2-1.csv:97, card_words) — **fix**: 'enough' before the adjective is a card point; 'too much' was off the card
+  - new: `{"bank": ["too", "enough", "very much"]}`
+- **c-2876** (gap-fill-a2-1.csv:138, card_words) — **fix**: to / so that / for are the card's purpose words
+  - new: `{"wrong": ["to", "so that"]}`
+- **c-2884** (gap-fill-a2-1.csv:146, card_words) — **fix**: 'of' is off the card
+  - new: `{"bank": ["by", "from"]}`
+- **c-2930** (gap-points-a2-1.csv:33, long_frame) — **keep**: 'Yes, please.' depends on the offer in the question
+- **c-3130** (gap-points-b11-1.csv:58, card_words) — **fix**: 'any of' is correct-ish off-card; 'any' is a card word and wrong here
+  - new: `{"wrong": ["no", "none", "any"]}`
+- **c-3256** (gap-points-b12-1.csv:83, card_words) — **fix**: 'both' is off the card; each/every/all is the card point
+  - new: `{"wrong": ["every", "all"]}`
+- **c-3484** (modal-verbs-1.csv:48, long_frame) — **keep**: the sign decides 'can't'; the wrong options are correct English without it
+- **c-3669** (pairs-1.csv:26, card_words) — **fix**: However is not on this card; even though is
+  - new: `{"wrong": ["Although", "Even though"]}`
+- **c-3670** (pairs-1.csv:27, card_words) — **fix**: However is not on this card; in spite of is
+  - new: `{"wrong": ["Despite", "In spite of"]}`
+- **c-3671** (pairs-1.csv:28, card_words) — **fix**: however is not on this card
+  - new: `{"wrong": ["although", "even though"]}`
+- **c-3672** (pairs-1.csv:29, card_words) — **fix**: however is not on this card
+  - new: `{"wrong": ["despite", "in spite of"]}`
+- **c-3673** (pairs-1.csv:30, card_words) — **fix**: However is not on this card
+  - new: `{"wrong": ["Although", "Even though"]}`
+- **c-3675** (pairs-1.csv:32, card_words) — **fix**: 'so' is not on the card (and changes the idea); the point is because vs because of
+  - new: `{"wrong": ["because"]}`
+- **c-3676** (pairs-1.csv:33, card_words) — **fix**: 'so' is not on the card (and changes the idea); the point is because vs because of
+  - new: `{"wrong": ["because of"]}`
+- **c-3678** (pairs-1.csv:35, card_words) — **fix**: 'so' is not on the card (and changes the idea); the point is because vs because of
+  - new: `{"wrong": ["because"]}`
+- **c-3679** (pairs-1.csv:36, card_words) — **fix**: 'so' is not on the card (and changes the idea); the point is because vs because of
+  - new: `{"wrong": ["because of"]}`
+- **c-3680** (pairs-1.csv:37, card_words) — **fix**: 'so' is not on the card (and changes the idea); the point is because vs because of
+  - new: `{"wrong": ["because of"]}`
+- **c-3793** (twins-1.csv:60, long_frame) — **keep**: being in hospital (past) decides 'could have come'; 'I wish I could come' is correct English without it
+- **c-3794** (twins-1.csv:61, long_frame) — **keep**: 'last week' decides the past perfect; 'If only we backed up...' is possible English without it
+- **c-3855** (twins-2.csv:46, order) — **keep**: the statement order is not correct English ('ever' / 'yet' / 'anything' need a question), so only the question is possible

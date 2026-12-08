@@ -937,6 +937,10 @@ def revise(original):
     # Gates mistake (7 December): no right sentence that is a near-copy of the wrong one, no mistake nobody makes
     report_fix('fu-A22-4a', correct='She going to have a baby.', wrong=["I'm going to visit my aunt.", 'It will be sunny tomorrow.', "I'll help you with your bag."],
         why='*Going to* needs *am / is / are*: *She is going to have a baby.*', why_lv='*Going to* vajag *am / is / are*: *She is going to have a baby.*', wrong_why={}, wrong_why_lv={})
+    report_fix('pasp-B12-5a', q='Choose the correct option.', correct='A mistake was made in the report.',
+        wrong=['A mistake was make in the report.', 'A mistake made in the report.', 'A mistake were made in the report.'],
+        why='Passive: *was / were* + past participle. *A mistake* is one thing, so *was made*.',
+        why_lv='Ciešamā kārta: *was / were* + 3. forma. *A mistake* ir viena lieta, tāpēc *was made*.', wrong_why={}, wrong_why_lv={})
     report_fix('cz-A22-4a', wrong=['If you leave milk in the sun, it goes bad.', "If I drink coffee at night, I can't sleep.", "If people don't eat, they get hungry."])
     # A rebuild must not allocate new IDs to unchanged published corrections.
     # Some earlier passes choose an unused revision before the final wording is

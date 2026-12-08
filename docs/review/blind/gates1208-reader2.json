@@ -1,0 +1,152 @@
+[
+{
+"id": "gates1208-001",
+"answer": "A mistake was made in the report.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-002",
+"answer": "opens",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-003",
+"answer": "for",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-004",
+"answer": [
+"to"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No instruction line (what to do with the cards); only a sentence with a gap.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-005",
+"answer": "anywhere",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-006",
+"answer": "very much",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-007",
+"answer": [
+"too"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-008",
+"answer": "for",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-009",
+"answer": [
+"by"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Passive ('is baked by') is a little above A2.2, but acceptable.",
+"sense_problem": ""
+},
+{
+"id": "gates1208-010",
+"answer": "none of",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-011",
+"answer": "each",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'a heavy bag in each hand' implies one bag per hand; with singular 'a bag' it is slightly odd (two bags), though acceptable."
+},
+{
+"id": "gates1208-012",
+"answer": "Despite",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-013",
+"answer": "Although",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Two options (In spite of, Despite) mean the same, so both are eliminated together; weak distractor set. Near-duplicate of tasks 12, 14, 15, 16.",
+"level_problem": "",
+"sense_problem": "Five near-identical despite/although tasks in a row (012-016): repetitive."
+},
+{
+"id": "gates1208-014",
+"answer": "despite",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Near-duplicate of 012 (noun phrase after the gap).",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-015",
+"answer": "although",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Despite and in spite of are the same error twice; weak distractors.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "gates1208-016",
+"answer": "Despite",
+"other_correct": "",
+"wrong_options_that_fit": "Although (and less naturally Even though): 'Although having a cold, Anna sang...' is grammatical (participle clause), if formal/less natural.",
+"instruction_problem": "Duplicate of 012 pattern (despite + noun/-ing); if Although is accepted it is ambiguous.",
+"level_problem": "Despite + -ing is nearer B2 than B1.1.",
+"sense_problem": ""
+}
+]

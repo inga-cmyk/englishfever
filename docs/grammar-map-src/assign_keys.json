@@ -19662,5 +19662,9 @@
 "adv_art_one | B1.2 | match | Match each beginning with its ending. | She works as an = HR manager in a bank. ; He's training to be a = UN interpreter. ; We spent the night in an = 18th-century inn. ; They've bought a = one-bedroom flat in Riga.": [
 "x_art_sound",
 "read"
+],
+"conj_clauses | B1.1 | mcq | Choose the correct option: ___ her cold, Anna sang at the concert. | Despite": [
+"contrast_b1",
+"read"
 ]
 }

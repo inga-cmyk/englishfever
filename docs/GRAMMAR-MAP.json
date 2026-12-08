@@ -3342,7 +3342,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 65,
+    "check": 66,
     "use": 27,
     "learn": 7
    },
@@ -7975,7 +7975,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 7,
+    "check": 13,
     "use": 5,
     "learn": 1
    },
@@ -8012,7 +8012,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 13,
+    "check": 15,
     "use": 6,
     "learn": 7
    },

@@ -1,0 +1,250 @@
+{
+ "two1208-001": {
+  "hash": "e3a069c4b38479b4",
+  "gate_key": "conj_linkers | A2.2 | mcq | Choose the correct option: We arrived late ___ the traffic. | because of",
+  "src": "conjunctions-1.csv:37",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because of",
+   "wrong": [
+    "because"
+   ]
+  },
+  "item": {
+   "id": "c-2620",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We arrived late ___ the traffic.",
+   "why": "*because of* + noun; *because* + subject + verb.",
+   "why_lv": "*because of* + lietvārds; *because* + teik. priekšmets + darbības vārds.",
+   "correct": "because of",
+   "wrong": [
+    "because"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "conjunctions-1.csv:37"
+  }
+ },
+ "two1208-002": {
+  "hash": "82e6481c16849631",
+  "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: ___ she studied hard, she didn't pass the driving test. | Although",
+  "src": "pairs-1.csv:27",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "mcq",
+   "correct": "Although",
+   "wrong": [
+    "Despite"
+   ]
+  },
+  "item": {
+   "id": "c-3671",
+   "skill": "conj_clauses",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ she studied hard, she didn't pass the driving test.",
+   "why": "*although* + a subject and a verb (*although she studied*); *despite* + a noun or *-ing* (*despite the weather, despite having a cold*); *However,* starts a new sentence.",
+   "why_lv": "*although* + teikuma priekšmets un darbības vārds (*although she studied*); *despite* + lietvārds vai *-ing* (*despite the weather, despite having a cold*); *However*, sāk jaunu teikumu.",
+   "correct": "Although",
+   "wrong": [
+    "Despite"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "pairs-1.csv:27"
+  }
+ },
+ "two1208-003": {
+  "hash": "bea02dba050e1b5a",
+  "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: He still goes to work by bike ___ he is seventy. | although",
+  "src": "pairs-1.csv:29",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "mcq",
+   "correct": "although",
+   "wrong": [
+    "despite"
+   ]
+  },
+  "item": {
+   "id": "c-3673",
+   "skill": "conj_clauses",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: He still goes to work by bike ___ he is seventy.",
+   "why": "*although* + a subject and a verb (*although she studied*); *despite* + a noun or *-ing* (*despite the weather, despite having a cold*); *However,* starts a new sentence.",
+   "why_lv": "*although* + teikuma priekšmets un darbības vārds (*although she studied*); *despite* + lietvārds vai *-ing* (*despite the weather, despite having a cold*); *However*, sāk jaunu teikumu.",
+   "correct": "although",
+   "wrong": [
+    "despite"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "pairs-1.csv:29"
+  }
+ },
+ "two1208-004": {
+  "hash": "2a2f3fe69f34094f",
+  "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: The trains stopped ___ the strong wind. | because of",
+  "src": "pairs-1.csv:32",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because of",
+   "wrong": [
+    "because"
+   ]
+  },
+  "item": {
+   "id": "c-3676",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The trains stopped ___ the strong wind.",
+   "why": "*because* + a subject and a verb (*because it was raining*); *because of* + a noun (*because of the wind*); *so* gives the result (*It was closed, so we left*).",
+   "why_lv": "*because* + teikuma priekšmets un darbības vārds (*because it was raining*); *because of* + lietvārds (*because of the wind*); *so* norāda uz sekām (*It was closed, so we left*).",
+   "correct": "because of",
+   "wrong": [
+    "because"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "pairs-1.csv:32"
+  }
+ },
+ "two1208-005": {
+  "hash": "96b82c718e13fbe0",
+  "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: We took a taxi ___ it was raining very hard. | because",
+  "src": "pairs-1.csv:33",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because",
+   "wrong": [
+    "because of"
+   ]
+  },
+  "item": {
+   "id": "c-3677",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We took a taxi ___ it was raining very hard.",
+   "why": "*because* + a subject and a verb (*because it was raining*); *because of* + a noun (*because of the wind*); *so* gives the result (*It was closed, so we left*).",
+   "why_lv": "*because* + teikuma priekšmets un darbības vārds (*because it was raining*); *because of* + lietvārds (*because of the wind*); *so* norāda uz sekām (*It was closed, so we left*).",
+   "correct": "because",
+   "wrong": [
+    "because of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "pairs-1.csv:33"
+  }
+ },
+ "two1208-006": {
+  "hash": "06bca516505b37e8",
+  "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: I couldn't sleep ___ the noise from the street. | because of",
+  "src": "pairs-1.csv:35",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because of",
+   "wrong": [
+    "because"
+   ]
+  },
+  "item": {
+   "id": "c-3679",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I couldn't sleep ___ the noise from the street.",
+   "why": "*because* + a subject and a verb (*because it was raining*); *because of* + a noun (*because of the wind*); *so* gives the result (*It was closed, so we left*).",
+   "why_lv": "*because* + teikuma priekšmets un darbības vārds (*because it was raining*); *because of* + lietvārds (*because of the wind*); *so* norāda uz sekām (*It was closed, so we left*).",
+   "correct": "because of",
+   "wrong": [
+    "because"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "pairs-1.csv:35"
+  }
+ },
+ "two1208-007": {
+  "hash": "90eaea8ec83085ec",
+  "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: He was late for work ___ he overslept. | because",
+  "src": "pairs-1.csv:36",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because",
+   "wrong": [
+    "because of"
+   ]
+  },
+  "item": {
+   "id": "c-3680",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: He was late for work ___ he overslept.",
+   "why": "*because* + a subject and a verb (*because it was raining*); *because of* + a noun (*because of the wind*); *so* gives the result (*It was closed, so we left*).",
+   "why_lv": "*because* + teikuma priekšmets un darbības vārds (*because it was raining*); *because of* + lietvārds (*because of the wind*); *so* norāda uz sekām (*It was closed, so we left*).",
+   "correct": "because",
+   "wrong": [
+    "because of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "pairs-1.csv:36"
+  }
+ },
+ "two1208-008": {
+  "hash": "6c0657b5f0b0e5d2",
+  "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: The concert was cancelled ___ the singer was ill. | because",
+  "src": "pairs-1.csv:37",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because",
+   "wrong": [
+    "because of"
+   ]
+  },
+  "item": {
+   "id": "c-3681",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The concert was cancelled ___ the singer was ill.",
+   "why": "*because* + a subject and a verb (*because it was raining*); *because of* + a noun (*because of the wind*); *so* gives the result (*It was closed, so we left*).",
+   "why_lv": "*because* + teikuma priekšmets un darbības vārds (*because it was raining*); *because of* + lietvārds (*because of the wind*); *so* norāda uz sekām (*It was closed, so we left*).",
+   "correct": "because",
+   "wrong": [
+    "because of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "pairs-1.csv:37"
+  }
+ }
+}

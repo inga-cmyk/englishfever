@@ -19666,5 +19666,13 @@
 "conj_clauses | B1.1 | mcq | Choose the correct option: ___ her cold, Anna sang at the concert. | Despite": [
 "contrast_b1",
 "read"
+],
+"cond_zero | A2.2 | mcq | Choose the correct option: If you ___ the button, the door opens. | push": [
+"c0",
+"read"
+],
+"cond_zero | A2.2 | mcq | Choose the correct option: Tom is a really kind person. If I have a problem, he always ___ me. | helps": [
+"c0",
+"read"
 ]
 }

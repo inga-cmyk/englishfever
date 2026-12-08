@@ -143,12 +143,12 @@
    ],
    "line": 221,
    "set": {
-    "5": "open | opening | to open",
-    "3": "Choose the correct option: If you push the button, the door ___.",
-    "4": "opens",
+    "5": "will push | pushed | pushing",
+    "3": "Choose the correct option: If you ___ the button, the door opens.",
+    "4": "push",
     "9": "Choose the correct word: ___ you push the button, the door opens.",
-    "6": "*The door* is one thing, so *opens* (with -s). For something that always happens, use the present in both parts. *Will open* is also possible, but it is not one of the options.",
-    "7": "*The door* ir viena lieta, tāpēc *opens* (ar -s). Tam, kas notiek vienmēr, abās daļās lieto tagadni. *Will open* arī būtu iespējams, bet tā nav starp variantiem."
+    "6": "After *if*, use the present, not *will*: *If you push…*",
+    "7": "Pēc *if* lieto tagadni, nevis *will*: *If you push…*"
    }
   }
  ],

@@ -1,0 +1,74 @@
+[
+{
+"id": "two1208-001",
+"answer": "because of",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "two1208-002",
+"answer": "Although",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "two1208-003",
+"answer": "although",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Despite/although is B1 but trivial; same pattern as 002.",
+"sense_problem": ""
+},
+{
+"id": "two1208-004",
+"answer": "because of",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Too easy for B1.1: because/because of is an A2 point, only a clause-vs-noun check.",
+"sense_problem": "Same pattern as 001 and 006; repetitive."
+},
+{
+"id": "two1208-005",
+"answer": "because",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Too easy for B1.1: because/because of is an A2 point, only a clause-vs-noun check.",
+"sense_problem": "Near-duplicate of the other because/because-of items (clause after the gap); repetitive."
+},
+{
+"id": "two1208-006",
+"answer": "because of",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Too easy for B1.1: because/because of is an A2 point, only a clause-vs-noun check.",
+"sense_problem": ""
+},
+{
+"id": "two1208-007",
+"answer": "because",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Too easy for B1.1: because/because of is an A2 point, only a clause-vs-noun check.",
+"sense_problem": "Near-duplicate of the other because/because-of items (clause after the gap); repetitive."
+},
+{
+"id": "two1208-008",
+"answer": "because",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Too easy for B1.1: because/because of is an A2 point, only a clause-vs-noun check.",
+"sense_problem": "Near-duplicate of the other because/because-of items (clause after the gap); repetitive."
+}
+]

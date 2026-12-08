@@ -414,6 +414,11 @@
 "round": "mistake1207b",
 "task": "mistake1207b-012"
 },
+"06bca516505b37e8": {
+"gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: I couldn't sleep ___ the noise from the street. | because of",
+"round": "two1208",
+"task": "two1208-006"
+},
 "06e041d0e56869a5": {
 "gate_key": "future | A2.2 | mcq | Which sentence is NOT correct? | She going to have a baby.",
 "round": "mistake1207",
@@ -2143,6 +2148,11 @@
 "gate_key": "cond_mixed | B2.2 | mcq | Which sentence is correct? | Had the contract been checked properly, we would not be facing these penalties now.",
 "round": "r20-1",
 "task": "r20-1-033"
+},
+"2a2f3fe69f34094f": {
+"gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: The trains stopped ___ the strong wind. | because of",
+"round": "two1208",
+"task": "two1208-004"
 },
 "2a42dc8fb3ab68ff": {
 "gate_key": "verb_patterns | B1.1 | mcq | Which sentence is NOT correct? | We like eat out on Friday evenings after a long week.",
@@ -5499,6 +5509,11 @@
 "round": "r21-5",
 "task": "r21-5-004"
 },
+"6c0657b5f0b0e5d2": {
+"gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: The concert was cancelled ___ the singer was ill. | because",
+"round": "two1208",
+"task": "two1208-008"
+},
 "6c07dbc9f595dc85": {
 "gate_key": "present_simple | B1.1 | gap | I ___ understand why she ___ always late. | ",
 "round": "r21-4",
@@ -6664,6 +6679,11 @@
 "round": "r21-1",
 "task": "r21-1-008"
 },
+"82e6481c16849631": {
+"gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: ___ she studied hard, she didn't pass the driving test. | Although",
+"round": "two1208",
+"task": "two1208-002"
+},
 "82e9f39665f845f3": {
 "gate_key": "ind_advanced | B2.2 | mcq | Which is correct? 'We weren't sure ___.' | where to go",
 "round": "r20b-3",
@@ -7394,6 +7414,11 @@
 "round": "r13",
 "task": "r13-079"
 },
+"90eaea8ec83085ec": {
+"gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: He was late for work ___ he overslept. | because",
+"round": "two1208",
+"task": "two1208-007"
+},
 "90f2bce12e2efa79": {
 "gate_key": "present_simple | B1.1 | text | Rewrite with never: I don't eat fast food. | ",
 "round": "r21-3",
@@ -7708,6 +7733,11 @@
 "gate_key": "modal_verbs | B1.1 | mcq | Choose the correct question: ___ speak English at work? | Do you have to",
 "round": "r21-4",
 "task": "r21-4-060"
+},
+"96b82c718e13fbe0": {
+"gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: We took a taxi ___ it was raining very hard. | because",
+"round": "two1208",
+"task": "two1208-005"
 },
 "96ca93b27e1d76f2": {
 "gate_key": "adv_subj | C1 | gap | It's odd that she ___ ___ that whenever the topic comes up. She knows it isn't true. | ",
@@ -9464,6 +9494,11 @@
 "round": "r20-5",
 "task": "r20-5-015"
 },
+"b4e6a0ee68d9b651": {
+"gate_key": "cond_zero | A2.2 | mcq | Choose the correct option: Tom is a really kind person. If I have a problem, he always ___ me. | helps",
+"round": "kind1208",
+"task": "kind1208-001"
+},
 "b50941c6576c1326": {
 "gate_key": "quantity | A2.2 | order | Put the words in order to make a question. | how many pieces of luggage do you have",
 "round": "r13",
@@ -9998,6 +10033,11 @@
 "gate_key": "quantity | B1.1 | order | Put the words in order. | none of my colleagues knew that the meeting was cancelled",
 "round": "r10",
 "task": "r10-067"
+},
+"bea02dba050e1b5a": {
+"gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: He still goes to work by bike ___ he is seventy. | although",
+"round": "two1208",
+"task": "two1208-003"
 },
 "beada06748a6f4cb": {
 "gate_key": "verb_patterns | B1.1 | gap | House prices will probably continue ___ next year, so this is a good time to buy. | ",
@@ -11649,6 +11689,11 @@
 "round": "rep1206c",
 "task": "rep1206c-001"
 },
+"dd591afa35acedc6": {
+"gate_key": "cond_zero | A2.2 | mcq | Choose the correct option: If you ___ the button, the door opens. | push",
+"round": "push1208",
+"task": "push1208-001"
+},
 "dd79c82b58fe9d53": {
 "gate_key": "past_simple_passive | B1.1 | text | Start with *This factory*: The company built this factory in 1990. | ",
 "round": "r21-3",
@@ -12003,6 +12048,11 @@
 "gate_key": "active_passive | B1.1 | mcq | Choose the correct option: The writer ___ in 1999, but his books are still popular. | died",
 "round": "ap-1",
 "task": "ap-1-007"
+},
+"e3a069c4b38479b4": {
+"gate_key": "conj_linkers | A2.2 | mcq | Choose the correct option: We arrived late ___ the traffic. | because of",
+"round": "two1208",
+"task": "two1208-001"
 },
 "e3a90e022ab37878": {
 "gate_key": "future | B1.2 | mcq | Which sentence is NOT correct? | He is going to be arrive soon.",

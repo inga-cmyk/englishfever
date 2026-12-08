@@ -1,0 +1,37 @@
+{
+ "kind1208-001": {
+  "hash": "b4e6a0ee68d9b651",
+  "gate_key": "cond_zero | A2.2 | mcq | Choose the correct option: Tom is a really kind person. If I have a problem, he always ___ me. | helps",
+  "src": "a2-big-1.csv:264",
+  "point": "c0",
+  "key": {
+   "kind": "mcq",
+   "correct": "helps",
+   "wrong": [
+    "help",
+    "helping",
+    "is help"
+   ]
+  },
+  "item": {
+   "id": "c-0263",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Tom is a really kind person. If I have a problem, he always ___ me.",
+   "why": "This is something that happens every time, so use the present in both parts. *He* = one person, so *helps* (with -s).",
+   "why_lv": "Tas notiek katru reizi, tāpēc abās daļās lieto tagadni. *He* ir viena persona, tāpēc *helps* (ar -s).",
+   "correct": "helps",
+   "wrong": [
+    "help",
+    "helping",
+    "is help"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c0",
+   "src": "a2-big-1.csv:264"
+  }
+ }
+}

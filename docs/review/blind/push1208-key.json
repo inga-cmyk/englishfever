@@ -1,0 +1,37 @@
+{
+ "push1208-001": {
+  "hash": "dd591afa35acedc6",
+  "gate_key": "cond_zero | A2.2 | mcq | Choose the correct option: If you ___ the button, the door opens. | push",
+  "src": "a2-big-1.csv:221",
+  "point": "c0",
+  "key": {
+   "kind": "mcq",
+   "correct": "push",
+   "wrong": [
+    "will push",
+    "pushed",
+    "pushing"
+   ]
+  },
+  "item": {
+   "id": "c-0220",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: If you ___ the button, the door opens.",
+   "why": "After *if*, use the present, not *will*: *If you push…*",
+   "why_lv": "Pēc *if* lieto tagadni, nevis *will*: *If you push…*",
+   "correct": "push",
+   "wrong": [
+    "will push",
+    "pushed",
+    "pushing"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c0",
+   "src": "a2-big-1.csv:221"
+  }
+ }
+}

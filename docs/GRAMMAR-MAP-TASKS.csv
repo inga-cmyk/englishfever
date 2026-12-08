@@ -875,7 +875,7 @@ c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:216,"cond_zero | A2.2 | mcq 
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:217,"cond_zero | A2.2 | mcq | Choose the correct form: If the sun ___ , the day gets warmer. | shines"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:218,cond_zero | A2.2 | mcq | Choose the correct form: Plants ___ if you don't give them water. | die
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:220,"cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will press this button, the door opens."
-c0,A2.2,cond_zero,A2.2,check,mcq,rule (new or changed task),,a2-big-1.csv:221,"cond_zero | A2.2 | mcq | Choose the correct option: If you push the button, the door ___. | opens"
+c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:221,"cond_zero | A2.2 | mcq | Choose the correct option: If you ___ the button, the door opens. | push"
 c0,A2.2,cond_zero,A2.2,learn,match,read,,a2-big-1.csv:222,"cond_zero | A2.2 | match | Match each beginning with its ending. | If you heat ice, = it melts. ; If you cool water, = it freezes. ; If you drop a glass, = it breaks. ; If you press the light switch, = the light goes on."
 c0,A2.2,cond_zero,A2.2,learn,match,read,,a2-big-1.csv:223,"cond_zero | A2.2 | match | Match each beginning with its ending. | If I eat too much, = I feel sick. ; If it rains, = the roads are wet. ; If I don't sleep, = I'm tired all day. ; If I drink coffee at night, = I can't sleep."
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:224,cond_zero | A2.2 | order | Put the words in order. | if i run fast i get hot
@@ -884,6 +884,7 @@ c0,A2.2,cond_zero,A2.2,check,gap,read,,a2-big-1.csv:226,"cond_zero | A2.2 | gap 
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-big-1.csv:227,"cond_zero | A2.2 | gap | If you ___ the cat's tail, it gets angry. (pull) | "
 c0,A2.2,cond_zero,A2.2,use,text,read,,a2-big-1.csv:228,"cond_zero | A2.2 | text | Say the same with *when*: After sunrise, it gets warmer. (the sun / come up) | "
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:229,"cond_zero | A2.2 | mcq | Choose the correct form: If I ___ sad, I listen to music. | feel"
+c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-big-1.csv:264,"cond_zero | A2.2 | mcq | Choose the correct option: Tom is a really kind person. If I have a problem, he always ___ me. | helps"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-extras-1.csv:105,"cond_zero | A2.2 | mcq | Choose the correct form: If water gets very cold, it ___ . | freezes"
 c0,A2.2,cond_zero,A2.2,check,mcq,read,,a2-extras-1.csv:106,"cond_zero | A2.2 | mcq | Choose the correct form: If I ___ tired, I go to bed early. | am"
 c0,A2.2,cond_zero,A2.2,use,gap,read,,a2-extras-1.csv:107,"cond_zero | A2.2 | gap | If you ___ a plant, it dies. (not / water) | "
@@ -2267,13 +2268,19 @@ be_used_to,B1.1,used_to,B1.2,check,mcq,read,,b1-new-1.csv:30,used_to | B1.2 | mc
 be_used_to,B1.1,used_to,B1.2,learn,match,rule (new or changed task),,b1-new-1.csv:39,used_to | B1.2 | match | Match each sentence with what follows from it. | I used to drink coffee. = I stopped years ago. ; I'm used to drinking coffee late. = It doesn't keep me awake. ; I'm getting used to drinking coffee black. = Each cup tastes a little better. ; I didn't use to drink coffee. = Now I have three cups a day.
 because_of,B1.1,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:31,conj_linkers | A2.2 | mcq | Choose the correct option: The flight was late ___ the snow. | because of
 because_of,B1.1,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:32,conj_linkers | A2.2 | mcq | Choose the correct option: The flight was late ___ it was snowing. | because
+because_of,B1.1,conj_linkers,A2.2,check,mcq,read,,conjunctions-1.csv:37,conj_linkers | A2.2 | mcq | Choose the correct option: We arrived late ___ the traffic. | because of
 because_of,B1.1,conj_linkers,A2.2,use,gap,read,,conjunctions-1.csv:43,conj_linkers | A2.2 | gap | Complete with one word: The match was cancelled because ___ the storm. | 
 because_of,B1.1,conj_linkers,A2.2,use,text,read,,conjunctions-1.csv:51,conj_linkers | A2.2 | text | Correct the mistake: We stayed at home because the rain. | 
 because_of,B1.1,conj_linkers,A2.2,check,order,read,,conjunctions-1.csv:54,conj_linkers | A2.2 | order | Put the words in order. | the game was cancelled because of the rain
 because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,conjunctions-1.csv:39,conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | We cancelled the trip because of it was raining.
 because_of,B1.1,conj_clauses,B1.1,use,gap,read,,conjunctions-1.csv:73,conj_clauses | B1.1 | gap | Complete with one word: We stayed at home ___ we were tired. | 
 because_of,B1.1,conj_linkers,B1.1,learn,order,read,,learn-drag-3.csv:33,conj_linkers | B1.1 | order | Put the words in order. | the match was cancelled because it was snowing
+because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:32,conj_linkers | B1.1 | mcq | Choose the correct option: The trains stopped ___ the strong wind. | because of
+because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:33,conj_linkers | B1.1 | mcq | Choose the correct option: We took a taxi ___ it was raining very hard. | because
 because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:34,"conj_linkers | B1.1 | mcq | Choose the correct option: The museum was closed, ___ we went to a café instead. | so"
+because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:35,conj_linkers | B1.1 | mcq | Choose the correct option: I couldn't sleep ___ the noise from the street. | because of
+because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:36,conj_linkers | B1.1 | mcq | Choose the correct option: He was late for work ___ he overslept. | because
+because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,pairs-1.csv:37,conj_linkers | B1.1 | mcq | Choose the correct option: The concert was cancelled ___ the singer was ill. | because
 because_of,B1.1,conj_linkers,B1.1,check,mcq,read,,twins-3.csv:33,conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | The match was cancelled because of it was snowing.
 because_of,B1.1,conj_clauses,B1.2,check,mcq,read,,conjunctions-1.csv:64,conj_clauses | B1.2 | mcq | Choose the correct option: The event was cancelled ___ a lack of interest. | due to
 because_of,B1.1,conj_clauses,B1.2,use,gap,read,,conjunctions-1.csv:74,conj_clauses | B1.2 | gap | Complete with one word: The flight was delayed due ___ bad weather. | 
@@ -2383,7 +2390,9 @@ contrast_b1,B1.1,conj_clauses,B1.1,use,gap,read,,conjunctions-1.csv:72,"conj_cla
 contrast_b1,B1.1,conj_clauses,B1.1,use,text,read,,conjunctions-1.csv:77,"conj_clauses | B1.1 | text | Rewrite with *despite*: Although it was cold, we swam in the sea. | "
 contrast_b1,B1.1,conj_clauses,B1.1,learn,match,read,,conjunctions-1.csv:85,"conj_clauses | B1.1 | match | Match each beginning with its ending. | Even though I set an alarm, = I overslept. ; She took a taxi = so that she wouldn't be late. ; The concert was cancelled = due to the storm. ; As it was a sunny day, = we had lunch in the garden."
 contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:26,"conj_clauses | B1.1 | mcq | Choose the correct option: ___ the long journey, the children were not tired at all. | Despite"
+contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:27,"conj_clauses | B1.1 | mcq | Choose the correct option: ___ she studied hard, she didn't pass the driving test. | Although"
 contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:28,conj_clauses | B1.1 | mcq | Choose the correct option: We had a great holiday ___ the bad weather. | despite
+contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:29,conj_clauses | B1.1 | mcq | Choose the correct option: He still goes to work by bike ___ he is seventy. | although
 contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:30,"conj_clauses | B1.1 | mcq | Choose the correct option: ___ her cold, Anna sang at the concert. | Despite"
 contrast_b1,B1.1,conj_clauses,B1.1,check,mcq,read,,pairs-1.csv:31,"conj_clauses | B1.1 | mcq | Choose the correct option: The flat is quite small. ___, it is very close to the centre. | However"
 contrast_b1,B1.1,conj_clauses,B1.2,check,mcq,read,,conjunctions-1.csv:66,conj_clauses | B1.2 | mcq | Choose the correct option: We enjoyed the trip in spite of ___ lost twice. | getting

@@ -2,6 +2,7 @@
 """The writing rules for the question drafts (docs/ITEM-WRITING-RULES.md), checked on every file in docs/task-drafts.
 Each check stops a mistake that was made before. Needs no server:  python3 app/tests/draft_rules_test.py"""
 import csv, glob, os, re, sys, collections
+TWO_OK = {"pairs-1.csv", "conjunctions-1.csv", "gap-fill-a2-1.csv", "gap-points-b12-1.csv"}  # two-option tasks approved 8 December
 APP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 bad = []
 rows = []
@@ -40,7 +41,8 @@ for f, n, r in rows:
     if t == "mcq":
         opts = [ans] + [x.strip() for x in wrong.split("|")]
         if len({o.lower() for o in opts}) != len(opts): flag(f, n, "two options are the same", q)
-        if len(opts) < 3: flag(f, n, "fewer than 3 options", q)
+        # teacher, 8 December: two options are fine where the topic's card has no third word (because / because of, although / despite)
+        if len(opts) < 2 or (len(opts) == 2 and f not in TWO_OK): flag(f, n, "fewer than 3 options", q)
 # 6. the same typed task in two topics with different keys (What time ___ the film ___?: does / did) cannot be answered by any learner
 typed = collections.defaultdict(set)
 for f, n, r in rows:

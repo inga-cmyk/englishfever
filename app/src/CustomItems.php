@@ -330,7 +330,7 @@ final class CustomItems
                 $w = self::split($wrong, '|');
                 $wrongErr = [];   // a wrong option may end with its error type in square brackets: "She work here. [3S]"
                 foreach ($w as $k => $o) if (preg_match('/^(.*\S)\s*\[([A-Z0-9-]+)\]$/u', $o, $mm)) { $w[$k] = $mm[1]; $wrongErr[$mm[1]] = self::errCode($mm[2]); }
-                if (count($w) < 2) throw new ApiError('Give at least 2 wrong options, separated by | .', 400);
+                if (count($w) < 1) throw new ApiError('Give at least 1 wrong option (2 or 3 is usual), separated by | .', 400);   // teacher, 8 December: two-option tasks are fine
                 $all = array_merge([$correct], $w);
                 if (count(array_unique(array_map('mb_strtolower', $all))) !== count($all)) throw new ApiError('Two options are the same.', 400);
                 foreach ($all as $o) if (mb_strlen($o) > 200) throw new ApiError('An option is longer than 200 characters.', 400);

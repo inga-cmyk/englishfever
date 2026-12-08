@@ -65,7 +65,7 @@ BAD = [
     ["Nonsense topic", "B1", "mcq", "x ___", "a", "b | c", "why"],
     [T, "A2", "mcq", "Choose: He ___ home.", "went", "go | goes", "why"],
     [T, "B1", "mcq", "Choose the correct form: ___ ", "a", "a | b", "same option"],
-    [T, "B1", "mcq", "Choose the correct form: only one wrong ___", "a", "b", "needs two wrong"],
+    [T, "B1", "mcq", "Choose the correct form: no wrong option ___", "a", "", "needs a wrong option"],
     [T, "B1", "gap", "No blank here", "x", "", "why"],
     [T, "B1", "gap", "Two blanks ___ and ___", "one", "", "why"],
     [T, "B1", "order", "Order", "too short", "", "why"],
@@ -86,7 +86,7 @@ check("a check run saves nothing", sum(len(v) for v in teacher.api("teacher/item
 r = teacher.api("teacher/items-import", {"csv": make_csv(GOOD + BAD)})
 check("good rows pass, bad rows fail, each with a message", r["ok"] == len(GOOD) and r["bad"] == len(BAD) and all(x["errors"] for x in r["rows"] if not x["ok"]), [(x["line"], x["errors"]) for x in r["rows"]])
 msgs = " ".join(" ".join(x["errors"]) for x in r["rows"])
-for needle in ("Unknown topic", "no A2", "same", "at least 2 wrong", "needs ___", "2 blanks", "4 to 16", "3 to 6", "not supported", "explanation is empty"):
+for needle in ("Unknown topic", "no A2", "same", "at least 1 wrong", "needs ___", "2 blanks", "4 to 16", "3 to 6", "not supported", "explanation is empty"):
     check(f"message: {needle}", needle.lower() in msgs.lower() or needle in msgs, msgs[:200])
 check("a semicolon file (Excel in Latvia) is read too", teacher.api("teacher/items-import", {"csv": make_csv(GOOD[:1], ";")})["ok"] == 1)
 

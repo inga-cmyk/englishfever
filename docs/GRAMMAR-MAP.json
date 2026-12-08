@@ -6906,7 +6906,7 @@
   {
    "id": "x_art_sound",
    "name": "A or an by the sound: an MBA, a URL, an 8-hour day, a one-way street",
-   "level": "B2.2",
+   "level": "B1.2",
    "area": "Nouns, articles and pronouns",
    "can_do": "Chooses a or an by the first sound, not the letter, also with letters said one by one (an MP, a UFO), words read as words (a NATO base), numbers (an 11-hour queue) and u / eu / one said /j/ or /w/ (a unique chance, a European city).",
    "needs": [
@@ -6928,13 +6928,13 @@
     "learn": 1
    },
    "task_levels": [
-    "B2.2"
+    "B1.2"
    ]
   },
   {
    "id": "x_art_one",
    "name": "A / an or one: one, not two; one day; a friend of mine; twice a week",
-   "level": "B2.2",
+   "level": "B1.2",
    "area": "Nouns, articles and pronouns",
    "can_do": "Uses one to stress the number or to contrast with two, one day / one evening for a time not named, and a / an in amounts and in a friend of mine (a week or two, half an hour, 3 euros a kilo).",
    "needs": [
@@ -6957,7 +6957,7 @@
     "learn": 0
    },
    "task_levels": [
-    "B2.2"
+    "B1.2"
    ]
   },
   {

@@ -714,6 +714,11 @@
 "round": "r21-5",
 "task": "r21-5-023"
 },
+"0d130491e6a2ad9f": {
+"gate_key": "adv_art_one | B1.2 | gap | It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "0d147185febaf19c": {
 "gate_key": "modal_verbs | B1.1 | mcq | Choose the correct question: ___ speak English at work? | Do you have to",
 "round": "r21b-4",
@@ -858,6 +863,11 @@
 "gate_key": "ind_polite | B1.2 | mcq | Which sentence has a mistake? | I wonder how Anna's job interview went?",
 "round": "r18",
 "task": "r18-004"
+},
+"0fd0eb0156bfcd65": {
+"gate_key": "adv_art_one | B1.2 | match | Match each beginning with its ending. | She works as an = HR manager in a bank. ; He's training to be a = UN interpreter. ; We spent the night in an = 18th-century inn. ; They've bought a = one-bedroom flat in Riga.",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "0ff18698d54250df": {
 "gate_key": "aux_verbs | A2.1 | gap | My parents ___ ___ a big garden. | ",
@@ -1874,6 +1884,11 @@
 "round": "r20-1",
 "task": "r20-1-059"
 },
+"24a33b97388e651c": {
+"gate_key": "adv_art_one | B1.2 | mcq | Choose the correct option: After two hours of discussion, the board reached ___ unanimous decision. | a",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "24b05ecac861832c": {
 "gate_key": "modal_verbs | B1.1 | mcq | Which sentence is the speaker's own idea, not a rule? | I must drink less coffee in the evenings.",
 "round": "r10",
@@ -2188,6 +2203,11 @@
 "gate_key": "verb_patterns | B1.1 | mcq | Which sentence is NOT correct? | She started learn Spanish when she moved to Valencia.",
 "round": "r10",
 "task": "r10-030"
+},
+"2b31bf84d5d65f39": {
+"gate_key": "adv_art_one | B1.2 | mcq | Which sentence has a mistake? | Every year an European city becomes the capital of culture.",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "2b44cf7c3f84197c": {
 "gate_key": "cond_second | B2.1 | text | Write the sentence with if: I don't have a garden, so I don't grow vegetables. | ",
@@ -3304,6 +3324,11 @@
 "round": "r20c",
 "task": "r20c-015"
 },
+"3fc7b0cc7c56fa21": {
+"gate_key": "adv_art_one | B1.2 | gap | ___ 11-year-old girl and ___ 7-year-old boy were the first to finish the race. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "400e7f4d77b470f5": {
 "gate_key": "present_simple | B1.1 | gap | How much ___ a ticket to the capital ___ ? (cost) | ",
 "round": "r21b-3",
@@ -3544,6 +3569,11 @@
 "round": "r20-2",
 "task": "r20-2-020"
 },
+"4533709798afd991": {
+"gate_key": "adv_art_one | B1.2 | order | Put the words in order. | one evening an old friend of mine knocked on the door",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "458ac88781e89995": {
 "gate_key": "rep_verbs | B2.2 | gap | The client complained ___ the delivery ___ been three days late. | ",
 "round": "r20b-3",
@@ -3608,6 +3638,11 @@
 "gate_key": "cond_third | B1.2 | mcq | 'If we had booked earlier, we would have got a cheaper flight.' What really happened? | We didn't book early.",
 "round": "r21-5",
 "task": "r21-5-013"
+},
+"46d8126dbfed5f49": {
+"gate_key": "adv_art_one | B1.2 | gap | Write *a* or *an*: We were stuck in ___ 11-hour queue at the border. | ",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "46ebd51633b61002": {
 "gate_key": "unreal_time | B1.2 | text | Start with *I'd rather*: I prefer to cook at home. | ",
@@ -4419,6 +4454,11 @@
 "round": "c1-4",
 "task": "c1-4-007"
 },
+"5862414cbca8e3c3": {
+"gate_key": "adv_art_one | B1.2 | text | Correct the sentence: We need one week or two to decide. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "586c582fe8573675": {
 "gate_key": "adv_can | C1 | gap | This time next week I ___ ___ ___ on a beach in Crete. | ",
 "round": "c1-10",
@@ -5154,6 +5194,11 @@
 "round": "r21b-1",
 "task": "r21b-1-029"
 },
+"661398c93967b8a8": {
+"gate_key": "adv_art_one | B1.2 | mcq | Choose the correct option: He drives ___ SUV that's far too big for the city centre. | an",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "6620d78a5c078f70": {
 "gate_key": "past_simple | B1.1 | gap | She ___ in London for two years before she ___ to Paris. | ",
 "round": "r21-6",
@@ -5469,6 +5514,11 @@
 "round": "c1-16",
 "task": "c1-16-010"
 },
+"6c8068e31e3e5217": {
+"gate_key": "adv_art_one | B1.2 | mcq | Which sentence has a mistake? | She's on a 8-hour shift at the hospital today.",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "6c87e24565d30f8b": {
 "gate_key": "irregular_plurals | A2.1 | mcq | Choose the correct option: I work late two ___ a week. | days",
 "round": "r13",
@@ -5573,6 +5623,11 @@
 "gate_key": "adv_art_time | C1 | gap | You can contact us by ___ email or by ___ phone. | ",
 "round": "art234-final",
 "task": "art234-final-073"
+},
+"6db250c3f64098bf": {
+"gate_key": "adv_art_one | B1.2 | gap | Write *a* or *an*: He's ___ NHS doctor in Manchester. | ",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "6dd0d20376571c30": {
 "gate_key": "future | A2.1 | order | Put the words in order to make a question. | how shall we get to the airport",
@@ -5874,6 +5929,11 @@
 "round": "r9",
 "task": "r9-079"
 },
+"72e351a4ef354301": {
+"gate_key": "adv_art_one | B1.2 | gap | That painting belongs to ___ friend ___ my sister's. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "72ecdcb942506e17": {
 "gate_key": "verb_patterns | A2.2 | gap | It's late, so I'm going ___. | ",
 "round": "r9",
@@ -6054,6 +6114,11 @@
 "round": "r17b",
 "task": "r17b-002"
 },
+"7639e9cbd31a33cc": {
+"gate_key": "adv_art_one | B1.2 | gap | I asked for ___ sandwich, not two, and they still charged me for ___ extra one. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "764e79b50303a82d": {
 "gate_key": "adv_prep | C1 | gap | Write one word in each gap: We received three offers, none ___ ___ was acceptable. | ",
 "round": "c1-6",
@@ -6123,6 +6188,11 @@
 "gate_key": "future | B1.1 | mcq | Which sentence is an arrangement (fixed time and place in your diary)? | I'm seeing the dentist at 3 pm on Friday.",
 "round": "r21-4",
 "task": "r21-4-004"
+},
+"782a16b788c2c4ca": {
+"gate_key": "adv_art_one | B1.2 | text | Correct the sentence: I've booked an one-week holiday in an European city. | ",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "783b46c1c2d00d1b": {
 "gate_key": "adj_order | B1.2 | gap | Put all three words in the gap, in the right order: I found a ___ box. (little / wooden / beautiful) | ",
@@ -6283,6 +6353,11 @@
 "gate_key": "cond_advanced | B2.2 | mcq | Which sentence means the same as 'If you should need any help, call me'? | Should you need any help, call me.",
 "round": "r20-1",
 "task": "r20-1-035"
+},
+"7c57c6ff0706c416": {
+"gate_key": "adv_art_one | B1.2 | gap | The minister made ___ U-turn: it was ___ one-off decision, she said. | ",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "7c9e0c8c5e5ba9f7": {
 "gate_key": "adv_art_gen | C1 | gap | I love ___ jazz, but ___ jazz they played last night was awful. | ",
@@ -6914,6 +6989,11 @@
 "round": "r21b-2",
 "task": "r21b-2-005"
 },
+"89e9b6301abb1c5d": {
+"gate_key": "adv_art_one | B1.2 | gap | Write *a* or *an*: It's only ___ one-bedroom flat, but the view is amazing. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "8a0e444f3ed72823": {
 "gate_key": "rep_questions | B2.2 | gap | 'Is the data accurate?' → The editor asked me ___. | ",
 "round": "r20b-1",
@@ -7163,6 +7243,11 @@
 "gate_key": "ind_polite | B1.2 | mcq | Which sentence is NOT correct? | I wonder what does she want.",
 "round": "r17",
 "task": "r17-010"
+},
+"8f07002e9cdfae9f": {
+"gate_key": "adv_art_one | B1.2 | order | Put the words in order. | it was an honour to work with such a unique team",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "8f0cfc381a44a10d": {
 "gate_key": "irregular_plurals | A2.1 | mcq | Which sentence is correct? | We bought two watches and three bags.",
@@ -7724,6 +7809,11 @@
 "round": "r13",
 "task": "r13-006"
 },
+"99058f4afe9e5e77": {
+"gate_key": "adv_art_one | B1.2 | gap | Write *a* or *an*: She was made ___ honorary member of the sailing club. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "9922a75479df28d6": {
 "gate_key": "prep_time_place | A2.1 | mcq | Choose the correct option: Are you free ___ this weekend? | —",
 "round": "r13",
@@ -7938,6 +8028,11 @@
 "gate_key": "question_tags | B1.2 | mcq | Which sentence is NOT correct? | He ought to apologise, doesn't he?",
 "round": "r21-2",
 "task": "r21-2-026"
+},
+"9c8630edb23271b4": {
+"gate_key": "adv_art_one | B1.2 | mcq | Choose the correct option: I ordered ___ pizza, not two! Why are there two boxes? | one",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "9cd533bce5769dba": {
 "gate_key": "adv_present | C1 | order | Put the words in order. | you're constantly interrupting me when I'm speaking",
@@ -8874,6 +8969,11 @@
 "round": "r11",
 "task": "r11-090"
 },
+"ad44f351e6257485": {
+"gate_key": "adv_art_one | B1.2 | order | Put the words in order. | he was offered a one-year contract at an NGO",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "ad7bcdde3064139c": {
 "gate_key": "adv_will | C1 | gap | It's nine o'clock. She ___ the news by now. (will / hear) | ",
 "round": "c1-4",
@@ -8943,6 +9043,11 @@
 "gate_key": "ind_advanced | B2.2 | order | Put the words in order. | it remains unclear how we will pay for the repairs",
 "round": "r20-3",
 "task": "r20-3-053"
+},
+"ae6a9590d9d86c8b": {
+"gate_key": "adv_art_one | B1.2 | mcq | Choose the correct option: They've bought ___ 18th-century farmhouse and want to restore it. | an",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "ae7174f45d39d108": {
 "gate_key": "cond_mixed | B2.2 | mcq | Which sentence is NOT correct? | If I am more careful, I wouldn't have lost my keys.",
@@ -9087,6 +9192,11 @@
 "b0a50b503db349d3": {
 "gate_key": "cond_first | A2.2 | order | Put the words in order. | if you eat that you will feel sick",
 "round": "order-fixes-2026-12-02",
+"task": "answers added"
+},
+"b0c56f9194af6e75": {
+"gate_key": "adv_art_one | B1.2 | gap | He was ___ FBI agent before he became ___ TV presenter. | ",
+"round": "level-b1-1208",
 "task": "answers added"
 },
 "b0ced4d4772a56d3": {
@@ -10119,6 +10229,11 @@
 "round": "r13",
 "task": "r13-040"
 },
+"c4da80bb4ebfbaed": {
+"gate_key": "adv_art_one | B1.2 | text | Correct the sentence: He's a MP and an university lecturer. | ",
+"round": "level-b1-1208",
+"task": "answers added"
+},
 "c4e96662d685a3ba": {
 "gate_key": "more_modals | A2.2 | gap | You ___ ___ this film. It's very funny. | ",
 "round": "r1",
@@ -10258,6 +10373,11 @@
 "gate_key": "conj_clauses | B2.1 | mcq | Choose the correct option: ___ feeling ill, he went to work. | Despite",
 "round": "r20-4",
 "task": "r20-4-032"
+},
+"c86080bf8373d159": {
+"gate_key": "adv_art_one | B1.2 | mcq | Which sentence has a mistake? | Could you send me an URL for the booking page?",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "c88ba7e5c55010f5": {
 "gate_key": "adv_subj | C1 | gap | It is essential that every passenger ___ a valid ticket. (have) | ",
@@ -10988,6 +11108,11 @@
 "gate_key": "present_perfect_continuous | B1.2 | mcq | Which sentence is NOT correct? | My neighbour has been build a garage all summer.",
 "round": "r21b-3",
 "task": "r21b-3-049"
+},
+"d4671b52e9fcfc03": {
+"gate_key": "adv_art_one | B1.2 | gap | Write *a* or *an*: My uncle swears he saw ___ UFO over the lake last summer. | ",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "d47f096e66382cf6": {
 "gate_key": "past_simple | B1.1 | mcq | Choose the correct option: I ___ my report last March. | finished",
@@ -12183,6 +12308,11 @@
 "gate_key": "cond_third | B2.1 | gap | If you had asked me, I ___ you with the move. (help) | ",
 "round": "r20-5",
 "task": "r20-5-055"
+},
+"e917f264b6d52c45": {
+"gate_key": "adv_art_one | B1.2 | gap | She's ___ MBA student at ___ university in Madrid. | ",
+"round": "level-b1-1208",
+"task": "answers added"
 },
 "e91ed38303abc24f": {
 "gate_key": "two_objects | B1.1 | mcq | Which sentence is NOT correct? | He explained me the problem.",

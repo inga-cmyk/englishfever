@@ -902,7 +902,7 @@ LV_CARDS.update({
 })
 
 # ───────── C1 articles (teacher, 1 December): four topics from Hewings, Advanced Grammar in Use, "A / an and one" and "A / an, the and zero article 1-3" ─────────
-SKILLS_NEW.append(("adv_art_one", "A, an or one", "nouns", ["B2.2"]))   # B2 (teacher, 3 December: the readers rated it B1-B2)
+SKILLS_NEW.append(("adv_art_one", "A, an or one", "nouns", ["B1.2"]))   # B1 (teacher, 8 December; B2 from 3 December, first written as C1)
 SKILLS_NEW.append(("adv_art_gen", "The or a: the sky, a coffee", "nouns", ["C1"]))
 SKILLS_NEW.append(("adv_art_names", "Articles with people and names", "nouns", ["C1"]))
 SKILLS_NEW.append(("adv_art_time", "Articles with time and transport", "nouns", ["C1"]))

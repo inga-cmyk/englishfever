@@ -431,7 +431,7 @@ No grāmatām un vietnes nav pārrakstīts neviens teikums vai uzdevums; piemēr
 | `dep_adj` | Adjective + preposition: good at, afraid of, interested in, married to | Uses the right preposition after an adjective, also before -ing: I'm tired of waiting. She's good at maths. | `dep_basic` | `dep_verb`, `eding` | DEP-PREP / ED-ING: *responsible about; interested about; good in; married with; afraid from; different of; I'm very interesting in* | Murphy 130, 131 · TE B1: Adjective + preposition · EGP: A2 adjectives with prepositional phrase | dep_prepositions, adj_ed_ing | card: yes · check 7 · use 5 · learn 0 (A2.1–B1.1) |
 | `prep_phrases` | Fixed phrases with a preposition: on holiday, by mistake, at the age of, in my opinion | Uses the common fixed phrases as wholes: on business, on purpose, by chance, in a hurry, at first, for sale. | — | — | DEP-PREP: *in holiday; with mistake; in the age of 20; on my opinion; by purpose* | Murphy 127, 128 · TE no line in the lists · EGP: A2-B1 complex prepositions · Close to vocabulary, like do / make; listed because Latvian uses other prepositions | *new* | none |
 
-## B1.2 (55 points)
+## B1.2 (57 points)
 
 
 ### B1.2 · Present
@@ -534,6 +534,8 @@ No grāmatām un vietnes nav pārrakstīts neviens teikums vai uzdevums; piemēr
 | `each_every` | Each, every, all, whole | Uses a singular noun and verb after each and every, and separates all day from every day, all the book from the whole book. | `agr_basic`, `all_both` | `all_both` | AGREE / NP-ORDER: *Every students have; all the day; my all section; each of student* | Murphy 90, 91 · TE B1+: All, most, both, either, neither, any, no, none (from memory) · EGP: B2 each as pronoun · On the agreement card (every + singular verb), A2 in the app Decided by the teacher, 15 November: Subject and verb gets B1.2 for these tasks. | agreement | card: yes · check 16 · use 8 · learn 1 (B1.2) |
 | `art_names` | Names with and without the: Latvia, the Netherlands, the Daugava | Uses no article with most countries, cities, streets and lakes, and the with rivers, seas, oceans, plural names, republics and kingdoms. | `the_unique` | — | THE: *He lives in the Latvia; I'm learning the Spanish; Daugava is long; in United States* | Murphy 77, 78 · TE B1: A(n), the, no article · EGP: not a separate EGP entry | articles_b1, articles | card: partly · check 4 · use 5 · learn 0 (B1.1–B1.2) |
 | `the_adj` | The + adjective: the rich, the elderly, the unemployed | Talks about a group of people with the + adjective and a plural verb: The elderly need more care. | `art_general` | `art_general` | AGREE: *The elderly needs; the riches; the poors; riches have* | Murphy 76 · TE B1+: Adjectives without a noun · EGP: B2 (not a separate EGP entry) | articles_b1 | card: yes · check 4 · use 2 · learn 1 (B1.2) |
+| `x_art_sound` | A or an by the sound: an MBA, a URL, an 8-hour day, a one-way street | Chooses a or an by the first sound, not the letter, also with letters said one by one (an MP, a UFO), words read as words (a NATO base), numbers (an 11-hour queue) and u / eu / one said /j/ or /w/ (a unique chance, a European city). | `a_an` | `a_an` | *a 8-hour shift; an URL; an European city; a MP; an one-way street* | AGU A / an and one · TE Hewings AGU unit "A / an and one" (teacher's pages, 1 December) · EGP: C1 indefinite article with abbreviations (not a separate EGP entry) | adv_art_one | card: yes · check 13 · use 7 · learn 1 (B1.2) |
+| `x_art_one` | A / an or one: one, not two; one day; a friend of mine; twice a week | Uses one to stress the number or to contrast with two, one day / one evening for a time not named, and a / an in amounts and in a friend of mine (a week or two, half an hour, 3 euros a kilo). | `a_an`, `count_unc` | `x_art_sound` | *one week or two; three times one week; I ordered a pizza, not two; a friend of mine's* | AGU A / an and one · TE Hewings AGU unit "A / an and one" (teacher's pages, 1 December) · EGP: B2 one for contrast; C1 a … of mine | adv_art_one | card: yes · check 4 · use 1 · learn 0 (B1.2) |
 
 ### B1.2 · Adjectives, adverbs and comparison
 
@@ -690,7 +692,7 @@ No grāmatām un vietnes nav pārrakstīts neviens teikums vai uzdevums; piemēr
 | `there_it_prep` | There and it as preparatory subjects | Starts a sentence with it for a clause and with there for existence: It's no use complaining. It's a pity that … There seems to be a problem. There's no point in waiting. | `there_it`, `vp_adj_to` | `there_it` | IT-THERE: *Is important to check; It seems to be a problem; There is important to; It is no point in waiting* | Murphy 84 · TE B2: There and it as preparatory subjects · EGP: B1 it + be + adjective + that clause; there + modal verbs; B2 there + verbs with modal meaning | *new* | none |
 | `have_aux` | Have: auxiliary or main verb | Uses do with have as a main verb and have got for possession; separates have a shower (action) from have a car (state): Do you have …? I didn't have time. I'm having lunch. | `have_got`, `pp_form`, `stative2` | `have_got` | *Had you a good time? I hadn't breakfast; I haven't time* (old-fashioned); *I'm having a car; Have you got a shower every day?* | Murphy 17 · TE B2: Have: auxiliary or main verb · EGP: A2 auxiliary verbs have and do | *new* | none |
 
-## B2.2 (16 points)
+## B2.2 (14 points)
 
 
 ### B2.2 · Future
@@ -724,13 +726,6 @@ No grāmatām un vietnes nav pārrakstīts neviens teikums vai uzdevums; piemēr
 |---|---|---|---|---|---|---|---|---|
 | `vp_complex` | Complex gerunds and infinitives: having done, to have done, being told | Uses perfect and passive forms after verbs: He denied having seen it. She seems to have left. I hate being told what to do. | `pp_form`, `pas_inf_ing`, `rv_ing` | `pas_inf_ing` | *He denied to have seen; She seems to left; He admitted have taken* | Murphy 53, 54 · TE B2: Complex gerunds and infinitives · EGP: C1-C2 non-finite perfect clauses and complements | *new* | none |
 | `vp_reduced` | Reduced infinitives: I'd love to. I didn't mean to. | Stops at to instead of repeating the verb: A: Are you coming? B: I'd like to, but I can't. | `vp_to`, `aux_uses` | `ellipsis` | *I'd like, but I can't; I didn't mean; Yes, I want* | TE B2: Reduced infinitives · EGP: not a separate EGP entry (B2 used to: ellipsis) · Not a Murphy EGiU unit | *new* | none |
-
-### B2.2 · Nouns, articles and pronouns
-
-| id | name | can_do | needs | contrasts | typical_errors | sources | topic | content |
-|---|---|---|---|---|---|---|---|---|
-| `x_art_sound` | A or an by the sound: an MBA, a URL, an 8-hour day, a one-way street | Chooses a or an by the first sound, not the letter, also with letters said one by one (an MP, a UFO), words read as words (a NATO base), numbers (an 11-hour queue) and u / eu / one said /j/ or /w/ (a unique chance, a European city). | `a_an` | `a_an` | *a 8-hour shift; an URL; an European city; a MP; an one-way street* | AGU A / an and one · TE Hewings AGU unit "A / an and one" (teacher's pages, 1 December) · EGP: C1 indefinite article with abbreviations (not a separate EGP entry) | adv_art_one | card: yes · check 13 · use 7 · learn 1 (B2.2) |
-| `x_art_one` | A / an or one: one, not two; one day; a friend of mine; twice a week | Uses one to stress the number or to contrast with two, one day / one evening for a time not named, and a / an in amounts and in a friend of mine (a week or two, half an hour, 3 euros a kilo). | `a_an`, `count_unc` | `x_art_sound` | *one week or two; three times one week; I ordered a pizza, not two; a friend of mine's* | AGU A / an and one · TE Hewings AGU unit "A / an and one" (teacher's pages, 1 December) · EGP: B2 one for contrast; C1 a … of mine | adv_art_one | card: yes · check 4 · use 1 · learn 0 (B2.2) |
 
 ### B2.2 · Joining ideas
 

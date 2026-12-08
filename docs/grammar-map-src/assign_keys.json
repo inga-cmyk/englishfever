@@ -19558,5 +19558,109 @@
 "comparison | A2.2 | mcq | Which sentence is NOT correct? | This book is more better than the film.": [
 "sup",
 "read"
+],
+"adv_art_one | B1.2 | mcq | Which sentence has a mistake? | She's on a 8-hour shift at the hospital today.": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | mcq | Choose the correct option: They've bought ___ 18th-century farmhouse and want to restore it. | an": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | mcq | Choose the correct option: He drives ___ SUV that's far too big for the city centre. | an": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | mcq | Choose the correct option: After two hours of discussion, the board reached ___ unanimous decision. | a": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | mcq | Which sentence has a mistake? | Could you send me an URL for the booking page?": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | mcq | Choose the correct option: I ordered ___ pizza, not two! Why are there two boxes? | one": [
+"x_art_one",
+"read"
+],
+"adv_art_one | B1.2 | mcq | Which sentence has a mistake? | Every year an European city becomes the capital of culture.": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | Write *a* or *an*: He's ___ NHS doctor in Manchester. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | Write *a* or *an*: We were stuck in ___ 11-hour queue at the border. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | Write *a* or *an*: It's only ___ one-bedroom flat, but the view is amazing. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | Write *a* or *an*: She was made ___ honorary member of the sailing club. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | Write *a* or *an*: My uncle swears he saw ___ UFO over the lake last summer. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | text | Correct the sentence: I've booked an one-week holiday in an European city. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | text | Correct the sentence: He's a MP and an university lecturer. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | text | Correct the sentence: We need one week or two to decide. | ": [
+"x_art_one",
+"read"
+],
+"adv_art_one | B1.2 | gap | It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | She's ___ MBA student at ___ university in Madrid. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | I asked for ___ sandwich, not two, and they still charged me for ___ extra one. | ": [
+"x_art_one",
+"read"
+],
+"adv_art_one | B1.2 | gap | He was ___ FBI agent before he became ___ TV presenter. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | The minister made ___ U-turn: it was ___ one-off decision, she said. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | gap | That painting belongs to ___ friend ___ my sister's. | ": [
+"x_art_one",
+"read"
+],
+"adv_art_one | B1.2 | gap | ___ 11-year-old girl and ___ 7-year-old boy were the first to finish the race. | ": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | order | Put the words in order. | he was offered a one-year contract at an NGO": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | order | Put the words in order. | it was an honour to work with such a unique team": [
+"x_art_sound",
+"read"
+],
+"adv_art_one | B1.2 | order | Put the words in order. | one evening an old friend of mine knocked on the door": [
+"x_art_one",
+"read"
+],
+"adv_art_one | B1.2 | match | Match each beginning with its ending. | She works as an = HR manager in a bank. ; He's training to be a = UN interpreter. ; We spent the night in an = 18th-century inn. ; They've bought a = one-bedroom flat in Riga.": [
+"x_art_sound",
+"read"
 ]
 }

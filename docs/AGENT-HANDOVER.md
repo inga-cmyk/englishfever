@@ -102,6 +102,7 @@ Everything for the grammar practice app is in this repository; nothing lives onl
 *App.* Zip **2026-11-17 07:09** is the newest (level test retake A and B, the level line *A2: 6 of 12 steps done* on My learning path, everything since the 06:38 zip). The teacher says she uploaded it; *Add all* found nothing new, which is expected (no prepared CSV changed since 06:38). Open, in her order:
 1. **Teacher's test generator:** every decision is in `docs/TEACHER-TESTS-SPEC.md`; nothing built. Needs the WordPress plugin to return students per Tutor LMS course (`Wp::roster`, plugin route `roster`).
 2. **Leaderboard** (approved in principle, not built): a card *your week vs last week*, a tab *Near me* (2-3 learners above and below), later a group goal per course. Ask her which tab opens first; a dated research line if it is introduced as an experiment.
+   - **Atgādināt Ingai** (lūgums 8. decembrī): prakses ritma treneris un līderu tabula ("your week vs last week", "Near me") ir svarīgi pētījumam par iesaisti. Atgādināt, kad gatavi aklie pārbaudījumi un vārtu labojumi.
 3. **Engagement mechanisms** (from the literature): first task right after registration, practice tied to a time or the lesson, invitation on Mondays, no guilt after a gap. Propose variants first.
 4. Batch 5 **B1** and **B2** (see the 16 November note below), at most 2-3 grammar points at a time.
 5. Browser test `comeback_ui` fails since the Second Chance change of 16 November (summary.fixed is null): fix.

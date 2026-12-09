@@ -1,0 +1,383 @@
+[
+{
+"id": "r22b-001",
+"answer": "How long has she worked here?",
+"other_correct": [
+"How long has she been working here?",
+"How long has she worked here for?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-002",
+"answer": [
+"might fall"
+],
+"other_correct": [
+[
+"will fall"
+],
+[
+"could fall"
+],
+[
+"are going to fall"
+],
+[
+"'ll fall"
+],
+[
+"may fall"
+],
+[
+"'re going to fall"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open: no frame decides between might/could/will/going to; many answers correct.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-003",
+"answer": "The email has just been sent.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'just' and 'just clicked' point to the answer; slightly gives it away.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-004",
+"answer": "If I were you, I would see a doctor.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Option 1 'If I was you, I will' is the only believable error; options 3 and 4 are weak but fine."
+},
+{
+"id": "r22b-005",
+"answer": [
+"water",
+"will die"
+],
+"other_correct": [
+[
+"water",
+"dies"
+],
+[
+"water",
+"'ll die"
+],
+[
+"water",
+"is going to die"
+],
+[
+"water",
+"won't die"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'won't die' also fits only if read oddly; main variants: will die / dies.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-006",
+"answer": "If he had practised, he wouldn't have lost the match.",
+"other_correct": [
+"If he had practiced, he wouldn't have lost the match.",
+"If he had practised, he would not have lost the match.",
+"If he had practised, he would have won the match.",
+"If he had practised, he would have won."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open: 'would have won' is also a natural result; American 'practiced' correct.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-007",
+"answer": [
+"he could help me"
+],
+"other_correct": [
+[
+"that he could help me"
+],
+[
+"he would help me"
+],
+[
+"he'd help me"
+],
+[
+"he can help me"
+],
+[
+"that he would help me"
+],
+[
+"that he can help me"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open gap: could/would/can all acceptable; 'that' optional.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-008",
+"answer": [
+"where"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'where does' and 'did' are not believable distractors for one gap; the gap needs only one card, so it is very easy.",
+"level_problem": "Easy for B1.2.",
+"sense_problem": "'where does' is a word group, not a single card like the others."
+},
+{
+"id": "r22b-009",
+"answer": "We didn't use to have a car.",
+"other_correct": [
+"We never used to have a car.",
+"We used not to have a car.",
+"We didn't used to have a car.",
+"We never had a car."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open: 'never used to' is also natural; 'didn't used to' is common but nonstandard.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-010",
+"answer": "She didn't use to play tennis.",
+"other_correct": [
+"She never used to play tennis.",
+"She used not to play tennis.",
+"She didn't used to play tennis."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Same as 009: 'never used to' also natural; duplicate of 009 pattern.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-011",
+"answer": "I met a man whose dog can open doors.",
+"other_correct": [
+"I met a man who has a dog that can open doors.",
+"I met a man who has a dog which can open doors.",
+"I met a man whose dog could open doors.",
+"I met a man who has a dog who can open doors."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'Join' does not say how; whose is not required, many joins correct.",
+"level_problem": "'whose' is more B2 than B1.2.",
+"sense_problem": ""
+},
+{
+"id": "r22b-012",
+"answer": [
+"ate"
+],
+"other_correct": [
+[
+"has eaten"
+],
+[
+"'s eaten"
+],
+[
+"did eat"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Present perfect 'has eaten' also correct (cake just gone); no time context.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-013",
+"answer": "there was nothing in the fridge",
+"other_correct": [
+"in the fridge there was nothing"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-014",
+"answer": [
+"am meeting"
+],
+"other_correct": [
+[
+"'m meeting"
+],
+[
+"am going to meet"
+],
+[
+"'m going to meet"
+],
+[
+"will be meeting"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Contractions and going to also correct; the arrangement 'so I can't come' hints at the tense.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-015",
+"answer": "When are your parents visiting you?",
+"other_correct": [
+"When are your parents visiting?",
+"When are your parents going to visit you?",
+"When are your parents coming to visit you?",
+"When are your parents coming?",
+"When are your parents visiting you on Saturday?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "The answer 'on Saturday' is in the sentence and must be dropped; unclear whether to keep it. Open.",
+"level_problem": "",
+"sense_problem": "Question with When keeping 'on Saturday' is odd; learner may be unsure."
+},
+{
+"id": "r22b-016",
+"answer": "he didn't see the sign so he got lost",
+"other_correct": [
+"he got lost so he didn't see the sign"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "No capital letter or comma card; the logical order is the only sensible one, but the reverse is grammatical.",
+"level_problem": "",
+"sense_problem": "Reverse order is illogical but grammatical; duplicate card 'he' fine."
+},
+{
+"id": "r22b-017",
+"answer": "How long did they stay in Rome?",
+"other_correct": [
+"How long did they stay there?",
+"How long did they stay in Rome for?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Rest of sentence, 'for a week', must be dropped; ok.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-018",
+"answer": [
+[
+"He used to smoke,",
+"but he gave it up."
+],
+[
+"She used to live abroad,",
+"but she moved back."
+],
+[
+"We used to argue a lot,",
+"but now we get on well."
+],
+[
+"They used to have a dog,",
+"but it died."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Pronoun match (he/she/we/they) and 'now we' solve it without reading grammar.",
+"level_problem": "Easy for B1.2; no used-to knowledge needed.",
+"sense_problem": "'but she moved back' fits only 'She'; unique pairing."
+},
+{
+"id": "r22b-019",
+"answer": "it's the first time that i have tried sushi",
+"other_correct": [
+"it's the first time i have tried sushi"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Card 'that' is optional only if dropped, but all cards must be used, so unique.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-020",
+"answer": "Could you tell me where the nearest bank is?",
+"other_correct": [
+"Can you tell me where the nearest bank is?",
+"Do you know where the nearest bank is?",
+"Excuse me, could you tell me where the nearest bank is?",
+"Would you tell me where the nearest bank is?",
+"Could you tell me where the nearest bank is, please?",
+"Would you mind telling me where the nearest bank is?",
+"Excuse me, where is the nearest bank, please?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open: 'polite' allows many; does not say to use an indirect question, so 'Excuse me, where is the nearest bank, please?' also polite.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-021",
+"answer": [
+"had just had"
+],
+"other_correct": [
+[
+"'d just had"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Fine.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-022",
+"answer": [
+"had just got"
+],
+"other_correct": [
+[
+"had just gotten"
+],
+[
+"was just getting"
+],
+[
+"'d just got"
+],
+[
+"had just arrived"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'was just getting' also correct; 'had just gotten' is American; 'arrived' not allowed by hint.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22b-023",
+"answer": "The first: one book is more interesting. The second: they are equal.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Easy for B1.2: other options are absurd (past/future) or exact reversal.",
+"sense_problem": "Option 1 'past/future' is not a believable mistake."
+}
+]

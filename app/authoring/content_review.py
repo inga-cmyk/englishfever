@@ -942,6 +942,16 @@ def revise(original):
         why='Passive: *was / were* + past participle. *A mistake* is one thing, so *was made*.',
         why_lv='Ciešamā kārta: *was / were* + 3. forma. *A mistake* ir viena lieta, tāpēc *was made*.', wrong_why={}, wrong_why_lv={})
     report_fix('cz-A22-4a', wrong=['If you leave milk in the sun, it goes bad.', "If I drink coffee at night, I can't sleep.", "If people don't eat, they get hungry."])
+    # blind round r22 (judge decisions)
+    report_fix('pp-B11-3b', answers=[['How long has she worked here?', 'How long has she been working here?',
+        'How long has she worked here for?', 'How long has she been working here for?']])
+    report_fix('fu-B12-3b', q='Be careful! You ___ off that chair! (fall)',
+        answers=[['are going to fall', "'re going to fall", 'will fall', "'ll fall"]],
+        answer_notes=[['will fall', 'Correct too in a quick warning. *Are going to* shows you can see it is about to happen.',
+                       'Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks.']])
+    report_fix('ppp-B11-5a', q='You have just clicked Send. Tell a colleague: which sentence is correct?')
+    report_fix('cs-B11-5a', correct='If I were you, I would see a doctor.',
+        wrong=['If I am you, I will see a doctor.', 'If I would be you, I see a doctor.', 'If I was you, I will see a doctor.'])
     # A rebuild must not allocate new IDs to unchanged published corrections.
     # Some earlier passes choose an unused revision before the final wording is
     # known; reuse the recorded final version when its content is identical.

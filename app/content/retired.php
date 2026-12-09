@@ -6424,6 +6424,22 @@ return json_decode(<<<'EF_JSON_END'
 }
 },
 {
+"id": "fu-B12-3b-r2",
+"skill": "future",
+"level": "B1.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Use be going to for a prediction based on what you see: Be careful! You ___ off that chair! (fall)",
+"answers": [
+[
+"are going to fall"
+]
+],
+"why": "We can see it is about to happen: *are going to* + base verb.",
+"hints": [],
+"why_lv": "Redzam, ka tūlīt notiks: *are going to* + pamatforma."
+},
+{
 "id": "ppp-B11-3a-r2",
 "skill": "present_perfect_passive",
 "level": "B1.1",
@@ -7994,6 +8010,23 @@ return json_decode(<<<'EF_JSON_END'
 "why": "Use the present simple for general facts and regular processes: *The Earth orbits the Sun.*",
 "wrong_why": {},
 "why_lv": "Vispārīgiem faktiem un regulāriem procesiem lieto Present Simple: *The Earth orbits the Sun.*"
+},
+{
+"id": "pp-B11-3b-r2",
+"skill": "present_perfect",
+"level": "B1.1",
+"bloom": 3,
+"kind": "text",
+"q": "Make a question with How long: She has worked here since June.",
+"answers": [
+[
+"How long has she worked here?",
+"How long has she been working here?"
+]
+],
+"why": "*How long* + *has* + subject + past participle.",
+"hints": [],
+"why_lv": "*How long + has* + teik. priekšmets + 3. forma."
 },
 {
 "id": "psp-B12-3b-r2",
@@ -10403,6 +10436,41 @@ return json_decode(<<<'EF_JSON_END'
 "wrong_why": {},
 "why_lv": "Ciešamo kārtu lieto, kad svarīgāka ir darbība vai objekts, nevis darītājs.",
 "wrong_why_lv": {}
+},
+{
+"id": "ppp-B11-5a-r4",
+"skill": "present_perfect_passive",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Tell a colleague the news: the email is now sent. Which sentence is correct?",
+"correct": "The email has just been sent.",
+"wrong": [
+"The email was just send.",
+"The email will be sent.",
+"The email is sending."
+],
+"why": "*The email has been sent* uses *has been + past participle* to announce completion. *The email was sent* is also grammatical, but uses the past simple.",
+"wrong_why": {},
+"why_lv": "*The email has been sent* izmanto *has been +* 3. formu, lai paziņotu par paveiktu darbību. Arī *The email was sent* ir pareizs teikums, bet tajā lietots Past Simple.",
+"wrong_why_lv": {}
+},
+{
+"id": "cs-B11-5a-r2",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If I were you, I would talk to a few bakers first.",
+"wrong": [
+"If I am you, I will talk to a few bakers first.",
+"If I would be you, I talk to a few bakers first.",
+"If I was you, I will talk to a few bakers first."
+],
+"why": "For advice we say: *If I were you, I would* + base verb.",
+"wrong_why": {},
+"why_lv": "Padomam saka: *If I were you, I would* + pamatforma."
 }
 ]
 EF_JSON_END

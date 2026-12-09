@@ -1,0 +1,599 @@
+[
+ {
+  "id": "r22-001",
+  "src": "built-in:pc-B11-3a-r4",
+  "decision": "keep",
+  "new": null,
+  "why": "'work' is already accepted with an answer note; nothing to change."
+ },
+ {
+  "id": "r22-003",
+  "src": "built-in:pp-B11-3b-r2",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "How long has she worked here for?",
+    "How long has she been working here for?"
+   ]
+  },
+  "why": "Final 'for' is correct, natural English and the same form; added (no note needed)."
+ },
+ {
+  "id": "r22-006",
+  "src": "built-in:fu-B12-3b-r2",
+  "decision": "fix",
+  "new": {
+   "q": "Be careful! You ___ off that chair! (fall)",
+   "accepted": [
+    [
+     "are going to fall",
+     "'re going to fall",
+     "will fall",
+     "'ll fall"
+    ]
+   ],
+   "answer_notes": [
+    [
+     "will fall",
+     "Correct too in a quick warning. *Are going to* shows you can see it is about to happen.",
+     "Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+    ]
+   ]
+  },
+  "why": "Reader 1 is right: the instruction names the form and gives the answer. 'Be careful!' plus the chair is the situation. Without the name 'You'll fall' is natural too, so it is accepted with a note (same as 'll fall')."
+ },
+ {
+  "id": "r22-010",
+  "src": "built-in:ppp-B11-1a",
+  "decision": "keep",
+  "new": null,
+  "why": "'is been' is a common Latvian-speaker mistake (ir = is) with the passive; a believable wrong option."
+ },
+ {
+  "id": "r22-011",
+  "src": "built-in:ppp-B11-5a-r4",
+  "decision": "fix",
+  "new": {
+   "q": "You have just clicked Send. Tell a colleague: which sentence is correct?"
+  },
+  "why": "Both readers: 'the email is now sent' almost hands over the passive. The new situation shows the action is finished without the form. Options unchanged; 'will be sent' is now clearly wrong."
+ },
+ {
+  "id": "r22-012",
+  "src": "built-in:cf-B11-3b-r3",
+  "decision": "keep",
+  "new": null,
+  "why": "'Too easy' alone is not a reason to change."
+ },
+ {
+  "id": "r22-013",
+  "src": "built-in:cf-B11-3c",
+  "decision": "keep",
+  "new": null,
+  "why": "Both orders are already accepted; the double 'you' is not a problem."
+ },
+ {
+  "id": "r22-014",
+  "src": "built-in:cf-B12-3a-r5",
+  "decision": "keep",
+  "new": null,
+  "why": "'Unless you practice, you won't improve.' is already accepted."
+ },
+ {
+  "id": "r22-015",
+  "src": "built-in:cs-B11-5a-r2",
+  "decision": "fix",
+  "new": {
+   "options_replace": {
+    "talk to a few bakers first": "see a doctor"
+   },
+   "correct": "If I were you, I would see a doctor.",
+   "wrong": [
+    "If I am you, I will see a doctor.",
+    "If I would be you, I see a doctor.",
+    "If I was you, I will see a doctor."
+   ]
+  },
+  "why": "Reader 1: 'a few bakers' is an odd advice with no situation. Same four forms with an everyday advice. Reader 2 confirms no wrong option fits."
+ },
+ {
+  "id": "r22-019",
+  "src": "b1-cond-rep-1.csv:27",
+  "decision": "fix",
+  "new": {
+   "accepted": [
+    [
+     "water"
+    ],
+    [
+     "dies",
+     "will die",
+     "'ll die",
+     "is going to die",
+     "might die",
+     "may die"
+    ]
+   ],
+   "answer_notes": [
+    [
+     "will die",
+     "Correct too: *will die* talks about this plant; *dies* states a general rule.",
+     "Arī pareizi: *will die* runā par šo augu; *dies* izsaka vispārīgu likumu."
+    ],
+    [
+     "'ll die",
+     "Correct too: *'ll die* talks about this plant; *dies* states a general rule.",
+     "Arī pareizi: *'ll die* runā par šo augu; *dies* izsaka vispārīgu likumu."
+    ],
+    [
+     "is going to die",
+     "Correct too: it talks about this plant; *dies* states a general rule.",
+     "Arī pareizi: runā par šo augu; *dies* izsaka vispārīgu likumu."
+    ],
+    [
+     "might die",
+     "Correct too: *might die* = it is possible, not certain.",
+     "Arī pareizi: *might die* = tas ir iespējams, ne droši."
+    ],
+    [
+     "may die",
+     "Correct too: *may die* = it is possible, not certain.",
+     "Arī pareizi: *may die* = tas ir iespējams, ne droši."
+    ]
+   ]
+  },
+  "why": "Both readers answered 'will die', which is correct and arguably the more natural reading (one plant, the listener's). The rule is: accept the second correct form with a note. Gap 1 stays 'water' only; no gap-1 alternative exists, so per-gap accepting lets nothing wrong through."
+ },
+ {
+  "id": "r22-020",
+  "src": "b1-cond-rep-1.csv:53",
+  "decision": "keep",
+  "new": null,
+  "why": "'would cancel ... doesn't stop' is a mixed form the card teaches against; reader 1 calls it less standard. Not correct here."
+ },
+ {
+  "id": "r22-023",
+  "src": "b1-cond-rep-1.csv:137",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "If he had practised, he might not have lost the match.",
+    "If he had practiced, he might not have lost the match."
+   ],
+   "answer_notes": [
+    [
+     "If he had practised, he might not have lost the match.",
+     "Correct too: *might not have* = maybe the result would be different.",
+     "Arī pareizi: *might not have* = varbūt rezultāts būtu cits."
+    ]
+   ]
+  },
+  "why": "'might not have lost' is the same form with another modal; added with a note. 'would have won' changes the content (precedent r21d-005: a rewrite keeps the content); 'wouldn't have lost.' drops 'the match', same precedent. *If he* asterisks are the app's italics, not markup."
+ },
+ {
+  "id": "r22-024",
+  "src": "b1-cond-rep-1.csv:171",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "he can help me",
+    "that he can help me",
+    "he was able to help me",
+    "that he was able to help me"
+   ],
+   "answer_notes": [
+    [
+     "he can help me",
+     "Correct too if he can still help. After *told* the safe choice is *could*.",
+     "Arī pareizi, ja viņš joprojām var palīdzēt. Pēc *told* drošākā izvēle ir *could*."
+    ],
+    [
+     "he was able to help me",
+     "Correct too: here *was able to* means the same as *could*.",
+     "Arī pareizi: šeit *was able to* nozīmē to pašu, ko *could*."
+    ]
+   ]
+  },
+  "why": "Rule: accept a second correct form with a note. 'can' is correct English when still true (the explanation already says so); 'was able to' is the past of 'can'. 'he'd help me' changes can to would; stays rejected. One gap for a reported clause is the normal format."
+ },
+ {
+  "id": "r22-025",
+  "src": "b1-cond-rep-1.csv:183",
+  "decision": "keep",
+  "new": null,
+  "why": "Both orders are already accepted."
+ },
+ {
+  "id": "r22-028",
+  "src": "b1-cond-rep-1.csv:232",
+  "decision": "fix",
+  "new": {
+   "word_cards": [
+    "where",
+    "where does",
+    "did"
+   ]
+  },
+  "why": "Both readers: 'Do you know that she lives?' is grammatical (she is alive). Replace 'that' with 'where does' (Do you know where does she live -> 'where does she lives'), the card's own mistake: question order inside an indirect question. 'did' stays."
+ },
+ {
+  "id": "r22-029",
+  "src": "b1-new-1.csv:34",
+  "decision": "fix",
+  "new": {
+   "q": "Make the sentence negative: We used to have a car.",
+   "accepted": [
+    [
+     "We didn't use to have a car.",
+     "We did not use to have a car.",
+     "We never used to have a car.",
+     "We used not to have a car."
+    ]
+   ],
+   "answer_notes": [
+    [
+     "We never used to have a car.",
+     "Correct too and very common.",
+     "Arī pareizi un ļoti bieži."
+    ],
+    [
+     "We used not to have a car.",
+     "Correct too, but formal and rare.",
+     "Arī pareizi, bet oficiāli un reti."
+    ]
+   ]
+  },
+  "why": "Reader 2: the instruction names 'didn't use to' and gives the answer away; it now matches r22-030. 'never used to' and 'used not to' are correct (Murphy 18); added with notes. 'didn't used to' stays rejected: it is the card's listed mistake (teacher, 11 November)."
+ },
+ {
+  "id": "r22-030",
+  "src": "b1-new-1.csv:35",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "She used not to play tennis."
+   ],
+   "answer_notes": [
+    [
+     "She used not to play tennis.",
+     "Correct too, but formal and rare.",
+     "Arī pareizi, bet oficiāli un reti."
+    ]
+   ]
+  },
+  "why": "'used not to' is correct (Murphy 18); added with a note. 'didn't used to' stays rejected (card mistake). Near-duplicate of 029 is 'repetitive', not a reason."
+ },
+ {
+  "id": "r22-031",
+  "src": "b1-new-1.csv:46",
+  "decision": "keep",
+  "new": null,
+  "why": "'Too easy' alone is not a reason."
+ },
+ {
+  "id": "r22-033",
+  "src": "b1-new-2.csv:40",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "I met a man with a dog that can open doors.",
+    "I met a man with a dog which can open doors.",
+    "I met a man who has a dog that can open doors.",
+    "I met a man who has a dog which can open doors."
+   ],
+   "answer_notes": [
+    [
+     "I met a man with a dog that can open doors.",
+     "Correct too. With *whose* it is shorter: *a man whose dog can open doors*.",
+     "Arī pareizi. Ar *whose* ir īsāk: *a man whose dog can open doors*."
+    ],
+    [
+     "I met a man who has a dog that can open doors.",
+     "Correct too. With *whose* it is shorter: *a man whose dog can open doors*.",
+     "Arī pareizi. Ar *whose* ir īsāk: *a man whose dog can open doors*."
+    ]
+   ]
+  },
+  "why": "Both readers' joins with 'with a dog that' / 'who has a dog that' keep the meaning and are correct; added with notes pointing to whose (naming whose in the instruction would give the answer). 'could open' changes the tense; rejected."
+ },
+ {
+  "id": "r22-036",
+  "src": "b1-new-3.csv:69",
+  "decision": "fix",
+  "new": {
+   "accepted": [
+    [
+     "ate",
+     "has eaten",
+     "'s eaten"
+    ]
+   ],
+   "answer_notes": [
+    [
+     "has eaten",
+     "Correct too: you look at the empty plate now. Both have no *did*.",
+     "Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*."
+    ],
+    [
+     "'s eaten",
+     "Correct too: you look at the empty plate now. Both have no *did*.",
+     "Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*."
+    ]
+   ]
+  },
+  "why": "Both readers: no time is given, and 'Who has eaten the last piece of cake?' is the most natural English. The point (no did) holds in both; added with a note."
+ },
+ {
+  "id": "r22-045",
+  "src": "b1-new-4.csv:137",
+  "decision": "keep",
+  "new": null,
+  "why": "'explained to me the problem' is the card's own mistake (explain: thing first, then to); stays rejected."
+ },
+ {
+  "id": "r22-046",
+  "src": "b1-new-4.csv:185",
+  "decision": "keep",
+  "new": null,
+  "why": "'exhausted' is on the card's -ed/-ing list at B1; the word is common."
+ },
+ {
+  "id": "r22-047",
+  "src": "b1-new-5.csv:9",
+  "decision": "keep",
+  "new": null,
+  "why": "Adjective order is the card's topic at this level; level claim is not a reason."
+ },
+ {
+  "id": "r22-050",
+  "src": "b1-new-5.csv:139",
+  "decision": "fix",
+  "new": {
+   "also_add": [
+    "in the fridge there was nothing"
+   ]
+  },
+  "why": "Fronted place phrase is correct English (less natural is not wrong); fronted phrases are accepted in other order tasks (r21d-008)."
+ },
+ {
+  "id": "r22-054",
+  "src": "b1-passives-1.csv:40",
+  "decision": "keep",
+  "new": null,
+  "why": "Reader 2 says it is fine; both orders accepted."
+ },
+ {
+  "id": "r22-055",
+  "src": "b1-passives-1.csv:147",
+  "decision": "keep",
+  "new": null,
+  "why": "'online the results will be published' is not natural English (an adverb of place is not fronted like this before a plain statement); stays rejected."
+ },
+ {
+  "id": "r22-057",
+  "src": "b1-tenses-1.csv:14",
+  "decision": "keep",
+  "new": null,
+  "why": "'was' in gap 2 is illogical with 'never uses' (habit now); reader says so too."
+ },
+ {
+  "id": "r22-058",
+  "src": "b1-tenses-1.csv:29",
+  "decision": "keep",
+  "new": null,
+  "why": "No pair is swappable: a bank job is not a habit, a gym day is not permanent, the sun is not a timetable."
+ },
+ {
+  "id": "r22-063",
+  "src": "b1-tenses-1.csv:61",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "will be meeting",
+    "'ll be meeting"
+   ],
+   "answer_notes": [
+    [
+     "will be meeting",
+     "Correct too: it will be happening at six. *Am meeting* is the usual way to tell a plan.",
+     "Arī pareizi: tas notiks sešos. *Am meeting* ir parastais veids, kā pastāstīt par plānu."
+    ]
+   ]
+  },
+  "why": "'will be meeting' is correct English for an arranged event at a time; added with a note."
+ },
+ {
+  "id": "r22-065",
+  "src": "b1-tenses-1.csv:66",
+  "decision": "fix",
+  "new": {
+   "q": "Make a question with *When*: Your parents are visiting you on Saturday.",
+   "add_accepted": [
+    "When are your parents going to visit you?",
+    "When are your parents going to visit?",
+    "When are your parents coming to visit you?"
+   ],
+   "answer_notes": [
+    [
+     "When are your parents going to visit you?",
+     "Correct too: *going to* also tells a plan.",
+     "Arī pareizi: arī *going to* stāsta par plānu."
+    ]
+   ]
+  },
+  "why": "Both readers: 'this weekend' is a time, and 'When ... this weekend?' is a natural question (which day), so the key wrongly rejected it. The time asked about is now 'on Saturday', which the question replaces. Going to / coming to visit added."
+ },
+ {
+  "id": "r22-066",
+  "src": "b1-tenses-1.csv:85",
+  "decision": "fix",
+  "new": {
+   "sentence": "he didn't see the sign so he got lost",
+   "word_cards": [
+    "so",
+    "see",
+    "lost",
+    "he",
+    "the",
+    "didn't",
+    "got",
+    "he",
+    "sign"
+   ]
+  },
+  "why": "Both readers: sign and turning swap into other logical sentences, and 12 cards are heavy for B1.1. One noun, 9 cards; the reversed cause ('he got lost so he didn't see the sign') is illogical, as in r22-073/083."
+ },
+ {
+  "id": "r22-069",
+  "src": "b1-tenses-1.csv:94",
+  "decision": "keep",
+  "new": null,
+  "why": "'hadn't recognised' is not needed (one past event, no earlier time); 'couldn't recognise' changes the given verb."
+ },
+ {
+  "id": "r22-070",
+  "src": "b1-tenses-1.csv:99",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "How long did they stay in Rome for?",
+    "How long did they stay for?"
+   ]
+  },
+  "why": "Final 'for' is correct and natural; added."
+ },
+ {
+  "id": "r22-071",
+  "src": "b1-tenses-1.csv:100",
+  "decision": "keep",
+  "new": null,
+  "why": "'never told me the truth' changes the meaning (not ever vs this time); the task makes the sentence negative."
+ },
+ {
+  "id": "r22-072",
+  "src": "b1-tenses-1.csv:102",
+  "decision": "fix",
+  "new": {
+   "q": "Match the two halves."
+  },
+  "why": "Both readers: 'with the person' is wrong (the right column is clause ends) and 'habit' does not fit 'live abroad'. Pairs are not swappable."
+ },
+ {
+  "id": "r22-073",
+  "src": "b1-tenses-1.csv:118",
+  "decision": "keep",
+  "new": null,
+  "why": "The reverse order is illogical (cause and result swapped); both readers say so."
+ },
+ {
+  "id": "r22-075",
+  "src": "b1-tenses-2.csv:8",
+  "decision": "fix",
+  "new": {
+   "also_add": [
+    "it's the first time i have tried that sushi"
+   ]
+  },
+  "why": "'that sushi' (this particular sushi) is correct, natural English with the same form; added."
+ },
+ {
+  "id": "r22-077",
+  "src": "b1-tenses-2.csv:26",
+  "decision": "keep",
+  "new": null,
+  "why": "Level wording alone is not a reason; descriptions are the card's."
+ },
+ {
+  "id": "r22-083",
+  "src": "b1-tenses-2.csv:107",
+  "decision": "keep",
+  "new": null,
+  "why": "The alternative is illogical; reader says so."
+ },
+ {
+  "id": "r22-084",
+  "src": "b1-tenses-2.csv:123",
+  "decision": "keep",
+  "new": null,
+  "why": "'get there/here' changes the given verb; 'have arrived' is already accepted. 'Easy' is not a reason."
+ },
+ {
+  "id": "r22-086",
+  "src": "b1-upgrades-1.csv:20",
+  "decision": "keep",
+  "new": null,
+  "why": "Both forms are already accepted with a note."
+ },
+ {
+  "id": "r22-090",
+  "src": "b1-upgrades-1.csv:56",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "Could you possibly tell me where the nearest bank is?"
+   ]
+  },
+  "why": "Correct and polite with the same indirect form; added. 'Excuse me, where is the nearest bank, please?' keeps the direct question and stays rejected (situation-not-form rule, r21d-001)."
+ },
+ {
+  "id": "r22-093",
+  "src": "compare-past-1.csv:39",
+  "decision": "fix",
+  "new": {
+   "add_accepted": [
+    "'d just had"
+   ]
+  },
+  "why": "Contraction of the key; added. 'have just had' and 'just had' do not show the earlier past after 'weren't'; rejected."
+ },
+ {
+  "id": "r22-094",
+  "src": "compare-past-1.csv:43",
+  "decision": "fix",
+  "new": {
+   "q": "Kate ___ home when I phoned. (just / get)",
+   "accepted": [
+    [
+     "had just got",
+     "'d just got",
+     "had just gotten",
+     "was just getting"
+    ]
+   ],
+   "answer_notes": [
+    [
+     "had just gotten",
+     "Correct too in American English.",
+     "Arī pareizi amerikāņu angļu valodā."
+    ],
+    [
+     "was just getting",
+     "Correct too: she was arriving at that moment. *Had just got* = she was already home.",
+     "Arī pareizi: viņa tieši tajā brīdī ieradās. *Had just got* = viņa jau bija mājās."
+    ]
+   ]
+  },
+  "why": "Both readers: 'was just getting' and 'had gotten' fit. With two gaps accepted per gap, adding was/getting would also let 'had getting' and 'was got' through, so the task becomes one gap like r22-093 and both are accepted with notes."
+ },
+ {
+  "id": "r22-096",
+  "src": "comparison-1.csv:46",
+  "decision": "fix",
+  "new": {
+   "correct": "The first: one book is more interesting. The second: they are equal.",
+   "wrong": [
+    "The first: they are equal. The second: one book is more interesting.",
+    "Both say exactly the same thing.",
+    "The first is past; the second is future."
+   ]
+  },
+  "why": "Both readers: 'one is better' is vague. The options now say 'more interesting'."
+ },
+ {
+  "id": "r22-097",
+  "src": "comparison-1.csv:48",
+  "decision": "keep",
+  "new": null,
+  "why": "Reader 2 gave only the word, not the option; the key is right. 'than last year' is normal spoken English."
+ }
+]

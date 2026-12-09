@@ -359,6 +359,32 @@
    "set": {
     "5": "I used to play the piano as a child. | We're used to the cold winters. | He's getting used to his new job."
    }
+  },
+  {
+   "match": [
+    "text",
+    "Make it negative with didn't use to: We used to have a car.",
+    "We didn't use to have a car. | We did not use to have a car."
+   ],
+   "line": 34,
+   "set": {
+    "3": "Make the sentence negative: We used to have a car.",
+    "4": "We didn't use to have a car. | We did not use to have a car. | We never used to have a car. | We used not to have a car.",
+    "9": "Make it negative with didn't use to: We used to have a car.",
+    "13": "We never used to have a car. :: Correct too and very common. :: Arī pareizi un ļoti bieži. || We used not to have a car. :: Correct too, but formal and rare. :: Arī pareizi, bet oficiāli un reti."
+   }
+  },
+  {
+   "match": [
+    "text",
+    "Make the sentence negative: She used to play tennis.",
+    "She didn't use to play tennis. | She did not use to play tennis. | She never used to play tennis."
+   ],
+   "line": 35,
+   "set": {
+    "4": "She didn't use to play tennis. | She did not use to play tennis. | She never used to play tennis. | She used not to play tennis.",
+    "13": "She used not to play tennis. :: Correct too, but formal and rare. :: Arī pareizi, bet oficiāli un reti."
+   }
   }
  ],
  "b1-new-4.csv": [
@@ -422,6 +448,17 @@
    "set": {
     "5": "nowhere | somewhere | everywhere"
    }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "there was nothing in the fridge"
+   ],
+   "line": 139,
+   "set": {
+    "5": "also accepted: in the fridge there was nothing"
+   }
   }
  ],
  "comparison-1.csv": [
@@ -436,6 +473,18 @@
     "5": "My brother is taller than me. | It's the best café in town. | This bag is as heavy as that one.",
     "4": "This book is more better than the film.",
     "9": "This is the more interesting book in the shop."
+   }
+  },
+  {
+   "match": [
+    "mcq",
+    "What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'?",
+    "The first: one is better; the second: equal."
+   ],
+   "line": 46,
+   "set": {
+    "4": "The first: one book is more interesting. The second: they are equal.",
+    "5": "The first: they are equal. The second: one book is more interesting. | Both say exactly the same thing. | The first is past; the second is future."
    }
   }
  ],
@@ -706,6 +755,195 @@
    "set": {
     "3": "Choose the correct option: ___ her cold, Anna sang at the concert.",
     "9": "Choose the correct option: ___ having a cold, Anna sang at the concert."
+   }
+  }
+ ],
+ "b1-cond-rep-1.csv": [
+  {
+   "match": [
+    "gap",
+    "Unless you ___ it regularly, the plant ___ . (water / die)",
+    "water / dies"
+   ],
+   "line": 27,
+   "set": {
+    "4": "water / dies | will die | 'll die | is going to die | might die | may die",
+    "13": "water / will die :: Correct too: *will die* talks about this plant; *dies* states a general rule. :: Arī pareizi: *will die* runā par šo augu; *dies* izsaka vispārīgu likumu. || water / 'll die :: Correct too: *'ll die* talks about this plant; *dies* states a general rule. :: Arī pareizi: *'ll die* runā par šo augu; *dies* izsaka vispārīgu likumu. || water / is going to die :: Correct too: it talks about this plant; *dies* states a general rule. :: Arī pareizi: runā par šo augu; *dies* izsaka vispārīgu likumu. || water / might die :: Correct too: *might die* = it is possible, not certain. :: Arī pareizi: *might die* = tas ir iespējams, ne droši. || water / may die :: Correct too: *may die* = it is possible, not certain. :: Arī pareizi: *may die* = tas ir iespējams, ne droši."
+   }
+  },
+  {
+   "match": [
+    "text",
+    "Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match.",
+    "If he had practised, he wouldn't have lost the match. | If he had practised, he would not have lost the match. | If he had practiced, he wouldn't have lost the match. | If he had practiced, he would not have lost the match."
+   ],
+   "line": 137,
+   "set": {
+    "4": "If he had practised, he wouldn't have lost the match. | If he had practised, he would not have lost the match. | If he had practiced, he wouldn't have lost the match. | If he had practiced, he would not have lost the match. | If he had practised, he might not have lost the match. | If he had practiced, he might not have lost the match.",
+    "13": "If he had practised, he might not have lost the match. :: Correct too: *might not have* = maybe the result would be different. :: Arī pareizi: *might not have* = varbūt rezultāts būtu cits."
+   }
+  },
+  {
+   "match": [
+    "gap",
+    "'I can help you.' → He told me ___.",
+    "he could help me | that he could help me"
+   ],
+   "line": 171,
+   "set": {
+    "4": "he could help me | that he could help me | he can help me | that he can help me | he was able to help me | that he was able to help me",
+    "13": "he can help me :: Correct too if he can still help. After *told* the safe choice is *could*. :: Arī pareizi, ja viņš joprojām var palīdzēt. Pēc *told* drošākā izvēle ir *could*. || he was able to help me :: Correct too: here *was able to* means the same as *could*. :: Arī pareizi: šeit *was able to* nozīmē to pašu, ko *could*."
+   }
+  },
+  {
+   "match": [
+    "gap",
+    "Do you know ___ she lives?",
+    "where"
+   ],
+   "line": 232,
+   "set": {
+    "5": "bank: where | where does | did"
+   }
+  }
+ ],
+ "b1-new-2.csv": [
+  {
+   "match": [
+    "text",
+    "Join the two sentences: I met a man. His dog can open doors.",
+    "I met a man whose dog can open doors."
+   ],
+   "line": 40,
+   "set": {
+    "4": "I met a man whose dog can open doors. | I met a man with a dog that can open doors. | I met a man with a dog which can open doors. | I met a man who has a dog that can open doors. | I met a man who has a dog which can open doors.",
+    "13": "I met a man with a dog that can open doors. :: Correct too. With *whose* it is shorter: *a man whose dog can open doors*. :: Arī pareizi. Ar *whose* ir īsāk: *a man whose dog can open doors*. || I met a man who has a dog that can open doors. :: Correct too. With *whose* it is shorter: *a man whose dog can open doors*. :: Arī pareizi. Ar *whose* ir īsāk: *a man whose dog can open doors*."
+   }
+  }
+ ],
+ "b1-new-3.csv": [
+  {
+   "match": [
+    "gap",
+    "Who ___ the last piece of cake? (eat)",
+    "ate"
+   ],
+   "line": 69,
+   "set": {
+    "4": "ate | has eaten | 's eaten",
+    "13": "has eaten :: Correct too: you look at the empty plate now. Both have no *did*. :: Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*. || 's eaten :: Correct too: you look at the empty plate now. Both have no *did*. :: Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*."
+   }
+  }
+ ],
+ "b1-tenses-1.csv": [
+  {
+   "match": [
+    "gap",
+    "I ___ my brother at the airport at six, so I can't come to the meeting. (meet)",
+    "am meeting | 'm meeting | am going to meet"
+   ],
+   "line": 61,
+   "set": {
+    "4": "am meeting | 'm meeting | am going to meet | will be meeting | 'll be meeting",
+    "13": "will be meeting :: Correct too: it will be happening at six. *Am meeting* is the usual way to tell a plan. :: Arī pareizi: tas notiks sešos. *Am meeting* ir parastais veids, kā pastāstīt par plānu."
+   }
+  },
+  {
+   "match": [
+    "text",
+    "Make a question with *When*: Your parents are visiting you this weekend.",
+    "When are your parents visiting you? | When are your parents visiting?"
+   ],
+   "line": 66,
+   "set": {
+    "3": "Make a question with *When*: Your parents are visiting you on Saturday.",
+    "4": "When are your parents visiting you? | When are your parents visiting? | When are your parents going to visit you? | When are your parents going to visit? | When are your parents coming to visit you?",
+    "13": "When are your parents going to visit you? :: Correct too: *going to* also tells a plan. :: Arī pareizi: arī *going to* stāsta par plānu."
+   }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "he didn't see the sign so he drove straight past the turning"
+   ],
+   "line": 85,
+   "set": {
+    "4": "he didn't see the sign so he got lost"
+   }
+  },
+  {
+   "match": [
+    "text",
+    "Make a question with How long: They stayed in Rome for a week.",
+    "How long did they stay in Rome? | How long did they stay?"
+   ],
+   "line": 99,
+   "set": {
+    "4": "How long did they stay in Rome? | How long did they stay? | How long did they stay in Rome for? | How long did they stay for?"
+   }
+  },
+  {
+   "match": [
+    "match",
+    "Match each past habit with the person.",
+    "He used to smoke, = but he gave it up. ; She used to live abroad, = but she moved back. ; We used to argue a lot, = but now we get on well. ; They used to have a dog, = but it died."
+   ],
+   "line": 102,
+   "set": {
+    "3": "Match the two halves."
+   }
+  }
+ ],
+ "b1-tenses-2.csv": [
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "it's the first time that i have tried sushi"
+   ],
+   "line": 8,
+   "set": {
+    "5": "also accepted: it's the first time i have tried that sushi"
+   }
+  }
+ ],
+ "b1-upgrades-1.csv": [
+  {
+   "match": [
+    "text",
+    "Make it polite: Where is the nearest bank?",
+    "Could you tell me where the nearest bank is? | Can you tell me where the nearest bank is? | Do you know where the nearest bank is? | Could you please tell me where the nearest bank is? | Could you tell me where the nearest bank is, please? | Can you please tell me where the nearest bank is? | Would you mind telling me where the nearest bank is? | Do you happen to know where the nearest bank is? | I wonder where the nearest bank is. | I was wondering where the nearest bank is. | I'd like to know where the nearest bank is. | Would you tell me where the nearest bank is?"
+   ],
+   "line": 56,
+   "set": {
+    "4": "Could you tell me where the nearest bank is? | Can you tell me where the nearest bank is? | Do you know where the nearest bank is? | Could you please tell me where the nearest bank is? | Could you tell me where the nearest bank is, please? | Can you please tell me where the nearest bank is? | Would you mind telling me where the nearest bank is? | Do you happen to know where the nearest bank is? | I wonder where the nearest bank is. | I was wondering where the nearest bank is. | I'd like to know where the nearest bank is. | Would you tell me where the nearest bank is? | Could you possibly tell me where the nearest bank is?"
+   }
+  }
+ ],
+ "compare-past-1.csv": [
+  {
+   "match": [
+    "gap",
+    "We weren't hungry. We ___ lunch. (just / have)",
+    "had just had"
+   ],
+   "line": 39,
+   "set": {
+    "4": "had just had | 'd just had"
+   }
+  },
+  {
+   "match": [
+    "gap",
+    "Kate ___ just ___ home when I phoned. (get)",
+    "had / got"
+   ],
+   "line": 43,
+   "set": {
+    "3": "Kate ___ home when I phoned. (just / get)",
+    "4": "had just got | 'd just got | had just gotten | was just getting",
+    "13": "had just gotten :: Correct too in American English. :: Arī pareizi amerikāņu angļu valodā. || was just getting :: Correct too: she was arriving at that moment. *Had just got* = she was already home. :: Arī pareizi: viņa tieši tajā brīdī ieradās. *Had just got* = viņa jau bija mājās."
    }
   }
  ]

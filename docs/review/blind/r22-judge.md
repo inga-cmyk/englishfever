@@ -1,0 +1,48 @@
+# r22 judge: summary
+
+- r22-001 (built-in:pc-B11-3a-r4): **keep**. 'work' is already accepted with an answer note; nothing to change.
+- r22-003 (built-in:pp-B11-3b-r2): **fix**. Final 'for' is correct, natural English and the same form; added (no note needed).
+- r22-006 (built-in:fu-B12-3b-r2): **fix**. Reader 1 is right: the instruction names the form and gives the answer. 'Be careful!' plus the chair is the situation. Without the name 'You'll fall' is natural too, so it is accepted with a note (same as 'll fall').
+- r22-010 (built-in:ppp-B11-1a): **keep**. 'is been' is a common Latvian-speaker mistake (ir = is) with the passive; a believable wrong option.
+- r22-011 (built-in:ppp-B11-5a-r4): **fix**. Both readers: 'the email is now sent' almost hands over the passive. The new situation shows the action is finished without the form. Options unchanged; 'will be sent' is now clearly wrong.
+- r22-012 (built-in:cf-B11-3b-r3): **keep**. 'Too easy' alone is not a reason to change.
+- r22-013 (built-in:cf-B11-3c): **keep**. Both orders are already accepted; the double 'you' is not a problem.
+- r22-014 (built-in:cf-B12-3a-r5): **keep**. 'Unless you practice, you won't improve.' is already accepted.
+- r22-015 (built-in:cs-B11-5a-r2): **fix**. Reader 1: 'a few bakers' is an odd advice with no situation. Same four forms with an everyday advice. Reader 2 confirms no wrong option fits.
+- r22-019 (b1-cond-rep-1.csv:27): **fix**. Both readers answered 'will die', which is correct and arguably the more natural reading (one plant, the listener's). The rule is: accept the second correct form with a note. Gap 1 stays 'water' only; no gap-1 alternative exists, so per-gap accepting lets nothing wrong through.
+- r22-020 (b1-cond-rep-1.csv:53): **keep**. 'would cancel ... doesn't stop' is a mixed form the card teaches against; reader 1 calls it less standard. Not correct here.
+- r22-023 (b1-cond-rep-1.csv:137): **fix**. 'might not have lost' is the same form with another modal; added with a note. 'would have won' changes the content (precedent r21d-005: a rewrite keeps the content); 'wouldn't have lost.' drops 'the match', same precedent. *If he* asterisks are the app's italics, not markup.
+- r22-024 (b1-cond-rep-1.csv:171): **fix**. Rule: accept a second correct form with a note. 'can' is correct English when still true (the explanation already says so); 'was able to' is the past of 'can'. 'he'd help me' changes can to would; stays rejected. One gap for a reported clause is the normal format.
+- r22-025 (b1-cond-rep-1.csv:183): **keep**. Both orders are already accepted.
+- r22-028 (b1-cond-rep-1.csv:232): **fix**. Both readers: 'Do you know that she lives?' is grammatical (she is alive). Replace 'that' with 'where does' (Do you know where does she live -> 'where does she lives'), the card's own mistake: question order inside an indirect question. 'did' stays.
+- r22-029 (b1-new-1.csv:34): **fix**. Reader 2: the instruction names 'didn't use to' and gives the answer away; it now matches r22-030. 'never used to' and 'used not to' are correct (Murphy 18); added with notes. 'didn't used to' stays rejected: it is the card's listed mistake (teacher, 11 November).
+- r22-030 (b1-new-1.csv:35): **fix**. 'used not to' is correct (Murphy 18); added with a note. 'didn't used to' stays rejected (card mistake). Near-duplicate of 029 is 'repetitive', not a reason.
+- r22-031 (b1-new-1.csv:46): **keep**. 'Too easy' alone is not a reason.
+- r22-033 (b1-new-2.csv:40): **fix**. Both readers' joins with 'with a dog that' / 'who has a dog that' keep the meaning and are correct; added with notes pointing to whose (naming whose in the instruction would give the answer). 'could open' changes the tense; rejected.
+- r22-036 (b1-new-3.csv:69): **fix**. Both readers: no time is given, and 'Who has eaten the last piece of cake?' is the most natural English. The point (no did) holds in both; added with a note.
+- r22-045 (b1-new-4.csv:137): **keep**. 'explained to me the problem' is the card's own mistake (explain: thing first, then to); stays rejected.
+- r22-046 (b1-new-4.csv:185): **keep**. 'exhausted' is on the card's -ed/-ing list at B1; the word is common.
+- r22-047 (b1-new-5.csv:9): **keep**. Adjective order is the card's topic at this level; level claim is not a reason.
+- r22-050 (b1-new-5.csv:139): **fix**. Fronted place phrase is correct English (less natural is not wrong); fronted phrases are accepted in other order tasks (r21d-008).
+- r22-054 (b1-passives-1.csv:40): **keep**. Reader 2 says it is fine; both orders accepted.
+- r22-055 (b1-passives-1.csv:147): **keep**. 'online the results will be published' is not natural English (an adverb of place is not fronted like this before a plain statement); stays rejected.
+- r22-057 (b1-tenses-1.csv:14): **keep**. 'was' in gap 2 is illogical with 'never uses' (habit now); reader says so too.
+- r22-058 (b1-tenses-1.csv:29): **keep**. No pair is swappable: a bank job is not a habit, a gym day is not permanent, the sun is not a timetable.
+- r22-063 (b1-tenses-1.csv:61): **fix**. 'will be meeting' is correct English for an arranged event at a time; added with a note.
+- r22-065 (b1-tenses-1.csv:66): **fix**. Both readers: 'this weekend' is a time, and 'When ... this weekend?' is a natural question (which day), so the key wrongly rejected it. The time asked about is now 'on Saturday', which the question replaces. Going to / coming to visit added.
+- r22-066 (b1-tenses-1.csv:85): **fix**. Both readers: sign and turning swap into other logical sentences, and 12 cards are heavy for B1.1. One noun, 9 cards; the reversed cause ('he got lost so he didn't see the sign') is illogical, as in r22-073/083.
+- r22-069 (b1-tenses-1.csv:94): **keep**. 'hadn't recognised' is not needed (one past event, no earlier time); 'couldn't recognise' changes the given verb.
+- r22-070 (b1-tenses-1.csv:99): **fix**. Final 'for' is correct and natural; added.
+- r22-071 (b1-tenses-1.csv:100): **keep**. 'never told me the truth' changes the meaning (not ever vs this time); the task makes the sentence negative.
+- r22-072 (b1-tenses-1.csv:102): **fix**. Both readers: 'with the person' is wrong (the right column is clause ends) and 'habit' does not fit 'live abroad'. Pairs are not swappable.
+- r22-073 (b1-tenses-1.csv:118): **keep**. The reverse order is illogical (cause and result swapped); both readers say so.
+- r22-075 (b1-tenses-2.csv:8): **fix**. 'that sushi' (this particular sushi) is correct, natural English with the same form; added.
+- r22-077 (b1-tenses-2.csv:26): **keep**. Level wording alone is not a reason; descriptions are the card's.
+- r22-083 (b1-tenses-2.csv:107): **keep**. The alternative is illogical; reader says so.
+- r22-084 (b1-tenses-2.csv:123): **keep**. 'get there/here' changes the given verb; 'have arrived' is already accepted. 'Easy' is not a reason.
+- r22-086 (b1-upgrades-1.csv:20): **keep**. Both forms are already accepted with a note.
+- r22-090 (b1-upgrades-1.csv:56): **fix**. Correct and polite with the same indirect form; added. 'Excuse me, where is the nearest bank, please?' keeps the direct question and stays rejected (situation-not-form rule, r21d-001).
+- r22-093 (compare-past-1.csv:39): **fix**. Contraction of the key; added. 'have just had' and 'just had' do not show the earlier past after 'weren't'; rejected.
+- r22-094 (compare-past-1.csv:43): **fix**. Both readers: 'was just getting' and 'had gotten' fit. With two gaps accepted per gap, adding was/getting would also let 'had getting' and 'was got' through, so the task becomes one gap like r22-093 and both are accepted with notes.
+- r22-096 (comparison-1.csv:46): **fix**. Both readers: 'one is better' is vague. The options now say 'more interesting'.
+- r22-097 (comparison-1.csv:48): **keep**. Reader 2 gave only the word, not the option; the key is right. 'than last year' is normal spoken English.

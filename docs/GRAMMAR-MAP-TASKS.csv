@@ -257,6 +257,7 @@ going_to,A2.1,future,A2.2,use,text,read,,a2-big-1.csv:120,future | A2.2 | text |
 going_to,A2.1,future,A2.2,use,text,read,,correct-mistake-1.csv:25,future | A2.2 | text | Correct the mistake. Keep *going to*: What you are going to do after the course? | 
 going_to,A2.1,future,B1.1,use,text,read,fu-B11-3c,built-in,future | B1.1 | text | Rewrite with going to: I plan to buy a car. | 
 going_to,A2.1,future,B1.1,use,text,read,,b1-tenses-2.csv:126,future | B1.1 | text | Make a question with going to: They / buy / a car? | 
+going_to,A2.1,future,B1.2,use,gap,rule (new or changed task),fu-B12-3b-r3,built-in,future | B1.2 | gap | Be careful! You ___ off that chair! (fall) | 
 going_to,A2.1,future,B1.2,check,mcq,read,fu-B12-4a-r3,built-in,future | B1.2 | mcq | Which sentence is NOT correct? | My sister going to start a new job next month.
 going_to,A2.1,future,B1.2,check,order,read,,b1-tenses-2.csv:110,future | B1.2 | order | Put the words in order. | they are going to open a new shop next year
 going_to,A2.1,future,B1.2,check,order,read,,b1-tenses-2.csv:111,future | B1.2 | order | Put the words in order. | i'm going to ask my boss for a day off
@@ -629,6 +630,7 @@ pst_irr,A2.1,past_simple,B1.1,check,mcq,read,pa-B11-1a,built-in,"past_simple | B
 pst_irr,A2.1,past_simple,B1.1,check,order,read,,b1-tenses-1.csv:80,past_simple | B1.1 | order | Put all the words in order. More than one answer is possible. | we missed the last train so we took a taxi home
 pst_irr,A2.1,past_simple,B1.1,check,order,read,,b1-tenses-1.csv:81,past_simple | B1.1 | order | Put the words in order. | she opened the letter and read it twice before she answered
 pst_irr,A2.1,past_simple,B1.1,check,order,read,,b1-tenses-1.csv:83,past_simple | B1.1 | order | Put the words in order. | the film was so boring that half of the audience left early
+pst_irr,A2.1,past_simple,B1.1,check,order,rule (new or changed task),,b1-tenses-1.csv:85,past_simple | B1.1 | order | Put the words in order. | he didn't see the sign so he got lost
 pst_irr,A2.1,past_simple,B1.1,check,gap,read,,b1-tenses-1.csv:92,"past_simple | B1.1 | gap | Last night we ___ a great meal, but the service ___ very slow. | "
 pst_irr,A2.1,past_simple,B1.1,use,text,read,,b1-tenses-1.csv:98,"past_simple | B1.1 | text | Write it about yesterday. Start with *Yesterday, after*: I finish work. Then I go to the gym. | "
 pst_irr,A2.1,past_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:106,"past_simple | B1.1 | mcq | Which sentence is correct? | He woke up, got dressed and left the house."
@@ -670,7 +672,6 @@ pst_negq,A2.1,past_simple,B1.1,use,text,read,pa-B11-3b-r2,built-in,past_simple |
 pst_negq,A2.1,past_simple,B1.1,check,mcq,read,pa-B11-4a,built-in,past_simple | B1.1 | mcq | Which sentence is NOT correct? | Why did you went home early?
 pst_negq,A2.1,past_simple,B1.1,check,order,read,,b1-tenses-1.csv:82,past_simple | B1.1 | order | Put the words in order. | why didn't you tell me that you lost your job
 pst_negq,A2.1,past_simple,B1.1,check,order,read,,b1-tenses-1.csv:84,past_simple | B1.1 | order | Put the words in order. | when did you start learning english
-pst_negq,A2.1,past_simple,B1.1,check,order,read,,b1-tenses-1.csv:85,past_simple | B1.1 | order | Put the words in order. | he didn't see the sign so he drove straight past the turning
 pst_negq,A2.1,past_simple,B1.1,check,gap,read,,b1-tenses-1.csv:90,past_simple | B1.1 | gap | ___ you ___ my message last night? | 
 pst_negq,A2.1,past_simple,B1.1,use,gap,read,,b1-tenses-1.csv:94,"past_simple | B1.1 | gap | I ___ him at the party, so I didn't say hello. (not / recognise) | "
 pst_negq,A2.1,past_simple,B1.1,use,gap,read,,b1-tenses-1.csv:96,past_simple | B1.1 | gap | How long ___ the drive to the airport ___ yesterday? (take) | 
@@ -1044,7 +1045,7 @@ cmp_as,A2.2,comparison,B1.1,check,mcq,read,,more-1.csv:128,comparison | B1.1 | m
 cmp_as,A2.2,comparison,B1.1,check,mcq,read,,twins-1.csv:17,comparison | B1.1 | mcq | Choose the correct option: My phone is the same ___ yours. | as
 cmp_as,A2.2,comparison,B1.1,check,mcq,read,,twins-1.csv:18,comparison | B1.1 | mcq | Choose the correct option: This film is not as good ___ the book. | as
 cmp_as,A2.2,comparison,B1.2,use,gap,read,,comparison-1.csv:43,comparison | B1.2 | gap | Complete the comparison with one word: Their new office is twice ___ big as the old one. | 
-cmp_as,A2.2,comparison,B1.2,learn,mcq,read,,comparison-1.csv:46,comparison | B1.2 | mcq | What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'? | The first: one is better; the second: equal.
+cmp_as,A2.2,comparison,B1.2,learn,mcq,rule (new or changed task),,comparison-1.csv:46,comparison | B1.2 | mcq | What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'? | The first: one book is more interesting. The second: they are equal.
 cmp_as,A2.2,comparison,B1.2,check,order,read,,comparison-1.csv:47,comparison | B1.2 | order | Put the words in order. | this year was not as busy as last year
 cmp_as,A2.2,comparison,B1.2,learn,match,read,,comparison-1.csv:52,comparison | B1.2 | match | Match each comparison with its meaning. | twice as expensive as = costs double ; not as big as = smaller ; slightly cheaper than = a little less money ; by far the best = much better than all the others
 cmp_as,A2.2,comparison,B1.2,check,order,read,,twins-2.csv:51,comparison | B1.2 | order | Put the words in order. | this winter was not as cold as last winter
@@ -1092,7 +1093,7 @@ fut_arr,A2.2,future,B1.1,check,mcq,read,fu-B11-5a-r5,built-in,"future | B1.1 | m
 fut_arr,A2.2,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:50,present_continuous | B1.1 | order | Put the words in order. | we are flying to rome on friday so i'm packing tonight
 fut_arr,A2.2,present_continuous,B1.1,check,gap,read,,b1-tenses-1.csv:59,present_continuous | B1.1 | gap | Which film ___ they ___ at the cinema tonight? | 
 fut_arr,A2.2,present_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:61,"present_continuous | B1.1 | gap | I ___ my brother at the airport at six, so I can't come to the meeting. (meet) | "
-fut_arr,A2.2,present_continuous,B1.1,use,text,read,,b1-tenses-1.csv:66,present_continuous | B1.1 | text | Make a question with *When*: Your parents are visiting you this weekend. | 
+fut_arr,A2.2,present_continuous,B1.1,use,text,rule (new or changed task),,b1-tenses-1.csv:66,present_continuous | B1.1 | text | Make a question with *When*: Your parents are visiting you on Saturday. | 
 fut_arr,A2.2,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:70,"present_continuous | B1.1 | mcq | Choose the correct option: ___ you ___ anything special this weekend, or can we meet? | Are / doing"
 fut_arr,A2.2,present_continuous,B1.1,learn,mcq,read,,b1-tenses-1.csv:77,present_continuous | B1.1 | mcq | Which sentence is a fixed arrangement? | I'm seeing my dentist at four tomorrow.
 fut_arr,A2.2,future,B1.1,check,order,read,,b1-tenses-2.csv:106,future | B1.1 | order | Put the words in order. | we're meeting at the station at six so don't be late
@@ -1682,7 +1683,7 @@ pp_for_since,A2.2,present_perfect,A2.2,use,gap,read,,a2-relabelled-1.csv:9,prese
 pp_for_since,A2.2,present_perfect,B1.1,check,mcq,read,pp-B11-1a-r2,built-in,present_perfect | B1.1 | mcq | I've worked here ___ five years. | for
 pp_for_since,A2.2,present_perfect,B1.1,learn,mcq,read,pp-B11-2a,built-in,present_perfect | B1.1 | mcq | Which sentence means: it started in the past and is still true now? | I have known Tom for ten years.
 pp_for_since,A2.2,present_perfect,B1.1,use,gap,read,pp-B11-3a-r2,built-in,"present_perfect | B1.1 | gap | My grandparents ___ married for 50 years, and they still go dancing together. (be) | "
-pp_for_since,A2.2,present_perfect,B1.1,use,text,read,pp-B11-3b-r2,built-in,present_perfect | B1.1 | text | Make a question with How long: She has worked here since June. | 
+pp_for_since,A2.2,present_perfect,B1.1,use,text,read,pp-B11-3b-r3,built-in,present_perfect | B1.1 | text | Make a question with How long: She has worked here since June. | 
 pp_for_since,A2.2,present_perfect,B1.1,use,write,read,pp-B11-6a,built-in,present_perfect | B1.1 | write | Write two sentences about how long you have lived in your city or worked in your job. Use for in one and since in the other. | 
 pp_for_since,A2.2,aux_verbs,B1.1,check,mcq,read,,aux-verbs-1.csv:13,aux_verbs | B1.1 | mcq | Choose the correct option: How long ___ you known her? | have
 pp_for_since,A2.2,present_perfect,B1.1,check,order,read,,b1-tenses-2.csv:2,present_perfect | B1.1 | order | Put the words in order. | i have lived in this city since i was a child
@@ -1754,11 +1755,6 @@ pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:29,"cmp_pp_ps | A2.2 
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:12,present_perfect | A2.2 | mcq | Which sentence is correct? | I saw that film last week.
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:13,present_perfect | A2.2 | mcq | Which sentence does not say when? | I've lost my keys again.
 pp_ps,A2.2,present_perfect,A2.2,use,text,read,,contrast-1.csv:15,present_perfect | A2.2 | text | Correct the mistake: I have finished the report yesterday. | 
-pp_ps,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,dialog-sample-1.csv:2,"cmp_pp_ps | A2.2 | mcq | Choose the best reply. | Yes, I went there two years ago."
-pp_ps,A2.2,cmp_pp_ps,A2.2,check,order,read,,dialog-sample-1.csv:3,cmp_pp_ps | A2.2 | order | Put the words in order. | no i haven't watered them yet
-pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,dialog-sample-1.csv:4,cmp_pp_ps | A2.2 | gap | Complete the reply: Yes! Your cat Tofu ___ a vase off the table. He ___ three vases this month! (knock / break) | 
-pp_ps,A2.2,cmp_pp_ps,A2.2,check,gap,read,,dialog-sample-1.csv:5,cmp_pp_ps | A2.2 | gap | Complete the reply: Again? You ___ there last week! You ___ there three times this year. Do you ___ there for work? | 
-pp_ps,A2.2,cmp_pp_ps,A2.2,learn,mcq,read,,dialog-sample-1.csv:6,cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ you at eight o'clock! | fed
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,pp-B11-4a-r2,built-in,present_perfect | B1.1 | mcq | Which sentence is NOT correct? | We have visited Rome in 2019.
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,,b1-tenses-2.csv:31,present_perfect | B1.1 | mcq | Choose the correct option: They moved to Rome three years ___ . | ago
 pp_ps,A2.2,cmp_pp_ps,B1.1,learn,gap,read,,compare-past-1.csv:27,cmp_pp_ps | B1.1 | gap | ___ you ___ Anna yesterday? (see) | 
@@ -2043,7 +2039,7 @@ used_to,A2.2,used_to,B1.1,use,gap,read,,b1-new-1.csv:20,"used_to | B1.1 | gap | 
 used_to,A2.2,used_to,B1.1,check,mcq,read,,b1-new-1.csv:25,"used_to | B1.1 | mcq | Choose the correct option: He ___ smoke, but he gave up five years ago. | used to"
 used_to,A2.2,used_to,B1.1,check,mcq,read,,b1-new-1.csv:26,used_to | B1.1 | mcq | Which sentence is NOT correct? | Did you used to play chess?
 used_to,A2.2,used_to,B1.1,check,mcq,read,,b1-new-1.csv:27,used_to | B1.1 | mcq | Which sentence is correct? | There didn't use to be a supermarket here.
-used_to,A2.2,used_to,B1.1,use,text,read,,b1-new-1.csv:34,used_to | B1.1 | text | Make it negative with didn't use to: We used to have a car. | 
+used_to,A2.2,used_to,B1.1,use,text,rule (new or changed task),,b1-new-1.csv:34,used_to | B1.1 | text | Make the sentence negative: We used to have a car. | 
 used_to,A2.2,used_to,B1.1,use,text,read,,b1-new-1.csv:35,used_to | B1.1 | text | Make the sentence negative: She used to play tennis. | 
 used_to,A2.2,used_to,B1.1,use,text,read,,b1-new-1.csv:36,used_to | B1.1 | text | Make a question with *Where*: She used to live in London. | 
 used_to,A2.2,used_to,B1.2,check,order,read,,b1-new-1.csv:8,used_to | B1.2 | order | Put the words in order. | when i was a child we used to visit my grandparents every sunday
@@ -2055,7 +2051,7 @@ used_to,A2.2,used_to,B1.2,check,order,read,,b1-tenses-1.csv:86,used_to | B1.2 | 
 used_to,A2.2,used_to,B1.2,check,order,read,,b1-tenses-1.csv:87,used_to | B1.2 | order | Put the words in order. | did you use to walk to school when you were young
 used_to,A2.2,used_to,B1.2,check,gap,read,,b1-tenses-1.csv:93,"used_to | B1.2 | gap | When I was a child, we ___ to the lake every summer. | "
 used_to,A2.2,used_to,B1.2,use,gap,read,,b1-tenses-1.csv:97,used_to | B1.2 | gap | We ___ to have a dog when I was young. (use) | 
-used_to,A2.2,used_to,B1.2,learn,match,read,,b1-tenses-1.csv:102,"used_to | B1.2 | match | Match each past habit with the person. | He used to smoke, = but he gave it up. ; She used to live abroad, = but she moved back. ; We used to argue a lot, = but now we get on well. ; They used to have a dog, = but it died."
+used_to,A2.2,used_to,B1.2,learn,match,rule (new or changed task),,b1-tenses-1.csv:102,"used_to | B1.2 | match | Match the two halves. | He used to smoke, = but he gave it up. ; She used to live abroad, = but she moved back. ; We used to argue a lot, = but now we get on well. ; They used to have a dog, = but it died."
 used_to,A2.2,used_to,B1.2,check,mcq,read,,b1-tenses-1.csv:108,"used_to | B1.2 | mcq | Choose the correct option: When I was young, I ___ in a small flat above a bakery. | used to live"
 used_to,A2.2,used_to,B1.2,check,mcq,read,,b1-tenses-1.csv:109,"used_to | B1.2 | mcq | Choose the correct option: We ___ much money when we were students, so we cooked at home. | didn't use to have"
 used_to,A2.2,used_to,B1.2,learn,mcq,read,,b1-tenses-1.csv:110,"used_to | B1.2 | mcq | What does 'I used to play tennis' tell us? | I played in the past, but I don't now."
@@ -2185,7 +2181,6 @@ will_going,A2.2,future,B1.1,learn,match,read,var-fu-b11-match-01-r2,built-in,fut
 will_going,A2.2,future,B1.1,check,order,read,,b1-tenses-2.csv:109,future | B1.1 | order | Put the words in order. | i think it's going to rain later
 will_going,A2.2,future,B1.1,check,gap,read,,b1-tenses-2.csv:116,future | B1.1 | gap | The sky is very dark. Look! It ___ rain very soon. | 
 will_going,A2.2,future,B1.1,learn,match,read,,b1-tenses-2.csv:128,future | B1.1 | match | Match each sentence with its use. | I'll help you with that. = an offer ; I'm going to learn to drive. = a plan ; It's going to rain. = a prediction from evidence ; I'm meeting Jo at five. = an arrangement
-will_going,A2.2,future,B1.2,use,gap,read,fu-B12-3b-r2,built-in,future | B1.2 | gap | Use be going to for a prediction based on what you see: Be careful! You ___ off that chair! (fall) | 
 will_going,A2.2,future,B1.2,use,write,read,fu-B12-6a-r3,built-in,"future | B1.2 | write | The sky is full of dark clouds, and your friend has no umbrella. Write two sentences to your friend: what you expect to happen, and an offer of your umbrella. | "
 will_going,A2.2,future,B1.2,learn,mcq,read,,b1-tenses-2.csv:136,future | B1.2 | mcq | Which sentence is a prediction based on what you can see? | Look! That tree is going to fall!
 will_now,A2.2,future,A2.1,use,gap,read,fu-A21-3b-r3,built-in,future | A2.1 | gap | It's cold. I ___ my coat. (take) | 
@@ -2373,7 +2368,7 @@ c2,B1.1,cond_second,B2.1,learn,gap,read,,typical-b2c1-1.csv:3,"cond_second | B2.
 c2,B1.1,cond_second,B2.1,learn,gap,read,,typical-b2c1-1.csv:4,cond_second | B2.1 | gap | I ___ more if the gym were closer to my office. (exercise) | 
 c2_were,B1.1,cond_second,B1.1,learn,mcq,read,cs-B11-2a-r2,built-in,"cond_second | B1.1 | mcq | What does this sentence mean? 'If I were taller, I would play basketball.' | I am not tall, so I don't play basketball."
 c2_were,B1.1,cond_second,B1.1,use,gap,read,cs-B11-3a-r2,built-in,"cond_second | B1.1 | gap | I'm not the boss. If I ___ (be) the boss, I ___ (cancel) all Monday meetings. | "
-c2_were,B1.1,cond_second,B1.1,check,mcq,read,cs-B11-5a-r2,built-in,"cond_second | B1.1 | mcq | Which sentence is correct? | If I were you, I would talk to a few bakers first."
+c2_were,B1.1,cond_second,B1.1,check,mcq,rule (new or changed task),cs-B11-5a-r3,built-in,"cond_second | B1.1 | mcq | Which sentence is correct? | If I were you, I would see a doctor."
 c2_were,B1.1,cond_second,B1.1,check,gap,read,cs-B11-3b-r3,built-in,"cond_second | B1.1 | gap | If I ___ a cat, I ___ sleep all day. | "
 c2_were,B1.1,cond_second,B1.1,check,order,rule,,b1-cond-rep-1.csv:80,cond_second | B1.1 | order | Put the words in order. | if i were you i would talk to your manager
 c2_were,B1.1,cond_second,B1.1,use,gap,read,,b1-cond-rep-1.csv:92,"cond_second | B1.1 | gap | I'm not tall. If I ___ taller, I ___ basketball. (be / play) | "
@@ -2684,7 +2679,7 @@ pas_perf,B1.1,present_perfect_passive,B1.1,check,mcq,rule,ppp-B11-2a-r3,built-in
 pas_perf,B1.1,present_perfect_passive,B1.1,use,gap,rule,ppp-B11-3a-r3,built-in,"present_perfect_passive | B1.1 | gap | Sorry, you can't buy one now. All the tickets ___. (sell) | "
 pas_perf,B1.1,present_perfect_passive,B1.1,use,text,rule,ppp-B11-3b-r3,built-in,present_perfect_passive | B1.1 | text | Start with *My bag*: Someone has stolen my bag. | 
 pas_perf,B1.1,present_perfect_passive,B1.1,check,mcq,rule,ppp-B11-4a,built-in,present_perfect_passive | B1.1 | mcq | Which sentence is NOT correct? | The rooms has been prepared.
-pas_perf,B1.1,present_perfect_passive,B1.1,check,mcq,rule,ppp-B11-5a-r4,built-in,present_perfect_passive | B1.1 | mcq | Tell a colleague the news: the email is now sent. Which sentence is correct? | The email has just been sent.
+pas_perf,B1.1,present_perfect_passive,B1.1,check,mcq,rule (new or changed task),ppp-B11-5a-r5,built-in,present_perfect_passive | B1.1 | mcq | You have just clicked Send. Tell a colleague: which sentence is correct? | The email has just been sent.
 pas_perf,B1.1,present_perfect_passive,B1.1,use,write,rule,ppp-B11-6a-r3,built-in,present_perfect_passive | B1.1 | write | What has been done at your home or office this week? Write one sentence. You do not need to say who did it. | 
 pas_perf,B1.1,present_perfect_passive,B1.1,check,order,rule (new or changed task),var-ppp-b11-order-01-r2,built-in,present_perfect_passive | B1.1 | order | Ask whether an action is complete. | Has the parcel been delivered yet
 pas_perf,B1.1,present_perfect_passive,B1.1,check,order,rule,,b1-passives-1.csv:113,present_perfect_passive | B1.1 | order | Put the words in order. | the new library has been opened by the mayor
@@ -3456,6 +3451,7 @@ Choose the correct option: Do you know if ___ a lift in this building? | there i
 iq_yn,B1.2,ind_polite,B1.2,learn,order,read,,rq-order-1.csv:45,ind_polite | B1.2 | order | Put the words in order to make a question. | do you know if there is a café near the station
 narr_mix,B1.2,narrative,B1.2,use,gap,read,,compare-past-1.csv:38,narrative | B1.2 | gap | I got up and ___ out of the window. The sun ___. (look / shine) | 
 narr_mix,B1.2,narrative,B1.2,use,gap,read,,compare-past-1.csv:42,narrative | B1.2 | gap | Kate wasn't at home when I phoned. She ___ at her mother's house at that moment. (be) | 
+narr_mix,B1.2,narrative,B1.2,use,gap,rule (new or changed task),,compare-past-1.csv:43,narrative | B1.2 | gap | Kate ___ home when I phoned. (just / get) | 
 narr_mix,B1.2,narrative,B1.2,use,gap,read,,twins-2.csv:3,narrative | B1.2 | gap | Use the verbs in brackets: I opened the curtains and ___ outside. It ___ heavily. (look / snow) | 
 narr_mix,B1.2,narrative,B1.2,learn,gap,read,,twins-2.csv:6,narrative | B1.2 | gap | Leo didn't answer my call. He ___ in a meeting at that moment. (be) | 
 neednt,B1.2,more_modals,B1.1,check,order,read,,b1-new-4.csv:4,more_modals | B1.1 | order | Put the words in order. | you needn't wait for me
@@ -3537,7 +3533,6 @@ pastp_by,B1.2,past_perfect,B1.2,check,mcq,read,,b1-tenses-2.csv:104,past_perfect
 pastp_by,B1.2,past_perfect,B1.2,check,mcq,read,,b1-upgrades-1.csv:26,"past_perfect | B1.2 | mcq | Choose the correct option: By the time we got to the cinema, the film ___ . | had already started"
 pastp_by,B1.2,past_perfect,B1.2,use,gap,read,,b1-upgrades-1.csv:27,"past_perfect | B1.2 | gap | When she arrived, her colleagues ___ the meeting room. (already / leave) | "
 pastp_by,B1.2,narrative,B1.2,use,gap,read,,compare-past-1.csv:39,narrative | B1.2 | gap | We weren't hungry. We ___ lunch. (just / have) | 
-pastp_by,B1.2,narrative,B1.2,use,gap,read,,compare-past-1.csv:43,narrative | B1.2 | gap | Kate ___ just ___ home when I phoned. (get) | 
 pastp_by,B1.2,narrative,B1.2,check,order,read,,compare-past-1.csv:45,narrative | B1.2 | order | Put the words in order. | she had already left when i arrived
 pastp_by,B1.2,narrative,B1.2,use,gap,read,,twins-2.csv:4,narrative | B1.2 | gap | Tom didn't want a coffee. He ___ one. (just / drink) | 
 pastp_by,B1.2,narrative,B1.2,use,gap,read,,twins-2.csv:5,narrative | B1.2 | gap | Write one word in each gap: I missed the first minute of the lesson. It ___ just ___ when I joined. (start) | 

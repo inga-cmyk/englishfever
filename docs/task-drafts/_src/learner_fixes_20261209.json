@@ -12,5 +12,20 @@
     "9": "Give advice with If I were you: Tell your boss. || Your friend's laptop is old and very slow. If I ___ you, I ___ a new one. (be / buy)"
    }
   }
+ ],
+ "modal-verbs-1.csv": [
+  {
+   "id": "flags-20261209-2",
+   "match": [
+    "gap",
+    "Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to)",
+    "will have to | 'll have to"
+   ],
+   "set": {
+    "4": "will have to | 'll have to | have to | are going to have to | 're going to have to",
+    "6": "Future of *have to*: *will have to* + base verb. *Have to* is also correct: the plan is already fixed (*I have to get up early tomorrow*).",
+    "7": "*Have to* nākotne: *will have to* + pamatforma. Pareizi ir arī *have to*: plāns jau ir noteikts (*I have to get up early tomorrow*)."
+   }
+  }
  ]
 }

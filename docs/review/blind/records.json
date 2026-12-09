@@ -10114,6 +10114,11 @@
 "round": "r21-6",
 "task": "r21-6-057"
 },
+"b9a9e904df66a34a": {
+"gate_key": "modal_verbs | B1.1 | gap | Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to) | ",
+"round": "pass1209d",
+"task": "pass1209d-001"
+},
 "b9cf2e2cbdcb4b0c": {
 "gate_key": "rep_verbs | B2.2 | match | Match each sentence with the word that says what the speaker did. | 'I'll definitely be there on time.' = promised ; 'Don't touch the red button!' = warned ; 'Why don't we try the new café?' = suggested ; 'Yes, I broke the vase.' = admitted",
 "round": "r20-2",

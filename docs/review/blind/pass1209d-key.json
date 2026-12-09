@@ -1,0 +1,43 @@
+{
+ "pass1209d-001": {
+  "hash": "b9a9e904df66a34a",
+  "gate_key": "modal_verbs | B1.1 | gap | Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to) | ",
+  "src": "modal-verbs-1.csv:40",
+  "point": "had_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "will have to",
+     "'ll have to",
+     "have to",
+     "are going to have to",
+     "'re going to have to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3477",
+   "skill": "modal_verbs",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to)",
+   "why": "Future of *have to*: *will have to* + base verb. *Have to* is also correct: the plan is already fixed (*I have to get up early tomorrow*).",
+   "why_lv": "*Have to* nākotne: *will have to* + pamatforma. Pareizi ir arī *have to*: plāns jau ir noteikts (*I have to get up early tomorrow*).",
+   "answers": [
+    [
+     "will have to",
+     "'ll have to",
+     "have to",
+     "are going to have to",
+     "'re going to have to"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "had_to",
+   "src": "modal-verbs-1.csv:40"
+  }
+ }
+}

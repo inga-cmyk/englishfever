@@ -946,9 +946,13 @@ def revise(original):
     report_fix('pp-B11-3b', answers=[['How long has she worked here?', 'How long has she been working here?',
         'How long has she worked here for?', 'How long has she been working here for?']])
     report_fix('fu-B12-3b', q='Be careful! You ___ off that chair! (fall)',
-        answers=[['are going to fall', "'re going to fall", 'will fall', "'ll fall"]],
+        answers=[['are going to fall', "'re going to fall", 'will fall', "'ll fall", 'might fall', 'could fall', 'may fall', 'are about to fall', "'re about to fall"]],
         answer_notes=[['will fall', 'Correct too in a quick warning. *Are going to* shows you can see it is about to happen.',
-                       'Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks.']])
+                       'Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks.'],
+                      ['might fall', 'Correct too: *might* says it is possible. *Are going to* shows you can see it is about to happen.',
+                       'Arī pareizi: *might* saka, ka tas ir iespējams. *Are going to* parāda, ka redzi: tas tūlīt notiks.'],
+                      ['are about to fall', 'Correct too: *about to* = in a moment. *Are going to* is the form we practise here.',
+                       'Arī pareizi: *about to* = tūlīt. *Are going to* ir forma, ko šeit trenējam.']])
     report_fix('ppp-B11-5a', q='You have just clicked Send. Tell a colleague: which sentence is correct?')
     report_fix('cs-B11-5a', correct='If I were you, I would see a doctor.',
         wrong=['If I am you, I will see a doctor.', 'If I would be you, I see a doctor.', 'If I was you, I will see a doctor.'])

@@ -2906,7 +2906,12 @@
 "are going to fall",
 "'re going to fall",
 "will fall",
-"'ll fall"
+"'ll fall",
+"might fall",
+"could fall",
+"may fall",
+"are about to fall",
+"'re about to fall"
 ]
 ],
 "why": "We can see it is about to happen: *are going to* + base verb.",
@@ -2917,6 +2922,16 @@
 "will fall",
 "Correct too in a quick warning. *Are going to* shows you can see it is about to happen.",
 "Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+],
+[
+"might fall",
+"Correct too: *might* says it is possible. *Are going to* shows you can see it is about to happen.",
+"Arī pareizi: *might* saka, ka tas ir iespējams. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+],
+[
+"are about to fall",
+"Correct too: *about to* = in a moment. *Are going to* is the form we practise here.",
+"Arī pareizi: *about to* = tūlīt. *Are going to* ir forma, ko šeit trenējam."
 ]
 ]
 },

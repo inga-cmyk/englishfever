@@ -486,6 +486,17 @@
     "4": "The first: one book is more interesting. The second: they are equal.",
     "5": "The first: they are equal. The second: one book is more interesting. | Both say exactly the same thing. | The first is past; the second is future."
    }
+  },
+  {
+   "match": [
+    "mcq",
+    "What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'?",
+    "The first: one book is more interesting. The second: they are equal."
+   ],
+   "line": 46,
+   "set": {
+    "5": "The first: they are equal. The second: one book is more interesting. | Both say exactly the same thing. | The first: one book is more interesting. The second: that book is not as interesting."
+   }
   }
  ],
  "wish-rather-1.csv": [
@@ -892,6 +903,28 @@
    "line": 102,
    "set": {
     "3": "Match the two halves."
+   }
+  },
+  {
+   "match": [
+    "text",
+    "Make a question with *When*: Your parents are visiting you on Saturday.",
+    "When are your parents visiting you? | When are your parents visiting? | When are your parents going to visit you? | When are your parents going to visit? | When are your parents coming to visit you?"
+   ],
+   "line": 66,
+   "set": {
+    "4": "When are your parents visiting you? | When are your parents visiting? | When are your parents going to visit you? | When are your parents going to visit? | When are your parents coming to visit you? | When are your parents coming? | When are your parents coming to visit?"
+   }
+  },
+  {
+   "match": [
+    "text",
+    "Make a question with How long: They stayed in Rome for a week.",
+    "How long did they stay in Rome? | How long did they stay? | How long did they stay in Rome for? | How long did they stay for?"
+   ],
+   "line": 99,
+   "set": {
+    "4": "How long did they stay in Rome? | How long did they stay? | How long did they stay in Rome for? | How long did they stay for? | How long did they stay there? | How long did they stay there for?"
    }
   }
  ],

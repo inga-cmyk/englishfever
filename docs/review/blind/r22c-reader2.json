@@ -1,0 +1,73 @@
+[
+{
+"id": "r22c-001",
+"answer": [
+"are going to fall"
+],
+"other_correct": [
+[
+"'re going to fall"
+],
+[
+"will fall"
+],
+[
+"'ll fall"
+],
+[
+"might fall"
+],
+[
+"may fall"
+],
+[
+"could fall"
+],
+[
+"are about to fall"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open gap with only (fall): will/might/could/going to all correct; no cue for one form, so many valid answers and a learner typing 'will fall' may be marked wrong. Needs a cue (e.g. 'use going to').",
+"level_problem": "",
+"sense_problem": "Prediction from evidence favours going to, but will/might are also natural."
+},
+{
+"id": "r22c-002",
+"answer": "When are your parents visiting you?",
+"other_correct": [
+"When are your parents visiting?",
+"When are your parents going to visit you?",
+"When will your parents visit you?",
+"When are your parents coming to visit you?",
+"When do your parents visit you? (changes meaning, less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Unclear whether 'on Saturday' stays in the question; 'When ... on Saturday?' is odd. The sentence already contains the answer to When, so the task is slightly illogical. Also tense choice (present continuous/going to/will) is open.",
+"level_problem": "",
+"sense_problem": "Asking 'When' about a time already given is illogical; better to ask about a sentence with the time marked (e.g. underlined)."
+},
+{
+"id": "r22c-003",
+"answer": "How long did they stay in Rome?",
+"other_correct": [
+"How long did they stay in Rome for?",
+"How long were they in Rome?",
+"How long were they in Rome for?",
+"How long did they stay there?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Does not say to drop 'for a week'; mild ambiguity. 'How long' is given, so only do-support is tested: fairly easy for B1.1 but acceptable.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22c-004",
+"answer": "The first: one book is more interesting. The second: they are equal.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Quite easy for B1.2 (basic comparatives).",
+"sense_problem": "Option 3 second half ('not as interesting') is a believable but wrong reading; options 1 and 4 are mirror images, fine."
+}
+]

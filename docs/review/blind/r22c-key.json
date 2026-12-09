@@ -1,0 +1,195 @@
+{
+ "r22c-001": {
+  "hash": "fd86597b9032d20a",
+  "gate_key": "future | B1.2 | gap | Be careful! You ___ off that chair! (fall) | ",
+  "src": "built-in",
+  "point": "going_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are going to fall",
+     "'re going to fall",
+     "will fall",
+     "'ll fall",
+     "might fall",
+     "could fall",
+     "may fall"
+    ]
+   ]
+  },
+  "item": {
+   "id": "fu-B12-3b-r3",
+   "skill": "future",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Be careful! You ___ off that chair! (fall)",
+   "answers": [
+    [
+     "are going to fall",
+     "'re going to fall",
+     "will fall",
+     "'ll fall",
+     "might fall",
+     "could fall",
+     "may fall"
+    ]
+   ],
+   "why": "We can see it is about to happen: *are going to* + base verb.",
+   "hints": [],
+   "why_lv": "Redzam, ka tūlīt notiks: *are going to* + pamatforma.",
+   "answer_notes": [
+    [
+     "will fall",
+     "Correct too in a quick warning. *Are going to* shows you can see it is about to happen.",
+     "Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+    ],
+    [
+     "might fall",
+     "Correct too: *might* says it is possible. *Are going to* shows you can see it is about to happen.",
+     "Arī pareizi: *might* saka, ka tas ir iespējams. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+    ]
+   ],
+   "d": 4.4,
+   "scaffold": 1,
+   "err": [
+    "FUTURE",
+    "TIME-CLAUSE"
+   ],
+   "role": "use",
+   "point": "going_to",
+   "src": "built-in"
+  }
+ },
+ "r22c-002": {
+  "hash": "3be889fac681fbf4",
+  "gate_key": "present_continuous | B1.1 | text | Make a question with *When*: Your parents are visiting you on Saturday. | ",
+  "src": "b1-tenses-1.csv:66",
+  "point": "fut_arr",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "When are your parents visiting you?",
+     "When are your parents visiting?",
+     "When are your parents going to visit you?",
+     "When are your parents going to visit?",
+     "When are your parents coming to visit you?",
+     "When are your parents coming?",
+     "When are your parents coming to visit?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1910",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *When*: Your parents are visiting you on Saturday.",
+   "why": "Question: *am / is / are* before the subject. Negative: *not* after *am / is / are*.",
+   "why_lv": "Jautājums: *am / is / are* pirms teik. priekšmeta. Noliegums: *not* aiz *am / is / are*.",
+   "answer_notes": [
+    [
+     "When are your parents going to visit you?",
+     "Correct too: *going to* also tells a plan.",
+     "Arī pareizi: arī *going to* stāsta par plānu."
+    ]
+   ],
+   "answers": [
+    [
+     "When are your parents visiting you?",
+     "When are your parents visiting?",
+     "When are your parents going to visit you?",
+     "When are your parents going to visit?",
+     "When are your parents coming to visit you?",
+     "When are your parents coming?",
+     "When are your parents coming to visit?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "b1-tenses-1.csv:66"
+  }
+ },
+ "r22c-003": {
+  "hash": "4ddfd49f99039981",
+  "gate_key": "past_simple | B1.1 | text | Make a question with How long: They stayed in Rome for a week. | ",
+  "src": "b1-tenses-1.csv:99",
+  "point": "pst_negq",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "How long did they stay in Rome?",
+     "How long did they stay?",
+     "How long did they stay in Rome for?",
+     "How long did they stay for?",
+     "How long did they stay there?",
+     "How long did they stay there for?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1943",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with How long: They stayed in Rome for a week.",
+   "why": "Negative: *didn't* + base verb. Question: *Did* + subject + base verb?",
+   "why_lv": "Noliegums: *didn't* + pamatforma. Jautājums: *Did* + teikuma priekšmets + pamatforma?",
+   "answers": [
+    [
+     "How long did they stay in Rome?",
+     "How long did they stay?",
+     "How long did they stay in Rome for?",
+     "How long did they stay for?",
+     "How long did they stay there?",
+     "How long did they stay there for?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pst_negq",
+   "src": "b1-tenses-1.csv:99"
+  }
+ },
+ "r22c-004": {
+  "hash": "e8de87a02ddcfb86",
+  "gate_key": "comparison | B1.2 | mcq | What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'? | The first: one book is more interesting. The second: they are equal.",
+  "src": "comparison-1.csv:46",
+  "point": "cmp_as",
+  "key": {
+   "kind": "mcq",
+   "correct": "The first: one book is more interesting. The second: they are equal.",
+   "wrong": [
+    "The first: they are equal. The second: one book is more interesting.",
+    "Both say exactly the same thing.",
+    "The first: one book is more interesting. The second: that book is not as interesting."
+   ]
+  },
+  "item": {
+   "id": "c-2578",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'?",
+   "why": "*more ... than* shows a difference; *as ... as* shows equal.",
+   "why_lv": "*more* ... *than* parāda atšķirību; *as* ... *as* - vienādību.",
+   "correct": "The first: one book is more interesting. The second: they are equal.",
+   "wrong": [
+    "The first: they are equal. The second: one book is more interesting.",
+    "Both say exactly the same thing.",
+    "The first: one book is more interesting. The second: that book is not as interesting."
+   ],
+   "wrong_why": [],
+   "role": "learn",
+   "point": "cmp_as",
+   "src": "comparison-1.csv:46"
+  }
+ }
+}

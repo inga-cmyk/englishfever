@@ -814,6 +814,11 @@
 "round": "r8b",
 "task": "r8b-002"
 },
+"0e1a110c6b6c6bb2": {
+"gate_key": "future | B1.2 | gap | Be careful! You ___ off that chair! (fall) | ",
+"round": "r22c-about",
+"task": "answers added"
+},
 "0e2bdf8419e08d9c": {
 "gate_key": "articles | B1.1 | order | Put the words in order. | i saw a man and the man waved to me",
 "round": "order-fixes-2026-12-02",
@@ -913,6 +918,11 @@
 "gate_key": "ind_polite | B1.2 | gap | Use the words in brackets: Do you know where ___ the car last night? It isn't in the garage. (Tom / park) | ",
 "round": "r17",
 "task": "r17-040"
+},
+"1038c398192bf9e4": {
+"gate_key": "ind_polite | B1.1 | text | Make it polite: Where is the nearest bank? | ",
+"round": "r22b",
+"task": "r22b-020"
 },
 "104dbfc045526bca": {
 "gate_key": "adv_art_gen | C1 | gap | Write *a*, *an* or *the*: Rents are rising all over ___ country, not only in the capital. | ",
@@ -1399,6 +1409,11 @@
 "round": "r10",
 "task": "r10-029"
 },
+"18ec742d25390940": {
+"gate_key": "relative_clauses | B1.2 | text | Join the two sentences: I met a man. His dog can open doors. | ",
+"round": "r22b",
+"task": "r22b-011"
+},
 "19820bbd31a0a294": {
 "gate_key": "ind_advanced | B2.2 | order | Put the words in order. Start with *Whether*. | whether the plan will work remains uncertain",
 "round": "r20-2",
@@ -1694,6 +1709,11 @@
 "round": "cm-2",
 "task": "cm-2-012"
 },
+"1ff02f54c1525d51": {
+"gate_key": "narrative | B1.2 | gap | Kate ___ home when I phoned. (just / get) | ",
+"round": "r22b",
+"task": "r22b-022"
+},
 "1ff3a5617d1ac0fb": {
 "gate_key": "present_perfect | B1.1 | mcq | Choose the correct option: I've worked here ___ 2015. | since",
 "round": "r21-1",
@@ -1783,6 +1803,11 @@
 "gate_key": "past_simple_passive | B1.1 | order | Put the words in order. | the guests were told about the delay",
 "round": "flags-1129b",
 "task": "flags-1129b-002"
+},
+"21390dba837fff08": {
+"gate_key": "ind_polite | B1.2 | gap | Do you know ___ she lives? | ",
+"round": "r22b",
+"task": "r22b-008"
 },
 "2144f684e7bb2d22": {
 "gate_key": "narrative_b2 | B2.1 | gap | James was out of breath when he came in. He ___. (run) | ",
@@ -2159,6 +2184,11 @@
 "round": "r9",
 "task": "r9-145"
 },
+"28980ef3456bbdb0": {
+"gate_key": "subject_object_q | B1.1 | gap | Who ___ the last piece of cake? (eat) | ",
+"round": "r22b",
+"task": "r22b-012"
+},
 "28aa3d2cc24d8038": {
 "gate_key": "more_modals | B1.2 | mcq | Choose the correct option: She's been running for an hour in this heat. She ___ be thirsty. | must",
 "round": "r1",
@@ -2414,6 +2444,11 @@
 "round": "r20c",
 "task": "r20c-024"
 },
+"2dc5d0b5ea589ae7": {
+"gate_key": "present_perfect | B1.1 | text | Make a question with How long: She has worked here since June. | ",
+"round": "r22b",
+"task": "r22b-001"
+},
 "2dc65c83740308a9": {
 "gate_key": "rep_questions | B2.1 | gap | He asked me what time ___ ___. | ",
 "round": "r20-4",
@@ -2468,6 +2503,11 @@
 "gate_key": "narrative | B1.1 | mcq | Choose the correct option: When we met at the station, I didn't recognise Lucy because she ___ so much. | had changed",
 "round": "r21b-4",
 "task": "r21b-4-020"
+},
+"2ecdbc127211b9b7": {
+"gate_key": "cond_third | B1.2 | text | Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match. | ",
+"round": "r22b",
+"task": "r22b-006"
 },
 "2ef29f98dee49c14": {
 "gate_key": "relative_clauses | A2.2 | mcq | Choose the correct option: We stayed at a hotel ___ has a big pool. | which",
@@ -3163,6 +3203,11 @@
 "gate_key": "past_simple | B1.1 | text | Correct the mistake. Keep *yesterday*: I have seen this film yesterday, so let's watch something else tonight. | ",
 "round": "cm-3",
 "task": "answers added"
+},
+"3be889fac681fbf4": {
+"gate_key": "present_continuous | B1.1 | text | Make a question with *When*: Your parents are visiting you on Saturday. | ",
+"round": "r22c",
+"task": "r22c-002"
 },
 "3bed0e65c00b8e26": {
 "gate_key": "past_continuous | B1.1 | mcq | Which sentence is NOT correct? | When I came in, the children was watching TV.",
@@ -4044,6 +4089,11 @@
 "round": "r11",
 "task": "r11-112"
 },
+"4ddfd49f99039981": {
+"gate_key": "past_simple | B1.1 | text | Make a question with How long: They stayed in Rome for a week. | ",
+"round": "r22c",
+"task": "r22c-003"
+},
 "4dffa072b9d6a1b9": {
 "gate_key": "adv_art_time | C1 | gap | My grandparents always went to church at ___ Christmas and at ___ Easter. | ",
 "round": "art234-final",
@@ -4383,6 +4433,11 @@
 "gate_key": "rep_questions | B2.1 | text | Report this request. Start with *Omar asked me*: 'Could you check the figures?' | ",
 "round": "r20-5",
 "task": "r20-5-019"
+},
+"54bc65911260b92c": {
+"gate_key": "present_perfect_passive | B1.1 | mcq | You have just clicked Send. Tell a colleague: which sentence is correct? | The email has just been sent.",
+"round": "r22b",
+"task": "r22b-003"
 },
 "54fbcdca18a9a1c6": {
 "gate_key": "past_simple_passive | B1.1 | order | Put the words in order. | the match was cancelled because of the heavy rain",
@@ -5334,6 +5389,11 @@
 "round": "r17",
 "task": "r17-046"
 },
+"65d8e07f13d253f0": {
+"gate_key": "narrative | B1.2 | gap | We weren't hungry. We ___ lunch. (just / have) | ",
+"round": "r22b",
+"task": "r22b-021"
+},
 "65e37c8d78deface": {
 "gate_key": "cond_third | B1.2 | mcq | 'If we had booked earlier, we would have got a cheaper flight.' What really happened? | We didn't book early.",
 "round": "r21b-1",
@@ -5448,6 +5508,11 @@
 "gate_key": "adv_present | C1 | mcq | Which sentence has a mistake? | I'm wondering could you check my CV.",
 "round": "c1-10",
 "task": "c1-10-025"
+},
+"67f29f83ef830846": {
+"gate_key": "indefinite_pronouns | B1.1 | order | Put the words in order. | there was nothing in the fridge",
+"round": "r22b",
+"task": "r22b-013"
 },
 "68107cccbf47db64": {
 "gate_key": "articles | A2.1 | mcq | Choose the correct option: We went to ___ Croatia last summer. | —",
@@ -5899,6 +5964,11 @@
 "round": "art-fix5",
 "task": "art-fix5-002"
 },
+"6f633609801e19d4": {
+"gate_key": "cond_second | B1.1 | mcq | Which sentence is correct? | If I were you, I would see a doctor.",
+"round": "r22b",
+"task": "r22b-004"
+},
 "6f8012841efa4194": {
 "gate_key": "rep_questions | B2.2 | gap | 'Where should we meet?' → They asked me ___. | ",
 "round": "r20b-2",
@@ -6314,6 +6384,11 @@
 "round": "r21b-2",
 "task": "r21b-2-025"
 },
+"76d1d141f9a03ce0": {
+"gate_key": "past_simple | B1.1 | order | Put the words in order. | he didn't see the sign so he got lost",
+"round": "r22b",
+"task": "r22b-016"
+},
 "76fc5525854297a1": {
 "gate_key": "aux_verbs | A2.1 | mcq | Choose the correct option: What kind of car ___ got? | has she",
 "round": "r9",
@@ -6634,6 +6709,11 @@
 "round": "c1-18",
 "task": "c1-18-032"
 },
+"7e927b9d088f6703": {
+"gate_key": "present_perfect | B1.2 | order | Put the words in order. | it's the first time that i have tried sushi",
+"round": "r22b",
+"task": "r22b-019"
+},
 "7eb664e61d2265cf": {
 "gate_key": "present_perfect | B1.1 | gap | She ___ here since 2018, but she ___ to move next year. | ",
 "round": "r21-4",
@@ -6738,6 +6818,11 @@
 "gate_key": "unreal_time | B1.2 | mcq | Which sentence is NOT correct? | I'd rather to work from home.",
 "round": "r8",
 "task": "r8-030"
+},
+"8119a9ba24828577": {
+"gate_key": "used_to | B1.1 | text | Make the sentence negative: She used to play tennis. | ",
+"round": "r22b",
+"task": "r22b-010"
 },
 "8127f6a01b2cfb7f": {
 "gate_key": "modal_verbs | A2.2 | gap | Could you ___ me your notes from the lesson? | ",
@@ -6888,6 +6973,11 @@
 "gate_key": "future | A2.1 | text | Correct the mistake. Keep *going to*: She going to look for a new flat in May. | ",
 "round": "cm-2",
 "task": "cm-2-008"
+},
+"84860d9084208e81": {
+"gate_key": "present_continuous | B1.1 | gap | I ___ my brother at the airport at six, so I can't come to the meeting. (meet) | ",
+"round": "r22b",
+"task": "r22b-014"
 },
 "84a1916652d24dee": {
 "gate_key": "future | B1.2 | mcq | Which sentence is correct? | The key card wouldn't open my hotel room last night.",
@@ -8238,6 +8328,11 @@
 "gate_key": "adv_art_one | C1 | mcq | Choose the correct option: I ordered ___ pizza, not two! Why are there two boxes? | one",
 "round": "art1-2",
 "task": "art1-2-006"
+},
+"9ba5bf53e44d3bcd": {
+"gate_key": "rep_statements | B1.2 | gap | 'I can help you.' → He told me ___. | ",
+"round": "r22b",
+"task": "r22b-007"
 },
 "9bba801405336c62": {
 "gate_key": "cond_advanced | B2.2 | text | Rewrite starting with *Were*: If the price were lower, more people would buy it. | ",
@@ -9858,6 +9953,11 @@
 "gate_key": "present_simple | B1.1 | match | Match each beginning with its ending. | My brother always forgets = his keys. ; The shops never open = on Sundays. ; Our teacher usually gives = us homework. ; They sometimes eat = out on Fridays.",
 "round": "r21-5",
 "task": "r21-5-045"
+},
+"b6f5835634e36b5f": {
+"gate_key": "used_to | B1.1 | text | Make the sentence negative: We used to have a car. | ",
+"round": "r22b",
+"task": "r22b-009"
 },
 "b7152adffd9f6f3e": {
 "gate_key": "present_perfect_continuous | B1.1 | mcq | I'm tired and I'm still at my desk. I ___ all day. | have been working",
@@ -12659,6 +12759,11 @@
 "round": "r20-5",
 "task": "r20-5-023"
 },
+"e8de87a02ddcfb86": {
+"gate_key": "comparison | B1.2 | mcq | What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'? | The first: one book is more interesting. The second: they are equal.",
+"round": "r22c",
+"task": "r22c-004"
+},
 "e8fd722dc0a4d3d7": {
 "gate_key": "rep_statements | B2.1 | gap | Tom said he ___ the report the next day. (send) | ",
 "round": "r20-5",
@@ -13304,6 +13409,11 @@
 "round": "r20-2",
 "task": "r20-2-034"
 },
+"f5803b877bf26062": {
+"gate_key": "cond_zero | B1.1 | gap | Unless you ___ it regularly, the plant ___ . (water / die) | ",
+"round": "r22b",
+"task": "r22b-005"
+},
 "f5a2d29a8a50fcac": {
 "gate_key": "adv_part | C1 | gap | ___ by the queue outside, the new café is very popular. (judge) | ",
 "round": "c1-7",
@@ -13403,6 +13513,11 @@
 "gate_key": "articles | A2.1 | gap | Complete with *a*, *an* or *the*: We rented ___ car in Spain. ___ car was very small. | ",
 "round": "r13",
 "task": "r13-049"
+},
+"f79b09dc85cfaf94": {
+"gate_key": "used_to | B1.2 | match | Match the two halves. | He used to smoke, = but he gave it up. ; She used to live abroad, = but she moved back. ; We used to argue a lot, = but now we get on well. ; They used to have a dog, = but it died.",
+"round": "r22b",
+"task": "r22b-018"
 },
 "f7a5a87176170094": {
 "gate_key": "conj_b2 | B2.1 | mcq | Choose the correct option: The roads were flooded. ___, many schools closed. | As a result",

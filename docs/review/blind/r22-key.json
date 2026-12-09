@@ -1,0 +1,3762 @@
+{
+ "r22-001": {
+  "hash": "686a4b3d97bc0303",
+  "gate_key": "present_continuous | B1.1 | gap | These days more people ___ from home. (work) | ",
+  "src": "built-in",
+  "point": "pc_temp",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are working",
+     "work"
+    ]
+   ]
+  },
+  "item": {
+   "id": "pc-B11-3a-r4",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "These days more people ___ from home. (work)",
+   "answers": [
+    [
+     "are working",
+     "work"
+    ]
+   ],
+   "why": "A trend around now: *are* + verb-ing.",
+   "hints": [],
+   "why_lv": "Tendence mūsdienās: *are* + darbības vārds ar *-ing*.",
+   "answer_notes": [
+    [
+     "work",
+     "Correct too. *Are working* stresses that this is a change happening these days.",
+     "Arī pareizi. *Are working* uzsver, ka tās ir pārmaiņas, kas notiek tagad."
+    ]
+   ],
+   "d": 3.4,
+   "scaffold": 1,
+   "err": [
+    "BE",
+    "NOW-HABIT",
+    "STATE-ING"
+   ],
+   "role": "use",
+   "point": "pc_temp",
+   "src": "built-in"
+  }
+ },
+ "r22-002": {
+  "hash": "2e2bba164c9f7c08",
+  "gate_key": "past_continuous | B1.2 | mcq | What does 'I was going to call you' mean? | I planned to call you.",
+  "src": "built-in",
+  "point": "fut_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "I planned to call you.",
+   "wrong": [
+    "I called you this morning.",
+    "I am going to call you now.",
+    "I never wanted to call you."
+   ]
+  },
+  "item": {
+   "id": "pac-B12-2a-r3",
+   "skill": "past_continuous",
+   "level": "B1.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "What does 'I was going to call you' mean?",
+   "correct": "I planned to call you.",
+   "wrong": [
+    "I called you this morning.",
+    "I am going to call you now.",
+    "I never wanted to call you."
+   ],
+   "why": "*Was going to* describes a past intention. Context tells us whether it happened: *I was going to call, but I forgot* shows that it did not.",
+   "wrong_why": [],
+   "why_lv": "*Was going to* izsaka nodomu pagātnē. Konteksts parāda, vai tas īstenojās: *I was going to call, but I forgot* nozīmē, ka zvans nenotika.",
+   "wrong_why_lv": [],
+   "d": 4.2,
+   "scaffold": 0,
+   "err": [
+    "BACKGROUND",
+    "BE"
+   ],
+   "role": "learn",
+   "point": "fut_past",
+   "src": "built-in"
+  }
+ },
+ "r22-003": {
+  "hash": "a07da9593b2b321c",
+  "gate_key": "present_perfect | B1.1 | text | Make a question with How long: She has worked here since June. | ",
+  "src": "built-in",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "How long has she worked here?",
+     "How long has she been working here?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "pp-B11-3b-r2",
+   "skill": "present_perfect",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with How long: She has worked here since June.",
+   "answers": [
+    [
+     "How long has she worked here?",
+     "How long has she been working here?"
+    ]
+   ],
+   "why": "*How long* + *has* + subject + past participle.",
+   "hints": [],
+   "why_lv": "*How long + has* + teik. priekšmets + 3. forma.",
+   "d": 3.4,
+   "scaffold": 2,
+   "err": [
+    "DURATION",
+    "FINISHED-TIME",
+    "PAST-FORM"
+   ],
+   "role": "use",
+   "point": "pp_for_since",
+   "src": "built-in"
+  }
+ },
+ "r22-004": {
+  "hash": "8b76fb876675231e",
+  "gate_key": "present_perfect_continuous | B1.2 | mcq | Choose the correct option: Sorry I'm late. I ___ in traffic since eight. | have been sitting",
+  "src": "built-in",
+  "point": "ppc_result",
+  "key": {
+   "kind": "mcq",
+   "correct": "have been sitting",
+   "wrong": [
+    "sit",
+    "am sitting",
+    "sat"
+   ]
+  },
+  "item": {
+   "id": "ppc-B12-5a-r2",
+   "skill": "present_perfect_continuous",
+   "level": "B1.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Choose the correct option: Sorry I'm late. I ___ in traffic since eight.",
+   "correct": "have been sitting",
+   "wrong": [
+    "sit",
+    "am sitting",
+    "sat"
+   ],
+   "why": "From eight until now, and it explains why you are late: *have been sitting*.",
+   "wrong_why": [],
+   "why_lv": "No astoņiem līdz tagadnei, un tas izskaidro kavēšanos: Present Perfect Continuous *have been sitting*.",
+   "wrong_why_lv": [],
+   "d": 4.8,
+   "scaffold": 0,
+   "err": [
+    "DURATION"
+   ],
+   "role": "check",
+   "point": "ppc_result",
+   "src": "built-in"
+  }
+ },
+ "r22-005": {
+  "hash": "781763234dece346",
+  "gate_key": "past_perfect | B1.2 | mcq | Which sentence is correct? | When Tom arrived, the meeting had already started.",
+  "src": "built-in",
+  "point": "pastp_by",
+  "key": {
+   "kind": "mcq",
+   "correct": "When Tom arrived, the meeting had already started.",
+   "wrong": [
+    "When Tom arrived, the meeting has already started.",
+    "When Tom arrived, the meeting would already start.",
+    "When Tom arrived, the meeting is already started."
+   ]
+  },
+  "item": {
+   "id": "ppf-B12-5a-r2",
+   "skill": "past_perfect",
+   "level": "B1.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "correct": "When Tom arrived, the meeting had already started.",
+   "wrong": [
+    "When Tom arrived, the meeting has already started.",
+    "When Tom arrived, the meeting would already start.",
+    "When Tom arrived, the meeting is already started."
+   ],
+   "why": "The meeting started before Tom arrived, so we use the past perfect for the meeting.",
+   "wrong_why": [],
+   "why_lv": "Sapulce sākās pirms Toma ierašanās, tāpēc sapulcei lieto Past Perfect.",
+   "d": 4.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "built-in"
+  }
+ },
+ "r22-006": {
+  "hash": "93233d8e2118da46",
+  "gate_key": "future | B1.2 | gap | Use be going to for a prediction based on what you see: Be careful! You ___ off that chair! (fall) | ",
+  "src": "built-in",
+  "point": "will_going",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are going to fall"
+    ]
+   ]
+  },
+  "item": {
+   "id": "fu-B12-3b-r2",
+   "skill": "future",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Use be going to for a prediction based on what you see: Be careful! You ___ off that chair! (fall)",
+   "answers": [
+    [
+     "are going to fall"
+    ]
+   ],
+   "why": "We can see it is about to happen: *are going to* + base verb.",
+   "hints": [],
+   "why_lv": "Redzam, ka tūlīt notiks: *are going to* + pamatforma.",
+   "d": 4.4,
+   "scaffold": 1,
+   "err": [
+    "FUTURE",
+    "TIME-CLAUSE"
+   ],
+   "role": "use",
+   "point": "will_going",
+   "src": "built-in"
+  }
+ },
+ "r22-007": {
+  "hash": "fa2fc4bf308646f2",
+  "gate_key": "present_simple_passive | B1.2 | mcq | Which sentence puts the focus on the data, not on the person? | The data is collected online.",
+  "src": "built-in",
+  "point": "pas_pres",
+  "key": {
+   "kind": "mcq",
+   "correct": "The data is collected online.",
+   "wrong": [
+    "Someone collects the data online.",
+    "We collect the data online.",
+    "They collect the data online."
+   ]
+  },
+  "item": {
+   "id": "psp-B12-5a-r3",
+   "skill": "present_simple_passive",
+   "level": "B1.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Which sentence puts the focus on the data, not on the person?",
+   "correct": "The data is collected online.",
+   "wrong": [
+    "Someone collects the data online.",
+    "We collect the data online.",
+    "They collect the data online."
+   ],
+   "why": "The passive moves the focus to the data.",
+   "wrong_why": [],
+   "why_lv": "Ciešamā kārta novirza uzmanību uz datiem.",
+   "d": 4.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "learn",
+   "point": "pas_pres",
+   "src": "built-in"
+  }
+ },
+ "r22-008": {
+  "hash": "1e447c50b991c0ac",
+  "gate_key": "past_simple_passive | B1.1 | mcq | Which sentence is correct? | A car was stolen last night.",
+  "src": "built-in",
+  "point": "pas_act",
+  "key": {
+   "kind": "mcq",
+   "correct": "A car was stolen last night.",
+   "wrong": [
+    "Someone stealing a car last night.",
+    "A car steals last night.",
+    "A car were stolen last night."
+   ]
+  },
+  "item": {
+   "id": "pasp-B11-5a-r2",
+   "skill": "past_simple_passive",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "correct": "A car was stolen last night.",
+   "wrong": [
+    "Someone stealing a car last night.",
+    "A car steals last night.",
+    "A car were stolen last night."
+   ],
+   "why": "The passive is common in news reports when the doer is unknown.",
+   "wrong_why": [],
+   "why_lv": "Ziņās bieži lieto ciešamo kārtu, ja darītājs nav zināms.",
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pas_act",
+   "src": "built-in"
+  }
+ },
+ "r22-009": {
+  "hash": "0fe798edd1cce125",
+  "gate_key": "present_continuous_passive | B1.2 | mcq | A technician is still working on your computer. Choose the correct option. | Your computer is being fixed.",
+  "src": "built-in",
+  "point": "pas_cont",
+  "key": {
+   "kind": "mcq",
+   "correct": "Your computer is being fixed.",
+   "wrong": [
+    "Your computer is fixed.",
+    "Your computer was fixed.",
+    "Your computer fixes."
+   ]
+  },
+  "item": {
+   "id": "pcp-B12-5a",
+   "skill": "present_continuous_passive",
+   "level": "B1.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "A technician is still working on your computer. Choose the correct option.",
+   "correct": "Your computer is being fixed.",
+   "wrong": [
+    "Your computer is fixed.",
+    "Your computer was fixed.",
+    "Your computer fixes."
+   ],
+   "why": "*Is fixed* means the job is finished. *Is being fixed* means it is in progress.",
+   "wrong_why": [],
+   "why_lv": "*Is fixed* nozīmē, ka darbs pabeigts. *Is being fixed* nozīmē, ka tas notiek.",
+   "d": 4.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "learn",
+   "point": "pas_cont",
+   "src": "built-in"
+  }
+ },
+ "r22-010": {
+  "hash": "55e2995e5f6aa466",
+  "gate_key": "present_perfect_passive | B1.1 | mcq | My car ___ repaired, so I can drive again. | has been",
+  "src": "built-in",
+  "point": "pas_perf",
+  "key": {
+   "kind": "mcq",
+   "correct": "has been",
+   "wrong": [
+    "have been",
+    "is been",
+    "has being"
+   ]
+  },
+  "item": {
+   "id": "ppp-B11-1a",
+   "skill": "present_perfect_passive",
+   "level": "B1.1",
+   "bloom": 1,
+   "kind": "mcq",
+   "q": "My car ___ repaired, so I can drive again.",
+   "correct": "has been",
+   "wrong": [
+    "have been",
+    "is been",
+    "has being"
+   ],
+   "why": "Present perfect passive: *has/have been* + past participle.",
+   "wrong_why": [],
+   "why_lv": "Present Perfect ciešamajā kārtā: *has/have been* + 3. forma.",
+   "d": 3,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pas_perf",
+   "src": "built-in"
+  }
+ },
+ "r22-011": {
+  "hash": "5d36985681ffa528",
+  "gate_key": "present_perfect_passive | B1.1 | mcq | Tell a colleague the news: the email is now sent. Which sentence is correct? | The email has just been sent.",
+  "src": "built-in",
+  "point": "pas_perf",
+  "key": {
+   "kind": "mcq",
+   "correct": "The email has just been sent.",
+   "wrong": [
+    "The email was just send.",
+    "The email will be sent.",
+    "The email is sending."
+   ]
+  },
+  "item": {
+   "id": "ppp-B11-5a-r4",
+   "skill": "present_perfect_passive",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Tell a colleague the news: the email is now sent. Which sentence is correct?",
+   "correct": "The email has just been sent.",
+   "wrong": [
+    "The email was just send.",
+    "The email will be sent.",
+    "The email is sending."
+   ],
+   "why": "*The email has been sent* uses *has been + past participle* to announce completion. *The email was sent* is also grammatical, but uses the past simple.",
+   "wrong_why": [],
+   "why_lv": "*The email has been sent* izmanto *has been +* 3. formu, lai paziņotu par paveiktu darbību. Arī *The email was sent* ir pareizs teikums, bet tajā lietots Past Simple.",
+   "wrong_why_lv": [],
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pas_perf",
+   "src": "built-in"
+  }
+ },
+ "r22-012": {
+  "hash": "6e73ef07e9c2b315",
+  "gate_key": "cond_first | B1.1 | gap | I'll call you as soon as I ___ at the station. (arrive) | ",
+  "src": "built-in",
+  "point": "fut_time_clause",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "arrive",
+     "have arrived",
+     "'ve arrived"
+    ]
+   ]
+  },
+  "item": {
+   "id": "cf-B11-3b-r3",
+   "skill": "cond_first",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I'll call you as soon as I ___ at the station. (arrive)",
+   "answers": [
+    [
+     "arrive",
+     "have arrived",
+     "'ve arrived"
+    ]
+   ],
+   "why": "After *as soon as, when* and *before* we use the present simple for the future.",
+   "hints": [
+    [
+     "will",
+     "After *as soon as* we use the present simple: *... as soon as I arrive.*",
+     "Pēc *as soon as* lieto Present Simple: ... *as soon as I arrive*."
+    ]
+   ],
+   "why_lv": "Pēc *as soon as, when* un *before* nākotnei lieto Present Simple.",
+   "answer_notes": [
+    [
+     "have arrived",
+     "Correct too: *have arrived* = after you have arrived. Not *will* after *when / as soon as*.",
+     "Arī pareizi: *have arrived* = kad būsi ieradies. Pēc *when / as soon as* nelieto *will*."
+    ]
+   ],
+   "d": 3.4,
+   "scaffold": 1,
+   "err": [
+    "TIME-CLAUSE"
+   ],
+   "role": "use",
+   "point": "fut_time_clause",
+   "src": "built-in"
+  }
+ },
+ "r22-013": {
+  "hash": "e2668769eae3bd3b",
+  "gate_key": "cond_first | B1.1 | order | Put the words in order. | unless you hurry you will miss the train",
+  "src": "built-in",
+  "point": "c1_unless",
+  "key": {
+   "kind": "order",
+   "sentence": "unless you hurry you will miss the train",
+   "also": [
+    "you will miss the train unless you hurry"
+   ]
+  },
+  "item": {
+   "id": "cf-B11-3c",
+   "skill": "cond_first",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "sentence": "unless you hurry you will miss the train",
+   "answers": [
+    [
+     "unless you hurry you will miss the train",
+     "you will miss the train unless you hurry"
+    ]
+   ],
+   "why": "*Unless* means *if ... not*. After *unless* we use the present simple.",
+   "why_lv": "*Unless* nozīmē *if* ... *not*. Pēc *unless* lieto Present Simple.",
+   "d": 3.4,
+   "scaffold": 1,
+   "err": [
+    "TIME-CLAUSE"
+   ],
+   "role": "check",
+   "point": "c1_unless",
+   "src": "built-in"
+  }
+ },
+ "r22-014": {
+  "hash": "fb38af24516dd786",
+  "gate_key": "cond_first | B1.2 | text | Rewrite with unless: If you don't practise, you won't improve. | ",
+  "src": "built-in",
+  "point": "c1_unless",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Unless you practise, you won't improve.",
+     "Unless you practice, you won't improve.",
+     "You won't improve unless you practise.",
+     "You won't improve unless you practice.",
+     "You will not improve unless you practise.",
+     "You will not improve unless you practice."
+    ]
+   ]
+  },
+  "item": {
+   "id": "cf-B12-3a-r5",
+   "skill": "cond_first",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with unless: If you don't practise, you won't improve.",
+   "answers": [
+    [
+     "Unless you practise, you won't improve.",
+     "Unless you practice, you won't improve.",
+     "You won't improve unless you practise.",
+     "You won't improve unless you practice.",
+     "You will not improve unless you practise.",
+     "You will not improve unless you practice."
+    ]
+   ],
+   "why": "*Unless* means *if not*. The unless-clause can come before or after the main clause.",
+   "hints": [
+    [
+     "unless you don't",
+     "*Unless* already means *if ... not*, so the verb after it is normally positive: *Unless you practise, ...*",
+     "*Unless* jau nozīmē *if ... not*, tāpēc darbības vārds aiz tā parasti ir apgalvojošā formā: *Unless you practise*, ..."
+    ]
+   ],
+   "why_lv": "*Unless* nozīmē *if not*. Palīgteikums ar *unless* var būt pirms vai pēc virsteikuma.",
+   "d": 4.4,
+   "scaffold": 2,
+   "err": [
+    "TIME-CLAUSE"
+   ],
+   "role": "use",
+   "point": "c1_unless",
+   "src": "built-in"
+  }
+ },
+ "r22-015": {
+  "hash": "ce87c89995763354",
+  "gate_key": "cond_second | B1.1 | mcq | Which sentence is correct? | If I were you, I would talk to a few bakers first.",
+  "src": "built-in",
+  "point": "c2_were",
+  "key": {
+   "kind": "mcq",
+   "correct": "If I were you, I would talk to a few bakers first.",
+   "wrong": [
+    "If I am you, I will talk to a few bakers first.",
+    "If I would be you, I talk to a few bakers first.",
+    "If I was you, I will talk to a few bakers first."
+   ]
+  },
+  "item": {
+   "id": "cs-B11-5a-r2",
+   "skill": "cond_second",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "correct": "If I were you, I would talk to a few bakers first.",
+   "wrong": [
+    "If I am you, I will talk to a few bakers first.",
+    "If I would be you, I talk to a few bakers first.",
+    "If I was you, I will talk to a few bakers first."
+   ],
+   "why": "For advice we say: *If I were you, I would* + base verb.",
+   "wrong_why": [],
+   "why_lv": "Padomam saka: *If I were you, I would* + pamatforma.",
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [
+    "IF-WOULD"
+   ],
+   "role": "check",
+   "point": "c2_were",
+   "src": "built-in"
+  }
+ },
+ "r22-016": {
+  "hash": "b89e61fe1d806b89",
+  "gate_key": "rep_statements | B1.1 | mcq | Last night Anna said: 'I am tired.' Now she feels fine. → Anna said she ___ tired. | was",
+  "src": "built-in",
+  "point": "rep_backshift",
+  "key": {
+   "kind": "mcq",
+   "correct": "was",
+   "wrong": [
+    "is",
+    "am",
+    "will be"
+   ]
+  },
+  "item": {
+   "id": "rs-B11-1a-r4",
+   "skill": "rep_statements",
+   "level": "B1.1",
+   "bloom": 1,
+   "kind": "mcq",
+   "q": "Last night Anna said: 'I am tired.' Now she feels fine. → Anna said she ___ tired.",
+   "correct": "was",
+   "wrong": [
+    "is",
+    "am",
+    "will be"
+   ],
+   "why": "In reported speech the verb usually goes one step back in time: *am / is → was.*",
+   "wrong_why": {
+    "is": "*Is* can stay when the information is still true now, but this task asks you to move the verb one step back: *was*.",
+    "am": "*Am* agrees with *I*, not *she*.",
+    "will be": "This changes the statement to a future meaning; it does not backshift *am*."
+   },
+   "why_lv": "Netiešajā runā darbības vārds parasti iet vienu soli atpakaļ laikā: *am / is → was*.",
+   "wrong_why_lv": {
+    "is": "*Is* var saglabāt, ja informācija joprojām ir aktuāla, bet šajā uzdevumā jāveic laiku saskaņošana uz *was*.",
+    "am": "*Am* lieto ar *I*, nevis *she*.",
+    "will be": "Tas maina nozīmi uz nākotni, nevis saskaņo *am* pagātnē."
+   },
+   "d": 3,
+   "scaffold": 0,
+   "err": [
+    "BACKSHIFT",
+    "SAY-TELL"
+   ],
+   "role": "check",
+   "point": "rep_backshift",
+   "src": "built-in"
+  }
+ },
+ "r22-017": {
+  "hash": "a0040fb13c859bb6",
+  "gate_key": "ind_polite | B1.2 | mcq | Choose the correct word: Do you know ___ the shop is open on Sundays? | if",
+  "src": "built-in",
+  "point": "iq_yn",
+  "key": {
+   "kind": "mcq",
+   "correct": "if",
+   "wrong": [
+    "what",
+    "where is",
+    "do"
+   ]
+  },
+  "item": {
+   "id": "ip-B12-1a",
+   "skill": "ind_polite",
+   "level": "B1.2",
+   "bloom": 1,
+   "kind": "mcq",
+   "q": "Choose the correct word: Do you know ___ the shop is open on Sundays?",
+   "correct": "if",
+   "wrong": [
+    "what",
+    "where is",
+    "do"
+   ],
+   "why": "For a yes/no question inside another question we use *if* or *whether.*",
+   "wrong_why": [],
+   "why_lv": "Jā/nē jautājumam citā jautājumā lieto *if* vai *whether*.",
+   "practice_only": true,
+   "d": 4,
+   "scaffold": 0,
+   "err": [
+    "Q-ORDER",
+    "IND-YESNO"
+   ],
+   "role": "learn",
+   "point": "iq_yn",
+   "src": "built-in"
+  }
+ },
+ "r22-018": {
+  "hash": "aa81a5a277aa9142",
+  "gate_key": "present_perfect_continuous | B1.2 | match | Compare what each sentence focuses on. | I have painted the wall. It is finished. = Completion of one wall. ; I have been painting the wall for an hour. = The duration of the painting activity. ; I have painted three walls today. = The number of completed walls.",
+  "src": "built-in",
+  "point": "pp_ppc",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "I have painted the wall. It is finished.",
+     "Completion of one wall."
+    ],
+    [
+     "I have been painting the wall for an hour.",
+     "The duration of the painting activity."
+    ],
+    [
+     "I have painted three walls today.",
+     "The number of completed walls."
+    ]
+   ]
+  },
+  "item": {
+   "id": "var-ppc-b12-match-01-r2",
+   "skill": "present_perfect_continuous",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "match",
+   "q": "Compare what each sentence focuses on.",
+   "why": "The simple form can focus on completion or quantity. The continuous form focuses on the activity and its duration; it does not by itself say the wall is finished.",
+   "pairs": [
+    [
+     "I have painted the wall. It is finished.",
+     "Completion of one wall."
+    ],
+    [
+     "I have been painting the wall for an hour.",
+     "The duration of the painting activity."
+    ],
+    [
+     "I have painted three walls today.",
+     "The number of completed walls."
+    ]
+   ],
+   "why_lv": "Simple forma var uzsvērt pabeigšanu vai daudzumu. Continuous forma uzsver darbību un tās ilgumu; tā pati par sevi nenorāda, ka siena ir pabeigta.",
+   "d": 4.6,
+   "scaffold": 0,
+   "err": [
+    "DURATION"
+   ],
+   "role": "learn",
+   "point": "pp_ppc",
+   "src": "built-in"
+  }
+ },
+ "r22-019": {
+  "hash": "3f4a529817808836",
+  "gate_key": "cond_zero | B1.1 | gap | Unless you ___ it regularly, the plant ___ . (water / die) | ",
+  "src": "b1-cond-rep-1.csv:27",
+  "point": "c1_unless",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "water"
+    ],
+    [
+     "dies"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0720",
+   "skill": "cond_zero",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Unless you ___ it regularly, the plant ___ . (water / die)",
+   "why": "General truths and rules: Present Simple in both parts. *When* can replace *if*.",
+   "why_lv": "Vispārīgas patiesības un noteikumi: abās daļās Present Simple. *When* var aizstāt *if*.",
+   "answers": [
+    [
+     "water"
+    ],
+    [
+     "dies"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c1_unless",
+   "src": "b1-cond-rep-1.csv:27"
+  }
+ },
+ "r22-020": {
+  "hash": "0f4667829ff39e07",
+  "gate_key": "cond_first | B1.1 | gap | We ___ the match if the rain ___ . | ",
+  "src": "b1-cond-rep-1.csv:53",
+  "point": "c1",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "will cancel"
+    ],
+    [
+     "doesn't stop"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0746",
+   "skill": "cond_first",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We ___ the match if the rain ___ .",
+   "why": "Possible future: *if / unless* + Present Simple, *will* + base verb. In this *if*-part use the Present Simple, not *will*.",
+   "why_lv": "Iespējama nākotne: *if / unless* + Present Simple, *will* + pamatforma. Šajā *if* daļā lieto Present Simple, nevis *will*.",
+   "answers": [
+    [
+     "will cancel"
+    ],
+    [
+     "doesn't stop"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "will cancel",
+    "doesn't stop",
+    "would cancel",
+    "won't stop"
+   ],
+   "role": "check",
+   "point": "c1",
+   "src": "b1-cond-rep-1.csv:53"
+  }
+ },
+ "r22-021": {
+  "hash": "28b47f282ca6acf5",
+  "gate_key": "cond_second | B1.1 | order | Put the words in order. | if i had more free time i would learn to play the piano",
+  "src": "b1-cond-rep-1.csv:77",
+  "point": "c2",
+  "key": {
+   "kind": "order",
+   "sentence": "if i had more free time i would learn to play the piano",
+   "also": [
+    "i would learn to play the piano if i had more free time"
+   ]
+  },
+  "item": {
+   "id": "c-0770",
+   "skill": "cond_second",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*If* + Past Simple, *would* + base verb: an unreal or unlikely situation.",
+   "why_lv": "*If* + Past Simple, *would* + pamatforma: nereāla vai maz *ticama* situācija.",
+   "sentence": "if i had more free time i would learn to play the piano",
+   "answers": [
+    [
+     "if i had more free time i would learn to play the piano",
+     "i would learn to play the piano if i had more free time"
+    ]
+   ],
+   "role": "check",
+   "point": "c2",
+   "src": "b1-cond-rep-1.csv:77"
+  }
+ },
+ "r22-022": {
+  "hash": "c8f5c9f22035493d",
+  "gate_key": "cond_third | B1.2 | order | Put the words in order. | if it hadn't rained we would have gone to the beach",
+  "src": "b1-cond-rep-1.csv:115",
+  "point": "c3",
+  "key": {
+   "kind": "order",
+   "sentence": "if it hadn't rained we would have gone to the beach",
+   "also": [
+    "we would have gone to the beach if it hadn't rained"
+   ]
+  },
+  "item": {
+   "id": "c-0808",
+   "skill": "cond_third",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*If* + *had* + 3. form, *would have* + 3. form: an imagined past.",
+   "why_lv": "*If + had* + 3. forma, *would have* + 3. forma: iedomāta pagātne.",
+   "sentence": "if it hadn't rained we would have gone to the beach",
+   "answers": [
+    [
+     "if it hadn't rained we would have gone to the beach",
+     "we would have gone to the beach if it hadn't rained"
+    ]
+   ],
+   "role": "check",
+   "point": "c3",
+   "src": "b1-cond-rep-1.csv:115"
+  }
+ },
+ "r22-023": {
+  "hash": "0b99e081b1731774",
+  "gate_key": "cond_third | B1.2 | text | Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match. | ",
+  "src": "b1-cond-rep-1.csv:137",
+  "point": "c3",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If he had practised, he wouldn't have lost the match.",
+     "If he had practised, he would not have lost the match.",
+     "If he had practiced, he wouldn't have lost the match.",
+     "If he had practiced, he would not have lost the match.",
+     "he wouldn't have lost the match if he had practised.",
+     "he would not have lost the match if he had practised.",
+     "he wouldn't have lost the match if he had practiced.",
+     "he would not have lost the match if he had practiced."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0830",
+   "skill": "cond_third",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match.",
+   "why": "Imagined past: *if* + *had* + 3. form, *would have* + 3. form. It shows regret or a different result.",
+   "why_lv": "Iedomāta pagātne: *if + had* + 3. forma, *would have* + 3. forma. Tas parāda nožēlu vai *citu* rezultātu.",
+   "answers": [
+    [
+     "If he had practised, he wouldn't have lost the match.",
+     "If he had practised, he would not have lost the match.",
+     "If he had practiced, he wouldn't have lost the match.",
+     "If he had practiced, he would not have lost the match.",
+     "he wouldn't have lost the match if he had practised.",
+     "he would not have lost the match if he had practised.",
+     "he wouldn't have lost the match if he had practiced.",
+     "he would not have lost the match if he had practiced."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "b1-cond-rep-1.csv:137"
+  }
+ },
+ "r22-024": {
+  "hash": "542b32008b253cd5",
+  "gate_key": "rep_statements | B1.2 | gap | 'I can help you.' → He told me ___. | ",
+  "src": "b1-cond-rep-1.csv:171",
+  "point": "rep_backshift",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "he could help me",
+     "that he could help me"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0864",
+   "skill": "rep_statements",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "'I can help you.' → He told me ___.",
+   "why": "After a past reporting verb (*said, told, asked*) the tense goes one step back (*am → was, will → would, have done → had done*). This is always correct. While something is still true, the present is also heard in everyday English, but here we practise the rule.",
+   "why_lv": "Pēc atstāstījuma darbības vārda pagātnē (*said, told, asked*) laiks iet soli atpakaļ (*am → was, will → would, have done → had done*). Tas vienmēr ir pareizi. Kamēr kaut kas joprojām ir patiess, sarunvalodā dzird arī tagadni, bet šeit mēs trenējam likumu.",
+   "answers": [
+    [
+     "he could help me",
+     "that he could help me"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_backshift",
+   "src": "b1-cond-rep-1.csv:171"
+  }
+ },
+ "r22-025": {
+  "hash": "e6c2ef9b3ba531be",
+  "gate_key": "rep_questions | B1.2 | order | Put the words in order. | he asked if i could help him with the bags",
+  "src": "b1-cond-rep-1.csv:183",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "order",
+   "sentence": "he asked if i could help him with the bags",
+   "also": [
+    "i asked if he could help him with the bags"
+   ]
+  },
+  "item": {
+   "id": "c-0876",
+   "skill": "rep_questions",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Reported question: normal word order, tense one step back, *if / whether* for yes/no, no question mark.",
+   "why_lv": "Netiešais jautājums: parastā vārdu secība, laiks vienu soli atpakaļ, *if / whether* jā/nē jautājumiem, bez jautājuma zīmes.",
+   "sentence": "he asked if i could help him with the bags",
+   "answers": [
+    [
+     "he asked if i could help him with the bags",
+     "i asked if he could help him with the bags"
+    ]
+   ],
+   "role": "check",
+   "point": "rep_q_yn",
+   "src": "b1-cond-rep-1.csv:183"
+  }
+ },
+ "r22-026": {
+  "hash": "aeea2ba2bb1fb461",
+  "gate_key": "rep_questions | B1.2 | order | Put the words in order. | my mother asked me why i was so late",
+  "src": "b1-cond-rep-1.csv:187",
+  "point": "rep_q_wh",
+  "key": {
+   "kind": "order",
+   "sentence": "my mother asked me why i was so late",
+   "also": []
+  },
+  "item": {
+   "id": "c-0880",
+   "skill": "rep_questions",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Reported question: normal word order, tense one step back, *if / whether* for yes/no, no question mark.",
+   "why_lv": "Netiešais jautājums: parastā vārdu secība, laiks vienu soli atpakaļ, *if / whether* jā/nē jautājumiem, bez jautājuma zīmes.",
+   "sentence": "my mother asked me why i was so late",
+   "answers": [
+    [
+     "my mother asked me why i was so late"
+    ]
+   ],
+   "role": "check",
+   "point": "rep_q_wh",
+   "src": "b1-cond-rep-1.csv:187"
+  }
+ },
+ "r22-027": {
+  "hash": "06d4d5da0f500b8f",
+  "gate_key": "rep_questions | B1.2 | mcq | Choose the correct option: She asked me where I ___ . | lived",
+  "src": "b1-cond-rep-1.csv:214",
+  "point": "rep_q_wh",
+  "key": {
+   "kind": "mcq",
+   "correct": "lived",
+   "wrong": [
+    "did I live",
+    "do I live",
+    "was I living"
+   ]
+  },
+  "item": {
+   "id": "c-0907",
+   "skill": "rep_questions",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: She asked me where I ___ .",
+   "why": "In a reported question the word order is normal and *do / does / did* disappear.",
+   "why_lv": "Netiešajā jautājumā ir parastā vārdu secība, un *do / does / did* pazūd.",
+   "correct": "lived",
+   "wrong": [
+    "did I live",
+    "do I live",
+    "was I living"
+   ],
+   "wrong_why": [],
+   "practice_only": true,
+   "role": "learn",
+   "point": "rep_q_wh",
+   "src": "b1-cond-rep-1.csv:214"
+  }
+ },
+ "r22-028": {
+  "hash": "133c81b03aec6c82",
+  "gate_key": "ind_polite | B1.2 | gap | Do you know ___ she lives? | ",
+  "src": "b1-cond-rep-1.csv:232",
+  "point": "iq_wh",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "where"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0925",
+   "skill": "ind_polite",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Do you know ___ she lives?",
+   "why": "The question word starts the indirect question, then statement order: *where she lives*.",
+   "why_lv": "Jautājamais vārds sāk netiešo jautājumu, tad teikuma vārdu secība: *where she lives*.",
+   "answers": [
+    [
+     "where"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "where",
+    "that",
+    "did"
+   ],
+   "practice_only": true,
+   "role": "learn",
+   "point": "iq_wh",
+   "src": "b1-cond-rep-1.csv:232"
+  }
+ },
+ "r22-029": {
+  "hash": "c7518436c96a642b",
+  "gate_key": "used_to | B1.1 | text | Make it negative with didn't use to: We used to have a car. | ",
+  "src": "b1-new-1.csv:34",
+  "point": "used_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We didn't use to have a car.",
+     "We did not use to have a car."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0976",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make it negative with didn't use to: We used to have a car.",
+   "why": "Questions and negatives: *did / didn't* + *use to* (no *-d*): *Did you use to…? I didn't use to…*",
+   "why_lv": "Jautājumos un noliegumos: *did / didn't + use to* (bez *-d*): *Did you use to*…? *I didn't use to*…",
+   "answers": [
+    [
+     "We didn't use to have a car.",
+     "We did not use to have a car."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "b1-new-1.csv:34"
+  }
+ },
+ "r22-030": {
+  "hash": "6c7ef9189e98ffe2",
+  "gate_key": "used_to | B1.1 | text | Make the sentence negative: She used to play tennis. | ",
+  "src": "b1-new-1.csv:35",
+  "point": "used_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "She didn't use to play tennis.",
+     "She did not use to play tennis.",
+     "She never used to play tennis."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0977",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make the sentence negative: She used to play tennis.",
+   "why": "Questions and negatives: *did / didn't* + *use to* (no *-d*): *Did you use to…? I didn't use to…*",
+   "why_lv": "Jautājumos un noliegumos: *did / didn't + use to* (bez *-d*): *Did you use to*…? *I didn't use to*…",
+   "answers": [
+    [
+     "She didn't use to play tennis.",
+     "She did not use to play tennis.",
+     "She never used to play tennis."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "b1-new-1.csv:35"
+  }
+ },
+ "r22-031": {
+  "hash": "25d613511c13c9be",
+  "gate_key": "articles | B1.2 | order | Put the words in order. | what a lovely surprise to see you here",
+  "src": "b1-new-1.csv:46",
+  "point": "a_an",
+  "key": {
+   "kind": "order",
+   "sentence": "what a lovely surprise to see you here",
+   "also": []
+  },
+  "item": {
+   "id": "c-0988",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a / an* = one of many or the first time. *the* = known or the only one. Names of most cities and countries have no article.",
+   "why_lv": "*a / an* = viens no daudziem vai pirmoreiz. *the* = zināms vai vienīgais. Lielākajai daļai pilsētu un valstu nosaukumu artikula nav.",
+   "sentence": "what a lovely surprise to see you here",
+   "answers": [
+    [
+     "what a lovely surprise to see you here"
+    ]
+   ],
+   "role": "check",
+   "point": "a_an",
+   "src": "b1-new-1.csv:46"
+  }
+ },
+ "r22-032": {
+  "hash": "5f094fc131273d81",
+  "gate_key": "quantity | B1.1 | mcq | Which sentence is correct? | There is little traffic at night, so the drive is quick.",
+  "src": "b1-new-1.csv:102",
+  "point": "few_little",
+  "key": {
+   "kind": "mcq",
+   "correct": "There is little traffic at night, so the drive is quick.",
+   "wrong": [
+    "There are little traffic at night, so the drive is quick.",
+    "There is few traffic at night, so the drive is quick.",
+    "There is a few traffic at night, so the drive is quick."
+   ]
+  },
+  "item": {
+   "id": "c-1044",
+   "skill": "quantity",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "*little* + uncountable noun = almost no: *very little time*.",
+   "why_lv": "*little* + neskaitāms lietvārds = gandrīz *nemaz*: *very little time*.",
+   "correct": "There is little traffic at night, so the drive is quick.",
+   "wrong": [
+    "There are little traffic at night, so the drive is quick.",
+    "There is few traffic at night, so the drive is quick.",
+    "There is a few traffic at night, so the drive is quick."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "few_little",
+   "src": "b1-new-1.csv:102"
+  }
+ },
+ "r22-033": {
+  "hash": "7ca07ba475c3ef32",
+  "gate_key": "relative_clauses | B1.2 | text | Join the two sentences: I met a man. His dog can open doors. | ",
+  "src": "b1-new-2.csv:40",
+  "point": "rel_where_whose",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I met a man whose dog can open doors."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1090",
+   "skill": "relative_clauses",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the two sentences: I met a man. His dog can open doors.",
+   "why": "*whose* = belongs to: *a man whose dog can open doors*.",
+   "why_lv": "*whose* = kam pieder: *a man whose dog can open doors*.",
+   "answers": [
+    [
+     "I met a man whose dog can open doors."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rel_where_whose",
+   "src": "b1-new-2.csv:40"
+  }
+ },
+ "r22-034": {
+  "hash": "eb9ea76352e96d42",
+  "gate_key": "question_tags | B1.1 | text | Add a short question at the end to check you are right: You haven't seen Tom. | ",
+  "src": "b1-new-3.csv:44",
+  "point": "tag_basic",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "You haven't seen Tom, have you?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1170",
+   "skill": "question_tags",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Add a short question at the end to check you are right: You haven't seen Tom.",
+   "why": "Add a tag: the same auxiliary and subject (*it, she, they*), the opposite meaning. Present Simple: *do / does*. Past Simple: *did*.",
+   "why_lv": "Pievieno *tag*: tas pats palīgdarbības vārds un teik. priekšmets (*it, she, they*), pretējs *apgalvojums*. Present Simple: *do / does*. Past Simple: *did*.",
+   "answers": [
+    [
+     "You haven't seen Tom, have you?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "tag_basic",
+   "src": "b1-new-3.csv:44"
+  }
+ },
+ "r22-035": {
+  "hash": "34f58dfb4cb476f6",
+  "gate_key": "subject_object_q | B1.1 | gap | Who ___ this beautiful picture? Picasso painted it. | ",
+  "src": "b1-new-3.csv:63",
+  "point": "q_subject",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "painted"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1189",
+   "skill": "subject_object_q",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Who ___ this beautiful picture? Picasso painted it.",
+   "why": "Subject question (*Who called?*): no *did / does*. Object question (*Who did you call?*): *did / does* + subject + base verb.",
+   "why_lv": "Jautājums par teikuma priekšmetu (*Who called*?): bez *did / does*. Jautājums par papildinātāju (*Who did you call*?): *did / does* + teik. priekšmets + pamatforma.",
+   "answers": [
+    [
+     "painted"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "painted",
+    "paints",
+    "was painted"
+   ],
+   "role": "check",
+   "point": "q_subject",
+   "src": "b1-new-3.csv:63"
+  }
+ },
+ "r22-036": {
+  "hash": "231bc31bd5de7767",
+  "gate_key": "subject_object_q | B1.1 | gap | Who ___ the last piece of cake? (eat) | ",
+  "src": "b1-new-3.csv:69",
+  "point": "q_subject",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "ate"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1195",
+   "skill": "subject_object_q",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Who ___ the last piece of cake? (eat)",
+   "why": "Subject question (*Who called?*): no *did / does*. Object question (*Who did you call?*): *did / does* + subject + base verb.",
+   "why_lv": "Jautājums par teikuma priekšmetu (*Who called*?): bez *did / does*. Jautājums par papildinātāju (*Who did you call*?): *did / does* + teik. priekšmets + pamatforma.",
+   "answers": [
+    [
+     "ate"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_subject",
+   "src": "b1-new-3.csv:69"
+  }
+ },
+ "r22-037": {
+  "hash": "b456f4fde7e7a062",
+  "gate_key": "verb_patterns | B1.1 | gap | Before ___ the house, check the windows. | ",
+  "src": "b1-new-3.csv:115",
+  "point": "vp_prep_ing",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "leaving"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1241",
+   "skill": "verb_patterns",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Before ___ the house, check the windows.",
+   "why": "After a preposition: *-ing*: *thank you for helping, good at solving, before leaving*.",
+   "why_lv": "Pēc prievārda: *-ing*: *thank you for helping, good at solving, before leaving*.",
+   "answers": [
+    [
+     "leaving"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "leaving",
+    "to leave",
+    "leave"
+   ],
+   "role": "check",
+   "point": "vp_prep_ing",
+   "src": "b1-new-3.csv:115"
+  }
+ },
+ "r22-038": {
+  "hash": "98deb9fb06f9e71f",
+  "gate_key": "verb_patterns | B1.2 | gap | I'm thinking of ___ jobs next year. | ",
+  "src": "b1-new-3.csv:116",
+  "point": "vp_prep_ing",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "changing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1242",
+   "skill": "verb_patterns",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I'm thinking of ___ jobs next year.",
+   "why": "After a preposition: *-ing*: *thank you for helping, good at solving, before leaving*.",
+   "why_lv": "Pēc prievārda: *-ing*: *thank you for helping, good at solving, before leaving*.",
+   "answers": [
+    [
+     "changing"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "changing",
+    "to change",
+    "change"
+   ],
+   "role": "check",
+   "point": "vp_prep_ing",
+   "src": "b1-new-3.csv:116"
+  }
+ },
+ "r22-039": {
+  "hash": "f893b716bc5d24f3",
+  "gate_key": "more_modals | B1.1 | order | Put the words in order. | she may not be at home today",
+  "src": "b1-new-4.csv:3",
+  "point": "deduction",
+  "key": {
+   "kind": "order",
+   "sentence": "she may not be at home today",
+   "also": [
+    "today she may not be at home"
+   ]
+  },
+  "item": {
+   "id": "c-1286",
+   "skill": "more_modals",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*might / may* + base verb (no *to*) = possible: *She might be late.*",
+   "why_lv": "*might / may* + pamatforma (bez to) = iespējams: *She might be late.*",
+   "sentence": "she may not be at home today",
+   "answers": [
+    [
+     "she may not be at home today",
+     "today she may not be at home"
+    ]
+   ],
+   "role": "check",
+   "point": "deduction",
+   "src": "b1-new-4.csv:3"
+  }
+ },
+ "r22-040": {
+  "hash": "03f793b907e7eb53",
+  "gate_key": "more_modals | B1.1 | gap | Visitors aren't ___ to take photos here. | ",
+  "src": "b1-new-4.csv:13",
+  "point": "allowed_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "allowed"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1296",
+   "skill": "more_modals",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Visitors aren't ___ to take photos here.",
+   "why": "*be allowed to* = permission: *Visitors aren't allowed to take photos.*",
+   "why_lv": "*be allowed to* = atļauja: *Visitors aren't allowed to take photos.*",
+   "answers": [
+    [
+     "allowed"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "allowed",
+    "allow",
+    "permit"
+   ],
+   "role": "check",
+   "point": "allowed_to",
+   "src": "b1-new-4.csv:13"
+  }
+ },
+ "r22-041": {
+  "hash": "5c9a3152ce7bc050",
+  "gate_key": "passive_modals | B1.1 | gap | Dinner will ___ served at eight. | ",
+  "src": "b1-new-4.csv:58",
+  "point": "pas_will",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "be"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1341",
+   "skill": "passive_modals",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Dinner will ___ served at eight.",
+   "why": "modal + *be* + 3. form: *must be signed, can be bought*. Past: modal + *have been* + 3. form: *should have been closed*.",
+   "why_lv": "modālais darbības vārds + *be* + 3. forma: *must be signed, can be bought*. Pagātne: modālais darbības vārds + *have been* + 3. forma: *should have been closed*.",
+   "answers": [
+    [
+     "be"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "be",
+    "been",
+    "is"
+   ],
+   "role": "check",
+   "point": "pas_will",
+   "src": "b1-new-4.csv:58"
+  }
+ },
+ "r22-042": {
+  "hash": "d3b2be20b0e0ecf3",
+  "gate_key": "causative | B1.1 | order | Put the words in order. | we are having the kitchen painted next week",
+  "src": "b1-new-4.csv:93",
+  "point": "caus_have",
+  "key": {
+   "kind": "order",
+   "sentence": "we are having the kitchen painted next week",
+   "also": [
+    "next week we are having the kitchen painted"
+   ]
+  },
+  "item": {
+   "id": "c-1376",
+   "skill": "causative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*have* + object + 3. form: someone does it for us: *We are having the kitchen painted.* *get* is more informal.",
+   "why_lv": "*have* + papildinātājs + 3. forma: kāds to dara mūsu vietā: *We are having the kitchen painted.* *get* ir sarunvalodā.",
+   "sentence": "we are having the kitchen painted next week",
+   "answers": [
+    [
+     "we are having the kitchen painted next week",
+     "next week we are having the kitchen painted"
+    ]
+   ],
+   "role": "check",
+   "point": "caus_have",
+   "src": "b1-new-4.csv:93"
+  }
+ },
+ "r22-043": {
+  "hash": "eddad4a8753b54e9",
+  "gate_key": "causative | B1.1 | gap | They are ___ the house painted. | ",
+  "src": "b1-new-4.csv:102",
+  "point": "caus_have",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "having"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1385",
+   "skill": "causative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "They are ___ the house painted.",
+   "why": "*have* + object + 3. form: someone does it for us: *They are having the house painted.* *get* is more informal.",
+   "why_lv": "*have* + papildinātājs + 3. forma: kāds to dara mūsu vietā: *They are having the house painted.* *get* ir sarunvalodā.",
+   "answers": [
+    [
+     "having"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "having",
+    "have",
+    "had"
+   ],
+   "role": "check",
+   "point": "caus_have",
+   "src": "b1-new-4.csv:102"
+  }
+ },
+ "r22-044": {
+  "hash": "63a1df03266a3dfe",
+  "gate_key": "causative | B1.2 | match | Match each sentence with its meaning. | She painted the room. = She did the work herself. ; She had the room painted. = A painter did the work for her. ; She had her bag stolen. = A thief took her bag.",
+  "src": "b1-new-4.csv:132",
+  "point": "caus_have",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "She painted the room.",
+     "She did the work herself."
+    ],
+    [
+     "She had the room painted.",
+     "A painter did the work for her."
+    ],
+    [
+     "She had her bag stolen.",
+     "A thief took her bag."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1415",
+   "skill": "causative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "why": "*have* + object + 3. form: someone does it for us: *She had the room painted.* *get* is more informal.",
+   "why_lv": "*have* + papildinātājs + 3. forma: kāds to dara mūsu vietā: *She had the room painted.* *get* ir sarunvalodā.",
+   "pairs": [
+    [
+     "She painted the room.",
+     "She did the work herself."
+    ],
+    [
+     "She had the room painted.",
+     "A painter did the work for her."
+    ],
+    [
+     "She had her bag stolen.",
+     "A thief took her bag."
+    ]
+   ],
+   "role": "learn",
+   "point": "caus_have",
+   "src": "b1-new-4.csv:132"
+  }
+ },
+ "r22-045": {
+  "hash": "7d9f3e2c0fd97212",
+  "gate_key": "two_objects | B1.1 | order | Put the words in order. | she explained the problem to me",
+  "src": "b1-new-4.csv:137",
+  "point": "two_obj_explain",
+  "key": {
+   "kind": "order",
+   "sentence": "she explained the problem to me",
+   "also": []
+  },
+  "item": {
+   "id": "c-1420",
+   "skill": "two_objects",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*give someone something* = *give something to someone*. *to*: give, send, show, tell, lend. *for*: buy, make, cook. *explain, suggest, describe*: thing first, then *to*: *she explained the problem to me*.",
+   "why_lv": "*give someone something = give something to someone*. *to*: *give, send, show, tell, lend*. *for*: *buy, make, cook*. *explain, suggest, describe*: vispirms lieta, tad *to*: *she explained the problem to me*.",
+   "sentence": "she explained the problem to me",
+   "answers": [
+    [
+     "she explained the problem to me"
+    ]
+   ],
+   "role": "check",
+   "point": "two_obj_explain",
+   "src": "b1-new-4.csv:137"
+  }
+ },
+ "r22-046": {
+  "hash": "8d7915729b680ae7",
+  "gate_key": "adj_ed_ing | B1.1 | gap | She was ___ after running ten kilometres. | ",
+  "src": "b1-new-4.csv:185",
+  "point": "eding",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "exhausted"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1468",
+   "skill": "adj_ed_ing",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "She was ___ after running ten kilometres.",
+   "why": "*-ing* = what causes the feeling: *running ten kilometres is exhausting*. *-ed* = how a person feels: *she was exhausted*.",
+   "why_lv": "*-ing* = kas izraisa sajūtu: *running ten kilometres is exhausting*. *-ed* = kā cilvēks jūtas: *she was exhausted*.",
+   "answers": [
+    [
+     "exhausted"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "exhausted",
+    "exhausting",
+    "tiring"
+   ],
+   "role": "check",
+   "point": "eding",
+   "src": "b1-new-4.csv:185"
+  }
+ },
+ "r22-047": {
+  "hash": "4ec1bdb89bc292e0",
+  "gate_key": "adj_order | B1.2 | order | Put the words in order. | i found a lovely little wooden box",
+  "src": "b1-new-5.csv:9",
+  "point": "adj_order",
+  "key": {
+   "kind": "order",
+   "sentence": "i found a lovely little wooden box",
+   "also": []
+  },
+  "item": {
+   "id": "c-1505",
+   "skill": "adj_order",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Opinion, size, age, shape, colour, origin, material, then the noun: *a lovely little wooden box*.",
+   "why_lv": "Viedoklis, izmērs, vecums, forma, krāsa, izcelsme, materiāls, tad lietvārds: *a lovely little wooden box*.",
+   "sentence": "i found a lovely little wooden box",
+   "answers": [
+    [
+     "i found a lovely little wooden box"
+    ]
+   ],
+   "role": "check",
+   "point": "adj_order",
+   "src": "b1-new-5.csv:9"
+  }
+ },
+ "r22-048": {
+  "hash": "eab3b296312b5a7a",
+  "gate_key": "so_such | B1.2 | gap | Complete with *so* or *such*: I was ___ surprised that I couldn't speak. | ",
+  "src": "b1-new-5.csv:111",
+  "point": "so_that",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "so"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1607",
+   "skill": "so_such",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *so* or *such*: I was ___ surprised that I couldn't speak.",
+   "why": "*so* + adjective / adverb: *so surprised*. *such* + (*a*) + (adjective) + noun. *so much / so many* + noun. Result: *so / such ... that*: *I was so surprised that I couldn't speak*.",
+   "why_lv": "*so* + īpašības vārds / apstākļa vārds: *so surprised*. *such* + (*a*) + (īpašības vārds) + lietvārds. *so much / so many* + lietvārds. Sekas: *so / such* ... *that*: *I was so surprised that I couldn't speak*.",
+   "answers": [
+    [
+     "so"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "so_that",
+   "src": "b1-new-5.csv:111"
+  }
+ },
+ "r22-049": {
+  "hash": "c9baab321f894b44",
+  "gate_key": "indefinite_pronouns | B1.1 | order | Put the words in order. | i don't know anything about it",
+  "src": "b1-new-5.csv:138",
+  "point": "indef_neg",
+  "key": {
+   "kind": "order",
+   "sentence": "i don't know anything about it",
+   "also": []
+  },
+  "item": {
+   "id": "c-1634",
+   "skill": "indefinite_pronouns",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*some-* (positive), *any-* (questions, negatives), *no-* (already negative, no *not*), *every-* (all). They take a singular verb.",
+   "why_lv": "*some*- (apgalvojumā), *any*- (jautājumā, noliegumā), no- (jau ir noliegums, bez *not*), *every*- (*visi*). Tiem seko vienskaitļa darbības vārds.",
+   "sentence": "i don't know anything about it",
+   "answers": [
+    [
+     "i don't know anything about it"
+    ]
+   ],
+   "role": "check",
+   "point": "indef_neg",
+   "src": "b1-new-5.csv:138"
+  }
+ },
+ "r22-050": {
+  "hash": "cd91881d1c084d79",
+  "gate_key": "indefinite_pronouns | B1.1 | order | Put the words in order. | there was nothing in the fridge",
+  "src": "b1-new-5.csv:139",
+  "point": "indef_neg",
+  "key": {
+   "kind": "order",
+   "sentence": "there was nothing in the fridge",
+   "also": []
+  },
+  "item": {
+   "id": "c-1635",
+   "skill": "indefinite_pronouns",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*some-* (positive), *any-* (questions, negatives), *no-* (already negative, no *not*), *every-* (all). They take a singular verb.",
+   "why_lv": "*some*- (apgalvojumā), *any*- (jautājumā, noliegumā), no- (jau ir noliegums, bez *not*), *every*- (*visi*). Tiem seko vienskaitļa darbības vārds.",
+   "sentence": "there was nothing in the fridge",
+   "answers": [
+    [
+     "there was nothing in the fridge"
+    ]
+   ],
+   "role": "check",
+   "point": "indef_neg",
+   "src": "b1-new-5.csv:139"
+  }
+ },
+ "r22-051": {
+  "hash": "dd02b37b202c6632",
+  "gate_key": "indefinite_pronouns | B1.1 | gap | ___ was late. Everybody arrived on time. | ",
+  "src": "b1-new-5.csv:144",
+  "point": "indef_neg",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Nobody"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1640",
+   "skill": "indefinite_pronouns",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ was late. Everybody arrived on time.",
+   "why": "*some-* (positive), *any-* (questions, negatives), *no-* (already negative, no *not*), *every-* (all). They take a singular verb.",
+   "why_lv": "*some*- (apgalvojumā), *any*- (jautājumā, noliegumā), no- (jau ir noliegums, bez *not*), *every*- (*visi*). Tiem seko vienskaitļa darbības vārds.",
+   "answers": [
+    [
+     "Nobody"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "Nobody",
+    "Anybody",
+    "Anyone"
+   ],
+   "role": "check",
+   "point": "indef_neg",
+   "src": "b1-new-5.csv:144"
+  }
+ },
+ "r22-052": {
+  "hash": "6454f80bbc739496",
+  "gate_key": "present_simple_passive | B1.2 | gap | Nothing ___ without a reason in this company. | ",
+  "src": "b1-passives-1.csv:19",
+  "point": "pas_pres",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "is done"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1688",
+   "skill": "present_simple_passive",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Nothing ___ without a reason in this company.",
+   "why": "Passive: *is / are* + 3. form. The action matters more than who does it.",
+   "why_lv": "Ciešamā kārta: *is / are* + 3. forma. Darbība ir svarīgāka par darītāju.",
+   "answers": [
+    [
+     "is done"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "is done",
+    "does",
+    "is doing"
+   ],
+   "role": "check",
+   "point": "pas_pres",
+   "src": "b1-passives-1.csv:19"
+  }
+ },
+ "r22-053": {
+  "hash": "9489dcb2ebfebbc5",
+  "gate_key": "present_simple_passive | B1.2 | mcq | Choose the correct option: English ___ in many countries as a second language. | is spoken",
+  "src": "b1-passives-1.csv:35",
+  "point": "pas_pres",
+  "key": {
+   "kind": "mcq",
+   "correct": "is spoken",
+   "wrong": [
+    "speaks",
+    "is speaking",
+    "speaking"
+   ]
+  },
+  "item": {
+   "id": "c-1704",
+   "skill": "present_simple_passive",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: English ___ in many countries as a second language.",
+   "why": "Passive: *is / are* + 3. form; the subject is the thing that is done to.",
+   "why_lv": "Ciešamā kārta: *is / are* + 3. forma; teikuma priekšmets ir tas, ar ko darbību dara.",
+   "correct": "is spoken",
+   "wrong": [
+    "speaks",
+    "is speaking",
+    "speaking"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pas_pres",
+   "src": "b1-passives-1.csv:35"
+  }
+ },
+ "r22-054": {
+  "hash": "8c22cd3a61a1786a",
+  "gate_key": "past_simple_passive | B1.1 | order | Put the words in order. | my wallet was stolen while i was on the train",
+  "src": "b1-passives-1.csv:40",
+  "point": "pas_past",
+  "key": {
+   "kind": "order",
+   "sentence": "my wallet was stolen while i was on the train",
+   "also": [
+    "while i was on the train my wallet was stolen"
+   ]
+  },
+  "item": {
+   "id": "c-1709",
+   "skill": "past_simple_passive",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Past Simple passive: subject + *was / were* + 3. form (+ *by* ...).",
+   "why_lv": "Ciešamā kārta, Past Simple: teikuma priekšmets + *was / were* + 3. forma (+ *by* ...).",
+   "sentence": "my wallet was stolen while i was on the train",
+   "answers": [
+    [
+     "my wallet was stolen while i was on the train",
+     "while i was on the train my wallet was stolen"
+    ]
+   ],
+   "role": "check",
+   "point": "pas_past",
+   "src": "b1-passives-1.csv:40"
+  }
+ },
+ "r22-055": {
+  "hash": "36be39a48e304f56",
+  "gate_key": "future_passive | B1.1 | order | Put the words in order. | will the results be published online",
+  "src": "b1-passives-1.csv:147",
+  "point": "pas_will",
+  "key": {
+   "kind": "order",
+   "sentence": "will the results be published online",
+   "also": [
+    "the results will be published online"
+   ]
+  },
+  "item": {
+   "id": "c-1816",
+   "skill": "future_passive",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Future passive: subject + *will be* + 3. form. In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "Ciešamā kārta, *Future*: teikuma priekšmets + *will be* + 3. forma. Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "will the results be published online",
+   "answers": [
+    [
+     "will the results be published online",
+     "the results will be published online"
+    ]
+   ],
+   "role": "check",
+   "point": "pas_will",
+   "src": "b1-passives-1.csv:147"
+  }
+ },
+ "r22-056": {
+  "hash": "001d4e1ffa23f7f4",
+  "gate_key": "present_simple | B1.1 | order | Put the words in order. | how often does your sister call you",
+  "src": "b1-tenses-1.csv:11",
+  "point": "ps_negq",
+  "key": {
+   "kind": "order",
+   "sentence": "how often does your sister call you",
+   "also": []
+  },
+  "item": {
+   "id": "c-1855",
+   "skill": "present_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + verb (with *-s* after *he / she / it*) + the rest; questions and negatives use *do / does*.",
+   "why_lv": "Teikuma priekšmets + darbības vārds (ar *-s* aiz *he / she / it*) + pārējais; jautājumos un noliegumos lieto *do / does*.",
+   "sentence": "how often does your sister call you",
+   "answers": [
+    [
+     "how often does your sister call you"
+    ]
+   ],
+   "role": "check",
+   "point": "ps_negq",
+   "src": "b1-tenses-1.csv:11"
+  }
+ },
+ "r22-057": {
+  "hash": "c876dade4cd50db7",
+  "gate_key": "present_simple | B1.1 | gap | He never ___ his phone during a meeting because it ___ rude. | ",
+  "src": "b1-tenses-1.csv:14",
+  "point": "ps_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "uses"
+    ],
+    [
+     "is"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1858",
+   "skill": "present_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "He never ___ his phone during a meeting because it ___ rude.",
+   "why": "Habits, facts and timetables: Present Simple. *-s* after *he / she / it*; *do / does* in questions and negatives.",
+   "why_lv": "Ieradumi, fakti un saraksti: Present Simple. *-s* aiz *he / she / it; do / does* jautājumos un noliegumos.",
+   "answers": [
+    [
+     "uses"
+    ],
+    [
+     "is"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "uses",
+    "is",
+    "is using",
+    "was"
+   ],
+   "role": "check",
+   "point": "ps_form",
+   "src": "b1-tenses-1.csv:14"
+  }
+ },
+ "r22-058": {
+  "hash": "b3e2bd040136895b",
+  "gate_key": "present_simple | B1.1 | match | Match each sentence with its use. | The sun rises in the east. = a general truth ; I go to the gym on Tuesdays. = a habit ; The bus leaves at 6.15. = a timetable ; She works in a bank. = a permanent situation",
+  "src": "b1-tenses-1.csv:29",
+  "point": "ps_form",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "The sun rises in the east.",
+     "a general truth"
+    ],
+    [
+     "I go to the gym on Tuesdays.",
+     "a habit"
+    ],
+    [
+     "The bus leaves at 6.15.",
+     "a timetable"
+    ],
+    [
+     "She works in a bank.",
+     "a permanent situation"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1873",
+   "skill": "present_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each sentence with its use.",
+   "why": "Present Simple covers habits, facts, timetables and permanent situations.",
+   "why_lv": "Present Simple lieto ieradumiem, faktiem, sarakstiem un pastāvīgām situācijām.",
+   "pairs": [
+    [
+     "The sun rises in the east.",
+     "a general truth"
+    ],
+    [
+     "I go to the gym on Tuesdays.",
+     "a habit"
+    ],
+    [
+     "The bus leaves at 6.15.",
+     "a timetable"
+    ],
+    [
+     "She works in a bank.",
+     "a permanent situation"
+    ]
+   ],
+   "role": "learn",
+   "point": "ps_form",
+   "src": "b1-tenses-1.csv:29"
+  }
+ },
+ "r22-059": {
+  "hash": "20d11866b48d4d51",
+  "gate_key": "present_simple | B1.1 | mcq | Choose the best option: Our teacher ___ us a lot of homework, but we enjoy it. | gives",
+  "src": "b1-tenses-1.csv:34",
+  "point": "ps_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "gives",
+   "wrong": [
+    "giving",
+    "give",
+    "gaves"
+   ]
+  },
+  "item": {
+   "id": "c-1878",
+   "skill": "present_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the best option: Our teacher ___ us a lot of homework, but we enjoy it.",
+   "why": "Habits, facts and timetables use the Present Simple.",
+   "why_lv": "Ieradumiem, faktiem un sarakstiem lieto Present Simple.",
+   "correct": "gives",
+   "wrong": [
+    "giving",
+    "give",
+    "gaves"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "ps_form",
+   "src": "b1-tenses-1.csv:34"
+  }
+ },
+ "r22-060": {
+  "hash": "1448669c821d1c52",
+  "gate_key": "present_continuous | B1.1 | gap | Children ___ taller than their parents these days. | ",
+  "src": "b1-tenses-1.csv:53",
+  "point": "pc_temp",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are growing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1897",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Children ___ taller than their parents these days.",
+   "why": "Now, around now and arranged plans: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tagad, ap šo laiku un norunāti plāni: *am / is / are* + darbības vārds + *-ing*.",
+   "answers": [
+    [
+     "are growing"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are growing",
+    "grew",
+    "were growing"
+   ],
+   "role": "check",
+   "point": "pc_temp",
+   "src": "b1-tenses-1.csv:53"
+  }
+ },
+ "r22-061": {
+  "hash": "5f7ea1e263c31322",
+  "gate_key": "present_continuous | B1.1 | gap | I can't talk. I ___ for an exam tomorrow. | ",
+  "src": "b1-tenses-1.csv:54",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "am studying"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1898",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I can't talk. I ___ for an exam tomorrow.",
+   "why": "Now, around now and arranged plans: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tagad, ap šo laiku un norunāti plāni: *am / is / are* + darbības vārds + *-ing*.",
+   "answers": [
+    [
+     "am studying"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "am studying",
+    "study",
+    "have studied"
+   ],
+   "role": "check",
+   "point": "pc_form",
+   "src": "b1-tenses-1.csv:54"
+  }
+ },
+ "r22-062": {
+  "hash": "9f064fd55cefeec5",
+  "gate_key": "present_continuous | B1.1 | gap | Look! They ___ the old bridge with a new one. | ",
+  "src": "b1-tenses-1.csv:55",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are replacing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1899",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Look! They ___ the old bridge with a new one.",
+   "why": "Now, around now and arranged plans: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tagad, ap šo laiku un norunāti plāni: *am / is / are* + darbības vārds + *-ing*.",
+   "answers": [
+    [
+     "are replacing"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are replacing",
+    "replace",
+    "replaced"
+   ],
+   "role": "check",
+   "point": "pc_form",
+   "src": "b1-tenses-1.csv:55"
+  }
+ },
+ "r22-063": {
+  "hash": "65320c1e92d2ea93",
+  "gate_key": "present_continuous | B1.1 | gap | I ___ my brother at the airport at six, so I can't come to the meeting. (meet) | ",
+  "src": "b1-tenses-1.csv:61",
+  "point": "fut_arr",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "am meeting",
+     "'m meeting",
+     "am going to meet"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1905",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ my brother at the airport at six, so I can't come to the meeting. (meet)",
+   "why": "Now, around now and arranged plans: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tagad, ap šo laiku un norunāti plāni: *am / is / are* + darbības vārds + *-ing*.",
+   "answers": [
+    [
+     "am meeting",
+     "'m meeting",
+     "am going to meet"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "b1-tenses-1.csv:61"
+  }
+ },
+ "r22-064": {
+  "hash": "b54909cac119aca1",
+  "gate_key": "present_continuous | B1.1 | gap | They ___ about moving to the coast at the moment, but they haven't decided yet. (think) | ",
+  "src": "b1-tenses-1.csv:62",
+  "point": "stative2",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are thinking"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1906",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "They ___ about moving to the coast at the moment, but they haven't decided yet. (think)",
+   "why": "Now, around now and arranged plans: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tagad, ap šo laiku un norunāti plāni: *am / is / are* + darbības vārds + *-ing*.",
+   "answers": [
+    [
+     "are thinking"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "stative2",
+   "src": "b1-tenses-1.csv:62"
+  }
+ },
+ "r22-065": {
+  "hash": "0b13cca14f008e0a",
+  "gate_key": "present_continuous | B1.1 | text | Make a question with *When*: Your parents are visiting you this weekend. | ",
+  "src": "b1-tenses-1.csv:66",
+  "point": "fut_arr",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "When are your parents visiting you?",
+     "When are your parents visiting?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1910",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *When*: Your parents are visiting you this weekend.",
+   "why": "Question: *am / is / are* before the subject. Negative: *not* after *am / is / are*.",
+   "why_lv": "Jautājums: *am / is / are* pirms teik. priekšmeta. Noliegums: *not* aiz *am / is / are*.",
+   "answers": [
+    [
+     "When are your parents visiting you?",
+     "When are your parents visiting?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "b1-tenses-1.csv:66"
+  }
+ },
+ "r22-066": {
+  "hash": "9df5a5f7116dda63",
+  "gate_key": "past_simple | B1.1 | order | Put the words in order. | he didn't see the sign so he drove straight past the turning",
+  "src": "b1-tenses-1.csv:85",
+  "point": "pst_negq",
+  "key": {
+   "kind": "order",
+   "sentence": "he didn't see the sign so he drove straight past the turning",
+   "also": []
+  },
+  "item": {
+   "id": "c-1929",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + past verb + the rest; *did* + base verb in questions and negatives.",
+   "why_lv": "Teikuma priekšmets + pagātnes forma + pārējais; jautājumos un noliegumos *did* + pamatforma.",
+   "sentence": "he didn't see the sign so he drove straight past the turning",
+   "answers": [
+    [
+     "he didn't see the sign so he drove straight past the turning"
+    ]
+   ],
+   "role": "check",
+   "point": "pst_negq",
+   "src": "b1-tenses-1.csv:85"
+  }
+ },
+ "r22-067": {
+  "hash": "8d6cc7a83113d092",
+  "gate_key": "used_to | B1.2 | order | Put the words in order. | we used to play in the street until it got dark",
+  "src": "b1-tenses-1.csv:86",
+  "point": "used_to",
+  "key": {
+   "kind": "order",
+   "sentence": "we used to play in the street until it got dark",
+   "also": [
+    "until it got dark we used to play in the street"
+   ]
+  },
+  "item": {
+   "id": "c-1930",
+   "skill": "used_to",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + past verb + the rest; *did* + base verb in questions and negatives.",
+   "why_lv": "Teikuma priekšmets + pagātnes forma + pārējais; jautājumos un noliegumos *did* + pamatforma.",
+   "sentence": "we used to play in the street until it got dark",
+   "answers": [
+    [
+     "we used to play in the street until it got dark",
+     "until it got dark we used to play in the street"
+    ]
+   ],
+   "role": "check",
+   "point": "used_to",
+   "src": "b1-tenses-1.csv:86"
+  }
+ },
+ "r22-068": {
+  "hash": "ca00015e2207f8f6",
+  "gate_key": "past_simple | B1.1 | gap | Last night the thieves ___ through the window and ___ the jewellery. | ",
+  "src": "b1-tenses-1.csv:89",
+  "point": "pst_reg",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "climbed"
+    ],
+    [
+     "stole"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1933",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Last night the thieves ___ through the window and ___ the jewellery.",
+   "why": "Finished events: past form (*-ed* or irregular). After *did / didn't* the base form. Past habits: *used to*.",
+   "why_lv": "*Pabeigti* notikumi: pagātnes forma (*-ed* vai neregulāra). Pēc *did / didn't* pamatforma. Pagātnes ieradumi: *used to*.",
+   "answers": [
+    [
+     "climbed"
+    ],
+    [
+     "stole"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "climbed",
+    "stole",
+    "have climbed",
+    "have stolen"
+   ],
+   "role": "check",
+   "point": "pst_reg",
+   "src": "b1-tenses-1.csv:89"
+  }
+ },
+ "r22-069": {
+  "hash": "b1859059d6e3a1c7",
+  "gate_key": "past_simple | B1.1 | gap | I ___ him at the party, so I didn't say hello. (not / recognise) | ",
+  "src": "b1-tenses-1.csv:94",
+  "point": "pst_negq",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "didn't recognise",
+     "did not recognise",
+     "didn't recognize",
+     "did not recognize"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1938",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ him at the party, so I didn't say hello. (not / recognise)",
+   "why": "Finished events: past form; *did / didn't* + base form.",
+   "why_lv": "*Pabeigti* notikumi: pagātnes forma; *did / didn't* + pamatforma.",
+   "answers": [
+    [
+     "didn't recognise",
+     "did not recognise",
+     "didn't recognize",
+     "did not recognize"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pst_negq",
+   "src": "b1-tenses-1.csv:94"
+  }
+ },
+ "r22-070": {
+  "hash": "abed60d59c8b0952",
+  "gate_key": "past_simple | B1.1 | text | Make a question with How long: They stayed in Rome for a week. | ",
+  "src": "b1-tenses-1.csv:99",
+  "point": "pst_negq",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "How long did they stay in Rome?",
+     "How long did they stay?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1943",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with How long: They stayed in Rome for a week.",
+   "why": "Negative: *didn't* + base verb. Question: *Did* + subject + base verb?",
+   "why_lv": "Noliegums: *didn't* + pamatforma. Jautājums: *Did* + teikuma priekšmets + pamatforma?",
+   "answers": [
+    [
+     "How long did they stay in Rome?",
+     "How long did they stay?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pst_negq",
+   "src": "b1-tenses-1.csv:99"
+  }
+ },
+ "r22-071": {
+  "hash": "3180c9c9be6f0e85",
+  "gate_key": "past_simple | B1.1 | text | Make it negative: He told me the truth. | ",
+  "src": "b1-tenses-1.csv:100",
+  "point": "pst_negq",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "He didn't tell me the truth.",
+     "He did not tell me the truth."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1944",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make it negative: He told me the truth.",
+   "why": "Negative: *didn't* + base verb. Question: *Did* + subject + base verb?",
+   "why_lv": "Noliegums: *didn't* + pamatforma. Jautājums: *Did* + teikuma priekšmets + pamatforma?",
+   "answers": [
+    [
+     "He didn't tell me the truth.",
+     "He did not tell me the truth."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pst_negq",
+   "src": "b1-tenses-1.csv:100"
+  }
+ },
+ "r22-072": {
+  "hash": "e223381f5adad1d8",
+  "gate_key": "used_to | B1.2 | match | Match each past habit with the person. | He used to smoke, = but he gave it up. ; She used to live abroad, = but she moved back. ; We used to argue a lot, = but now we get on well. ; They used to have a dog, = but it died.",
+  "src": "b1-tenses-1.csv:102",
+  "point": "used_to",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "He used to smoke,",
+     "but he gave it up."
+    ],
+    [
+     "She used to live abroad,",
+     "but she moved back."
+    ],
+    [
+     "We used to argue a lot,",
+     "but now we get on well."
+    ],
+    [
+     "They used to have a dog,",
+     "but it died."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1946",
+   "skill": "used_to",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each past habit with the person.",
+   "why": "Past Simple: events one after the other; *used to* for past habits.",
+   "why_lv": "Past Simple: notikumi cits pēc cita; *used to* pagātnes ieradumiem.",
+   "pairs": [
+    [
+     "He used to smoke,",
+     "but he gave it up."
+    ],
+    [
+     "She used to live abroad,",
+     "but she moved back."
+    ],
+    [
+     "We used to argue a lot,",
+     "but now we get on well."
+    ],
+    [
+     "They used to have a dog,",
+     "but it died."
+    ]
+   ],
+   "role": "learn",
+   "point": "used_to",
+   "src": "b1-tenses-1.csv:102"
+  }
+ },
+ "r22-073": {
+  "hash": "170de3b9f154b28a",
+  "gate_key": "past_continuous | B1.2 | order | Put the words in order. | we weren't expecting visitors so the house was a mess",
+  "src": "b1-tenses-1.csv:118",
+  "point": "pastc_form",
+  "key": {
+   "kind": "order",
+   "sentence": "we weren't expecting visitors so the house was a mess",
+   "also": []
+  },
+  "item": {
+   "id": "c-1962",
+   "skill": "past_continuous",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + *was / were* + verb + *-ing* + the rest; the short event is in the Past Simple.",
+   "why_lv": "Teikuma priekšmets + *was / were* + darbības vārds + *-ing* + pārējais; īsais notikums ir Past Simple.",
+   "sentence": "we weren't expecting visitors so the house was a mess",
+   "answers": [
+    [
+     "we weren't expecting visitors so the house was a mess"
+    ]
+   ],
+   "role": "check",
+   "point": "pastc_form",
+   "src": "b1-tenses-1.csv:118"
+  }
+ },
+ "r22-074": {
+  "hash": "40717689744e69a3",
+  "gate_key": "present_perfect | B1.1 | order | Put the words in order. | how long have you known your best friend",
+  "src": "b1-tenses-2.csv:4",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "order",
+   "sentence": "how long have you known your best friend",
+   "also": []
+  },
+  "item": {
+   "id": "c-1989",
+   "skill": "present_perfect",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + *have / has* + 3. form + the rest. *For / since* give the length of time. In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "Teikuma priekšmets + *have / has* + 3. forma + pārējais. *For / since* parāda laika *ilgumu*. Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "how long have you known your best friend",
+   "answers": [
+    [
+     "how long have you known your best friend"
+    ]
+   ],
+   "role": "check",
+   "point": "pp_for_since",
+   "src": "b1-tenses-2.csv:4"
+  }
+ },
+ "r22-075": {
+  "hash": "e03771d93bb02c8f",
+  "gate_key": "present_perfect | B1.2 | order | Put the words in order. | it's the first time that i have tried sushi",
+  "src": "b1-tenses-2.csv:8",
+  "point": "pp_first_time",
+  "key": {
+   "kind": "order",
+   "sentence": "it's the first time that i have tried sushi",
+   "also": []
+  },
+  "item": {
+   "id": "c-1993",
+   "skill": "present_perfect",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + *have / has* + 3. form + the rest. *For / since* give the length of time.",
+   "why_lv": "Teikuma priekšmets + *have / has* + 3. forma + pārējais. *For / since* parāda laika *ilgumu*.",
+   "sentence": "it's the first time that i have tried sushi",
+   "answers": [
+    [
+     "it's the first time that i have tried sushi"
+    ]
+   ],
+   "role": "check",
+   "point": "pp_first_time",
+   "src": "b1-tenses-2.csv:8"
+  }
+ },
+ "r22-076": {
+  "hash": "5bda63cb25d5925a",
+  "gate_key": "present_perfect | B1.1 | gap | I ___ this film three times, and I want to see it again. | ",
+  "src": "b1-tenses-2.csv:16",
+  "point": "pp_exp",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have seen"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2001",
+   "skill": "present_perfect",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ this film three times, and I want to see it again.",
+   "why": "Present Perfect: *have / has* + 3. form. It links the past with now (experience, result, time up to now).",
+   "why_lv": "Present Perfect: *have / has* + 3. forma. Tas savieno pagātni ar tagadni (pieredze, rezultāts, laiks līdz tagadnei).",
+   "answers": [
+    [
+     "have seen"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "have seen",
+    "am seeing",
+    "had seen"
+   ],
+   "role": "check",
+   "point": "pp_exp",
+   "src": "b1-tenses-2.csv:16"
+  }
+ },
+ "r22-077": {
+  "hash": "35bab7876141cdb8",
+  "gate_key": "present_perfect | B1.1 | match | Match each time word with what it tells us. | for = the length of time ; since = the starting point ; already = earlier than expected ; yet = until now, in a negative or a question",
+  "src": "b1-tenses-2.csv:26",
+  "point": "pp_form",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "for",
+     "the length of time"
+    ],
+    [
+     "since",
+     "the starting point"
+    ],
+    [
+     "already",
+     "earlier than expected"
+    ],
+    [
+     "yet",
+     "until now, in a negative or a question"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2011",
+   "skill": "present_perfect",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match each time word with what it tells us.",
+   "why": "Present Perfect: *for / since*, *just / already / yet*, experiences.",
+   "why_lv": "Present Perfect: *for / since, just / already / yet*, pieredze.",
+   "pairs": [
+    [
+     "for",
+     "the length of time"
+    ],
+    [
+     "since",
+     "the starting point"
+    ],
+    [
+     "already",
+     "earlier than expected"
+    ],
+    [
+     "yet",
+     "until now, in a negative or a question"
+    ]
+   ],
+   "role": "learn",
+   "point": "pp_form",
+   "src": "b1-tenses-2.csv:26"
+  }
+ },
+ "r22-078": {
+  "hash": "9e3def99906a553d",
+  "gate_key": "present_perfect | B1.1 | mcq | Choose the correct option: They moved to Rome three years ___ . | ago",
+  "src": "b1-tenses-2.csv:31",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "ago",
+   "wrong": [
+    "for",
+    "since",
+    "before"
+   ]
+  },
+  "item": {
+   "id": "c-2016",
+   "skill": "present_perfect",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: They moved to Rome three years ___ .",
+   "why": "Present Perfect with *for / since*, *ever / never*, *just / already / yet*. A finished time (*last week, in 2019, ago*) needs the Past Simple.",
+   "why_lv": "Present Perfect lieto ar *for / since, ever / never, just / already / yet*. Pabeigts laiks (*last week, in 2019, ago*) *prasa* Past Simple.",
+   "correct": "ago",
+   "wrong": [
+    "for",
+    "since",
+    "before"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps",
+   "src": "b1-tenses-2.csv:31"
+  }
+ },
+ "r22-079": {
+  "hash": "4ef8d6a024b8a9b8",
+  "gate_key": "present_perfect_continuous | B1.1 | order | Put all the words in order. More than one answer is possible. | i have been waiting for the bus for twenty minutes",
+  "src": "b1-tenses-2.csv:36",
+  "point": "ppc_form",
+  "key": {
+   "kind": "order",
+   "sentence": "i have been waiting for the bus for twenty minutes",
+   "also": [
+    "for twenty minutes i have been waiting for the bus",
+    "i have been waiting for twenty minutes for the bus"
+   ]
+  },
+  "item": {
+   "id": "c-2021",
+   "skill": "present_perfect_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put all the words in order. More than one answer is possible.",
+   "why": "Use *have been waiting* for an activity continuing now. *For the bus* and *for twenty minutes* can appear in either order after it.",
+   "why_lv": "Par darbību, kas turpinās tagad, lieto *have been waiting*. Aiz tā *for the bus* un *for twenty minutes* var būt abās secībās.",
+   "sentence": "i have been waiting for the bus for twenty minutes",
+   "answers": [
+    [
+     "i have been waiting for the bus for twenty minutes",
+     "for twenty minutes i have been waiting for the bus",
+     "i have been waiting for twenty minutes for the bus"
+    ]
+   ],
+   "role": "check",
+   "point": "ppc_form",
+   "src": "b1-tenses-2.csv:36"
+  }
+ },
+ "r22-080": {
+  "hash": "9be4c662352f9654",
+  "gate_key": "present_perfect_continuous | B1.1 | mcq | Choose the correct option: Her hands are covered in paint. She ___ the kitchen. | has been painting",
+  "src": "b1-tenses-2.csv:61",
+  "point": "ppc_result",
+  "key": {
+   "kind": "mcq",
+   "correct": "has been painting",
+   "wrong": [
+    "has be painting",
+    "have been painting",
+    "has painting"
+   ]
+  },
+  "item": {
+   "id": "c-2046",
+   "skill": "present_perfect_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Her hands are covered in paint. She ___ the kitchen.",
+   "why": "Present Perfect Continuous shows the activity and how long. State verbs (*know, like*) do not take it.",
+   "why_lv": "Present Perfect Continuous parāda darbību un cik ilgi. Stāvokļa darbības vārdiem (*know, like*) *to* nelieto.",
+   "correct": "has been painting",
+   "wrong": [
+    "has be painting",
+    "have been painting",
+    "has painting"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "ppc_result",
+   "src": "b1-tenses-2.csv:61"
+  }
+ },
+ "r22-081": {
+  "hash": "c3d75f30f249faf4",
+  "gate_key": "past_perfect | B1.2 | gap | She ___ the report before the meeting started. | ",
+  "src": "b1-tenses-2.csv:78",
+  "point": "pastp_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had finished"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2063",
+   "skill": "past_perfect",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "She ___ the report before the meeting started.",
+   "why": "Past Perfect: *had* + 3. form for the earlier event; the later event is in the Past Simple.",
+   "why_lv": "Past Perfect: *had* + 3. forma agrākajam *notikumam*; vēlākais notikums ir Past Simple.",
+   "answers": [
+    [
+     "had finished"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "had finished",
+    "has finished",
+    "is finishing"
+   ],
+   "role": "check",
+   "point": "pastp_form",
+   "src": "b1-tenses-2.csv:78"
+  }
+ },
+ "r22-082": {
+  "hash": "9d0be9e24731437e",
+  "gate_key": "past_perfect | B1.2 | gap | I ___ never ___ snow before that day. | ",
+  "src": "b1-tenses-2.csv:79",
+  "point": "pastp_by",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had"
+    ],
+    [
+     "seen"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2064",
+   "skill": "past_perfect",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ never ___ snow before that day.",
+   "why": "Past Perfect: *had* + 3. form for the earlier event; the later event is in the Past Simple.",
+   "why_lv": "Past Perfect: *had* + 3. forma agrākajam *notikumam*; vēlākais notikums ir Past Simple.",
+   "answers": [
+    [
+     "had"
+    ],
+    [
+     "seen"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "had",
+    "seen",
+    "have",
+    "saw"
+   ],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "b1-tenses-2.csv:79"
+  }
+ },
+ "r22-083": {
+  "hash": "c5f8a89092c7f9b4",
+  "gate_key": "future | B1.1 | order | Put the words in order. | the train leaves at seven so we should go now",
+  "src": "b1-tenses-2.csv:107",
+  "point": "fut_timetable",
+  "key": {
+   "kind": "order",
+   "sentence": "the train leaves at seven so we should go now",
+   "also": []
+  },
+  "item": {
+   "id": "c-2092",
+   "skill": "future",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*Will* = decision now, promise, opinion; *going to* = plan or what you see; Present Continuous = arrangement; Present Simple = timetable.",
+   "why_lv": "*Will* = lēmums tagad, solījums, viedoklis; *going to* = plāns vai *redzamais*; Present Continuous = norunāts pasākums; Present Simple = *saraksts*.",
+   "sentence": "the train leaves at seven so we should go now",
+   "answers": [
+    [
+     "the train leaves at seven so we should go now"
+    ]
+   ],
+   "role": "check",
+   "point": "fut_timetable",
+   "src": "b1-tenses-2.csv:107"
+  }
+ },
+ "r22-084": {
+  "hash": "dbbeff0a0f217271",
+  "gate_key": "future | B1.2 | gap | Call me when you ___ . (arrive) | ",
+  "src": "b1-tenses-2.csv:123",
+  "point": "fut_time_clause",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "arrive",
+     "have arrived"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2108",
+   "skill": "future",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Call me when you ___ . (arrive)",
+   "why": "After *when / as soon as / until* use the Present Simple; the main part takes *will*.",
+   "why_lv": "Pēc *when / as soon as / until* lieto Present Simple; galvenajā daļā *will*.",
+   "answer_notes": [
+    [
+     "have arrived",
+     "Correct too: *have arrived* = after you have arrived. Not *will* after *when / as soon as*.",
+     "Arī pareizi: *have arrived* = kad būsi ieradies. Pēc *when / as soon as* nelieto *will*."
+    ]
+   ],
+   "answers": [
+    [
+     "arrive",
+     "have arrived"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_time_clause",
+   "src": "b1-tenses-2.csv:123"
+  }
+ },
+ "r22-085": {
+  "hash": "ab36a4a3780b0806",
+  "gate_key": "past_simple | B1.1 | gap | Yesterday she ___ the door, ___ her coat and ___ out into the rain. (open / take / walk) | ",
+  "src": "b1-upgrades-1.csv:11",
+  "point": "pst_reg",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "opened"
+    ],
+    [
+     "took"
+    ],
+    [
+     "walked"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2131",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Yesterday she ___ the door, ___ her coat and ___ out into the rain. (open / take / walk)",
+   "why": "Events one after the other: past simple.",
+   "why_lv": "Notikumi cits pēc cita: Past Simple.",
+   "answers": [
+    [
+     "opened"
+    ],
+    [
+     "took"
+    ],
+    [
+     "walked"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pst_reg",
+   "src": "b1-upgrades-1.csv:11"
+  }
+ },
+ "r22-086": {
+  "hash": "45d67faed77f3393",
+  "gate_key": "present_perfect | B1.1 | gap | Sorry, I can't find the report. I think I ___ it on the train. (leave) | ",
+  "src": "b1-upgrades-1.csv:20",
+  "point": "pp_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have left",
+     "left"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2140",
+   "skill": "present_perfect",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Sorry, I can't find the report. I think I ___ it on the train. (leave)",
+   "why": "A past action with a result now: present perfect.",
+   "why_lv": "Pagātnes darbība ar rezultātu tagad: *present perfect*.",
+   "answer_notes": [
+    [
+     "left",
+     "Correct too, and very common: *I left it on the train* tells when it happened; *have left* stresses that it is still there now.",
+     "Arī pareizi un ļoti bieži: *I left it on the train* pasaka, kad tas notika; *have left* uzsver, ka tas joprojām ir tur."
+    ]
+   ],
+   "answers": [
+    [
+     "have left",
+     "left"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_form",
+   "src": "b1-upgrades-1.csv:20"
+  }
+ },
+ "r22-087": {
+  "hash": "13509e19a2d4a74a",
+  "gate_key": "past_simple_passive | B1.1 | mcq | Choose the correct option: The bridge ___ in 1932, and it is still used by thousands of cars every day. | was built",
+  "src": "b1-upgrades-1.csv:35",
+  "point": "pas_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "was built",
+   "wrong": [
+    "built",
+    "is built",
+    "has built"
+   ]
+  },
+  "item": {
+   "id": "c-2155",
+   "skill": "past_simple_passive",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The bridge ___ in 1932, and it is still used by thousands of cars every day.",
+   "why": "A finished event, the builder is not important: *was built*.",
+   "why_lv": "Pabeigts notikums, celtnieks nav svarīgs: *was built*.",
+   "correct": "was built",
+   "wrong": [
+    "built",
+    "is built",
+    "has built"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pas_past",
+   "src": "b1-upgrades-1.csv:35"
+  }
+ },
+ "r22-088": {
+  "hash": "a711c170b136418a",
+  "gate_key": "cond_second | B1.1 | mcq | Choose the correct option: If I ___ more free time, I would learn to play the piano. | had",
+  "src": "b1-upgrades-1.csv:48",
+  "point": "c2",
+  "key": {
+   "kind": "mcq",
+   "correct": "had",
+   "wrong": [
+    "have",
+    "will have",
+    "would have"
+   ]
+  },
+  "item": {
+   "id": "c-2168",
+   "skill": "cond_second",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: If I ___ more free time, I would learn to play the piano.",
+   "why": "Unreal situation: *if* + past simple.",
+   "why_lv": "Nereāla situācija: *if* + Past Simple.",
+   "correct": "had",
+   "wrong": [
+    "have",
+    "will have",
+    "would have"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c2",
+   "src": "b1-upgrades-1.csv:48"
+  }
+ },
+ "r22-089": {
+  "hash": "6b18acb30bd56b66",
+  "gate_key": "rep_questions | B1.2 | mcq | Choose the correct option: 'Where do you work?' She asked me where I ___ . | worked",
+  "src": "b1-upgrades-1.csv:53",
+  "point": "rep_q_wh",
+  "key": {
+   "kind": "mcq",
+   "correct": "worked",
+   "wrong": [
+    "did I work",
+    "do I work",
+    "was I working"
+   ]
+  },
+  "item": {
+   "id": "c-2173",
+   "skill": "rep_questions",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: 'Where do you work?' She asked me where I ___ .",
+   "why": "In reported questions the order is normal and the tense goes back: *where I worked*.",
+   "why_lv": "Netiešajā jautājumā ir parastā vārdu secība un laiks iet atpakaļ: *where I worked*.",
+   "correct": "worked",
+   "wrong": [
+    "did I work",
+    "do I work",
+    "was I working"
+   ],
+   "wrong_why": [],
+   "practice_only": true,
+   "role": "learn",
+   "point": "rep_q_wh",
+   "src": "b1-upgrades-1.csv:53"
+  }
+ },
+ "r22-090": {
+  "hash": "1199214bfc97a140",
+  "gate_key": "ind_polite | B1.1 | text | Make it polite: Where is the nearest bank? | ",
+  "src": "b1-upgrades-1.csv:56",
+  "point": "iq_wh",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Could you tell me where the nearest bank is?",
+     "Can you tell me where the nearest bank is?",
+     "Do you know where the nearest bank is?",
+     "Could you please tell me where the nearest bank is?",
+     "Could you tell me where the nearest bank is, please?",
+     "Can you please tell me where the nearest bank is?",
+     "Would you mind telling me where the nearest bank is?",
+     "Do you happen to know where the nearest bank is?",
+     "I wonder where the nearest bank is.",
+     "I was wondering where the nearest bank is.",
+     "I'd like to know where the nearest bank is.",
+     "Would you tell me where the nearest bank is?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2176",
+   "skill": "ind_polite",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make it polite: Where is the nearest bank?",
+   "why": "Polite form: *Could you tell me where ... is?*",
+   "why_lv": "Pieklājīga forma: *Could you tell me where* ... *is*?",
+   "answers": [
+    [
+     "Could you tell me where the nearest bank is?",
+     "Can you tell me where the nearest bank is?",
+     "Do you know where the nearest bank is?",
+     "Could you please tell me where the nearest bank is?",
+     "Could you tell me where the nearest bank is, please?",
+     "Can you please tell me where the nearest bank is?",
+     "Would you mind telling me where the nearest bank is?",
+     "Do you happen to know where the nearest bank is?",
+     "I wonder where the nearest bank is.",
+     "I was wondering where the nearest bank is.",
+     "I'd like to know where the nearest bank is.",
+     "Would you tell me where the nearest bank is?"
+    ]
+   ],
+   "hints": [],
+   "practice_only": true,
+   "role": "learn",
+   "point": "iq_wh",
+   "src": "b1-upgrades-1.csv:56"
+  }
+ },
+ "r22-091": {
+  "hash": "96d11cbf33a39310",
+  "gate_key": "cmp_ps_pc | B1.1 | mcq | Which sentence means 'first she arrived, then we had dinner'? | When Karen arrived, we had dinner.",
+  "src": "compare-past-1.csv:5",
+  "point": "past_seq",
+  "key": {
+   "kind": "mcq",
+   "correct": "When Karen arrived, we had dinner.",
+   "wrong": [
+    "When Karen arrived, we were having dinner.",
+    "When Karen arrived, we have dinner."
+   ]
+  },
+  "item": {
+   "id": "c-2477",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence means 'first she arrived, then we had dinner'?",
+   "why": "One thing after another: past simple. Already going on: past continuous.",
+   "why_lv": "Viens pēc *otra*: Past Simple. Jau notika: Past Continuous.",
+   "correct": "When Karen arrived, we had dinner.",
+   "wrong": [
+    "When Karen arrived, we were having dinner.",
+    "When Karen arrived, we have dinner."
+   ],
+   "wrong_why": [],
+   "role": "learn",
+   "point": "past_seq",
+   "src": "compare-past-1.csv:5"
+  }
+ },
+ "r22-092": {
+  "hash": "f8810417332bb8ec",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | I ___ Anna since primary school, and we are still friends. (know) | ",
+  "src": "compare-past-1.csv:28",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have known"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2500",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ Anna since primary school, and we are still friends. (know)",
+   "why": "Since primary school gives the starting point of a friendship that continues now: *I have known Anna since primary school*. Use *have known*, not *knew* or *have been knowing*.",
+   "why_lv": "*Since primary school* norāda sākumu draudzībai, kas turpinās tagad: *I have known Anna since primary school*. Lieto *have known*, nevis *knew* vai *have been knowing*.",
+   "answers": [
+    [
+     "have known"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_for_since",
+   "src": "compare-past-1.csv:28"
+  }
+ },
+ "r22-093": {
+  "hash": "7b2644ae51efaedf",
+  "gate_key": "narrative | B1.2 | gap | We weren't hungry. We ___ lunch. (just / have) | ",
+  "src": "compare-past-1.csv:39",
+  "point": "pastp_by",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had just had"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2511",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We weren't hungry. We ___ lunch. (just / have)",
+   "why": "The story is in the past simple; what happened before that: past perfect.",
+   "why_lv": "Stāsts ir Past Simple; kas notika pirms tam: Past Perfect.",
+   "answers": [
+    [
+     "had just had"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_by",
+   "src": "compare-past-1.csv:39"
+  }
+ },
+ "r22-094": {
+  "hash": "feed25f5450297c0",
+  "gate_key": "narrative | B1.2 | gap | Kate ___ just ___ home when I phoned. (get) | ",
+  "src": "compare-past-1.csv:43",
+  "point": "pastp_by",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had"
+    ],
+    [
+     "got"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2515",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Kate ___ just ___ home when I phoned. (get)",
+   "why": "The story is in the past simple; what happened before that: past perfect.",
+   "why_lv": "Stāsts ir Past Simple; kas notika pirms tam: Past Perfect.",
+   "answers": [
+    [
+     "had"
+    ],
+    [
+     "got"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_by",
+   "src": "compare-past-1.csv:43"
+  }
+ },
+ "r22-095": {
+  "hash": "91f9206e3ab9f4e7",
+  "gate_key": "comparison | B1.1 | mcq | Choose the correct option: She works ___ than her colleagues, so she often finishes late. | harder",
+  "src": "comparison-1.csv:30",
+  "point": "cmp_adv",
+  "key": {
+   "kind": "mcq",
+   "correct": "harder",
+   "wrong": [
+    "more hard",
+    "hardest",
+    "hardly"
+   ]
+  },
+  "item": {
+   "id": "c-2562",
+   "skill": "comparison",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: She works ___ than her colleagues, so she often finishes late.",
+   "why": "*Hard* is also an adverb: *hard → harder*.",
+   "why_lv": "*Hard* ir arī apstākļa vārds: *hard → harder*.",
+   "correct": "harder",
+   "wrong": [
+    "more hard",
+    "hardest",
+    "hardly"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "cmp_adv",
+   "src": "comparison-1.csv:30"
+  }
+ },
+ "r22-096": {
+  "hash": "5cc18557a42f386e",
+  "gate_key": "comparison | B1.2 | mcq | What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'? | The first: one is better; the second: equal.",
+  "src": "comparison-1.csv:46",
+  "point": "cmp_as",
+  "key": {
+   "kind": "mcq",
+   "correct": "The first: one is better; the second: equal.",
+   "wrong": [
+    "The first: equal; the second: one is better.",
+    "Both say exactly the same thing.",
+    "The first is past; the second is future."
+   ]
+  },
+  "item": {
+   "id": "c-2578",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'?",
+   "why": "*more ... than* shows a difference; *as ... as* shows equal.",
+   "why_lv": "*more* ... *than* parāda atšķirību; *as* ... *as* - vienādību.",
+   "correct": "The first: one is better; the second: equal.",
+   "wrong": [
+    "The first: equal; the second: one is better.",
+    "Both say exactly the same thing.",
+    "The first is past; the second is future."
+   ],
+   "wrong_why": [],
+   "role": "learn",
+   "point": "cmp_as",
+   "src": "comparison-1.csv:46"
+  }
+ },
+ "r22-097": {
+  "hash": "618ecf3747a20bac",
+  "gate_key": "comparison | B1.2 | mcq | Which sentence is correct? | My English is better than last year.",
+  "src": "comparison-1.csv:48",
+  "point": "cmp_er",
+  "key": {
+   "kind": "mcq",
+   "correct": "My English is better than last year.",
+   "wrong": [
+    "My English is more good than last year.",
+    "My English is the best than last year.",
+    "My English is gooder than last year."
+   ]
+  },
+  "item": {
+   "id": "c-2580",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "*Better* is already a comparative: no *more*.",
+   "why_lv": "*Better* jau ir pārākā pakāpe: bez *more*.",
+   "correct": "My English is better than last year.",
+   "wrong": [
+    "My English is more good than last year.",
+    "My English is the best than last year.",
+    "My English is gooder than last year."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "cmp_er",
+   "src": "comparison-1.csv:48"
+  }
+ },
+ "r22-098": {
+  "hash": "301ea025689736b4",
+  "gate_key": "conj_clauses | B1.2 | order | Put the words in order. | despite feeling ill he went to work",
+  "src": "conjunctions-1.csv:83",
+  "point": "contrast_b1",
+  "key": {
+   "kind": "order",
+   "sentence": "despite feeling ill he went to work",
+   "also": [
+    "he went to work despite feeling ill"
+   ]
+  },
+  "item": {
+   "id": "c-2666",
+   "skill": "conj_clauses",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*despite / in spite of* + noun or -ing; *although / even though* + subject + verb.",
+   "why_lv": "*despite / in spite of* + lietvārds vai *-ing; although / even though* + teik. priekšmets + darbības vārds. *Tulkojot burtiski \"neskatoties* uz to, ka\", iznāk *despite* + teikums.",
+   "sentence": "despite feeling ill he went to work",
+   "answers": [
+    [
+     "despite feeling ill he went to work",
+     "he went to work despite feeling ill"
+    ]
+   ],
+   "role": "check",
+   "point": "contrast_b1",
+   "src": "conjunctions-1.csv:83"
+  }
+ },
+ "r22-099": {
+  "hash": "2868bea0c51c0537",
+  "gate_key": "modal_verbs | B1.1 | mcq | Choose the correct option: We ___ wait two hours at the airport last night. | had to",
+  "src": "twins-1.csv:2",
+  "point": "had_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "had to",
+   "wrong": [
+    "must",
+    "have to"
+   ]
+  },
+  "item": {
+   "id": "c-3736",
+   "skill": "modal_verbs",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We ___ wait two hours at the airport last night.",
+   "why": "A past obligation: *had to*. *Must* has no past form.",
+   "why_lv": "Pagātnes pienākums: *had to*. *Must* nav pagātnes formas.",
+   "correct": "had to",
+   "wrong": [
+    "must",
+    "have to"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "had_to",
+   "src": "twins-1.csv:2"
+  }
+ }
+}

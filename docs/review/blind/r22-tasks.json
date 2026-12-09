@@ -1,0 +1,1213 @@
+[
+ {
+  "id": "r22-001",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "These days more people ___ from home. (work)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-002",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "What does 'I was going to call you' mean?",
+  "options": [
+   "I called you this morning.",
+   "I am going to call you now.",
+   "I never wanted to call you.",
+   "I planned to call you."
+  ]
+ },
+ {
+  "id": "r22-003",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with How long: She has worked here since June.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-004",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Sorry I'm late. I ___ in traffic since eight.",
+  "options": [
+   "sat",
+   "have been sitting",
+   "am sitting",
+   "sit"
+  ]
+ },
+ {
+  "id": "r22-005",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "When Tom arrived, the meeting had already started.",
+   "When Tom arrived, the meeting has already started.",
+   "When Tom arrived, the meeting would already start.",
+   "When Tom arrived, the meeting is already started."
+  ]
+ },
+ {
+  "id": "r22-006",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Use be going to for a prediction based on what you see: Be careful! You ___ off that chair! (fall)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-007",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence puts the focus on the data, not on the person?",
+  "options": [
+   "Someone collects the data online.",
+   "The data is collected online.",
+   "They collect the data online.",
+   "We collect the data online."
+  ]
+ },
+ {
+  "id": "r22-008",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "A car were stolen last night.",
+   "Someone stealing a car last night.",
+   "A car was stolen last night.",
+   "A car steals last night."
+  ]
+ },
+ {
+  "id": "r22-009",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "A technician is still working on your computer. Choose the correct option.",
+  "options": [
+   "Your computer was fixed.",
+   "Your computer is being fixed.",
+   "Your computer fixes.",
+   "Your computer is fixed."
+  ]
+ },
+ {
+  "id": "r22-010",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "My car ___ repaired, so I can drive again.",
+  "options": [
+   "has being",
+   "has been",
+   "have been",
+   "is been"
+  ]
+ },
+ {
+  "id": "r22-011",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Tell a colleague the news: the email is now sent. Which sentence is correct?",
+  "options": [
+   "The email has just been sent.",
+   "The email will be sent.",
+   "The email was just send.",
+   "The email is sending."
+  ]
+ },
+ {
+  "id": "r22-012",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I'll call you as soon as I ___ at the station. (arrive)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-013",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "will",
+   "miss",
+   "you",
+   "the",
+   "you",
+   "hurry",
+   "unless",
+   "train"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-014",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "Rewrite with unless: If you don't practise, you won't improve.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-015",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "If I am you, I will talk to a few bakers first.",
+   "If I would be you, I talk to a few bakers first.",
+   "If I was you, I will talk to a few bakers first.",
+   "If I were you, I would talk to a few bakers first."
+  ]
+ },
+ {
+  "id": "r22-016",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Last night Anna said: 'I am tired.' Now she feels fine. → Anna said she ___ tired.",
+  "options": [
+   "am",
+   "is",
+   "will be",
+   "was"
+  ]
+ },
+ {
+  "id": "r22-017",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct word: Do you know ___ the shop is open on Sundays?",
+  "options": [
+   "if",
+   "what",
+   "where is",
+   "do"
+  ]
+ },
+ {
+  "id": "r22-018",
+  "level": "B1.2",
+  "kind": "match",
+  "instruction_and_task": "Compare what each sentence focuses on.",
+  "left": [
+   "I have painted the wall. It is finished.",
+   "I have been painting the wall for an hour.",
+   "I have painted three walls today."
+  ],
+  "right": [
+   "The number of completed walls.",
+   "Completion of one wall.",
+   "The duration of the painting activity."
+  ]
+ },
+ {
+  "id": "r22-019",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Unless you ___ it regularly, the plant ___ . (water / die)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-020",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "We ___ the match if the rain ___ .",
+  "word_cards": [
+   "won't stop",
+   "would cancel",
+   "doesn't stop",
+   "will cancel"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-021",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "to",
+   "had",
+   "if",
+   "i",
+   "would",
+   "the",
+   "free",
+   "i",
+   "learn",
+   "more",
+   "play",
+   "time",
+   "piano"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-022",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "if",
+   "rained",
+   "would",
+   "beach",
+   "have",
+   "the",
+   "we",
+   "hadn't",
+   "gone",
+   "it",
+   "to"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-023",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-024",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "'I can help you.' → He told me ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-025",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "help",
+   "could",
+   "him",
+   "asked",
+   "the",
+   "if",
+   "i",
+   "with",
+   "he",
+   "bags"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-026",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "late",
+   "me",
+   "mother",
+   "why",
+   "so",
+   "was",
+   "i",
+   "my",
+   "asked"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-027",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: She asked me where I ___ .",
+  "options": [
+   "did I live",
+   "lived",
+   "was I living",
+   "do I live"
+  ]
+ },
+ {
+  "id": "r22-028",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Do you know ___ she lives?",
+  "word_cards": [
+   "where",
+   "that",
+   "did"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-029",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make it negative with didn't use to: We used to have a car.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-030",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make the sentence negative: She used to play tennis.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-031",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "surprise",
+   "here",
+   "see",
+   "what",
+   "you",
+   "to",
+   "lovely",
+   "a"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-032",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "There is little traffic at night, so the drive is quick.",
+   "There is few traffic at night, so the drive is quick.",
+   "There are little traffic at night, so the drive is quick.",
+   "There is a few traffic at night, so the drive is quick."
+  ]
+ },
+ {
+  "id": "r22-033",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "Join the two sentences: I met a man. His dog can open doors.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-034",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Add a short question at the end to check you are right: You haven't seen Tom.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-035",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Who ___ this beautiful picture? Picasso painted it.",
+  "word_cards": [
+   "was painted",
+   "painted",
+   "paints"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-036",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Who ___ the last piece of cake? (eat)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-037",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Before ___ the house, check the windows.",
+  "word_cards": [
+   "leave",
+   "leaving",
+   "to leave"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-038",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "I'm thinking of ___ jobs next year.",
+  "word_cards": [
+   "changing",
+   "to change",
+   "change"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-039",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "not",
+   "she",
+   "today",
+   "home",
+   "may",
+   "be",
+   "at"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-040",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Visitors aren't ___ to take photos here.",
+  "word_cards": [
+   "allow",
+   "permit",
+   "allowed"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-041",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Dinner will ___ served at eight.",
+  "word_cards": [
+   "been",
+   "be",
+   "is"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-042",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "week",
+   "having",
+   "we",
+   "are",
+   "next",
+   "kitchen",
+   "the",
+   "painted"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-043",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "They are ___ the house painted.",
+  "word_cards": [
+   "had",
+   "having",
+   "have"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-044",
+  "level": "B1.2",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "She painted the room.",
+   "She had the room painted.",
+   "She had her bag stolen."
+  ],
+  "right": [
+   "She did the work herself.",
+   "A painter did the work for her.",
+   "A thief took her bag."
+  ]
+ },
+ {
+  "id": "r22-045",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "me",
+   "the",
+   "to",
+   "she",
+   "explained",
+   "problem"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-046",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "She was ___ after running ten kilometres.",
+  "word_cards": [
+   "tiring",
+   "exhausting",
+   "exhausted"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-047",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "little",
+   "i",
+   "lovely",
+   "found",
+   "a",
+   "wooden",
+   "box"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-048",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete with *so* or *such*: I was ___ surprised that I couldn't speak.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-049",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "know",
+   "it",
+   "about",
+   "i",
+   "don't",
+   "anything"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-050",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "in",
+   "the",
+   "fridge",
+   "there",
+   "was",
+   "nothing"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-051",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "___ was late. Everybody arrived on time.",
+  "word_cards": [
+   "Nobody",
+   "Anybody",
+   "Anyone"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-052",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Nothing ___ without a reason in this company.",
+  "word_cards": [
+   "is doing",
+   "does",
+   "is done"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-053",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: English ___ in many countries as a second language.",
+  "options": [
+   "speaking",
+   "is speaking",
+   "speaks",
+   "is spoken"
+  ]
+ },
+ {
+  "id": "r22-054",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "on",
+   "stolen",
+   "was",
+   "while",
+   "wallet",
+   "the",
+   "was",
+   "my",
+   "train",
+   "i"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-055",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "be",
+   "will",
+   "published",
+   "results",
+   "the",
+   "online"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-056",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "sister",
+   "how",
+   "does",
+   "your",
+   "often",
+   "you",
+   "call"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-057",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "He never ___ his phone during a meeting because it ___ rude.",
+  "word_cards": [
+   "uses",
+   "is",
+   "was",
+   "is using"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-058",
+  "level": "B1.1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its use.",
+  "left": [
+   "The sun rises in the east.",
+   "I go to the gym on Tuesdays.",
+   "The bus leaves at 6.15.",
+   "She works in a bank."
+  ],
+  "right": [
+   "a general truth",
+   "a permanent situation",
+   "a timetable",
+   "a habit"
+  ]
+ },
+ {
+  "id": "r22-059",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the best option: Our teacher ___ us a lot of homework, but we enjoy it.",
+  "options": [
+   "give",
+   "gaves",
+   "gives",
+   "giving"
+  ]
+ },
+ {
+  "id": "r22-060",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Children ___ taller than their parents these days.",
+  "word_cards": [
+   "grew",
+   "were growing",
+   "are growing"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-061",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I can't talk. I ___ for an exam tomorrow.",
+  "word_cards": [
+   "am studying",
+   "have studied",
+   "study"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-062",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Look! They ___ the old bridge with a new one.",
+  "word_cards": [
+   "replace",
+   "replaced",
+   "are replacing"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-063",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ my brother at the airport at six, so I can't come to the meeting. (meet)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-064",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "They ___ about moving to the coast at the moment, but they haven't decided yet. (think)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-065",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with *When*: Your parents are visiting you this weekend.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-066",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "so",
+   "see",
+   "past",
+   "he",
+   "turning",
+   "straight",
+   "the",
+   "he",
+   "didn't",
+   "drove",
+   "the",
+   "sign"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-067",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "in",
+   "play",
+   "it",
+   "used",
+   "street",
+   "until",
+   "got",
+   "we",
+   "dark",
+   "to",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-068",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Last night the thieves ___ through the window and ___ the jewellery.",
+  "word_cards": [
+   "climbed",
+   "have climbed",
+   "stole",
+   "have stolen"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-069",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ him at the party, so I didn't say hello. (not / recognise)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-070",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with How long: They stayed in Rome for a week.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-071",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make it negative: He told me the truth.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-072",
+  "level": "B1.2",
+  "kind": "match",
+  "instruction_and_task": "Match each past habit with the person.",
+  "left": [
+   "He used to smoke,",
+   "She used to live abroad,",
+   "We used to argue a lot,",
+   "They used to have a dog,"
+  ],
+  "right": [
+   "but it died.",
+   "but she moved back.",
+   "but now we get on well.",
+   "but he gave it up."
+  ]
+ },
+ {
+  "id": "r22-073",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "house",
+   "mess",
+   "visitors",
+   "so",
+   "weren't",
+   "expecting",
+   "was",
+   "we",
+   "a",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-074",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "long",
+   "known",
+   "friend",
+   "have",
+   "best",
+   "you",
+   "how",
+   "your"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-075",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "time",
+   "the",
+   "it's",
+   "tried",
+   "have",
+   "first",
+   "i",
+   "sushi",
+   "that"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-076",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ this film three times, and I want to see it again.",
+  "word_cards": [
+   "have seen",
+   "had seen",
+   "am seeing"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-077",
+  "level": "B1.1",
+  "kind": "match",
+  "instruction_and_task": "Match each time word with what it tells us.",
+  "left": [
+   "for",
+   "since",
+   "already",
+   "yet"
+  ],
+  "right": [
+   "until now, in a negative or a question",
+   "earlier than expected",
+   "the length of time",
+   "the starting point"
+  ]
+ },
+ {
+  "id": "r22-078",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: They moved to Rome three years ___ .",
+  "options": [
+   "for",
+   "ago",
+   "since",
+   "before"
+  ]
+ },
+ {
+  "id": "r22-079",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put all the words in order. More than one answer is possible.",
+  "word_cards": [
+   "the",
+   "waiting",
+   "twenty",
+   "been",
+   "i",
+   "have",
+   "for",
+   "for",
+   "bus",
+   "minutes"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-080",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Her hands are covered in paint. She ___ the kitchen.",
+  "options": [
+   "has been painting",
+   "has painting",
+   "has be painting",
+   "have been painting"
+  ]
+ },
+ {
+  "id": "r22-081",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "She ___ the report before the meeting started.",
+  "word_cards": [
+   "is finishing",
+   "has finished",
+   "had finished"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-082",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "I ___ never ___ snow before that day.",
+  "word_cards": [
+   "had",
+   "seen",
+   "saw",
+   "have"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22-083",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "train",
+   "the",
+   "should",
+   "leaves",
+   "so",
+   "at",
+   "we",
+   "go",
+   "seven",
+   "now"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-084",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Call me when you ___ . (arrive)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-085",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Yesterday she ___ the door, ___ her coat and ___ out into the rain. (open / take / walk)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-086",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Sorry, I can't find the report. I think I ___ it on the train. (leave)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-087",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The bridge ___ in 1932, and it is still used by thousands of cars every day.",
+  "options": [
+   "has built",
+   "built",
+   "was built",
+   "is built"
+  ]
+ },
+ {
+  "id": "r22-088",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: If I ___ more free time, I would learn to play the piano.",
+  "options": [
+   "had",
+   "have",
+   "would have",
+   "will have"
+  ]
+ },
+ {
+  "id": "r22-089",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: 'Where do you work?' She asked me where I ___ .",
+  "options": [
+   "did I work",
+   "do I work",
+   "was I working",
+   "worked"
+  ]
+ },
+ {
+  "id": "r22-090",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make it polite: Where is the nearest bank?",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22-091",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence means 'first she arrived, then we had dinner'?",
+  "options": [
+   "When Karen arrived, we had dinner.",
+   "When Karen arrived, we have dinner.",
+   "When Karen arrived, we were having dinner."
+  ]
+ },
+ {
+  "id": "r22-092",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ Anna since primary school, and we are still friends. (know)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-093",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "We weren't hungry. We ___ lunch. (just / have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-094",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Kate ___ just ___ home when I phoned. (get)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22-095",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: She works ___ than her colleagues, so she often finishes late.",
+  "options": [
+   "hardly",
+   "harder",
+   "more hard",
+   "hardest"
+  ]
+ },
+ {
+  "id": "r22-096",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'?",
+  "options": [
+   "Both say exactly the same thing.",
+   "The first: one is better; the second: equal.",
+   "The first is past; the second is future.",
+   "The first: equal; the second: one is better."
+  ]
+ },
+ {
+  "id": "r22-097",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "My English is gooder than last year.",
+   "My English is more good than last year.",
+   "My English is better than last year.",
+   "My English is the best than last year."
+  ]
+ },
+ {
+  "id": "r22-098",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "feeling",
+   "work",
+   "ill",
+   "went",
+   "he",
+   "despite",
+   "to"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22-099",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We ___ wait two hours at the airport last night.",
+  "options": [
+   "have to",
+   "must",
+   "had to"
+  ]
+ }
+]

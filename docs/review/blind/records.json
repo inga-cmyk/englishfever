@@ -1,4 +1,9 @@
 {
+"001d4e1ffa23f7f4": {
+"gate_key": "present_simple | B1.1 | order | Put the words in order. | how often does your sister call you",
+"round": "r22",
+"task": "r22-056"
+},
 "004d3ed766750b07": {
 "gate_key": "future | B1.2 | gap | Why ___ ___ ___ me? I've called her five times today. | ",
 "round": "r11",
@@ -224,6 +229,11 @@
 "round": "r20-1",
 "task": "r20-1-054"
 },
+"03f793b907e7eb53": {
+"gate_key": "more_modals | B1.1 | gap | Visitors aren't ___ to take photos here. | ",
+"round": "r22",
+"task": "r22-040"
+},
 "04164247ff218bd0": {
 "gate_key": "cond_third | B2.2 | write | Write one sentence about what would have happened in history if one thing had been different. | ",
 "round": "r20-1",
@@ -418,6 +428,11 @@
 "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: I couldn't sleep ___ the noise from the street. | because of",
 "round": "two1208",
 "task": "two1208-006"
+},
+"06d4d5da0f500b8f": {
+"gate_key": "rep_questions | B1.2 | mcq | Choose the correct option: She asked me where I ___ . | lived",
+"round": "r22",
+"task": "r22-027"
 },
 "06e041d0e56869a5": {
 "gate_key": "future | A2.2 | mcq | Which sentence is NOT correct? | She going to have a baby.",
@@ -879,6 +894,11 @@
 "round": "level-b1-1208",
 "task": "answers added"
 },
+"0fe798edd1cce125": {
+"gate_key": "present_continuous_passive | B1.2 | mcq | A technician is still working on your computer. Choose the correct option. | Your computer is being fixed.",
+"round": "r22",
+"task": "r22-009"
+},
 "0ff18698d54250df": {
 "gate_key": "aux_verbs | A2.1 | gap | My parents ___ ___ a big garden. | ",
 "round": "r9",
@@ -1019,6 +1039,11 @@
 "round": "r20-3",
 "task": "r20-3-011"
 },
+"13509e19a2d4a74a": {
+"gate_key": "past_simple_passive | B1.1 | mcq | Choose the correct option: The bridge ___ in 1932, and it is still used by thousands of cars every day. | was built",
+"round": "r22",
+"task": "r22-087"
+},
 "135be70840916203": {
 "gate_key": "cond_second | B2.1 | gap | Our company will never change its fixed hours. If it ___ more flexible hours, people ___ happier. (offer / be) | ",
 "round": "r20c",
@@ -1068,6 +1093,11 @@
 "gate_key": "conj_b2 | B2.2 | gap | Sales fell sharply; ___ , the company cut its prices. | ",
 "round": "r20-6",
 "task": "r20-6-014"
+},
+"1448669c821d1c52": {
+"gate_key": "present_continuous | B1.1 | gap | Children ___ taller than their parents these days. | ",
+"round": "r22",
+"task": "r22-060"
 },
 "147fcf50fbf85187": {
 "gate_key": "time_clauses | B1.1 | order | Put the words in order. | wait here until the doctor calls your name",
@@ -1569,6 +1599,11 @@
 "round": "r10",
 "task": "r10-095"
 },
+"1e447c50b991c0ac": {
+"gate_key": "past_simple_passive | B1.1 | mcq | Which sentence is correct? | A car was stolen last night.",
+"round": "r22",
+"task": "r22-008"
+},
 "1e4d2ec345e9f624": {
 "gate_key": "ind_polite | B1.2 | gap | I wonder ___ he will come. | ",
 "round": "r21-6",
@@ -1728,6 +1763,11 @@
 "gate_key": "rep_statements | B2.1 | mcq | Which sentence is NOT correct? | He told that the shop was closed.",
 "round": "r20-5",
 "task": "r20-5-033"
+},
+"20d11866b48d4d51": {
+"gate_key": "present_simple | B1.1 | mcq | Choose the best option: Our teacher ___ us a lot of homework, but we enjoy it. | gives",
+"round": "r22",
+"task": "r22-059"
 },
 "20ff1cb1932a9021": {
 "gate_key": "relative_clauses | B1.2 | text | Correct the mistake: I didn't understand that the mechanic said about my car. | ",
@@ -2109,6 +2149,11 @@
 "round": "r9",
 "task": "r9-130"
 },
+"2868bea0c51c0537": {
+"gate_key": "modal_verbs | B1.1 | mcq | Choose the correct option: We ___ wait two hours at the airport last night. | had to",
+"round": "r22",
+"task": "r22-099"
+},
 "287b5331b5e3c93a": {
 "gate_key": "verb_patterns | A2.2 | gap | Why is ___ so popular in Denmark? (cycle) | ",
 "round": "r9",
@@ -2118,6 +2163,11 @@
 "gate_key": "more_modals | B1.2 | mcq | Choose the correct option: She's been running for an hour in this heat. She ___ be thirsty. | must",
 "round": "r1",
 "task": "r1-071"
+},
+"28b47f282ca6acf5": {
+"gate_key": "cond_second | B1.1 | order | Put the words in order. | if i had more free time i would learn to play the piano",
+"round": "r22",
+"task": "r22-021"
 },
 "28c92518f38ca6a7": {
 "gate_key": "used_to | A2.2 | text | Say it another way with *no longer*: I don't work there any more. | ",
@@ -2404,6 +2454,11 @@
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
 },
+"2e2bba164c9f7c08": {
+"gate_key": "past_continuous | B1.2 | mcq | What does 'I was going to call you' mean? | I planned to call you.",
+"round": "r22",
+"task": "r22-002"
+},
 "2ebd4b538ca76860": {
 "gate_key": "adverbs | A2.2 | gap | I ___ like this podcast. | ",
 "round": "r13",
@@ -2498,6 +2553,11 @@
 "gate_key": "present_simple_passive | A2.2 | gap | In our village, the bread is baked ___ a local family. | ",
 "round": "gates1208",
 "task": "answers added"
+},
+"301ea025689736b4": {
+"gate_key": "conj_clauses | B1.2 | order | Put the words in order. | despite feeling ill he went to work",
+"round": "r22",
+"task": "r22-098"
 },
 "30351fa2104b772a": {
 "gate_key": "cmp_pp_ps | B1.1 | gap | It ___ this week. Everything is very dry. (not / rain) | ",
@@ -2713,6 +2773,11 @@
 "gate_key": "adv_agree | C1 | gap | Ten kilometres ___ a long way to walk in this heat. (be) | ",
 "round": "c1-6",
 "task": "c1-6-006"
+},
+"34f58dfb4cb476f6": {
+"gate_key": "subject_object_q | B1.1 | gap | Who ___ this beautiful picture? Picasso painted it. | ",
+"round": "r22",
+"task": "r22-035"
 },
 "3509fe73bbdc351d": {
 "gate_key": "unreal_time | B2.2 | text | Write one sentence that starts with *It's high time*: You should really start looking for a new job. | ",
@@ -3379,6 +3444,11 @@
 "round": "r20-4",
 "task": "r20-4-002"
 },
+"40717689744e69a3": {
+"gate_key": "present_perfect | B1.1 | order | Put the words in order. | how long have you known your best friend",
+"round": "r22",
+"task": "r22-074"
+},
 "40890ca6d39f534a": {
 "gate_key": "conj_b2 | B2.1 | text | Correct the mistake: This tool is for cut metal. | ",
 "round": "r20-3",
@@ -4039,6 +4109,11 @@
 "round": "r21d",
 "task": "r21d-004"
 },
+"4ef8d6a024b8a9b8": {
+"gate_key": "present_perfect_continuous | B1.1 | order | Put all the words in order. More than one answer is possible. | i have been waiting for the bus for twenty minutes",
+"round": "r22",
+"task": "r22-079"
+},
 "4efac020b31b258d": {
 "gate_key": "more_modals | B1.1 | mcq | Choose the correct option: The sofa was very heavy, but the two of us ___ carry it upstairs. | managed to",
 "round": "r1",
@@ -4634,6 +4709,11 @@
 "round": "r21-2",
 "task": "r21-2-002"
 },
+"5bda63cb25d5925a": {
+"gate_key": "present_perfect | B1.1 | gap | I ___ this film three times, and I want to see it again. | ",
+"round": "r22",
+"task": "r22-076"
+},
 "5c062a1c364e3e4b": {
 "gate_key": "adv_art_names | C1 | gap | He's been given ___ role of ___ team leader. | ",
 "round": "art234-final",
@@ -4678,6 +4758,11 @@
 "gate_key": "cond_second | B2.1 | mcq | Which sentence has a mistake? | If I would know the answer, I would tell you.",
 "round": "r20-1",
 "task": "r20-1-004"
+},
+"5c9a3152ce7bc050": {
+"gate_key": "passive_modals | B1.1 | gap | Dinner will ___ served at eight. | ",
+"round": "r22",
+"task": "r22-041"
 },
 "5ccaca3dfe9e83c8": {
 "gate_key": "adv_will | C1 | gap | I sent it on Monday, so the parcel ___ by now. (should / arrive) | ",
@@ -4799,6 +4884,11 @@
 "round": "r20b-2",
 "task": "r20b-2-034"
 },
+"5f094fc131273d81": {
+"gate_key": "quantity | B1.1 | mcq | Which sentence is correct? | There is little traffic at night, so the drive is quick.",
+"round": "r22",
+"task": "r22-032"
+},
 "5f41a8edaaf1e387": {
 "gate_key": "modal_verbs | B1.1 | text | Make it negative: You should stay up late. | ",
 "round": "r21-3",
@@ -4818,6 +4908,11 @@
 "gate_key": "cond_mixed | B2.2 | text | Say it in a more formal way, without *if*: If I had listened to my accountant, I wouldn't be in this mess now. | ",
 "round": "r20b-3",
 "task": "r20b-3-005"
+},
+"5f7ea1e263c31322": {
+"gate_key": "present_continuous | B1.1 | gap | I can't talk. I ___ for an exam tomorrow. | ",
+"round": "r22",
+"task": "r22-061"
 },
 "5f89b760b4e53a86": {
 "gate_key": "agreement | B1.2 | gap | Each of my ___ ___ a different hobby, so family weekends are never boring. | ",
@@ -5089,6 +5184,11 @@
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
 },
+"63a1df03266a3dfe": {
+"gate_key": "causative | B1.2 | match | Match each sentence with its meaning. | She painted the room. = She did the work herself. ; She had the room painted. = A painter did the work for her. ; She had her bag stolen. = A thief took her bag.",
+"round": "r22",
+"task": "r22-044"
+},
 "63c7eea32b50c591": {
 "gate_key": "conj_linkers | A2.2 | gap | We always buy popcorn ___ the film. | ",
 "round": "r13",
@@ -5148,6 +5248,11 @@
 "gate_key": "adv_order | C1 | text | Start with *Should*: If you need any help, please call reception. | ",
 "round": "c1-7",
 "task": "answers added"
+},
+"6454f80bbc739496": {
+"gate_key": "present_simple_passive | B1.2 | gap | Nothing ___ without a reason in this company. | ",
+"round": "r22",
+"task": "r22-052"
 },
 "64744748e0c347fb": {
 "gate_key": "adv_art_names | C1 | gap | Write *a*, *an* or *the*: ___ Johnsons next door have three dogs and no fence. | ",
@@ -5488,6 +5593,11 @@
 "gate_key": "ind_advanced | B2.2 | mcq | Which sentence means you give your manager an answer in either case? | Tell your manager whether you can work on Saturday.",
 "round": "r18",
 "task": "r18-005"
+},
+"6b18acb30bd56b66": {
+"gate_key": "rep_questions | B1.2 | mcq | Choose the correct option: 'Where do you work?' She asked me where I ___ . | worked",
+"round": "r22",
+"task": "r22-089"
 },
 "6b37ac77afe710bc": {
 "gate_key": "quantity | B1.1 | order | Put the words in order. | i didn't have any time to revise for the test",
@@ -6248,6 +6358,11 @@
 "gate_key": "future | B1.1 | mcq | Which sentence is an arrangement (fixed time and place in your diary)? | I'm seeing the dentist at 3 pm on Friday.",
 "round": "r21-4",
 "task": "r21-4-004"
+},
+"781763234dece346": {
+"gate_key": "past_perfect | B1.2 | mcq | Which sentence is correct? | When Tom arrived, the meeting had already started.",
+"round": "r22",
+"task": "r22-005"
 },
 "782a16b788c2c4ca": {
 "gate_key": "adv_art_one | B1.2 | text | Correct the sentence: I've booked an one-week holiday in an European city. | ",
@@ -7129,6 +7244,11 @@
 "round": "r21c",
 "task": "r21c-016"
 },
+"8b76fb876675231e": {
+"gate_key": "present_perfect_continuous | B1.2 | mcq | Choose the correct option: Sorry I'm late. I ___ in traffic since eight. | have been sitting",
+"round": "r22",
+"task": "r22-004"
+},
 "8b863c913446791d": {
 "gate_key": "adv_prep | C1 | gap | She has two brothers, both ___ ___ live abroad. | ",
 "round": "c1-18",
@@ -7238,6 +7358,11 @@
 "gate_key": "adj_order | B1.1 | mcq | Which sentence is NOT correct? | He bought a leather black bag.",
 "round": "r21-2",
 "task": "r21-2-033"
+},
+"8d6cc7a83113d092": {
+"gate_key": "used_to | B1.2 | order | Put the words in order. | we used to play in the street until it got dark",
+"round": "r22",
+"task": "r22-067"
 },
 "8d8fcf471fc36113": {
 "gate_key": "aux_verbs | A2.1 | order | Put the words in order. | my brother hasn't got a driving licence",
@@ -7499,6 +7624,11 @@
 "round": "r1",
 "task": "r1-027"
 },
+"91f9206e3ab9f4e7": {
+"gate_key": "comparison | B1.1 | mcq | Choose the correct option: She works ___ than her colleagues, so she often finishes late. | harder",
+"round": "r22",
+"task": "r22-095"
+},
 "9202862802d7c5bc": {
 "gate_key": "adv_art_one | C1 | gap | That painting belongs to ___ friend ___ my sister's. | ",
 "round": "art1-2",
@@ -7644,6 +7774,11 @@
 "round": "r21b-2",
 "task": "r21b-2-023"
 },
+"9489dcb2ebfebbc5": {
+"gate_key": "present_simple_passive | B1.2 | mcq | Choose the correct option: English ___ in many countries as a second language. | is spoken",
+"round": "r22",
+"task": "r22-053"
+},
 "94befa9e01a06f82": {
 "gate_key": "ind_advanced | B2.2 | mcq | Choose the correct word: ___ finishes first wins a prize. | Whoever",
 "round": "r20-1",
@@ -7764,6 +7899,11 @@
 "round": "c1-13",
 "task": "c1-13-001"
 },
+"96d11cbf33a39310": {
+"gate_key": "cmp_ps_pc | B1.1 | mcq | Which sentence means 'first she arrived, then we had dinner'? | When Karen arrived, we had dinner.",
+"round": "r22",
+"task": "r22-091"
+},
 "971a07b98fba4b9f": {
 "gate_key": "ind_polite | B1.2 | text | Your colleague has a great new laptop bag, and you would like one like it. Ask her about the shop. Start with *Could you tell me where*. | ",
 "round": "r17",
@@ -7883,6 +8023,11 @@
 "gate_key": "present_perfect_continuous | B1.1 | mcq | Your friend is out of breath, but she isn't running now. Why is she out of breath? | She has been running.",
 "round": "r21b-1",
 "task": "r21b-1-013"
+},
+"98deb9fb06f9e71f": {
+"gate_key": "verb_patterns | B1.2 | gap | I'm thinking of ___ jobs next year. | ",
+"round": "r22",
+"task": "r22-038"
 },
 "98e3482898b901ff": {
 "gate_key": "modal_verbs | B1.1 | gap | If nobody can fix the printer today, we ___ ___ buy a new one. | ",
@@ -8099,6 +8244,11 @@
 "round": "r20b-2",
 "task": "r20b-2-032"
 },
+"9be4c662352f9654": {
+"gate_key": "present_perfect_continuous | B1.1 | mcq | Choose the correct option: Her hands are covered in paint. She ___ the kitchen. | has been painting",
+"round": "r22",
+"task": "r22-080"
+},
 "9c04021694c7758c": {
 "gate_key": "present_continuous | B1.1 | mcq | Which sentence is NOT correct? | I am knowing the answer, but I don't want to say it yet.",
 "round": "r21-1",
@@ -8148,6 +8298,11 @@
 "gate_key": "rep_questions | B1.2 | mcq | 'Can you swim?'\nChoose the correct option: She asked me if ___. | I could swim",
 "round": "r4",
 "task": "r4-015"
+},
+"9d0be9e24731437e": {
+"gate_key": "past_perfect | B1.2 | gap | I ___ never ___ snow before that day. | ",
+"round": "r22",
+"task": "r22-082"
 },
 "9d0e75a70863922a": {
 "gate_key": "agreement | A2.1 | mcq | Which sentence is NOT correct? | My friends lives near the school.",
@@ -8234,6 +8389,11 @@
 "round": "c1-16",
 "task": "c1-16-005"
 },
+"9e3def99906a553d": {
+"gate_key": "present_perfect | B1.1 | mcq | Choose the correct option: They moved to Rome three years ___ . | ago",
+"round": "r22",
+"task": "r22-078"
+},
 "9e4ec652d507d7ac": {
 "gate_key": "verb_patterns | B1.1 | gap | My partner loves ___ new recipes, so we often have friends over at the weekend. (try) | ",
 "round": "r10",
@@ -8304,6 +8464,11 @@
 "round": "art-fix3",
 "task": "art-fix3-001"
 },
+"9f064fd55cefeec5": {
+"gate_key": "present_continuous | B1.1 | gap | Look! They ___ the old bridge with a new one. | ",
+"round": "r22",
+"task": "r22-062"
+},
 "9f6fdf2bff3ab793": {
 "gate_key": "conj_linkers | B1.1 | gap | ___ it rained all day, we enjoyed our trip. | ",
 "round": "r21b-4",
@@ -8333,6 +8498,11 @@
 "gate_key": "present_perfect | B1.2 | mcq | Choose the correct option: I ___ the film last night. | saw",
 "round": "r21-3",
 "task": "r21-3-009"
+},
+"a0040fb13c859bb6": {
+"gate_key": "ind_polite | B1.2 | mcq | Choose the correct word: Do you know ___ the shop is open on Sundays? | if",
+"round": "r22",
+"task": "r22-017"
 },
 "a016809a0d6457ef": {
 "gate_key": "adv_subj | C1 | gap | It's odd that she ___ ___ ___ that at yesterday's meeting. She's usually so polite. | ",
@@ -8714,6 +8884,11 @@
 "round": "r20-4",
 "task": "r20-4-047"
 },
+"a711c170b136418a": {
+"gate_key": "cond_second | B1.1 | mcq | Choose the correct option: If I ___ more free time, I would learn to play the piano. | had",
+"round": "r22",
+"task": "r22-088"
+},
 "a71f55e37c4010bf": {
 "gate_key": "cond_first | B1.1 | gap | Write *if* or *when*: I'm having lunch with Tom today. ___ I see him, I'll give him your book. | ",
 "round": "r10",
@@ -8944,6 +9119,11 @@
 "round": "r21-2",
 "task": "r21-2-014"
 },
+"aa81a5a277aa9142": {
+"gate_key": "present_perfect_continuous | B1.2 | match | Compare what each sentence focuses on. | I have painted the wall. It is finished. = Completion of one wall. ; I have been painting the wall for an hour. = The duration of the painting activity. ; I have painted three walls today. = The number of completed walls.",
+"round": "r22",
+"task": "r22-018"
+},
 "aaa004568cfacfb9": {
 "gate_key": "ind_advanced | B2.2 | text | Make it one sentence that starts with *Who…*: It doesn't matter who calls. Don't answer. | ",
 "round": "r20b-1",
@@ -8968,6 +9148,11 @@
 "gate_key": "relative_clauses | B1.2 | gap | Write *what* or *that*: The pizza ___ we ordered last night was cold when it arrived. | ",
 "round": "r11",
 "task": "r11-108"
+},
+"ab36a4a3780b0806": {
+"gate_key": "past_simple | B1.1 | gap | Yesterday she ___ the door, ___ her coat and ___ out into the rain. (open / take / walk) | ",
+"round": "r22",
+"task": "r22-085"
 },
 "ab48ef8a8f2090e7": {
 "gate_key": "rep_statements | B2.1 | mcq | Which sentence is correct? | The agent said I might need a visa.",
@@ -9178,6 +9363,11 @@
 "gate_key": "verb_patterns | A2.2 | gap | ___ ___ English help you at work? | ",
 "round": "r9",
 "task": "r9-140"
+},
+"aeea2ba2bb1fb461": {
+"gate_key": "rep_questions | B1.2 | order | Put the words in order. | my mother asked me why i was so late",
+"round": "r22",
+"task": "r22-026"
 },
 "aeeabedab417fce4": {
 "gate_key": "prep_time_place | A2.2 | mcq | Choose the correct option: Walk ___ the bank and turn left. | past",
@@ -9479,6 +9669,11 @@
 "round": "c1-19",
 "task": "c1-19-026"
 },
+"b456f4fde7e7a062": {
+"gate_key": "verb_patterns | B1.1 | gap | Before ___ the house, check the windows. | ",
+"round": "r22",
+"task": "r22-037"
+},
 "b45be6cd7314fcd0": {
 "gate_key": "narrative_b2 | B2.1 | order | Put the words in order. | we had been driving for hours when the car broke down",
 "round": "r20b-1",
@@ -9543,6 +9738,11 @@
 "gate_key": "used_to | B1.2 | order | Put the words in order. | my grandmother would sing old songs while she cooked dinner",
 "round": "r11",
 "task": "r11-035"
+},
+"b54909cac119aca1": {
+"gate_key": "present_continuous | B1.1 | gap | They ___ about moving to the coast at the moment, but they haven't decided yet. (think) | ",
+"round": "r22",
+"task": "r22-064"
 },
 "b556ce1299471d14": {
 "gate_key": "passive_modals | B1.2 | text | Start with *The accident*: Someone could have avoided the accident. | ",
@@ -9728,6 +9928,11 @@
 "gate_key": "relative_clauses | B1.2 | order | Put the words in order. | i'm sorry about everything that happened last night",
 "round": "r11",
 "task": "r11-119"
+},
+"b89e61fe1d806b89": {
+"gate_key": "rep_statements | B1.1 | mcq | Last night Anna said: 'I am tired.' Now she feels fine. → Anna said she ___ tired. | was",
+"round": "r22",
+"task": "r22-016"
 },
 "b8b8ba09de26db23": {
 "gate_key": "cond_mixed | B2.1 | write | How does a past decision still affect you today? Imagine you had decided differently. Write one sentence. | ",
@@ -10279,6 +10484,11 @@
 "round": "r17c",
 "task": "r17c-001"
 },
+"c3d75f30f249faf4": {
+"gate_key": "past_perfect | B1.2 | gap | She ___ the report before the meeting started. | ",
+"round": "r22",
+"task": "r22-081"
+},
 "c3e3c4b39d658176": {
 "gate_key": "verb_patterns | B1.1 | gap | I'd like ___ a table for four at eight o'clock, please. | ",
 "round": "r10",
@@ -10539,6 +10749,11 @@
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
 },
+"c8f5c9f22035493d": {
+"gate_key": "cond_third | B1.2 | order | Put the words in order. | if it hadn't rained we would have gone to the beach",
+"round": "r22",
+"task": "r22-022"
+},
 "c90d7e06fb268ffb": {
 "gate_key": "active_passive | B1.1 | gap | All our bread ___ by hand in a small kitchen behind the shop. (make) | ",
 "round": "ap-1",
@@ -10589,10 +10804,20 @@
 "round": "c1-10",
 "task": "c1-10-022"
 },
+"c9baab321f894b44": {
+"gate_key": "indefinite_pronouns | B1.1 | order | Put the words in order. | i don't know anything about it",
+"round": "r22",
+"task": "r22-049"
+},
 "c9bf79bcff21060c": {
 "gate_key": "used_to | A2.2 | order | Put the words in order. | i don't drive to work any more",
 "round": "r9",
 "task": "r9-094"
+},
+"ca00015e2207f8f6": {
+"gate_key": "past_simple | B1.1 | gap | Last night the thieves ___ through the window and ___ the jewellery. | ",
+"round": "r22",
+"task": "r22-068"
 },
 "ca0d9ae98ced06d7": {
 "gate_key": "ind_polite | B1.2 | order | Put the words in order to make a question. | do you know if there is a café near the station",
@@ -11194,6 +11419,11 @@
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
 },
+"d3b2be20b0e0ecf3": {
+"gate_key": "causative | B1.1 | order | Put the words in order. | we are having the kitchen painted next week",
+"round": "r22",
+"task": "r22-042"
+},
 "d3d95e8a49e89b3d": {
 "gate_key": "conj_clauses | B1.1 | mcq | Choose the correct option: We had a great holiday ___ the bad weather. | despite",
 "round": "r1",
@@ -11708,6 +11938,11 @@
 "gate_key": "agreement | B1.2 | mcq | Which sentence is NOT correct? | Every player in our club get a free shirt in spring.",
 "round": "r11",
 "task": "r11-081"
+},
+"dd02b37b202c6632": {
+"gate_key": "indefinite_pronouns | B1.1 | gap | ___ was late. Everybody arrived on time. | ",
+"round": "r22",
+"task": "r22-051"
 },
 "dd4c5f2ff45d5ebc": {
 "gate_key": "present_continuous | A2.2 | mcq | Your home is in Liepaja, but this month you have a short job in Riga. Choose the best sentence about your flat in Riga. | I'm living in a small flat this month.",
@@ -12549,6 +12784,11 @@
 "round": "r13",
 "task": "r13-076"
 },
+"eab3b296312b5a7a": {
+"gate_key": "so_such | B1.2 | gap | Complete with *so* or *such*: I was ___ surprised that I couldn't speak. | ",
+"round": "r22",
+"task": "r22-048"
+},
 "eacc894281b0fbb9": {
 "gate_key": "adj_order | B1.1 | mcq | Which sentence is NOT correct? | She wore a cotton white dress.",
 "round": "r21b-2",
@@ -12588,6 +12828,11 @@
 "gate_key": "verb_patterns | A2.2 | order | Put the words in order. | he went home after the meeting",
 "round": "r9",
 "task": "r9-170"
+},
+"eb9ea76352e96d42": {
+"gate_key": "question_tags | B1.1 | text | Add a short question at the end to check you are right: You haven't seen Tom. | ",
+"round": "r22",
+"task": "r22-034"
 },
 "ebede435ceaaa8cc": {
 "gate_key": "present_perfect | B1.2 | gap | She ___ her homework yet. (not / finish) | ",
@@ -12693,6 +12938,11 @@
 "gate_key": "future | B1.1 | mcq | Which sentence is NOT correct? | I'll call you when I will arrive.",
 "round": "r21-4",
 "task": "r21-4-005"
+},
+"eddad4a8753b54e9": {
+"gate_key": "causative | B1.1 | gap | They are ___ the house painted. | ",
+"round": "r22",
+"task": "r22-043"
 },
 "ee1ba9606807a944": {
 "gate_key": "unreal_time | B1.2 | gap | She'd rather ___ a film than read a book. (watch) | ",
@@ -13204,10 +13454,20 @@
 "round": "r21-3",
 "task": "r21-3-047"
 },
+"f8810417332bb8ec": {
+"gate_key": "cmp_pp_ps | B1.1 | gap | I ___ Anna since primary school, and we are still friends. (know) | ",
+"round": "r22",
+"task": "r22-092"
+},
 "f889553048063cb9": {
 "gate_key": "cond_mixed | B2.2 | text | Imagine the past was different, and say how things would be now. Start with *If he*: He didn't take the job, so he isn't living in Paris now. | ",
 "round": "r20c",
 "task": "r20c-003"
+},
+"f893b716bc5d24f3": {
+"gate_key": "more_modals | B1.1 | order | Put the words in order. | she may not be at home today",
+"round": "r22",
+"task": "r22-039"
 },
 "f89a38603ab6d276": {
 "gate_key": "conj_b2 | B2.1 | text | Correct the mistake: Take an umbrella in case it will rain. | ",
@@ -13303,6 +13563,11 @@
 "gate_key": "ind_advanced | B2.2 | mcq | Choose the correct option. | It remains unclear how we will pay for the repairs.",
 "round": "r20-5",
 "task": "r20-5-047"
+},
+"fa2fc4bf308646f2": {
+"gate_key": "present_simple_passive | B1.2 | mcq | Which sentence puts the focus on the data, not on the person? | The data is collected online.",
+"round": "r22",
+"task": "r22-007"
 },
 "fa3f7d5652faa14f": {
 "gate_key": "present_continuous | B1.2 | mcq | Choose the correct option: When we worked together, Lisa ___ about the air conditioning. | was always complaining",

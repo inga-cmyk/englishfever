@@ -83,7 +83,7 @@ def main():
     big = [f for f in order if zipfile.ZipFile(zip_path).getinfo("practice/" + f).file_size > 40000]
     if big:
         print("\nToo big to pass through the Hostinger connector (over 40 KB): " + ", ".join(big))
-        print("Use the small zip (--zip): Inga extracts it in public_html with 'Overwrite existing files' (docs/DEPLOY.md, step 4b).")
+        print("Put them in through Inga's browser from GitHub (docs/DEPLOY.md, step 4b) or with the small zip (--zip, step 4c).")
     if "--zip" in sys.argv:
         small = os.path.join(ROOT, "dist", "practice-changed.zip")
         with zipfile.ZipFile(zip_path) as zin, zipfile.ZipFile(small, "w", zipfile.ZIP_DEFLATED) as zout:

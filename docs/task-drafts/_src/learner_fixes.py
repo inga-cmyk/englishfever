@@ -11,6 +11,8 @@ for _name, _list in json.loads(Path(__file__).with_name('learner_fixes_20261121_
     FIXES.setdefault(_name, []).extend(_list)
 for _name, _list in json.loads(Path(__file__).with_name('learner_fixes_20261129.json').read_text()).items():   # learners' flags, 29 November
     FIXES.setdefault(_name, []).extend(_list)
+for _name, _list in json.loads(Path(__file__).with_name('learner_fixes_20261209.json').read_text()).items():   # learners' flags, 9 December (c-3507: the situation addresses the learner, teacher)
+    FIXES.setdefault(_name, []).extend(_list)
 
 
 def apply(name, row):

@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Version 2026-12-09 17:57 (9 December)
+
+- Prepared task c-3507 (`b1-cond-rep-1.csv` row 98, Second conditional B1.2): the situation now addresses the learner: *Your laptop is old and slow. If I ___ you, I ___ a new one. (be / buy)* (learner's flag "the two sentences do not go together"; teacher, 9 December). Key and explanations unchanged; *replaces* names the old text, so the import retires it. Overlay `_src/learner_fixes_20261209.json` (the CSV row was patched directly: `b1_cond_rep.py` drifts, it drops the alternative orders). Blind round pass1209b (judge: keep). **After the upload: Prepared questions → Add all → Approve all.**
+
 ## Live: version 2026-12-09 17:41 (9 December, put in by the agent on Inga's request: 2 bank files through her browser from GitHub, checked by sha256; `version.php` through the connector)
 
 - Present simple passive A2.2, tickets task (`psp-A22-5a-r5`): *'Where can I buy tickets?' 'Tickets ___ at the door.'* With *They ___* the option *are selling* could be read as people selling (teacher, 9 December). Same options and key; blind round pass1209 (both readers *are sold*, judge: keep). The earlier versions `-r3` (*Why do we say…*) and `-r4` (*They ___*) stay readable in `retired.php`.

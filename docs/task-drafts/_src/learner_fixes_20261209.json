@@ -1,0 +1,16 @@
+{
+ "b1-cond-rep-1.csv": [
+  {
+   "id": "flags-20261209-1",
+   "match": [
+    "gap",
+    "Your friend's laptop is old and very slow. If I ___ you, I ___ a new one. (be / buy)",
+    "were | was / would buy | 'd buy"
+   ],
+   "set": {
+    "3": "Your laptop is old and slow. If I ___ you, I ___ a new one. (be / buy)",
+    "9": "Give advice with If I were you: Tell your boss. || Your friend's laptop is old and very slow. If I ___ you, I ___ a new one. (be / buy)"
+   }
+  }
+ ]
+}

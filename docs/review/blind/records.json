@@ -2429,6 +2429,11 @@
 "round": "r15",
 "task": "answers added"
 },
+"2da6763c7d43514f": {
+"gate_key": "cond_second | B1.2 | gap | Your laptop is old and slow. If I ___ you, I ___ a new one. (be / buy) | ",
+"round": "pass1209b",
+"task": "pass1209b-001"
+},
 "2daadd9d9503efad": {
 "gate_key": "present_simple | B1.1 | mcq | Choose the correct option. | 'I want a coffee.'",
 "round": "r21-2",

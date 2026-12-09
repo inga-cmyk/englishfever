@@ -1,0 +1,31 @@
+# Updating the live app (practice.englishfever.com)
+
+Agreed with Inga on 9 December (teacher, 9 December): when she says in the conversation *atjaunini lietotni* (or *update the app*), the agent she is working with puts the new version on the server itself, safely and correctly, following this page. Without those words from her, nobody deploys.
+
+## Where things are on the server
+
+- Hostinger account `u959503586`, website **englishfever.com**. Its document root `public_html/` is the **WordPress site**: never write anything there.
+- The app is in **`public_html/practice/`** (served as practice.englishfever.com).
+- `practice/config/` (settings, `config.php` with the keys) and `practice/var/` (learners' data, sessions) exist only on the server. **Never upload, overwrite or delete anything in them.**
+- There is no Git deployment any more: the Hostinger auto-deployment from the `live` branch wrote into `public_html/` and was switched off on 9 December. Never set one up again, never push to `live`.
+
+## What you need
+
+The **Hostinger connector** in your session (its tools are named `Hostinger_Connector`). If it is not there, do not try any other way (no FTP, no passwords, no browser logins): package the zip and give it to Inga in the usual form; she will have it put in.
+
+## Steps
+
+1. **Package from the working branch as it is now** (`claude/intelligent-albattani-2e9bfi`, pulled): `python3 tools/package_practice_app.py`. It runs the tests and gates; if one fails, stop. Never package from an older checkout of `app/assets` or `app/src`.
+2. **Plan:** `python3 tools/deploy_plan.py dist/practice-app-update.zip`. It compares the zip with `dist/DEPLOYED.json` (the files that are live) and lists the files to upload. If it says **STOP**, tell Inga in Latvian what it found and wait for her answer. A file that would disappear from the app is the typical warning (the zip of 9 December 07:52 had lost the Advent calendar).
+3. **Tell Inga in one or two Latvian sentences what goes live** (version, what learners will notice) and go on unless she stops you.
+4. **Upload** each listed file with the operation `hosting_files_upload`: `domain` = `englishfever.com`, `path` = **`practice/`** + the file's path in the zip without `practice/` (e.g. `practice/src/Engine.php`), `overwrite` = true; text files with `encoding` utf8, images and other binary files as base64. Every path must start with `practice/`; check it before each call. Upload in the order the plan prints: `index.html`, `card.html`, `sw.js` and `src/version.php` last, so that the new pages never point to files that are not there yet. A file over 5 MB cannot go this way: stop and tell Inga.
+5. **Check:** open https://practice.englishfever.com/ (or fetch it): the footer shows the new version, every `assets/*.js|css` link in the page answers 200. If anything is wrong, tell Inga at once; the previous version of each file is in `git` and in the previous zip, so it can be put back the same way.
+6. **Record:** `python3 tools/deploy_plan.py dist/practice-app-update.zip --record`, add a line to the top of `docs/CHANGELOG-practice-app.md` (*Live: version …, deployed by the agent on Inga's request, date*), commit and push both.
+7. **Tell Inga** in Latvian: the version that is live, and what she has to do herself, if anything (e.g. *Prepared questions → Add all → Approve all*, or a Retire by hand). The WordPress plugin (`dist/ef-practice-sso.zip`) is still uploaded by Inga in WordPress; never touch WordPress.
+
+## Never
+
+- write into `public_html/` outside `practice/`, or into `practice/config/` or `practice/var/`;
+- delete files on the server (an old file that the new code no longer uses can stay);
+- change Hostinger settings, DNS, Git deployments, databases or anything else in the account;
+- deploy without Inga's words in the conversation, or go on after a STOP without her answer.

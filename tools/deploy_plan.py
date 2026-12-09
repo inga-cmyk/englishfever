@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Plan (and afterwards record) an update of the live practice app on Hostinger.
+
+    python3 tools/deploy_plan.py dist/practice-app-update.zip            # what would change on the server
+    python3 tools/deploy_plan.py dist/practice-app-update.zip --record   # after a successful upload: remember it as live
+
+dist/DEPLOYED.json holds the sha256 of every file that is live in public_html/practice/ (written by --record).
+The plan lists the files to upload (new or changed) and STOPS (exit code 2) when something looks wrong:
+  - a file that is live would disappear from the app (e.g. the Advent calendar on 9 December),
+  - an entry is not under practice/, or is in config/ or var/ (server settings and learners' data),
+  - the version in src/version.php is not newer than the live one.
+Then ask Inga before going on. See docs/DEPLOY.md.
+"""
+import hashlib, json, os, re, sys, zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RECORD = os.path.join(ROOT, "dist", "DEPLOYED.json")
+PROTECTED = ("config/", "var/")
+
+
+def manifest(zip_path):
+    files, problems = {}, []
+    with zipfile.ZipFile(zip_path) as z:
+        for info in z.infolist():
+            if info.is_dir():
+                continue
+            name = info.filename
+            if not name.startswith("practice/"):
+                problems.append(f"entry outside practice/: {name}")
+                continue
+            rel = name[len("practice/"):]
+            if rel.startswith(PROTECTED):
+                problems.append(f"entry in a protected folder (never upload it): {rel}")
+                continue
+            files[rel] = hashlib.sha256(z.read(info)).hexdigest()
+        version = None
+        if "practice/src/version.php" in z.namelist():
+            m = re.search(r"'version'\s*=>\s*'([^']+)'", z.read("practice/src/version.php").decode())
+            version = m.group(1) if m else None
+    return files, version, problems
+
+
+def main():
+    if len(sys.argv) < 2:
+        print(__doc__)
+        return 1
+    zip_path, record = sys.argv[1], "--record" in sys.argv
+    files, version, problems = manifest(zip_path)
+    live = {"version": None, "files": {}}
+    if os.path.isfile(RECORD):
+        with open(RECORD, encoding="utf-8") as fh:
+            live = json.load(fh)
+
+    if record:
+        if problems:
+            print("Not recorded:", *problems, sep="\n  ")
+            return 2
+        with open(RECORD, "w", encoding="utf-8") as fh:
+            json.dump({"version": version, "zip": os.path.basename(zip_path), "files": files}, fh, indent=0, sort_keys=True)
+        print(f"Recorded as live: version {version}, {len(files)} files -> {os.path.relpath(RECORD, ROOT)}")
+        return 0
+
+    new = sorted(f for f in files if f not in live["files"])
+    changed = sorted(f for f in files if f in live["files"] and files[f] != live["files"][f])
+    gone = sorted(f for f in live["files"] if f not in files)
+    if live["version"] and version and version <= live["version"]:
+        problems.append(f"version {version} is not newer than the live {live['version']}")
+    if not version:
+        problems.append("no version in src/version.php")
+    if gone:
+        problems.append(f"{len(gone)} live file(s) would disappear from the app (the server keeps the old copy, but the new code no longer has it):")
+        problems += [f"    {f}" for f in gone[:25]] + ([f"    ... and {len(gone) - 25} more"] if len(gone) > 25 else [])
+
+    print(f"Live: {live['version']}   new: {version}")
+    print(f"Upload {len(new) + len(changed)} file(s) into public_html/practice/ ({len(new)} new, {len(changed)} changed):")
+    order = sorted(new + changed, key=lambda f: (f in ("index.html", "card.html", "sw.js", "src/version.php"), f))
+    for f in order:
+        print("   ", f, "(new)" if f in new else "")
+    if problems:
+        print("\nSTOP, ask Inga first:", *problems, sep="\n  ")
+        return 2
+    print("\nNo problems found. Upload the files in the order above (the pages and version.php last).")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

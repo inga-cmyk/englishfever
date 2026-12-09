@@ -6868,7 +6868,7 @@ return json_decode(<<<'EF_JSON_END'
 "modal_verbs | gap | Complete with the past of have to: Last week she ___ visit her grandmother. | ": "had_to",
 "modal_verbs | text | Rewrite in the past: I have to get up early. | ": "had_to",
 "modal_verbs | mcq | Choose the correct form: Next week I ___ get up at five. | will have to": "had_to",
-"modal_verbs | gap | Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to) | ": "had_to",
+"modal_verbs | gap | Our train is at 5 a.m., so tomorrow we ___ to leave very early. | ": "had_to",
 "modal_verbs | mcq | Which sentence is NOT correct? | Tomorrow I will must work late.": "had_to",
 "modal_verbs | text | Rewrite with *will*: I must pay. | ": "had_to",
 "modal_verbs | mcq | Choose the correct form: The test was cancelled, so we ___ study last night. | didn't have to": "had_to",

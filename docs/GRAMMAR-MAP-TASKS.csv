@@ -2500,7 +2500,7 @@ had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:31,modal_verbs | 
 had_to,B1.1,modal_verbs,B1.1,use,gap,read,,modal-verbs-1.csv:32,modal_verbs | B1.1 | gap | Complete with the past of have to: Last week she ___ visit her grandmother. | 
 had_to,B1.1,modal_verbs,B1.1,learn,text,read,,modal-verbs-1.csv:33,modal_verbs | B1.1 | text | Rewrite in the past: I have to get up early. | 
 had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:39,modal_verbs | B1.1 | mcq | Choose the correct form: Next week I ___ get up at five. | will have to
-had_to,B1.1,modal_verbs,B1.1,use,gap,read,,modal-verbs-1.csv:40,"modal_verbs | B1.1 | gap | Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to) | "
+had_to,B1.1,modal_verbs,B1.1,check,gap,read,,modal-verbs-1.csv:40,"modal_verbs | B1.1 | gap | Our train is at 5 a.m., so tomorrow we ___ to leave very early. | "
 had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:41,modal_verbs | B1.1 | mcq | Which sentence is NOT correct? | Tomorrow I will must work late.
 had_to,B1.1,modal_verbs,B1.1,use,text,read,,modal-verbs-1.csv:42,modal_verbs | B1.1 | text | Rewrite with *will*: I must pay. | 
 had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:53,"modal_verbs | B1.1 | mcq | Choose the correct form: The test was cancelled, so we ___ study last night. | didn't have to"

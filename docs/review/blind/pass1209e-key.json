@@ -1,0 +1,41 @@
+{
+ "pass1209e-001": {
+  "hash": "dc16bb2b73695b3a",
+  "gate_key": "modal_verbs | B1.1 | gap | Our train is at 5 a.m., so tomorrow we ___ to leave very early. | ",
+  "src": "modal-verbs-1.csv:40",
+  "point": "had_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "will have"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3477",
+   "skill": "modal_verbs",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Our train is at 5 a.m., so tomorrow we ___ to leave very early.",
+   "why": "Future of *have to*: *will have to* + base verb. *Must* has no *to* (*we must leave*) and no future form (not *will must*). *Had to* is the past.",
+   "why_lv": "*Have to* nākotne: *will have to* + pamatforma. Pēc *must* nav *to* (*we must leave*), un *must* nav nākotnes formas (nav *will must*). *Had to* ir pagātne.",
+   "answers": [
+    [
+     "will have"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "will have",
+    "must",
+    "will must",
+    "had"
+   ],
+   "role": "check",
+   "point": "had_to",
+   "src": "modal-verbs-1.csv:40"
+  }
+ }
+}

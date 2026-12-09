@@ -2,9 +2,9 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
-## Version 2026-12-09 20:14 (9 December, waits for upload)
+## Version 2026-12-09 22:22 (9 December)
 
-- Prepared task c-3445 (`modal-verbs-1.csv` row 40, Modal verbs B1.1, *Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to)*): **grading change**, *have to* is now accepted (present for a fixed plan, Murphy: *I have to get up early tomorrow*; learner's answer *have to* had been marked wrong; teacher, 9 December), and *are going to have to* / *'re going to have to* (blind round pass1209d, both readers). The explanation says both forms are right. Answers given before the import keep their old mark. **After the upload: Prepared questions → Add all → Approve all.**
+- Prepared task c-3445 (`modal-verbs-1.csv` row 40, Modal verbs B1.1) is now a word-bank gap with no cue to copy: *Our train is at 5 a.m., so tomorrow we ___ to leave very early.* Cards **will have** · must · will must · had (*to* is in the sentence, so *must* gives the common mistake *must to*). Learner's flag: *have to* had been marked wrong in the old version (*… we ___ leave very early. (have to)*, key *will have to* only); the teacher does not want tasks where copying the cue is the answer (9 December). A word-bank gap takes one answer per blank, so only *will have* is among the cards. *replaces* names both older texts, so the import retires c-3445. Blind round pass1209e: both readers *will have*, nothing flagged. (The intermediate version 20:14, which accepted *have to* in the old task, was never uploaded.) **After the upload: Prepared questions → Add all → Approve all.**
 
 ## Live: version 2026-12-09 17:57 (9 December, put in by the agent on Inga's request)
 

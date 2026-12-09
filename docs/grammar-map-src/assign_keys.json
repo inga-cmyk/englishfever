@@ -19698,5 +19698,9 @@
 "cond_second | B1.2 | gap | Your laptop is old and slow. If I ___ you, I ___ a new one. (be / buy) | ": [
 "c2_were",
 "read"
+],
+"modal_verbs | B1.1 | gap | Our train is at 5 a.m., so tomorrow we ___ to leave very early. | ": [
+"had_to",
+"read"
 ]
 }

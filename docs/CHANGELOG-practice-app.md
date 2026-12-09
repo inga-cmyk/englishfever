@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-09 16:34 (9 December)
+
+First update put in by an agent on Inga's request (*varam izmēģināt?*), with the Hostinger connector and `docs/DEPLOY.md`. Test run with no app changes: the plan found 2 changed files (`src/version.php`, `vendor/composer/installed.php`), both uploaded into `public_html/practice/`; the footer and `api.php?r=config` show 2026-12-09 16:34. Same app as 10:11.
+
 ## Fixes and polish (not uploaded yet; goes on top of the packages below)
 - **One version again (9 December; zip 2026-12-09 08:17, ?v=247):** the December app (Advent calendar, tip of the day, guided tour, Home *This week*, earlier practices, report boxes; zip 2026-12-07 20:40, v=246) and the task work done since (gates *mistake* and *copy*, *A, an or one* B1.2, gate fixes of 8 December, B1 wave 2 r22) are in one zip. The zip has the top folder `practice/` (extract it in `public_html`). Nothing new for learners beyond the two parts.
 - **Blind check of the most-served B1 tasks, wave 2 (9 December; rounds r22, r22b, r22c; judge notes `docs/review/blind/r22*-judge.md`):** 99 tasks read by two blind readers, 46 flagged, 27 fixed. Most fixes add a second correct answer with a note (e.g. *How long has she worked here for?*, *might not have lost*, *used not to*, *will be meeting*, *are about to fall*). Changed wording: *Be careful! You ___ off that chair!* (the instruction named the form), *You have just clicked Send…*, *If I were you, I would see a doctor*, a word-card *that* replaced by *where does*, *Make the sentence negative: We used to have a car.*, *…visiting you on Saturday*, the word order *he didn't see the sign so he got lost*, *Match the two halves.*, *Kate ___ home when I phoned. (just / get)*, and new options in the *more interesting / as interesting as* task. Research: four built-in tasks get a new `-rN` (fu-B12-3b, ppp-B11-5a, cs-B11-5a, pp-B11-3b); answers to the changed prepared tasks stay with the old texts.

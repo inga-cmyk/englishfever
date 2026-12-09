@@ -107,7 +107,7 @@
 "src/Usage.php": "3b64efc369231f2a39b8f86ea54d772930f5ec77b703964340c105dd76f77f7c",
 "src/Wp.php": "4d2f0a87e9d087430ea8e7f529bf8a9490e10bf6def2d002273ae4efd3882d03",
 "src/bootstrap.php": "8ab9d291681d2c17a3b169f7f732e7786e93492ea650f9335581daa032ec6864",
-"src/version.php": "1968c0dc265052d9c3c5778dac2aed22c46f37cdd619841a703d7ca63c2a01c0",
+"src/version.php": "0280502cb7439f76304eb5b3317055c4b002365077d8dc2ff0640925d095559f",
 "sso.php": "447af20f3614fca3e7da8ae7599e5c36ff100b7ab894f8eec00d943fb4ff2265",
 "sw.js": "53bb4210ed7d5b6808e9e89c5c0a53530c54cdd8e9440b1c58793f86cb54fa34",
 "vendor/.htaccess": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934",
@@ -3671,7 +3671,7 @@
 "vendor/composer/autoload_real.php": "b8be3aee0a9e7f50d153458ee73ce0ea5040ad2f585a1a2c0a514aec1cc3949e",
 "vendor/composer/autoload_static.php": "67492e475497ad6ea83d7bc5e16782c8d4c3c357a025aad235d2c0f0ee081fe0",
 "vendor/composer/installed.json": "29d4d9b2293bf6306c255ebbbaa6122ac74ecd490582692c831eae7a532c81d8",
-"vendor/composer/installed.php": "5ca8227847bd9ca71b560c448c152e7e01a5a6c42f0a9ea39667d9d528a778c0",
+"vendor/composer/installed.php": "19c2e155e1aaf4f40ab08e9321f5596ad82061d47f500119974029e0bcfcf97e",
 "vendor/composer/platform_check.php": "4d6b890ba90c7126c20b0afcf72acbdb4bb55808e0f2546059894224d056af39",
 "vendor/guzzlehttp/guzzle/.editorconfig": "73f179057571dc5d36716884316b4312131295959dc4f986e20888ddf36640af",
 "vendor/guzzlehttp/guzzle/.gitattributes": "b4a3eab336fe2c2fbd5f9010606759b9c11aa8ebc259c799d89a4c596d029eb5",
@@ -4285,6 +4285,6 @@
 "vendor/symfony/polyfill-php82/bootstrap.php": "f4a5641764aaa41b558a156a334c49ad6aaf94b15462323dfe64ff461b89516a",
 "vendor/symfony/polyfill-php82/composer.json": "66a184e065d6e5d5f42f5f285f66063806438a88892cf571a86b8318d54bcaf7"
 },
-"version": "2026-12-09 10:11",
-"zip": "practice-2026-12-09-1011.zip"
+"version": "2026-12-09 16:34",
+"zip": "practice-app-update.zip"
 }

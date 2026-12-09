@@ -2,7 +2,7 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
-## Zip 2026-12-09 17:41 (waits for upload: `dist/practice-changed.zip`, 3 files)
+## Live: version 2026-12-09 17:41 (9 December, put in by the agent on Inga's request: 2 bank files through her browser from GitHub, checked by sha256; `version.php` through the connector)
 
 - Present simple passive A2.2, tickets task (`psp-A22-5a-r5`): *'Where can I buy tickets?' 'Tickets ___ at the door.'* With *They ___* the option *are selling* could be read as people selling (teacher, 9 December). Same options and key; blind round pass1209 (both readers *are sold*, judge: keep). The earlier versions `-r3` (*Why do we say…*) and `-r4` (*They ___*) stay readable in `retired.php`.
 - `history/published_items.json` recorded with the release of 9 December (16:34), which had not been recorded.

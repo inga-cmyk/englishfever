@@ -5544,6 +5544,11 @@
 "round": "r13",
 "task": "answers added"
 },
+"687b2cc05be4fc57": {
+"gate_key": "present_simple_passive | A2.2 | mcq | 'Where can I buy tickets?' 'Tickets ___ at the door.' Choose the correct option. | are sold",
+"round": "pass1209",
+"task": "pass1209-001"
+},
 "6886a2e9efed3d3f": {
 "gate_key": "quantity | A2.1 | text | Say it another way with *a few* or *a little*: There are three or four cafés near my office. | ",
 "round": "r13",

@@ -10471,6 +10471,24 @@ return json_decode(<<<'EF_JSON_END'
 "why": "For advice we say: *If I were you, I would* + base verb.",
 "wrong_why": {},
 "why_lv": "Padomam saka: *If I were you, I would* + pamatforma."
+},
+{
+"id": "psp-A22-5a-r4",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "'Where can I buy tickets?' 'They ___ at the door.' Choose the correct option.",
+"correct": "are sold",
+"wrong": [
+"is sold",
+"were sold",
+"are selling"
+],
+"why": "This is how it usually works, and who sells the tickets is not important: present simple passive, *are* + 3rd form: *Tickets are sold at the door.* *Tickets* is plural, so *are*, not *is*.",
+"wrong_why": {},
+"why_lv": "Tā tas notiek parasti, un nav svarīgi, kas pārdod: Present Simple ciešamā kārta, *are* + 3. forma: *Tickets are sold at the door.* *Tickets* ir daudzskaitlī, tāpēc *are*, nevis *is*.",
+"wrong_why_lv": {}
 }
 ]
 EF_JSON_END

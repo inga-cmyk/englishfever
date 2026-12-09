@@ -2,6 +2,7 @@
 """Plan (and afterwards record) an update of the live practice app on Hostinger.
 
     python3 tools/deploy_plan.py dist/practice-app-update.zip            # what would change on the server
+    python3 tools/deploy_plan.py dist/practice-app-update.zip --zip      # also write dist/practice-changed.zip: only the files to upload
     python3 tools/deploy_plan.py dist/practice-app-update.zip --record   # after a successful upload: remember it as live
 
 dist/DEPLOYED.json holds the sha256 of every file that is live in public_html/practice/ (written by --record).
@@ -79,6 +80,16 @@ def main():
     if problems:
         print("\nSTOP, ask Inga first:", *problems, sep="\n  ")
         return 2
+    big = [f for f in order if zipfile.ZipFile(zip_path).getinfo("practice/" + f).file_size > 40000]
+    if big:
+        print("\nToo big to pass through the Hostinger connector (over 40 KB): " + ", ".join(big))
+        print("Use the small zip (--zip): Inga extracts it in public_html with 'Overwrite existing files' (docs/DEPLOY.md, step 4b).")
+    if "--zip" in sys.argv:
+        small = os.path.join(ROOT, "dist", "practice-changed.zip")
+        with zipfile.ZipFile(zip_path) as zin, zipfile.ZipFile(small, "w", zipfile.ZIP_DEFLATED) as zout:
+            for f in order:
+                zout.writestr(zin.getinfo("practice/" + f), zin.read("practice/" + f))
+        print(f"Small zip with only these files: {os.path.relpath(small, ROOT)} (top folder practice/)")
     print("\nNo problems found. Upload the files in the order above (the pages and version.php last).")
     return 0
 

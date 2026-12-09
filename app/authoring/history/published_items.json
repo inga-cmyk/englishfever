@@ -19836,5 +19836,225 @@
 ],
 "model": "Could you tell me if you have sent my order yet?",
 "why_lv": "Pieklājīgs sākums, tad *if* un vārdu secība kā apgalvojumā: *Could you tell me if you have sent my order yet?* Ja tiešajā jautājumā ir *did*, pagātni rāda darbības vārds: *if you sent my order*."
+},
+{
+"id": "pa-A21-4a-r2",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "I didn't went to school.",
+"wrong": [
+"She didn't visit her aunt.",
+"We didn't watch a film.",
+"He didn't have breakfast at 7."
+],
+"why": "After *didn't* use the base verb: *I didn't go to school.*",
+"wrong_why": [],
+"why_lv": "Pēc *didn't* lieto pamatformu: *I didn't go to school.*",
+"wrong_why_lv": []
+},
+{
+"id": "pa-A21-5a-r4",
+"skill": "past_simple",
+"level": "A2.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: I ___ a new phone yesterday.",
+"correct": "bought",
+"wrong": [
+"buys",
+"buyed",
+"boughted"
+],
+"why": "*Buy* is irregular: *buy, bought, bought*. Not *buyed* or *boughted*.",
+"wrong_why": [],
+"why_lv": "*Buy* ir neregulārs: *buy, bought, bought*. Nevis *buyed* vai *boughted*.",
+"wrong_why_lv": []
+},
+{
+"id": "pa-A22-5a-r2",
+"skill": "past_simple",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "A colleague asks: 'What did you do at the weekend?' Choose the correct option.",
+"correct": "I went hiking with my brother.",
+"wrong": [
+"I was go hiking with my brother.",
+"I have gone hiking with my brother.",
+"I did went hiking with my brother."
+],
+"why": "The question is in the past simple, so we answer about a finished time with the past simple.",
+"wrong_why": [],
+"why_lv": "Jautājums ir Past Simple, tāpēc par pabeigtu laiku atbild ar Past Simple.",
+"wrong_why_lv": []
+},
+{
+"id": "pp-B11-3b-r3",
+"skill": "present_perfect",
+"level": "B1.1",
+"bloom": 3,
+"kind": "text",
+"q": "Make a question with How long: She has worked here since June.",
+"answers": [
+[
+"How long has she worked here?",
+"How long has she been working here?",
+"How long has she worked here for?",
+"How long has she been working here for?"
+]
+],
+"why": "*How long* + *has* + subject + past participle.",
+"hints": [],
+"why_lv": "*How long + has* + teik. priekšmets + 3. forma."
+},
+{
+"id": "fu-A22-4a-r3",
+"skill": "future",
+"level": "A2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "She going to have a baby.",
+"wrong": [
+"I'm going to visit my aunt.",
+"It will be sunny tomorrow.",
+"I'll help you with your bag."
+],
+"why": "*Going to* needs *am / is / are*: *She is going to have a baby.*",
+"wrong_why": {},
+"why_lv": "*Going to* vajag *am / is / are*: *She is going to have a baby.*",
+"wrong_why_lv": {}
+},
+{
+"id": "fu-B12-3b-r3",
+"skill": "future",
+"level": "B1.2",
+"bloom": 3,
+"kind": "gap",
+"q": "Be careful! You ___ off that chair! (fall)",
+"answers": [
+[
+"are going to fall",
+"'re going to fall",
+"will fall",
+"'ll fall",
+"might fall",
+"could fall",
+"may fall",
+"are about to fall",
+"'re about to fall"
+]
+],
+"why": "We can see it is about to happen: *are going to* + base verb.",
+"hints": [],
+"why_lv": "Redzam, ka tūlīt notiks: *are going to* + pamatforma.",
+"answer_notes": [
+[
+"will fall",
+"Correct too in a quick warning. *Are going to* shows you can see it is about to happen.",
+"Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+],
+[
+"might fall",
+"Correct too: *might* says it is possible. *Are going to* shows you can see it is about to happen.",
+"Arī pareizi: *might* saka, ka tas ir iespējams. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+],
+[
+"are about to fall",
+"Correct too: *about to* = in a moment. *Are going to* is the form we practise here.",
+"Arī pareizi: *about to* = tūlīt. *Are going to* ir forma, ko šeit trenējam."
+]
+]
+},
+{
+"id": "psp-A22-5a-r4",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "'Where can I buy tickets?' 'They ___ at the door.' Choose the correct option.",
+"correct": "are sold",
+"wrong": [
+"is sold",
+"were sold",
+"are selling"
+],
+"why": "This is how it usually works, and who sells the tickets is not important: present simple passive, *are* + 3rd form: *Tickets are sold at the door.* *Tickets* is plural, so *are*, not *is*.",
+"wrong_why": {},
+"why_lv": "Tā tas notiek parasti, un nav svarīgi, kas pārdod: Present Simple ciešamā kārta, *are* + 3. forma: *Tickets are sold at the door.* *Tickets* ir daudzskaitlī, tāpēc *are*, nevis *is*.",
+"wrong_why_lv": {}
+},
+{
+"id": "pasp-B12-5a-r5",
+"skill": "past_simple_passive",
+"level": "B1.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option.",
+"correct": "A mistake was made in the report.",
+"wrong": [
+"A mistake was make in the report.",
+"A mistake made in the report.",
+"A mistake were made in the report."
+],
+"why": "Passive: *was / were* + past participle. *A mistake* is one thing, so *was made*.",
+"wrong_why": {},
+"why_lv": "Ciešamā kārta: *was / were* + 3. forma. *A mistake* ir viena lieta, tāpēc *was made*.",
+"wrong_why_lv": {}
+},
+{
+"id": "ppp-B11-5a-r5",
+"skill": "present_perfect_passive",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "You have just clicked Send. Tell a colleague: which sentence is correct?",
+"correct": "The email has just been sent.",
+"wrong": [
+"The email was just send.",
+"The email will be sent.",
+"The email is sending."
+],
+"why": "*The email has been sent* uses *has been + past participle* to announce completion. *The email was sent* is also grammatical, but uses the past simple.",
+"wrong_why": {},
+"why_lv": "*The email has been sent* izmanto *has been +* 3. formu, lai paziņotu par paveiktu darbību. Arī *The email was sent* ir pareizs teikums, bet tajā lietots Past Simple.",
+"wrong_why_lv": {}
+},
+{
+"id": "cz-A22-4a-r2",
+"skill": "cond_zero",
+"level": "A2.2",
+"bloom": 4,
+"kind": "mcq",
+"q": "Which sentence is NOT correct?",
+"correct": "If you will heat ice, it melts.",
+"wrong": [
+"If you leave milk in the sun, it goes bad.",
+"If I drink coffee at night, I can't sleep.",
+"If people don't eat, they get hungry."
+],
+"why": "We do not use *will* after *if.* Say: *If you heat ice, it melts.*",
+"wrong_why": {},
+"why_lv": "Pēc *if* nelieto *will*. Saki: *If you heat ice, it melts.*"
+},
+{
+"id": "cs-B11-5a-r3",
+"skill": "cond_second",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence is correct?",
+"correct": "If I were you, I would see a doctor.",
+"wrong": [
+"If I am you, I will see a doctor.",
+"If I would be you, I see a doctor.",
+"If I was you, I will see a doctor."
+],
+"why": "For advice we say: *If I were you, I would* + base verb.",
+"wrong_why": {},
+"why_lv": "Padomam saka: *If I were you, I would* + pamatforma."
 }
 ]

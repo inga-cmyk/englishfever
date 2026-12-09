@@ -1,0 +1,41 @@
+{
+ "pass1209-001": {
+  "hash": "687b2cc05be4fc57",
+  "gate_key": "present_simple_passive | A2.2 | mcq | 'Where can I buy tickets?' 'Tickets ___ at the door.' Choose the correct option. | are sold",
+  "src": "built-in",
+  "point": "pas_negq",
+  "key": {
+   "kind": "mcq",
+   "correct": "are sold",
+   "wrong": [
+    "is sold",
+    "were sold",
+    "are selling"
+   ]
+  },
+  "item": {
+   "id": "psp-A22-5a-r5",
+   "skill": "present_simple_passive",
+   "level": "A2.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "'Where can I buy tickets?' 'Tickets ___ at the door.' Choose the correct option.",
+   "correct": "are sold",
+   "wrong": [
+    "is sold",
+    "were sold",
+    "are selling"
+   ],
+   "why": "This is how it usually works, and who sells the tickets is not important: present simple passive, *are* + 3rd form: *Tickets are sold at the door.* *Tickets* is plural, so *are*, not *is*.",
+   "wrong_why": [],
+   "why_lv": "Tā tas notiek parasti, un nav svarīgi, kas pārdod: Present Simple ciešamā kārta, *are* + 3. forma: *Tickets are sold at the door.* *Tickets* ir daudzskaitlī, tāpēc *are*, nevis *is*.",
+   "wrong_why_lv": [],
+   "d": 2.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pas_negq",
+   "src": "built-in"
+  }
+ }
+}

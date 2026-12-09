@@ -3086,12 +3086,12 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "Ciešamajai kārtai vajag 3. formu: *Coffee is grown in Brazil.*"
 },
 {
-"id": "psp-A22-5a-r4",
+"id": "psp-A22-5a-r5",
 "skill": "present_simple_passive",
 "level": "A2.2",
 "bloom": 5,
 "kind": "mcq",
-"q": "'Where can I buy tickets?' 'They ___ at the door.' Choose the correct option.",
+"q": "'Where can I buy tickets?' 'Tickets ___ at the door.' Choose the correct option.",
 "correct": "are sold",
 "wrong": [
 "is sold",

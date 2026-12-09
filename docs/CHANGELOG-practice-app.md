@@ -2,7 +2,7 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
-## Live: version 2026-12-09 20:14 (9 December, put in by the agent on Inga's request)
+## Version 2026-12-09 20:14 (9 December, waits for upload)
 
 - Prepared task c-3445 (`modal-verbs-1.csv` row 40, Modal verbs B1.1, *Our train is at 5 a.m., so tomorrow we ___ leave very early. (have to)*): **grading change**, *have to* is now accepted (present for a fixed plan, Murphy: *I have to get up early tomorrow*; learner's answer *have to* had been marked wrong; teacher, 9 December), and *are going to have to* / *'re going to have to* (blind round pass1209d, both readers). The explanation says both forms are right. Answers given before the import keep their old mark. **After the upload: Prepared questions → Add all → Approve all.**
 

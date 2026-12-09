@@ -1,0 +1,1236 @@
+[
+{
+"id": "r22-001",
+"answer": [
+"work"
+],
+"other_correct": [
+[
+"are working"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Both 'work' and 'are working' are correct; 'These days' allows either.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-002",
+"answer": "I planned to call you.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-003",
+"answer": "How long has she worked here?",
+"other_correct": [
+"How long has she been working here?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-004",
+"answer": "have been sitting",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-005",
+"answer": "When Tom arrived, the meeting had already started.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-006",
+"answer": [
+"are going to fall"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-007",
+"answer": "The data is collected online.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-008",
+"answer": "A car was stolen last night.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-009",
+"answer": "Your computer is being fixed.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-010",
+"answer": "has been",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-011",
+"answer": "The email has just been sent.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'the email is now sent' nearly gives the form away; 'will be sent' is the only distractor with real fit but is future, so fine.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-012",
+"answer": [
+"arrive"
+],
+"other_correct": [
+[
+"have arrived"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-013",
+"answer": "you will miss the train unless you hurry",
+"other_correct": [
+"unless you hurry you will miss the train",
+"you will miss the train unless you hurry"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'you' appears twice; with a comma-free start, the card order is ambiguous but all correct."
+},
+{
+"id": "r22-014",
+"answer": "Unless you practise, you won't improve.",
+"other_correct": [
+"You won't improve unless you practise.",
+"Unless you practise you will not improve.",
+"You will not improve unless you practise.",
+"Unless you practice, you won't improve. (US)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-015",
+"answer": "If I were you, I would talk to a few bakers first.",
+"other_correct": "",
+"wrong_options_that_fit": "'If I was you, I will...' is not correct; none else fits.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-016",
+"answer": "was",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-017",
+"answer": "if",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-018",
+"answer": [
+[
+"I have painted the wall. It is finished.",
+"Completion of one wall."
+],
+[
+"I have been painting the wall for an hour.",
+"The duration of the painting activity."
+],
+[
+"I have painted three walls today.",
+"The number of completed walls."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-019",
+"answer": [
+"water",
+"will die"
+],
+"other_correct": [
+[
+"water",
+"'ll die"
+],
+[
+"water",
+"is going to die"
+],
+[
+"water",
+"won't survive"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'Unless you water' (not 'don't water') is the form; second gap open: will die / is going to die.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-020",
+"answer": [
+"will cancel",
+"doesn't stop"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-021",
+"answer": "i would learn to play the piano if i had more free time",
+"other_correct": [
+"if i had more free time i would learn to play the piano"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-022",
+"answer": "we would have gone to the beach if it hadn't rained",
+"other_correct": [
+"if it hadn't rained we would have gone to the beach"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-023",
+"answer": "If he had practised, he wouldn't have lost the match.",
+"other_correct": [
+"If he had practised, he would not have lost the match.",
+"If he'd practised, he wouldn't have lost the match.",
+"If he had practised, he would have won the match.",
+"If he had practised, he wouldn't have lost. / practiced (US)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-024",
+"answer": [
+"he could help me"
+],
+"other_correct": [
+[
+"that he could help me"
+],
+[
+"he would help me"
+],
+[
+"he can help me"
+],
+[
+"he'd help me"
+],
+[
+"that he would help me"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Gap holds a whole clause; many correct fillings (could/would/can, with or without 'that'). Unclear how learner is marked.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-025",
+"answer": "he asked if i could help him with the bags",
+"other_correct": [
+"i asked if he could help him with the bags"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Cards give both 'he' and 'i', so a second sentence is grammatical (him = a third person) though less natural."
+},
+{
+"id": "r22-026",
+"answer": "my mother asked me why i was so late",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-027",
+"answer": "lived",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-028",
+"answer": [
+"where"
+],
+"other_correct": [
+[
+"that"
+]
+],
+"wrong_options_that_fit": "that",
+"instruction_problem": "'Do you know that she lives?' is correct English (that she lives somewhere), though the meaning changes.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-029",
+"answer": "We didn't use to have a car.",
+"other_correct": [
+"We didn't used to have a car.",
+"We did not use to have a car.",
+"We never used to have a car.",
+"We used not to have a car."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Names the form didn't use to; answer given away.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-030",
+"answer": "She didn't use to play tennis.",
+"other_correct": [
+"She did not use to play tennis.",
+"She didn't used to play tennis.",
+"She never used to play tennis.",
+"She used not to play tennis."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Near-duplicate of r22-029."
+},
+{
+"id": "r22-031",
+"answer": "what a lovely surprise to see you here",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-032",
+"answer": "There is little traffic at night, so the drive is quick.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-033",
+"answer": "I met a man whose dog can open doors.",
+"other_correct": [
+"I met a man whose dog could open doors.",
+"I met a man who has a dog that can open doors.",
+"I met a man who has a dog which can open doors.",
+"I met a man with a dog that can open doors."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Does not say which structure (whose / who has a dog); whose is only the expected one.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-034",
+"answer": "You haven't seen Tom, have you?",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-035",
+"answer": [
+"painted"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-036",
+"answer": [
+"ate"
+],
+"other_correct": [
+[
+"has eaten"
+],
+[
+"'s eaten"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'ate' and 'has eaten' are both correct; no time clue.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-037",
+"answer": [
+"leaving"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-038",
+"answer": [
+"changing"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-039",
+"answer": "she may not be at home today",
+"other_correct": [
+"today she may not be at home"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-040",
+"answer": [
+"allowed"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-041",
+"answer": [
+"be"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-042",
+"answer": "we are having the kitchen painted next week",
+"other_correct": [
+"next week we are having the kitchen painted"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-043",
+"answer": [
+"having"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-044",
+"answer": [
+[
+"She painted the room.",
+"She did the work herself."
+],
+[
+"She had the room painted.",
+"A painter did the work for her."
+],
+[
+"She had her bag stolen.",
+"A thief took her bag."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-045",
+"answer": "she explained the problem to me",
+"other_correct": [
+"she explained to me the problem"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "The second is less natural but grammatical."
+},
+{
+"id": "r22-046",
+"answer": [
+"exhausted"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-047",
+"answer": "i found a lovely little wooden box",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-048",
+"answer": [
+"so"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-049",
+"answer": "i don't know anything about it",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-050",
+"answer": "there was nothing in the fridge",
+"other_correct": [
+"in the fridge there was nothing"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-051",
+"answer": [
+"Nobody"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-052",
+"answer": [
+"is done"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-053",
+"answer": "is spoken",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-054",
+"answer": "my wallet was stolen while i was on the train",
+"other_correct": [
+"while i was on the train my wallet was stolen"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Two 'was' cards and no comma: the order is clear, fine."
+},
+{
+"id": "r22-055",
+"answer": "the results will be published online",
+"other_correct": [
+"online the results will be published"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Second is unnatural but grammatical."
+},
+{
+"id": "r22-056",
+"answer": "how often does your sister call you",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-057",
+"answer": [
+"uses",
+"is"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-058",
+"answer": [
+[
+"The sun rises in the east.",
+"a general truth"
+],
+[
+"I go to the gym on Tuesdays.",
+"a habit"
+],
+[
+"The bus leaves at 6.15.",
+"a timetable"
+],
+[
+"She works in a bank.",
+"a permanent situation"
+]
+],
+"other_correct": "'The sun rises in the east' could also be called a permanent situation, and 'She works in a bank' a habit; categories overlap.",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Categories overlap."
+},
+{
+"id": "r22-059",
+"answer": "gives",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-060",
+"answer": [
+"are growing"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-061",
+"answer": [
+"am studying"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-062",
+"answer": [
+"are replacing"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-063",
+"answer": [
+"am meeting"
+],
+"other_correct": [
+[
+"'m meeting"
+],
+[
+"am going to meet"
+],
+[
+"'m going to meet"
+],
+[
+"will be meeting"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-064",
+"answer": [
+"are thinking"
+],
+"other_correct": [
+[
+"'re thinking"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-065",
+"answer": "When are your parents visiting you this weekend?",
+"other_correct": [
+"When are your parents visiting this weekend?",
+"When are your parents going to visit you this weekend?",
+"When are your parents coming to visit you this weekend?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'this weekend' is already in the sentence, so asking 'When' repeats the answer; slightly odd."
+},
+{
+"id": "r22-066",
+"answer": "he didn't see the sign so he drove straight past the turning",
+"other_correct": [
+"he didn't see the turning so he drove straight past the sign",
+"he drove straight past the sign so he didn't see the turning",
+"he drove straight past the turning so he didn't see the sign"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "12 cards, several grammatical orders; expect only one.",
+"level_problem": "12 cards and two 'the' / two 'he' is heavy for B1.1.",
+"sense_problem": "Meaning (sign vs turning) ambiguous: sign/turning can swap, 'drove past ... so didn't see' is also logical."
+},
+{
+"id": "r22-067",
+"answer": "we used to play in the street until it got dark",
+"other_correct": [
+"until it got dark we used to play in the street"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-068",
+"answer": [
+"climbed",
+"stole"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-069",
+"answer": [
+"didn't recognise"
+],
+"other_correct": [
+[
+"did not recognise"
+],
+[
+"didn't recognize"
+],
+[
+"hadn't recognised"
+],
+[
+"couldn't recognise"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'hadn't recognised' fits too.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-070",
+"answer": "How long did they stay in Rome?",
+"other_correct": [
+"How long did they stay in Rome for?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-071",
+"answer": "He didn't tell me the truth.",
+"other_correct": [
+"He did not tell me the truth.",
+"He never told me the truth."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-072",
+"answer": [
+[
+"He used to smoke,",
+"but he gave it up."
+],
+[
+"She used to live abroad,",
+"but she moved back."
+],
+[
+"We used to argue a lot,",
+"but now we get on well."
+],
+[
+"They used to have a dog,",
+"but it died."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'with the person' is unclear; the task is really matching a clause. Sentences end in a comma.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-073",
+"answer": "we weren't expecting visitors so the house was a mess",
+"other_correct": [
+"the house was a mess so we weren't expecting visitors"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Second order is grammatical but illogical (cause and result reversed)."
+},
+{
+"id": "r22-074",
+"answer": "how long have you known your best friend",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-075",
+"answer": "it's the first time that i have tried sushi",
+"other_correct": [
+"it's the first time i have tried that sushi"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'that' can be 'that sushi' (demonstrative) or the conjunction; ambiguous."
+},
+{
+"id": "r22-076",
+"answer": [
+"have seen"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-077",
+"answer": [
+[
+"for",
+"the length of time"
+],
+[
+"since",
+"the starting point"
+],
+[
+"already",
+"earlier than expected"
+],
+[
+"yet",
+"until now, in a negative or a question"
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'already' as 'earlier than expected' and 'until now' wording is abstract for B1.1.",
+"sense_problem": ""
+},
+{
+"id": "r22-078",
+"answer": "ago",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-079",
+"answer": "i have been waiting for the bus for twenty minutes",
+"other_correct": [
+"i have been waiting for twenty minutes for the bus"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-080",
+"answer": "has been painting",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-081",
+"answer": [
+"had finished"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-082",
+"answer": [
+"had",
+"seen"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-083",
+"answer": "the train leaves at seven so we should go now",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-084",
+"answer": [
+"arrive"
+],
+"other_correct": [
+[
+"have arrived"
+],
+[
+"get here"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'arrive' or 'have arrived' both fine; B1.2 with a simple time clause is easy.",
+"level_problem": "Easy for B1.2.",
+"sense_problem": ""
+},
+{
+"id": "r22-085",
+"answer": [
+"opened",
+"took",
+"walked"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-086",
+"answer": [
+"left"
+],
+"other_correct": [
+[
+"have left"
+],
+[
+"'ve left"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Past simple and present perfect both fine.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-087",
+"answer": "was built",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-088",
+"answer": "had",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-089",
+"answer": "worked",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-090",
+"answer": "Could you tell me where the nearest bank is?",
+"other_correct": [
+"Can you tell me where the nearest bank is?",
+"Do you know where the nearest bank is?",
+"Excuse me, could you tell me where the nearest bank is?",
+"Could you possibly tell me where the nearest bank is?"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Does not say which polite structure; many correct answers. 'Make it polite' is vague.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-091",
+"answer": "When Karen arrived, we had dinner.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-092",
+"answer": [
+"have known"
+],
+"other_correct": [
+[
+"'ve known"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-093",
+"answer": [
+"had just had"
+],
+"other_correct": [
+[
+"'d just had"
+],
+[
+"have just had"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'have just had' is correct but less natural after 'weren't'.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-094",
+"answer": [
+"had",
+"got"
+],
+"other_correct": [
+[
+"had",
+"gotten"
+],
+[
+"was",
+"getting"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'was just getting' also fits; 'gotten' American.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-095",
+"answer": "harder",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-096",
+"answer": "The first: one is better; the second: equal.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'one is better' is vague (more interesting, not better); options oddly worded."
+},
+{
+"id": "r22-097",
+"answer": "better",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-098",
+"answer": "he went to work despite feeling ill",
+"other_correct": [
+"despite feeling ill he went to work"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "r22-099",
+"answer": "had to",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+}
+]

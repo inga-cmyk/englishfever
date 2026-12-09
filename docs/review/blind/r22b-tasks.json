@@ -1,0 +1,224 @@
+[
+ {
+  "id": "r22b-001",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with How long: She has worked here since June.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-002",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Be careful! You ___ off that chair! (fall)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22b-003",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "You have just clicked Send. Tell a colleague: which sentence is correct?",
+  "options": [
+   "The email was just send.",
+   "The email will be sent.",
+   "The email is sending.",
+   "The email has just been sent."
+  ]
+ },
+ {
+  "id": "r22b-004",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "If I was you, I will see a doctor.",
+   "If I were you, I would see a doctor.",
+   "If I would be you, I see a doctor.",
+   "If I am you, I will see a doctor."
+  ]
+ },
+ {
+  "id": "r22b-005",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Unless you ___ it regularly, the plant ___ . (water / die)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22b-006",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-007",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "'I can help you.' → He told me ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22b-008",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Do you know ___ she lives?",
+  "word_cards": [
+   "where",
+   "did",
+   "where does"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "r22b-009",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make the sentence negative: We used to have a car.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-010",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make the sentence negative: She used to play tennis.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-011",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "Join the two sentences: I met a man. His dog can open doors.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-012",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Who ___ the last piece of cake? (eat)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22b-013",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "the",
+   "in",
+   "was",
+   "there",
+   "nothing",
+   "fridge"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22b-014",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ my brother at the airport at six, so I can't come to the meeting. (meet)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22b-015",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with *When*: Your parents are visiting you on Saturday.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-016",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "lost",
+   "didn't",
+   "so",
+   "sign",
+   "he",
+   "he",
+   "see",
+   "the",
+   "got"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22b-017",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with How long: They stayed in Rome for a week.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-018",
+  "level": "B1.2",
+  "kind": "match",
+  "instruction_and_task": "Match the two halves.",
+  "left": [
+   "He used to smoke,",
+   "She used to live abroad,",
+   "We used to argue a lot,",
+   "They used to have a dog,"
+  ],
+  "right": [
+   "but he gave it up.",
+   "but she moved back.",
+   "but now we get on well.",
+   "but it died."
+  ]
+ },
+ {
+  "id": "r22b-019",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "time",
+   "have",
+   "that",
+   "i",
+   "sushi",
+   "the",
+   "first",
+   "it's",
+   "tried"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "r22b-020",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make it polite: Where is the nearest bank?",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "r22b-021",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "We weren't hungry. We ___ lunch. (just / have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22b-022",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Kate ___ home when I phoned. (just / get)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "r22b-023",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'?",
+  "options": [
+   "The first is past; the second is future.",
+   "The first: one book is more interesting. The second: they are equal.",
+   "Both say exactly the same thing.",
+   "The first: they are equal. The second: one book is more interesting."
+  ]
+ }
+]

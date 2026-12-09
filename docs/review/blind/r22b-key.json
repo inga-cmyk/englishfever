@@ -1,0 +1,1078 @@
+{
+ "r22b-001": {
+  "hash": "2dc5d0b5ea589ae7",
+  "gate_key": "present_perfect | B1.1 | text | Make a question with How long: She has worked here since June. | ",
+  "src": "built-in",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "How long has she worked here?",
+     "How long has she been working here?",
+     "How long has she worked here for?",
+     "How long has she been working here for?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "pp-B11-3b-r3",
+   "skill": "present_perfect",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with How long: She has worked here since June.",
+   "answers": [
+    [
+     "How long has she worked here?",
+     "How long has she been working here?",
+     "How long has she worked here for?",
+     "How long has she been working here for?"
+    ]
+   ],
+   "why": "*How long* + *has* + subject + past participle.",
+   "hints": [],
+   "why_lv": "*How long + has* + teik. priekšmets + 3. forma.",
+   "d": 3.4,
+   "scaffold": 2,
+   "err": [
+    "DURATION",
+    "FINISHED-TIME",
+    "PAST-FORM"
+   ],
+   "role": "use",
+   "point": "pp_for_since",
+   "src": "built-in"
+  }
+ },
+ "r22b-002": {
+  "hash": "c7a9fbd8e978f817",
+  "gate_key": "future | B1.2 | gap | Be careful! You ___ off that chair! (fall) | ",
+  "src": "built-in",
+  "point": "going_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are going to fall",
+     "'re going to fall",
+     "will fall",
+     "'ll fall"
+    ]
+   ]
+  },
+  "item": {
+   "id": "fu-B12-3b-r3",
+   "skill": "future",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Be careful! You ___ off that chair! (fall)",
+   "answers": [
+    [
+     "are going to fall",
+     "'re going to fall",
+     "will fall",
+     "'ll fall"
+    ]
+   ],
+   "why": "We can see it is about to happen: *are going to* + base verb.",
+   "hints": [],
+   "why_lv": "Redzam, ka tūlīt notiks: *are going to* + pamatforma.",
+   "answer_notes": [
+    [
+     "will fall",
+     "Correct too in a quick warning. *Are going to* shows you can see it is about to happen.",
+     "Arī pareizi ātrā brīdinājumā. *Are going to* parāda, ka redzi: tas tūlīt notiks."
+    ]
+   ],
+   "d": 4.4,
+   "scaffold": 1,
+   "err": [
+    "FUTURE",
+    "TIME-CLAUSE"
+   ],
+   "role": "use",
+   "point": "going_to",
+   "src": "built-in"
+  }
+ },
+ "r22b-003": {
+  "hash": "54bc65911260b92c",
+  "gate_key": "present_perfect_passive | B1.1 | mcq | You have just clicked Send. Tell a colleague: which sentence is correct? | The email has just been sent.",
+  "src": "built-in",
+  "point": "pas_perf",
+  "key": {
+   "kind": "mcq",
+   "correct": "The email has just been sent.",
+   "wrong": [
+    "The email was just send.",
+    "The email will be sent.",
+    "The email is sending."
+   ]
+  },
+  "item": {
+   "id": "ppp-B11-5a-r5",
+   "skill": "present_perfect_passive",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "You have just clicked Send. Tell a colleague: which sentence is correct?",
+   "correct": "The email has just been sent.",
+   "wrong": [
+    "The email was just send.",
+    "The email will be sent.",
+    "The email is sending."
+   ],
+   "why": "*The email has been sent* uses *has been + past participle* to announce completion. *The email was sent* is also grammatical, but uses the past simple.",
+   "wrong_why": [],
+   "why_lv": "*The email has been sent* izmanto *has been +* 3. formu, lai paziņotu par paveiktu darbību. Arī *The email was sent* ir pareizs teikums, bet tajā lietots Past Simple.",
+   "wrong_why_lv": [],
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pas_perf",
+   "src": "built-in"
+  }
+ },
+ "r22b-004": {
+  "hash": "6f633609801e19d4",
+  "gate_key": "cond_second | B1.1 | mcq | Which sentence is correct? | If I were you, I would see a doctor.",
+  "src": "built-in",
+  "point": "c2_were",
+  "key": {
+   "kind": "mcq",
+   "correct": "If I were you, I would see a doctor.",
+   "wrong": [
+    "If I am you, I will see a doctor.",
+    "If I would be you, I see a doctor.",
+    "If I was you, I will see a doctor."
+   ]
+  },
+  "item": {
+   "id": "cs-B11-5a-r3",
+   "skill": "cond_second",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "correct": "If I were you, I would see a doctor.",
+   "wrong": [
+    "If I am you, I will see a doctor.",
+    "If I would be you, I see a doctor.",
+    "If I was you, I will see a doctor."
+   ],
+   "why": "For advice we say: *If I were you, I would* + base verb.",
+   "wrong_why": [],
+   "why_lv": "Padomam saka: *If I were you, I would* + pamatforma.",
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [
+    "IF-WOULD"
+   ],
+   "role": "check",
+   "point": "c2_were",
+   "src": "built-in"
+  }
+ },
+ "r22b-005": {
+  "hash": "f5803b877bf26062",
+  "gate_key": "cond_zero | B1.1 | gap | Unless you ___ it regularly, the plant ___ . (water / die) | ",
+  "src": "b1-cond-rep-1.csv:27",
+  "point": "c1_unless",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "water"
+    ],
+    [
+     "dies",
+     "will die",
+     "'ll die",
+     "is going to die",
+     "might die",
+     "may die"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0720",
+   "skill": "cond_zero",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Unless you ___ it regularly, the plant ___ . (water / die)",
+   "why": "General truths and rules: Present Simple in both parts. *When* can replace *if*.",
+   "why_lv": "Vispārīgas patiesības un noteikumi: abās daļās Present Simple. *When* var aizstāt *if*.",
+   "answer_notes": [
+    [
+     "water / will die",
+     "Correct too: *will die* talks about this plant; *dies* states a general rule.",
+     "Arī pareizi: *will die* runā par šo augu; *dies* izsaka vispārīgu likumu."
+    ],
+    [
+     "water / 'll die",
+     "Correct too: *'ll die* talks about this plant; *dies* states a general rule.",
+     "Arī pareizi: *'ll die* runā par šo augu; *dies* izsaka vispārīgu likumu."
+    ],
+    [
+     "water / is going to die",
+     "Correct too: it talks about this plant; *dies* states a general rule.",
+     "Arī pareizi: runā par šo augu; *dies* izsaka vispārīgu likumu."
+    ],
+    [
+     "water / might die",
+     "Correct too: *might die* = it is possible, not certain.",
+     "Arī pareizi: *might die* = tas ir iespējams, ne droši."
+    ],
+    [
+     "water / may die",
+     "Correct too: *may die* = it is possible, not certain.",
+     "Arī pareizi: *may die* = tas ir iespējams, ne droši."
+    ]
+   ],
+   "answers": [
+    [
+     "water"
+    ],
+    [
+     "dies",
+     "will die",
+     "'ll die",
+     "is going to die",
+     "might die",
+     "may die"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c1_unless",
+   "src": "b1-cond-rep-1.csv:27"
+  }
+ },
+ "r22b-006": {
+  "hash": "2ecdbc127211b9b7",
+  "gate_key": "cond_third | B1.2 | text | Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match. | ",
+  "src": "b1-cond-rep-1.csv:137",
+  "point": "c3",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If he had practised, he wouldn't have lost the match.",
+     "If he had practised, he would not have lost the match.",
+     "If he had practiced, he wouldn't have lost the match.",
+     "If he had practiced, he would not have lost the match.",
+     "If he had practised, he might not have lost the match.",
+     "If he had practiced, he might not have lost the match.",
+     "he wouldn't have lost the match if he had practised.",
+     "he would not have lost the match if he had practised.",
+     "he wouldn't have lost the match if he had practiced.",
+     "he would not have lost the match if he had practiced.",
+     "he might not have lost the match if he had practised.",
+     "he might not have lost the match if he had practiced."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0830",
+   "skill": "cond_third",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Imagine it happened differently. Start with *If he*: He didn't practise, so he lost the match.",
+   "why": "Imagined past: *if* + *had* + 3. form, *would have* + 3. form. It shows regret or a different result.",
+   "why_lv": "Iedomāta pagātne: *if + had* + 3. forma, *would have* + 3. forma. Tas parāda nožēlu vai *citu* rezultātu.",
+   "answer_notes": [
+    [
+     "If he had practised, he might not have lost the match.",
+     "Correct too: *might not have* = maybe the result would be different.",
+     "Arī pareizi: *might not have* = varbūt rezultāts būtu cits."
+    ]
+   ],
+   "answers": [
+    [
+     "If he had practised, he wouldn't have lost the match.",
+     "If he had practised, he would not have lost the match.",
+     "If he had practiced, he wouldn't have lost the match.",
+     "If he had practiced, he would not have lost the match.",
+     "If he had practised, he might not have lost the match.",
+     "If he had practiced, he might not have lost the match.",
+     "he wouldn't have lost the match if he had practised.",
+     "he would not have lost the match if he had practised.",
+     "he wouldn't have lost the match if he had practiced.",
+     "he would not have lost the match if he had practiced.",
+     "he might not have lost the match if he had practised.",
+     "he might not have lost the match if he had practiced."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "b1-cond-rep-1.csv:137"
+  }
+ },
+ "r22b-007": {
+  "hash": "9ba5bf53e44d3bcd",
+  "gate_key": "rep_statements | B1.2 | gap | 'I can help you.' → He told me ___. | ",
+  "src": "b1-cond-rep-1.csv:171",
+  "point": "rep_backshift",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "he could help me",
+     "that he could help me",
+     "he can help me",
+     "that he can help me",
+     "he was able to help me",
+     "that he was able to help me"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0864",
+   "skill": "rep_statements",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "'I can help you.' → He told me ___.",
+   "why": "After a past reporting verb (*said, told, asked*) the tense goes one step back (*am → was, will → would, have done → had done*). This is always correct. While something is still true, the present is also heard in everyday English, but here we practise the rule.",
+   "why_lv": "Pēc atstāstījuma darbības vārda pagātnē (*said, told, asked*) laiks iet soli atpakaļ (*am → was, will → would, have done → had done*). Tas vienmēr ir pareizi. Kamēr kaut kas joprojām ir patiess, sarunvalodā dzird arī tagadni, bet šeit mēs trenējam likumu.",
+   "answer_notes": [
+    [
+     "he can help me",
+     "Correct too if he can still help. After *told* the safe choice is *could*.",
+     "Arī pareizi, ja viņš joprojām var palīdzēt. Pēc *told* drošākā izvēle ir *could*."
+    ],
+    [
+     "he was able to help me",
+     "Correct too: here *was able to* means the same as *could*.",
+     "Arī pareizi: šeit *was able to* nozīmē to pašu, ko *could*."
+    ]
+   ],
+   "answers": [
+    [
+     "he could help me",
+     "that he could help me",
+     "he can help me",
+     "that he can help me",
+     "he was able to help me",
+     "that he was able to help me"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_backshift",
+   "src": "b1-cond-rep-1.csv:171"
+  }
+ },
+ "r22b-008": {
+  "hash": "21390dba837fff08",
+  "gate_key": "ind_polite | B1.2 | gap | Do you know ___ she lives? | ",
+  "src": "b1-cond-rep-1.csv:232",
+  "point": "iq_wh",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "where"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0925",
+   "skill": "ind_polite",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Do you know ___ she lives?",
+   "why": "The question word starts the indirect question, then statement order: *where she lives*.",
+   "why_lv": "Jautājamais vārds sāk netiešo jautājumu, tad teikuma vārdu secība: *where she lives*.",
+   "answers": [
+    [
+     "where"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "where",
+    "where does",
+    "did"
+   ],
+   "practice_only": true,
+   "role": "learn",
+   "point": "iq_wh",
+   "src": "b1-cond-rep-1.csv:232"
+  }
+ },
+ "r22b-009": {
+  "hash": "b6f5835634e36b5f",
+  "gate_key": "used_to | B1.1 | text | Make the sentence negative: We used to have a car. | ",
+  "src": "b1-new-1.csv:34",
+  "point": "used_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We didn't use to have a car.",
+     "We did not use to have a car.",
+     "We never used to have a car.",
+     "We used not to have a car."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0976",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make the sentence negative: We used to have a car.",
+   "why": "Questions and negatives: *did / didn't* + *use to* (no *-d*): *Did you use to…? I didn't use to…*",
+   "why_lv": "Jautājumos un noliegumos: *did / didn't + use to* (bez *-d*): *Did you use to*…? *I didn't use to*…",
+   "answer_notes": [
+    [
+     "We never used to have a car.",
+     "Correct too and very common.",
+     "Arī pareizi un ļoti bieži."
+    ],
+    [
+     "We used not to have a car.",
+     "Correct too, but formal and rare.",
+     "Arī pareizi, bet oficiāli un reti."
+    ]
+   ],
+   "answers": [
+    [
+     "We didn't use to have a car.",
+     "We did not use to have a car.",
+     "We never used to have a car.",
+     "We used not to have a car."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "b1-new-1.csv:34"
+  }
+ },
+ "r22b-010": {
+  "hash": "8119a9ba24828577",
+  "gate_key": "used_to | B1.1 | text | Make the sentence negative: She used to play tennis. | ",
+  "src": "b1-new-1.csv:35",
+  "point": "used_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "She didn't use to play tennis.",
+     "She did not use to play tennis.",
+     "She never used to play tennis.",
+     "She used not to play tennis."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-0977",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make the sentence negative: She used to play tennis.",
+   "why": "Questions and negatives: *did / didn't* + *use to* (no *-d*): *Did you use to…? I didn't use to…*",
+   "why_lv": "Jautājumos un noliegumos: *did / didn't + use to* (bez *-d*): *Did you use to*…? *I didn't use to*…",
+   "answer_notes": [
+    [
+     "She used not to play tennis.",
+     "Correct too, but formal and rare.",
+     "Arī pareizi, bet oficiāli un reti."
+    ]
+   ],
+   "answers": [
+    [
+     "She didn't use to play tennis.",
+     "She did not use to play tennis.",
+     "She never used to play tennis.",
+     "She used not to play tennis."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "b1-new-1.csv:35"
+  }
+ },
+ "r22b-011": {
+  "hash": "18ec742d25390940",
+  "gate_key": "relative_clauses | B1.2 | text | Join the two sentences: I met a man. His dog can open doors. | ",
+  "src": "b1-new-2.csv:40",
+  "point": "rel_where_whose",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I met a man whose dog can open doors.",
+     "I met a man with a dog that can open doors.",
+     "I met a man with a dog which can open doors.",
+     "I met a man who has a dog that can open doors.",
+     "I met a man who has a dog which can open doors."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1090",
+   "skill": "relative_clauses",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the two sentences: I met a man. His dog can open doors.",
+   "why": "*whose* = belongs to: *a man whose dog can open doors*.",
+   "why_lv": "*whose* = kam pieder: *a man whose dog can open doors*.",
+   "answer_notes": [
+    [
+     "I met a man with a dog that can open doors.",
+     "Correct too. With *whose* it is shorter: *a man whose dog can open doors*.",
+     "Arī pareizi. Ar *whose* ir īsāk: *a man whose dog can open doors*."
+    ],
+    [
+     "I met a man who has a dog that can open doors.",
+     "Correct too. With *whose* it is shorter: *a man whose dog can open doors*.",
+     "Arī pareizi. Ar *whose* ir īsāk: *a man whose dog can open doors*."
+    ]
+   ],
+   "answers": [
+    [
+     "I met a man whose dog can open doors.",
+     "I met a man with a dog that can open doors.",
+     "I met a man with a dog which can open doors.",
+     "I met a man who has a dog that can open doors.",
+     "I met a man who has a dog which can open doors."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rel_where_whose",
+   "src": "b1-new-2.csv:40"
+  }
+ },
+ "r22b-012": {
+  "hash": "28980ef3456bbdb0",
+  "gate_key": "subject_object_q | B1.1 | gap | Who ___ the last piece of cake? (eat) | ",
+  "src": "b1-new-3.csv:69",
+  "point": "q_subject",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "ate",
+     "has eaten",
+     "'s eaten"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1195",
+   "skill": "subject_object_q",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Who ___ the last piece of cake? (eat)",
+   "why": "Subject question (*Who called?*): no *did / does*. Object question (*Who did you call?*): *did / does* + subject + base verb.",
+   "why_lv": "Jautājums par teikuma priekšmetu (*Who called*?): bez *did / does*. Jautājums par papildinātāju (*Who did you call*?): *did / does* + teik. priekšmets + pamatforma.",
+   "answer_notes": [
+    [
+     "has eaten",
+     "Correct too: you look at the empty plate now. Both have no *did*.",
+     "Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*."
+    ],
+    [
+     "'s eaten",
+     "Correct too: you look at the empty plate now. Both have no *did*.",
+     "Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*."
+    ]
+   ],
+   "answers": [
+    [
+     "ate",
+     "has eaten",
+     "'s eaten"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_subject",
+   "src": "b1-new-3.csv:69"
+  }
+ },
+ "r22b-013": {
+  "hash": "67f29f83ef830846",
+  "gate_key": "indefinite_pronouns | B1.1 | order | Put the words in order. | there was nothing in the fridge",
+  "src": "b1-new-5.csv:139",
+  "point": "indef_neg",
+  "key": {
+   "kind": "order",
+   "sentence": "there was nothing in the fridge",
+   "also": [
+    "in the fridge there was nothing"
+   ]
+  },
+  "item": {
+   "id": "c-1635",
+   "skill": "indefinite_pronouns",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*some-* (positive), *any-* (questions, negatives), *no-* (already negative, no *not*), *every-* (all). They take a singular verb.",
+   "why_lv": "*some*- (apgalvojumā), *any*- (jautājumā, noliegumā), no- (jau ir noliegums, bez *not*), *every*- (*visi*). Tiem seko vienskaitļa darbības vārds.",
+   "sentence": "there was nothing in the fridge",
+   "answers": [
+    [
+     "there was nothing in the fridge",
+     "in the fridge there was nothing"
+    ]
+   ],
+   "role": "check",
+   "point": "indef_neg",
+   "src": "b1-new-5.csv:139"
+  }
+ },
+ "r22b-014": {
+  "hash": "84860d9084208e81",
+  "gate_key": "present_continuous | B1.1 | gap | I ___ my brother at the airport at six, so I can't come to the meeting. (meet) | ",
+  "src": "b1-tenses-1.csv:61",
+  "point": "fut_arr",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "am meeting",
+     "'m meeting",
+     "am going to meet",
+     "will be meeting",
+     "'ll be meeting"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1905",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ my brother at the airport at six, so I can't come to the meeting. (meet)",
+   "why": "Now, around now and arranged plans: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tagad, ap šo laiku un norunāti plāni: *am / is / are* + darbības vārds + *-ing*.",
+   "answer_notes": [
+    [
+     "will be meeting",
+     "Correct too: it will be happening at six. *Am meeting* is the usual way to tell a plan.",
+     "Arī pareizi: tas notiks sešos. *Am meeting* ir parastais veids, kā pastāstīt par plānu."
+    ]
+   ],
+   "answers": [
+    [
+     "am meeting",
+     "'m meeting",
+     "am going to meet",
+     "will be meeting",
+     "'ll be meeting"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "b1-tenses-1.csv:61"
+  }
+ },
+ "r22b-015": {
+  "hash": "72c335fa353b46c2",
+  "gate_key": "present_continuous | B1.1 | text | Make a question with *When*: Your parents are visiting you on Saturday. | ",
+  "src": "b1-tenses-1.csv:66",
+  "point": "fut_arr",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "When are your parents visiting you?",
+     "When are your parents visiting?",
+     "When are your parents going to visit you?",
+     "When are your parents going to visit?",
+     "When are your parents coming to visit you?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1910",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *When*: Your parents are visiting you on Saturday.",
+   "why": "Question: *am / is / are* before the subject. Negative: *not* after *am / is / are*.",
+   "why_lv": "Jautājums: *am / is / are* pirms teik. priekšmeta. Noliegums: *not* aiz *am / is / are*.",
+   "answer_notes": [
+    [
+     "When are your parents going to visit you?",
+     "Correct too: *going to* also tells a plan.",
+     "Arī pareizi: arī *going to* stāsta par plānu."
+    ]
+   ],
+   "answers": [
+    [
+     "When are your parents visiting you?",
+     "When are your parents visiting?",
+     "When are your parents going to visit you?",
+     "When are your parents going to visit?",
+     "When are your parents coming to visit you?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "b1-tenses-1.csv:66"
+  }
+ },
+ "r22b-016": {
+  "hash": "76d1d141f9a03ce0",
+  "gate_key": "past_simple | B1.1 | order | Put the words in order. | he didn't see the sign so he got lost",
+  "src": "b1-tenses-1.csv:85",
+  "point": "pst_irr",
+  "key": {
+   "kind": "order",
+   "sentence": "he didn't see the sign so he got lost",
+   "also": []
+  },
+  "item": {
+   "id": "c-1929",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + past verb + the rest; *did* + base verb in questions and negatives.",
+   "why_lv": "Teikuma priekšmets + pagātnes forma + pārējais; jautājumos un noliegumos *did* + pamatforma.",
+   "sentence": "he didn't see the sign so he got lost",
+   "answers": [
+    [
+     "he didn't see the sign so he got lost"
+    ]
+   ],
+   "role": "check",
+   "point": "pst_irr",
+   "src": "b1-tenses-1.csv:85"
+  }
+ },
+ "r22b-017": {
+  "hash": "8e296e0b78a426df",
+  "gate_key": "past_simple | B1.1 | text | Make a question with How long: They stayed in Rome for a week. | ",
+  "src": "b1-tenses-1.csv:99",
+  "point": "pst_negq",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "How long did they stay in Rome?",
+     "How long did they stay?",
+     "How long did they stay in Rome for?",
+     "How long did they stay for?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1943",
+   "skill": "past_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with How long: They stayed in Rome for a week.",
+   "why": "Negative: *didn't* + base verb. Question: *Did* + subject + base verb?",
+   "why_lv": "Noliegums: *didn't* + pamatforma. Jautājums: *Did* + teikuma priekšmets + pamatforma?",
+   "answers": [
+    [
+     "How long did they stay in Rome?",
+     "How long did they stay?",
+     "How long did they stay in Rome for?",
+     "How long did they stay for?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pst_negq",
+   "src": "b1-tenses-1.csv:99"
+  }
+ },
+ "r22b-018": {
+  "hash": "f79b09dc85cfaf94",
+  "gate_key": "used_to | B1.2 | match | Match the two halves. | He used to smoke, = but he gave it up. ; She used to live abroad, = but she moved back. ; We used to argue a lot, = but now we get on well. ; They used to have a dog, = but it died.",
+  "src": "b1-tenses-1.csv:102",
+  "point": "used_to",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "He used to smoke,",
+     "but he gave it up."
+    ],
+    [
+     "She used to live abroad,",
+     "but she moved back."
+    ],
+    [
+     "We used to argue a lot,",
+     "but now we get on well."
+    ],
+    [
+     "They used to have a dog,",
+     "but it died."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1946",
+   "skill": "used_to",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "match",
+   "q": "Match the two halves.",
+   "why": "Past Simple: events one after the other; *used to* for past habits.",
+   "why_lv": "Past Simple: notikumi cits pēc cita; *used to* pagātnes ieradumiem.",
+   "pairs": [
+    [
+     "He used to smoke,",
+     "but he gave it up."
+    ],
+    [
+     "She used to live abroad,",
+     "but she moved back."
+    ],
+    [
+     "We used to argue a lot,",
+     "but now we get on well."
+    ],
+    [
+     "They used to have a dog,",
+     "but it died."
+    ]
+   ],
+   "role": "learn",
+   "point": "used_to",
+   "src": "b1-tenses-1.csv:102"
+  }
+ },
+ "r22b-019": {
+  "hash": "7e927b9d088f6703",
+  "gate_key": "present_perfect | B1.2 | order | Put the words in order. | it's the first time that i have tried sushi",
+  "src": "b1-tenses-2.csv:8",
+  "point": "pp_first_time",
+  "key": {
+   "kind": "order",
+   "sentence": "it's the first time that i have tried sushi",
+   "also": [
+    "it's the first time i have tried that sushi"
+   ]
+  },
+  "item": {
+   "id": "c-1993",
+   "skill": "present_perfect",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Subject + *have / has* + 3. form + the rest. *For / since* give the length of time.",
+   "why_lv": "Teikuma priekšmets + *have / has* + 3. forma + pārējais. *For / since* parāda laika *ilgumu*.",
+   "sentence": "it's the first time that i have tried sushi",
+   "answers": [
+    [
+     "it's the first time that i have tried sushi",
+     "it's the first time i have tried that sushi"
+    ]
+   ],
+   "role": "check",
+   "point": "pp_first_time",
+   "src": "b1-tenses-2.csv:8"
+  }
+ },
+ "r22b-020": {
+  "hash": "1038c398192bf9e4",
+  "gate_key": "ind_polite | B1.1 | text | Make it polite: Where is the nearest bank? | ",
+  "src": "b1-upgrades-1.csv:56",
+  "point": "iq_wh",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Could you tell me where the nearest bank is?",
+     "Can you tell me where the nearest bank is?",
+     "Do you know where the nearest bank is?",
+     "Could you please tell me where the nearest bank is?",
+     "Could you tell me where the nearest bank is, please?",
+     "Can you please tell me where the nearest bank is?",
+     "Would you mind telling me where the nearest bank is?",
+     "Do you happen to know where the nearest bank is?",
+     "I wonder where the nearest bank is.",
+     "I was wondering where the nearest bank is.",
+     "I'd like to know where the nearest bank is.",
+     "Would you tell me where the nearest bank is?",
+     "Could you possibly tell me where the nearest bank is?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2176",
+   "skill": "ind_polite",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make it polite: Where is the nearest bank?",
+   "why": "Polite form: *Could you tell me where ... is?*",
+   "why_lv": "Pieklājīga forma: *Could you tell me where* ... *is*?",
+   "answers": [
+    [
+     "Could you tell me where the nearest bank is?",
+     "Can you tell me where the nearest bank is?",
+     "Do you know where the nearest bank is?",
+     "Could you please tell me where the nearest bank is?",
+     "Could you tell me where the nearest bank is, please?",
+     "Can you please tell me where the nearest bank is?",
+     "Would you mind telling me where the nearest bank is?",
+     "Do you happen to know where the nearest bank is?",
+     "I wonder where the nearest bank is.",
+     "I was wondering where the nearest bank is.",
+     "I'd like to know where the nearest bank is.",
+     "Would you tell me where the nearest bank is?",
+     "Could you possibly tell me where the nearest bank is?"
+    ]
+   ],
+   "hints": [],
+   "practice_only": true,
+   "role": "learn",
+   "point": "iq_wh",
+   "src": "b1-upgrades-1.csv:56"
+  }
+ },
+ "r22b-021": {
+  "hash": "65d8e07f13d253f0",
+  "gate_key": "narrative | B1.2 | gap | We weren't hungry. We ___ lunch. (just / have) | ",
+  "src": "compare-past-1.csv:39",
+  "point": "pastp_by",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had just had",
+     "'d just had"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2511",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We weren't hungry. We ___ lunch. (just / have)",
+   "why": "The story is in the past simple; what happened before that: past perfect.",
+   "why_lv": "Stāsts ir Past Simple; kas notika pirms tam: Past Perfect.",
+   "answers": [
+    [
+     "had just had",
+     "'d just had"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_by",
+   "src": "compare-past-1.csv:39"
+  }
+ },
+ "r22b-022": {
+  "hash": "1ff02f54c1525d51",
+  "gate_key": "narrative | B1.2 | gap | Kate ___ home when I phoned. (just / get) | ",
+  "src": "compare-past-1.csv:43",
+  "point": "narr_mix",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had just got",
+     "'d just got",
+     "had just gotten",
+     "was just getting"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2515",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Kate ___ home when I phoned. (just / get)",
+   "why": "The story is in the past simple; what happened before that: past perfect.",
+   "why_lv": "Stāsts ir Past Simple; kas notika pirms tam: Past Perfect.",
+   "answer_notes": [
+    [
+     "had just gotten",
+     "Correct too in American English.",
+     "Arī pareizi amerikāņu angļu valodā."
+    ],
+    [
+     "was just getting",
+     "Correct too: she was arriving at that moment. *Had just got* = she was already home.",
+     "Arī pareizi: viņa tieši tajā brīdī ieradās. *Had just got* = viņa jau bija mājās."
+    ]
+   ],
+   "answers": [
+    [
+     "had just got",
+     "'d just got",
+     "had just gotten",
+     "was just getting"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "narr_mix",
+   "src": "compare-past-1.csv:43"
+  }
+ },
+ "r22b-023": {
+  "hash": "954f23b2d6c64707",
+  "gate_key": "comparison | B1.2 | mcq | What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'? | The first: one book is more interesting. The second: they are equal.",
+  "src": "comparison-1.csv:46",
+  "point": "cmp_as",
+  "key": {
+   "kind": "mcq",
+   "correct": "The first: one book is more interesting. The second: they are equal.",
+   "wrong": [
+    "The first: they are equal. The second: one book is more interesting.",
+    "Both say exactly the same thing.",
+    "The first is past; the second is future."
+   ]
+  },
+  "item": {
+   "id": "c-2578",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "What is the difference between 'This book is more interesting than that one' and 'This book is as interesting as that one'?",
+   "why": "*more ... than* shows a difference; *as ... as* shows equal.",
+   "why_lv": "*more* ... *than* parāda atšķirību; *as* ... *as* - vienādību.",
+   "correct": "The first: one book is more interesting. The second: they are equal.",
+   "wrong": [
+    "The first: they are equal. The second: one book is more interesting.",
+    "Both say exactly the same thing.",
+    "The first is past; the second is future."
+   ],
+   "wrong_why": [],
+   "role": "learn",
+   "point": "cmp_as",
+   "src": "comparison-1.csv:46"
+  }
+ }
+}

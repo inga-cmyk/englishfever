@@ -1,0 +1,7 @@
+# Speed (9 December): the app's scripts and styles are loaded as file.js?v=<fingerprint>. The fingerprint changes whenever
+# the file changes (tools/package_practice_app.py writes it), so the browser may keep a file for a year and never ask again.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>

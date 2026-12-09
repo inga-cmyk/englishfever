@@ -32,6 +32,16 @@ if not os.path.isfile(os.path.join(APP, "vendor", "autoload.php")):
     subprocess.run(["composer", "install", "--no-dev", "--optimize-autoloader", "--no-interaction", "-d", APP], check=True)
 with open(os.path.join(APP, "vendor", ".htaccess"), "w") as fh:
     fh.write("Require all denied\n")
+# Speed (9 December): every assets/*.js|css link in the pages gets ?v=<fingerprint of that file>, so the browser can keep the
+# file for a year (assets/.htaccess) and still sees a changed file at once. Nobody has to raise ?v= by hand any more.
+import hashlib, re
+def _fingerprinted(html_bytes):
+    def _rep(m):
+        f = os.path.join(APP, "assets", m.group(1))
+        return "assets/" + m.group(1) + "?v=" + hashlib.sha256(open(f, "rb").read()).hexdigest()[:10]
+    return re.sub(r'assets/([A-Za-z0-9_\-]+\.(?:js|css))(?:\?v=[A-Za-z0-9]+)?', _rep, html_bytes.decode("utf-8")).encode("utf-8")
+PAGES = {"index.html", "card.html"}
+
 os.makedirs(DIST, exist_ok=True)
 out = os.path.join(DIST, "practice-app.zip")
 n = 0
@@ -47,7 +57,10 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
                 continue
             if rel_base == "var" and f not in (".htaccess",):
                 continue
-            z.write(os.path.join(base, f), rel)
+            if rel in PAGES:
+                z.writestr(rel, _fingerprinted(open(os.path.join(base, f), "rb").read()))
+            else:
+                z.write(os.path.join(base, f), rel)
             n += 1
     # the prepared question drafts, so the Questions page can add them all with one button
     import glob as _glob

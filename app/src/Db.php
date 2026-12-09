@@ -90,7 +90,7 @@ final class Db
         else self::q('INSERT INTO kv (k, v) VALUES (?, ?)', [$k, $v]);
     }
 
-    /** Create tables if they do not exist yet. Safe to run on every request. */
+    /** Create tables if they do not exist yet. Runs fully only when Db.php changed since the last run. */
     public static function migrate(): void
     {
         $my = self::$driver === 'mysql';
@@ -100,6 +100,16 @@ final class Db
         $big = $my ? 'BIGINT' : 'INTEGER';
         $int = $my ? 'INT' : 'INTEGER';
         $txt = $my ? 'MEDIUMTEXT' : 'TEXT';
+
+        // Speed (9 December): the full check below costs about 50 database queries. It runs once after each upload of a
+        // changed Db.php (its fingerprint is kept in kv), not on every request. A new table or column here changes the
+        // file, so the next request after the upload runs the check again by itself.
+        $sig = md5_file(__FILE__) . ':' . self::$driver;
+        try {
+            if (self::kvGet('schema_sig') === $sig) return;
+        } catch (Throwable $e) {
+            // a new database: the kv table does not exist yet
+        }
 
         $tables = [
             "CREATE TABLE IF NOT EXISTS users (
@@ -308,5 +318,6 @@ final class Db
                 // index already exists or cannot be created; the app still works
             }
         }
+        self::kvSet('schema_sig', $sig);
     }
 }

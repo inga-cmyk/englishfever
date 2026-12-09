@@ -40,6 +40,7 @@ def as_learner(i, rnd):
     keep_c1 = str(i.get("src", "")).split(":")[0] in C1_DRAFTS   # a new C1 draft is read as C1; older tasks marked C1 are served as B2.2
     t = {"id": None, "level": "C1" if keep_c1 else ("B2.2" if str(i["level"]).startswith("C1.") else i["level"]),   # "C1" is the real C1 level (22 November)
          "kind": i["kind"], "instruction_and_task": i["q"]}
+    if i.get("talk"): t["character_says_first"] = i["talk"]["who"] + ": " + i["talk"]["says"]; t["note_dialogue"] = "a character speaks first; the task is the learner's reply"   # dialogue tasks (9 December)
     if i["kind"] == "mcq":
         opts = [i["correct"]] + list(i["wrong"]); rnd.shuffle(opts); t["options"] = opts
     elif i["kind"] == "gap" and i.get("bank"):
@@ -47,7 +48,8 @@ def as_learner(i, rnd):
     elif i["kind"] == "gap":
         t["note"] = "the learner types the missing word(s); several gaps: one answer per gap"
     elif i["kind"] == "order":
-        w = i["sentence"].split(); rnd.shuffle(w); t["word_cards"] = w; t["note"] = "the learner puts all the cards in order"
+        w = i["sentence"].split() + list(i.get("extra") or []); rnd.shuffle(w); t["word_cards"] = w
+        t["note"] = "the learner puts the cards in order; some cards are not needed" if i.get("extra") else "the learner puts all the cards in order"
     elif i["kind"] == "match":
         left = [p[0] for p in i["pairs"]]; right = [p[1] for p in i["pairs"]]; rnd.shuffle(right); t["left"] = left; t["right"] = right
     elif i["kind"] == "text":

@@ -1,0 +1,82 @@
+[
+{
+"id": "dialog1209-001",
+"answer": "Yes, I went there two years ago.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Natural dialogue. Option 1 (I've been ... two years ago) is a believable learner mistake."
+},
+{
+"id": "dialog1209-002",
+"answer": "no i haven't watered them yet",
+"other_correct": [
+[
+"i haven't watered them yet no"
+],
+[
+"no i haven't watered them yet"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cards almost give the sentence away (only copying and picking out didn't/already); fairly easy but acceptable for A2.2. 'already' is a distractor that gives odd 'I haven't already watered them'.",
+"level_problem": "",
+"sense_problem": "Dialogue natural."
+},
+{
+"id": "dialog1209-003",
+"answer": [
+"knocked",
+"has broken"
+],
+"other_correct": [
+[
+"knocked",
+"'s broken"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Reply starts with 'Yes!' which is slightly odd for 'Did you hear that noise?' but fine.",
+"level_problem": "",
+"sense_problem": "Natural and fun."
+},
+{
+"id": "dialog1209-004",
+"answer": [
+"went",
+"'s been",
+"goes"
+],
+"other_correct": [
+[
+"was going",
+"'s been",
+"goes"
+],
+[
+"was going",
+"went",
+"goes"
+],
+[
+"'s been",
+"went",
+"goes"
+]
+],
+"wrong_options_that_fit": "was going fits gap 1 ('She was going to Paris last week' is possible, less natural than went). In gap 2 'went there three times this year' is acceptable in American English but less natural; only worked if cards may be reused or order swapped.",
+"instruction_problem": "Task is third-person sentences about Lia, but Lia is the one speaking: the learner would say 'you/I', not 'she'. Not a reply to Lia. Card \"'s been\" with apostrophe is awkward to drop after 'She'.",
+"level_problem": "",
+"sense_problem": "Dialogue does not feel natural: nobody talks about Lia to Lia; Lia's line ('Paris again!') also does not link to 'last week' / 'usually for work'. 'was going' is a weak distractor."
+},
+{
+"id": "dialog1209-005",
+"answer": "fed",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Natural and funny; 'haven't eaten for TEN minutes' is a bit odd (exaggerated cat humour) but fine. 'feeded' is a believable mistake."
+}
+]

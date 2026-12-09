@@ -430,6 +430,7 @@ final class Content
             'level' => $it['level'], 'skill' => $it['skill'], 'skill_label' => $skill['label'] ?? $it['skill'],
             'area' => $skill['area'] ?? 'active', 'point' => self::point($it),   // the "?" opens a new point's own card (tester, 15 November)
         ];
+        if (!empty($it['talk'])) $out['talk'] = $it['talk'];   // a character says something first: the task is the learner's reply (teacher, 9 December)
         $seed = ($seed ?? random_int(1, 1 << 30)) ^ crc32($it['id']);
         if ($it['kind'] === 'mcq') {
             $out['options'] = self::shuffled(array_merge([$it['correct']], $it['wrong']), $seed);
@@ -439,7 +440,9 @@ final class Content
             if (!empty($it['bank'])) $out['bank'] = self::shuffled($it['bank'], $seed);
         }
         if ($it['kind'] === 'order') {
-            $out['tokens'] = self::shuffled(array_map(['Grader', 'properCase'], explode(' ', $it['sentence'])), $seed);
+            $words = array_map(['Grader', 'properCase'], explode(' ', $it['sentence']));
+            $out['need'] = empty($it['extra']) ? count($words) : min(array_map(fn($a) => count(explode(' ', trim($a))), $it['answers'][0] ?? [$it['sentence']]));   // with extra cards, the sentence uses only some of them (teacher, 9 December)
+            $out['tokens'] = self::shuffled(array_merge($words, $it['extra'] ?? []), $seed);
         }
         if ($it['kind'] === 'match') {
             $out['lefts'] = array_column($it['pairs'], 0);

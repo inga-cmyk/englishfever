@@ -834,6 +834,11 @@
 "round": "r13",
 "task": "r13-086"
 },
+"0f274a7dd83ffa65": {
+"gate_key": "cmp_pp_ps | A2.2 | gap | Complete the reply: Yes! Your cat Tofu ___ a vase off the table. He ___ three vases this month! (knock / break) | ",
+"round": "dialog1209c",
+"task": "dialog1209c-002"
+},
 "0f487987af3894b8": {
 "gate_key": "relative_clauses | B1.2 | text | Say it another way with *what*: The thing I enjoy most about my job is meeting new people. | ",
 "round": "r11",
@@ -1953,6 +1958,11 @@
 "gate_key": "unreal_time | B1.2 | gap | I'd prefer ___ by the window. (sit) | ",
 "round": "r8",
 "task": "r8-037"
+},
+"25313df7187c4ba2": {
+"gate_key": "cmp_pp_ps | A2.2 | order | Put the words in order. | no i haven't watered them yet",
+"round": "dialog1209c",
+"task": "dialog1209c-001"
 },
 "25457747f00c29d1": {
 "gate_key": "narrative_b2 | B2.2 | order | Put all the words in order. More than one answer is possible. | she had been working there for ten years when she left",
@@ -6174,6 +6184,11 @@
 "round": "c1-10",
 "task": "c1-10-032"
 },
+"767098719eadf485": {
+"gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ you at eight o'clock! | fed",
+"round": "dialog1209",
+"task": "dialog1209-005"
+},
 "767a22cee0fc4f26": {
 "gate_key": "cond_first | B1.1 | order | Put the words in order. | my parents will move to the coast when they retire",
 "round": "r10",
@@ -6373,6 +6388,11 @@
 "gate_key": "adv_present | C1 | gap | You ___ ___ very difficult today. That's not like you. | ",
 "round": "c1-19",
 "task": "c1-19-001"
+},
+"7bf6d2e8ceeac6b7": {
+"gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the best reply. | Yes, I went there two years ago.",
+"round": "dialog1209",
+"task": "dialog1209-001"
 },
 "7bf726b774c997a4": {
 "gate_key": "ind_advanced | B2.2 | mcq | Which sentence is NOT correct? | Whomever finishes first can go home.",
@@ -10198,6 +10218,11 @@
 "gate_key": "modal_verbs | A2.2 | mcq | Which sentence is correct? | Can you give me a lift to work?",
 "round": "r9",
 "task": "r9-107"
+},
+"c262502ad9a15af6": {
+"gate_key": "cmp_pp_ps | A2.2 | gap | Complete the reply: Again? You ___ there last week! You ___ there three times this year. Do you ___ there for work? | ",
+"round": "dialog1209b",
+"task": "dialog1209b-003"
 },
 "c268816a272ea35d": {
 "gate_key": "used_to | A2.2 | match | Match each beginning with its ending. | He no longer = plays football. ; She is no longer = our manager. ; They don't live here = any more. ; We aren't = neighbours any longer.",

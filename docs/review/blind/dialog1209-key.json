@@ -1,0 +1,219 @@
+{
+ "dialog1209-001": {
+  "hash": "7bf6d2e8ceeac6b7",
+  "gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the best reply. | Yes, I went there two years ago.",
+  "src": "dialog-sample-1.csv:2",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "Yes, I went there two years ago.",
+   "wrong": [
+    "Yes, I've been there two years ago.",
+    "Yes, I've gone there two years ago.",
+    "Yes, I go there two years ago."
+   ]
+  },
+  "item": {
+   "id": "c-2741",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the best reply.",
+   "why": "*Two years ago* is a finished time, so use the past simple: *I went*.",
+   "why_lv": "*Two years ago* ir pabeigts laiks, tāpēc lieto Past Simple: *I went*.",
+   "correct": "Yes, I went there two years ago.",
+   "wrong": [
+    "Yes, I've been there two years ago.",
+    "Yes, I've gone there two years ago.",
+    "Yes, I go there two years ago."
+   ],
+   "wrong_why": [],
+   "talk": {
+    "who": "pickle",
+    "says": "Oh, you're back! Have you ever been to Italy before?"
+   },
+   "role": "check",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:2"
+  }
+ },
+ "dialog1209-002": {
+  "hash": "da006605c153af27",
+  "gate_key": "cmp_pp_ps | A2.2 | order | Put the words in order. | no i haven't watered them yet",
+  "src": "dialog-sample-1.csv:3",
+  "point": "pp_ps",
+  "key": {
+   "kind": "order",
+   "sentence": "no i haven't watered them yet",
+   "also": []
+  },
+  "item": {
+   "id": "c-2742",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*This week* is not finished, and *yet* goes with the present perfect: *I haven't watered them yet*.",
+   "why_lv": "*This week* vēl nav beigusies, un *yet* lieto ar Present Perfect: *I haven't watered them yet*.",
+   "sentence": "no i haven't watered them yet",
+   "answers": [
+    [
+     "no i haven't watered them yet"
+    ]
+   ],
+   "extra": [
+    "didn't",
+    "already"
+   ],
+   "talk": {
+    "who": "pickle",
+    "says": "Your tomatoes look very sad. Have you watered them this week?"
+   },
+   "role": "check",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:3"
+  }
+ },
+ "dialog1209-003": {
+  "hash": "fe1eb4e636898464",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | Complete the reply: Yes! Tofu ___ a vase off the table. He ___ three vases this month! (knock / break) | ",
+  "src": "dialog-sample-1.csv:4",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "knocked"
+    ],
+    [
+     "has broken",
+     "'s broken"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2743",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the reply: Yes! Tofu ___ a vase off the table. He ___ three vases this month! (knock / break)",
+   "why": "*Last night* is finished: *knocked*. *This month* is not finished: *has broken*.",
+   "why_lv": "*Last night* ir pagātnē: *knocked*. *This month* vēl nav beidzies: *has broken*.",
+   "answers": [
+    [
+     "knocked"
+    ],
+    [
+     "has broken",
+     "'s broken"
+    ]
+   ],
+   "hints": [],
+   "talk": {
+    "who": "pickle",
+    "says": "Did you hear that noise last night?"
+   },
+   "role": "use",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:4"
+  }
+ },
+ "dialog1209-004": {
+  "hash": "f22b94dad1e13d93",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | Complete the sentences about Lia: She ___ to Paris last week. She ___ there three times this year. She usually ___ there for work. | ",
+  "src": "dialog-sample-1.csv:5",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "went"
+    ],
+    [
+     "'s been"
+    ],
+    [
+     "goes"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2744",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the sentences about Lia: She ___ to Paris last week. She ___ there three times this year. She usually ___ there for work.",
+   "why": "*Last week*: past simple. *Three times this year*: present perfect. *Usually*: present simple.",
+   "why_lv": "*Last week*: Past Simple. *Three times this year*: Present Perfect. *Usually*: Present Simple.",
+   "answers": [
+    [
+     "went"
+    ],
+    [
+     "'s been"
+    ],
+    [
+     "goes"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "went",
+    "'s been",
+    "goes",
+    "was going"
+   ],
+   "talk": {
+    "who": "lia",
+    "says": "Guess where I'm going this weekend? Paris again!"
+   },
+   "role": "check",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:5"
+  }
+ },
+ "dialog1209-005": {
+  "hash": "767098719eadf485",
+  "gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ you at eight o'clock! | fed",
+  "src": "dialog-sample-1.csv:6",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "fed",
+   "wrong": [
+    "have fed",
+    "feed",
+    "feeded"
+   ]
+  },
+  "item": {
+   "id": "c-2745",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ you at eight o'clock!",
+   "why": "*At eight o'clock* is a finished time: past simple. *Feed* is irregular: *fed*.",
+   "why_lv": "*At eight o'clock* ir pabeigts laiks: Past Simple. *Feed* ir neregulārs: *fed*.",
+   "correct": "fed",
+   "wrong": [
+    "have fed",
+    "feed",
+    "feeded"
+   ],
+   "wrong_why": [],
+   "talk": {
+    "who": "tofu",
+    "says": "I haven't eaten for TEN minutes. When did you last feed me?"
+   },
+   "practice_only": true,
+   "role": "learn",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:6"
+  }
+ }
+}

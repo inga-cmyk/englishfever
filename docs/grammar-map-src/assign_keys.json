@@ -19674,5 +19674,25 @@
 "cond_zero | A2.2 | mcq | Choose the correct option: Tom is a really kind person. If I have a problem, he always ___ me. | helps": [
 "c0",
 "read"
+],
+"cmp_pp_ps | A2.2 | mcq | Choose the best reply. | Yes, I went there two years ago.": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | order | Put the words in order. | no i haven't watered them yet": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ you at eight o'clock! | fed": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | gap | Complete the reply: Again? You ___ there last week! You ___ there three times this year. Do you ___ there for work? | ": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | gap | Complete the reply: Yes! Your cat Tofu ___ a vase off the table. He ___ three vases this month! (knock / break) | ": [
+"pp_ps",
+"read"
 ]
 }

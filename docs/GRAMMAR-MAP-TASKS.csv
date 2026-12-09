@@ -1754,6 +1754,11 @@ pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:29,"cmp_pp_ps | A2.2 
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:12,present_perfect | A2.2 | mcq | Which sentence is correct? | I saw that film last week.
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:13,present_perfect | A2.2 | mcq | Which sentence does not say when? | I've lost my keys again.
 pp_ps,A2.2,present_perfect,A2.2,use,text,read,,contrast-1.csv:15,present_perfect | A2.2 | text | Correct the mistake: I have finished the report yesterday. | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,dialog-sample-1.csv:2,"cmp_pp_ps | A2.2 | mcq | Choose the best reply. | Yes, I went there two years ago."
+pp_ps,A2.2,cmp_pp_ps,A2.2,check,order,read,,dialog-sample-1.csv:3,cmp_pp_ps | A2.2 | order | Put the words in order. | no i haven't watered them yet
+pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,dialog-sample-1.csv:4,cmp_pp_ps | A2.2 | gap | Complete the reply: Yes! Your cat Tofu ___ a vase off the table. He ___ three vases this month! (knock / break) | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,check,gap,read,,dialog-sample-1.csv:5,cmp_pp_ps | A2.2 | gap | Complete the reply: Again? You ___ there last week! You ___ there three times this year. Do you ___ there for work? | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,learn,mcq,read,,dialog-sample-1.csv:6,cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ you at eight o'clock! | fed
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,pp-B11-4a-r2,built-in,present_perfect | B1.1 | mcq | Which sentence is NOT correct? | We have visited Rome in 2019.
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,,b1-tenses-2.csv:31,present_perfect | B1.1 | mcq | Choose the correct option: They moved to Rome three years ___ . | ago
 pp_ps,A2.2,cmp_pp_ps,B1.1,learn,gap,read,,compare-past-1.csv:27,cmp_pp_ps | B1.1 | gap | ___ you ___ Anna yesterday? (see) | 

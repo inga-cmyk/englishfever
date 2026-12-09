@@ -1,0 +1,37 @@
+[
+{
+"id": "dialog1209c-001",
+"answer": "no i haven't watered them yet",
+"other_correct": [
+"i haven't watered them yet",
+"no i haven't yet watered them",
+"i haven't yet watered them",
+"no i haven't watered them yet (without 'no': the card 'no' is optional)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Unclear whether every card must be used: 'no' is a natural optional card, so with and without it are both right; did/didn't are clear distractors (watered cannot follow them). Content is fairly guessable from the question.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "dialog1209c-002",
+"answer": [
+"knocked",
+"has broken"
+],
+"other_correct": [
+[
+"knocked",
+"broke"
+],
+[
+"knocked",
+"has knocked"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Tense is not named, fine, but 'broke' for the second gap is possible if the learner sees 'this month' as finished (less natural); 'Yes!' reply is slightly odd (learner answers about Mrs Pickle's own cat and says 'Your cat').",
+"level_problem": "",
+"sense_problem": "Mild: a reply that tells Mrs Pickle her own cat's deeds ('Your cat ... He has broken three vases') while 'three vases' presumably belong to the learner; the situation is not made clear."
+}
+]

@@ -1,0 +1,101 @@
+{
+ "dialog1209c-001": {
+  "hash": "25313df7187c4ba2",
+  "gate_key": "cmp_pp_ps | A2.2 | order | Put the words in order. | no i haven't watered them yet",
+  "src": "dialog-sample-1.csv:3",
+  "point": "pp_ps",
+  "key": {
+   "kind": "order",
+   "sentence": "no i haven't watered them yet",
+   "also": [
+    "i haven't watered them yet",
+    "no i haven't yet watered them",
+    "i haven't yet watered them"
+   ]
+  },
+  "item": {
+   "id": "c-2742",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*This week* is not finished, and *yet* goes with the present perfect: *I haven't watered them yet*.",
+   "why_lv": "*This week* vēl nav beigusies, un *yet* lieto ar Present Perfect: *I haven't watered them yet*.",
+   "sentence": "no i haven't watered them yet",
+   "answers": [
+    [
+     "no i haven't watered them yet",
+     "i haven't watered them yet",
+     "no i haven't yet watered them",
+     "i haven't yet watered them"
+    ]
+   ],
+   "extra": [
+    "didn't",
+    "did"
+   ],
+   "talk": {
+    "who": "pickle",
+    "says": "Your tomatoes look very sad. Have you watered them this week?"
+   },
+   "role": "check",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:3"
+  }
+ },
+ "dialog1209c-002": {
+  "hash": "0f274a7dd83ffa65",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | Complete the reply: Yes! Your cat Tofu ___ a vase off the table. He ___ three vases this month! (knock / break) | ",
+  "src": "dialog-sample-1.csv:4",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "knocked"
+    ],
+    [
+     "has broken",
+     "'s broken",
+     "broke"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2743",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the reply: Yes! Your cat Tofu ___ a vase off the table. He ___ three vases this month! (knock / break)",
+   "why": "*Last night* is finished: *knocked*. *This month* is not finished: *has broken*.",
+   "why_lv": "*Last night* ir pagātnē: *knocked*. *This month* vēl nav beidzies: *has broken*.",
+   "answer_notes": [
+    [
+     "knocked / broke",
+     "Correct too, especially in American English. In British English *this month* usually goes with *has broken*.",
+     "Arī pareizi, īpaši amerikāņu angļu valodā. Britu angļu valodā ar *this month* parasti lieto *has broken*."
+    ]
+   ],
+   "answers": [
+    [
+     "knocked"
+    ],
+    [
+     "has broken",
+     "'s broken",
+     "broke"
+    ]
+   ],
+   "hints": [],
+   "talk": {
+    "who": "pickle",
+    "says": "Did you hear that noise last night?"
+   },
+   "role": "use",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:4"
+  }
+ }
+}

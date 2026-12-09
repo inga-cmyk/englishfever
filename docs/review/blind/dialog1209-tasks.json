@@ -1,0 +1,73 @@
+[
+ {
+  "id": "dialog1209-001",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the best reply.",
+  "character_says_first": "pickle: Oh, you're back! Have you ever been to Italy before?",
+  "note_dialogue": "a character speaks first; the task is the learner's reply",
+  "options": [
+   "Yes, I've been there two years ago.",
+   "Yes, I've gone there two years ago.",
+   "Yes, I go there two years ago.",
+   "Yes, I went there two years ago."
+  ]
+ },
+ {
+  "id": "dialog1209-002",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "character_says_first": "pickle: Your tomatoes look very sad. Have you watered them this week?",
+  "note_dialogue": "a character speaks first; the task is the learner's reply",
+  "word_cards": [
+   "didn't",
+   "i",
+   "haven't",
+   "them",
+   "already",
+   "no",
+   "yet",
+   "watered"
+  ],
+  "note": "the learner puts the cards in order; some cards are not needed"
+ },
+ {
+  "id": "dialog1209-003",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the reply: Yes! Tofu ___ a vase off the table. He ___ three vases this month! (knock / break)",
+  "character_says_first": "pickle: Did you hear that noise last night?",
+  "note_dialogue": "a character speaks first; the task is the learner's reply",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "dialog1209-004",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the sentences about Lia: She ___ to Paris last week. She ___ there three times this year. She usually ___ there for work.",
+  "character_says_first": "lia: Guess where I'm going this weekend? Paris again!",
+  "note_dialogue": "a character speaks first; the task is the learner's reply",
+  "word_cards": [
+   "goes",
+   "was going",
+   "'s been",
+   "went"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "dialog1209-005",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ___ you at eight o'clock!",
+  "character_says_first": "tofu: I haven't eaten for TEN minutes. When did you last feed me?",
+  "note_dialogue": "a character speaks first; the task is the learner's reply",
+  "options": [
+   "have fed",
+   "fed",
+   "feed",
+   "feeded"
+  ]
+ }
+]

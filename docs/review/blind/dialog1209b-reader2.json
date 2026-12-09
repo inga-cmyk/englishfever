@@ -1,0 +1,58 @@
+[
+{
+"id": "dialog1209b-001",
+"answer": "no i haven't watered them yet",
+"other_correct": [
+"i haven't watered them yet",
+"no i haven't yet watered them",
+"i haven't yet watered them",
+"no i haven't watered them",
+"i already watered them",
+"no i already watered them"
+],
+"wrong_options_that_fit": "already (i already watered them) fits as a different answer (yes-meaning); 'no' is optional",
+"instruction_problem": "Cards have no capital or comma, so 'no' is optional and several orders work. The two distractors (didn't, already) are weak: 'already' gives a valid 'I already watered them', which contradicts 'no'. No instruction on whether the answer is yes or no.",
+"level_problem": "",
+"sense_problem": "Natural dialogue. 'No' + 'already' mix is unnatural, but 'I already watered them' is a correct alternative, so the task has two valid meanings."
+},
+{
+"id": "dialog1209b-002",
+"answer": [
+"knocked",
+"has broken"
+],
+"other_correct": [
+[
+"knocked",
+"'s broken"
+],
+[
+"knocked",
+"broke"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Tense not given, which is fine. 'He' is unclear after 'Tofu' (a cat? a person?), though it works. 'broke' is possible if the speaker treats the month as past, but less natural with 'this month'.",
+"level_problem": "Irregular past participle 'broken' and the past/perfect contrast are fine for A2.2.",
+"sense_problem": "Natural. The first sentence answers 'last night' well; 'three vases this month' is a bit odd as a reply to a question about noise but fine."
+},
+{
+"id": "dialog1209b-003",
+"answer": [
+"went",
+"'ve been",
+"go"
+],
+"other_correct": [
+[
+"went",
+"went",
+"go"
+]
+],
+"wrong_options_that_fit": "'went' could fill gap 2 ('You went there three times this year') but each card is used once, so only if the learner reuses it; 'goes' does not fit anywhere.",
+"instruction_problem": "'You ___ there last week' with 'last week' makes 'went' easy; fine. 'Do you ___' needs 'go' only; 'goes' is a trivially wrong distractor (wrong person after Do you).",
+"level_problem": "",
+"sense_problem": "Natural dialogue. 'You've been there three times this year' is good. 'Do you go there for work?' is natural."
+}
+]

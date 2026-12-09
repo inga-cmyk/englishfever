@@ -118,7 +118,7 @@ def g_point(i):   # 14 November (C1): the app knows the grammar point of every t
     return [] if i.get("point") else ["no grammar point: add the task to docs/grammar-map-src/assign_keys.json, run export.py, then app/authoring/build.py"]
 
 
-BLIND_FIELDS = ("skill", "level", "kind", "q", "correct", "wrong", "answers", "bank", "sentence", "pairs", "must", "model")
+BLIND_FIELDS = ("skill", "level", "kind", "q", "correct", "wrong", "answers", "bank", "sentence", "pairs", "must", "model", "talk", "extra")   # talk and extra: dialogue tasks (9 December); absent on older tasks, so their hashes stay
 
 
 def task_hash(i):

@@ -151,7 +151,8 @@ final class CustomItems
             elseif (strpos($h, 'also topic') === 0) $key = 'also';   // optional: a second topic this task compares with (Past simple + Past continuous)
             elseif (strpos($h, 'practice only') === 0) $key = 'practice';   // optional: "yes" = never in the placement test (easy first steps, tasks a hint gives away)
             elseif (strpos($h, 'answer note') === 0) $key = 'anotes';   // optional: "answer :: English note :: Latvian note || …", the explanation for a second correct form (teacher, 6 November)
-            elseif (strpos($h, 'error type') === 0) $key = 'err';   // optional: the kinds of mistake the task trains (docs/ERROR-TYPES.md), never shown to learners
+            elseif (strpos($h, 'error type') === 0) $key = 'err';
+            elseif ($h === 'character' || $h === 'speaker') $key = 'talk';   // optional: "pickle | Where were you last night?" (teacher, 9 December)   // optional: the kinds of mistake the task trains (docs/ERROR-TYPES.md), never shown to learners
             if ($key && !isset($col[$key])) $col[$key] = $i;
         }
         foreach (['topic', 'level', 'type', 'task', 'correct', 'why'] as $need) {
@@ -371,9 +372,16 @@ final class CustomItems
                 $tok = explode(' ', $s);
                 if (count($tok) < 4 || count($tok) > 16) throw new ApiError('A word-order task needs 4 to 16 words.', 400);
                 sort($tok);
+                $spare = [];   // "extra: did | will" = cards that are not needed (teacher, 9 December); "also accepted: …" after " ;; "
+                foreach (self::split($wrong, ';;') as $seg) if (preg_match('/^\s*extra\s*:\s*(.*)$/isu', $seg, $em)) { $spare = self::split($em[1], '|'); $wrong = trim(str_replace($seg, '', $wrong), " ;"); }
+                if (count($spare) > 3) throw new ApiError('Give at most 3 extra cards.', 400);
                 $extra = self::split(preg_replace('/^\s*also accepted\s*:\s*/iu', '', $wrong), '|');
-                foreach ($extra as $e) { $t = explode(' ', trim(preg_replace('/\s+/u', ' ', $e))); sort($t); if ($t !== $tok) throw new ApiError("The other accepted order \"$e\" must use exactly the same words.", 400); }
+                $pool = array_map('mb_strtolower', array_merge($tok, $spare));
+                foreach ($extra as $e) { $t = explode(' ', trim(preg_replace('/\s+/u', ' ', $e))); sort($t);
+                    if ($spare) { $left = $pool; foreach ($t as $w) { $at = array_search(mb_strtolower($w), $left, true); if ($at === false) throw new ApiError("The other accepted order \"$e\" uses a word that is not on the cards.", 400); unset($left[$at]); } continue; }   // with extra cards, another answer may use other cards (teacher, 9 December)
+                    if ($t !== $tok) throw new ApiError("The other accepted order \"$e\" must use exactly the same words.", 400); }
                 $item += ['sentence' => $s, 'answers' => [array_merge([$s], array_map(fn($e) => trim(preg_replace('/\s+/u', ' ', $e)), $extra))]];
+                if ($spare) { foreach ($spare as $w) if (in_array(mb_strtolower($w), array_map('mb_strtolower', $tok), true)) throw new ApiError("The extra card \"$w\" is also in the sentence.", 400); $item['extra'] = array_values($spare); }
                 break;
             case 'match':
                 $pairs = [];
@@ -386,6 +394,11 @@ final class CustomItems
                 if (count(array_unique(array_column($pairs, 0))) !== count($pairs) || count(array_unique(array_column($pairs, 1))) !== count($pairs)) throw new ApiError('The cards in a matching task must all be different.', 400);
                 $item += ['pairs' => $pairs];
                 break;
+        }
+        if ($get('talk') !== '') {
+            $tp = array_map('trim', explode('|', $get('talk'), 2));
+            if (count($tp) < 2 || !in_array(mb_strtolower($tp[0]), ['pickle', 'tofu', 'sam', 'lia'], true) || $tp[1] === '') throw new ApiError('Character: write "pickle | what she says" (pickle, tofu, sam or lia).', 400);
+            $item['talk'] = ['who' => mb_strtolower($tp[0]), 'says' => $tp[1]];
         }
         if (in_array(mb_strtolower($get('practice')), ['yes', 'y', 'jā', '1', 'x'], true)) $item['practice_only'] = true;
         if ($get('also') !== '') {

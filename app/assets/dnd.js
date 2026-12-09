@@ -85,7 +85,7 @@
   }
 
   /** Cards to put in order. Several answers can be right, the server decides. */
-  function order(tokens, onChange) {
+  function order(tokens, onChange, need) {
     var cards = tokens.map(function (t, i) { return { id: i, text: t }; });
     var line = [];
     var locked = false;
@@ -144,7 +144,7 @@
         (ans || []).forEach(function (t) { for (var i = 0; i < cards.length; i++) if (!used[i] && cards[i].text === t) { used[i] = true; line.push(i); break; } });
         render();
       },
-      complete: function () { return line.length === cards.length; },
+      complete: function () { return need ? line.length >= Math.min(need, cards.length) : line.length === cards.length; },   // with extra cards, enough cards in the line is enough
       lock: function () { locked = true; el.classList.add('locked'); render(); },
       mark: function (ok) { lineEl.classList.add(ok ? 'ok' : 'bad'); },
     };

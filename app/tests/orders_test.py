@@ -11,7 +11,7 @@ def check(n, c, x=""):
 orders = {}
 for f in sorted(glob.glob(os.path.join(ROOT, "docs", "task-drafts", "*.csv"))):
     for r in csv.DictReader(open(f, encoding="utf-8-sig")):
-        if r["type"] == "order":
+        if r["type"] == "order" and "extra:" not in r["wrong options / checks"]:   # tasks with extra cards may use other cards (9 December)
             also = [x.strip() for x in r["wrong options / checks"].replace("also accepted:", "").split("|") if x.strip()]
             orders[r["correct answer"]] = also
 check("every entry of the table belongs to a word-order task (in one of its orders)", all(any(e in orders for e in g) for g in A.GROUPS), [g for g in A.GROUPS if not any(e in orders for e in g)])

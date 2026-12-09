@@ -1370,7 +1370,7 @@
       answerGetter = function () { return chosen; };
       canSubmit = function () { return chosen !== null; };
     } else if (it.kind === 'order' || it.kind === 'match' || (it.kind === 'gap' && it.bank)) {
-      if (it.kind === 'order') { setPrompt(qEl, it.q); board = DnD.order(it.tokens, ready); }
+      if (it.kind === 'order') { setPrompt(qEl, it.q); board = DnD.order(it.tokens, ready, it.need && it.need < it.tokens.length ? it.need : 0); if (it.need && it.need < it.tokens.length) area.appendChild(h('p', { class: 'small muted dnd-hint', style: 'margin:0 0 10px' }, 'Not all the words are needed.')); }
       else if (it.kind === 'match') { setPrompt(qEl, it.q); board = DnD.match(it.lefts, it.rights, ready); }
       else { board = DnD.bankGap(promptSample, it.bank, ready); qEl = board.sentence;
         if (promptSplit) { // instruction line, then the sentence (with its gaps) in italics
@@ -1666,7 +1666,7 @@
         h('h1', { class: 'sr' }, 'Question ' + (at + 1)),
         h('div', { class: 'meta' }, metaTags, taskIdEl, ses.mode === 'placement' ? reportBtn : null,
           ses.mode === 'placement' ? null : h('button', { type: 'button', class: 'task-rule', 'aria-label': 'Rule card', title: 'Rule card', onclick: function () { cardOpened = true; var np = (state.meta.new_points || []).find(function (p) { return p.id === it.point; }); if (np) pointModal(np, true); else rulesModal(it.skill, true); } }, '?')),   // the rule card during a task (teacher, 2 November); noted with the answer for the research   // elsewhere 👍 / 👎 under the feedback (teacher, 30 October)
-        qEl, area, h('div', { class: 'actbar' }, ses.mode === 'placement' || rev ? h('span') : skipBtn, submit), feedback)));   // Skip under the left thumb, Check under the right (teacher, 5 November)
+        it.talk && window.Cast ? Cast.talk(it.talk.who, it.talk.says) : null, qEl, area, h('div', { class: 'actbar' }, ses.mode === 'placement' || rev ? h('span') : skipBtn, submit), feedback)));   // Skip under the left thumb, Check under the right (teacher, 5 November)
     if (rev) {   // an answered task: put the answer back, lock it and show the feedback again
       var a = rev.ans;
       if (it.kind === 'mcq') area.querySelectorAll('input[type=radio]').forEach(function (r) { if (r.value === a) { r.checked = true; chosen = a; } });

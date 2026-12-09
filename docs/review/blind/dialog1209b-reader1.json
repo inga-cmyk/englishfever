@@ -1,0 +1,53 @@
+[
+{
+"id": "dialog1209b-001",
+"answer": "no i haven't watered them yet",
+"other_correct": [
+"i haven't watered them yet",
+"i haven't yet watered them",
+"no i haven't yet watered them"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction is bare; fine given the question. 'no' is optional, so answer without it is also correct; 'already' and 'didn't' are clear distractors.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "dialog1209b-002",
+"answer": [
+"knocked",
+"has broken"
+],
+"other_correct": [
+[
+"knocked",
+"'s broken"
+],
+[
+"has knocked",
+"has broken"
+],
+[
+"knocked",
+"broke"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "No time marker in the first sentence of the reply: 'has knocked' is possible (less natural after 'last night'); 'broke' for 'this month' is possible in American English / less natural. Verbs given in base form in brackets, in the wrong order of need is fine.",
+"level_problem": "",
+"sense_problem": "Unclear who Tofu is (whose pet?); a learner replying to Mrs Pickle's question about a noise would not obviously know. Reply 'Yes!' followed by a cheerful story is slightly odd."
+},
+{
+"id": "dialog1209b-003",
+"answer": [
+"went",
+"'ve been",
+"go"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+}
+]

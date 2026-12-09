@@ -1,0 +1,73 @@
+[
+{
+"id": "dialog1209-001",
+"answer": "Yes, I went there two years ago.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "dialog1209-002",
+"answer": "no i haven't watered them yet",
+"other_correct": [
+[
+"no i haven't yet watered them"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cards give the reply away fairly directly (no / haven't / yet); extra cards didn't and already are easy to discard. 'no' lower-case and no punctuation: unclear if comma is needed.",
+"level_problem": "",
+"sense_problem": "Natural dialogue. 'haven't yet watered' is correct but formal."
+},
+{
+"id": "dialog1209-003",
+"answer": [
+"knocked",
+"has broken"
+],
+"other_correct": [
+[
+"knocked",
+"'s broken"
+],
+[
+"knocked",
+"broke"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'He broke three vases this month' is grammatical (esp. American) but less natural; learners may type it and lose a point.",
+"level_problem": "",
+"sense_problem": "Reply 'Yes! Tofu knocked a vase...' is natural."
+},
+{
+"id": "dialog1209-004",
+"answer": [
+"went",
+"'s been",
+"goes"
+],
+"other_correct": [
+[
+"was going",
+"'s been",
+"went"
+]
+],
+"wrong_options_that_fit": "was going (gap 1) and went (gap 3: 'She usually went there for work') are grammatical; weak, not natural with the context.",
+"instruction_problem": "One extra card (was going) is a near-trap; 'She usually went there' is correct past habit.",
+"level_problem": "",
+"sense_problem": "Dialogue not natural: Lia speaks to the learner, but the reply talks about her in third person ('Complete the sentences about Lia'); the learner would say 'You'. Not really a reply."
+},
+{
+"id": "dialog1209-005",
+"answer": "fed",
+"other_correct": "",
+"wrong_options_that_fit": "feed (habit 'I feed you at eight o'clock') is grammatical but does not answer 'When did you last feed me?'",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Natural and funny; 'TEN' capitalised is fine."
+}
+]

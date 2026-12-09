@@ -1,0 +1,31 @@
+[
+{
+"id": "dialog1209c-001",
+"answer": "no i haven't watered them yet",
+"other_correct": [
+"i haven't watered them yet",
+"no i haven't watered them yet"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cards give the answer away fairly strongly (haven't + watered + yet); 'no' is optional so with and without it both work.",
+"level_problem": "",
+"sense_problem": "Distractors did/didn't are fine (past simple would not fit 'this week' question)."
+},
+{
+"id": "dialog1209c-002",
+"answer": [
+"knocked",
+"has broken"
+],
+"other_correct": [
+[
+"knocked",
+"'s broken"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Minor: the learner says 'Your cat Tofu' to Mrs Pickle, which is fine; 'last night' makes past simple clear."
+}
+]

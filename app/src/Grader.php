@@ -175,6 +175,8 @@ final class Grader
                 $want = explode(' ', $item['sentence']);
                 $a = array_map(fn($x) => mb_strtolower($x, 'UTF-8'), $given); $b = array_map(fn($x) => mb_strtolower($x, 'UTF-8'), $want); sort($a); sort($b);   // the cards show proper names with a capital: compare without case
                 $nice = $item['display_answer'] ?? self::nice($item['sentence']);
+                if (!empty($item['extra']) && in_array(self::norm(implode(' ', $given)), array_map([self::class, 'norm'], $item['answers'][0]), true)) return ['correct' => true, 'show' => $nice, 'specific' => null, 'notes' => []];   // with extra cards, another accepted answer may use other cards
+                if ($a !== $b && !empty($item['extra'])) { $usedExtra = array_intersect($a, array_map(fn($x) => mb_strtolower($x, 'UTF-8'), $item['extra'])); return ['correct' => false, 'show' => $nice, 'specific' => $usedExtra ? 'Not quite: some cards are not needed.' : null, 'specific_lv' => $usedExtra ? 'Ne gluži: dažas kartītes nav vajadzīgas.' : null, 'notes' => []]; }
                 if ($a !== $b) return ['correct' => false, 'show' => $nice, 'specific' => 'Use every card once.', 'specific_lv' => 'Izmanto katru kartīti vienu reizi.', 'notes' => []];
                 $acc = array_map([self::class, 'norm'], $item['answers'][0]);
                 return ['correct' => in_array(self::norm(implode(' ', $given)), $acc, true), 'show' => $nice, 'specific' => null, 'notes' => []];

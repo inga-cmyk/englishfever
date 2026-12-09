@@ -1,0 +1,154 @@
+{
+ "dialog1209b-001": {
+  "hash": "1ab9b84e2f7e5930",
+  "gate_key": "cmp_pp_ps | A2.2 | order | Put the words in order. | no i haven't watered them yet",
+  "src": "dialog-sample-1.csv:3",
+  "point": "pp_ps",
+  "key": {
+   "kind": "order",
+   "sentence": "no i haven't watered them yet",
+   "also": [
+    "no i haven't yet watered them",
+    "i haven't watered them yet no"
+   ]
+  },
+  "item": {
+   "id": "c-2742",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*This week* is not finished, and *yet* goes with the present perfect: *I haven't watered them yet*.",
+   "why_lv": "*This week* vēl nav beigusies, un *yet* lieto ar Present Perfect: *I haven't watered them yet*.",
+   "sentence": "no i haven't watered them yet",
+   "answers": [
+    [
+     "no i haven't watered them yet",
+     "no i haven't yet watered them",
+     "i haven't watered them yet no"
+    ]
+   ],
+   "extra": [
+    "didn't",
+    "already"
+   ],
+   "talk": {
+    "who": "pickle",
+    "says": "Your tomatoes look very sad. Have you watered them this week?"
+   },
+   "role": "check",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:3"
+  }
+ },
+ "dialog1209b-002": {
+  "hash": "f6f1febd2a232ab0",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | Complete the reply: Yes! Tofu ___ a vase off the table. He ___ three vases this month! (knock / break) | ",
+  "src": "dialog-sample-1.csv:4",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "knocked"
+    ],
+    [
+     "has broken",
+     "'s broken",
+     "broke"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2743",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the reply: Yes! Tofu ___ a vase off the table. He ___ three vases this month! (knock / break)",
+   "why": "*Last night* is finished: *knocked*. *This month* is not finished: *has broken*.",
+   "why_lv": "*Last night* ir pagātnē: *knocked*. *This month* vēl nav beidzies: *has broken*.",
+   "answer_notes": [
+    [
+     "knocked / broke",
+     "Correct too, especially in American English. In British English *this month* usually goes with *has broken*.",
+     "Arī pareizi, īpaši amerikāņu angļu valodā. Britu angļu valodā ar *this month* parasti lieto *has broken*."
+    ]
+   ],
+   "answers": [
+    [
+     "knocked"
+    ],
+    [
+     "has broken",
+     "'s broken",
+     "broke"
+    ]
+   ],
+   "hints": [],
+   "talk": {
+    "who": "pickle",
+    "says": "Did you hear that noise last night?"
+   },
+   "role": "use",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:4"
+  }
+ },
+ "dialog1209b-003": {
+  "hash": "c262502ad9a15af6",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | Complete the reply: Again? You ___ there last week! You ___ there three times this year. Do you ___ there for work? | ",
+  "src": "dialog-sample-1.csv:5",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "went"
+    ],
+    [
+     "'ve been"
+    ],
+    [
+     "go"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2744",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the reply: Again? You ___ there last week! You ___ there three times this year. Do you ___ there for work?",
+   "why": "*Last week*: past simple. *Three times this year* (the year is not finished): present perfect. *Do you…?*: the base form *go*.",
+   "why_lv": "*Last week*: Past Simple. *Three times this year* (gads vēl nav beidzies): Present Perfect. *Do you…?*: pamatforma *go*.",
+   "answers": [
+    [
+     "went"
+    ],
+    [
+     "'ve been"
+    ],
+    [
+     "go"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "went",
+    "'ve been",
+    "go",
+    "goes"
+   ],
+   "talk": {
+    "who": "lia",
+    "says": "Guess where I'm going this weekend? Paris again!"
+   },
+   "role": "check",
+   "point": "pp_ps",
+   "src": "dialog-sample-1.csv:5"
+  }
+ }
+}

@@ -48,6 +48,40 @@
     });
   }
 
+  /** One tone with an envelope: type, pitch, start, length, loudness. */
+  function tone(type, f, a, len, vol) {
+    var osc = ctx.createOscillator(), gain = ctx.createGain();
+    osc.type = type; osc.frequency.value = f;
+    gain.gain.setValueAtTime(0.0001, a);
+    gain.gain.exponentialRampToValueAtTime(vol, a + 0.008);
+    gain.gain.exponentialRampToValueAtTime(0.0001, a + len);
+    osc.connect(gain); gain.connect(ctx.destination);
+    osc.start(a); osc.stop(a + len + 0.05);
+  }
+
+  /**
+   * An Advent door opens (teacher, 2 December): sleigh bells shaking and three bell notes (the start of Jingle Bells, a folk tune).
+   * It plays unless the learner switched sounds off on this device.
+   */
+  function jingle() {
+    var off = false;
+    try { off = localStorage.getItem('ef_sound') === '0'; } catch (e) {}
+    if (off || !unlock() || !ctx) return;
+    var t0 = ctx.currentTime + 0.02;
+    // sleigh bells: short bursts of high, slightly out-of-tune partials
+    [0, 0.09, 0.18, 0.36, 0.45, 0.54, 0.9, 0.99].forEach(function (t, i) {
+      [2637, 3322, 3951, 4699, 5588].forEach(function (f) {
+        tone('triangle', f * (1 + (Math.random() - 0.5) * 0.02), t0 + t + Math.random() * 0.02, 0.18, 0.018);
+      });
+    });
+    // bell notes E E E (short, short, long): a pure tone with the bell's inharmonic overtone
+    [[0, 0.35], [0.36, 0.35], [0.72, 0.9]].forEach(function (n) {
+      tone('sine', 659.25, t0 + n[0], n[1], 0.08);
+      tone('sine', 659.25 * 2.76, t0 + n[0], n[1] * 0.6, 0.025);
+      tone('sine', 1318.5, t0 + n[0], n[1] * 0.8, 0.03);
+    });
+  }
+
   document.addEventListener('pointerdown', function () { if (on()) unlock(); }, { passive: true });
-  window.Sound = { on: on, set: set, play: play, preview: function (name) { play(name, true); } };
+  window.Sound = { on: on, set: set, play: play, jingle: jingle, preview: function (name) { play(name, true); } };
 })();

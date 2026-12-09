@@ -154,7 +154,7 @@
   function slotBoard(count, texts, onChange) {
     var cards = texts.map(function (t, i) { return { id: i, text: t }; });
     var slotCard = []; for (var i = 0; i < count; i++) slotCard.push(null);
-    var locked = false;
+    var locked = false, fixed = {};   // fixed[slot]: a word already checked right stays where it is (teacher, 6 December)
     var slotEls = slotCard.map(function (_, i) { return h('span', { class: 'slot', 'data-drop': 'slot', 'data-slot': String(i), role: 'group', 'aria-label': 'Gap ' + (i + 1) }); });
     var bankEl = h('div', { class: 'dnd-bank', 'data-drop': 'bank', role: 'group', 'aria-label': 'Cards' });
 
@@ -170,7 +170,8 @@
     }
     function mk(c) {
       var b = chip(c.text, c.id);
-      if (locked) b.disabled = true;
+      var at = slotOf(c.id);
+      if (locked || (at >= 0 && fixed[at])) { b.disabled = true; return b; }
       drag(b, hooks);
       return b;
     }
@@ -178,14 +179,17 @@
       locked: function () { return locked; },
       tap: function (id) {
         var at = slotOf(id);
+        if (at >= 0 && fixed[at]) return;
         if (at >= 0) { slotCard[at] = null; }
-        else { var free = slotCard.indexOf(null); if (free >= 0) slotCard[free] = id; }
+        else { var free = -1; for (var k = 0; k < slotCard.length; k++) if (slotCard[k] === null && !fixed[k]) { free = k; break; } if (free >= 0) slotCard[free] = id; }
         render();
       },
       drop: function (id, target) {
         var from = slotOf(id);
+        if (from >= 0 && fixed[from]) return;
         if (target.getAttribute('data-drop') === 'slot') {
           var to = +target.getAttribute('data-slot'), occupant = slotCard[to];
+          if (fixed[to]) { render(); return; }
           slotCard[to] = id;
           if (from >= 0) slotCard[from] = occupant; // swap
         } else if (from >= 0) {
@@ -210,6 +214,8 @@
       complete: function () { return slotCard.indexOf(null) < 0; },
       lock: function () { locked = true; bankEl.classList.add('locked'); render(); },
       mark: function (marks) { slotEls.forEach(function (s, i) { var ok = Array.isArray(marks) ? marks[i] : marks; s.classList.add(ok ? 'ok' : 'bad'); }); },
+      fix: function (marks) { marks.forEach(function (ok, i) { if (ok) fixed[i] = true; }); render(); },
+      isFixed: function (i) { return !!fixed[i]; },
     };
   }
 
@@ -226,11 +232,14 @@
     var parts = q.split('___');
     var board = slotBoard(parts.length - 1, bank, onChange);
     var sentence = h('div', { class: 'q dnd-sentence' });
+    // punctuation right after a gap stays on the same line as the gap (a comma must not wrap alone onto the next line)
+    var glue = '';
     parts.forEach(function (p, i) {
+      if (glue) { var m = /^[.,!?;:'")\]]+/.exec(p); if (m) { glue.appendChild(document.createTextNode(m[0])); p = p.slice(m[0].length); } glue = ''; }
       sentence.appendChild(document.createTextNode(p));
-      if (i < parts.length - 1) sentence.appendChild(board.slots[i]);
+      if (i < parts.length - 1) { glue = h('span', { style: 'white-space:nowrap' }, board.slots[i]); sentence.appendChild(glue); }
     });
-    return { sentence: sentence, el: h('div', { class: 'dnd' }, board.bank), answer: board.answer, set: board.set, complete: board.complete, lock: board.lock, mark: board.mark };
+    return { sentence: sentence, el: h('div', { class: 'dnd' }, board.bank), answer: board.answer, set: board.set, complete: board.complete, lock: board.lock, mark: board.mark, fix: board.fix, isFixed: board.isFixed };
   }
 
   window.DnD = { order: order, match: match, bankGap: bankGap, clear: clearDrag };

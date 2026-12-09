@@ -85,6 +85,7 @@ final class Auth
             'self_level' => $u['self_level'] ?? null,
             'research' => (int) ($u['research'] ?? 0),               // 0 not asked, 1 takes part in the study, 2 said no or left
             'cond' => Research::arms($u) ?: new stdClass(),          // features hidden for this learner by the study, e.g. {"streak":"off"}
+            'winter' => Advent::unlockedAvatars((int) $u['id']),   // winter avatars opened in the Advent calendar
             'reports_open' => $u['role'] === 'teacher' ? Reports::openCount() : 0, // reports waiting for the teacher
         ];
     }
@@ -131,7 +132,9 @@ final class Auth
     }
 
     public const AVATAR_GLYPHS = ['flame', 'spark', 'bolt', 'sun', 'thermo', 'wave', 'comet', 'leaf'];
-    public const AVATAR_CHARS = ['vera', 'marco', 'cleo', 'hana', 'fay', 'june', 'dev', 'eli', 'gus', 'ivan', 'nova', 'captain', 'sleuth', 'reggie', 'will', 'guard', 'prof', 'fox', 'ember', 'pumpkin', 'ghost', 'witch', 'vampire', 'mummy', 'skeleton', 'blackcat', 'bat', 'lvheart', 'lvflag', 'auseklis', 'lacplesis', 'lvribbon', 'lvmap'];
+    public const AVATAR_CHARS = ['vera', 'marco', 'cleo', 'hana', 'fay', 'june', 'dev', 'eli', 'gus', 'ivan', 'nova', 'captain', 'sleuth', 'reggie', 'will', 'guard', 'prof', 'fox', 'ember', 'pumpkin', 'ghost', 'witch', 'vampire', 'mummy', 'skeleton', 'blackcat', 'bat', 'lvheart', 'lvflag', 'auseklis', 'lacplesis', 'lvribbon', 'lvmap', 'snowman', 'reindeer', 'gingerbread', 'gnome', 'penguin', 'goldstar'];
+    /** Winter avatars: each comes from a door of the Advent calendar (Advent::checkAvatar). */
+    public const AVATAR_WINTER = ['snowman', 'reindeer', 'gingerbread', 'gnome', 'penguin', 'goldstar'];
     public const AVATAR_COLORS = ['raspberry', 'gold', 'ink', 'cream', 'plum', 'sand'];
 
     /** Avatars are a fixed list (picture-colour). Nobody can upload a picture or inject markup. "initial" = first letter of the name. */

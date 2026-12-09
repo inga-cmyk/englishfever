@@ -4,7 +4,7 @@ DirectoryIndex index.html
 AddType application/manifest+json .webmanifest
 
 <IfModule mod_headers.c>
-  <FilesMatch "^sw\.js$">
+  <FilesMatch "^(sw\.js|index\.html)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
   Header always set Strict-Transport-Security "max-age=15552000"

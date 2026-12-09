@@ -172,6 +172,15 @@ final class CustomItems
             $byOld[self::oldKey($d)] = $r['item_id'];
             if ($r['kind'] === 'mcq') $byOldQ[self::qKey($d)][] = $r['item_id'];   // 24 November: two versions of an mcq with the same correct option are told apart by the question
         }
+        // retired tasks not yet linked to their corrected version (imported before 4 December): the same "replaces" text links them now
+        $byOldR = []; $byOldQR = [];
+        foreach (Db::all("SELECT item_id, skill, level, kind, data FROM custom_items WHERE status = 'retired' AND replaced_by IS NULL") as $r) {
+            $d = json_decode($r['data'], true);
+            if (empty($d['q'])) continue;
+            $d += ['skill' => $r['skill'], 'level' => $r['level'], 'kind' => $r['kind']];
+            $byOldR[self::oldKey($d)] = $r['item_id'];
+            if ($r['kind'] === 'mcq') $byOldQR[self::qKey($d)][] = $r['item_id'];
+        }
         $rows = []; $line = 1; $ok = 0; $bad = 0; $seen = []; $upd = 0; $same = 0;
         while (($r = fgetcsv($fh, 0, $delim, '"', '\\')) !== false) {
             $line++;
@@ -210,6 +219,14 @@ final class CustomItems
                         foreach (((strpos($oldText, '___') !== false || mb_strlen($oldText) > 60) ? ($byOldQ[self::qKey(['skill' => $item['skill'], 'level' => $item['level'], 'q' => $oldText])] ?? []) : []) as $oldId) {   // only a question with a gap: never a general one such as "Which sentence has a mistake?"
                             if (!(isset($mine[$dup]) && $mine[$dup]['id'] === $oldId) && !in_array($oldId, $res['retire_all'], true)) { $res['retire_all'][] = $oldId; $res['replaces'] = $res['replaces'] ?? $oldId; }
                         }
+                    }
+                    $res['link_old'] = [];
+                    foreach (array_filter(array_map('trim', explode(' || ', $get('replaces'))), 'strlen') as $oldText) {
+                        foreach (array_unique(array_merge([$item['kind']], ['mcq', 'gap', 'text', 'order', 'write'])) as $k3) {
+                            $ok3 = self::oldKey(['skill' => $item['skill'], 'level' => $item['level'], 'kind' => $k3, 'q' => $oldText, 'correct' => $oldText, 'sentence' => $oldText]);
+                            if (isset($byOldR[$ok3])) { $res['link_old'][] = $byOldR[$ok3]; break; }
+                        }
+                        foreach (((strpos($oldText, '___') !== false || mb_strlen($oldText) > 60) ? ($byOldQR[self::qKey(['skill' => $item['skill'], 'level' => $item['level'], 'q' => $oldText])] ?? []) : []) as $oldId) $res['link_old'][] = $oldId;
                     }
                     if ($res['retire_all']) $res['warnings'][] = count($res['retire_all']) === 1 ? 'Replaces an older version of this question, which is retired.' : 'Replaces ' . count($res['retire_all']) . ' older versions, which are retired.';
                 }
@@ -267,7 +284,14 @@ final class CustomItems
             }
             unset($row);
         }
-        foreach ($rows as &$row) unset($row['item']);
+        if ($save) {   // which corrected task replaces which old one (teacher, 4 December: the learner who reported the old one is shown the new one)
+            foreach ($rows as $row) {
+                if (!$row['ok'] || empty($row['id'])) continue;
+                $olds = array_unique(array_merge($row['retire_all'] ?? [], !empty($row['replaces']) ? [$row['replaces']] : [], $row['link_old'] ?? []));
+                foreach ($olds as $oldId) if ($oldId !== $row['id']) Db::q("UPDATE custom_items SET replaced_by = ? WHERE item_id = ? AND status = 'retired'", [$row['id'], $oldId]);
+            }
+        }
+        foreach ($rows as &$row) unset($row['item'], $row['link_old']);
         return ['rows' => $rows, 'ok' => $ok, 'bad' => $bad, 'saved' => $save, 'updated' => $upd, 'same' => $same, 'retired' => count($retire)];
     }
 

@@ -272,7 +272,7 @@
     var v = {
       home: viewHome, practice: viewPractice, placement: viewPlacementIntro, session: viewSession, summary: viewSummary,
       leaderboard: viewLeaderboard, profile: viewProfile, teacher: function () { return parts[1] === 'student' ? viewTeacherStudent(parts[2]) : viewTeacher(); },
-      nickname: viewNickname, rules: viewRules, topic: viewTopicLink, reports: viewReports, tasks: viewTasks, evidence: viewEvidence, usage: viewUsage,
+      history: viewHistory, nickname: viewNickname, rules: viewRules, topic: viewTopicLink, reports: viewReports, tasks: viewTasks, evidence: viewEvidence, usage: viewUsage,
     }[name];
     if ((name.indexOf('teacher') === 0 || name === 'reports' || name === 'tasks' || name === 'evidence') && u.role !== 'teacher') { location.hash = '#/home'; return; }
     (v || viewHome)(parts);
@@ -394,11 +394,11 @@
   }
 
   /** Starts one step of My learning path; remembers it, so the summary can offer the next step (teacher, 29 October). */
-  function startPathStep(el, st, recommended) {   // recommended: every other time the server makes it a review of earlier steps (teacher, 6 November)
+  function startPathStep(el, st, recommended, len) {   // recommended: every other time the server makes it a review of earlier steps (teacher, 6 November)
     el.disabled = true;
     track('path_step', st.id);
     var check = st.status === 'likely' || !!st.check;   // probably known, or not asked in the level test: a 5-task quick check of check / use tasks (teacher, 3 November)
-    api('session/start', { mode: 'practice', skills: st.topics, levels: st.levels || [st.level], length: check ? 5 : 10, source: check ? 'path_check' : 'path', recommended: !!recommended }).then(function (r) {
+    api('session/start', { mode: 'practice', skills: st.topics, levels: st.levels || [st.level], length: len || (check ? 5 : 10), source: check ? 'path_check' : 'path', recommended: !!recommended }).then(function (r) {
       state.sess = newSess(r.session, r.item); state.sess.pathStep = st.id;
       try { localStorage.setItem('ef_pathstep', JSON.stringify({ sid: r.session.id, step: st.id })); } catch (e) {}   // survives a reload in the middle
       location.hash = '#/session';
@@ -548,10 +548,365 @@
   // ───────── home ─────────
   // A quiet page: a greeting, ONE thing to do now, three small links and one muted line. The streak and the time practised today are
   // already in the top bar; the topics and the progress charts are one tap away (folded, and the choice is remembered on the device).
+  // ───────── Advent calendar and the tip of the day (teacher, 29 November) ─────────
+  // 1-24 December: today's door opens after one answer today; a missed door opens later after 5 answers that day.
+  // The texts come from the server (content/advent.php, content/tips.php), in English with Latvian beside them.
+  // Pictures for the Advent doors (teacher, 30 November: every card needs a fitting picture). Flat, drawn here, 64 × 64.
+  var AR = '#C8283C', AR2 = '#A11F30', AG = '#F2C94C', AC = '#FBFAF7', AGR = '#2E7D5B', AK = '#1E1E2C';
+  var ADV_ART = {
+    clock: '<circle cx="32" cy="35" r="20" fill="' + AC + '" stroke="' + AG + '" stroke-width="3"/><circle cx="32" cy="18" r="1.5" fill="' + AK + '"/><circle cx="49" cy="35" r="1.5" fill="' + AK + '"/><circle cx="32" cy="52" r="1.5" fill="' + AK + '"/><circle cx="15" cy="35" r="1.5" fill="' + AK + '"/>' +
+      '<path d="M32 35V24M32 35L40 40" stroke="' + AK + '" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="32" cy="35" r="2.2" fill="' + AR + '"/>' +
+      '<ellipse cx="13" cy="16" rx="7" ry="3.4" transform="rotate(-30 13 16)" fill="' + AGR + '"/><ellipse cx="21" cy="11" rx="7" ry="3.4" transform="rotate(20 21 11)" fill="#3F9A6E"/><circle cx="17" cy="17" r="2.6" fill="' + AR + '"/><circle cx="21" cy="18.6" r="2.2" fill="' + AR + '"/>',
+    stocking: '<path d="M23 16H41V36C46 38 51 42 51 48C51 53 47 56 42 56H28C23 56 20 52 21 48C22 44 23 42 23 38Z" fill="' + AR + '"/><path d="M41 43C46 44 50 46 51 49C51 53 47 56 42 56Z" fill="' + AC + '"/>' +
+      '<rect x="20" y="8" width="24" height="10" rx="3" fill="' + AC + '"/><path d="M32 26L33.6 29.4L37.2 29.8L34.5 32.2L35.3 35.8L32 34L28.7 35.8L29.5 32.2L26.8 29.8L30.4 29.4Z" fill="' + AG + '"/>',
+    coffee: '<path d="M22 20C20 16 24 14 22 10M30 20C28 16 32 14 30 10M38 20C36 16 40 14 38 10" stroke="' + AC + '" stroke-width="2.4" stroke-linecap="round" fill="none"/>' +
+      '<path d="M44 30C52 30 52 44 44 44" stroke="' + AR + '" stroke-width="4" fill="none"/><path d="M14 25H44V40C44 48 38 54 30 54H28C20 54 14 48 14 40Z" fill="' + AR + '"/><rect x="14" y="31" width="30" height="4" fill="' + AC + '" opacity=".9"/><ellipse cx="29" cy="56" rx="20" ry="3.5" fill="' + AC + '"/>',
+    bells: '<g transform="translate(23 34) rotate(-15)"><path d="M0 -14C7 -14 10 -8 10 0V6L13 10H-13L-10 6V0C-10 -8 -7 -14 0 -14Z" fill="' + AG + '"/><circle cx="0" cy="12" r="3" fill="#8A5A3B"/></g>' +
+      '<g transform="translate(41 34) rotate(15)"><path d="M0 -14C7 -14 10 -8 10 0V6L13 10H-13L-10 6V0C-10 -8 -7 -14 0 -14Z" fill="' + AG + '"/><circle cx="0" cy="12" r="3" fill="#8A5A3B"/></g>' +
+      '<path d="M32 15L23 9V21Z M32 15L41 9V21Z" fill="' + AR + '"/><circle cx="32" cy="15" r="3" fill="' + AR2 + '"/>',
+    fixed: '<circle cx="36" cy="36" r="18" fill="' + AC + '"/><path d="M27 36L34 43L46 29" stroke="' + AGR + '" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>' +
+      '<path d="M8 10L18 20M18 10L8 20" stroke="' + AR + '" stroke-width="3.5" stroke-linecap="round"/><path d="M18 24Q20 30 24 32" stroke="' + AG + '" stroke-width="2.4" stroke-linecap="round" fill="none" stroke-dasharray="2 3"/>',
+    snowedunder: '<rect x="14" y="46" width="38" height="7" rx="1.5" fill="' + AC + '" stroke="#D8D2C4"/><rect x="12" y="39" width="38" height="7" rx="1.5" fill="' + AC + '" stroke="#D8D2C4"/><rect x="15" y="32" width="38" height="7" rx="1.5" fill="' + AC + '" stroke="#D8D2C4"/>' +
+      '<path d="M12 33C11 25 19 23 23 26C25 19 35 19 37 25C41 21 52 23 53 31V34H12Z" fill="#fff"/><circle cx="10" cy="14" r="1.6" fill="#fff"/><circle cx="24" cy="10" r="1.3" fill="#fff"/><circle cx="44" cy="12" r="1.8" fill="#fff"/><circle cx="56" cy="20" r="1.3" fill="#fff"/>',
+    repeat: '<path d="M18 33A14 14 0 0 1 42 23" stroke="' + AG + '" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M45 15L46 27L35 24Z" fill="' + AG + '"/>' +
+      '<path d="M46 33A14 14 0 0 1 22 43" stroke="' + AC + '" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M19 51L18 39L29 42Z" fill="' + AC + '"/>' +
+      '<path d="M32 27L33.8 30.8L38 31.3L34.9 34.1L35.8 38.2L32 36.1L28.2 38.2L29.1 34.1L26 31.3L30.2 30.8Z" fill="' + AR + '"/>',
+    flame: '<path d="M32 7C36 17 47 22 47 36C47 47 40 55 32 55C24 55 17 47 17 36C17 28 23 24 25 15C28 21 30 24 32 26C34 20 33 13 32 7Z" fill="#E8772E"/>' +
+      '<path d="M32 30C35 36 40 38 40 44C40 50 36 54 32 54C28 54 24 50 24 44C24 40 28 38 30 34C31 37 32 38 33 38C34 35 33 33 32 30Z" fill="' + AG + '"/>',
+    cracker: '<path d="M20 26L9 21V43L20 38Z" fill="' + AR2 + '"/><path d="M44 26L55 21V43L44 38Z" fill="' + AR2 + '"/><rect x="19" y="25" width="26" height="14" rx="2" fill="' + AR + '"/>' +
+      '<rect x="19" y="25" width="3.5" height="14" fill="' + AG + '"/><rect x="41.5" y="25" width="3.5" height="14" fill="' + AG + '"/><path d="M32 27.5L33.4 30.4L36.6 30.8L34.3 33L34.8 36.2L32 34.7L29.2 36.2L29.7 33L27.4 30.8L30.6 30.4Z" fill="' + AG + '"/>' +
+      '<circle cx="8" cy="14" r="1.8" fill="' + AG + '"/><circle cx="56" cy="13" r="1.8" fill="' + AC + '"/><circle cx="14" cy="52" r="1.6" fill="' + AC + '"/><circle cx="52" cy="52" r="1.8" fill="' + AG + '"/>',
+    calendar: '<rect x="12" y="15" width="40" height="40" rx="5" fill="' + AC + '"/><path d="M12 20A5 5 0 0 1 17 15H47A5 5 0 0 1 52 20V27H12Z" fill="' + AR + '"/><rect x="20" y="9" width="4" height="11" rx="2" fill="' + AK + '"/><rect x="40" y="9" width="4" height="11" rx="2" fill="' + AK + '"/>' +
+      '<g fill="#CFC8B8"><rect x="17" y="32" width="6" height="5" rx="1"/><rect x="26" y="32" width="6" height="5" rx="1"/><rect x="35" y="32" width="6" height="5" rx="1"/><rect x="17" y="41" width="6" height="5" rx="1"/><rect x="26" y="41" width="6" height="5" rx="1"/></g>' +
+      '<path d="M44 38C48 38 49 41 49 44V47L51 49H37L39 47V44C39 41 40 38 44 38Z" fill="' + AG + '"/><circle cx="44" cy="51" r="1.8" fill="#8A5A3B"/>',
+    gift: '<rect x="14" y="28" width="36" height="26" rx="2" fill="' + AR + '"/><rect x="12" y="22" width="40" height="8" rx="2" fill="' + AR2 + '"/><rect x="29" y="22" width="6" height="32" fill="' + AG + '"/>' +
+      '<path d="M32 22C24 9 15 15 21 22Z M32 22C40 9 49 15 43 22Z" fill="' + AG + '"/>',
+    speech: '<path d="M10 13H54C56 13 58 15 58 17V37C58 39 56 41 54 41H28L18 51V41H10C8 41 6 39 6 37V17C6 15 8 13 10 13Z" fill="' + AC + '"/><circle cx="22" cy="27" r="3" fill="' + AR + '"/><circle cx="32" cy="27" r="3" fill="' + AG + '"/><circle cx="42" cy="27" r="3" fill="' + AGR + '"/>',
+    greeting: '<g transform="rotate(-6 32 34)"><rect x="15" y="11" width="34" height="44" rx="3" fill="' + AC + '"/><path d="M32 18L43 41H21Z" fill="' + AGR + '"/><rect x="30" y="41" width="4" height="5" fill="#8A5A3B"/>' +
+      '<circle cx="28" cy="32" r="1.4" fill="' + AR + '"/><circle cx="36" cy="36" r="1.4" fill="' + AG + '"/><circle cx="31" cy="38" r="1.4" fill="' + AR + '"/><path d="M32 13.5L33 15.7L35.4 16L33.6 17.6L34.1 20L32 18.8L29.9 20L30.4 17.6L28.6 16L31 15.7Z" fill="' + AG + '"/></g>',
+    sled: '<ellipse cx="32" cy="54" rx="26" ry="5" fill="' + AC + '"/><path d="M10 47H48C52 47 55 44 55 40" stroke="' + AG + '" stroke-width="3" stroke-linecap="round" fill="none"/>' +
+      '<path d="M20 41V47M40 41V47" stroke="' + AG + '" stroke-width="3"/><rect x="13" y="34" width="34" height="8" rx="2" fill="' + AR + '"/><path d="M46 34C50 30 54 30 55 40" stroke="' + AR2 + '" stroke-width="3" fill="none"/>' +
+      '<circle cx="14" cy="14" r="1.6" fill="#fff"/><circle cx="30" cy="10" r="1.3" fill="#fff"/><circle cx="48" cy="16" r="1.8" fill="#fff"/>',
+    mugs: '<g transform="rotate(-14 18 38)"><rect x="10" y="28" width="15" height="20" rx="3" fill="' + AR + '"/><rect x="10" y="26" width="15" height="5" rx="2.5" fill="' + AC + '"/><path d="M25 32C30 32 30 42 25 42" stroke="' + AR + '" stroke-width="3" fill="none"/></g>' +
+      '<g><rect x="25" y="30" width="15" height="20" rx="3" fill="' + AG + '"/><rect x="25" y="28" width="15" height="5" rx="2.5" fill="' + AC + '"/><path d="M40 34C45 34 45 44 40 44" stroke="' + AG + '" stroke-width="3" fill="none"/></g>' +
+      '<g transform="rotate(14 46 38)"><rect x="40" y="28" width="15" height="20" rx="3" fill="' + AGR + '"/><rect x="40" y="26" width="15" height="5" rx="2.5" fill="' + AC + '"/><path d="M55 32C60 32 60 42 55 42" stroke="' + AGR + '" stroke-width="3" fill="none"/></g>' +
+      '<path d="M32 8V16M24 11L27 17M40 11L37 17" stroke="' + AG + '" stroke-width="2.4" stroke-linecap="round"/>',
+    target: '<circle cx="28" cy="37" r="20" fill="' + AR + '"/><circle cx="28" cy="37" r="14" fill="' + AC + '"/><circle cx="28" cy="37" r="8" fill="' + AR + '"/><circle cx="28" cy="37" r="3" fill="' + AC + '"/>' +
+      '<path d="M28 37L52 13" stroke="' + AK + '" stroke-width="3" stroke-linecap="round"/><path d="M52 13L50 6M52 13L59 15M48 17L46 10M48 17L55 19" stroke="' + AG + '" stroke-width="2.4" stroke-linecap="round"/>',
+    solstice: '<path d="M16 9A8 8 0 1 0 24 21A6.5 6.5 0 1 1 16 9Z" fill="' + AC + '"/><g stroke="' + AG + '" stroke-width="2.6" stroke-linecap="round"><path d="M32 22V27M18 30L21.5 33.5M46 30L42.5 33.5M12 44H17M47 44H52"/></g>' +
+      '<circle cx="32" cy="46" r="13" fill="' + AG + '"/><path d="M4 58C8 47 20 44 32 44C44 44 56 47 60 58Z" fill="' + AC + '"/>',
+    mountain: '<path d="M5 55L26 19L36 34L42 26L59 55Z" fill="#6B7A96"/><path d="M26 19L32.5 30L29 28.5L25 32L20.5 29Z" fill="#fff"/><path d="M42 26L47 34.5L44 33L41 35L38 32Z" fill="#fff"/>' +
+      '<path d="M26 19V5" stroke="' + AC + '" stroke-width="2"/><path d="M26 5L38 9L26 13Z" fill="' + AR + '"/>',
+    tree: '<path d="M32 9L46 29H39L50 43H41L53 56H11L23 43H14L25 29H18Z" fill="' + AGR + '"/><rect x="28.5" y="56" width="7" height="5" fill="#8A5A3B"/>' +
+      '<path d="M32 3.5L33.6 7L37.4 7.4L34.6 10L35.4 13.7L32 11.8L28.6 13.7L29.4 10L26.6 7.4L30.4 7Z" fill="' + AG + '"/>' +
+      '<circle cx="28" cy="24" r="2" fill="' + AR + '"/><circle cx="37" cy="33" r="2" fill="' + AG + '"/><circle cx="25" cy="38" r="2" fill="' + AC + '"/><circle cx="40" cy="47" r="2" fill="' + AR + '"/><circle cx="21" cy="51" r="2" fill="' + AG + '"/><circle cx="31" cy="46" r="2" fill="' + AC + '"/>',
+    // Christmas customs (teacher, 6 December)
+    pudding: '<ellipse cx="32" cy="53" rx="25" ry="5" fill="' + AC + '"/><path d="M11 51C11 31 21 20 32 20C43 20 53 31 53 51Z" fill="#6B3A22"/>' +
+      '<g fill="#3B1E12"><circle cx="20" cy="45" r="1.6"/><circle cx="28" cy="48" r="1.4"/><circle cx="38" cy="44" r="1.6"/><circle cx="46" cy="47" r="1.4"/><circle cx="33" cy="41" r="1.3"/></g>' +
+      '<path d="M15 34C19 27 25 23 32 23C39 23 45 27 49 34C47 37 46 33 44 38C42 33 40 37 38 33C36 38 34 34 32 38C30 34 28 38 26 33C24 37 22 33 20 38C18 34 17 37 15 34Z" fill="' + AC + '"/>' +
+      '<ellipse cx="26" cy="19" rx="6" ry="3" transform="rotate(-25 26 19)" fill="' + AGR + '"/><ellipse cx="38" cy="19" rx="6" ry="3" transform="rotate(25 38 19)" fill="' + AGR + '"/><circle cx="30" cy="20" r="2.3" fill="' + AR + '"/><circle cx="34" cy="20" r="2.3" fill="' + AR + '"/>',
+    oldtree: '<path d="M32 6L44 22H38L47 33H39L49 45H15L25 33H17L26 22H20Z" fill="' + AGR + '"/><rect x="29" y="45" width="6" height="4" fill="#8A5A3B"/>' +
+      '<path d="M32 1.5L33.4 4.6L36.8 5L34.3 7.3L35 10.6L32 8.9L29 10.6L29.7 7.3L27.2 5L30.6 4.6Z" fill="' + AG + '"/>' +
+      '<circle cx="28" cy="20" r="1.8" fill="' + AR + '"/><circle cx="37" cy="29" r="1.8" fill="' + AG + '"/><circle cx="25" cy="35" r="1.8" fill="' + AC + '"/><circle cx="40" cy="41" r="1.8" fill="' + AR + '"/>' +
+      '<rect x="16" y="49" width="32" height="13" rx="2.5" fill="' + AC + '"/><text x="32" y="59" font-size="10" font-weight="800" text-anchor="middle" font-family="sans-serif" fill="' + AR2 + '">1510</text>',
+    log: '<ellipse cx="30" cy="51" rx="26" ry="4" fill="#fff" opacity=".8"/><rect x="12" y="30" width="36" height="18" rx="5" fill="#8A5A3B"/><path d="M18 35H32M22 43H40" stroke="#6B4429" stroke-width="2" stroke-linecap="round"/>' +
+      '<ellipse cx="48" cy="39" rx="6" ry="9" fill="#D9AE7C"/><ellipse cx="48" cy="39" rx="3.5" ry="5.5" fill="none" stroke="#8A5A3B" stroke-width="1.4"/><circle cx="48" cy="39" r="1.2" fill="#8A5A3B"/>' +
+      '<path d="M12 37C6 36 4 28 7 20" stroke="' + AG + '" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M7 20L4 15M7 20L11 16" stroke="' + AG + '" stroke-width="2.4" stroke-linecap="round"/>',
+    shoe: '<rect x="12" y="8" width="40" height="38" rx="2" fill="#1C4C78" stroke="' + AC + '" stroke-width="3"/><path d="M32 8V46M12 27H52" stroke="' + AC + '" stroke-width="2"/>' +
+      '<circle cx="20" cy="15" r="1.3" fill="#fff"/><circle cx="44" cy="18" r="1.5" fill="#fff"/><circle cx="38" cy="36" r="1.2" fill="#fff"/>' +
+      '<rect x="6" y="46" width="52" height="7" rx="2" fill="#8A5A3B"/><path d="M12 46V33H21V39C27 39 34 40 39 42.5C42 44 41 46 38 46Z" fill="' + AR + '"/>' +
+      '<rect x="12.5" y="25" width="8" height="8" fill="' + AG + '"/><rect x="15.6" y="25" width="1.8" height="8" fill="' + AR2 + '"/><ellipse cx="50" cy="42" rx="6.5" ry="4.5" fill="#B8864F"/><circle cx="48" cy="41" r=".9" fill="#7A5530"/><circle cx="52" cy="43" r=".9" fill="#7A5530"/>',
+    lucia: '<g fill="' + AC + '"><rect x="12" y="24" width="5" height="18" rx="1"/><rect x="21" y="20" width="5" height="21" rx="1"/><rect x="29.5" y="17" width="5" height="24" rx="1"/><rect x="38" y="20" width="5" height="21" rx="1"/><rect x="47" y="24" width="5" height="18" rx="1"/></g>' +
+      '<g fill="' + AG + '"><ellipse cx="14.5" cy="20" rx="2.2" ry="3.6"/><ellipse cx="23.5" cy="16" rx="2.2" ry="3.6"/><ellipse cx="32" cy="13" rx="2.2" ry="3.6"/><ellipse cx="40.5" cy="16" rx="2.2" ry="3.6"/><ellipse cx="49.5" cy="20" rx="2.2" ry="3.6"/></g>' +
+      '<ellipse cx="32" cy="44" rx="23" ry="7" fill="none" stroke="' + AGR + '" stroke-width="6"/><g fill="' + AR + '"><circle cx="13" cy="46" r="2"/><circle cx="26" cy="51" r="2"/><circle cx="40" cy="51" r="2"/><circle cx="52" cy="45" r="2"/></g>',
+    chair: '<rect x="6" y="30" width="32" height="4" rx="1" fill="' + AC + '"/><path d="M10 34V54M34 34V54" stroke="' + AC + '" stroke-width="3"/><ellipse cx="16" cy="28.5" rx="6" ry="1.8" fill="#fff"/><ellipse cx="29" cy="28.5" rx="6" ry="1.8" fill="#fff"/>' +
+      '<path d="M46 16V54M46 38H58M58 38V54" stroke="#D9AE7C" stroke-width="3.5" stroke-linecap="round"/><rect x="44" y="35" width="15" height="4" rx="1" fill="#D9AE7C"/>' +
+      '<path d="M52 6L53.8 9.8L58 10.3L54.9 13.1L55.8 17.2L52 15.1L48.2 17.2L49.1 13.1L46 10.3L50.2 9.8Z" fill="' + AG + '"/>',
+    peas: '<path d="M18 14C16 10 20 8 18 4M32 14C30 10 34 8 32 4M46 14C44 10 48 8 46 4" stroke="' + AC + '" stroke-width="2.2" stroke-linecap="round" fill="none"/>' +
+      '<g fill="#8E8A6E"><circle cx="18" cy="31" r="3.4"/><circle cx="25" cy="29" r="3.4"/><circle cx="32" cy="30" r="3.4"/><circle cx="39" cy="28.5" r="3.4"/><circle cx="46" cy="31" r="3.4"/><circle cx="22" cy="24" r="3.4"/><circle cx="29" cy="23" r="3.4"/><circle cx="36" cy="22.5" r="3.4"/><circle cx="43" cy="24.5" r="3.4"/><circle cx="32" cy="17.5" r="3.4"/></g>' +
+      '<path d="M8 33H56C56 46 45 55 32 55C19 55 8 46 8 33Z" fill="' + AR + '"/><ellipse cx="32" cy="33" rx="24" ry="3.5" fill="' + AR2 + '"/><path d="M14 42H50" stroke="' + AG + '" stroke-width="2" stroke-dasharray="3 3"/>',
+    wreath: '<circle cx="32" cy="32" r="17" fill="none" stroke="' + AGR + '" stroke-width="10"/><circle cx="32" cy="32" r="17" fill="none" stroke="#3F9A6E" stroke-width="3" stroke-dasharray="2 5"/>' +
+      '<g fill="' + AR + '"><circle cx="20" cy="22" r="2.2"/><circle cx="44" cy="22" r="2.2"/><circle cx="16" cy="36" r="2.2"/><circle cx="48" cy="36" r="2.2"/><circle cx="32" cy="15" r="2.2"/></g>' +
+      '<path d="M32 50L22 44V57Z M32 50L42 44V57Z" fill="' + AR + '"/><circle cx="32" cy="50" r="3" fill="' + AR2 + '"/>',
+    letter: '<rect x="8" y="20" width="48" height="32" rx="3" fill="' + AC + '"/><path d="M9 22L32 39L55 22" stroke="' + AG + '" stroke-width="2.5" stroke-linejoin="round" fill="none"/>' +
+      '<path d="M47 14C47 9.5 52.5 8.5 54 13C55.5 8.5 61 9.5 61 14C61 19 54 23.5 54 23.5C54 23.5 47 19 47 14Z" fill="' + AR + '"/>'
+  };
+  function advArt(name) {
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 64 64'); svg.setAttribute('width', '104'); svg.setAttribute('height', '104'); svg.setAttribute('aria-hidden', 'true');
+    svg.innerHTML = ADV_ART[name];   // fixed strings from this file, never user input
+    return svg;
+  }
+  /** Christmas frame for the door cards: a fir garland with lights on top, snow at the bottom (teacher, 30 November). Fixed strings only. */
+  function advDeco(day) {
+    var W = 440, H = 168, sw = 4, w = W / sw, g = '', lights = '', cols = ['#E2453C', '#F2C14E', '#4FB3E8', '#F28C38', '#E2453C', '#9BD86B'];
+    var path = 'M-6,8';
+    for (var k = 0; k < sw; k++) path += ' Q' + (k * w + w / 2) + ',48 ' + ((k + 1) * w) + ',8';
+    g += '<path d="' + path + '" fill="none" stroke="#0E3B26" stroke-width="15" stroke-linecap="round"/>';
+    g += '<path d="' + path + '" fill="none" stroke="#1F6B40" stroke-width="11" stroke-dasharray="2 3" stroke-linecap="round"/>';
+    g += '<path d="' + path + '" fill="none" stroke="#3E9A5E" stroke-width="5" stroke-dasharray="1.5 4" stroke-linecap="round"/>';
+    var n = 0;
+    for (k = 0; k < sw; k++) [0.2, 0.5, 0.8].forEach(function (t) {
+      var x0 = k * w, x1 = x0 + w / 2, x2 = x0 + w, x = (1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * x1 + t * t * x2, y = (1 - t) * (1 - t) * 8 + 2 * (1 - t) * t * 48 + t * t * 8 + 6;
+      var c = cols[(n++ + day) % cols.length];
+      lights += '<circle cx="' + x.toFixed(1) + '" cy="' + (y + 6).toFixed(1) + '" r="10" fill="' + c + '" opacity=".22"/>'
+        + '<rect x="' + (x - 2.5).toFixed(1) + '" y="' + (y - 2).toFixed(1) + '" width="5" height="4" rx="1" fill="#C9A24A"/>'
+        + '<ellipse cx="' + x.toFixed(1) + '" cy="' + (y + 6).toFixed(1) + '" rx="4" ry="6" fill="' + c + '"/>'
+        + '<ellipse cx="' + (x - 1.3).toFixed(1) + '" cy="' + (y + 4).toFixed(1) + '" rx="1.2" ry="2" fill="#fff" opacity=".6"/>';
+    });
+    var flakes = '', seed = day * 9301 + 49297;
+    function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
+    for (k = 0; k < 22; k++) flakes += '<circle cx="' + (rnd() * W).toFixed(0) + '" cy="' + (52 + rnd() * 80).toFixed(0) + '" r="' + (0.8 + rnd() * 1.6).toFixed(1) + '" fill="#fff" opacity="' + (0.45 + rnd() * 0.45).toFixed(2) + '"/>';
+    var snow = '<path d="M0,140 Q70,124 150,136 T300,132 T440,134 L440,168 L0,168 Z" fill="#DCE7F0"/>'
+      + '<path d="M0,148 Q90,134 190,146 T360,142 T440,144 L440,168 L0,168 Z" fill="#F7FAFD"/>';
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('preserveAspectRatio', 'xMidYMin slice'); svg.setAttribute('class', 'cal-deco'); svg.setAttribute('aria-hidden', 'true');
+    svg.innerHTML = flakes + snow + g + lights;
+    return svg;
+  }
+  /** **bold** = the new word or phrase, *italics* = an example sentence (teacher, 30 November). Only text nodes are made. */
+  function advRich(text) {   // ** switches bold on and off, * italics; they can nest: *I'm **snowed under** this week.*
+    var frag = document.createDocumentFragment(), str = String(text || ''), b = false, it = false, buf = '';
+    function flush() {
+      if (!buf) return;
+      var node = document.createTextNode(buf);
+      if (b) { var s1 = h('strong'); s1.appendChild(node); node = s1; }
+      if (it) { var e1 = h('em'); e1.appendChild(node); node = e1; }
+      frag.appendChild(node); buf = '';
+    }
+    for (var i = 0; i < str.length; i++) {
+      if (str[i] === '*' && str[i + 1] === '*') { flush(); b = !b; i++; }
+      else if (str[i] === '*') { flush(); it = !it; }
+      else buf += str[i];
+    }
+    flush();
+    return frag;
+  }
+  function adventText(c, lvOn) {
+    var t = (lvOn ? c.lv || c.en : c.en || c.lv) || c.text || '';   // never an empty door: the other language stands in (2 December)
+    if (!String(t).trim()) return null;   // a poem door has only its task
+    // Two or more whole-italic lines in a row are a poem: they go in their own coloured box (teacher, 30 November)
+    var lines = String(t || '').split('\n'), out = [], verse = null;
+    function isV(l) { return /^\*[^*]/.test(l) && /[^*]\*$/.test(l); }
+    lines.forEach(function (line, i) {
+      var v = isV(line) && (isV(lines[i - 1] || '') || isV(lines[i + 1] || ''));
+      if (!v) { verse = null; out.push(h('p', null, advRich(line))); return; }
+      if (!verse) { verse = h('div', { class: 'cal-verse' }); out.push(verse); }
+      verse.appendChild(h('p', null, advRich(line)));
+    });
+    return h('div', { class: 'cal-note' }, out);
+  }
+  /** The task part of a door: its own coloured box with "Your turn" and the instruction, apart from the text to read (teacher, 6 December) */
+  function adventTask(lvOn, ask, body) {
+    return h('section', { class: 'cal-task' },
+      h('div', { class: 'cal-task-head' }, h('span', { 'aria-hidden': 'true' }, '\u270F\uFE0F'), lvOn ? 'Tavs uzdevums' : 'Your turn'),
+      ask ? h('p', { class: 'cal-task-ask' }, ask) : null,
+      body);
+  }
+  function adventQuiz(q, after) {
+    var left = q.length, right = 0, afterEl = after ? h('div', { class: 'cal-note cal-after', hidden: true }, h('p', null, advRich(after))) : null;
+    var score = h('p', { class: 'cal-score', hidden: true });
+    return h('div', { class: 'cal-quiz' }, q.map(function (it, n) {
+      var done = false;
+      var opts = h('div', { class: 'cal-opts' });
+      it[1].forEach(function (o, i) {
+        opts.appendChild(h('button', { type: 'button', class: 'btn ghost small', onclick: function (e) {
+          if (done) return;
+          var ok = i === it[2];
+          e.currentTarget.classList.add(ok ? 'cal-ok' : 'cal-no');
+          if (!ok) opts.children[it[2]].classList.add('cal-ok');
+          done = true;
+          if (ok) right++;
+          if (--left === 0) {
+            score.textContent = right + ' of ' + q.length + ' right' + (right === q.length ? '. Well done!' : '. Look at the green answers.');
+            score.hidden = false;
+            if (afterEl) afterEl.hidden = false;   // the joke explained only after all the answers (teacher, 6 December)
+          }
+        } }, o));
+      });
+      return h('div', { class: 'cal-q' }, h('p', null, h('span', { class: 'cal-qn' }, String(n + 1)), h('span', null, advRich(it[0]))), opts);
+    }), score, afterEl);
+  }
+  function adventPoem(p) {
+    var check;
+    var board = DnD.bankGap(p[0], p[1], function () {
+      if (!board) return;
+      board.sentence.querySelectorAll('.slot').forEach(function (el, i) { if (!board.isFixed(i)) el.classList.remove('ok', 'bad'); });   // a right word stays green (teacher, 6 December)
+      if (check) check.disabled = !board.complete();
+    });
+    var msg = h('span', { class: 'small muted' });
+    check = h('button', { type: 'button', class: 'btn small', disabled: true, onclick: function () {
+      var marks = board.answer().map(function (a, i) { return a === p[2][i]; });
+      board.fix(marks); board.mark(marks);
+      if (marks.every(Boolean)) { board.lock(); check.style.display = 'none'; msg.textContent = 'Well done! Now read it out loud.'; }
+      else msg.textContent = 'The green words are right. Move the red words and check again.';
+    } }, 'Check');
+    return h('div', { class: 'cal-fill' }, board.sentence, board.el, h('div', { class: 'row', style: 'gap:10px;margin-top:10px' }, check, msg));
+  }
+  function adventDoorModal(day, c) {
+    var body = h('div');
+    c = c || {};
+    // a door that came without its text (teacher, 3 December: door 3 was empty on the site): the text from the copy next to the app
+    if (!String(c.en || c.lv || c.text || '').trim() && !c.quiz && !c.poem) {
+      fetch('assets/advent-text.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (all) {
+        var t = all[String(day)] || {};
+        if (t.en || t.lv) { c = Object.assign({}, c, { en: t.en, lv: t.lv }); draw(); }
+      }).catch(function () {});
+    }
+    function draw() {
+      var lvOn = state.user.lang === 'lv';
+      var col = (state.user.avatar || '').split('-')[1] || 'gold';
+      var have = (state.user.avatar || '').split('-')[0] === c.avatar;
+      var pic = c.avatar ? UI.avatar(c.avatar + '-' + col, state.user.nickname, 88) : (c.art && ADV_ART[c.art] ? advArt(c.art) : null);
+      body.replaceChildren(
+        h('div', { class: 'cal-hero cal-' + (c.type || 'tip') }, advDeco(day), h('div', { class: 'cal-hero-pic' }, pic), h('span', { class: 'cal-hero-day' }, String(day))),
+        h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:10px;align-items:flex-start' },
+          h('div', null, h('div', { class: 'label' }, day + ' December'), h('h2', { style: 'margin:4px 0 10px' }, c.title || 'Advent')),
+          c.lv ? cardFlags(function () { track('tip', 'advent-' + state.user.lang); draw(); }) : null),
+        adventText(c, lvOn),
+        c.quiz ? adventTask(lvOn, lvOn ? (c.ask_lv || c.ask || 'Izvēlies pareizo atbildi.') : (c.ask || 'Choose the right answer.'), adventQuiz(c.quiz, lvOn ? (c.after_lv || c.after) : c.after)) : null,
+        c.poem ? adventTask(lvOn, lvOn ? (c.ask_lv || c.ask) : c.ask, adventPoem(c.poem)) : null,
+        c.link === 'reminder' ? reminderCard() : null,
+        c.avatar && !have && !(state.advent && state.advent.preview) ? h('div', { class: 'row', style: 'margin-top:14px;justify-content:flex-end' }, h('button', { type: 'button', class: 'btn small', onclick: function () {
+          api('account/profile', { avatar: c.avatar + '-' + col }).then(function (r) { state.user = r.user; renderChrome('#/home'); UI.toast('Avatar saved'); draw(); }).catch(function (e) { UI.toast(e.message); });
+        } }, 'Use this avatar')) : null);
+    }
+    draw();
+    var m = UI.modal(body);
+    closeX(m);
+  }
+  // Every closed door (today's or a missed one) opens with its own practice of 10 questions, 7 or more right (teacher, 1 December)
+  var ADV_JOKES = [
+    'Santa checks his list twice. You only need a few questions.',
+    'Even reindeer warm up before they fly.',
+    'Snowmen cannot practise English. Lucky you, you can!',
+    'The present perfect is the perfect present.',
+    'Ho ho ho! How about some questions?',
+    'Cold outside? Warm up your grammar.',
+    'The elves are waiting. They are very impatient elves.',
+    'A few questions open the door. Easier than wrapping a present!'
+  ];
+  function doorPractiseButton(day, cls, label, after) {
+    var b = h('button', { type: 'button', class: cls, onclick: function () {
+      b.disabled = true;
+      api('session/start', { source: 'advent', day: day }).then(function (r) { if (after) after(); state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+        .catch(function (e) { b.disabled = false; UI.toast(e.message); });
+    } }, icon('bolt'), label);
+    return b;
+  }
+  function doorModal(d) {
+    var m;
+    m = UI.modal(h('div', { class: 'cal-missed' },
+      h('h2', null, 'Practise to unlock the door'),
+      h('p', null, ADV_JOKES[Math.floor(Math.random() * ADV_JOKES.length)]),
+      doorPractiseButton(d.day, 'btn', 'Practise', function () { m.close(); })));
+    closeX(m);
+  }
+  /** A big padlock that fills the door, with the day in its body; open = the shackle is lifted (teacher, 2 December). */
+  function advLock(day, open) {
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 40 44');
+    svg.setAttribute('class', 'cal-lock' + (open ? ' is-unlocked' : ''));
+    svg.setAttribute('aria-hidden', 'true');
+    svg.innerHTML = (open ? '<path d="M12 20V12a8 8 0 0 1 15.5-2.8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>'
+      : '<path d="M12 20V13a8 8 0 0 1 16 0v7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>') +
+      '<rect x="5" y="19" width="30" height="23" rx="5" fill="currentColor"/>' +
+      '<text x="20" y="35.5" text-anchor="middle" font-size="' + (day > 9 ? 13 : 14) + '" font-weight="800" class="cal-lock-num">' + day + '</text>';
+    return svg;
+  }
+  function adventCard(a) {
+    var card = h('div', { class: 'card pad-s cal-card' });
+    function draw(a) {
+      state.advent = a;
+      var td = a.today ? a.doors[a.today - 1] : null;
+      // any practice counts (teacher, 2 December): every 10 answers with 7 or more right open the next closed door
+      var left = a.next_door ? (a.pool && a.pool.need != null ? a.pool.need : (a.task_len || 10) - ((a.pool && a.pool.answers) || 0)) : 0;   // the last 10 answers count (teacher, 6 December)
+      var ready = a.doors.filter(function (d) { return !d.open && d.need === 0; }).map(function (d) { return d.day; });
+      var line = a.preview ? 'Teacher preview: every door is open, so you can check each day. Learners open them one by one.' : ready.length ? (ready.length === 1 ? 'Door ' + ready[0] + ' is unlocked. Press it to open it!' : 'Doors ' + ready.slice(0, -1).join(', ') + ' and ' + ready[ready.length - 1] + ' are unlocked. Press them to open them!')
+        : td ? (td.open ? (a.next_door ? 'Missed door ' + a.next_door + ' unlocks when 7 of your last 10 answers are right (at least ' + plural(left, 'more answer', 'more answers') + ').' : "Today's door is open. See you tomorrow!")
+          : (td.need === 0 ? "Today's door is ready. Open it!" : 'Practise anything: 7 right in your last 10 answers open today\'s door. At least ' + plural(left, 'more answer', 'more answers') + ' to go.'))
+        : 'Missed a door? Press it and practise ' + a.missed_cost + ' questions to open it.';
+      var grid = h('div', { class: 'cal-grid', role: 'list' }, a.doors.map(function (d) {
+        var cls = 'cal-door' + (d.open ? ' is-open' : (d.need === 0 ? ' is-ready' : (d.need === null ? ' is-future' : ' is-missed'))) + (d.day === a.today ? ' is-today' : '');
+        // a locked door shows a padlock, an unlocked one an open padlock (teacher, 2 December)
+        var inner = d.open && d.content && d.content.avatar ? UI.avatar(d.content.avatar + '-' + ((state.user.avatar || '').split('-')[1] || 'gold'), '', 28)
+          : (!d.open && d.need !== null ? advLock(d.day, d.need === 0) : h('span', { class: 'cal-num' }, String(d.day)));
+        return h('button', { type: 'button', role: 'listitem', class: cls, 'aria-label': d.day + ' December' + (d.open ? ', open' : (d.need === 0 ? ', unlocked, ready to open' : (d.need === null ? '' : ', locked'))), onclick: function () {
+          if (d.open) { adventDoorModal(d.day, d.content); return; }
+          if (d.need === null) { UI.toast('This door opens on ' + d.day + ' December.'); return; }
+          if (d.need > 0) { doorModal(d); return; }
+          if (window.Sound && Sound.jingle) Sound.jingle();   // called in the tap itself, so the browser lets the sound play (teacher, 2 December)
+          api('advent/open', { day: d.day }).then(function (r) { draw(r.state); adventDoorModal(d.day, r.door); }).catch(function (e) { UI.toast(e.message); });
+        } }, inner);
+      }));
+      card.replaceChildren(h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' },
+        h('div', null, h('b', { class: 'cal-title' }, 'Advent calendar'), h('div', { class: 'small cal-line' }, line)),
+        td && !td.open && td.need > 0 ? doorPractiseButton(td.day, 'btn small', 'Practise') : null), grid);
+    }
+    draw(a);
+    return card;
+  }
+  function tipCard(t) {
+    var lvOn = state.user.lang === 'lv';
+    var p = h('p', { class: 'small', style: 'margin:0' });
+    var btn = h('button', { type: 'button', class: 'linkbtn small' });
+    function draw() { p.textContent = lvOn ? t.lv : t.en; btn.textContent = lvOn ? 'English' : 'Latviski'; }
+    btn.onclick = function () { lvOn = !lvOn; track('tip', lvOn ? 'lv' : 'en'); draw(); };
+    draw();
+    return h('div', { class: 'card pad-s tip-card' }, h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' }, h('div', null, h('div', { class: 'label' }, 'Tip of the day'), p), btn));
+  }
+
+  /** A fixed task as the card shows it: the instruction small, the sentence below it, the given words lighter. */
+  function fbkTask(t) {
+    var q = t.q || '', m = PROMPT_SPLIT.exec(q), ins = m ? m[1] + '.' : q, ex = m ? m[2] : '';
+    if (t.kind === 'order' && t.tokens) { ins = q; ex = t.tokens.join(' / '); }
+    else if (!m && /_{3,}/.test(q)) { ins = ''; ex = q + (t.bank && t.bank.length ? ' (' + t.bank.join(' / ') + ')' : ''); }
+    var wb = /^([\s\S]*?)\s*(\([^()]*\/[^()]*\))\s*$/.exec(ex);
+    return h('div', { class: 'fbk-task' }, ins ? h('span', { class: 'fbk-ins' }, UI.rich(ins)) : null,
+      ex ? h('span', { class: 'fbk-ex' }, UI.rich(wb ? wb[1] : ex), wb ? [' ', h('span', { class: 'fbk-wb' }, wb[2])] : null) : null);
+  }
+
+  /** "Your report helped!" (teacher, 4 December): the learner who reported a task sees the corrected version and can try it;
+      "Not a problem" shows the right answer and why. One card for all of them. */
+  function reportNewsCard(rn) {
+    if (!rn || state.repLater) return null;
+    var fixed = rn.fixed || [], dis = rn.dismissed || [];
+    if (!fixed.length && !dis.length) return null;
+    var wrap = h('div', { class: 'fbk-wrap' });
+    var told = function (list) { var ids = []; list.forEach(function (x) { ids = ids.concat(x.reports); }); return api('report/told', { item_ids: ids }).catch(function () {}); };
+    if (fixed.length) {
+      var tasks = fixed.filter(function (f) { return f.task; });
+      var n = fixed.length, card = h('div', { class: 'card fbk' });
+      var tryBtn = tasks.length ? h('button', { class: 'btn', type: 'button', onclick: function () {
+        tryBtn.disabled = true;
+        api('session/start', { source: 'reported', items: tasks.map(function (f) { return f.task.id; }) }).then(function (r) {
+          told(fixed); state.sess = newSess(r.session, r.item); location.hash = '#/session';
+        }).catch(function (e) { tryBtn.disabled = false; UI.toast(e.message || 'Please try again.'); });
+      } }, tasks.length === 1 ? 'Try it' : 'Try all ' + tasks.length) : null;
+      card.append(h('h3', null, n === 1 ? '✅ Your report helped!' : '✅ Your reports helped!'),
+        h('p', null, n === 1 ? 'We fixed the task you reported.' : 'We fixed ' + n + ' tasks you reported.'),
+        tasks.length ? h('div', { class: 'fbk-list' }, tasks.slice(0, 5).map(function (f) { return fbkTask(f.task); })) : null,
+        h('div', { class: 'fbk-acts' }, tryBtn,
+          tasks.length ? h('button', { class: 'btn ghost', type: 'button', onclick: function () { state.repLater = true; card.remove(); } }, 'Later')
+            : h('button', { class: 'btn ghost', type: 'button', onclick: function () { told(fixed); card.remove(); } }, 'OK')));
+      wrap.append(card);
+    }
+    dis.slice(0, 3).forEach(function (x, i) {
+      var card = h('div', { class: 'card fbk no' },
+        h('h3', null, '💬 We checked the task you reported'),
+        h('p', null, 'It is correct as it is.'),
+        x.solved ? h('div', { class: 'fbk-task fbk-ok' }, h('span', { class: 'fbk-ex' }, UI.rich(x.solved))) : h('div', { class: 'fbk-task fbk-ok' }, h('span', { class: 'fbk-ex' }, UI.rich(x.q))),
+        x.why ? h('div', { class: 'fbk-why' }, h('b', null, 'Why: '), UI.rich(x.why)) : null,
+        h('div', { class: 'fbk-acts' }, h('button', { class: 'btn ghost', type: 'button', onclick: function () { told(i === 0 && dis.length > 3 ? dis.slice(3).concat([x]) : [x]); card.remove(); } }, 'OK')));
+      wrap.append(card);
+    });
+    return wrap;
+  }
+
   function viewHome() {
     if (state.user.role === 'teacher') { location.hash = '#/teacher'; return; }
-    Promise.all([refreshDash(), api('session/resume')]).then(function (r) {
-      var d = r[0], resume = r[1].resume;
+    Promise.all([refreshDash(), api('session/resume'), api('advent').catch(function () { return {}; })]).then(function (r) {
+      var d = r[0], resume = r[1].resume, adv = r[2] || {};
       var started = d.totals.answers > 0;
       var rep = d.placement && d.placement.report;
       var nodes = [];
@@ -562,6 +917,7 @@
             h('div', { class: 'small muted' }, 'Guest results moved over: ' + wl.answers + ' questions, ' + wl.xp + ' XP.')),
           h('button', { class: 'btn small', onclick: function (e) { state.welcome = null; e.target.closest('.card').remove(); } }, 'Great')));
       }
+      var rn = reportNewsCard(d.report_news); if (rn) nodes.push(rn);
       nodes.push(h('div', { class: 'hello' },
         h('div', { class: 'row', style: 'gap:12px;flex-wrap:nowrap' }, UI.avatar(state.user.avatar, state.user.nickname, 52),
           h('div', null, h('h1', { style: 'margin:0' }, (started ? 'Welcome back, ' : 'Welcome, ') + state.user.nickname),
@@ -587,7 +943,7 @@
             if (st) startPathStep(mainBtn, st, true); else { mainBtn.disabled = false; fallback.click(); }
           }).catch(function () { mainBtn.disabled = false; fallback.click(); });
         });
-        main = [h('h2', null, 'Ready to practise?'), h('p', { class: 'muted' }, 'Your next step, with a little review.'), mainBtn];
+        main = [h('h2', null, 'Ready to practise?'), mainBtn];   // less text (teacher, 1 December)
       }
       // an old level test (an earlier version, often too high): invite the learner to take it again (teacher, 16 November)
       var pst = d.placement_status;
@@ -608,10 +964,12 @@
       var strip = started ? h('div', { class: 'hero-stats' },
         feat('streak') ? h('span', null, icon('flame'), h('b', null, String(d.streak.current)), d.streak.current === 1 ? ' day' : ' days') : null,
         h('span', null, icon('bolt'), h('b', null, String(d.totals.xp)), ' XP'),
-        d.totals.accuracy === null ? null : h('span', null, icon('check'), h('b', null, d.totals.accuracy + '%'), ' correct')) : null;
+        (d.totals.accuracy === null || d.totals.answers < 30) ? null : h('span', null, icon('check'), h('b', null, d.totals.accuracy + '%'), ' correct')) : null;   // no % in the first days: it says little yet and can discourage (teacher, 1 December)
       var first = !started && !resume;   // the first visit: nothing else on the screen (teacher, 6 November)
       nodes.push(h('div', { class: 'card focus hero-card' + (first ? ' first-visit' : '') }, first ? null : cheer, main, strip, started ? levelScale(learnerLevel(d), rep) : null));
-      if (!first) nodes.push(links);
+      nodes.push(links);   // a new visitor can look around first (teacher, 1 December): the rest of Home shows on the first visit too
+      if (adv.advent) { var advEl = adventCard(adv.advent); nodes.push(advEl); if (state.goAdvent) { state.goAdvent = false; setTimeout(function () { advEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 200); } }   // December: the Advent calendar under the main card (teacher, 29 November)
+      if (adv.tip && !(adv.advent && adv.advent.today)) nodes.push(tipCard(adv.tip));   // a short tip about learning; in Advent the doors bring the tips
       var cb = d.comeback || { open: 0, fixed: 0 };
       if (cb.open > 0 || cb.review > 0) {   // open mistakes, or mistakes fixed a few days ago that are due for a check
         var n = Math.min(10, cb.open + (cb.review || 0));
@@ -622,16 +980,10 @@
             comebackButton('btn small fn-chance', 'Start'))));
       }
       if (started) nodes.push(pathCard());   // My learning path (teacher, 28 October)
-      var gb = (state.user.guest && !first) ? guestBanner() : null; if (gb) nodes.push(gb);   // Log in / Create account once something is done   // guests: Log in / Create account, side by side under the main things
+      var gb = state.user.guest ? guestBanner() : null; if (gb) nodes.push(gb);   // Log in / Create account once something is done   // guests: Log in / Create account, side by side under the main things
 
       var ic = started ? installCard(false) : null; if (ic) nodes.push(ic);
-      var nStarted = d.skills.filter(function (s) { return s.n > 0; }).length;
-      if (started) {   // progress above the topics (teacher, 27 October)
-        nodes.push(foldCard('progress', 'My progress', h('span', { class: 'fold-icons', 'aria-label': 'this week and thinking skills' }, icon('clock'), icon('up')), function () {
-          return h('div', { class: 'grid g2' }, h('div', null, h('h3', null, 'This week'), weekChart(d.week)), h('div', null, h('h3', null, 'Skills check'), catBars(d.cats)));
-        }));
-      }
-      if (started) nodes.push(foldCard('topics', 'Your topics', nStarted ? nStarted + ' started' : 'practise one topic at a time', function () { return topicsCard(d); }));
+      if (started) nodes.push(recentCard(d));   // My progress = the practices really done; the old charts and "Your topics" are gone (teacher, 7 December)
       show(h('div', { class: 'home' }, nodes));
       if (!resume && !state.welcome) welcomeBack(d);   // a greeting when they come back (teacher, 6 November)
     }).catch(fail);
@@ -655,7 +1007,8 @@
   /** Topics added lately (teacher, 3 November): a "New" group on the Topics page and a small label on their tiles for 45 days. */
   // 15 November (teacher, option A): the New group shows the new grammar points (state.meta.new_points, each with its own card and
   // practice of that point only) instead of these topics; the server sends a point only while it is new and has tasks
-  var NEW_TOPICS = { adv_present: '2026-11-22', adv_past: '2026-11-23', adv_perfect: '2026-11-23', adv_will: '2026-11-23', adv_can: '2026-11-23', adv_subj: '2026-11-23', adv_agree: '2026-11-23', adv_prep: '2026-11-23', adv_part: '2026-11-23', adv_order: '2026-11-23', active_passive: '2026-11-27' };   // the first C1 topic is also under New (teacher, 22 November)
+  var NEW_TOPICS = { adv_present: '2026-11-22', adv_past: '2026-11-23', adv_perfect: '2026-11-23', adv_will: '2026-11-23', adv_can: '2026-11-23', adv_subj: '2026-11-23', adv_agree: '2026-11-23', adv_prep: '2026-11-23', adv_part: '2026-11-23', adv_order: '2026-11-23', active_passive: '2026-11-27', adv_art_one: '2026-12-02', adv_art_gen: '2026-12-02', adv_art_names: '2026-12-02', adv_art_time: '2026-12-02' };   // the first C1 topic is also under New (teacher, 22 November)
+  function byNewest(a, b) { var x = NEW_TOPICS[a.id] || '', y = NEW_TOPICS[b.id] || ''; return x < y ? 1 : x > y ? -1 : byCard(a, b); }   // the newest topics first in New (teacher, 3 December)
   function isNewTopic(id) { var d = NEW_TOPICS[id]; return !!d && (Date.now() - Date.parse(d)) < 45 * 86400000; }
 
   /** A closed-by-default card for the things Home does not need to show all the time; opening it is remembered on this device. */
@@ -697,20 +1050,32 @@
         api('session/start', { mode: 'placement', length: len, source: 'placement' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; }).catch(fail);
       };
     }
-    var later = h('button', { type: 'button', class: 'skip-test' }, 'Skip the test');
-    later.addEventListener('click', function () {
-      later.disabled = true;
-      if (!known) { api('session/start', { mode: 'smart', length: 8, source: 'surprise' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; }).catch(function (e) { later.disabled = false; UI.toast(e.message); }); return; }   // "I don't know": the Tricky ones
-      api('path').then(function (p) {
-        var st = p.steps.find(function (x) { return x.id === p.current; });
-        if (st) startPathStep(later, st, true); else location.hash = '#/practice';
-      }).catch(fail);
-    });
     // less is more (teacher, 6 November): a title, three lengths, one way out
     function size(cls, name, mins, len) { return h('button', { type: 'button', class: 'test-size ' + cls, onclick: test(len) }, h('b', null, name), h('span', null, mins)); }
-    return [h('h2', null, 'Take the level test?'),
-      h('div', { class: 'test-sizes' }, size('ts-quick', 'Quick', '5 min', 12), size('ts-medium pulse', 'Medium', '10 min', 24), size('ts-full', 'Full', '18 min', 40)),
-      later];
+    function sizes(pulse) { return h('div', { class: 'test-sizes' }, size('ts-quick', 'Quick', '5 min', 12), size('ts-medium' + (pulse ? ' pulse' : ''), 'Medium', '10 min', 24), size('ts-full', 'Full', '18 min', 40)); }
+    if (!known) {
+      var later = h('button', { type: 'button', class: 'skip-test' }, 'Skip the test');
+      later.addEventListener('click', function () { later.disabled = true; startDiagnostic(later); });   // "I don't know" and no test: the diagnostic test without typing (teacher, 1 December)
+      return [h('h2', null, 'Take the level test?'), sizes(true), later];
+    }
+    // a level of their own: two clear choices, and each button says what it starts (teacher's tester, 3 December: "Skip the test"
+    // started 5 questions without saying so). The 5 questions are the first step of the path at that level.
+    var lv = sl === 'C1' ? 'C1' : sl;
+    var go = h('button', { type: 'button', class: 'test-size ts-medium pulse start-own' }, h('b', null, 'Start 5 questions at ' + lv), h('span', null, '2 min'));
+    go.addEventListener('click', function () {
+      go.disabled = true;
+      api('path').then(function (p) {
+        var st = p.steps.find(function (x) { return x.id === p.current; });
+        if (st) startPathStep(go, st, true, 5); else location.hash = '#/practice';
+      }).catch(fail);
+    });
+    var box = h('div');
+    var testBtn = h('button', { type: 'button', class: 'test-size ts-quick' }, h('b', null, 'Take a level test'), h('span', null, '5 to 18 min'));
+    testBtn.addEventListener('click', function () {
+      box.replaceChildren(h('div', { class: 'small', style: 'margin-top:14px;color:#F3EFE6' }, 'How long a test?'), sizes(false));
+    });
+    box.appendChild(testBtn);
+    return [h('h2', null, 'Where do you want to start?'), h('div', { class: 'test-sizes' }, go, box)];
   }
 
   // ───────── welcome back (teacher, 6 November) ─────────
@@ -751,10 +1116,10 @@
         short: ['A few days off is fine. Your habit is still here.', 'Rest days are part of it. Good to have you back.'],
         long: ['You built a strong habit before. It comes back quickly.', 'Welcome back to your rhythm. It was only waiting.'] },
       few: { next: ['Two days in a row. Your rhythm is getting stronger.'],
-        short: ["A few times a week, week after week. That's a rhythm that lasts.", 'Right on rhythm. Days off are part of the plan.', 'Regular beats often. You are doing it right.'],
+        short: ["A few times a week, week after week. That's a rhythm that lasts.", 'Right on rhythm. Days off are part of the plan.', 'Regular practice works best. You are doing it right.'],
         long: ['Life gets busy. Your rhythm is easy to pick up again.', 'A longer break this time. Your rhythm will be back in no time.'] },
       weekly: { next: ['Back the next day? A bonus visit.'],
-        short: ['Back on your rhythm. Regular beats often.'],
+        short: ['Back on your rhythm. Regular practice works best.'],
         long: ['Right on time. Your rhythm works.', "You come back again and again. That's what counts."] },
       irregular: { next: ['Back again! A regular moment in your day makes it even easier.'],
         short: ['Good to see you again. Practice is easiest when it has its own moment in your day.', 'You came back. A favourite time of day can make it a habit.'],
@@ -776,7 +1141,7 @@
     var list = r[gap === 1 ? 'next' : (gap <= 4 ? 'short' : 'long')]; if (!list || !list.length) return null;
     var i = Math.floor(Math.random() * list.length); return { text: list[i], key: rhythm + ':' + (gap === 1 ? 'next' : (gap <= 4 ? 'short' : 'long')) + i };
   }
-  var WELCOME_ICON = { second: '👋', third: '🔥', nextday: '🌱', long: '☕', short: '🙂', gap2: '🪑', gap3: '🧭', week: '🔦', weeks: '🥲', month: '🪟' };
+  var WELCOME_ICON = { second: '👋', third: '🔥', nextday: '🌱', long: '☕', short: '🙂', gap2: '👋', gap3: '👋', week: '👋', weeks: '👋', month: '👋' };   // one picture for every line of the group: a chair fitted only one of them (teacher, 6 December)
   var WELCOME_BTN = { b: ['Happy to be back', "I'm ready", 'Challenge me', "Let's go", 'Continue'], a: ["I'm ready", "Let's go", 'Continue'] };
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } return null; }
   // When: each time the app is opened, and each time it comes back from the background after 30 minutes or more (an app or a tab
@@ -825,8 +1190,21 @@
     ok.onclick = function () { track('welcome_ok', kase); m.close(); };
   }
 
+  /** Neither a level of their own nor a level test (teacher, 1 December): a medium-long test without typing, from A2 up,
+      different topics, the most common stumbling blocks first. It gives a level, so the next practice fits. */
+  function startDiagnostic(btn) {
+    if (btn) btn.disabled = true;
+    api('session/start', { mode: 'placement', length: 24, source: 'diagnostic' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+      .catch(function (e) { if (btn) btn.disabled = false; UI.toast(e.message); });
+  }
+  function needsDiagnostic() {
+    var u = state.user, d = state.dash;
+    if (!u || u.role === 'teacher' || (u.self_level && u.self_level !== 'unknown')) return false;
+    return !!d && !(d.placement && d.placement.report) && !(d.totals && d.totals.answers > 0);
+  }
   function surpriseButton(cls, label) {
     var b = h('button', { class: cls, type: 'button', onclick: function () {
+      if (needsDiagnostic()) { startDiagnostic(b); return; }
       b.disabled = true;
       api('session/start', { mode: 'smart', length: 12, source: 'surprise' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
         .catch(function (e) { b.disabled = false; UI.toast(e.message); });
@@ -835,10 +1213,10 @@
   }
 
   /** "Second Chance": the learner's own open mistakes, each one met again as a similar question. */
-  function comebackButton(cls, label) {
+  function comebackButton(cls, label, skills) {
     var b = h('button', { class: cls, type: 'button', onclick: function () {
       b.disabled = true;
-      api('session/start', { mode: 'comeback', source: 'second_chance' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+      api('session/start', skills ? { mode: 'comeback', source: 'second_chance', skills: skills } : { mode: 'comeback', source: 'second_chance' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
         .catch(function (e) { b.disabled = false; UI.toast(e.message); });
     } }, icon('refresh'), label || 'Start');
     return b;
@@ -881,6 +1259,37 @@
         h('div', { class: 'meter' }, h('i', { style: 'width:' + (v ? pct(v.correct, v.n) : 0) + '%' })),
         h('span', { class: 'vl' }, v ? pct(v.correct, v.n) + '%' : '–'));
     }));
+  }
+
+  /** My earlier practices on Home: the last three, each with its score; the whole list on its own page. */
+  function recentCard(d) {
+    var wk = d && d.week && d.week.length ? weekDays(d.week) : null;
+    var list = h('div', { class: 'hist-list' }, loading());
+    api('history', undefined, { page: 0 }).then(function (r) {
+      var rows = r.sessions.slice(0, 3).map(function (x) {
+        return h('a', { class: 'hist-row', href: '#/history/' + x.id },
+          h('div', null, h('b', null, histName(x)), h('div', { class: 'hist-when' }, histDate(x.at))),
+          h('span', { class: 'hist-score' + (x.correct * 10 >= x.n * 7 ? ' ok' : '') }, x.correct + '/' + x.n));
+      });
+      list.replaceChildren.apply(list, rows.length ? rows : [h('p', { class: 'muted' }, 'No practice yet.')]);
+    }).catch(function () { list.replaceChildren(); });
+    return h('div', { class: 'card' }, h('div', { class: 'row between', style: 'align-items:baseline' }, h('h2', { style: 'margin:0' }, 'My progress'), h('a', { href: '#/history' }, 'See all')), wk, list);
+  }
+
+  /** The last 7 days at the top of My progress (teacher, 7 December, option B): a gold tick on the days practised,
+   *  a cup of tea on the others, the day's short name under each, today with a dashed frame until something is done. */
+  var TEA = '<path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3c0 1.5 1.2 1.5 1.2 3M11.5 3c0 1.5 1.2 1.5 1.2 3"/>';
+  function wkIcon(path) { var x = document.createElement('span'); x.className = 'wk-ic'; x.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + path + '</svg>'; return x; }
+  function weekDays(week) {
+    var today = week[week.length - 1].day, n = week.filter(function (w) { return w.answers > 0; }).length;
+    return h('div', { class: 'wk' }, h('div', { class: 'wk-head' }, h('b', null, 'This week'), h('span', { class: 'muted small' }, n + ' of 7 days')),
+      h('div', { class: 'wk-row' }, week.map(function (w) {
+        var dt = new Date(w.day + 'T12:00:00'), done = w.answers > 0, isT = w.day === today, st = done ? 'done' : (isT ? 'open' : 'rest');
+        // under each day only its short name, no minutes and no "rest" (teacher, 7 December); today in bold
+        return h('div', { class: 'wk-day wk-' + st + (isT ? ' wk-today' : ''), title: dt.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'short' }) + (done ? ' · ' + Math.max(1, Math.round(w.seconds / 60)) + ' min' : '') },
+          h('span', { class: 'wk-dot' }, done ? wkIcon('<path d="m5 12 5 5 9-10"/>') : st === 'rest' ? wkIcon(TEA) : null),
+          h('span', { class: 'wk-lbl' }, dt.toLocaleDateString('en-GB', { weekday: 'short' }).slice(0, 2)));
+      })));
   }
 
   /** "Your topics" on Home: fold-away areas, only the topics in reach, a link for the rest. */
@@ -930,8 +1339,8 @@
 
   // ───────── teacher: does slip-or-gap / locked-in work? numbers only ─────────
   /** Usage (teacher, 28 October; docs/USAGE.md): how learners start sessions and what they open and press. */
-  var SOURCE_NAMES = { placement: 'Level test', path: 'My learning path: a step', path_check: 'My learning path: quick check', surprise: 'Surprise me',
-    second_chance: 'Second Chance', home_topic: 'Home: a topic', practice_page: 'Practice page: chosen topics', rule_card: 'Rule card: Practise button', unknown: 'Practice (before 28 October)' };
+  var SOURCE_NAMES = { history: 'My earlier practices: Try it', advent_more: 'Advent: a few more for the door', placement: 'Level test', path: 'My learning path: a step', path_check: 'My learning path: quick check', surprise: 'Surprise me',
+    second_chance: 'Second Chance', home_topic: 'Home: a topic', practice_page: 'Practice page: chosen topics', rule_card: 'Rule card: Practise button', reported: 'Card: tasks I reported, fixed', unknown: 'Practice (before 28 October)' };
   function viewUsage(days) {
     days = days || 30;
     api('teacher/usage', undefined, { days: days }).then(function (u) {
@@ -1042,7 +1451,7 @@
     var det = h('details', { class: 'rep-list' }, h('summary', null, g.count + (g.count === 1 ? ' report' : ' reports') + (g.likes ? ' · 👍 ' + g.likes : '')),
       h('ul', null, g.reports.map(function (x) {
         return h('li', null, reporterNodes(x), ' · ', UI.fmtAgo(x.at),
-          x.answer ? h('div', { class: 'small' }, 'Answered: “', x.answer, '” ', x.correct === 1 ? '(marked right)' : '(marked wrong)') : null,
+          x.answer ? h('div', { class: 'small' }, 'Answered: “', x.answer, '” ', x.correct === 1 ? '(marked right)' : '(marked wrong)') : h('div', { class: 'small muted' }, 'Reported before answering (placement test), no answer given after.'),
           x.comment ? h('div', { class: 'small' }, '“', x.comment, '”') : null);
       })));
     var label = { 'new': 'New', seen: 'Seen', fixed: 'Fixed', dismissed: 'Not a problem' }[st] || st;
@@ -1051,7 +1460,10 @@
       h('div', { class: 'small', style: 'margin-top:8px' }, h('b', null, 'Reported by: '),
         g.reports.map(function (x, i) { return [i ? ', ' : null, reporterNodes(x)]; })),
       det,
-      (st === 'new' || st === 'seen') ? h('div', { class: 'small muted', style: 'margin-top:8px' }, 'Paused: not shown to learners until you decide.') : null,
+      g.corrected ? h('div', { class: 'rep-now' }, h('div', { class: 'small', style: 'margin-bottom:6px' }, h('b', null, 'Already corrected. '),
+          g.corrected.same ? 'The task above is the corrected version. Press Mark fixed.' : 'The new version below is live. Press Mark fixed.'),
+        g.corrected.same ? null : taskHead(g.corrected)) : null,
+      (st === 'new' || st === 'seen') && !g.corrected ? h('div', { class: 'small muted', style: 'margin-top:8px' }, 'Paused: not shown to learners until you decide.') : null,
       h('div', { class: 'row', style: 'margin-top:12px' },
         (st === 'fixed' || st === 'dismissed')
           ? h('button', { class: 'btn ghost small', onclick: function () { setStatus('new'); } }, 'Reopen')
@@ -1073,7 +1485,7 @@
           var t = g.task;
           return [(i + 1) + '. ' + t.id + ' · ' + (t.skill || '') + ' · ' + (t.level || '') + ' · ' + (t.kind || ''), 'Task: ' + (t.q || ''),
             t.key ? (t.options ? 'Correct: ' : 'Accepted: ') + t.key : null, t.options ? 'Wrong options: ' + t.options.join(' | ') : null,
-            g.reports.map(function (x) { return '- ' + (x.answer ? 'Answered "' + x.answer + '" ' + (x.correct === 1 ? '(marked right)' : '(marked wrong)') : '') + (x.comment ? ' Comment: "' + x.comment + '"' : ''); }).join('\n')].filter(Boolean).join('\n');
+            g.reports.map(function (x) { return '- ' + (x.answer ? 'Answered "' + x.answer + '" ' + (x.correct === 1 ? '(marked right)' : '(marked wrong)') : 'Reported before answering, no answer') + (x.comment ? ' Comment: "' + x.comment + '"' : ''); }).join('\n')].filter(Boolean).join('\n');
         }).join('\n\n');
         (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function () { UI.toast('Copied ' + plural(r.groups.length, 'report', 'reports') + '. Paste it into the chat.'); })
           .catch(function () { var ta = h('textarea', { style: 'width:100%;height:240px' }); ta.value = txt; UI.modal(h('div', null, h('h2', null, 'Copy this text'), ta)); ta.select(); });
@@ -1208,7 +1620,10 @@
     var FULL = state.meta.full_levels, COUNT = state.meta.level_counts, SKC = state.meta.skill_counts || {};
     var LEVEL_NAMES = { A1: 'Elementary', A2: 'Pre-intermediate', B1: 'Intermediate', B2: 'Upper-intermediate', C1: 'Advanced', C2: 'Proficient' };
     function full(l) { return String(l || '').slice(0, 2); }
-    var guess = full(learnerLevel(d) || 'A2.1');   // My level (from the answers; the level test only as the start), so an old test that was too high does not decide (16 November)
+    // the level the learner gave counts until the answers say more (teacher's tester, 3 December: B1 chosen, Topics showed A2 after 10 answers)
+    var sl = state.user && state.user.self_level, ln = d.level_now;
+    var own = /^(A2|B1|B2|C1)$/.test(sl || '') && !(d.placement && d.placement.report) && (!ln || (ln.from === 'answers' && ln.n < 15)) ? sl : null;
+    var guess = full(own || learnerLevel(d) || 'A2.1');   // My level (from the answers; the level test only as the start), so an old test that was too high does not decide (16 November)
     var levels = {}; levels[(pre && pre.level) ? full(pre.level) : (COUNT[guess] ? guess : 'A2')] = true;
     var selected = {};
     (pre ? pre.skills : []).forEach(function (s) { selected[s] = true; });
@@ -1225,7 +1640,7 @@
     var openMap = {};   // areas start closed, except the ones with chosen topics
     function group(area) {
       // the New group shows new topics at every level (a C1 topic was hidden at the learner's B2; teacher, 4 November)
-      var list = state.meta.skills.filter(function (s) { return area.id === '_new' ? (isNewTopic(s.id) && countAt(s) > 0) : (inArea(s, area.id) && countAt(s) > 0); }).sort(byCard);
+      var list = state.meta.skills.filter(function (s) { return area.id === '_new' ? (isNewTopic(s.id) && countAt(s) > 0) : (inArea(s, area.id) && countAt(s) > 0); }).sort(area.id === '_new' ? byNewest : byCard);
       if (!list.length) return null;
       var n = list.filter(function (s) { return selected[s.id]; }).length;
       var det = h('details', { class: 'picker-group', open: (area.id in openMap) ? openMap[area.id] : (n > 0 || area.id === '_new') },
@@ -1253,7 +1668,7 @@
       // only the points of the chosen level (A2 / B1 / B2; a point's levels are A2.1, A2.2 …), closed until opened (teacher, 16 November)
       var ch = chosenLevels();
       var here = all.filter(function (p) { return (p.levels || []).some(function (l) { return ch.indexOf(full(l)) >= 0; }); });
-      var topics = state.meta.skills.filter(function (s) { return isNewTopic(s.id) && countAt(s) > 0; });   // new topics only at the chosen level: C1 topics only when C1 is chosen (teacher, 23 November)
+      var topics = state.meta.skills.filter(function (s) { return isNewTopic(s.id) && countAt(s) > 0; }).sort(byNewest);   // new topics only at the chosen level: C1 topics only when C1 is chosen (teacher, 23 November)
       if (!here.length && !topics.length) return null;
       var det = h('details', { class: 'picker-group', open: ('_new' in openMap) ? openMap._new : false },
         h('summary', null, h('span', { class: 'h3' }, 'New'), h('span', { class: 'pill', style: 'margin-left:8px' }, String(here.length + topics.length))),
@@ -1333,7 +1748,7 @@
     var it = rev ? rev.item : S.item, ses = S.session;
     var answerGetter, canSubmit = function () { return false; };
     var submit = h('button', { class: 'btn checkbtn', disabled: true }, 'Check');
-    var skipBtn = h('button', { type: 'button', class: 'btn ghost skipbtn' }, 'Skip');   // "I don't know": no guessing, no XP; the topic comes back in Second Chance (teacher, 27 October)
+    var skipBtn = h('button', { type: 'button', class: 'btn ghost skipbtn' }, ses.mode === 'placement' ? "I don't know" : 'Skip');   // the level test too (teacher, 1 December)   // "I don't know": no guessing, no XP; the topic comes back in Second Chance (teacher, 27 October)
     var area = h('div');
     var qEl = h('div', { class: 'q' });
     var inputs = [];
@@ -1472,7 +1887,7 @@
       metaTags.hidden = false;   // the answer is in: now the topic may be named
       var tips = (good && res.notes) ? res.notes : [];
       // rule reminder = a question-mark button and the flags beside it: a flag opens the rule (and the whole explanation) in that language (teacher, 27 October)
-      fb.appendChild(h('h3', { class: res.skipped ? 'skipped' : null }, icon(good ? 'check' : res.skipped ? 'arrow' : 'cross'), res.skipped ? (lv ? 'Izlaists – lūk, atbilde' : 'Skipped – here is the answer') : it.kind === 'write' ? (good ? (lv ? 'Vajadzīgā forma ir' : 'The form you need is there') : (lv ? 'Pārbaudi uzdevuma prasības' : 'Check the task rules')) : (good ? (tips.length ? (lv ? 'Pareizi – ar nelielu rakstības padomu' : 'Correct – with a small spelling tip') : cheers[lastCheer = (lastCheer === null ? Math.floor(Math.random() * cheers.length) : lastCheer)]) : (res.near ? (lv ? 'Gandrīz – pārbaudi vienu vārdu' : 'Almost – one word to check') : (lv ? 'Ne gluži' : 'Not quite'))),
+      fb.appendChild(h('h3', { class: res.skipped ? 'skipped' : null }, icon(good ? 'check' : res.skipped ? 'arrow' : 'cross'), res.skipped ? (lv ? (ses.mode === 'placement' ? 'Nekas – lūk, atbilde' : 'Izlaists – lūk, atbilde') : (ses.mode === 'placement' ? 'No problem – here is the answer' : 'Skipped – here is the answer')) : it.kind === 'write' ? (good ? (lv ? 'Vajadzīgā forma ir' : 'The form you need is there') : (lv ? 'Pārbaudi uzdevuma prasības' : 'Check the task rules')) : (good ? (tips.length ? (lv ? 'Pareizi – ar nelielu rakstības padomu' : 'Correct – with a small spelling tip') : cheers[lastCheer = (lastCheer === null ? Math.floor(Math.random() * cheers.length) : lastCheer)]) : (res.near ? (lv ? 'Gandrīz – pārbaudi vienu vārdu' : 'Almost – one word to check') : (lv ? 'Ne gluži' : 'Not quite'))),
         res.xp ? h('span', { class: 'pill xp xp-' + (res.xp >= 20 ? 4 : res.xp >= 14 ? 3 : res.xp >= 10 ? 2 : 1), style: 'margin-left:auto' }, '+' + res.xp + ' XP') : null));
 
       if (first && !reviewing) state.wrongRun = good ? 0 : (state.wrongRun || 0) + (res.skipped ? 0 : 1);
@@ -1666,7 +2081,7 @@
         h('h1', { class: 'sr' }, 'Question ' + (at + 1)),
         h('div', { class: 'meta' }, metaTags, taskIdEl, ses.mode === 'placement' ? reportBtn : null,
           ses.mode === 'placement' ? null : h('button', { type: 'button', class: 'task-rule', 'aria-label': 'Rule card', title: 'Rule card', onclick: function () { cardOpened = true; var np = (state.meta.new_points || []).find(function (p) { return p.id === it.point; }); if (np) pointModal(np, true); else rulesModal(it.skill, true); } }, '?')),   // the rule card during a task (teacher, 2 November); noted with the answer for the research   // elsewhere 👍 / 👎 under the feedback (teacher, 30 October)
-        it.talk && window.Cast ? Cast.talk(it.talk.who, it.talk.says) : null, qEl, area, h('div', { class: 'actbar' }, ses.mode === 'placement' || rev ? h('span') : skipBtn, submit), feedback)));   // Skip under the left thumb, Check under the right (teacher, 5 November)
+        it.talk && window.Cast ? Cast.talk(it.talk.who, it.talk.says) : null, qEl, area, h('div', { class: 'actbar' }, rev ? h('span') : skipBtn, submit), feedback)));   // Skip under the left thumb, Check under the right (teacher, 5 November)
     if (rev) {   // an answered task: put the answer back, lock it and show the feedback again
       var a = rev.ans;
       if (it.kind === 'mcq') area.querySelectorAll('input[type=radio]').forEach(function (r) { if (r.value === a) { r.checked = true; chosen = a; } });
@@ -1921,8 +2336,60 @@
     var s = state.lastSummary;
     if (!s) { location.hash = '#/home'; return; }
     if (s.mode === 'placement') return summaryPlacement(s);   // the level test result is shown first, undisturbed: the invitation to make an account comes after a practice (teacher, 11 November)
-    setTimeout(function () { if (location.hash === '#/summary') guestInvite(false); }, 700);
-    var nodes = [];
+    var advUnlock = (s.advent_doors || []).length || (s.advent_door && s.advent_door.open);
+    if (!advUnlock) setTimeout(function () { if (location.hash === '#/summary') guestInvite(false); }, 700);   // the door popup comes first (teacher, 2 December)
+    var nodes = [], advNodes = [];
+    // a practice that unlocks a door (the door's own practice or any other, teacher 2 December): a popup, then the learner opens it in the calendar
+    var unlockedNow = (s.advent_doors || []).concat(s.advent_door && s.advent_door.open ? [s.advent_door] : []);
+    if (s.advent_door && !s.advent_door.open) {
+      var ad = s.advent_door, again = null;
+      again = h('button', { type: 'button', class: 'btn small', onclick: function () {
+        again.disabled = true;
+        api('session/start', { source: 'advent', day: ad.day }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+          .catch(function (e) { again.disabled = false; UI.toast(e.message); });
+      } }, 'Try again');
+      advNodes.push(h('div', { class: 'card pad-s cal-card', style: 'margin-bottom:16px' }, h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' },
+        h('div', null, h('b', { class: 'cal-title' }, 'Door ' + ad.day + ' is still locked'),
+          h('div', { class: 'small cal-line' }, 'You got ' + ad.correct + ' of 10 right. You need ' + ad.pass + '.')), again)));
+    }
+    // Advent: what the last 10 answers still need, and "Do 3 more" (teacher, 6 December)
+    if (!unlockedNow.length && !s.advent_door && s.advent_left && s.advent_left.need > 0) {
+      var al = s.advent_left, more = null;
+      more = h('button', { type: 'button', class: 'btn small', style: 'white-space:nowrap', onclick: function () {
+        more.disabled = true;
+        api('session/start', { mode: 'practice', skills: al.skills || [], level: al.level, length: al.need, source: 'advent_more' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+          .catch(function (e) { more.disabled = false; UI.toast(e.message); });
+      } }, 'Do ' + al.need + ' more');
+      var alLine = al.answers >= al.len ? 'Your last ' + al.len + ' answers: ' + al.correct + ' right. You need ' + al.pass + '.'
+        : 'Answers so far: ' + al.answers + ', ' + al.correct + ' right. ' + al.pass + ' of ' + al.len + ' right open the door.';
+      advNodes.push(h('div', { class: 'card pad-s cal-card', style: 'margin-bottom:16px' }, h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' },
+        h('div', null, h('b', { class: 'cal-title' }, (al.today ? "Today's door" : 'Door ' + al.day) + ': almost there'),
+          h('div', { class: 'small cal-line' }, alLine)), more)));
+    }
+    if (unlockedNow.length) {
+      var days = unlockedNow.map(function (d) { return d.day; });
+      var doorWord = days.length === 1 ? 'door ' + days[0] : 'doors ' + days.join(' and ');
+      var toCal = function () { state.goAdvent = true; location.hash = '#/home'; };
+      advNodes.push(h('div', { class: 'card pad-s cal-card', style: 'margin-bottom:16px' }, h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' },
+        h('div', null, h('b', { class: 'cal-title' }, 'You unlocked ' + doorWord + '!'),
+          h('div', { class: 'small cal-line' }, 'Open it in the Advent calendar.')),
+        h('button', { type: 'button', class: 'btn small', style: 'white-space:nowrap', onclick: toCal }, 'Advent calendar'))));
+      // "Congratulations" as a notice at the bottom that leaves the result free (teacher's tester, 3 December: the popup covered it)
+      if (!s.adventShown) {
+        s.adventShown = true;
+        setTimeout(function () {
+          if (location.hash !== '#/summary') return;
+          var old = document.querySelector('.cal-notice'); if (old) old.remove();
+          var note = h('div', { class: 'cal-notice', role: 'status' },
+            h('span', { class: 'cal-notice-pic' }, icon('unlock')),
+            h('div', { class: 'cal-notice-txt' }, h('b', null, 'Congratulations!'), h('span', null, ' You have unlocked ' + doorWord + '.')),
+            h('button', { type: 'button', class: 'btn small', onclick: function () { note.remove(); toCal(); } }, 'Advent calendar'),
+            h('button', { type: 'button', class: 'cal-notice-x', 'aria-label': 'Close', onclick: function () { note.remove(); } }, '×'));
+          document.body.appendChild(note);
+          window.addEventListener('hashchange', function rm() { note.remove(); window.removeEventListener('hashchange', rm); });
+        }, 600);
+      }
+    }
     var fixed = s.fixed || 0;
     var headline = s.comeback
       ? (fixed ? 'Great job! ' + plural(fixed, 'mistake', 'mistakes') + ' fixed.' : (s.accuracy === 100 ? 'Great job! Checked again and still right.' : 'Good try. Keep practising these.'))
@@ -1935,20 +2402,47 @@
     if (s.fixed_total && s.fixed_total > fixed) wins.push(h('li', null, icon('flame'), 'Fixed so far: ' + s.fixed_total));
     var fixedList = (s.fixed_list || []).length ? h('details', { class: 'fixed-list' }, h('summary', null, 'Fixed today: ' + s.fixed_list.length),   // which mistakes (teacher, 16 November)
       h('ul', { class: 'clean' }, s.fixed_list.map(function (f) { return h('li', null, h('span', { class: 'small muted' }, f.skill + ': '), UI.rich(f.text)); }))) : null;
+    // what to repeat comes first (teacher's tester, 3 December: "Still to fix: 1" did not say it was one mistake to practise again)
+    var here = s.comeback ? 0 : (s.open_here || 0), other = Math.max(0, (s.open_after || 0) - here), repeatBox = null;
+    if (!s.bonus && (here || s.open_after)) {
+      var practised = (s.by_skill || []).map(function (k) { return k.id; }), one = practised.length === 1;
+      repeatBox = h('div', { class: 'repeat-box' },
+        here ? h('div', null,
+          s.open_here_q ? comebackButton('btn repeat-btn', (one ? 'Practise this rule again (' : 'Practise these rules again (') + plural(s.open_here_q, 'question', 'questions') + ')', practised) : null,
+          h('div', { class: 'small muted', style: s.open_here_q ? 'margin-top:6px' : '' }, (here === 1 ? 'One mistake' : here + ' mistakes') + (one ? ' on this rule ' : ' on these rules ') + (here === 1 ? 'is' : 'are') + ' waiting to be fixed.'
+            + (s.open_here_q ? (one ? ' You get new sentences on the same rule.' : ' You get new sentences on the same rules.') : (here === 1 ? ' It comes' : ' They come') + ' back tomorrow in Second Chance.'))) : null,
+        other ? h('p', { class: 'row', style: 'gap:12px;margin:' + (here ? '12px' : '0') + ' 0 0' },
+          h('span', { class: 'small muted' }, (here ? 'Other topics: ' : 'Mistakes still to fix: ') + plural(other, 'mistake', 'mistakes') + ' in Second Chance.'),
+          comebackButton('btn small ghost fn-chance', 'Second Chance')) : null);
+    }
     nodes.push(h('div', { class: 'card', style: 'margin-bottom:16px' },
       h('div', { class: 'label' }, s.comeback ? 'Second Chance' : 'Practice finished'), h('h1', null, headline),
+      repeatBox,
       h('p', { class: 'quip' }, quip(s.accuracy)),
       wins.length ? h('ul', { class: 'clean wins' }, wins) : null,
       fixedList,
       (s.comeback || fixed) ? h('p', { class: 'today' }, h('b', null, 'Today: '), plural(fixed, 'mistake', 'mistakes') + ' fixed', s.locked ? ', ' + s.locked + ' checked again' : '', s.next_topic ? [' · ', h('b', null, 'Next time: '), s.next_topic] : (s.open_after ? ' · more mistakes are waiting' : s.review_due ? ' · another earlier mistake is ready to check again' : ' · no open mistakes right now')) : null,
       s.bonus ? bonusCard(s) : null,
-      (s.open_after && !s.bonus) ? h('p', { class: 'row', style: 'gap:12px' }, h('span', { class: 'small muted' }, 'Still to fix: ' + s.open_after), comebackButton('btn small fn-chance', 'Second Chance')) : null,
       h('div', { class: 'grid g3' },
         h('div', null, h('div', { class: 'big' }, s.correct + '/' + s.n), h('div', { class: 'muted small' }, 'correct')),
         h('div', null, h('div', { class: 'big' }, '+' + s.xp), h('div', { class: 'muted small' }, 'XP points')),
         h('div', null, h('div', { class: 'big' }, s.accuracy + '%'), h('div', { class: 'muted small' }, 'accuracy')))));
     var ps = s.pathStep;
     if (!ps) try { var q = JSON.parse(localStorage.getItem('ef_pathstep') || 'null'); if (q && q.sid == s.session_id) ps = q.step; } catch (e) {}
+    // the wrong answers of this practice, to look at again (teacher's tester, 3 December)
+    var wl = s.wrong_list || [];
+    if (wl.length) {
+      var lvw = state.user.lang === 'lv';
+      nodes.push(h('details', { class: 'card wrong-review', style: 'margin-bottom:16px' },
+        h('summary', null, h('b', null, 'Your wrong answers (' + wl.length + ')'), h('span', { class: 'small muted' }, ' · look at them again')),
+        h('ol', { class: 'wrong-list' }, wl.map(function (w) {
+          return h('li', null, h('div', { class: 'wl-q' }, UI.rich(w.q)),
+            h('div', { class: 'wl-given' }, h('span', { class: 'small muted' }, 'You: '), w.given ? UI.rich(w.given) : h('i', null, 'skipped')),
+            h('div', { class: 'wl-show' }, h('span', { class: 'small muted' }, 'Answer: '), UI.rich(w.show)),
+            (lvw && w.why_lv) || w.why ? h('div', { class: 'wl-why small' }, UI.rich(lvw && w.why_lv ? w.why_lv : w.why)) : null);
+        }))));
+    }
+    nodes = nodes.concat(advNodes);   // the Advent card after the result, not over it (teacher's tester, 3 December)
     if (!s.comeback) nodes.push(nextActions(s, ps));   // one clear choice (teacher, 3 November): try again / try harder / next topic
     nodes.push(h('div', { class: 'card summary-cheer' }, funLine(s.accuracy >= 80, false, 'same')));
     nodes.push(reminderCard());
@@ -1958,7 +2452,9 @@
 
   /** A short, light line about the result (teacher, 3 November: earned dopamine and a bit of humour). */
   function quip(acc) {
-    var L = acc >= 90 ? ['Your grammar is showing off.', 'Murphy would be proud.', 'Flawless. Suspiciously flawless.', 'That was a grammar victory lap.']
+    // "Flawless" only for a result with no mistakes (teacher's tester, 3 December: it showed at 18/20)
+    var L = acc >= 100 ? ['Flawless. Suspiciously flawless.', 'Not a single mistake. Your grammar is showing off.', 'That was a grammar victory lap.']
+      : acc >= 90 ? ['Murphy would be proud.', 'Very nearly perfect. Look at the one or two that got away.', 'Strong work. Just a couple to look at again.']
       : acc >= 75 ? ['Solid work. Your brain did push-ups.', 'Nearly perfect. Nearly is the fun part.', 'Good stuff. A few rules are still negotiating.']
       : acc >= 50 ? ['Halfway there, and halfway is a real place.', 'Mistakes today, muscles tomorrow.', 'Your brain is rewiring. It makes a little noise.']
       : ['Tough round. That is how brains grow.', 'Every mistake here is one you will not make later.', 'Grammar 1, you 0. Rematch?'];
@@ -2126,7 +2622,7 @@
     ind_polite: 'Could you tell me where the cake **is**?', ind_advanced: "I don't know **what to say**.",
     used_to: 'I **used to** read books. Now I read comments.', articles: '**An** elephant walked into **a** café.',
     quantity: "There's **not enough** coffee in this world.", relative_clauses: 'I have a friend **who** talks to plants.',
-    time_clauses: "I'll call you **when** I **wake up**.", adv_present: "I **love** my job. I**'m** just not **loving** this Monday.", adv_past: "I **had planned** a healthy dinner. Then I **walked** past the bakery.", adv_perfect: "It's only Tuesday, and I**'ve** already **spent** my weekly budget.", adv_will: "My laptop **won't** switch on. It **will** always do this before a deadline.", adv_can: "The diet starts on Monday. Today I **might as well** finish the cake.", adv_subj: "My cat **insists** that breakfast **be** served at five.", adv_agree: "The number of unread emails **has** reached 2,000. Each of them **says** 'urgent'.", adv_prep: "This is the meeting **in which** nothing was decided.", adv_part: "**Having eaten** the whole pizza, I started my diet.", adv_order: "**Never have I** regretted a nap.", active_passive: "The cookies **were eaten**. Nobody **ate** them, of course.", question_tags: "You love grammar, **don't you**?",
+    time_clauses: "I'll call you **when** I **wake up**.", adv_present: "I **love** my job. I**'m** just not **loving** this Monday.", adv_past: "I **had planned** a healthy dinner. Then I **walked** past the bakery.", adv_perfect: "It's only Tuesday, and I**'ve** already **spent** my weekly budget.", adv_will: "My laptop **won't** switch on. It **will** always do this before a deadline.", adv_can: "The diet starts on Monday. Today I **might as well** finish the cake.", adv_subj: "My cat **insists** that breakfast **be** served at five.", adv_agree: "The number of unread emails **has** reached 2,000. Each of them **says** 'urgent'.", adv_prep: "This is the meeting **in which** nothing was decided.", adv_part: "**Having eaten** the whole pizza, I started my diet.", adv_order: "**Never have I** regretted a nap.", active_passive: "The cookies **were eaten**. Nobody **ate** them, of course.", adv_art_one: "I'll be ready in **a** minute. Not **one** minute, obviously.", adv_art_gen: "I don't drink coffee. I'll have **a** coffee, though.", adv_art_names: "My cat thinks he's **a** Picasso. The walls disagree.", adv_art_time: "I go to work **by** bike. Well, **by** bus. OK, **by** car.", question_tags: "You love grammar, **don't you**?",
     subject_object_q: '**Who** ate my sandwich?', verb_patterns: 'I enjoy **doing** nothing.',
     more_modals: 'I **might** go to the gym tomorrow.', passive_modals: 'Some meetings **should be replaced** by emails.',
     causative: 'I **had** my CV **written** by AI. Oops.', two_objects: 'Give **me** the chocolate.',
@@ -2214,9 +2710,14 @@
       return h('label', null, inp, h('span', null, l));
     }));
     var pts = (state.meta.new_points || []).filter(function (p) { return hasLevel(p.levels); });
+    var newTopics = state.meta.skills.filter(function (s) { return isNewTopic(s.id) && hasLevel(s.levels); }).sort(byNewest);
     show(h('div', null, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Reference'), h('h1', { style: 'margin:0' }, 'Rule cards')), toggle),
       levelRow,
-      pts.length ? h('div', { class: 'area-block' }, h('h2', null, 'New'), h('div', { class: 'tilegrid' }, pts.map(function (p, i) {   // the new grammar points first (teacher, 15 November)
+      (pts.length || newTopics.length) ? h('div', { class: 'area-block' }, h('h2', null, 'New'), h('div', { class: 'tilegrid' },
+        newTopics.map(function (s) {   // new topics are under New too, as on Practice (teacher, 3 December)
+          return h('button', { type: 'button', class: 'ttile-btn', onclick: function () { rulesModal(s.id); } }, topicTile(s));
+        }),
+        pts.map(function (p, i) {   // the new grammar points first (teacher, 15 November)
         return h('button', { type: 'button', class: 'ttile-btn', onclick: function () { pointModal(p); } }, pointTile(p, i));
       }))) : null,
       state.meta.areas.map(function (a, i) {   // tiles by area; a tile opens its rule card
@@ -2348,6 +2849,52 @@
       sv('path', { class: 'hg-bot', d: 'M8 12.2c0 1.6 3.4 2.6 3.6 5.8H4.4C4.6 14.8 8 13.8 8 12.2z' })]));
     return w;
   }
+  // ───────── my earlier practices (teacher, 6 December: a learner could not check afterwards how many were right) ─────────
+  var HIST_NAMES = { practice_page: 'Practice', path: 'My learning path', path_check: 'Quick check', path_review: 'Review', surprise: 'Practise now',
+    second_chance: 'Second Chance', reported: 'Corrected tasks', advent: 'Advent door', advent_more: 'Advent: a few more', history: 'Try it', placement: 'Level test',
+    home_topic: 'Topic', rule_card: 'Rule card', summary: 'Practice', new_point: 'New topic', diagnostic: 'Quick test' };
+  function histName(x) { return x.mode === 'comeback' ? 'Second Chance' : x.mode === 'placement' ? 'Level test' : (HIST_NAMES[x.source] || 'Practice'); }
+  function histDate(t) { var d = new Date(t * 1000); return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' }) + ', ' + d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }); }
+  function viewHistory(parts) {
+    if (parts && parts[1]) return viewHistorySession(parts[1]);
+    var list = h('div', { class: 'hist-list' }), page = 0, moreBtn = null;
+    function load() {
+      api('history', undefined, { page: page }).then(function (r) {
+        if (!r.sessions.length && !page) list.appendChild(h('p', { class: 'muted' }, 'No practice yet.'));
+        r.sessions.forEach(function (x) {
+          list.appendChild(h('a', { class: 'hist-row', href: '#/history/' + x.id },
+            h('div', null, h('b', null, histName(x)), h('div', { class: 'hist-when' }, histDate(x.at))),
+            h('span', { class: 'hist-score' + (x.correct * 10 >= x.n * 7 ? ' ok' : '') }, x.correct + '/' + x.n)));
+        });
+        if (moreBtn) moreBtn.remove();
+        if (r.more) { moreBtn = h('button', { type: 'button', class: 'btn ghost small', onclick: function () { page++; load(); } }, 'Show more'); list.appendChild(moreBtn); }
+      }).catch(function (e) { UI.toast(e.message); });
+    }
+    load();
+    show(h('div', { class: 'sess', style: 'max-width:620px' }, h('div', { class: 'label' }, 'My practice'), h('h1', { style: 'margin:0 0 16px' }, 'Earlier practices'), h('div', { class: 'card' }, list)));
+  }
+  function viewHistorySession(id) {
+    api('history/session', undefined, { id: id }).then(function (r) {
+      var n = r.items.length, c = r.items.filter(function (x) { return x.correct; }).length;
+      show(h('div', { class: 'sess', style: 'max-width:620px' },
+        h('a', { href: '#/history', class: 'hist-back' }, '‹ Earlier practices'),
+        h('h1', { style: 'margin:6px 0 2px' }, histName(r.session)),
+        h('p', { class: 'hist-when', style: 'margin:0 0 16px' }, histDate(r.session.at) + ' · ' + c + ' of ' + n + ' right'),
+        h('div', { class: 'card' }, h('ol', { class: 'hist-items' }, r.items.map(function (x) {
+          return h('li', { class: x.correct ? 'ok' : (x.skipped ? 'skip' : 'bad') },
+            h('div', { class: 'hist-q' }, h('span', { class: 'hist-mark', 'aria-label': x.correct ? 'right' : (x.skipped ? 'skipped' : 'wrong') }, x.correct ? '✓' : (x.skipped ? '–' : '✗')), h('span', null, UI.rich(x.q))),
+            x.skipped ? h('div', { class: 'hist-a row', style: 'gap:12px;align-items:center' }, h('span', null, 'Skipped'),
+                x.live ? h('button', { type: 'button', class: 'btn small', onclick: function (e) {
+                  e.target.disabled = true;
+                  api('session/start', { source: 'history', item: x.id }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+                    .catch(function (er) { e.target.disabled = false; UI.toast(er.message); });
+                } }, 'Try it') : null)
+              : h('div', { class: 'hist-a' }, 'Your answer: ', h('b', null, x.given || '–')),
+            x.correct || x.skipped ? null : h('div', { class: 'hist-a' }, 'Right answer: ', h('b', null, x.show)));
+        })))));
+    }).catch(function (e) { UI.toast(e.message); location.hash = '#/history'; });
+  }
+
   function viewLeaderboard() {
     if (!feat('leaderboard')) { location.hash = '#/home'; return; }
     var period = 'week';
@@ -2405,6 +2952,7 @@
     var pic = installCard(true); if (pic) cards.push(pic);
     cards.push(h('div', { class: 'card' }, h('h2', null, 'Profile'), profile));
     if (!guest && !u.track_time) cards.push(h('div', { class: 'card pad-s' }, h('b', { style: 'color:var(--text)' }, 'Time tracking is off '), '(set on englishfever.com). Your answers are still saved.'));
+    cards.push(h('a', { class: 'card pad-s hist-link', href: '#/history' }, h('b', null, 'My earlier practices'), h('span', { class: 'muted' }, 'Every question, your answer and the right answer ›')));
     cards.push(h('div', { class: 'card' }, h('h2', null, 'Your data'),
       h('div', { class: 'row' },
         h('button', { class: 'btn ghost small', onclick: function () {
@@ -2501,9 +3049,19 @@
           return h('button', { type: 'button', class: 'avopt', role: 'radio', 'aria-checked': String(g === pick.pic), 'aria-label': UI.AV_NAMES[g], title: UI.AV_NAMES[g], onclick: function () { pick.pic = g; drawPanel(); } }, UI.avatar(g + '-' + pick.color, u.nickname, 50));
         })));
     }
+    /** Winter avatars (teacher, 29 November): each one is unlocked by its door in the Advent calendar; the others show locked. */
+    function winterGroup() {
+      var have = u.winter || [];
+      if (!have.length && !state.advent) return null;
+      return h('div', { class: 'avgroup' }, h('div', { class: 'label' }, 'Winter · from the Advent calendar'),
+        h('div', { class: 'avgrid', role: 'radiogroup', 'aria-label': 'Winter' }, UI.AV_WINTER.map(function (g) {
+          var ok = have.indexOf(g) >= 0;
+          return h('button', { type: 'button', class: 'avopt' + (ok ? '' : ' av-locked'), role: 'radio', disabled: ok ? null : 'disabled', 'aria-checked': String(g === pick.pic), 'aria-label': UI.AV_NAMES[g] + (ok ? '' : ' (opens in the Advent calendar)'), title: ok ? UI.AV_NAMES[g] : 'Opens in the Advent calendar', onclick: function () { pick.pic = g; drawPanel(); } }, UI.avatar(g + '-' + pick.color, u.nickname, 50));
+        })));
+    }
     function drawPanel() {
       panel.replaceChildren(
-        group('Latvia', UI.AV_LATVIA), group('People', UI.AV_PEOPLE), group('Characters', UI.AV_FUN), group('Halloween', UI.AV_HALLOWEEN), group('Symbols', UI.AV_GLYPHS.concat(['initial'])),   // Latvia first in November; Halloween stays for those who like it (teacher, 3 November)
+        winterGroup(), group('Latvia', UI.AV_LATVIA), group('People', UI.AV_PEOPLE), group('Characters', UI.AV_FUN), group('Halloween', UI.AV_HALLOWEEN), group('Symbols', UI.AV_GLYPHS.concat(['initial'])),   // Latvia first in November; Halloween stays for those who like it (teacher, 3 November)
         h('div', { class: 'avgroup' }, h('div', { class: 'label' }, 'Background'),
           h('div', { class: 'avcolors', role: 'radiogroup', 'aria-label': 'Background colour' }, UI.AV_COLORS.map(function (c) {
             return h('button', { type: 'button', class: 'avcolor', role: 'radio', 'aria-checked': String(c === pick.color), 'aria-label': UI.AV_NAMES[c], title: UI.AV_NAMES[c], style: 'background:' + UI.AV_COLOR_VALUES[c][0], onclick: function () { pick.color = c; drawPanel(); } });
@@ -2624,6 +3182,10 @@
       }
       var search = h('input', { type: 'text', placeholder: 'Search students', 'aria-label': 'Search students', style: 'max-width:260px', oninput: function () { q = search.value.trim().toLowerCase(); draw(); } });
       draw();
+      api('advent').then(function (r) {   // the Advent calendar with every door open, to check the doors (teacher, 3 December)
+        var box = document.getElementById('calbox');
+        if (box && r.advent) box.replaceChildren(h('div', { style: 'margin-bottom:14px' }, adventCard(r.advent)));
+      }).catch(function () {});
       api('teacher/sync-status').then(function (st) {
         var box = document.getElementById('syncbox');
         if (!box || !st.configured) return;
@@ -2648,6 +3210,7 @@
         h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Teacher'), h('h1', { style: 'margin:0' }, 'Students')),
           h('span', { class: 'row', style: 'gap:14px' }, h('a', { class: 'linkbtn small', href: '#/evidence' }, 'Learning evidence'), exportLink)),
         tabs, statsBox,
+        h('div', { id: 'calbox' }),
         h('div', { id: 'syncbox' }),
         h('div', { id: 'researchbox' }),
         h('div', { class: 'row', style: 'margin-bottom:12px' }, search),

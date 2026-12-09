@@ -55,7 +55,26 @@ final class Reports
     public static function pausedIds(): array
     {
         static $ids = null;
-        return $ids ??= array_flip(array_column(Db::all("SELECT DISTINCT item_id FROM reports WHERE status IN ('new', 'seen')"), 'item_id'));
+        if ($ids !== null) return $ids;
+        $ids = array_flip(array_column(Db::all("SELECT DISTINCT item_id FROM reports WHERE status IN ('new', 'seen')"), 'item_id'));
+        // marked fixed, but no corrected version is live yet: it still waits (teacher, 6 December: "a old jacket" came back after it was
+        // marked fixed, before the corrected file was imported)
+        foreach (Db::all("SELECT item_id, MIN(created_at) AS t FROM reports WHERE status = 'fixed' GROUP BY item_id") as $r)
+            if (!self::correctedSince((string) $r['item_id'], (int) $r['t'])) $ids[$r['item_id']] = true;
+        return $ids;
+    }
+
+    /** A corrected version of $id is live: another task that replaced it, or the same custom task changed after it was reported. */
+    public static function correctedSince(string $id, int $since): bool
+    {
+        // a custom task changed in place (an imported CSV update): it is itself still paused by its open report, so check it first
+        if (strncmp($id, 'c-', 2) === 0 && Content::item($id) && (string) Db::val('SELECT status FROM custom_items WHERE item_id = ?', [$id]) === 'approved'
+            && (int) Db::val('SELECT updated_at FROM custom_items WHERE item_id = ?', [$id]) > $since) return true;
+        $it = self::liveVersion($id);
+        if (!$it) return false;   // retired, and its new version is not approved yet
+        if ($it['id'] !== $id) return true;
+        if (strncmp($id, 'c-', 2) !== 0) return false;   // a built-in task gets a new -rN id when it is corrected
+        return (int) Db::val('SELECT updated_at FROM custom_items WHERE item_id = ?', [$id]) > $since;
     }
 
     public static function openCount(): int
@@ -67,7 +86,69 @@ final class Reports
     {
         if (!in_array($status, self::STATUSES, true)) throw new ApiError('Unknown status.', 400);
         if (!Db::one('SELECT id FROM reports WHERE item_id = ?', [$itemId])) throw new ApiError('No reports for this task.', 404);
-        Db::q('UPDATE reports SET status = ? WHERE item_id = ?', [$status, $itemId]);
+        if ($status === 'fixed' && !self::correctedSince($itemId, (int) Db::val('SELECT MIN(created_at) FROM reports WHERE item_id = ?', [$itemId])))
+            throw new ApiError('This task is not corrected yet. In Tasks: Check prepared questions, Add all, then Approve the new version on the Drafts tab (or edit the task). Then mark it as fixed.', 409);
+        Db::q('UPDATE reports SET status = ?, status_at = ? WHERE item_id = ?', [$status, in_array($status, ['fixed', 'dismissed'], true) ? time() : null, $itemId]);
+    }
+
+    /** The live task that now stands for $id: itself, or the corrected version that retired it (followed through later corrections). */
+    public static function liveVersion(string $id): ?array
+    {
+        $live = array_fill_keys(array_column(Content::items(), 'id'), true);
+        $start = $id;
+        for ($i = 0; $i < 6 && $id !== ''; $i++) {
+            if (isset($live[$id]) && !isset(self::pausedIds()[$id])) return Content::item($id);
+            $id = (string) (Db::val('SELECT replaced_by FROM custom_items WHERE item_id = ?', [$id]) ?? '');
+        }
+        // a built-in task: its corrected version has the same id with a new -rN ending (pc-A22-5a-r3 -> pc-A22-5a-r4)
+        if ($start !== '' && strncmp($start, 'c-', 2) !== 0) {
+            $base = preg_replace('/-r\d+$/', '', $start);
+            foreach (array_keys($live) as $lid) if ($lid !== $start && preg_replace('/-r\d+$/', '', $lid) === $base && !isset(self::pausedIds()[$lid])) return Content::item($lid);
+        }
+        return null;
+    }
+
+    /** The task with its answer filled in, for "Not a problem": She has lived here since 2019. */
+    private static function solved(array $it): string
+    {
+        $q = preg_replace('/^[^:\n]{0,120}:\s+(?=\S)/u', '', $it['q']);
+        switch ($it['kind']) {
+            case 'order': $t = ucfirst($it['sentence']); return preg_match('/[.!?]$/', $t) ? $t : $t . '.';
+            case 'mcq': return strpos($q, '___') !== false ? str_replace('___', $it['correct'], $q) : $it['correct'];
+            case 'gap': $i = 0; return preg_replace_callback('/_{3,}/', function () use ($it, &$i) { return $it['answers'][$i++][0] ?? '___'; }, preg_replace('/\s*\([^)]*\/[^)]*\)\s*$/', '', $q));
+            case 'text': return $it['answers'][0][0] ?? '';
+        }
+        return '';
+    }
+
+    /**
+     * The learner's reports the teacher has dealt with and the learner has not been told about yet (teacher, 4 December):
+     * fixed = the corrected tasks to try, dismissed = the task was right after all, with its answer and the reason.
+     */
+    public static function forLearner(int $uid): array
+    {
+        $rows = Db::all("SELECT item_id, status FROM reports WHERE user_id = ? AND status IN ('fixed', 'dismissed') AND told_at IS NULL AND (status_at IS NOT NULL OR updated_at > ?) ORDER BY COALESCE(status_at, updated_at) DESC LIMIT 30", [$uid, time() - 30 * 86400]);
+        $fixed = []; $dismissed = []; $seen = [];
+        foreach ($rows as $r) {
+            if ($r['status'] === 'fixed') {
+                if (isset(self::pausedIds()[$r['item_id']])) continue;   // no corrected version live yet: the learner hears about it later
+                $it = self::liveVersion($r['item_id']);
+                if ($it && isset($seen[$it['id']])) { $fixed[$seen[$it['id']]]['reports'][] = $r['item_id']; continue; }
+                if ($it) $seen[$it['id']] = count($fixed);
+                $fixed[] = ['reports' => [$r['item_id']], 'task' => $it ? Content::publicItem($it) : null];
+            } else {
+                $it = Content::item($r['item_id']);
+                if (!$it) continue;
+                $dismissed[] = ['reports' => [$r['item_id']], 'q' => Content::shownQ($it['q']), 'kind' => $it['kind'], 'solved' => self::solved($it), 'why' => (string) ($it['why'] ?? '')];
+            }
+        }
+        return ['fixed' => $fixed, 'dismissed' => $dismissed];
+    }
+
+    /** The learner has seen the card: these reports are not shown again. */
+    public static function told(int $uid, array $itemIds): void
+    {
+        foreach (array_slice(array_map('strval', $itemIds), 0, 60) as $id) Db::q('UPDATE reports SET told_at = ? WHERE user_id = ? AND item_id = ? AND told_at IS NULL', [time(), $uid, $id]);
     }
 
     /** The task as the teacher needs to judge it: the text, the key and the wrong options. */
@@ -114,6 +195,15 @@ final class Reports
             ];
             unset($g);
         }
+        // the corrected version is already live (teacher, 7 December: old reports looked unfixed): the card shows it and asks for "Mark fixed"
+        foreach ($groups as $id => &$g) {
+            if (!in_array($g['status'], ['new', 'seen'], true)) continue;
+            $since = (int) Db::val('SELECT MIN(created_at) FROM reports WHERE item_id = ?', [$id]);
+            if (!self::correctedSince((string) $id, $since)) continue;
+            $live = self::liveVersion((string) $id);
+            $g['corrected'] = ($live && $live['id'] !== $id) ? self::describe($live['id']) : ['id' => $id, 'same' => true];
+        }
+        unset($g);
         return [
             'filter' => $filter, 'reasons' => self::REASONS, 'open' => self::openCount(),
             'groups' => array_map(function ($g) use ($likes) { $g['likes'] = $likes[$g['task']['id']] ?? 0; return $g; }, array_values($groups)),

@@ -83,7 +83,7 @@ try {
                 if ($u['provider'] !== 'guest') $upd['nickname_key'] = $key;
             }
             if (isset($in['nickname'])) $upd['nick_set'] = 1;
-            if (array_key_exists('avatar', $in)) $upd['avatar'] = Auth::validAvatar($in['avatar'] === null ? null : (string) $in['avatar']);
+            if (array_key_exists('avatar', $in)) { $upd['avatar'] = Auth::validAvatar($in['avatar'] === null ? null : (string) $in['avatar']); Advent::checkAvatar((int) $u['id'], $upd['avatar']); }
             if (isset($in['show_on_board']) && $u['provider'] !== 'guest') $upd['show_on_board'] = $in['show_on_board'] ? 1 : 0;
             if (isset($in['lang'])) $upd['lang'] = $in['lang'] === 'lv' ? 'lv' : 'en';
             if (array_key_exists('mood', $in)) $upd['mood'] = Auth::validMood($in['mood'] === null ? null : (string) $in['mood']);
@@ -117,7 +117,15 @@ try {
 
         case 'dashboard':
             $u = Auth::require();
-            out(Stats::dashboard((int) $u['id']));
+            out(Stats::dashboard((int) $u['id']) + ['report_news' => Reports::forLearner((int) $u['id'])]);
+
+        case 'advent':   // the Advent calendar (1-24 December) and the tip of the day
+            $u = Auth::require();
+            out(['advent' => $u['role'] === 'teacher' ? Advent::teacherState() : Advent::state((int) $u['id']), 'tip' => Advent::tip()]);
+
+        case 'advent/open':
+            $u = Auth::require();
+            out(Advent::open((int) $u['id'], (int) ($in['day'] ?? 0)));
 
         case 'path':   // My learning path: the course-book order and what this learner has mastered
             $u = Auth::require();
@@ -140,6 +148,27 @@ try {
             // the recommended training on My learning path (teacher, 6 November): every other time a review of what was learnt before
             if (!empty($in['recommended']) && in_array($in['source'] ?? '', ['path', 'path_check'], true) && ($rv = Path::reviewPlan((int) $u['id']))) {
                 $in = ['mode' => 'practice', 'skills' => $rv['topics'], 'levels' => $rv['levels'], 'length' => 10, 'source' => 'path_review'];
+            }
+            if (($in['source'] ?? '') === 'reported') {   // "Try it": the corrected versions of the tasks this learner reported (teacher, 4 December)
+                $ids = [];
+                foreach (Reports::forLearner((int) $u['id'])['fixed'] as $f) if ($f['task']) $ids[] = $f['task']['id'];
+                $want = array_map('strval', (array) ($in['items'] ?? []));
+                if ($want) $ids = array_values(array_intersect($ids, $want));
+                if (!$ids) throw new ApiError('These tasks are not available any more.', 404);
+                out(Engine::startList((int) $u['id'], $ids, 'reported'));
+            }
+            if (($in['source'] ?? '') === 'history') {   // "Try it" on a skipped task in My earlier practices (teacher, 6 December)
+                $id = (string) ($in['item'] ?? '');
+                if (!Db::val("SELECT 1 FROM attempts WHERE user_id = ? AND item_id = ? AND answer = '(skipped)'", [(int) $u['id'], $id])) throw new ApiError('Not found.', 404);
+                out(Engine::startList((int) $u['id'], [$id], 'history'));
+            }
+            if (($in['source'] ?? '') === 'advent') {   // one extra practice of 10 questions opens a missed door (teacher, 1 December)
+                $day = (int) ($in['day'] ?? 0);
+                Advent::checkTask((int) $u['id'], $day);
+                $r = Engine::start((int) $u['id'], 'smart', [], null, Advent::TASK_LEN, null, 'advent');
+                Advent::taskStarted((int) $r['session']['id'], $day);
+                $r['session']['advent_day'] = $day;
+                out($r);
             }
             out(Engine::start((int) $u['id'], (string) ($in['mode'] ?? 'practice'), (array) ($in['skills'] ?? []), $in['level'] ?? null, (int) ($in['length'] ?? 10), isset($in['levels']) ? (array) $in['levels'] : null, isset($in['source']) ? (string) $in['source'] : null, isset($in['point']) ? (string) $in['point'] : null));
 
@@ -198,6 +227,14 @@ try {
             $u = Auth::require();
             out(['summary' => Engine::summary((int) $u['id'], (int) ($_GET['id'] ?? 0))]);
 
+        case 'history':   // the learner's earlier practices (teacher, 6 December)
+            $u = Auth::require();
+            out(Engine::history((int) $u['id'], (int) ($_GET['page'] ?? 0)));
+
+        case 'history/session':
+            $u = Auth::require();
+            out(Engine::historySession((int) $u['id'], (int) ($_GET['id'] ?? 0)));
+
         case 'leaderboard':
             $u = Auth::require();
             if ((Research::arms($u)['leaderboard'] ?? 'on') === 'off') throw new ApiError('Not available.', 403);
@@ -213,6 +250,11 @@ try {
             $u = Auth::require();
             throttle('report:' . $u['id'], 30, 86400, 'Thank you! That is a lot of reports for one day. Please try again tomorrow.');
             Reports::save($u, (string) ($in['item_id'] ?? ''), (string) ($in['reason'] ?? ''), (string) ($in['comment'] ?? ''));
+            out(['ok' => true]);
+
+        case 'report/told':   // the learner closed the card about their fixed reports (teacher, 4 December)
+            $u = Auth::require();
+            Reports::told((int) $u['id'], (array) ($in['item_ids'] ?? []));
             out(['ok' => true]);
 
         case 'like':   // thumbs up under the feedback (teacher, 30 October): one per learner and task, no text

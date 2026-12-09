@@ -191,7 +191,7 @@ final class Grader
                 return [
                     'correct' => $ok, 'marks' => $marks,
                     'show' => implode(' | ', array_map(fn($p) => $p[0] . ' = ' . $p[1], $item['pairs'])),
-                    'specific' => (!$ok && count($given) === count($item['pairs'])) ? 'Look again at: ' . implode(' / ', array_slice($bad, 0, 3)) . '.' : null,
+                    'specific' => (!$ok && count($given) === count($item['pairs'])) ? rtrim('Look again at: ' . implode(' / ', array_slice($bad, 0, 3)), '.') . '.' : null,   // no "car.." (6 December)
                     'notes' => [],
                 ];
 

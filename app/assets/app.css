@@ -555,6 +555,11 @@ details.area-fold .skillgrid { margin: 4px 0 10px; }
 .hero-card:hover { border-color: var(--gold) !important; }
 .hero-stats { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.1); color: #BDB8AD; font-size: .9rem; }
 .hero-stats span { display: inline-flex; align-items: center; gap: 6px; }
+/* one focal point (teacher, 1 December): the main card is centred, the button wide, the numbers under it in the middle */
+.hero-card:not(.first-visit) { text-align: center; }
+.hero-card:not(.first-visit) .btn { display: flex; justify-content: center; width: 100%; max-width: 340px; margin: 14px auto 0; }
+.hero-card:not(.first-visit) .hero-stats { justify-content: center; }
+.hero-card:not(.first-visit) .level-scale { text-align: center; }
 .hero-stats svg { width: 17px; height: 17px; color: var(--gold); }
 .hero-stats b { color: #F3EFE6; font-weight: 750; }
 /* dark mode: a warm bronze card, so it does not disappear into the black page (teacher, 27 October) */
@@ -1065,3 +1070,185 @@ body.embed .embed-card { margin: 0; }
 .cast-tofu .cast-bubble { border-color: #EDB27A; }
 .cast-sam .cast-bubble { border-color: #93B1D6; }
 .cast-lia .cast-bubble { border-color: #E3A3B5; }
+
+/* Advent calendar and tip of the day (teacher, 29 November) */
+.cal-card { margin-bottom: 16px; }
+.cal-missed { text-align: center; padding-top: 6px; }
+.cal-missed p { margin: 8px 0 18px; }
+/* a festive green card, the same green as the door cards (teacher, 1 December: the calendar was too easy to miss) */
+.card.cal-card { position: relative; overflow: hidden; border: 2px solid #C9A24A; color: #F6F1E4;
+  background: radial-gradient(circle at 23% 31%, rgba(255,255,255,.45) 0 1.5px, transparent 2.5px) 0 0 / 97px 83px,
+              radial-gradient(circle at 71% 64%, rgba(255,255,255,.30) 0 1px, transparent 2px) 0 0 / 61px 73px,
+              linear-gradient(160deg, #1E6B47 0%, #124A32 70%, #0E3B28 100%); }
+.card.cal-card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: repeating-linear-gradient(90deg, #D7263D 0 18px, #F2C14E 18px 36px, #3FA34D 36px 54px, #2E86DE 54px 72px); }
+.cal-card .cal-title { color: #FFFFFF; font-size: 1.08rem; }
+.cal-card .cal-title::before { content: '\1F384  '; }
+.cal-card .cal-line { color: #DDEBDD; }
+.cal-card .btn { background: #F2C14E; color: #020101; border-color: #F2C14E; }   /* the Practise button stands out on the green card */
+.cal-card .cal-door { border-color: rgba(255,255,255,.25); }
+.cal-card .cal-door.is-future { background: rgba(255,255,255,.10); color: rgba(255,255,255,.75); }
+.cal-card .cal-door.is-missed { background: #FFF8E6; color: #8E1A26; border: 1.5px dashed #D7263D; }
+.cal-card .cal-door.is-open { background: #E6F4EA; color: #124A32; border-color: #8FD19E; }
+.cal-card .cal-door.is-ready { background: #F2C14E; border-color: #FFE08A; color: #020101; }
+.cal-card .cal-lock { width: 74%; height: 80%; max-width: 46px; max-height: 50px; display: block; color: #8E1A26; }
+.cal-lock .cal-lock-num { fill: #FFF8E6; font-family: inherit; }
+.cal-lock.is-unlocked { color: #020101; }
+.cal-lock.is-unlocked .cal-lock-num { fill: #F2C14E; }
+.cal-unlocked { text-align: center; }
+.cal-unlock-pic { width: 64px; height: 64px; margin: 4px auto 8px; border-radius: 50%; background: var(--gold); color: #020101; display: grid; place-items: center; }
+.cal-unlock-pic svg { width: 32px; height: 32px; }
+.cal-door.is-today { outline-color: #F2C14E; }
+.cal-card .cal-door:not(.is-future) { background-clip: padding-box; }
+.cal-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+@media (max-width: 760px) { .cal-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .cal-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.cal-door { aspect-ratio: 1; min-height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--gold-pale); color: var(--text); font: inherit; font-weight: 700; font-size: .9rem; cursor: pointer; display: grid; place-items: center; padding: 0; transition: transform .12s, box-shadow .12s; }
+.cal-door:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
+.cal-door.is-future { background: var(--surface); color: var(--muted); font-weight: 500; }
+.cal-door.is-missed { background: var(--surface); border-style: dashed; border-color: var(--gold-deep); }
+.cal-door.is-open { background: var(--good-bg); border-color: var(--good); }
+.cal-door.is-ready { background: var(--gold); border-color: var(--gold-deep); color: #020101; animation: cal-glow 1.6s ease-in-out infinite; }
+.cal-door.is-today { outline: 2px solid var(--btn); outline-offset: 1px; }
+@keyframes cal-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(222,193,122,.0); } 50% { box-shadow: 0 0 0 5px rgba(222,193,122,.45); } }
+@media (prefers-reduced-motion: reduce) { .cal-door.is-ready { animation: none; } }
+.cal-av { display: grid; place-items: center; margin: 6px 0 12px; }
+.cal-note p { margin: 0 0 6px; }
+.cal-quiz { margin-top: 10px; display: grid; gap: 10px; }
+.cal-q p { margin: 0 0 6px; }
+.cal-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.cal-opts .cal-ok { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+.cal-opts .cal-no { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+/* The task part of a door sits in its own box, apart from the text to read (teacher, 6 December: "viss teksts saplūst") */
+.cal-task { margin-top: 16px; padding: 14px 16px 16px; border-radius: 14px; background: var(--btn-bg); border: 1px solid rgba(22,107,93,.22); }
+.cal-task-head { display: flex; align-items: center; gap: 6px; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 800; color: var(--btn); }
+.cal-task-ask { margin: 6px 0 4px; font-weight: 700; color: var(--text); }
+.cal-task .cal-quiz { margin-top: 4px; gap: 0; }
+.cal-task .cal-q { padding: 12px 0 2px; }
+.cal-task .cal-q + .cal-q { border-top: 1px solid rgba(22,107,93,.18); }
+.cal-task .cal-q > p { display: flex; gap: 10px; align-items: baseline; color: var(--text); margin-bottom: 8px; }
+.cal-qn { flex: none; display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--btn); color: #fff; font-size: .85rem; font-weight: 800; transform: translateY(-1px); }
+.cal-task .cal-opts .btn { background: var(--surface); }
+.cal-task .cal-opts .cal-ok { background: var(--good-bg); }
+.cal-task .cal-opts .cal-no { background: var(--bad-bg); }
+.cal-score { margin: 12px 0 0; font-weight: 700; color: var(--btn); }
+.cal-task .cal-fill { margin-top: 8px; }
+.cal-task .cal-fill .dnd-sentence { background: var(--surface); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cal-task-head, :root:not([data-theme="light"]) .cal-score { color: var(--link); } :root:not([data-theme="light"]) .cal-task { border-color: rgba(92,205,182,.25); } }
+:root[data-theme="dark"] .cal-task-head, :root[data-theme="dark"] .cal-score { color: var(--link); }
+:root[data-theme="dark"] .cal-task { border-color: rgba(92,205,182,.25); }
+.av-locked { opacity: .35; cursor: not-allowed; filter: grayscale(.6); }
+.tip-card { margin-bottom: 16px; border-left: 4px solid var(--gold); }
+/* Advent door cards: a winter picture on top of every card (teacher, 30 November) */
+.cal-hero { position: relative; margin: -24px -24px 16px; height: 168px; border-radius: 18px 18px 0 0; overflow: hidden;
+  background: radial-gradient(circle at 50% 58%, rgba(255,214,120,.38) 0, rgba(255,214,120,0) 38%), linear-gradient(180deg, #0F3B2A 0%, #17513A 60%, #1C5E43 100%); }
+.cal-deco { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cal-hero-pic { position: absolute; left: 0; right: 0; top: 40px; display: grid; place-items: center; }
+.cal-hero-pic svg { width: 96px; height: 96px; filter: drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
+.cal-hero-day { position: absolute; left: 16px; bottom: 12px; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: #B8202F; color: #fff; font-weight: 800; font-size: 1rem; border: 2px solid #E7C873; box-shadow: 0 3px 8px rgba(0,0,0,.25); }
+.modal:has(.cal-hero) .modal-x { color: #fff; z-index: 2; }
+.cal-verse { margin: 10px 0 12px; padding: 12px 16px; border-radius: 12px; background: var(--gold-pale); border-left: 4px solid var(--gold-deep); color: var(--text); font-size: 1.05rem; }   /* not red: it looked like an error (teacher, 6 December) */
+.cal-verse p { margin: 0 0 4px; }
+.cal-note .cal-verse strong { color: var(--text); }
+.cal-fill { margin-top: 12px; }
+.cal-fill .dnd-sentence { padding: 8px 14px; border-radius: 12px; background: var(--gold-pale); border-left: 4px solid var(--gold-deep); color: var(--text); }
+.cal-fill .dnd-sentence { white-space: pre-line; font-style: italic; line-height: 2.1; }
+.cal-fill .slot { margin: 2px 2px; min-height: 32px; } .cal-fill .slot .chip { padding: 3px 8px; }   /* a filled word fits on its poem line on a phone */
+.cal-note strong { color: var(--text); font-weight: 750; }
+
+
+/* tablet (teacher, 2 December): the top bar was wider than the page and pushed the avatar out of sight; shed the extras so everything fits */
+@media (min-width: 721px) and (max-width: 960px) {
+  .topbar-in { gap: 8px; }
+  .betapill .long { display: none; } .betapill .short { display: inline; }
+  .nav { gap: 0; } .nav a { padding: 8px 7px; font-size: .9rem; }
+  .chip-top { padding: 5px 8px; font-size: .82rem; }
+  .chips { gap: 6px; }
+  .chip-unit { display: none; }
+  .chip-pulse { border: 0; padding: 5px 0; }
+}
+@media (min-width: 721px) and (max-width: 800px) {
+  .brand { font-size: .95rem; }
+}
+/* what to repeat, first in the result (teacher's tester, 3 December) */
+.repeat-box { margin: 10px 0 14px; padding: 14px 16px; border-radius: 14px; background: rgba(232,180,60,.12); border: 1px solid rgba(232,180,60,.35); }
+/* the Advent "Congratulations" as a notice at the bottom, not over the result */
+.cal-notice { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 60; display: flex; align-items: center; gap: 12px; width: min(560px, calc(100% - 32px)); padding: 12px 14px; border-radius: 16px; background: #1A7F70; color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.3); animation: advnote .35s ease-out; }
+.cal-notice-pic svg { width: 28px; height: 28px; }
+.cal-notice-txt { flex: 1; min-width: 0; line-height: 1.35; }
+.cal-notice .btn.small { background: var(--gold); color: #1E1E2C; white-space: nowrap; }
+.cal-notice-x { background: none; border: 0; color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; padding: 4px 6px; }
+@keyframes advnote { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { .cal-notice { animation: none; } }
+.repeat-btn { white-space: normal; text-align: center; max-width: 100%; }
+/* the wrong answers of a practice (teacher's tester, 3 December) */
+.wrong-review summary { cursor: pointer; padding: 2px 0; }
+.wrong-list { margin: 12px 0 0; padding-left: 22px; }
+.wrong-list li { padding: 10px 0; border-top: 1px solid var(--line, rgba(0,0,0,.08)); }
+.wrong-list li:first-child { border-top: 0; }
+.wl-q { font-weight: 600; margin-bottom: 4px; }
+.wl-given { color: #B3261E; }
+.wl-show { color: #1A7F70; font-weight: 600; }
+.wl-why { margin-top: 4px; opacity: .85; }
+
+/* "Your report helped!" (teacher, 4 December). Not cal-/ad- names: ad blockers hide them. */
+.fbk-wrap { display: grid; gap: 14px; margin-bottom: 16px; }
+.fbk { border-left: 5px solid var(--good); }
+.fbk.no { border-left-color: var(--gold-deep); }
+.fbk h3 { margin: 0 0 4px; font-size: 19px; }
+.fbk p { margin: 4px 0 0; color: var(--text-soft); }
+.fbk-list { display: grid; gap: 8px; margin-top: 12px; }
+.fbk-task { display: block; background: var(--good-bg); border-radius: 10px; padding: 10px 12px; margin-top: 12px; }
+.fbk-list .fbk-task { margin-top: 0; }
+.fbk-task.fbk-ok { background: var(--btn-bg); }
+.fbk-ins { display: block; font-size: 14px; color: var(--muted); font-style: italic; }
+.fbk-ex { display: block; font-size: 17px; font-weight: 600; color: var(--text); margin-top: 3px; }
+.fbk-wb { font-weight: 400; color: var(--text-soft); }
+.fbk-why { background: var(--gold-pale); border-radius: 10px; padding: 10px 12px; margin-top: 10px; font-size: 15px; }
+.fbk-acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.cal-after { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: var(--gold-pale); }
+
+/* My earlier practices (teacher, 6 December) */
+.hist-link { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--text); }
+.hist-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 2px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--text); font-size: 1rem; }
+.hist-row:last-of-type { border-bottom: 0; }
+.hist-when { color: var(--muted); font-size: .95rem; }
+.hist-score { font-weight: 800; font-size: 1.05rem; padding: 4px 10px; border-radius: 999px; background: var(--bad-bg); color: var(--bad); white-space: nowrap; }
+.hist-score.ok { background: var(--good-bg); color: var(--good); }
+.hist-back { font-size: 1rem; }
+.hist-items { list-style: none; margin: 0; padding: 0; }
+.hist-items li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 1rem; }
+.hist-items li:last-child { border-bottom: 0; }
+.hist-q { display: flex; gap: 10px; color: var(--text); margin-bottom: 4px; }
+.hist-mark { flex: none; font-weight: 800; }
+.hist-items li.ok .hist-mark { color: var(--good); }
+.hist-items li.bad .hist-mark { color: var(--bad); }
+.hist-a { color: var(--text-soft); padding-left: 24px; }
+.hist-items li.skip .hist-mark { color: var(--muted); }
+
+/* first-use guided tour (assets/tour.js, teacher 6 December): a gold ring around the real button and a short tip beside it */
+.gt-ring { position: fixed; z-index: 60; border-radius: 14px; pointer-events: none; display: none;
+  box-shadow: 0 0 0 3px var(--gold), 0 0 0 9999px rgba(2, 1, 1, .45); transition: all .25s ease; }
+.gt-box { position: fixed; z-index: 61; display: none; background: var(--surface); color: var(--text); border: 1px solid var(--gold);
+  border-radius: 14px; padding: 14px 16px 12px; box-shadow: 0 12px 32px rgba(0, 0, 0, .28); font-size: .95rem; line-height: 1.4; }
+.gt-box p { margin: 0; }
+.gt-box .gt-lv { margin-top: 4px; color: var(--muted); font-size: .86rem; }
+.gt-row { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+.gt-count { color: var(--muted); font-size: .8rem; }
+.gt-skip { background: none; border: 0; padding: 4px 2px; color: var(--muted); font: inherit; font-size: .85rem; text-decoration: underline; cursor: pointer; }
+.gt-again { margin: 0 0 16px; }
+
+/* This week on Home, inside My progress (teacher, 7 December, option B) */
+.wk { margin: 14px 0 6px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.wk-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+.wk-row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.wk-day { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; }
+.wk-lbl { font-size: .8rem; color: var(--muted); font-weight: 600; }
+.wk-today .wk-lbl { color: var(--text); font-weight: 800; }
+.wk-done .wk-lbl { color: var(--gold-deep); }
+.wk-dot { width: 40px; max-width: 100%; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 1.5px solid var(--line); color: var(--muted); }
+.wk-ic { display: inline-flex; }
+.wk-done .wk-dot { background: var(--gold-pale); color: var(--gold-deep); border-color: var(--gold); }
+.wk-open .wk-dot { border-style: dashed; border-color: var(--gold-deep); }
+/* report card: the corrected version is already live (teacher, 7 December) */
+.rep-now { margin-top: 10px; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, var(--good, #1f7a5a) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--good, #1f7a5a) 35%, var(--line)); }

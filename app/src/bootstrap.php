@@ -16,6 +16,7 @@ require __DIR__ . '/Usage.php';
 require __DIR__ . '/CustomItems.php';
 require __DIR__ . '/Wp.php';
 require __DIR__ . '/AiGrader.php';
+require __DIR__ . '/Advent.php';
 if (is_file(__DIR__ . '/../vendor/autoload.php')) require __DIR__ . '/../vendor/autoload.php';   // the Anthropic SDK for AiGrader
 
 Config::load();

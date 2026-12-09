@@ -73,6 +73,18 @@ with zipfile.ZipFile(out) as zin, zipfile.ZipFile(upd, "w", zipfile.ZIP_DEFLATED
         zout.writestr(name, zin.read(name))
 print(f"{upd}: update only (no config/, no var/)")
 
+# Every zip the teacher uploads has the top folder practice/ (she extracts it in public_html). A flat zip extracted in
+# public_html overwrote the WordPress .htaccess and broke englishfever.com (3 December). Re-wrap both zips.
+for _z in (out, upd):
+    _tmp = _z + ".tmp"
+    with zipfile.ZipFile(_z) as zin, zipfile.ZipFile(_tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            zout.writestr("practice/" + info.filename, zin.read(info.filename))
+    os.replace(_tmp, _z)
+    with zipfile.ZipFile(_z) as zchk:
+        assert all(n.startswith("practice/") for n in zchk.namelist()), _z
+print("both zips: every entry under practice/")
+
 plug = os.path.join(DIST, "ef-practice-sso.zip")
 src = os.path.join(APP, "wp-plugin", "ef-practice-sso")
 with zipfile.ZipFile(plug, "w", zipfile.ZIP_DEFLATED) as z:

@@ -239,6 +239,14 @@ final class Db
                 k $str NOT NULL PRIMARY KEY,
                 v $txt NULL
             )$tail",
+            "CREATE TABLE IF NOT EXISTS advent_opens (
+                user_id $big NOT NULL,
+                year $int NOT NULL,
+                day $int NOT NULL,
+                opened_on $str NOT NULL,
+                created_at $big NOT NULL,
+                PRIMARY KEY (user_id, year, day)
+            )$tail",
             "CREATE TABLE IF NOT EXISTS sso_used (
                 nonce $str NOT NULL PRIMARY KEY,
                 exp $big NOT NULL
@@ -251,6 +259,9 @@ final class Db
         self::ensureColumn('attempts', 'err', "$str NULL");   // the error types this answer is evidence for (docs/ERROR-TYPES.md)   // Second Chance: the mistake this task stood for (nothing is changed in earlier rows)
         self::ensureColumn('attempts', 'note', "$txt NULL");
         self::ensureColumn('custom_items', 'src_file', "$str NULL");   // the prepared file a task came from: importing that file again retires its tasks the file no longer has (teacher, 24 November)
+        self::ensureColumn('custom_items', 'replaced_by', "$str NULL");   // the corrected task that retired this one: a learner who reported it is shown the new version (teacher, 4 December)
+        self::ensureColumn('reports', 'status_at', "$big NULL");   // when the teacher marked it fixed or not a problem
+        self::ensureColumn('reports', 'told_at', "$big NULL");     // when the learner saw the card about it
         self::ensureColumn('psessions', 'source', "$str NULL");   // where the learner started it: path, surprise, rule card ... (Usage page; teacher, 28 October)   // accepted with a tip (spelling, apostrophe, capital): the teacher sees it next to the answer (teacher, 28 October)
         self::ensureColumn('users', 'track_time', "$int NOT NULL DEFAULT 1"); // databases created before these columns existed
         self::ensureColumn('users', 'sso_at', "$big NOT NULL DEFAULT 0");
@@ -272,6 +283,8 @@ final class Db
         self::ensureColumn('users', 'research', "$int NOT NULL DEFAULT 0");
         self::ensureColumn('users', 'research_at', "$big NOT NULL DEFAULT 0");
         self::ensureColumn('users', 'research_base', "$int NOT NULL DEFAULT 0");
+        self::ensureColumn('advent_opens', 'via', "$str NULL");   // 'task' = a missed door opened by one extra 10-question practice (teacher, 1 December)
+        self::ensureColumn('advent_opens', 'avatar', "$str NULL");   // the winter avatar this door gave (random order per learner, teacher 6 December)
         $indexes = [
             ['users', 'ux_users_nick', 'nickname_key', true],
             ['users', 'ix_users_ext', 'provider, external_id', false],

@@ -13,6 +13,7 @@ require __DIR__ . '/../src/Engine.php';
 require __DIR__ . '/../src/Reports.php';
 require __DIR__ . '/../src/Mistakes.php';
 require __DIR__ . '/../src/ErrorModel.php';
+require __DIR__ . '/../src/Advent.php';   // Engine::answer counts Advent progress (zip v=246, merged 9 December)
 Config::load();
 Db::connect(['driver' => 'sqlite', 'sqlite' => ':memory:']);
 Db::migrate();

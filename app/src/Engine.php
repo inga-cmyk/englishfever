@@ -41,6 +41,42 @@ final class Engine
 
     // ───────── sessions ─────────
 
+    /** The questions of a Second Chance: [queue, own sentences, reviews]; $skills limits it to those topics (no reviews then). */
+    public static function comebackQueue(int $uid, array $skills = []): array
+    {
+        // "Comeback": the learner's open mistakes, each met again as a similar task
+        $queue = Mistakes::queue($uid, 5);
+        $review = array_slice(Mistakes::reviewDue($uid), 0, 2);   // 1-2 mistakes fixed a few days ago, checked again in a new sentence
+        if ($skills) {   // "Practise this rule again" after a practice (teacher's tester, 3 December): only the open mistakes of the topics just practised
+            $queue = array_slice(array_values(array_filter(Mistakes::queue($uid, 200), fn($id) => in_array(Content::item($id)['skill'] ?? '', $skills, true))), 0, 5);
+            $review = [];
+        }
+        if (!$queue && !$review) throw new ApiError('No mistakes are waiting right now. Nice work!', 404);
+        // each open mistake twice (teacher, 16 November): first the same sentence the learner got wrong, then the most similar
+        // task of the same grammar point; a review comes once, in a new sentence
+        $own = [];
+        $q2 = [];
+        $openIds = array_fill_keys($queue, true);
+        // the sentence the learner got wrong comes back on another day, not right after the mistake (teacher, 23 November, a learner's
+        // wish): a mistake made today gets only a different task of its point now; with no such task it waits for another day
+        $openDay = Mistakes::scan($uid)['open'];
+        $today = date('Y-m-d');
+        foreach ($queue as $mid) {
+            $mt = Content::item($mid); $pt = $mt ? Content::point($mt) : null;
+            $hasTwin = $pt === null || Mistakes::twinOfPoint($uid, $mid, $openIds, $pt) !== null;
+            $madeToday = ($openDay[$mid]['day'] ?? '') === $today;
+            if ($madeToday && !$hasTwin) continue;
+            $need = $madeToday ? 1 : ($hasTwin ? 2 : 1);
+            if (count($q2) + $need > 10 - count($review)) break;
+            if (!$madeToday) { $own[count($q2)] = true; $q2[] = $mid; }
+            if ($hasTwin) $q2[] = $mid;   // no other task of the point: the sentence alone
+        }
+        if (!$q2 && !$review) throw new ApiError('Your mistakes from today will come back tomorrow in Second Chance. Nice work!', 404);
+        $queue = array_merge($q2, $review);
+        return [$queue, $own, $review];
+    }
+
+
     public static function start(int $uid, string $mode, array $skills, ?string $level, int $len, ?array $fullLevels = null, ?string $source = null, ?string $point = null): array
     {
         $meta = Content::liveMeta();
@@ -53,31 +89,7 @@ final class Engine
         $smart = false;
         $comeback = false;
         if ($mode === 'comeback') {
-            // "Comeback": the learner's open mistakes, each met again as a similar task
-            $queue = Mistakes::queue($uid, 5);
-            $review = array_slice(Mistakes::reviewDue($uid), 0, 2);   // 1-2 mistakes fixed a few days ago, checked again in a new sentence
-            if (!$queue && !$review) throw new ApiError('No mistakes are waiting right now. Nice work!', 404);
-            // each open mistake twice (teacher, 16 November): first the same sentence the learner got wrong, then the most similar
-            // task of the same grammar point; a review comes once, in a new sentence
-            $own = [];
-            $q2 = [];
-            $openIds = array_fill_keys($queue, true);
-            // the sentence the learner got wrong comes back on another day, not right after the mistake (teacher, 23 November, a learner's
-            // wish): a mistake made today gets only a different task of its point now; with no such task it waits for another day
-            $openDay = Mistakes::scan($uid)['open'];
-            $today = date('Y-m-d');
-            foreach ($queue as $mid) {
-                $mt = Content::item($mid); $pt = $mt ? Content::point($mt) : null;
-                $hasTwin = $pt === null || Mistakes::twinOfPoint($uid, $mid, $openIds, $pt) !== null;
-                $madeToday = ($openDay[$mid]['day'] ?? '') === $today;
-                if ($madeToday && !$hasTwin) continue;
-                $need = $madeToday ? 1 : ($hasTwin ? 2 : 1);
-                if (count($q2) + $need > 10 - count($review)) break;
-                if (!$madeToday) { $own[count($q2)] = true; $q2[] = $mid; }
-                if ($hasTwin) $q2[] = $mid;   // no other task of the point: the sentence alone
-            }
-            if (!$q2 && !$review) throw new ApiError('Your mistakes from today will come back tomorrow in Second Chance. Nice work!', 404);
-            $queue = array_merge($q2, $review);
+            [$queue, $own, $review] = self::comebackQueue($uid, $skills);
             $comeback = true;
             $mode = 'practice';
             $skills = array_values(array_unique(array_map(fn($id) => Content::item($id)['skill'], $queue)));
@@ -94,7 +106,7 @@ final class Engine
             if ($mode === 'smart') {
                 // "Surprise me": the app chooses topics from the learner's own mistakes and gaps
                 [$skills, $level, $firstTime] = self::smartPick($uid, $all) + [2 => false];
-                if ($firstTime) $len = 8;   // a new learner: a short taste of the most common mistakes (teacher, 27 October)
+                if ($firstTime && $source !== 'advent') $len = 8;   // a new learner: a short taste of the most common mistakes (teacher, 27 October)
                 $smart = true;
                 $mode = 'practice';
                 // rule A (teacher, 2 November): after the placement test the topics come from My learning path, not from the most
@@ -130,7 +142,7 @@ final class Engine
             $skills = array_values(array_intersect($skills, $all));
             if (!$skills) throw new ApiError('Choose at least one topic.', 400);
             if (!isset(Content::BASE[$level]) || !in_array($level, $meta['levels'], true)) throw new ApiError('Choose a level.', 400);
-            $len = max(5, min(30, $len ?: 10));
+            $len = max($source === 'advent_more' ? 1 : 5, min(30, $len ?: 10));   // "Do 3 more" for an Advent door asks exactly that many (teacher, 6 December)
         }
         // close old unfinished sessions of this user
         Db::q('UPDATE psessions SET ended_at = ? WHERE user_id = ? AND ended_at IS NULL', [time(), $uid]);
@@ -138,6 +150,7 @@ final class Engine
         $state = ['current' => null, 'seed' => random_int(1, 1 << 30), 'served' => [], 'theta' => [], 'g' => 2.0, 'last' => []];
         if ($smart) $state['smart'] = true;
         if ($mode === 'placement') $state['plv'] = self::PLACEMENT_V;   // this version of the level test (teacher, 16 November)
+        if ($mode === 'placement' && $source === 'diagnostic') { $state['notyped'] = true; $state['pl_start'] = 'A2'; }   // skipped both the self-assessment and the test: a test without typing from A2 (teacher, 1 December)
         if ($comeback) { $state['comeback'] = true; $state['queue'] = $queue; $state['own'] = $own; $state['review'] = array_fill_keys($review, true); }
         if (!empty($allowed)) $state['levels'] = $allowed;
         if ($point !== null) $state['point'] = $point;
@@ -153,7 +166,7 @@ final class Engine
             // start at the level the learner gave (teacher, 6 November: tasks far too easy or too hard lower engagement); "I don't know": the first level
             $sl = (string) Db::val('SELECT self_level FROM users WHERE id = ?', [$uid]);
             if ($sl === 'C1') $sl = end($ladder);   // the app has no C1 any more: the top level (teacher, 12 November, U3 A)
-            $startLv = in_array($sl, $ladder, true) ? $sl : $ladder[0];
+            $startLv = (!empty($state['pl_start']) || !in_array($sl, $ladder, true)) ? $ladder[0] : $sl;
             $state['pl'] = ['ladder' => $ladder, 'start' => $startLv, 'down' => false, 'lv' => $startLv, 'n' => 0, 'c' => 0, 'nn' => 0, 'cc' => 0, 'bn' => 0, 'done' => false, 'passed' => [], 'long' => $len >= 40, 'strict' => $len <= 12];   // the full test asks two blocks at the first level, so A2 and B1 can be told apart
         }
         $state['fixed'] = 0;
@@ -173,6 +186,33 @@ final class Engine
         $ses = self::load($uid, $sid);
         $item = self::pickNext($ses);
         if (!$item) throw new ApiError('No questions found for this choice yet.', 404);
+        $ses['state']['current'] = $item['id'];
+        $ses['state']['served'][] = $item['id'];
+        self::save($ses);
+        return ['session' => self::pub($ses), 'item' => self::publicTask($ses, $item, $ses['state']['seed'] + count($ses['state']['served']))];
+    }
+
+    /** A session of exactly these tasks, in this order ("Try it" on the card about fixed reports, teacher 4 December). */
+    public static function startList(int $uid, array $ids, string $source): array
+    {
+        $items = array_values(array_filter(array_map(fn($id) => Content::item((string) $id), array_slice($ids, 0, 30))));
+        if (!$items) throw new ApiError('No questions found for this choice yet.', 404);
+        $skills = array_values(array_unique(array_column($items, 'skill')));
+        $level = $items[0]['level'];
+        Db::q('UPDATE psessions SET ended_at = ? WHERE user_id = ? AND ended_at IS NULL', [time(), $uid]);
+        $state = ['current' => null, 'seed' => random_int(1, 1 << 30), 'served' => [], 'theta' => [], 'g' => 2.0, 'last' => [], 'list' => array_column($items, 'id'), 'fixed' => 0];
+        foreach ($skills as $s) {
+            $row = Db::one('SELECT theta, n FROM skill_state WHERE user_id = ? AND skill = ?', [$uid, $s]);
+            $init = (Content::BASE[$level] ?? 0) + 0.3;
+            $state['theta'][$s] = ($row && $row['n'] >= 4) ? round(($row['theta'] + $init) / 2, 3) : $init;
+        }
+        $sid = Db::insert('psessions', [
+            'user_id' => $uid, 'mode' => 'practice', 'skills' => json_encode($skills), 'level' => $level,
+            'target_len' => count($items), 'state' => json_encode($state), 'started_at' => time(),
+            'source' => in_array($source, Usage::SOURCES, true) ? $source : null,
+        ]);
+        $ses = self::load($uid, $sid);
+        $item = self::pickNext($ses);
         $ses['state']['current'] = $item['id'];
         $ses['state']['served'][] = $item['id'];
         self::save($ses);
@@ -269,6 +309,8 @@ final class Engine
             'ai' => $ai ? json_encode(['ok' => $ai['correct'], 'fixes' => $ai['fixes'], 'model' => $ai['model']], JSON_UNESCAPED_UNICODE) : null,
             'exposure' => $seen + 1, 'served_why' => $why, 'app_ver' => $ver ?: null, 'lang' => $lang === 'lv' ? 'lv' : 'en',
         ]);
+        // a task reported before it was answered (the placement test's Report link sits above the task): the report gets this answer, so the teacher sees it (teacher, 30 November)
+        Db::q('UPDATE reports SET answer = ?, correct = ? WHERE user_id = ? AND item_id = ? AND answer IS NULL', [$skip ? '(skipped)' : mb_substr(is_array($answer) ? implode($item['kind'] === 'order' ? ' ' : ' / ', array_map('strval', $answer)) : (string) $answer, 0, 500), $ok ? 1 : 0, $uid, $itemId]);
         $row = Db::one('SELECT n, n_correct FROM skill_state WHERE user_id = ? AND skill = ?', [$uid, $skill]);
         if ($row) {
             Db::update('skill_state', ['theta' => $theta, 'n' => $row['n'] + 1, 'n_correct' => $row['n_correct'] + ($ok ? 1 : 0), 'updated_at' => $now], 'user_id = ? AND skill = ?', [$uid, $skill]);
@@ -293,6 +335,7 @@ final class Engine
         if (!$ok && $ses['mode'] === 'practice' && empty($st['comeback'])) self::probeSchedule($st, $item, $errCodes, count($st['served']), (int) $ses['target_len']);
         $ses['n']++;
         $ses['n_correct'] += $ok ? 1 : 0;
+        if (($ses['source'] ?? '') !== 'advent' && ($door = Advent::practiceAnswer($uid, $ok))) $st['advent_doors'][] = $door;   // other practice opens doors too (teacher, 2 December)
         $ses['xp'] += $xp;
         $done = $ses['n'] >= $ses['target_len'];
         $next = null;
@@ -315,6 +358,8 @@ final class Engine
             $ses['ended_at'] = $now;
             $summary = self::buildSummary($ses);
             if ($ses['mode'] === 'placement') $st['report'] = $summary;
+            if (($ses['source'] ?? '') === 'advent' && ($door = Advent::taskDone((int) $ses['user_id'], (int) $ses['id'], (int) $ses['n_correct']))) $summary['advent_door'] = $door;   // the missed door this practice opens
+            if (!empty($st['advent_doors'])) $summary['advent_doors'] = $st['advent_doors'];   // doors other practice opened in this session
         }
         self::save($ses);
 
@@ -368,6 +413,42 @@ final class Engine
     public static function summary(int $uid, int $sid): array
     {
         return self::buildSummary(self::load($uid, $sid));
+    }
+
+    /**
+     * Every earlier practice, newest first (teacher, 6 December: a learner could not check afterwards how many answers were right).
+     * Only what is already saved for each answer is shown, so nothing new is stored.
+     */
+    public static function history(int $uid, int $page = 0): array
+    {
+        $per = 20;
+        $rows = Db::all('SELECT p.id, p.started_at, p.source, p.mode, COUNT(a.id) AS n, SUM(a.correct) AS c FROM psessions p JOIN attempts a ON a.psession_id = p.id
+            WHERE p.user_id = ? GROUP BY p.id, p.started_at, p.source, p.mode ORDER BY p.started_at DESC, p.id DESC LIMIT ' . ($per + 1) . ' OFFSET ' . (max(0, $page) * $per), [$uid]);
+        $more = count($rows) > $per;
+        return ['sessions' => array_map(fn($r) => ['id' => (int) $r['id'], 'at' => (int) $r['started_at'], 'source' => $r['source'], 'mode' => $r['mode'],
+            'n' => (int) $r['n'], 'correct' => (int) $r['c']], array_slice($rows, 0, $per)), 'more' => $more];
+    }
+
+    /** One earlier practice: each task, the learner's answer, right or wrong, and the right answer. */
+    public static function historySession(int $uid, int $sid): array
+    {
+        $ses = Db::one('SELECT id, started_at, source, mode FROM psessions WHERE id = ? AND user_id = ?', [$sid, $uid]);
+        if (!$ses) throw new ApiError('Not found.', 404);
+        $out = [];
+        $liveIds = array_flip(array_column(Content::items(), 'id'));
+        foreach (Db::all('SELECT item_id, answer, correct FROM attempts WHERE psession_id = ? ORDER BY id ASC LIMIT 60', [$sid]) as $a) {
+            $it = Content::item((string) $a['item_id']);
+            if (!$it) continue;
+            $raw = json_decode((string) $a['answer'], true) ?? $a['answer'];
+            $given = is_array($raw) ? implode($it['kind'] === 'order' ? ' ' : ' / ', array_map('strval', $raw)) : (string) $raw;
+            $show = '';
+            try { $show = (string) (Grader::grade($it, $raw)['show'] ?? ''); } catch (Throwable $e) {}
+            $skipped = $a['answer'] === '(skipped)';
+            // a skipped task shows no answer: the learner tries it first, then sees it (teacher, 6 December; testing effect)
+            $out[] = ['id' => (string) $a['item_id'], 'q' => Content::shownQ((string) $it['q']), 'given' => $skipped ? '' : trim($given), 'skipped' => $skipped,
+                'correct' => (int) $a['correct'] === 1, 'show' => $skipped ? '' : $show, 'live' => $skipped && isset($liveIds[(string) $a['item_id']])];
+        }
+        return ['session' => ['id' => (int) $ses['id'], 'at' => (int) $ses['started_at'], 'source' => $ses['source'], 'mode' => $ses['mode']], 'items' => $out];
     }
 
     // ───────── "Surprise me": topics chosen from the learner's own history ─────────
@@ -482,10 +563,15 @@ final class Engine
         $st = $ses['state'];
         $served = array_flip($st['served']);
         $placement = $ses['mode'] === 'placement';
+        $noTyping = $placement && !empty($st['notyped']);
         $skills = $ses['skills'];
         $levelIdx = array_search($ses['level'], self::LEVELS);
         $count = count($st['served']);
 
+        if (!empty($st['list'])) {   // a fixed list of tasks (startList): nothing else is added
+            $mid = $st['list'][$count] ?? null;
+            return $mid === null ? null : Content::item($mid);
+        }
         $smart = !empty($st['smart']);
         $comeback = !empty($st['comeback']);
         if ($comeback) {
@@ -561,6 +647,7 @@ final class Engine
             if (!in_array($it['skill'], $skills, true) || isset($served[$it['id']]) || isset($paused[$it['id']])) continue;
             if (isset($usedSentence[Content::sentenceKey($it)])) continue;
             if ($placement && ($it['kind'] === 'write' || $it['bloom'] > 4 || Content::role($it) === 'learn' || !empty($it['practice_only']))) continue;
+            if ($noTyping && ($it['kind'] === 'text' || self::typedForm($it))) continue;   // the diagnostic test: no typing, only choosing and dragging (teacher, 1 December)
             if (($ses['source'] ?? '') === 'path_check' && Content::role($it) === 'learn') continue;   // a quick check asks only tasks that need the form   // the level test asks only tasks that need the form (teacher, 3 November)   // practice only: easy first steps and tasks a hint gives away
             // open writing (the least support) only after a right typed answer on that topic in this session (teacher's scaffolding rule)
             if (!$placement && $it['kind'] === 'write' && empty($rightHere[$it['skill']])) continue;
@@ -618,13 +705,13 @@ final class Engine
             }
             // the level test asks the learner to type the form (teacher, 6 November): a topic with typed tasks offers only those;
             // a topic without any keeps its other tasks, so a block still has three different topics
-            foreach ($bySkill as $s => $list) { $t = array_values(array_filter($list, fn($it) => self::typedForm($it))); if ($t) $bySkill[$s] = $t; }
+            if (!$noTyping) foreach ($bySkill as $s => $list) { $t = array_values(array_filter($list, fn($it) => self::typedForm($it))); if ($t) $bySkill[$s] = $t; }
         } elseif ($placement) {
             // leave out topics whose easiest task is far too hard for the ability found (unless that would leave nothing)
             $wider = array_filter($bySkill, fn($list) => min(array_column($list, 'd')) <= $theta + 2.0);   // one half-level more, for a topic not used yet (teacher, 16 November)
             $near = array_filter($bySkill, fn($list) => min(array_column($list, 'd')) <= $theta + 1.0);
             if ($near) $bySkill = $near;
-            foreach ($bySkill as $s => $list) { $t = array_values(array_filter($list, fn($it) => self::typedForm($it))); if ($t) $bySkill[$s] = $t; }
+            if (!$noTyping) foreach ($bySkill as $s => $list) { $t = array_values(array_filter($list, fn($it) => self::typedForm($it))); if ($t) $bySkill[$s] = $t; }
         }
 
         // placement (teacher, 16 November): every question is about another topic, so an explanation shown after one answer does not
@@ -636,7 +723,7 @@ final class Engine
             $fresh = array_filter($bySkill, fn($list, $sk) => !isset($usedFam[$fam($sk)]), ARRAY_FILTER_USE_BOTH);
             if (!$fresh && !empty($wider)) {   // every near topic used: an unused one half a level higher, its easiest typed tasks
                 $fresh = array_filter($wider, fn($list, $sk) => !isset($usedFam[$fam($sk)]), ARRAY_FILTER_USE_BOTH);
-                foreach ($fresh as $sk => $list) { $t = array_values(array_filter($list, fn($it) => self::typedForm($it))); if ($t) $fresh[$sk] = $t; }
+                if (!$noTyping) foreach ($fresh as $sk => $list) { $t = array_values(array_filter($list, fn($it) => self::typedForm($it))); if ($t) $fresh[$sk] = $t; }
             }
             if ($fresh) $bySkill = $fresh;
             // fine-tuning for a learner with no mistake so far: no task below the top full level passed, while a topic still has one at or above it
@@ -1002,6 +1089,20 @@ final class Engine
             $out['fixed'] = (int) ($ses['state']['fixed'] ?? 0);
             $out['comeback'] = !empty($ses['state']['comeback']);
             $out['open_after'] = count($m['open']);
+            $here = array_filter($m['open'], fn($o) => isset($bySkill[$o['skill']]));
+            $out['open_here'] = count($here);
+            // the wrong answers of this session, to look at again (teacher's tester, 3 December): the task, what the learner gave, the right answer, why
+            $out['wrong_list'] = [];
+            foreach (Db::all('SELECT item_id, answer FROM attempts WHERE psession_id = ? AND correct = 0 ORDER BY id ASC LIMIT 30', [$ses['id']]) as $w) {
+                $wit = Content::item((string) $w['item_id']);
+                if (!$wit || Content::role($wit) === 'learn') continue;
+                $raw = json_decode((string) $w['answer'], true) ?? $w['answer'];
+                $given = is_array($raw) ? implode($wit['kind'] === 'order' ? ' ' : ' / ', array_map('strval', $raw)) : (string) $raw;
+                $g = Grader::grade($wit, $raw);
+                $out['wrong_list'][] = ['q' => Content::shownQ($wit['q']), 'given' => trim($given), 'show' => $g['show'], 'why' => $wit['why'] ?? '', 'why_lv' => $wit['why_lv'] ?? null];
+            }
+            $out['open_here_q'] = 0;   // how many questions that Second Chance asks (0: today's mistakes have no other task yet, they come back tomorrow)
+            if ($here) { try { $out['open_here_q'] = count(self::comebackQueue((int) $ses['user_id'], array_keys($bySkill))[0]); } catch (ApiError $e) {} }   // open mistakes in this session's topics: "Practise this rule again (1 question)" (teacher's tester, 3 December)
             $out['review_due'] = count(Mistakes::reviewDue((int) $ses['user_id'], $m));
             $out['fixed_total'] = $m['fixed'];
             $out['fixed_list'] = array_values(array_filter(array_map(function ($id) {   // the sentences fixed in this session (teacher, 16 November)
@@ -1014,6 +1115,11 @@ final class Engine
             $q = Mistakes::queue((int) $ses['user_id'], 1);   // what comes next time: the topic of the oldest open mistake
             $nextSkill = $q ? Content::skill(Content::item($q[0])['skill']) : null;
             $out['next_topic'] = $nextSkill ? $nextSkill['label'] : null;
+            // Advent: how far the last 10 answers are from opening the next door, with "Do N more" (teacher, 6 December)
+            if (($ses['source'] ?? '') !== 'advent' && empty($ses['state']['advent_doors'])) {
+                $out['advent_left'] = Advent::summaryLine((int) $ses['user_id']);
+                if ($out['advent_left']) $out['advent_left'] += ['skills' => array_keys($bySkill), 'level' => $ses['level'] ?: 'A2.2'];
+            }
         }
 
         if ($ses['mode'] === 'placement') {

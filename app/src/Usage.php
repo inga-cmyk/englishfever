@@ -7,7 +7,7 @@
 final class Usage
 {
     /** Where a session can be started. */
-    public const SOURCES = ['placement', 'path', 'path_check', 'path_review', 'surprise', 'second_chance', 'home_topic', 'practice_page', 'rule_card', 'summary', 'new_point'];
+    public const SOURCES = ['placement', 'path', 'path_check', 'path_review', 'surprise', 'second_chance', 'home_topic', 'practice_page', 'rule_card', 'summary', 'new_point', 'advent', 'diagnostic', 'reported', 'advent_more', 'history'];
 
     /** Actions that may be logged, with a short meaning for the teacher page. */
     public const EVENTS = [
@@ -29,6 +29,8 @@ final class Usage
         'welcome_ok' => 'Closed the welcome-back message with its button',
         'first_step' => 'Started the first training from the level test result (the topic missed)',
         'retake' => 'Opened the level test again (home: the invitation for an old test; old / due: from My level)',
+        'advent' => 'Opened an Advent calendar door (the day; -late = a missed door opened later)',
+        'tip' => 'Opened the tip of the day in Latvian or closed it',
     ];
     private const DAY_CAP = 2000;   // per learner per day: a page that loops cannot fill the table
 

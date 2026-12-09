@@ -36,6 +36,8 @@
     volume: '<path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
     mute: '<path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6"/>',
     flame: '<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.2 2-4 .3 1.2 1 2 2 2 0-3-1-5 1-8z"/>',
+    lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+    unlock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/>',
     clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
     trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M10 17h4"/>',
@@ -234,11 +236,42 @@
       '<path d="M19 22.4H21L20 23.4Z" fill="#E8788A"/><path d="M18.2 24L18.8 25.8L19.4 24.2ZM20.6 24.2L21.2 25.8L21.8 24Z" fill="#fff"/>',
     ember: '<path d="M20 4.5C21.4 10.8 30 14 30 24.5C30 30.6 25.8 34.8 20 34.8C14.2 34.8 10 30.6 10 24.5C10 20.8 12 18.2 14.4 15.8C14.8 18 15.8 19.6 17.6 20.4C16.4 14.4 17.6 9 20 4.5Z" fill="#F26A1B"/>' +
       '<path d="M20 18C22.8 22 26 24.6 26 28.8C26 32 23.4 33.8 20 33.8C16.6 33.8 14 32 14 28.8C14 25.6 17.4 22.8 20 18Z" fill="#FFC93C"/>' +
-      '<path d="M14.6 25.4H25.4V27C25.4 28.4 24.4 29 23.4 29H22.4C21.4 29 20.8 28.4 20.6 27.6H19.4C19.2 28.4 18.6 29 17.6 29H16.6C15.6 29 14.6 28.4 14.6 27Z" fill="' + K + '"/><path d="M16 26.2H17.6M21.6 26.2H23.2" stroke="#fff" stroke-width=".6" opacity=".55" stroke-linecap="round"/><path d="M18 31Q20.4 32.4 22.4 30.6" fill="none" stroke="' + K + '" stroke-width=".9" stroke-linecap="round"/>'
+      '<path d="M14.6 25.4H25.4V27C25.4 28.4 24.4 29 23.4 29H22.4C21.4 29 20.8 28.4 20.6 27.6H19.4C19.2 28.4 18.6 29 17.6 29H16.6C15.6 29 14.6 28.4 14.6 27Z" fill="' + K + '"/><path d="M16 26.2H17.6M21.6 26.2H23.2" stroke="#fff" stroke-width=".6" opacity=".55" stroke-linecap="round"/><path d="M18 31Q20.4 32.4 22.4 30.6" fill="none" stroke="' + K + '" stroke-width=".9" stroke-linecap="round"/>',
+    // Winter, December (teacher, 29 November): each one comes from a door of the Advent calendar
+    snowman: '<circle cx="20" cy="29.4" r="8.4" fill="#FBFAF7"/><circle cx="20" cy="17" r="6" fill="#FBFAF7"/>' +
+      '<rect x="14.4" y="10.4" width="11.2" height="1.7" rx=".8" fill="' + K + '"/><rect x="16.4" y="5" width="7.2" height="6" rx="1" fill="' + K + '"/><rect x="16.4" y="8.9" width="7.2" height="1.3" fill="' + RED + '"/>' +
+      '<circle cx="17.9" cy="16.2" r=".85" fill="' + K + '"/><circle cx="22.1" cy="16.2" r=".85" fill="' + K + '"/><path d="M20 17.8L24.6 18.9L20 19.4Z" fill="#E8772E"/>' +
+      '<path d="M14.4 21.6Q20 24.2 25.6 21.6V23.4Q20 26 14.4 23.4Z" fill="' + RED + '"/><rect x="21.8" y="22.8" width="2.5" height="5.4" rx=".9" fill="' + RED + '"/>' +
+      '<circle cx="20" cy="27.6" r=".85" fill="' + K + '"/><circle cx="20" cy="31" r=".85" fill="' + K + '"/>',
+    reindeer: '<path d="M14.6 13L11.2 5.8M12.4 9.2L8.6 8.4M25.4 13L28.8 5.8M27.6 9.2L31.4 8.4" fill="none" stroke="#8A5A3B" stroke-width="1.7" stroke-linecap="round"/>' +
+      '<ellipse cx="11.6" cy="16" rx="3.2" ry="1.5" transform="rotate(-25 11.6 16)" fill="#A0673F"/><ellipse cx="28.4" cy="16" rx="3.2" ry="1.5" transform="rotate(25 28.4 16)" fill="#A0673F"/>' +
+      '<path d="M12.6 18.4C12.6 13.2 15.8 11 20 11C24.2 11 27.4 13.2 27.4 18.4C27.4 24.4 24.6 31 20 31.8C15.4 31 12.6 24.4 12.6 18.4Z" fill="#A0673F"/>' +
+      '<ellipse cx="20" cy="26.4" rx="4.8" ry="4" fill="#D9A982"/><circle cx="17" cy="19" r="1.05" fill="' + K + '"/><circle cx="23" cy="19" r="1.05" fill="' + K + '"/>' +
+      '<circle cx="20" cy="24.8" r="2.5" fill="' + RED + '"/><circle cx="19.2" cy="24" r=".65" fill="#fff" opacity=".7"/><path d="M18.4 28.4Q20 29.6 21.6 28.4" fill="none" stroke="' + K + '" stroke-width=".8" stroke-linecap="round"/>',
+    gingerbread: '<circle cx="20" cy="12.4" r="5.6" fill="#B8743D"/>' +
+      '<path d="M14.6 18.6H25.4L30.4 21.6C31.5 22.3 31.1 24.1 29.8 24.1L25.4 23.7V27.6L28.3 33C28.9 34.2 27.7 35.3 26.6 34.6L20 30.5L13.4 34.6C12.3 35.3 11.1 34.2 11.7 33L14.6 27.6V23.7L10.2 24.1C8.9 24.1 8.5 22.3 9.6 21.6Z" fill="#B8743D"/>' +
+      '<circle cx="18" cy="11.6" r=".85" fill="#fff"/><circle cx="22" cy="11.6" r=".85" fill="#fff"/><path d="M17.8 13.9Q20 15.6 22.2 13.9" fill="none" stroke="#fff" stroke-width=".9" stroke-linecap="round"/>' +
+      '<path d="M17.4 17.4L20 18.5L17.4 19.6Z M22.6 17.4L20 18.5L22.6 19.6Z" fill="' + RED + '"/><circle cx="20" cy="22" r=".95" fill="#fff"/><circle cx="20" cy="25" r=".95" fill="#fff"/>' +
+      '<path d="M10.6 22.9l.9-.7.9.7M27.6 22.9l.9-.7.9.7M13.4 32.4l.8-.8.8.8M25 32.4l.8-.8.8.8" fill="none" stroke="#fff" stroke-width=".8" stroke-linecap="round" stroke-linejoin="round"/>',
+    penguin: '<path d="M11.2 19C8.8 21.8 8.6 25.8 9.6 27.6C11 26.4 11.8 24 12 21Z" fill="#22303F"/><path d="M28.8 19C31.2 21.8 31.4 25.8 30.4 27.6C29 26.4 28.2 24 28 21Z" fill="#22303F"/>' +
+      '<path d="M20 6.6C26 6.6 29 11.6 29 18.6C29 26.6 26.8 33.4 20 33.4C13.2 33.4 11 26.6 11 18.6C11 11.6 14 6.6 20 6.6Z" fill="#22303F"/>' +
+      '<path d="M20 11C24 11 25.6 14 25.6 17.8C25.6 25 24.4 31.6 20 31.6C15.6 31.6 14.4 25 14.4 17.8C14.4 14 16 11 20 11Z" fill="#FBFAF7"/>' +
+      '<ellipse cx="17" cy="33.6" rx="2.6" ry="1.1" fill="#F2A33A"/><ellipse cx="23" cy="33.6" rx="2.6" ry="1.1" fill="#F2A33A"/>' +
+      '<circle cx="17.8" cy="15.6" r="1" fill="' + K + '"/><circle cx="22.2" cy="15.6" r="1" fill="' + K + '"/><path d="M18.4 17.6H21.6L20 19.6Z" fill="#F2A33A"/>' +
+      '<path d="M13.6 21.2Q20 24 26.4 21.2V23.4Q20 26.2 13.6 23.4Z" fill="' + RED + '"/><rect x="22.6" y="22.8" width="2.4" height="5.4" rx=".8" fill="' + RED + '"/>',
+    gnome: '<path d="M20 2.6C24.4 6 30.2 13.6 31.2 20.6H8.8C9.8 13.6 15.6 6 20 2.6Z" fill="' + RED + '"/><path d="M20 2.6C21.6 5 22.2 8 21.6 11" stroke="#A11F30" stroke-width=".9" fill="none" stroke-linecap="round"/>' +
+      '<path d="M20 10.6L21 12.8L23.4 13.1L21.6 14.7L22.1 17.1L20 15.9L17.9 17.1L18.4 14.7L16.6 13.1L19 12.8Z" fill="' + GOLD + '"/>' +
+      '<path d="M9.4 22.4C8.8 30 14 36.4 20 37.4C26 36.4 31.2 30 30.6 22.4C28 24.6 25.4 25.6 23.2 25.6C22 27.4 18 27.4 16.8 25.6C14.6 25.6 12 24.6 9.4 22.4Z" fill="#FBFAF7"/>' +
+      '<path d="M14 29.6Q16.4 31.4 18 30M26 29.6Q23.6 31.4 22 30M20 31V35" stroke="#E2DCCF" stroke-width=".8" fill="none" stroke-linecap="round"/>' +
+      '<rect x="7.8" y="19.2" width="24.4" height="3.8" rx="1.9" fill="#FBFAF7"/><circle cx="20" cy="25" r="3.2" fill="#E8A57E"/><circle cx="19.1" cy="24.1" r=".8" fill="#fff" opacity=".6"/>',
+    goldstar: '<path d="M20 7.5L23.23 16.05L32.36 16.48L25.23 22.2L27.64 31.02L20 26L12.36 31.02L14.77 22.2L7.64 16.48L16.77 16.05Z" fill="' + GOLD + '" stroke="#B8860B" stroke-width=".9" stroke-linejoin="round"/>' +
+      '<circle cx="17.6" cy="19" r=".95" fill="' + K + '"/><circle cx="22.4" cy="19" r=".95" fill="' + K + '"/><path d="M18 21.6Q20 23.2 22 21.6" fill="none" stroke="' + K + '" stroke-width=".9" stroke-linecap="round"/>' +
+      '<circle cx="16.2" cy="21.4" r=".9" fill="#E8788A" opacity=".55"/><circle cx="23.8" cy="21.4" r=".9" fill="#E8788A" opacity=".55"/>'
   };
   var AV_COLORS = { raspberry: ['#DE3163', '#FFFFFF'], gold: ['#DEC17A', '#020101'], ink: ['#1E1E2C', '#DEC17A'], cream: ['#F3EAD3', '#8A6A22'], plum: ['#4A1730', '#DEC17A'], sand: ['#A39E93', '#020101'] };
   var AV_NAMES = { flame: 'Flame', spark: 'Spark', bolt: 'Bolt', sun: 'Sun', thermo: 'Thermometer', wave: 'Wave', comet: 'Comet', leaf: 'Leaf',
     lvheart: 'Red-white-red heart', lvflag: 'Latvian flag', auseklis: 'Auseklis', lacplesis: 'Lāčplēsis', lvribbon: 'Red-white-red ribbon', lvmap: 'Map of Latvia',
+    snowman: 'Snowman', reindeer: 'Reindeer', gingerbread: 'Gingerbread man', penguin: 'Penguin', gnome: 'Christmas gnome', goldstar: 'Gold star',
     pumpkin: 'Pumpkin', ghost: 'Ghost', witch: 'Witch', vampire: 'Vampire', mummy: 'Mummy', skeleton: 'Skeleton', blackcat: 'Black cat', bat: 'Bat',
     vera: 'Vera', marco: 'Marco', cleo: 'Cleo', hana: 'Hana', fay: 'Fay', june: 'June', dev: 'Dev', eli: 'Eli', gus: 'Gus', ivan: 'Ivan',
     nova: 'Nova', captain: 'Captain', sleuth: 'Sleuth', reggie: 'Reggie', will: 'Will', guard: 'Guard', prof: 'Professor', fox: 'Fox', ember: 'Ember', initial: 'My initial',
@@ -394,5 +427,5 @@
     return s;
   }
 
-  window.UI = { markForms: markForms, rich: rich, avatar: avatar, AV_GLYPHS: Object.keys(AV_GLYPHS), AV_CHARS: Object.keys(AV_CHARS), AV_PEOPLE: ['vera', 'marco', 'cleo', 'hana', 'fay', 'june', 'dev', 'eli', 'gus', 'ivan'], AV_FUN: ['nova', 'captain', 'sleuth', 'reggie', 'will', 'guard', 'prof', 'ember', 'fox'], AV_LATVIA: ['lvheart', 'lvflag', 'lvribbon', 'auseklis', 'lacplesis', 'lvmap'], AV_HALLOWEEN: ['pumpkin', 'ghost', 'witch', 'vampire', 'mummy', 'skeleton', 'blackcat', 'bat'], AV_COLORS: Object.keys(AV_COLORS), AV_NAMES: AV_NAMES, AV_COLOR_VALUES: AV_COLORS, h: h, icon: icon, api: api, fmtDuration: fmtDuration, fmtAgo: fmtAgo, fmtDate: fmtDate, toast: toast, modal: modal };
+  window.UI = { markForms: markForms, rich: rich, avatar: avatar, AV_GLYPHS: Object.keys(AV_GLYPHS), AV_CHARS: Object.keys(AV_CHARS), AV_PEOPLE: ['vera', 'marco', 'cleo', 'hana', 'fay', 'june', 'dev', 'eli', 'gus', 'ivan'], AV_FUN: ['nova', 'captain', 'sleuth', 'reggie', 'will', 'guard', 'prof', 'ember', 'fox'], AV_LATVIA: ['lvheart', 'lvflag', 'lvribbon', 'auseklis', 'lacplesis', 'lvmap'], AV_WINTER: ['snowman', 'reindeer', 'gingerbread', 'gnome', 'penguin', 'goldstar'], AV_HALLOWEEN: ['pumpkin', 'ghost', 'witch', 'vampire', 'mummy', 'skeleton', 'blackcat', 'bat'], AV_COLORS: Object.keys(AV_COLORS), AV_NAMES: AV_NAMES, AV_COLOR_VALUES: AV_COLORS, h: h, icon: icon, api: api, fmtDuration: fmtDuration, fmtAgo: fmtAgo, fmtDate: fmtDate, toast: toast, modal: modal };
 })();

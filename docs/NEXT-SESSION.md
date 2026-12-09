@@ -7,6 +7,7 @@ and the top of `docs/CHANGELOG-practice-app.md`. Reply to Inga in Latvian.
 
 ## Standing rules (Inga)
 - Work and push only on `claude/intelligent-albattani-2e9bfi`. Never push to `live`. Never touch WordPress or Hostinger.
+- Deployment (9 December): the Hostinger auto-deployment from `live` is switched off; a new zip goes to Inga, who passes it to her deployment chat (see `docs/AGENT-HANDOVER.md`, section 4).
 - Never deploy: Inga uploads `dist/practice-app-update.zip` herself
   (https://github.com/inga-cmyk/englishfever/raw/claude/intelligent-albattani-2e9bfi/dist/practice-app-update.zip),
   then imports drafts: Prepared questions → Add all → Approve all.

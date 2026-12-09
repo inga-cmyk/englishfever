@@ -1,0 +1,24 @@
+# r22b judge: summary
+
+- r22b-002 (built-in:fu-B12-3b-r3): **fix**. Both readers: 'You might/could fall off that chair!' is correct, natural English for a warning and the situation does not exclude it. r22-006 accepted 'will' with a note on the same ground; the possibility modals are added with a note.
+- r22b-003 (built-in:ppp-B11-5a-r5): **keep**. Decided in r22-011. 'is sending' and 'will be sent' are the card's mistakes; after you have clicked Send only the finished form fits. 'just' in the correct option is the option, not the start.
+- r22b-004 (built-in:cs-B11-5a-r3): **keep**. Decided in r22-015. 'If I would be you' and present/will are the card's listed mistakes (IF-WOULD); readers call them weak, not correct.
+- r22b-005 (b1-cond-rep-1.csv:27): **keep**. 'will die' / 'dies' / going to / might / may are already accepted (r22-019). 'won't die' is illogical after 'Unless you water it'.
+- r22b-006 (b1-cond-rep-1.csv:137): **keep**. US spelling and 'might not have' are already accepted. 'would have won' and dropping 'the match' change the content (r22-023, r21d-005).
+- r22b-007 (b1-cond-rep-1.csv:171): **keep**. can/could/was able to and optional 'that' are already accepted (r22-024). 'he'd help me' changes can to would; stays rejected.
+- r22b-008 (b1-cond-rep-1.csv:232): **keep**. Fixed in r22-028: 'where does' is the card's own mistake (question order in an indirect question). 'Too easy' is not a reason; a two-word card is fine.
+- r22b-009 (b1-new-1.csv:34): **keep**. 'never used to' and 'used not to' are already accepted. 'didn't used to' is the card's listed mistake (teacher, 11 November). 'We never had a car' drops used to and changes the meaning (past habit/state).
+- r22b-010 (b1-new-1.csv:35): **keep**. Same as r22b-009: 'didn't used to' stays rejected (card mistake); repetition is not a reason.
+- r22b-011 (b1-new-2.csv:40): **keep**. Joins with 'with a dog that' / 'who has a dog that/which' are already accepted (r22-033). 'could open' changes the tense; 'a dog who' uses who for an animal, which the card teaches as which/that.
+- r22b-012 (b1-new-3.csv:69): **keep**. 'ate' and 'has eaten' are accepted (r22-036). 'did eat' is the mistake the task is about: no did when Who is the subject.
+- r22b-013 (b1-new-5.csv:139): **keep**. Both orders are accepted (r22-050); level alone is not a reason.
+- r22b-014 (b1-tenses-1.csv:61): **keep**. Present continuous, going to and will be meeting are accepted (r22-063). 'will meet' for a fixed arrangement is the card's mistake (decision vs plan); the reader also calls it less natural, not a different correct form of the plan.
+- r22b-015 (b1-tenses-1.csv:66): **fix**. Reader 2: 'When are your parents coming?' is the same form and the same question; added (no note needed, like 'coming to visit you'). Keeping 'on Saturday' in a When-question is illogical; 'When do your parents visit you?' asks about a habit. The time in the sentence is what the question replaces (r22-065).
+- r22b-016 (b1-tenses-1.csv:85): **keep**. The reverse order is illogical (cause and result swapped), as decided in r22-066/073. Duplicate 'he' is fine.
+- r22b-017 (b1-tenses-1.csv:99): **fix**. Both readers: 'there' for 'in Rome' is correct, natural and the same form; added. 'How long were they in Rome?' changes the given verb; rejected.
+- r22b-018 (b1-tenses-1.csv:102): **keep**. Fixed in r22-072; pairs are unique. 'Too easy' is not a reason.
+- r22b-019 (b1-tenses-2.csv:8): **keep**. Both readings with 'that' are accepted (r22-075). Dropping 'that' leaves a card unused.
+- r22b-020 (b1-upgrades-1.csv:56): **keep**. Decided in r22-090: the indirect forms are accepted; the direct question with 'Excuse me ... please' stays rejected (situation-not-form rule, r21d-001).
+- r22b-021 (compare-past-1.csv:39): **keep**. Decided in r22-093: 'just had' / 'had had' do not show the earlier past after 'weren't' (and 'had had' drops the cue 'just').
+- r22b-022 (compare-past-1.csv:43): **keep**. Decided in r22-094: 'just got' does not show the earlier past; 'had got' drops 'just'; 'arrived' is not the given verb.
+- r22b-023 (comparison-1.csv:46): **fix**. Both readers: 'past/future' is not a believable mistake. Replaced with the real confusion of 'as ... as' with 'not as ... as'. Level alone is not a reason.

@@ -1697,7 +1697,7 @@
         list.length ? h('div', { class: 'chipsel tilesel tilegrid', role: 'group', 'aria-label': 'Topics found' }, list.map(topicChoice))
           : h('p', { class: 'small muted', style: 'margin:0' }, 'Try one word, e.g. passive, conditional, article.'));
     }
-    var search = h('input', { type: 'search', class: 'topic-search', placeholder: 'Find a topic, e.g. passive', 'aria-label': 'Find a topic', autocomplete: 'off', spellcheck: 'false',
+    var search = h('input', { type: 'search', class: 'topic-search', 'aria-label': 'Find a topic', autocomplete: 'off', spellcheck: 'false',
       oninput: function () { query = search.value.trim(); redraw(); },
       onchange: function () { if (query) track('topic_search', query.slice(0, 40)); } });
     var timer = null;

@@ -1,0 +1,515 @@
+{
+ "cmpppc1210b-001": {
+  "hash": "3eccfeb26832b60b",
+  "gate_key": "cmp_ppc | B1.1 | gap | Your eyes are red. Have you ___? (cry) | ",
+  "src": "cmp-ppc-1.csv:2",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "been crying",
+     "cried"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2474",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Your eyes are red. Have you ___? (cry)",
+   "why": "Red eyes now: you can see the activity. *Have you been crying?*",
+   "why_lv": "Sarkanas acis tagad: redzams, kas noticis. *Have you been crying?*",
+   "answer_notes": [
+    [
+     "cried",
+     "Also correct. *Been crying* is more usual: you can see the activity.",
+     "Arī pareizi. Biežāk saka *been crying*: redzams, kas noticis."
+    ]
+   ],
+   "answers": [
+    [
+     "been crying",
+     "cried"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:2"
+  }
+ },
+ "cmpppc1210b-002": {
+  "hash": "4186a51ddb01ccd6",
+  "gate_key": "cmp_ppc | B1.1 | gap | She ___ three emails so far this morning. (write) | ",
+  "src": "cmp-ppc-1.csv:3",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'s written",
+     "has written"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2475",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "She ___ three emails so far this morning. (write)",
+   "why": "*Three emails* = how many: *has written*.",
+   "why_lv": "*Three emails* = cik daudz: *has written*.",
+   "answers": [
+    [
+     "'s written",
+     "has written"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:3"
+  }
+ },
+ "cmpppc1210b-003": {
+  "hash": "afc5be80ccc2ca39",
+  "gate_key": "cmp_ppc | B1.1 | mcq | Choose the correct option: I ___ Anna since we were at school. | 've known",
+  "src": "cmp-ppc-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "'ve known",
+   "wrong": [
+    "'ve been knowing",
+    "'m knowing"
+   ]
+  },
+  "item": {
+   "id": "c-2476",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ Anna since we were at school.",
+   "why": "*Know* is not used with *-ing*: *I've known*.",
+   "why_lv": "*Know* nelieto ar *-ing*: *I've known*.",
+   "correct": "'ve known",
+   "wrong": [
+    "'ve been knowing",
+    "'m knowing"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:4"
+  }
+ },
+ "cmpppc1210b-004": {
+  "hash": "11e6ac2c45425eb2",
+  "gate_key": "cmp_ppc | B1.1 | mcq | Choose the correct option: You're out of breath. ___? | Have you been running",
+  "src": "cmp-ppc-1.csv:5",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "Have you been running",
+   "wrong": [
+    "Are you running",
+    "Have you ran"
+   ]
+  },
+  "item": {
+   "id": "c-2477",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: You're out of breath. ___?",
+   "why": "You can see the activity (out of breath): *Have you been running?*",
+   "why_lv": "Redzams, kas noticis (aizelsies): *Have you been running?*",
+   "correct": "Have you been running",
+   "wrong": [
+    "Are you running",
+    "Have you ran"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:5"
+  }
+ },
+ "cmpppc1210b-005": {
+  "hash": "bbd155211dce4826",
+  "gate_key": "cmp_ppc | B1.1 | gap | We ___ the house for three weeks, and we ___ two rooms so far. (paint / paint) | ",
+  "src": "cmp-ppc-1.csv:6",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'ve been painting",
+     "have been painting",
+     "'ve painted",
+     "have painted"
+    ],
+    [
+     "'ve painted",
+     "have painted"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2478",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "We ___ the house for three weeks, and we ___ two rooms so far. (paint / paint)",
+   "why": "*For three weeks* = how long: *'ve been painting*. *Two rooms* = how many: *'ve painted*.",
+   "why_lv": "*For three weeks* = cik ilgi: *'ve been painting*. *Two rooms* = cik daudz: *'ve painted*.",
+   "answer_notes": [
+    [
+     "'ve painted / 've painted",
+     "Also correct for the first gap: *for three weeks* sounds more natural with *'ve been painting*.",
+     "Pirmajā spraugā arī pareizi: ar *for three weeks* dabiskāk skan *'ve been painting*."
+    ]
+   ],
+   "answers": [
+    [
+     "'ve been painting",
+     "have been painting",
+     "'ve painted",
+     "have painted"
+    ],
+    [
+     "'ve painted",
+     "have painted"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:6"
+  }
+ },
+ "cmpppc1210b-006": {
+  "hash": "bdd22c7852b1e81c",
+  "gate_key": "cmp_ppc | B1.1 | mcq | Choose the correct option: How many cups of coffee ___ today? | have you had",
+  "src": "cmp-ppc-1.csv:7",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "have you had",
+   "wrong": [
+    "are you having",
+    "do you have"
+   ]
+  },
+  "item": {
+   "id": "c-2479",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: How many cups of coffee ___ today?",
+   "why": "*How many* = an amount: *have you had*.",
+   "why_lv": "*How many* = daudzums: *have you had*.",
+   "correct": "have you had",
+   "wrong": [
+    "are you having",
+    "do you have"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:7"
+  }
+ },
+ "cmpppc1210b-007": {
+  "hash": "7bd99e677786288e",
+  "gate_key": "cmp_ppc | B1.1 | mcq | Which sentence is NOT correct? | I've been drinking four cups of coffee today.",
+  "src": "cmp-ppc-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "I've been drinking four cups of coffee today.",
+   "wrong": [
+    "I've been drinking coffee all morning.",
+    "I've drunk four cups of coffee today.",
+    "How long have you been drinking coffee?"
+   ]
+  },
+  "item": {
+   "id": "c-2480",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*Four cups* = how many: *I've drunk four cups*.",
+   "why_lv": "*Four cups* = cik daudz: *I've drunk four cups*.",
+   "correct": "I've been drinking four cups of coffee today.",
+   "wrong": [
+    "I've been drinking coffee all morning.",
+    "I've drunk four cups of coffee today.",
+    "How long have you been drinking coffee?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:8"
+  }
+ },
+ "cmpppc1210b-008": {
+  "hash": "aca306fca99c33d2",
+  "gate_key": "cmp_ppc | B1.1 | order | Put the words in order. | i've been waiting for you for an hour",
+  "src": "cmp-ppc-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "i've been waiting for you for an hour",
+   "also": [
+    "i've been waiting for an hour for you"
+   ]
+  },
+  "item": {
+   "id": "c-2481",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*have been* + *-ing* + *for* + how long.",
+   "why_lv": "*have been* + *-ing* + *for* + cik ilgi.",
+   "sentence": "i've been waiting for you for an hour",
+   "answers": [
+    [
+     "i've been waiting for you for an hour",
+     "i've been waiting for an hour for you"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:9"
+  }
+ },
+ "cmpppc1210b-009": {
+  "hash": "b8f0973c41f3371a",
+  "gate_key": "cmp_ppc | B1.2 | gap | Sorry I'm late. Have you ___ long? (wait) | ",
+  "src": "cmp-ppc-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "been waiting",
+     "waited"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2482",
+   "skill": "cmp_ppc",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Sorry I'm late. Have you ___ long? (wait)",
+   "why": "*Long* = how long, and the waiting has just stopped: *Have you been waiting?*",
+   "why_lv": "*Long* = cik ilgi, un gaidīšana tikko beigusies: *Have you been waiting?*",
+   "answer_notes": [
+    [
+     "waited",
+     "Also correct. *Been waiting* is more usual for how long.",
+     "Arī pareizi. Par to, cik ilgi, biežāk saka *been waiting*."
+    ]
+   ],
+   "answers": [
+    [
+     "been waiting",
+     "waited"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:10"
+  }
+ },
+ "cmpppc1210b-010": {
+  "hash": "9e7689a84914ac87",
+  "gate_key": "cmp_ppc | B1.2 | gap | Tom ___ his keys, so he can't get into his flat. (lose) | ",
+  "src": "cmp-ppc-1.csv:11",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'s lost",
+     "has lost",
+     "lost"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2483",
+   "skill": "cmp_ppc",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Tom ___ his keys, so he can't get into his flat. (lose)",
+   "why": "The result is important (he can't get in): *has lost*.",
+   "why_lv": "Svarīgs rezultāts (nevar tikt iekšā): *has lost*.",
+   "answer_notes": [
+    [
+     "lost",
+     "Also correct, especially in American English. In British English the result now usually takes *has lost*.",
+     "Arī pareizi, īpaši amerikāņu angļu valodā. Britu angļu valodā rezultātam tagad parasti saka *has lost*."
+    ]
+   ],
+   "answers": [
+    [
+     "'s lost",
+     "has lost",
+     "lost"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:11"
+  }
+ },
+ "cmpppc1210b-011": {
+  "hash": "311aabb0cef83352",
+  "gate_key": "cmp_ppc | B1.2 | gap | I ___ this book for a week, but I ___ it yet. (read / not finish) | ",
+  "src": "cmp-ppc-1.csv:12",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'ve been reading",
+     "have been reading"
+    ],
+    [
+     "haven't finished",
+     "have not finished"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2484",
+   "skill": "cmp_ppc",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I ___ this book for a week, but I ___ it yet. (read / not finish)",
+   "why": "*For a week* = the activity goes on: *'ve been reading*. *Not finished yet* = the result: *haven't finished*.",
+   "why_lv": "*For a week* = darbība turpinās: *'ve been reading*. *Not finished yet* = rezultāts: *haven't finished*.",
+   "answers": [
+    [
+     "'ve been reading",
+     "have been reading"
+    ],
+    [
+     "haven't finished",
+     "have not finished"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:12"
+  }
+ },
+ "cmpppc1210b-012": {
+  "hash": "706075d5da7fe860",
+  "gate_key": "cmp_ppc | B1.2 | gap | How long ___ you ___ each other? (know) | ",
+  "src": "cmp-ppc-1.csv:13",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have"
+    ],
+    [
+     "known"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2485",
+   "skill": "cmp_ppc",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "How long ___ you ___ each other? (know)",
+   "why": "*Know* is not used with *-ing*, even with *how long*: *have you known*.",
+   "why_lv": "*Know* nelieto ar *-ing*, arī ar *how long*: *have you known*.",
+   "answers": [
+    [
+     "have"
+    ],
+    [
+     "known"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:13"
+  }
+ },
+ "cmpppc1210b-013": {
+  "hash": "517f4bf41c1331d5",
+  "gate_key": "cmp_ppc | B1.2 | gap | She ___ tennis since she was six, and she ___ three competitions. (play / win) | ",
+  "src": "cmp-ppc-1.csv:14",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'s been playing",
+     "has been playing",
+     "'s played",
+     "has played"
+    ],
+    [
+     "'s won",
+     "has won"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2486",
+   "skill": "cmp_ppc",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "She ___ tennis since she was six, and she ___ three competitions. (play / win)",
+   "why": "*Since she was six* = how long: *has been playing* (*has played* is fine too). *Three competitions* = how many: *has won*.",
+   "why_lv": "*Since she was six* = cik ilgi: *has been playing* (der arī *has played*). *Three competitions* = cik daudz: *has won*.",
+   "answers": [
+    [
+     "'s been playing",
+     "has been playing",
+     "'s played",
+     "has played"
+    ],
+    [
+     "'s won",
+     "has won"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:14"
+  }
+ }
+}

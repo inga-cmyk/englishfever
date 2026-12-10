@@ -1,0 +1,37 @@
+{
+ "cmpppc1210c-001": {
+  "hash": "e866c606b9d47d28",
+  "gate_key": "cmp_ppc | B1.1 | mcq | Which sentence is NOT correct? | I've been drinking four cups of coffee today.",
+  "src": "cmp-ppc-1.csv:8",
+  "point": "pp_ppc",
+  "key": {
+   "kind": "mcq",
+   "correct": "I've been drinking four cups of coffee today.",
+   "wrong": [
+    "I've been drinking coffee all morning.",
+    "Sam has read two books this week.",
+    "How long have you been drinking coffee?"
+   ]
+  },
+  "item": {
+   "id": "c-2480",
+   "skill": "cmp_ppc",
+   "level": "B1.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*Four cups* = how many: *I've drunk four cups*.",
+   "why_lv": "*Four cups* = cik daudz: *I've drunk four cups*.",
+   "correct": "I've been drinking four cups of coffee today.",
+   "wrong": [
+    "I've been drinking coffee all morning.",
+    "Sam has read two books this week.",
+    "How long have you been drinking coffee?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ppc",
+   "src": "cmp-ppc-1.csv:8"
+  }
+ }
+}

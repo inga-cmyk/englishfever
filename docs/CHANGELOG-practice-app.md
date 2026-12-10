@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-10 21:27 (10 December, put in by the agent on Inga's request)
+
+Small zip `practice-changed_1.zip`: new topic *present perfect simple or continuous* (card, `cmp-ppc-1.csv`), tour with Next on every step. 7 files through her browser from GitHub `a5be0fe`, checked by sha256; `card.html`, `index.html`, `src/version.php` through the connector; `installed.php` (metadata) not uploaded. All assets answer 200. **Inga: Prepared questions → Add all → Approve all** (new file `cmp-ppc-1.csv`).
+
 ## Live: version 2026-12-10 13:27 (10 December, put in by the agent on Inga's request)
 
 Small zip `practice-changed.zip`: `content/drafts/b1-tenses-1.csv` (the coffee word-order task accepts *because it usually keeps me awake*), through her browser from GitHub `b6e978d`, checked by sha256; `src/version.php` through the connector; `vendor/composer/installed.php` (metadata) not uploaded. **Inga: Prepared questions → Add all → Approve all.**
@@ -413,3 +417,5 @@ First update put in by an agent on Inga's request (*varam izmēģināt?*), with 
 - The question strip is there from the first question and drag-and-drop boards keep their height, so the page and the Check button do not jump; the drag hint goes away after checking.
 - The level picker shows only the levels that have questions (A2–C1).
 - "Please call to me tomorrow": *phone / ring* are accepted too.
+
+- 2026-12-10 — New topic **Present perfect simple or continuous** (`cmp_ppc`, B1.1–B1.2; teacher). Card after Murphy Units 9–11. The grammar point `pp_ppc` (8 tasks) moves here from Present perfect / Present perfect continuous (same ids, `moved_from` kept); form-only *have been + -ing* tasks stay where they were. 13 new tasks in `cmp-ppc-1.csv` (blind cmpppc1210, b, c). Research data: moved tasks keep their ids and history; only the topic they are served under changes. In zip 2026-12-10 21:27 (teacher approved the card).

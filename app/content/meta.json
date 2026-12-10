@@ -9429,6 +9429,187 @@
    "card": "A2"
   },
   {
+   "id": "cmp_ppc",
+   "label": "Present perfect simple or continuous",
+   "area": "active",
+   "levels": [
+    "B1.1",
+    "B1.2"
+   ],
+   "rule": {
+    "form": [
+     "*have / has been* + *-ing*: the activity, how long. *have / has* + 3rd form: the result, how much."
+    ],
+    "use": [
+     "*I've been reading all afternoon. I've read three chapters.*"
+    ],
+    "signals": "*for, since, all day, how long, how many, twice*",
+    "example": "*Tom's been writing emails all morning. He's written ten.*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "have / has been + -ing",
+       "have / has + 3rd form"
+      ],
+      "rows": [
+       [
+        "Meaning",
+        "the activity: is it still going on? || *I'[[ve been painting]] the kitchen. (not finished)*",
+        "the result: it is finished || *I'[[ve painted]] the kitchen. (it's done)*"
+       ],
+       [
+        "Question",
+        "How long? || *for two hours, since lunch, all day* ;; || *She'[[s been reading]] all afternoon.*",
+        "How much? How many? How many times? || *three chapters, twice, a lot* ;; || *She'[[s read]] three chapters.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "I'[[ve been reading]] three chapters.",
+       "I'[[ve read]] three chapters."
+      ],
+      [
+       "I'[[ve been knowing]] her for years.",
+       "I'[[ve known]] her for years."
+      ],
+      [
+       "I'[[m waiting]] for an hour.",
+       "I'[[ve been waiting]] for an hour."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "How long or how much?",
+       "s": [
+        "for",
+        "since",
+        "how long",
+        "how many"
+       ],
+       "ex": [
+        "Tom'[[s been writing]] emails all morning.",
+        "He'[[s written]] ten emails."
+       ]
+      },
+      {
+       "t": "You can see what happened",
+       "s": [
+        "out of breath",
+        "wet",
+        "tired"
+       ],
+       "ex": [
+        "Your hands are dirty. [[Have]] you [[been working]] in the garden?"
+       ]
+      },
+      {
+       "t": "Both are fine",
+       "s": [
+        "live",
+        "work"
+       ],
+       "ex": [
+        "I'[[ve lived]] here for ten years. = I'[[ve been living]] here for ten years."
+       ]
+      }
+     ],
+     "watch": [
+      "Not with *-ing*: *know, have (= own), like, want, believe*. *I'[[ve had]] this car since 2020.*"
+     ]
+    },
+    "watch": [
+     "Not with *-ing*: *know, have (= own), like, want, believe*. *I'[[ve had]] this car since 2020.*"
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*have / has been + -ing*: darbība, cik ilgi. *have / has* + 3. forma: rezultāts, cik daudz."
+    ],
+    "use": [
+     "*I've been reading all afternoon.* *I've read three chapters.*"
+    ],
+    "signals": "*for, since, all day, how long, how many, twice*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "have / has been + -ing",
+       "have / has + 3. forma"
+      ],
+      "rows": [
+       [
+        "Nozīme",
+        "pati darbība: vai tā vēl turpinās? || *I'[[ve been painting]] the kitchen. (nav pabeigts)*",
+        "rezultāts: tas ir pabeigts || *I'[[ve painted]] the kitchen. (gatavs)*"
+       ],
+       [
+        "Jautājums",
+        "Cik ilgi? || *for two hours, since lunch, all day* ;; || *She'[[s been reading]] all afternoon.*",
+        "Cik daudz? Cik reižu? || *three chapters, twice, a lot* ;; || *She'[[s read]] three chapters.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "I'[[ve been reading]] three chapters.",
+       "I'[[ve read]] three chapters."
+      ],
+      [
+       "I'[[ve been knowing]] her for years.",
+       "I'[[ve known]] her for years."
+      ],
+      [
+       "I'[[m waiting]] for an hour.",
+       "I'[[ve been waiting]] for an hour."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Cik ilgi vai cik daudz?",
+       "s": [
+        "for",
+        "since",
+        "how long",
+        "how many"
+       ],
+       "ex": [
+        "Tom'[[s been writing]] emails all morning.",
+        "He'[[s written]] ten emails."
+       ]
+      },
+      {
+       "t": "Redzams, kas noticis",
+       "s": [
+        "out of breath",
+        "wet",
+        "tired"
+       ],
+       "ex": [
+        "Your hands are dirty. [[Have]] you [[been working]] in the garden?"
+       ]
+      },
+      {
+       "t": "Der abi",
+       "s": [
+        "live",
+        "work"
+       ],
+       "ex": [
+        "I'[[ve lived]] here for ten years. = I'[[ve been living]] here for ten years."
+       ]
+      }
+     ],
+     "watch": [
+      "Bez *-ing*: *know, have (= piederēt), like, want, believe*. *I'[[ve had]] this car since 2020.*"
+     ]
+    },
+    "watch": [
+     "Bez *-ing*: *know, have (= piederēt), like, want, believe*. *I'[[ve had]] this car since 2020.*"
+    ]
+   },
+   "card": "B1"
+  },
+  {
    "id": "cmp_ps_pc",
    "label": "Past simple or past continuous",
    "area": "active",
@@ -14590,6 +14771,20 @@
     "pc_temp",
     "stative",
     "stative2"
+   ]
+  },
+  {
+   "from": "present_perfect",
+   "to": "cmp_ppc",
+   "points": [
+    "pp_ppc"
+   ]
+  },
+  {
+   "from": "present_perfect_continuous",
+   "to": "cmp_ppc",
+   "points": [
+    "pp_ppc"
    ]
   },
   {

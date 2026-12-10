@@ -542,13 +542,16 @@ LV_CARDS.update({
 # ───────── comparing past tenses (teacher, 29 October; Murphy, English Grammar in Use, Units 6, 13-16) ─────────
 SKILLS_NEW.extend([
     ("cmp_pres", "Present simple or present continuous", "active", ["A2.1", "A2.2", "B1.1"]),   # teacher, 10 December
+    ("cmp_ppc", "Present perfect simple or continuous", "active", ["B1.1", "B1.2"]),   # teacher, 10 December
     ("cmp_ps_pc", "Past simple or past continuous", "active", ["A2.2", "B1.1"]),
     ("cmp_pp_ps", "Present perfect or past simple", "active", ["A2.2", "B1.1"]),
     ("narrative", "Narrative tenses: past simple, past continuous, past perfect", "active", ["B1.1", "B1.2"]),
     ("narrative_b2", "Narrative tenses with past perfect continuous", "active", ["B2.1", "B2.2"]),
 ])
-ABBR_NEW.update({"cmp_pres": "cpr", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
+ABBR_NEW.update({"cmp_pres": "cpr", "cmp_ppc": "cppc", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
 CARDS.update({
+    "cmp_ppc": {"form": ["*have / has been* + *-ing*: the activity, how long. *have / has* + 3rd form: the result, how much."],
+                "use": ["*I've been reading all afternoon. I've read three chapters.*"], "signals": "*for, since, all day, how long, how many, twice*", "example": "*Tom's been writing emails all morning. He's written ten.*"},
     "cmp_pres": {"form": ["*am / is / are* + *-ing*: now, for a short time. Present simple: in general, again and again."],
                  "use": ["*I'm working from home this week. I usually work in the office.*"], "signals": "*now, at the moment, this week, usually, every day*", "example": "*What are you doing? What do you do?*"},
     "cmp_ps_pc": {"form": ["*was / were* + *-ing*: in the middle of an action. Past simple: a complete action."],
@@ -561,6 +564,7 @@ CARDS.update({
                      "use": ["*It had been raining, so the ground was wet.*"], "signals": "*for, since, all day, how long*", "example": "*We'd been playing for half an hour when it started to rain.*"},
 })
 LV_CARDS.update({
+    "cmp_ppc": {"form": ["have / has been + -ing: darbība, cik ilgi. have / has + 3. forma: rezultāts, cik daudz."], "use": ["I've been reading all afternoon. I've read three chapters."], "signals": "for, since, all day, how long, how many, twice"},
     "cmp_pres": {"form": ["am / is / are + -ing: tagad, īsu laiku. Present Simple: vispār, atkal un atkal."], "use": ["I'm working from home this week. I usually work in the office."], "signals": "now, at the moment, this week, usually, every day"},
     "cmp_ps_pc": {"form": ["was / were + -ing: darbības vidū. Past Simple: pabeigta darbība."], "use": ["We were walking home when I met Dan."], "signals": "when, while, at 10.30"},
     "cmp_pp_ps": {"form": ["have / has + 3. forma: situācija tagad. Past Simple: tikai pagātne."], "use": ["Tom has lost his key. Tom lost his key yesterday."], "signals": "yesterday, ago, today, since"},

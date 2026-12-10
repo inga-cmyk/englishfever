@@ -1,0 +1,176 @@
+[
+ {
+  "id": "cmpppc1210b-001",
+  "answer": "been crying",
+  "other_correct": [
+   "cried"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-002",
+  "answer": "has written",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-003",
+  "answer": "'ve known",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-004",
+  "answer": "Have you been running",
+  "other_correct": "",
+  "wrong_options_that_fit": "'Are you running' is grammatical, though odd after 'out of breath' (weak distractor).",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-005",
+  "answer": [
+   "have been painting",
+   "have painted"
+  ],
+  "other_correct": [
+   [
+    "have painted",
+    "have painted"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-006",
+  "answer": "have you had",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-007",
+  "answer": "I've been drinking four cups of coffee today.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-008",
+  "answer": [
+   "i've",
+   "been",
+   "waiting",
+   "for",
+   "you",
+   "for",
+   "an",
+   "hour"
+  ],
+  "other_correct": [
+   [
+    "i've",
+    "been",
+    "waiting",
+    "for",
+    "an",
+    "hour",
+    "for",
+    "you"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "No capital letter or full stop shown; 'for' twice makes two orders possible.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-009",
+  "answer": "been waiting",
+  "other_correct": [
+   "waited"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-010",
+  "answer": "has lost",
+  "other_correct": [
+   "'s lost"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-011",
+  "answer": [
+   "have been reading",
+   "haven't finished"
+  ],
+  "other_correct": [
+   [
+    "have read",
+    "haven't finished"
+   ],
+   [
+    "have been reading",
+    "have not finished"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-012",
+  "answer": [
+   "have",
+   "known"
+  ],
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210b-013",
+  "answer": [
+   "has played",
+   "has won"
+  ],
+  "other_correct": [
+   [
+    "has been playing",
+    "has won"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

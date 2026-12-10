@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-10 23:31 (10 December, put in by the agent on Inga's request)
+
+Small zip `practice-changed-2026-12-10-2331.zip`: the Practice page has one row on top (levels + a dropdown with the number of questions, 10 by default, 5/15/20, no word *Questions*) and a bar at the bottom with the choice and *Start* (teacher, 10 December); with it the adverb word-order fixes of 23:30 (drafts CSVs). 7 files through her browser from GitHub `f1316bc`, checked by sha256; `card.html`, `index.html`, `src/version.php` the same way, last; `installed.php` (metadata) not uploaded. All assets answer 200. **Inga: Prepared questions → Add all → Approve all.**
+
 ## Live: version 2026-12-10 23:03 (10 December, put in by the agent on Inga's request)
 
 Small zip `practice-changed-2026-12-10-2303.zip`: the Practice page title row (search between *Practice* and *Surprise me*, no Second Chance), the snow word-order fix, and *Latvian up to B1.2* removed from Profile and the tour. 6 files through her browser from GitHub `d86f44c`, checked by sha256; `card.html`, `index.html`, `src/version.php` through the connector; `installed.php` (metadata) not uploaded. All assets answer 200. **Inga: Prepared questions → Add all → Approve all** (`b1-tenses-2.csv`).

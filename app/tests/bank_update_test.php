@@ -26,6 +26,7 @@ foreach ($published as $original) {
     check($found !== null, 'Published question disappeared: ' . $original['id']);
     unset($found['d'], $found['scaffold'], $found['err'], $found['practice_only']);   // worked out when the bank loads, or a flag (not content)
     unset($original['practice_only']);   // a flag, not content (a release record may carry it)
+    if (isset($found['moved_from']) && $found['moved_from'] === ($original['skill'] ?? null)) { $found['skill'] = $found['moved_from']; unset($found['moved_from']); }   // a point moved to another topic (topic_layout.MOVES): same task, served in the new topic
     check($found === $original, 'Published question was rewritten: ' . $original['id']);
 }
 $retired = require __DIR__ . '/../content/retired.php';
@@ -42,6 +43,7 @@ foreach ($retired as $old) {
         if ($key === 'kind' && in_array($stem, ['rv-C11-3a', 'ppc-B12-3a'], true)) continue;   // ppc-B12-3a: a gap that past forms also fitted became a choice (blind round r21b, 22 November)
         if ($key === 'level' && strncmp((string) $old['level'], 'C1', 2) === 0 && $replacement['level'] === 'B2.2') continue;   // no C1 level any more: C1 tasks became B2.2 (teacher, 12 November, U3 A)
         if ($key === 'kind' && in_array($stem, ['rs-B11-6a', 'rs-B12-3a', 'rs-B21-3a', 'rq-B21-3a', 'rq-B22-3a', 'rq-B22-6a', 'rv-B22-6a'], true)) continue;   // typed reports became "complete from the start" gaps (12 November)   // a typed gap became a word-bank gap: the quote already gave the missing words away (teacher, 3 November)
+        if ($key === 'skill' && ($replacement['moved_from'] ?? null) === $old['skill']) continue;   // a point moved to another topic (topic_layout.MOVES, 10 December)
         check($old[$key] === $replacement[$key], "Correction changed $key");
     }
 }

@@ -926,6 +926,17 @@
    "set": {
     "4": "How long did they stay in Rome? | How long did they stay? | How long did they stay in Rome for? | How long did they stay for? | How long did they stay there? | How long did they stay there for?"
    }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "i don't usually drink coffee after lunch because it keeps me awake"
+   ],
+   "line": 6,
+   "set": {
+    "5": "also accepted: because it keeps me awake i don't usually drink coffee after lunch | i usually don't drink coffee after lunch because it keeps me awake | because it keeps me awake i usually don't drink coffee after lunch | usually i don't drink coffee after lunch because it keeps me awake | after lunch i don't usually drink coffee because it keeps me awake | after lunch i usually don't drink coffee because it keeps me awake | i don't drink coffee after lunch because it usually keeps me awake | because it usually keeps me awake i don't drink coffee after lunch"
+   }
   }
  ],
  "b1-tenses-2.csv": [

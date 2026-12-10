@@ -2644,6 +2644,11 @@
 "round": "r20-4",
 "task": "r20-4-057"
 },
+"311aabb0cef83352": {
+"gate_key": "cmp_ppc | B1.2 | gap | I ___ this book for a week, but I ___ it yet. (read / not finish) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "3138d3e7e075fb42": {
 "gate_key": "cond_first | B1.1 | mcq | Which sentence is NOT correct? | I'll text you when I will land in Riga.",
 "round": "r10",
@@ -3414,6 +3419,11 @@
 "round": "adj3-instr",
 "task": "adj3-instr-003"
 },
+"3eccfeb26832b60b": {
+"gate_key": "cmp_ppc | B1.1 | gap | Your eyes are red. Have you ___? (cry) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "3edff03e53869028": {
 "gate_key": "cond_advanced | B1.2 | mcq | Which sentence is correct? | I wish I knew the answer.",
 "round": "r8",
@@ -3558,6 +3568,11 @@
 "gate_key": "so_such | B1.1 | mcq | Which sentence is NOT correct? | The new flat is such small.",
 "round": "r21b-3",
 "task": "r21b-3-002"
+},
+"4186a51ddb01ccd6": {
+"gate_key": "cmp_ppc | B1.1 | gap | She ___ three emails so far this morning. (write) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
 },
 "41cec34432bb0289": {
 "gate_key": "modal_verbs | A2.2 | gap | Write the missing word: Can ___ borrow your charger? Mine is at home. | ",
@@ -4324,6 +4339,11 @@
 "round": "c1-18",
 "task": "c1-18-017"
 },
+"517f4bf41c1331d5": {
+"gate_key": "cmp_ppc | B1.2 | gap | She ___ tennis since she was six, and she ___ three competitions. (play / win) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "5183e8efb809195e": {
 "gate_key": "cond_second | B2.1 | mcq | Which sentence has a mistake? | If I would have a car, I would drive to work.",
 "round": "r20-4",
@@ -4618,6 +4638,11 @@
 "gate_key": "past_simple | A2.1 | text | Correct the mistake: Did you went to the concert on Friday? | ",
 "round": "cm-1",
 "task": "cm-1-012"
+},
+"582557a3573eb4e0": {
+"gate_key": "cmp_ppc | B1.1 | order | Put the words in order. | i've been waiting for you for an hour",
+"round": "cmpppc1210b",
+"task": "answers added"
 },
 "5833f7b580eda420": {
 "gate_key": "adv_prep | C1 | mcq | Choose the correct option: Nobody ___ the owner has a key to the safe. | other than",
@@ -6059,6 +6084,11 @@
 "round": "r13",
 "task": "r13-070"
 },
+"706075d5da7fe860": {
+"gate_key": "cmp_ppc | B1.2 | gap | How long ___ you ___ each other? (know) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "706fad938234959c": {
 "gate_key": "rep_questions | B2.2 | gap | 'Where should we meet?' → They asked me ___. | ",
 "round": "r20c",
@@ -6598,6 +6628,11 @@
 "gate_key": "adv_present | C1 | gap | You ___ ___ very difficult today. That's not like you. | ",
 "round": "c1-19",
 "task": "c1-19-001"
+},
+"7bd99e677786288e": {
+"gate_key": "cmp_ppc | B1.1 | mcq | Which sentence is NOT correct? | I've been drinking four cups of coffee today.",
+"round": "cmpppc1210b",
+"task": "answers added"
 },
 "7bf6d2e8ceeac6b7": {
 "gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the best reply. | Yes, I went there two years ago.",
@@ -8529,6 +8564,11 @@
 "round": "mistake1207",
 "task": "mistake1207-016"
 },
+"9e7689a84914ac87": {
+"gate_key": "cmp_ppc | B1.2 | gap | Tom ___ his keys, so he can't get into his flat. (lose) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "9e82c32acc0497ee": {
 "gate_key": "ind_polite | B1.1 | order | Put the words in order. | i wonder why my laptop is so slow",
 "round": "r17",
@@ -9554,6 +9594,11 @@
 "round": "r17",
 "task": "answers added"
 },
+"afc5be80ccc2ca39": {
+"gate_key": "cmp_ppc | B1.1 | mcq | Choose the correct option: I ___ Anna since we were at school. | 've known",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "afc5cae548c7b525": {
 "gate_key": "comparison | B1.1 | mcq | Choose the correct option: The new hotel is ___ more comfortable than the old one, so we will stay there again. | much",
 "round": "r21-2",
@@ -10084,6 +10129,11 @@
 "round": "r11",
 "task": "r11-029"
 },
+"b8f0973c41f3371a": {
+"gate_key": "cmp_ppc | B1.2 | gap | Sorry I'm late. Have you ___ long? (wait) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "b8f24a19180d8f60": {
 "gate_key": "past_simple_passive | A2.2 | order | Put the words in order. | The window was broken during the storm",
 "round": "cap1206",
@@ -10254,6 +10304,11 @@
 "round": "r4",
 "task": "r4-032"
 },
+"bbd155211dce4826": {
+"gate_key": "cmp_ppc | B1.1 | gap | We ___ the house for three weeks, and we ___ two rooms so far. (paint / paint) | ",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "bbd387038e556cce": {
 "gate_key": "cond_third | B2.1 | order | Put the words in order. | if I had seen the sign I wouldn't have parked there",
 "round": "r20-4",
@@ -10338,6 +10393,11 @@
 "gate_key": "so_such | B1.2 | gap | There was ___ much noise that I couldn't sleep. | ",
 "round": "r21-2",
 "task": "r21-2-037"
+},
+"bdd22c7852b1e81c": {
+"gate_key": "cmp_ppc | B1.1 | mcq | Choose the correct option: How many cups of coffee ___ today? | have you had",
+"round": "cmpppc1210b",
+"task": "answers added"
 },
 "bddfe4087aa7391f": {
 "gate_key": "conj_clauses | B2.1 | order | Put the words in order. | we went out despite the fact that it was raining",
@@ -12674,6 +12734,11 @@
 "round": "mistake1207",
 "task": "mistake1207-014"
 },
+"e72a9f1a2b963430": {
+"gate_key": "cmp_ppc | B1.1 | mcq | Choose the correct option: You're out of breath. ___? | Have you been running",
+"round": "cmpppc1210b",
+"task": "answers added"
+},
 "e72c740319611881": {
 "gate_key": "adv_art_time | C1 | mcq | Choose the correct option: It's been ___ long morning, and it's only half past ten. | a",
 "round": "art234-final",
@@ -12777,6 +12842,11 @@
 "e865f8aadbd9d77a": {
 "gate_key": "present_continuous | B1.2 | gap | Complain with *always*: My flatmates ___ (leave) their muddy shoes in the hall and never clean up. | ",
 "round": "r11",
+"task": "answers added"
+},
+"e866c606b9d47d28": {
+"gate_key": "cmp_ppc | B1.1 | mcq | Which sentence is NOT correct? | I've been drinking four cups of coffee today.",
+"round": "cmpppc1210c",
 "task": "answers added"
 },
 "e8886e9b73f0d646": {

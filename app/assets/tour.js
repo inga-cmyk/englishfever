@@ -38,7 +38,7 @@
       en: 'Explanations after each answer: English or Latvian (Latvian up to B1.2).', lv: 'Skaidrojumi pēc atbildes: angliski vai latviski (latviski līdz B1.2).' },
     { page: 'profile', find: function () { return navLink('#/home'); }, tap: 'home',
       en: 'Back to <b>Home</b>.', lv: 'Atpakaļ uz <b>Home</b>.' },
-    { page: 'home', find: function () { return byText('#app button, #app a', /^(Start \d+ questions|Practise now|Continue|Start the test|Take a level test)/); }, tap: 'inside', last: true,
+    { page: 'home', find: function () { return byText('#app button, #app a', /^(Start \d+ questions|Practise now|Continue|Start the test|Take a level test)/) || card(byText('#app h2', /^What's your English level\?$/)); }, tap: 'inside', last: true,
       en: 'Ready? Start your first questions.', lv: 'Gatavs? Sāc pirmos jautājumus!' }
   ];
   // one-time tips in the first practice session
@@ -82,9 +82,10 @@
     var row = document.createElement('div'); row.className = 'gt-row';
     if (opts.count) { var c = document.createElement('span'); c.className = 'gt-count'; c.textContent = opts.count; row.appendChild(c); }
     var sp = document.createElement('span'); sp.style.flex = '1'; row.appendChild(sp);
-    if (opts.skip) { var s = document.createElement('button'); s.type = 'button'; s.className = 'gt-skip'; s.textContent = 'Skip the tour'; s.onclick = opts.skip; row.appendChild(s); }
     if (opts.next) { var n = document.createElement('button'); n.type = 'button'; n.className = 'btn small gt-next'; n.textContent = opts.nextLabel || 'Next'; n.onclick = opts.next; row.appendChild(n); }
-    box.appendChild(p1); box.appendChild(p2); box.appendChild(row);
+    var x = document.createElement('button'); x.type = 'button'; x.className = 'gt-x'; x.setAttribute('aria-label', opts.skip ? 'Close the tour' : 'Close'); x.innerHTML = '&times;';
+    x.onclick = opts.skip || opts.next;
+    box.appendChild(x); box.appendChild(p1); box.appendChild(p2); box.appendChild(row);
     box.style.display = 'block';
     cur = { el: opts.el };
     if (opts.el) { try { opts.el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) { opts.el.scrollIntoView(); } }
@@ -113,8 +114,13 @@
       if (page() !== st.page || step() !== i) return;
       var count = (i + 1) + ' / ' + STEPS.length;
       var opts = { el: el, count: count, skip: finish };
-      if (st.next || !el) { opts.next = function () { st.last ? finish() : goTo(i + 1); }; }
-      if (st.last && el) opts.skip = finish;
+      // Next on every step, and a close cross (teacher, 10 December: the tour shows what the app can do, so the learner can walk it through without tapping)
+      opts.next = function () {
+        if (st.last) return finish();
+        if (st.tap && st.tap !== 'inside' && page() !== st.tap) { set(KEY, String(i + 1)); hide(); location.hash = '#/' + st.tap; return; }
+        goTo(i + 1);
+      };
+      if (st.last) opts.nextLabel = 'Finish';
       render(st, opts);
       if (el && st.tap) {
         onTap = function (e) {

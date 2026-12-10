@@ -950,6 +950,20 @@
    "set": {
     "5": "also accepted: it's the first time i have tried that sushi"
    }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "we won't be able to come if it snows heavily"
+   ],
+   "line": 112,
+   "set": {
+    "4": "we won't be able to come if it snows",
+    "5": "also accepted: if it snows we won't be able to come",
+    "6": "*We won't be able to come* is about the future, but after *if* we use the present: *if it snows*.",
+    "7": "*We won't be able to come* ir par nākotni, bet aiz *if* lieto tagadni: *if it snows*."
+   }
   }
  ],
  "b1-upgrades-1.csv": [

@@ -1,0 +1,35 @@
+{
+ "snow1210-001": {
+  "hash": "db7670678ba66327",
+  "gate_key": "future | B1.2 | order | Put the words in order. | we won't be able to come if it snows",
+  "src": "b1-tenses-2.csv:112",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "we won't be able to come if it snows",
+   "also": [
+    "if it snows we won't be able to come"
+   ]
+  },
+  "item": {
+   "id": "c-2097",
+   "skill": "future",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*We won't be able to come* is about the future, but after *if* we use the present: *if it snows*.",
+   "why_lv": "*We won't be able to come* ir par nākotni, bet aiz *if* lieto tagadni: *if it snows*.",
+   "sentence": "we won't be able to come if it snows",
+   "answers": [
+    [
+     "we won't be able to come if it snows",
+     "if it snows we won't be able to come"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "b1-tenses-2.csv:112"
+  }
+ }
+}

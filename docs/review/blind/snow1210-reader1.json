@@ -1,0 +1,3 @@
+[
+ {"id":"snow1210-001","answer":"if it snows we won't be able to come","other_correct":"we won't be able to come if it snows (both orders are correct; nothing in the instruction fixes which clause comes first)","wrong_options_that_fit":"","instruction_problem":"Bare 'Put the words in order.' gives no context, so the two clause orders are equally right; checker must accept both. No capital letters or punctuation on the cards, so the learner cannot tell which word starts.","level_problem":"","sense_problem":""}
+]

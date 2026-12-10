@@ -2,6 +2,11 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Version 2026-12-10 22:58 (10 December)
+
+- Practice page: the topic search sits in the title row, between *Practice* and *Surprise me*; the Second Chance button is gone from this page (it stays on Home) (teacher, 10 December). On a narrow screen the search moves to its own line under the title.
+- With it: the snow word-order fix from the report of 10 December (`b1-tenses-2.csv`, another session).
+
 ## Live: version 2026-12-10 22:15 (10 December, put in by the agent on Inga's request)
 
 Small zip `practice-changed_2.zip`: topic search on Practice; *present perfect simple or continuous* also at B2.1 (7 tasks in `cmp-ppc-1.csv`). 7 files through her browser from GitHub `7df32cb`, checked by sha256; `card.html`, `index.html`, `src/version.php` through the connector; `installed.php` (metadata) not uploaded. All assets answer 200. **Inga: Prepared questions → Add all → Approve all.**

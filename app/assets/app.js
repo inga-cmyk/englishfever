@@ -1730,8 +1730,9 @@
     });
     redraw();
     show(h('div', { class: 'sess' }, h('div', { class: 'card' },
-      h('div', { class: 'row between' }, h('h1', { style: 'margin:0' }, 'Practice'), h('span', { class: 'row', style: 'gap:8px' }, (d.comeback && d.comeback.open) ? comebackButton('btn small fn-chance', 'Second Chance (' + d.comeback.open + ')') : null, surpriseButton('btn small fn-surprise'))),
-      h('div', { class: 'search-wrap' }, icon('search'), search), holder, err, h('div', { class: 'row', style: 'margin-top:16px' }, startBtn))));
+      // title, topic search, Surprise me in one row; Second Chance only on Home (teacher, 10 December)
+      h('div', { class: 'row practice-head' }, h('h1', { style: 'margin:0' }, 'Practice'), h('div', { class: 'search-wrap' }, icon('search'), search), surpriseButton('btn small fn-surprise')),
+      holder, err, h('div', { class: 'row', style: 'margin-top:16px' }, startBtn))));
   }
 
   // ───────── session ─────────

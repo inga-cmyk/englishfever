@@ -1679,6 +1679,27 @@
       det.addEventListener('toggle', function () { openMap._new = det.open; });
       return det;
     }
+    // Topic search (teacher, 10 December): words from the topic name (English), every level, ticked like any topic tile
+    var query = '';
+    function fold(t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9' -]+/g, ' '); }
+    function matches(text, words) {
+      var hay = ' ' + fold(text).replace(/\s+/g, ' ');
+      return words.every(function (w) { return hay.indexOf(' ' + w) >= 0 || (w.length > 3 && hay.indexOf(w) >= 0); });
+    }
+    function searchResults() {
+      var words = fold(query).split(/\s+/).filter(Boolean).map(function (w) { return w.length > 5 ? w.replace(/(ing|ed|es|s)$/, '') : w; });   // reported finds Reporting verbs too
+      var all = state.meta.skills.filter(function (sk) { return countAll(sk) > 0; });
+      // the topic's own name first; the name of its group (Nouns and articles) only when no topic name matches
+      var list = all.filter(function (sk) { return matches([sk.label].concat((skillById(sk.id) || sk).aka || []).join(' '), words); });
+      if (!list.length) list = all.filter(function (sk) { return matches((state.meta.areas.filter(function (a) { return a.id === sk.area; })[0] || {}).label || '', words); });
+      list.sort(byCard);
+      return h('div', { class: 'picker-group' }, h('h3', { style: 'margin:0 0 10px' }, list.length ? 'Topics found: ' + list.length : 'No topic found'),
+        list.length ? h('div', { class: 'chipsel tilesel tilegrid', role: 'group', 'aria-label': 'Topics found' }, list.map(topicChoice))
+          : h('p', { class: 'small muted', style: 'margin:0' }, 'Try one word, e.g. passive, conditional, article.'));
+    }
+    var search = h('input', { type: 'search', class: 'topic-search', placeholder: 'Find a topic, e.g. passive', 'aria-label': 'Find a topic', autocomplete: 'off', spellcheck: 'false',
+      oninput: function () { query = search.value.trim(); redraw(); },
+      onchange: function () { if (query) track('topic_search', query.slice(0, 40)); } });
     var timer = null;
     function redrawLater() { clearTimeout(timer); timer = setTimeout(redraw, 0); }
     function redraw() {
@@ -1694,7 +1715,7 @@
       }));
       holder.replaceChildren(
         h('div', { class: 'picker-group' }, levelRow),
-        h('div', { class: 'picker-group' }, h('div', null, [newPointsGroup()].concat(state.meta.areas.map(group)))),
+        query ? searchResults() : h('div', { class: 'picker-group' }, h('div', null, [newPointsGroup()].concat(state.meta.areas.map(group)))),
         h('div', { class: 'picker-group' }, h('h3', null, 'Questions'),
           h('div', { class: 'seg', role: 'radiogroup', 'aria-label': 'Number of questions' }, [10, 15, 20].map(function (n) {
             return h('label', null, h('input', { type: 'radio', name: 'len', value: String(n), checked: n === length, onchange: function () { length = n; } }), h('span', null, String(n)));
@@ -1710,7 +1731,7 @@
     redraw();
     show(h('div', { class: 'sess' }, h('div', { class: 'card' },
       h('div', { class: 'row between' }, h('h1', { style: 'margin:0' }, 'Practice'), h('span', { class: 'row', style: 'gap:8px' }, (d.comeback && d.comeback.open) ? comebackButton('btn small fn-chance', 'Second Chance (' + d.comeback.open + ')') : null, surpriseButton('btn small fn-surprise'))),
-      holder, err, h('div', { class: 'row', style: 'margin-top:16px' }, startBtn))));
+      h('div', { class: 'search-wrap' }, icon('search'), search), holder, err, h('div', { class: 'row', style: 'margin-top:16px' }, startBtn))));
   }
 
   // ───────── session ─────────

@@ -311,6 +311,17 @@
     "9": "Join with If: You work hard. You will pass the test.",
     "13": "If you work hard, you pass the test. :: Correct too as a general rule. For one test *you'll pass* is usual. :: Arī pareizi kā vispārējs noteikums. Vienam testam parasti saka *you'll pass*."
    }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "i haven't called my mother yet"
+   ],
+   "line": 72,
+   "set": {
+    "5": "also accepted: i haven't yet called my mother"
+   }
   }
  ],
  "a2-mistakes-1.csv": [
@@ -816,6 +827,17 @@
    "set": {
     "5": "bank: where | where does | did"
    }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "i wonder whether she has already left"
+   ],
+   "line": 224,
+   "set": {
+    "5": "also accepted: i wonder whether she has left already"
+   }
   }
  ],
  "b1-new-2.csv": [
@@ -937,6 +959,17 @@
    "set": {
     "5": "also accepted: because it keeps me awake i don't usually drink coffee after lunch | i usually don't drink coffee after lunch because it keeps me awake | because it keeps me awake i usually don't drink coffee after lunch | usually i don't drink coffee after lunch because it keeps me awake | after lunch i don't usually drink coffee because it keeps me awake | after lunch i usually don't drink coffee because it keeps me awake | i don't drink coffee after lunch because it usually keeps me awake | because it usually keeps me awake i don't drink coffee after lunch"
    }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "they were arguing loudly when the teacher walked in"
+   ],
+   "line": 115,
+   "set": {
+    "5": "also accepted: when the teacher walked in they were arguing loudly | they were loudly arguing when the teacher walked in | when the teacher walked in they were loudly arguing"
+   }
   }
  ],
  "b1-tenses-2.csv": [
@@ -963,6 +996,39 @@
     "5": "also accepted: if it snows we won't be able to come",
     "6": "*We won't be able to come* is about the future, but after *if* we use the present: *if it snows*.",
     "7": "*We won't be able to come* ir par nākotni, bet aiz *if* lieto tagadni: *if it snows*."
+   }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "she hasn't answered my email yet so i will call her"
+   ],
+   "line": 3,
+   "set": {
+    "5": "also accepted: she hasn't yet answered my email so i will call her"
+   }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "the train leaves at seven so we should go now"
+   ],
+   "line": 107,
+   "set": {
+    "5": "also accepted: the train leaves at seven so now we should go"
+   }
+  },
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "she says she will probably come to the party"
+   ],
+   "line": 108,
+   "set": {
+    "5": "also accepted: she says she probably will come to the party"
    }
   }
  ],
@@ -1002,6 +1068,19 @@
     "3": "Kate ___ home when I phoned. (just / get)",
     "4": "had just got | 'd just got | had just gotten | was just getting",
     "13": "had just gotten :: Correct too in American English. :: Arī pareizi amerikāņu angļu valodā. || was just getting :: Correct too: she was arriving at that moment. *Had just got* = she was already home. :: Arī pareizi: viņa tieši tajā brīdī ieradās. *Had just got* = viņa jau bija mājās."
+   }
+  }
+ ],
+ "b1-passives-1.csv": [
+  {
+   "match": [
+    "order",
+    "Put the words in order.",
+    "the problem hasn't been solved yet"
+   ],
+   "line": 117,
+   "set": {
+    "5": "also accepted: the problem hasn't yet been solved"
    }
   }
  ]

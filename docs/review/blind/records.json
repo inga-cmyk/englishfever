@@ -1459,6 +1459,11 @@
 "round": "r21c",
 "task": "r21c-009"
 },
+"1a6b835314db3a76": {
+"gate_key": "present_perfect | B1.1 | order | Put the words in order. | she hasn't answered my email yet so i will call her",
+"round": "adv1210",
+"task": "answers added"
+},
 "1a7280f321597790": {
 "gate_key": "used_to | B1.2 | order | Put the words in order. | my uncle used to be a fisherman and he would get up at four",
 "round": "r11",
@@ -4273,6 +4278,11 @@
 "gate_key": "rep_verbs | B2.2 | gap | They accused the company ___ the data of its users. (sell) | ",
 "round": "r20b-2",
 "task": "r20b-2-050"
+},
+"5074de74971b4de9": {
+"gate_key": "future | B1.1 | order | Put the words in order. | she says she will probably come to the party",
+"round": "adv1210",
+"task": "answers added"
 },
 "5085b2881db468e8": {
 "gate_key": "prep_time_place | A2.1 | mcq | Which sentence has a mistake? | I started a new job on last Monday.",
@@ -9284,6 +9294,11 @@
 "round": "c1-6",
 "task": "c1-6-009"
 },
+"aa1b6f804ba833d5": {
+"gate_key": "present_perfect_passive | B1.2 | order | Put the words in order. | the problem hasn't been solved yet",
+"round": "adv1210",
+"task": "answers added"
+},
 "aa3a6ed1dbf99eb1": {
 "gate_key": "cond_first | A2.2 | text | Say the same with *if*: Help me and I'll help you. | ",
 "round": "mistake1207d",
@@ -9863,6 +9878,11 @@
 "gate_key": "adv_can | C1 | order | Put the words in order. | they might have been delayed by the snow",
 "round": "c1-19",
 "task": "c1-19-026"
+},
+"b453e2305790ad7b": {
+"gate_key": "future | B1.1 | order | Put the words in order. | the train leaves at seven so we should go now",
+"round": "adv1210",
+"task": "answers added"
 },
 "b456f4fde7e7a062": {
 "gate_key": "verb_patterns | B1.1 | gap | Before ___ the house, check the windows. | ",
@@ -10494,6 +10514,11 @@
 "round": "c1-12",
 "task": "c1-12-006"
 },
+"bf03537eedc4f247": {
+"gate_key": "present_perfect | A2.2 | order | Put the words in order. | i haven't called my mother yet",
+"round": "adv1210",
+"task": "answers added"
+},
 "bf2a495199d208fd": {
 "gate_key": "quantity | B1.1 | gap | Write *no* or *any*: My new phone has ___ headphone jack, so I use wireless earbuds. | ",
 "round": "r10",
@@ -10503,6 +10528,11 @@
 "gate_key": "past_simple | A2.1 | mcq | Which sentence is NOT correct? | I didn't went to school.",
 "round": "rep1206d",
 "task": "rep1206d-001"
+},
+"bf4f663841224b0a": {
+"gate_key": "past_continuous | B1.1 | order | Put the words in order. | they were arguing loudly when the teacher walked in",
+"round": "adv1210",
+"task": "answers added"
 },
 "bf5743412bd83bff": {
 "gate_key": "cond_mixed | B2.2 | gap | If I ___ so shy, I would have spoken to her at the party. (not / be) | ",
@@ -14028,6 +14058,11 @@
 "gate_key": "adv_can | C1 | mcq | Which sentence has a mistake? | Last night the children could stay up until eleven.",
 "round": "c1-10",
 "task": "c1-10-001"
+},
+"fe261af76cbe85bb": {
+"gate_key": "ind_polite | B1.2 | order | Put the words in order. | i wonder whether she has already left",
+"round": "adv1210",
+"task": "answers added"
 },
 "fe34fddc6777a94b": {
 "gate_key": "used_to | A2.2 | mcq | Which sentence is NOT correct? | I don't live there no more.",

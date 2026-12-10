@@ -113,6 +113,13 @@ we won't be able to come | if it snows
 will you be at home | when the parcel arrives
 should we leave | before it gets dark"""
 EXTRA = {
+    "i haven't called my mother yet": ["i haven't yet called my mother"],   # adverb position (teacher, 10 December)
+    "i wonder whether she has already left": ["i wonder whether she has left already"],   # adverb position (teacher, 10 December)
+    "the problem hasn't been solved yet": ["the problem hasn't yet been solved"],   # adverb position (teacher, 10 December)
+    "she hasn't answered my email yet so i will call her": ["she hasn't yet answered my email so i will call her"],   # adverb position (teacher, 10 December)
+    "the train leaves at seven so we should go now": ["the train leaves at seven so now we should go"],   # adverb position (teacher, 10 December)
+    "she says she will probably come to the party": ["she says she probably will come to the party"],   # adverb position (teacher, 10 December)
+    "they were arguing loudly when the teacher walked in": ["when the teacher walked in they were arguing loudly", "they were loudly arguing when the teacher walked in", "when the teacher walked in they were loudly arguing"],   # adverb position (teacher, 10 December)
     "if you mix oil and vinegar they separate": ["if you mix vinegar and oil they separate", "they separate if you mix vinegar and oil"],   # learner report 23 November (c-0621): the two liquids can swap
     "i was cooking while my brother was watching tv": ["my brother was cooking while i was watching tv", "while i was watching tv my brother was cooking"],   # people can swap (c-0896 report, 2 December)
     "the man who called you is my boss": ["my boss is the man who called you"],

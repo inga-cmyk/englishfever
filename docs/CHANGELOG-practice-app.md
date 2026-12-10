@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-10 13:27 (10 December, put in by the agent on Inga's request)
+
+Small zip `practice-changed.zip`: `content/drafts/b1-tenses-1.csv` (the coffee word-order task accepts *because it usually keeps me awake*), through her browser from GitHub `b6e978d`, checked by sha256; `src/version.php` through the connector; `vendor/composer/installed.php` (metadata) not uploaded. **Inga: Prepared questions → Add all → Approve all.**
+
 ## Live: version 2026-12-10 12:06 (10 December, put in by the agent on Inga's request)
 
 Zip `practice-app-update_15.zip` (= zip 2026-12-10 12:06 above): the new topic *Present simple or present continuous*, and c-3445 as a word-bank gap. 9 files uploaded into `public_html/practice/` (6 from GitHub `f29b857` through her browser, checked by sha256; `index.html`, `card.html`, `src/version.php` through the connector); `vendor/composer/installed.php` (Composer metadata only) was not uploaded. All assets answer 200, `api.php?r=config` shows 12:06. **Inga: Prepared questions → Add all → Approve all** (new file `cmp-pres-1.csv`, changed `modal-verbs-1.csv`).

@@ -1255,3 +1255,10 @@ body.embed .embed-card { margin: 0; }
 .wk-open .wk-dot { border-style: dashed; border-color: var(--gold-deep); }
 /* report card: the corrected version is already live (teacher, 7 December) */
 .rep-now { margin-top: 10px; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, var(--good, #1f7a5a) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--good, #1f7a5a) 35%, var(--line)); }
+
+/* topic search on Practice (teacher, 10 December) */
+.search-wrap { position: relative; margin: 16px 0 18px; }
+.search-wrap > svg { position: absolute; left: 14px; top: 50%; width: 20px; height: 20px; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.topic-search { width: 100%; box-sizing: border-box; padding: 12px 14px 12px 44px; font: inherit; font-size: 1rem; color: var(--text); background: var(--surface);
+  border: 1.5px solid var(--line); border-radius: 14px; }
+.topic-search:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 30%, transparent); }

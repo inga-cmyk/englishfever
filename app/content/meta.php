@@ -9303,7 +9303,9 @@ return json_decode(<<<'EF_JSON_END'
         "every day"
        ],
        "ex": [
-        "Anna [[is having]] lunch now. She usually [[has]] lunch at one."
+        "Anna [[is having]] lunch now. She usually [[has]] lunch at one.",
+        "What [[are]] you [[doing]]? (now)",
+        "What [[do]] you [[do]]? (your job)"
        ]
       },
       {
@@ -9318,21 +9320,25 @@ return json_decode(<<<'EF_JSON_END'
        ]
       },
       {
-       "t": "Questions: what now or what in general?",
+       "t": "One verb, two meanings",
+       "s": [
+        "think",
+        "have"
+       ],
        "ex": [
-        "What [[are]] you [[doing]]? (now)",
-        "What [[do]] you [[do]]? (your job)"
+        "I [[think]] it's a good idea. (= my opinion)",
+        "I'[[m thinking]] about it. (= now, in my head)",
+        "She [[has]] a car. (= it is hers)",
+        "She'[[s having]] a shower. (= now)"
        ]
       }
      ],
      "watch": [
-      "Some verbs are not used in the continuous: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.*",
-      "*think* = believe: present simple (*I [[think]] it's a good idea*); *think* = consider: continuous (*I'[[m thinking]] about the problem*). The same with *have* = own / *have* = eat, take: *She [[has]] a car. She'[[s having]] a shower.*"
+      "Not with *-ing*, even about now: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
      ]
     },
     "watch": [
-     "Some verbs are not used in the continuous: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.*",
-     "*think* = believe: present simple (*I [[think]] it's a good idea*); *think* = consider: continuous (*I'[[m thinking]] about the problem*). The same with *have* = own / *have* = eat, take: *She [[has]] a car. She'[[s having]] a shower.*"
+     "Not with *-ing*, even about now: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
     ]
    },
    "rule_lv": {
@@ -9385,7 +9391,9 @@ return json_decode(<<<'EF_JSON_END'
         "every day"
        ],
        "ex": [
-        "Anna [[is having]] lunch now. She usually [[has]] lunch at one."
+        "Anna [[is having]] lunch now. She usually [[has]] lunch at one.",
+        "What [[are]] you [[doing]]? (tagad)",
+        "What [[do]] you [[do]]? (tavs darbs)"
        ]
       },
       {
@@ -9400,21 +9408,25 @@ return json_decode(<<<'EF_JSON_END'
        ]
       },
       {
-       "t": "Jautājumi: ko tagad vai ko vispār?",
+       "t": "Viens darbības vārds, divas nozīmes",
+       "s": [
+        "think",
+        "have"
+       ],
        "ex": [
-        "What [[are]] you [[doing]]? (tagad)",
-        "What [[do]] you [[do]]? (tavs darbs)"
+        "I [[think]] it's a good idea. (= uzskatu)",
+        "I'[[m thinking]] about it. (= tagad apdomāju)",
+        "She [[has]] a car. (= viņai pieder)",
+        "She'[[s having]] a shower. (= tagad iet dušā)"
        ]
       }
      ],
      "watch": [
-      "Dažus darbības vārdus nelieto Continuous formā: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.* Latviski \"es gribu\" var nozīmēt arī \"tagad\", bet angliski paliek *want*.",
-      "*think* = uzskatīt: Present Simple (*I [[think]] it's a good idea*); *think* = domāt, apsvērt: Continuous (*I'[[m thinking]] about the problem*). Tāpat *have* = piederēt / *have* = ēst, iet dušā: *She [[has]] a car. She'[[s having]] a shower.*"
+      "Bez *-ing*, arī runājot par tagadni: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
      ]
     },
     "watch": [
-     "Dažus darbības vārdus nelieto Continuous formā: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.* Latviski \"es gribu\" var nozīmēt arī \"tagad\", bet angliski paliek *want*.",
-     "*think* = uzskatīt: Present Simple (*I [[think]] it's a good idea*); *think* = domāt, apsvērt: Continuous (*I'[[m thinking]] about the problem*). Tāpat *have* = piederēt / *have* = ēst, iet dušā: *She [[has]] a car. She'[[s having]] a shower.*"
+     "Bez *-ing*, arī runājot par tagadni: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
     ]
    },
    "card": "A2"

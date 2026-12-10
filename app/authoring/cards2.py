@@ -127,6 +127,8 @@ import cards2_g  # noqa: E402   (joining ideas: conjunctions and clauses)
 CARDS2.update(cards2_g.CARDS)
 import cards2_i  # noqa: E402   (present simple or present continuous, 10 December)
 CARDS2.update(cards2_i.CARDS)
+import cards2_j  # noqa: E402   (present perfect simple or continuous, 10 December)
+CARDS2.update(cards2_j.CARDS)
 
 # The form to learn is green in every example (teacher, 28 October): in the italic parts of table cells, notes and
 # Watch out, these words get [[ ]]. Parts after "not" / "nevis" (the wrong version) stay as they are.

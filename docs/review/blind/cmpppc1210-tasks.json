@@ -1,0 +1,120 @@
+[
+ {
+  "id": "cmpppc1210-001",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Your eyes are red. ___ you ___? (cry)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpppc1210-002",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "She ___ three emails this morning. (write)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpppc1210-003",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ___ Anna since we were at school.",
+  "options": [
+   "'ve been knowing",
+   "'m knowing",
+   "'ve known"
+  ]
+ },
+ {
+  "id": "cmpppc1210-004",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: You're out of breath. ___?",
+  "options": [
+   "Are you running",
+   "Have you been running",
+   "Have you run"
+  ]
+ },
+ {
+  "id": "cmpppc1210-005",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "We ___ the house for three weeks, and we ___ two rooms so far. (paint / paint)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpppc1210-006",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: How many cups of coffee ___ today?",
+  "options": [
+   "have you been having",
+   "are you having",
+   "have you had"
+  ]
+ },
+ {
+  "id": "cmpppc1210-007",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I've been drinking four cups of coffee today.",
+   "I've been drinking coffee all morning.",
+   "I've drunk four cups of coffee today.",
+   "How long have you been drinking coffee?"
+  ]
+ },
+ {
+  "id": "cmpppc1210-008",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "an",
+   "for",
+   "been",
+   "for",
+   "waiting",
+   "i've",
+   "hour",
+   "you"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "cmpppc1210-009",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Sorry I'm late. ___ you ___ long? (wait)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpppc1210-010",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Tom ___ his keys, so he can't get into his flat. (lose)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpppc1210-011",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "I ___ this book for a week, but I ___ it yet. (read / not finish)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpppc1210-012",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "How long ___ you ___ each other? (know)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpppc1210-013",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "She ___ tennis since she was six, and she ___ three competitions. (play / win)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

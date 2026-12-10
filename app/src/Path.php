@@ -55,7 +55,7 @@ final class Path
         ['b1_pspc', 'Present simple or continuous', 'B1', ['cmp_pres', 'present_simple', 'present_continuous']],
         ['b1_fut', 'Future forms', 'B1', ['future']],
         ['b1_pppa', 'Past simple or present perfect', 'B1', ['cmp_pp_ps', 'present_perfect', 'past_simple']],
-        ['b1_ppc', 'Present perfect simple and continuous', 'B1', ['present_perfect', 'present_perfect_continuous']],
+        ['b1_ppc', 'Present perfect simple and continuous', 'B1', ['cmp_ppc', 'present_perfect', 'present_perfect_continuous']],
         ['b1_cmp', 'Comparatives and superlatives', 'B1', ['comparison']],
         ['b1_art', 'A(n), the, no article', 'B1', ['articles', 'articles_b1']],
         ['b1_can', 'Can, could, be able to', 'B1', ['more_modals']],
@@ -79,7 +79,7 @@ final class Path
         ['b1_conj', 'Contrast, purpose and reason', 'B1', ['conj_clauses']],
         ['b1_dep', 'Verb and adjective + preposition', 'B1', ['dep_prepositions']],
         // B1+: the B1+ list
-        ['bp_ppc', 'Present perfect simple or continuous', 'B1+', ['present_perfect', 'present_perfect_continuous']],
+        ['bp_ppc', 'Present perfect simple or continuous', 'B1+', ['cmp_ppc', 'present_perfect', 'present_perfect_continuous']],
         ['bp_narr', 'Narrative tenses', 'B1+', ['narrative', 'narrative_b2']],
         ['bp_ut', 'Used to, be used to, get used to', 'B1+', ['used_to']],
         ['bp_c1', 'Zero and first conditional, time clauses', 'B1+', ['cond_zero', 'cond_first', 'time_clauses']],

@@ -1,0 +1,180 @@
+[
+ {
+  "id": "cmpppc1210-001",
+  "answer": [
+   "Have",
+   "been crying"
+  ],
+  "other_correct": [
+   [
+    "Have",
+    "cried"
+   ],
+   [
+    "Did",
+    "cry"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Gap answer 'Have you cried?' is also possible (less natural than been crying for a visible result); 'Did you cry?' is grammatical but less fitting.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-002",
+  "answer": "has written",
+  "other_correct": [
+   "wrote"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'this morning' allows both present perfect and past simple (depending on whether it is still morning). Ambiguous.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-003",
+  "answer": "'ve known",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-004",
+  "answer": "Have you been running",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-005",
+  "answer": [
+   "have been painting",
+   "have painted"
+  ],
+  "other_correct": [
+   [
+    "have been painting",
+    "have been painting"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Second gap: 'have painted' needed for 'two rooms' (a number). First gap: 'have been painting' (for three weeks) is expected; 'have painted' is also acceptable English.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-006",
+  "answer": "have you had",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-007",
+  "answer": "I've been drinking four cups of coffee today.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-008",
+  "answer": "I've been waiting for you for an hour",
+  "other_correct": [
+   "I've been waiting for an hour for you"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Second word order ('for an hour for you') is grammatical but less natural.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-009",
+  "answer": [
+   "Have",
+   "been waiting"
+  ],
+  "other_correct": [
+   [
+    "Have",
+    "waited"
+   ],
+   [
+    "Did",
+    "wait"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'Have you waited long?' is also correct; 'Did you wait long?' possible but less natural.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-010",
+  "answer": [
+   "has lost"
+  ],
+  "other_correct": [
+   [
+    "lost"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Past simple 'lost' is possible but less natural with 'can't get in' (present result). Verb given twice-hint not an issue.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-011",
+  "answer": [
+   "have been reading",
+   "haven't finished"
+  ],
+  "other_correct": [
+   [
+    "have been reading",
+    "have not finished"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'have read' for the first gap would not fit 'for a week' with 'yet'; fine.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-012",
+  "answer": [
+   "have",
+   "known"
+  ],
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-013",
+  "answer": [
+   "has played",
+   "has won"
+  ],
+  "other_correct": [
+   [
+    "has been playing",
+    "has won"
+   ]
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'has been playing' also correct for the first gap.",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

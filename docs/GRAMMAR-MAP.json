@@ -1351,6 +1351,7 @@
    "typical_errors": "*I've been reading three chapters. I've been knowing him for years. How long have you had been…?*",
    "sources": "Murphy 10, 11 · TE B1: Present perfect simple and continuous; B1+: Present perfect simple or continuous · EGP: B1 present perfect continuous: repeated continuing events",
    "topics": [
+    "cmp_ppc",
     "present_perfect_continuous",
     "present_perfect"
    ],

@@ -1,0 +1,137 @@
+[
+ {
+  "id": "cmpppc1210-001",
+  "answer": [
+   "Have",
+   "been crying"
+  ],
+  "other_correct": "Have / cried; Were / crying (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-002",
+  "answer": "has written",
+  "other_correct": "wrote (if the morning is over)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-003",
+  "answer": "'ve known",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-004",
+  "answer": "Have you been running",
+  "other_correct": "Have you run (possible, less natural)",
+  "wrong_options_that_fit": "Have you run",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-005",
+  "answer": [
+   "have been painting",
+   "have painted"
+  ],
+  "other_correct": "have painted / have painted; have been painting / have been painting (less natural for 'two rooms so far')",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-006",
+  "answer": "have you had",
+  "other_correct": "have you been having (possible, less natural)",
+  "wrong_options_that_fit": "have you been having",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-007",
+  "answer": "I've been drinking four cups of coffee today.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-008",
+  "answer": "I've been waiting for you for an hour.",
+  "other_correct": "I've been waiting for an hour for you. (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-009",
+  "answer": [
+   "Have",
+   "been waiting"
+  ],
+  "other_correct": "Have / waited; Were / waiting (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-010",
+  "answer": "has lost",
+  "other_correct": "lost (informal)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-011",
+  "answer": [
+   "have been reading",
+   "haven't finished"
+  ],
+  "other_correct": "have read / haven't finished; have been reading / have not finished",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-012",
+  "answer": [
+   "have",
+   "known"
+  ],
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210-013",
+  "answer": [
+   "has played",
+   "has won"
+  ],
+  "other_correct": "has been playing / has won",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

@@ -416,6 +416,7 @@ return json_decode(<<<'EF_JSON_END'
 ],
 "name": "Present perfect simple or continuous: how much or how long?",
 "topics": [
+"cmp_ppc",
 "present_perfect_continuous",
 "present_perfect"
 ]

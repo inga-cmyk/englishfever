@@ -382,7 +382,7 @@ final class Engine
         ];
         if (isset($g['marks'])) $res['marks'] = $g['marks'];
         if ($item['kind'] === 'match') $res['pairs'] = $item['pairs'];
-        // Latvian explanations (up to B1.2): sent beside the English ones, the browser shows the learner's choice
+        // Latvian explanations (every level that has them): sent beside the English ones, the browser shows the learner's choice
         if (!empty($item['why_lv'])) {
             $res['why_lv'] = $item['why_lv'];
             $res['specific_lv'] = $g['specific_lv'] ?? null;

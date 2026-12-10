@@ -35,7 +35,7 @@
     { page: 'profile', find: function () { var l = byText('#app label', /^(Your name|Display name)$/); return l && (l.closest('.field') || l); }, next: true,
       en: 'Change your name here.', lv: 'Te vari nomainīt savu vārdu.' },
     { page: 'profile', find: function () { return card(byText('#app h2', /^Explanations$/)); }, next: true,
-      en: 'Explanations after each answer: English or Latvian (Latvian up to B1.2).', lv: 'Skaidrojumi pēc atbildes: angliski vai latviski (latviski līdz B1.2).' },
+      en: 'Explanations after each answer: English or Latvian.', lv: 'Skaidrojumi pēc atbildes: angliski vai latviski.' },
     { page: 'profile', find: function () { return navLink('#/home'); }, tap: 'home',
       en: 'Back to <b>Home</b>.', lv: 'Atpakaļ uz <b>Home</b>.' },
     { page: 'home', find: function () { return byText('#app button, #app a', /^(Start \d+ questions|Practise now|Continue|Start the test|Take a level test)/) || card(byText('#app h2', /^What's your English level\?$/)); }, tap: 'inside', last: true,

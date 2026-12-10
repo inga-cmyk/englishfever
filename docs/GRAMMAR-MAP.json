@@ -1357,13 +1357,14 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 7,
-    "use": 10,
+    "check": 10,
+    "use": 14,
     "learn": 4
    },
    "task_levels": [
     "B1.1",
-    "B1.2"
+    "B1.2",
+    "B2.1"
    ]
   },
   {

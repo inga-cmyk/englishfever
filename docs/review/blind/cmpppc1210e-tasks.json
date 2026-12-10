@@ -1,0 +1,20 @@
+[
+ {
+  "id": "cmpppc1210e-001",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Sorry about the mess. I ___ the cupboards, and I haven't finished yet.",
+  "options": [
+   "'ve been clear out",
+   "cleared out",
+   "'ve been clearing out"
+  ]
+ },
+ {
+  "id": "cmpppc1210e-002",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Since our talk yesterday, I ___ about what you said, and I think you're right. (think)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

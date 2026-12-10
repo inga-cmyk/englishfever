@@ -3589,6 +3589,13 @@ pp_ppc,B1.2,cmp_ppc,B1.2,use,gap,rule (new or changed task),,cmp-ppc-1.csv:11,"c
 pp_ppc,B1.2,cmp_ppc,B1.2,use,gap,rule (new or changed task),,cmp-ppc-1.csv:12,"cmp_ppc | B1.2 | gap | I ___ this book for a week, but I ___ it yet. (read / not finish) | "
 pp_ppc,B1.2,cmp_ppc,B1.2,use,gap,rule (new or changed task),,cmp-ppc-1.csv:13,cmp_ppc | B1.2 | gap | How long ___ you ___ each other? (know) | 
 pp_ppc,B1.2,cmp_ppc,B1.2,use,gap,rule (new or changed task),,cmp-ppc-1.csv:14,"cmp_ppc | B1.2 | gap | She ___ tennis since she was six, and she ___ three competitions. (play / win) | "
+pp_ppc,B1.2,cmp_ppc,B2.1,use,gap,rule (new or changed task),,cmp-ppc-1.csv:15,"cmp_ppc | B2.1 | gap | I ___ you since nine o'clock, and I ___ you six times! Why don't you answer? (call / call) | "
+pp_ppc,B1.2,cmp_ppc,B2.1,use,gap,rule (new or changed task),,cmp-ppc-1.csv:16,"cmp_ppc | B2.1 | gap | Since I lost my job, I ___ with my parents. It's only until I find a new one. (live) | "
+pp_ppc,B1.2,cmp_ppc,B2.1,check,mcq,rule (new or changed task),,cmp-ppc-1.csv:17,"cmp_ppc | B2.1 | mcq | Choose the correct option: Sorry about the mess. I ___ the cupboards, and I haven't finished yet. | 've been clearing out"
+pp_ppc,B1.2,cmp_ppc,B2.1,use,gap,rule (new or changed task),,cmp-ppc-1.csv:18,"cmp_ppc | B2.1 | gap | The company ___ its prices three times this year, and customers ___ about it for months. (raise / complain) | "
+pp_ppc,B1.2,cmp_ppc,B2.1,check,mcq,rule (new or changed task),,cmp-ppc-1.csv:19,cmp_ppc | B2.1 | mcq | Which sentence is NOT correct? | We've been owning this house since 2015.
+pp_ppc,B1.2,cmp_ppc,B2.1,check,order,rule (new or changed task),,cmp-ppc-1.csv:20,cmp_ppc | B2.1 | order | Put the words in order. | how long have you been learning to drive
+pp_ppc,B1.2,cmp_ppc,B2.1,use,gap,rule (new or changed task),,cmp-ppc-1.csv:21,"cmp_ppc | B2.1 | gap | Since our talk yesterday, I ___ about what you said, and I think you're right. (think) | "
 purpose_so_that,B1.2,conj_clauses,B1.1,check,mcq,read,,conjunctions-1.csv:60,conj_clauses | B1.1 | mcq | Choose the correct option: We left early ___ we could get a good seat. | so that
 purpose_so_that,B1.2,conj_clauses,B1.1,use,gap,read,,conjunctions-1.csv:71,conj_clauses | B1.1 | gap | Complete with one word: I'm learning Spanish ___ that I can talk to my colleagues in Madrid. | 
 purpose_so_that,B1.2,conj_clauses,B1.1,check,order,read,,conjunctions-1.csv:82,conj_clauses | B1.1 | order | Put the words in order. | she saved money so that she could travel

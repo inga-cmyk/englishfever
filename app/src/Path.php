@@ -96,6 +96,7 @@ final class Path
         ['bp_iq', 'Indirect questions', 'B1+', ['ind_polite']],
         // B2: the B2 list
         ['b2_narr', 'Narrative tenses, used to, would', 'B2', ['narrative_b2', 'used_to']],
+        ['b2_ppc', 'Present perfect simple or continuous', 'B2', ['cmp_ppc']],   // teacher, 10 December
         ['b2_fut', 'Future forms', 'B2', ['future']],
         ['b2_mod', 'Modal verbs: permission, obligation, necessity', 'B2', ['modal_verbs', 'more_modals']],
         ['b2_cm', 'Mixed conditionals', 'B2', ['cond_mixed', 'cond_third']],

@@ -1,0 +1,278 @@
+{
+ "cmpppc1210d-001": {
+  "hash": "7c72d3b31f003c12",
+  "gate_key": "cmp_ppc | B2.1 | gap | I ___ you since nine o'clock, and I ___ you six times! Why don't you answer? (call / call) | ",
+  "src": "cmp-ppc-1.csv:15",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'ve been calling",
+     "have been calling"
+    ],
+    [
+     "'ve called",
+     "have called"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2487",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I ___ you since nine o'clock, and I ___ you six times! Why don't you answer? (call / call)",
+   "why": "*Since nine o'clock* = how long: *'ve been calling*. *Six times* = how many: *'ve called*.",
+   "why_lv": "*Since nine o'clock* = cik ilgi: *'ve been calling*. *Six times* = cik reižu: *'ve called*.",
+   "answers": [
+    [
+     "'ve been calling",
+     "have been calling"
+    ],
+    [
+     "'ve called",
+     "have called"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:15"
+  }
+ },
+ "cmpppc1210d-002": {
+  "hash": "524d41a9d045dabd",
+  "gate_key": "cmp_ppc | B2.1 | gap | Since I lost my job, I ___ with my parents. It's only until I find a new one. (live) | ",
+  "src": "cmp-ppc-1.csv:16",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'ve been living",
+     "have been living",
+     "'ve lived",
+     "have lived"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2488",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Since I lost my job, I ___ with my parents. It's only until I find a new one. (live)",
+   "why": "*Only until I find a new one* = for a short time: *'ve been living* sounds better.",
+   "why_lv": "*Only until I find a new one* = īslaicīgi: labāk skan *'ve been living*.",
+   "answer_notes": [
+    [
+     "'ve lived",
+     "Also correct. With a situation that will soon change, *'ve been living* sounds more natural.",
+     "Arī pareizi. Ja situācija drīz mainīsies, dabiskāk skan *'ve been living*."
+    ]
+   ],
+   "answers": [
+    [
+     "'ve been living",
+     "have been living",
+     "'ve lived",
+     "have lived"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:16"
+  }
+ },
+ "cmpppc1210d-003": {
+  "hash": "1bfa01cd74a64edc",
+  "gate_key": "cmp_ppc | B2.1 | mcq | Choose the correct option: Sorry about the mess. I ___ the cupboards, and I haven't finished yet. | 've been clearing out",
+  "src": "cmp-ppc-1.csv:17",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "'ve been clearing out",
+   "wrong": [
+    "'ve cleared out",
+    "cleared out"
+   ]
+  },
+  "item": {
+   "id": "c-2489",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Sorry about the mess. I ___ the cupboards, and I haven't finished yet.",
+   "why": "*Haven't finished yet* = the activity is still going on: *'ve been clearing out*.",
+   "why_lv": "*Haven't finished yet* = darbība vēl turpinās: *'ve been clearing out*.",
+   "correct": "'ve been clearing out",
+   "wrong": [
+    "'ve cleared out",
+    "cleared out"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:17"
+  }
+ },
+ "cmpppc1210d-004": {
+  "hash": "12ec4dd71fadd947",
+  "gate_key": "cmp_ppc | B2.1 | gap | The company ___ its prices three times this year, and customers ___ about it for months. (raise / complain) | ",
+  "src": "cmp-ppc-1.csv:18",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'s raised",
+     "has raised"
+    ],
+    [
+     "'ve been complaining",
+     "have been complaining"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2490",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "The company ___ its prices three times this year, and customers ___ about it for months. (raise / complain)",
+   "why": "*Three times* = how many: *has raised*. *For months* = how long: *'ve been complaining*.",
+   "why_lv": "*Three times* = cik reižu: *has raised*. *For months* = cik ilgi: *'ve been complaining*.",
+   "answers": [
+    [
+     "'s raised",
+     "has raised"
+    ],
+    [
+     "'ve been complaining",
+     "have been complaining"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:18"
+  }
+ },
+ "cmpppc1210d-005": {
+  "hash": "9c0b71a5a8af2f53",
+  "gate_key": "cmp_ppc | B2.1 | mcq | Which sentence is NOT correct? | We've been owning this house since 2015.",
+  "src": "cmp-ppc-1.csv:19",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "We've been owning this house since 2015.",
+   "wrong": [
+    "We've been looking for a bigger house for months.",
+    "She's been feeling much better lately.",
+    "I've had a headache all day."
+   ]
+  },
+  "item": {
+   "id": "c-2491",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*Own* is not used with *-ing*: *We've owned this house since 2015.*",
+   "why_lv": "*Own* nelieto ar *-ing*: *We've owned this house since 2015.*",
+   "correct": "We've been owning this house since 2015.",
+   "wrong": [
+    "We've been looking for a bigger house for months.",
+    "She's been feeling much better lately.",
+    "I've had a headache all day."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:19"
+  }
+ },
+ "cmpppc1210d-006": {
+  "hash": "25f7f3a67be1afbf",
+  "gate_key": "cmp_ppc | B2.1 | order | Put the words in order. | how long have you been learning to drive",
+  "src": "cmp-ppc-1.csv:20",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "how long have you been learning to drive",
+   "also": []
+  },
+  "item": {
+   "id": "c-2492",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*How long* + *have you been* + *-ing*.",
+   "why_lv": "*How long* + *have you been* + *-ing*.",
+   "sentence": "how long have you been learning to drive",
+   "answers": [
+    [
+     "how long have you been learning to drive"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "cmp-ppc-1.csv:20"
+  }
+ },
+ "cmpppc1210d-007": {
+  "hash": "d62113161133ad1d",
+  "gate_key": "cmp_ppc | B2.1 | gap | I ___ about what you said yesterday, and I think you're right. (think) | ",
+  "src": "cmp-ppc-1.csv:21",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "'ve been thinking",
+     "have been thinking",
+     "'ve thought",
+     "have thought"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2493",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I ___ about what you said yesterday, and I think you're right. (think)",
+   "why": "The thinking went on until now: *'ve been thinking*.",
+   "why_lv": "Domāšana turpinājās līdz šim brīdim: *'ve been thinking*.",
+   "answer_notes": [
+    [
+     "'ve thought",
+     "Also correct. *'ve been thinking* is more usual: you have been thinking about it until now.",
+     "Arī pareizi. Biežāk saka *'ve been thinking*: tu par to domāji līdz šim brīdim."
+    ]
+   ],
+   "answers": [
+    [
+     "'ve been thinking",
+     "have been thinking",
+     "'ve thought",
+     "have thought"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "cmp-ppc-1.csv:21"
+  }
+ }
+}

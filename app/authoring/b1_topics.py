@@ -542,7 +542,7 @@ LV_CARDS.update({
 # ───────── comparing past tenses (teacher, 29 October; Murphy, English Grammar in Use, Units 6, 13-16) ─────────
 SKILLS_NEW.extend([
     ("cmp_pres", "Present simple or present continuous", "active", ["A2.1", "A2.2", "B1.1"]),   # teacher, 10 December
-    ("cmp_ppc", "Present perfect simple or continuous", "active", ["B1.1", "B1.2"]),   # teacher, 10 December
+    ("cmp_ppc", "Present perfect simple or continuous", "active", ["B1.1", "B1.2", "B2.1"]),   # teacher, 10 December
     ("cmp_ps_pc", "Past simple or past continuous", "active", ["A2.2", "B1.1"]),
     ("cmp_pp_ps", "Present perfect or past simple", "active", ["A2.2", "B1.1"]),
     ("narrative", "Narrative tenses: past simple, past continuous, past perfect", "active", ["B1.1", "B1.2"]),

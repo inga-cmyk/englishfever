@@ -9437,7 +9437,8 @@ return json_decode(<<<'EF_JSON_END'
    "area": "active",
    "levels": [
     "B1.1",
-    "B1.2"
+    "B1.2",
+    "B2.1"
    ],
    "rule": {
     "form": [

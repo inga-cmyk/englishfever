@@ -1,0 +1,77 @@
+[
+ {
+  "id": "cmpppc1210d-001",
+  "answer": [
+   "have been calling",
+   "have called"
+  ],
+  "other_correct": [
+   "have been calling / have called"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210d-002",
+  "answer": "have been living",
+  "other_correct": [
+   "have lived (correct, less natural for a temporary situation)"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210d-003",
+  "answer": "'ve been clearing out",
+  "other_correct": "",
+  "wrong_options_that_fit": "'ve cleared out: grammatically possible but conflicts with 'haven't finished yet' (less fitting; some would accept it)",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210d-004",
+  "answer": [
+   "has raised",
+   "have been complaining"
+  ],
+  "other_correct": [
+   "has raised / have complained"
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210d-005",
+  "answer": "We've been owning this house since 2015.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210d-006",
+  "answer": "How long have you been learning to drive?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpppc1210d-007",
+  "answer": "have been thinking",
+  "other_correct": "thought (past simple is correct English for 'yesterday'); have thought; 'm thinking is not right",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Not clear whether the learner should use present perfect or past: 'yesterday' allows past simple 'thought', so the gap has two natural answers.",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

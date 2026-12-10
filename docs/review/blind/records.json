@@ -1869,6 +1869,11 @@
 "round": "r21b-1",
 "task": "r21b-1-017"
 },
+"21f51b63eb26bfa3": {
+"gate_key": "cmp_ppc | B2.1 | gap | The company ___ its prices three times this year, and customers ___ about it for months. (raise / complain) | ",
+"round": "cmpppc1210d",
+"task": "answers added"
+},
 "21fa80d3e4e233a9": {
 "gate_key": "future | B1.2 | mcq | Choose the correct option: I don't know yet, but I ___ come to the party if I finish work early. | might",
 "round": "r21-3",
@@ -2058,6 +2063,11 @@
 "gate_key": "comparison | A2.2 | gap | She plays the guitar ___ than her brother. | ",
 "round": "r13",
 "task": "r13-097"
+},
+"25f7f3a67be1afbf": {
+"gate_key": "cmp_ppc | B2.1 | order | Put the words in order. | how long have you been learning to drive",
+"round": "cmpppc1210d",
+"task": "answers added"
 },
 "260c90b99c0afc82": {
 "gate_key": "adv_present | C1 | mcq | Your friend lent you money and is worried. Choose the most natural way to make a promise: ___ I'll pay you back on Friday. | I promise",
@@ -3939,6 +3949,11 @@
 "round": "r9",
 "task": "r9-154"
 },
+"497ccbbc2e28d24e": {
+"gate_key": "cmp_ppc | B2.1 | gap | I ___ you since nine o'clock, and I ___ you six times! Why don't you answer? (call / call) | ",
+"round": "cmpppc1210d",
+"task": "answers added"
+},
 "498555dd7c0a7778": {
 "gate_key": "cond_second | B2.1 | gap | I ___ more if the gym were closer to my office. (exercise) | ",
 "round": "r20b-3",
@@ -4388,6 +4403,11 @@
 "gate_key": "adv_prep | C1 | gap | I didn't know anyone at the party, so I had nobody to talk ___. | ",
 "round": "c1-6",
 "task": "c1-6-017"
+},
+"524d41a9d045dabd": {
+"gate_key": "cmp_ppc | B2.1 | gap | Since I lost my job, I ___ with my parents. It's only until I find a new one. (live) | ",
+"round": "cmpppc1210d",
+"task": "answers added"
 },
 "5259969891ad821d": {
 "gate_key": "adv_agree | C1 | gap | After three days, the jury ___ still arguing among themselves. (be) | ",
@@ -8404,6 +8424,11 @@
 "round": "r21-1",
 "task": "r21-1-050"
 },
+"9c0b71a5a8af2f53": {
+"gate_key": "cmp_ppc | B2.1 | mcq | Which sentence is NOT correct? | We've been owning this house since 2015.",
+"round": "cmpppc1210d",
+"task": "answers added"
+},
 "9c24c5efd386ea3f": {
 "gate_key": "adv_present | C1 | gap | What are you doing with that tape measure? I ___ the kitchen for the new cupboards. (measure) | ",
 "round": "c1-1d",
@@ -9073,6 +9098,11 @@
 "gate_key": "conj_clauses | B2.1 | mcq | Choose the correct option: I left early so as ___ late. | not to be",
 "round": "r20-4",
 "task": "r20-4-028"
+},
+"a75beb1e50572dce": {
+"gate_key": "cmp_ppc | B2.1 | mcq | Choose the correct option: Sorry about the mess. I ___ the cupboards, and I haven't finished yet. | 've been clearing out",
+"round": "cmpppc1210d",
+"task": "answers added"
 },
 "a7652057e1840cf9": {
 "gate_key": "unreal_time | B1.2 | gap | I'd rather walk ___ wait for the bus. | ",
@@ -10868,6 +10898,11 @@
 "gate_key": "ind_advanced | B2.2 | text | Join the sentences: She didn't know. Who should she ask? | ",
 "round": "r20b-1",
 "task": "r20b-1-040"
+},
+"c7d43ba3fa979ec6": {
+"gate_key": "cmp_ppc | B2.1 | gap | Since our talk yesterday, I ___ about what you said, and I think you're right. (think) | ",
+"round": "cmpppc1210d",
+"task": "answers added"
 },
 "c7eba1c6b88ec83e": {
 "gate_key": "used_to | B1.2 | gap | She isn't ___ to ___ in a big city yet. | ",

@@ -1266,3 +1266,15 @@ body.embed .embed-card { margin: 0; }
 .topic-search { width: 100%; box-sizing: border-box; padding: 12px 14px 12px 44px; font: inherit; font-size: 1rem; color: var(--text); background: var(--surface);
   border: 1.5px solid var(--line); border-radius: 14px; }
 .topic-search:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 30%, transparent); }
+
+/* Practice: level + number of questions in one row on top, Start in a bar at the bottom (teacher, 10 December) */
+.pbar { position: sticky; bottom: 0; z-index: 20; display: flex; align-items: center; gap: 12px; margin: 16px -22px -22px; padding: 12px 16px;
+  background: var(--surface); border-top: 1px solid var(--line); border-radius: 0 0 var(--radius) var(--radius); box-shadow: 0 -8px 20px rgba(0,0,0,.06); }
+.pbar-what { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
+.pbar .btn { flex: none; }
+@media (max-width: 720px) { .pbar { bottom: calc(62px + env(safe-area-inset-bottom)); border-radius: 0; } }
+.ptop { display: flex; flex-wrap: nowrap; justify-content: space-between; align-items: center; gap: 10px 18px; }
+.ptop .lvseg { flex: none; flex-wrap: nowrap; margin: 0; }
+.ptop select.ptop-len { flex: none; width: auto; min-width: 0; margin: 0; font: inherit; font-size: 1rem; padding: 8px 10px; border-radius: 10px;
+  border: 1.5px solid var(--line); background: var(--surface); color: var(--text); }
+@media (max-width: 420px) { .ptop .lvseg label span { padding-left: 12px; padding-right: 12px; } }

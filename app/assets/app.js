@@ -1706,20 +1706,27 @@
       // topics that have no questions at the chosen levels disappear (and are unticked)
       state.meta.skills.forEach(function (s) { if (selected[s.id] && countAt(s) === 0) delete selected[s.id]; });
       var ids = Object.keys(selected).filter(function (k) { return selected[k]; });
-      startBtn.replaceChildren(ids.length ? 'Start' : 'Start mixed practice');
+      startBtn.replaceChildren('Start');
       startBtn.disabled = chosenLevels().length === 0;
       var levelRow = h('div', { class: 'seg lvseg', role: 'group', 'aria-label': 'Level' }, FULL.filter(function (l) { return (COUNT[l] || 0) > 0; }).map(function (l) {   // only the levels that have questions (A2 to C1 now)
         var has = (COUNT[l] || 0) > 0;
         var inp = h('input', { type: 'checkbox', value: l, checked: !!levels[l], disabled: !has, onchange: function () { levels[l] = inp.checked; redraw(); } });
         return h('label', { class: has ? '' : 'off', title: has ? LEVEL_NAMES[l] : LEVEL_NAMES[l] + ': coming soon' }, inp, h('span', null, lvTop(l)));
       }));
-      holder.replaceChildren(
-        h('div', { class: 'picker-group' }, levelRow),
-        query ? searchResults() : h('div', { class: 'picker-group' }, h('div', null, [newPointsGroup()].concat(state.meta.areas.map(group)))),
-        h('div', { class: 'picker-group' }, h('h3', null, 'Questions'),
-          h('div', { class: 'seg', role: 'radiogroup', 'aria-label': 'Number of questions' }, [10, 15, 20].map(function (n) {
-            return h('label', null, h('input', { type: 'radio', name: 'len', value: String(n), checked: n === length, onchange: function () { length = n; } }), h('span', null, String(n)));
-          }))));
+      var topics = query ? searchResults() : h('div', { class: 'picker-group' }, h('div', null, [newPointsGroup()].concat(state.meta.areas.map(group))));
+      // one row on top: the level and a dropdown with the number of questions (10 by default; 5, 15, 20), no word "Questions" (teacher, 10 December)
+      var lenDrop = h('select', { class: 'ptop-len', 'aria-label': 'Number of questions', title: 'Number of questions', onchange: function (e) { length = +e.target.value; drawBar(); } },
+        [5, 10, 15, 20].map(function (k) { return h('option', { value: String(k), selected: k === length }, String(k)); }));
+      holder.replaceChildren(h('div', { class: 'picker-group ptop' }, levelRow, lenDrop), topics);
+      drawBar();
+    }
+    // Start in a bar that stays at the bottom of the screen, with what is chosen (teacher, 10 December)
+    var bar = h('div', { class: 'pbar' });
+    function drawBar() {
+      var n = Object.keys(selected).filter(function (k) { return selected[k]; }).length;
+      var what = h('div', { class: 'pbar-what' }, h('b', null, n ? n + (n === 1 ? ' topic' : ' topics') : 'Mixed practice'),
+        h('span', { class: 'small muted' }, chosenLevels().map(lvTop).join(', ') + ' · ' + length + ' questions'));
+      bar.replaceChildren(what, startBtn);
     }
     startBtn.addEventListener('click', function () {
       startBtn.disabled = true; startBtn.setAttribute('aria-busy', 'true'); startBtn.textContent = 'Starting…';
@@ -1732,7 +1739,7 @@
     show(h('div', { class: 'sess' }, h('div', { class: 'card' },
       // title, topic search, Surprise me in one row; Second Chance only on Home (teacher, 10 December)
       h('div', { class: 'row practice-head' }, h('h1', { style: 'margin:0' }, 'Practice'), h('div', { class: 'search-wrap' }, icon('search'), search), surpriseButton('btn small fn-surprise')),
-      holder, err, h('div', { class: 'row', style: 'margin-top:16px' }, startBtn))));
+      holder, err, bar)));
   }
 
   // ───────── session ─────────

@@ -109,7 +109,7 @@ i didn't recognise her | because she had changed her hair
 after she had read the letter | she burst into tears
 the train had already gone | when we reached the station
 i'll call you | as soon as i get there
-we won't be able to come | if it snows heavily
+we won't be able to come | if it snows
 will you be at home | when the parcel arrives
 should we leave | before it gets dark"""
 EXTRA = {

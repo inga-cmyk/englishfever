@@ -5542,7 +5542,7 @@ return json_decode(<<<'EF_JSON_END'
 "cond_first | gap | If they ___ the offer, they ___ rich. (accept / become) | ": "c1",
 "cond_first | text | Make a question with What: you / do / if it rains | ": "c1",
 "cond_first | mcq | Choose the correct option: What ___ if you lose your job? | will you do": "c1",
-"future | order | Put the words in order. | we won't be able to come if it snows heavily": "c1",
+"future | order | Put the words in order. | we won't be able to come if it snows": "c1",
 "comparison | mcq | Choose the correct option: Please drive ___. The road is icy. | more slowly": "cmp_adv",
 "comparison | mcq | Which sentence has a mistake? | Tom drives more fast than his father.": "cmp_adv",
 "comparison | order | Put the words in order. | my sister speaks english more fluently than me": "cmp_adv",

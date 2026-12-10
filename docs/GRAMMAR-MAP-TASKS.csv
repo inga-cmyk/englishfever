@@ -1027,7 +1027,7 @@ c1,A2.2,cond_first,B1.2,check,gap,read,,b1-cond-rep-1.csv:59,"cond_first | B1.2 
 c1,A2.2,cond_first,B1.2,use,gap,read,,b1-cond-rep-1.csv:63,"cond_first | B1.2 | gap | If they ___ the offer, they ___ rich. (accept / become) | "
 c1,A2.2,cond_first,B1.2,use,text,read,,b1-cond-rep-1.csv:66,cond_first | B1.2 | text | Make a question with What: you / do / if it rains | 
 c1,A2.2,cond_first,B1.2,check,mcq,read,,b1-cond-rep-1.csv:73,cond_first | B1.2 | mcq | Choose the correct option: What ___ if you lose your job? | will you do
-c1,A2.2,future,B1.2,check,order,read,,b1-tenses-2.csv:112,future | B1.2 | order | Put the words in order. | we won't be able to come if it snows heavily
+c1,A2.2,future,B1.2,check,order,read,,b1-tenses-2.csv:112,future | B1.2 | order | Put the words in order. | we won't be able to come if it snows
 cmp_adv,A2.2,comparison,A2.2,check,mcq,read,,gap-fill-a2-1.csv:102,comparison | A2.2 | mcq | Choose the correct option: Please drive ___. The road is icy. | more slowly
 cmp_adv,A2.2,comparison,A2.2,check,mcq,read,,gap-fill-a2-1.csv:103,comparison | A2.2 | mcq | Which sentence has a mistake? | Tom drives more fast than his father.
 cmp_adv,A2.2,comparison,A2.2,check,order,read,,gap-fill-a2-1.csv:104,comparison | A2.2 | order | Put the words in order. | my sister speaks english more fluently than me

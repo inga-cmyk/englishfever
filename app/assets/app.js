@@ -1730,8 +1730,9 @@
     });
     redraw();
     show(h('div', { class: 'sess' }, h('div', { class: 'card' },
-      h('div', { class: 'row between' }, h('h1', { style: 'margin:0' }, 'Practice'), h('span', { class: 'row', style: 'gap:8px' }, (d.comeback && d.comeback.open) ? comebackButton('btn small fn-chance', 'Second Chance (' + d.comeback.open + ')') : null, surpriseButton('btn small fn-surprise'))),
-      h('div', { class: 'search-wrap' }, icon('search'), search), holder, err, h('div', { class: 'row', style: 'margin-top:16px' }, startBtn))));
+      // title, topic search, Surprise me in one row; Second Chance only on Home (teacher, 10 December)
+      h('div', { class: 'row practice-head' }, h('h1', { style: 'margin:0' }, 'Practice'), h('div', { class: 'search-wrap' }, icon('search'), search), surpriseButton('btn small fn-surprise')),
+      holder, err, h('div', { class: 'row', style: 'margin-top:16px' }, startBtn))));
   }
 
   // ───────── session ─────────
@@ -1896,7 +1897,7 @@
       if (prog) prog.style.width = Math.round(100 * ses.n / ses.length) + '%';
     }
 
-    // The explanation can be shown in English or Latvian (up to B1.2). The learner's choice is remembered.
+    // The explanation can be shown in English or Latvian. The learner's choice is remembered.
     var openRuleNext = false;   // a flag was pressed: show the rule open in the new language
     function drawFeedback(r, ans, first) {
       var res = r.result;
@@ -3010,7 +3011,7 @@
       h('label', { class: 'switch', title: 'Sound on / off' }, cb, h('i'), h('span', { class: 'sr' }, 'Sound for right and wrong answers')));
   }
 
-  /** Grammar explanations in English or Latvian (Latvian is written for levels up to B1.2). */
+  /** Grammar explanations in English or Latvian (all levels; teacher, 10 December: no "up to B1.2" note). */
   function langCard() {
     var msg = h('span', { class: 'small muted', role: 'status' });
     var seg = h('div', { class: 'seg', role: 'radiogroup', 'aria-label': 'Language of the explanations' }, [['en', 'English'], ['lv', 'Latviešu']].map(function (o) {
@@ -3019,7 +3020,7 @@
         api('account/profile', { lang: o[0] }).then(function () { msg.textContent = 'Saved'; }).catch(function () {});
       } }), h('span', null, o[1]));
     }));
-    return h('div', { class: 'card' }, h('h2', null, 'Explanations'), h('div', { class: 'row' }, seg, msg), h('p', { class: 'small muted', style: 'margin:10px 0 0' }, 'Latvian: levels up to B1.2.'));
+    return h('div', { class: 'card' }, h('h2', null, 'Explanations'), h('div', { class: 'row' }, seg, msg));
   }
 
   /** Choose a character, symbol or initial and a background colour. Collapsed until "Change" is pressed. */

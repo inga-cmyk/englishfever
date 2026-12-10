@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-10 12:06 (10 December, put in by the agent on Inga's request)
+
+Zip `practice-app-update_15.zip` (= zip 2026-12-10 12:06 above): the new topic *Present simple or present continuous*, and c-3445 as a word-bank gap. 9 files uploaded into `public_html/practice/` (6 from GitHub `f29b857` through her browser, checked by sha256; `index.html`, `card.html`, `src/version.php` through the connector); `vendor/composer/installed.php` (Composer metadata only) was not uploaded. All assets answer 200, `api.php?r=config` shows 12:06. **Inga: Prepared questions → Add all → Approve all** (new file `cmp-pres-1.csv`, changed `modal-verbs-1.csv`).
+
 ## Version 2026-12-09 22:22 (9 December)
 
 - Prepared task c-3445 (`modal-verbs-1.csv` row 40, Modal verbs B1.1) is now a word-bank gap with no cue to copy: *Our train is at 5 a.m., so tomorrow we ___ to leave very early.* Cards **will have** · must · will must · had (*to* is in the sentence, so *must* gives the common mistake *must to*). Learner's flag: *have to* had been marked wrong in the old version (*… we ___ leave very early. (have to)*, key *will have to* only); the teacher does not want tasks where copying the cue is the answer (9 December). A word-bank gap takes one answer per blank, so only *will have* is among the cards. *replaces* names both older texts, so the import retires c-3445. Blind round pass1209e: both readers *will have*, nothing flagged. (The intermediate version 20:14, which accepted *have to* in the old task, was never uploaded.) **After the upload: Prepared questions → Add all → Approve all.**

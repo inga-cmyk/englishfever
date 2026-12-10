@@ -9244,6 +9244,182 @@ return json_decode(<<<'EF_JSON_END'
    "card": "A2"
   },
   {
+   "id": "cmp_pres",
+   "label": "Present simple or present continuous",
+   "area": "active",
+   "levels": [
+    "A2.1",
+    "A2.2",
+    "B1.1"
+   ],
+   "rule": {
+    "form": [
+     "*am / is / are* + *-ing*: now, for a short time. Present simple: in general, again and again."
+    ],
+    "use": [
+     "*I'm working from home this week. I usually work in the office.*"
+    ],
+    "signals": "*now, at the moment, this week, usually, every day*",
+    "example": "*What are you doing? What do you do?*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "present continuous (am / is / are + -ing)",
+       "present simple"
+      ],
+      "rows": [
+       [
+        "Meaning",
+        "happening now, around now || *Please be quiet. I'[[m working]].*",
+        "in general, again and again, always true || *I [[work]] in a bank.*"
+       ],
+       [
+        "Time",
+        "for a short time, changing || *now, at the moment, today, this week, Look!* ;; || *She'[[s staying]] with friends this week.*",
+        "for a long time, permanent || *every day, usually, often, never, on Mondays* ;; || *She [[lives]] in Riga.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "Look! It [[rains]].",
+       "Look! It'[[s raining]]."
+      ],
+      [
+       "I [[am going]] to work by bus every day.",
+       "I [[go]] to work by bus every day."
+      ],
+      [
+       "I [[am knowing]] the answer.",
+       "I [[know]] the answer."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Now or usually?",
+       "s": [
+        "now",
+        "usually",
+        "every day"
+       ],
+       "ex": [
+        "Anna [[is having]] lunch now. She usually [[has]] lunch at one."
+       ]
+      },
+      {
+       "t": "For a short time or for a long time?",
+       "s": [
+        "this week",
+        "these days",
+        "always"
+       ],
+       "ex": [
+        "I'[[m working]] from home this week. I usually [[work]] in the office."
+       ]
+      },
+      {
+       "t": "Questions: what now or what in general?",
+       "ex": [
+        "What [[are]] you [[doing]]? (now)",
+        "What [[do]] you [[do]]? (your job)"
+       ]
+      }
+     ],
+     "watch": [
+      "Some verbs are not used in the continuous: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.*",
+      "*think* = believe: present simple (*I [[think]] it's a good idea*); *think* = consider: continuous (*I'[[m thinking]] about the problem*). The same with *have* = own / *have* = eat, take: *She [[has]] a car. She'[[s having]] a shower.*"
+     ]
+    },
+    "watch": [
+     "Some verbs are not used in the continuous: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.*",
+     "*think* = believe: present simple (*I [[think]] it's a good idea*); *think* = consider: continuous (*I'[[m thinking]] about the problem*). The same with *have* = own / *have* = eat, take: *She [[has]] a car. She'[[s having]] a shower.*"
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*am / is / are + -ing*: tagad, īsu laiku. Present Simple: vispār, *atkal* un *atkal*."
+    ],
+    "use": [
+     "*I'm working from home this week.* *I usually work in the office.*"
+    ],
+    "signals": "*now, at the moment, this week, usually, every day*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "Present Continuous (am / is / are + -ing)",
+       "Present Simple"
+      ],
+      "rows": [
+       [
+        "Nozīme",
+        "notiek tagad, šajā laikā || *Please be quiet. I'[[m working]].*",
+        "vispār, atkal un atkal, vienmēr patiess || *I [[work]] in a bank.*"
+       ],
+       [
+        "Laiks",
+        "īslaicīgi, mainās || *now, at the moment, today, this week, Look!* ;; || *She'[[s staying]] with friends this week.*",
+        "ilgstoši, pastāvīgi || *every day, usually, often, never, on Mondays* ;; || *She [[lives]] in Riga.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "Look! It [[rains]].",
+       "Look! It'[[s raining]]."
+      ],
+      [
+       "I [[am going]] to work by bus every day.",
+       "I [[go]] to work by bus every day."
+      ],
+      [
+       "I [[am knowing]] the answer.",
+       "I [[know]] the answer."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Tagad vai parasti?",
+       "s": [
+        "now",
+        "usually",
+        "every day"
+       ],
+       "ex": [
+        "Anna [[is having]] lunch now. She usually [[has]] lunch at one."
+       ]
+      },
+      {
+       "t": "Īsu laiku vai ilgstoši?",
+       "s": [
+        "this week",
+        "these days",
+        "always"
+       ],
+       "ex": [
+        "I'[[m working]] from home this week. I usually [[work]] in the office."
+       ]
+      },
+      {
+       "t": "Jautājumi: ko tagad vai ko vispār?",
+       "ex": [
+        "What [[are]] you [[doing]]? (tagad)",
+        "What [[do]] you [[do]]? (tavs darbs)"
+       ]
+      }
+     ],
+     "watch": [
+      "Dažus darbības vārdus nelieto Continuous formā: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.* Latviski \"es gribu\" var nozīmēt arī \"tagad\", bet angliski paliek *want*.",
+      "*think* = uzskatīt: Present Simple (*I [[think]] it's a good idea*); *think* = domāt, apsvērt: Continuous (*I'[[m thinking]] about the problem*). Tāpat *have* = piederēt / *have* = ēst, iet dušā: *She [[has]] a car. She'[[s having]] a shower.*"
+     ]
+    },
+    "watch": [
+     "Dažus darbības vārdus nelieto Continuous formā: *know, want, like, love, need, understand, believe, mean, remember, belong*: *I [[want]] a coffee now.* Latviski \"es gribu\" var nozīmēt arī \"tagad\", bet angliski paliek *want*.",
+     "*think* = uzskatīt: Present Simple (*I [[think]] it's a good idea*); *think* = domāt, apsvērt: Continuous (*I'[[m thinking]] about the problem*). Tāpat *have* = piederēt / *have* = ēst, iet dušā: *She [[has]] a car. She'[[s having]] a shower.*"
+    ]
+   },
+   "card": "A2"
+  },
+  {
    "id": "cmp_ps_pc",
    "label": "Past simple or past continuous",
    "area": "active",
@@ -14387,6 +14563,26 @@ return json_decode(<<<'EF_JSON_END'
   ]
  },
  "moves": [
+  {
+   "from": "present_simple",
+   "to": "cmp_pres",
+   "points": [
+    "ps_pc",
+    "pc_temp",
+    "stative",
+    "stative2"
+   ]
+  },
+  {
+   "from": "present_continuous",
+   "to": "cmp_pres",
+   "points": [
+    "ps_pc",
+    "pc_temp",
+    "stative",
+    "stative2"
+   ]
+  },
   {
    "from": "conj_linkers",
    "to": "time_clauses",

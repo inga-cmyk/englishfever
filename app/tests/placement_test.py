@@ -13,7 +13,7 @@ def play(c, size, decide):
     """decide(item, n) -> True (answer right) / False. Returns the list of items served and the final summary."""
     s = c.api("session/start", {"mode": "placement", "length": size}); sid, item, seen = s["session"]["id"], s["item"], []
     while item:
-        it = ITEMS[item["id"]]; seen.append(it)
+        it = dict(ITEMS[item["id"]], skill=item.get("skill", ITEMS[item["id"]]["skill"])); seen.append(it)   # the served topic: a moved point is in its new topic (10 December)
         ok = decide(it, len(seen))
         a = c.api("session/answer", {"session_id": sid, "item_id": it["id"], "answer": correct(it) if ok else wrong(it), "time_ms": 3000})
         if "done" not in a: print("ERR", a, it["id"]); raise SystemExit(1)

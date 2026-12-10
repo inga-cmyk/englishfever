@@ -21,7 +21,7 @@ CARD_LEVEL = {
     "future": "A2", "modal_verbs": "A2", "comparison": "A2", "cond_zero": "A2", "cond_first": "A2", "articles": "A2",
     "quantity": "A2", "subject_object_q": "A2", "aux_verbs": "A2", "verb_patterns": "A2", "two_objects": "A2", "adverbs": "A2",
     "indefinite_pronouns": "A2", "dep_prepositions": "A2", "agreement": "A2", "irregular_plurals": "A2", "prep_time_place": "A2",
-    "cmp_ps_pc": "A2", "conj_basic": "A2", "conj_linkers": "A2",
+    "cmp_pres": "A2", "cmp_ps_pc": "A2", "conj_basic": "A2", "conj_linkers": "A2",
     # B1
     "present_perfect_continuous": "B1", "past_perfect": "B1", "used_to": "B1", "cmp_pp_ps": "B1", "narrative": "B1",
     "present_simple_passive": "A2", "past_simple_passive": "A2", "active_passive": "B1", "present_continuous_passive": "B1", "present_perfect_passive": "B1",
@@ -39,6 +39,9 @@ CARD_LEVEL = {
 ALSO_AREAS = {"ind_polite": ["questions"], "rep_questions": ["questions"], "ind_advanced": ["questions"]}
 
 MOVES = [
+    # comparing the two present tenses gets its own topic (teacher, 10 December)
+    {"from": "present_simple", "to": "cmp_pres", "points": ["ps_pc", "pc_temp", "stative", "stative2"]},
+    {"from": "present_continuous", "to": "cmp_pres", "points": ["ps_pc", "pc_temp", "stative", "stative2"]},
     {"from": "conj_linkers", "to": "time_clauses", "points": ["link_time", "fut_time_clause", "vp_prep_ing"]},
 ]
 

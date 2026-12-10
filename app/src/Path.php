@@ -16,7 +16,7 @@ final class Path
         // A2.1: the A1 list (basics)
         ['a1_ps', 'Present simple', 'A2.1', ['present_simple', 'agreement']],
         ['a1_pc', 'Present continuous', 'A2.1', ['present_continuous']],
-        ['a1_pspc', 'Present simple or continuous', 'A2.1', ['present_simple', 'present_continuous']],
+        ['a1_pspc', 'Present simple or continuous', 'A2.1', ['cmp_pres', 'present_simple', 'present_continuous']],
         ['a1_pa', 'Was, were and the past simple', 'A2.1', ['past_simple']],
         ['a1_fut', 'Will and going to', 'A2.1', ['future']],
         ['a1_can', 'Can, can\'t', 'A2.1', ['modal_verbs']],
@@ -31,7 +31,7 @@ final class Path
         // A2.2: the A2 list
         // past perfect, second conditional and reported speech with the tense change are B1 (teacher, 13 November, grammar map decision 1):
         // no A2.2 steps for them; their B1 steps are b1_narr, b1_c2, b1_rep
-        ['a2_pspc', 'Present simple or continuous', 'A2.2', ['present_simple', 'present_continuous']],
+        ['a2_pspc', 'Present simple or continuous', 'A2.2', ['cmp_pres', 'present_simple', 'present_continuous']],
         ['a2_pp', 'Present perfect', 'A2.2', ['present_perfect']],
         ['a2_pppa', 'Present perfect or past simple', 'A2.2', ['cmp_pp_ps']],
         ['a2_papc', 'Past continuous and past simple', 'A2.2', ['cmp_ps_pc', 'past_continuous']],
@@ -52,7 +52,7 @@ final class Path
         ['a2_conj', 'However, although, because of', 'A2.2', ['conj_linkers']],
         ['a2_q', 'Questions and subject questions', 'A2.2', ['subject_object_q']],
         // B1: the B1 list
-        ['b1_pspc', 'Present simple or continuous', 'B1', ['present_simple', 'present_continuous']],
+        ['b1_pspc', 'Present simple or continuous', 'B1', ['cmp_pres', 'present_simple', 'present_continuous']],
         ['b1_fut', 'Future forms', 'B1', ['future']],
         ['b1_pppa', 'Past simple or present perfect', 'B1', ['cmp_pp_ps', 'present_perfect', 'past_simple']],
         ['b1_ppc', 'Present perfect simple and continuous', 'B1', ['present_perfect', 'present_perfect_continuous']],

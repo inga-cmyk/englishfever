@@ -1,0 +1,40 @@
+[
+{
+"id": "cmpres1210-001",
+"answer": [
+"is sleeping",
+"sleeps"
+],
+"other_correct": [
+[
+"'s sleeping",
+"sleeps"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Fine; 'Shh!' and 'always' signal the tenses. Both given verbs are identical, so the hint carries no information (acceptable). Accept the contraction 's sleeping.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "cmpres1210-002",
+"answer": "understand",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Slightly easy for A2.2 (basic do-support), acceptable.",
+"sense_problem": ""
+},
+{
+"id": "cmpres1210-003",
+"answer": [
+"do",
+"do"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Hint (do / do) is identical and gives no help; fine. Task is basic 'What do you do?', unambiguous.",
+"level_problem": "Slightly easy for A2.2, a set phrase.",
+"sense_problem": ""
+}
+]

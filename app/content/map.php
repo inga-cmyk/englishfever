@@ -45,6 +45,7 @@ return json_decode(<<<'EF_JSON_END'
 ],
 "name": "Present simple or continuous: habit or now",
 "topics": [
+"cmp_pres",
 "present_simple",
 "present_continuous"
 ]
@@ -56,6 +57,7 @@ return json_decode(<<<'EF_JSON_END'
 ],
 "name": "Present continuous: temporary situations and changes",
 "topics": [
+"cmp_pres",
 "present_continuous"
 ]
 },
@@ -66,6 +68,7 @@ return json_decode(<<<'EF_JSON_END'
 ],
 "name": "State verbs stay simple: know, like, want, need",
 "topics": [
+"cmp_pres",
 "present_continuous",
 "present_simple"
 ]
@@ -77,6 +80,7 @@ return json_decode(<<<'EF_JSON_END'
 ],
 "name": "Verbs with two meanings: think, have, see, taste, be",
 "topics": [
+"cmp_pres",
 "present_continuous",
 "present_simple"
 ]
@@ -5149,6 +5153,7 @@ return json_decode(<<<'EF_JSON_END'
 "present_simple | mcq | Choose the correct option: ___ you usually take the bus to work? | Do": "ps_negq",
 "present_simple | mcq | Choose the correct option: What ___ this sign mean? | does": "ps_negq",
 "present_simple | mcq | Which sentence is NOT correct? | He doesn't goes to the gym on Sundays.": "ps_negq",
+"cmp_pres | gap | Shh! The baby ___. She always ___ after lunch. (sleep / sleep) | ": "ps_pc",
 "present_continuous | mcq | Which sentence is about now, not a habit? | She's working from home today.": "ps_pc",
 "present_continuous | mcq | Which sentence is about a habit? | I take the bus to work.": "ps_pc",
 "present_simple | mcq | Choose the correct option: What time ___ you usually finish work? | do": "ps_pc",
@@ -5157,6 +5162,7 @@ return json_decode(<<<'EF_JSON_END'
 "present_continuous | gap | Can I call you back? I ___ dinner. | ": "ps_pc",
 "present_continuous | gap | Look! Dad ___ the dishes. He never ___ that! (wash / do) | ": "ps_pc",
 "present_continuous | text | Rewrite the sentence about this moment. Start with *Right now*: My sister reads the news on her phone. | ": "ps_pc",
+"cmp_pres | gap | A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do) | ": "ps_pc",
 "present_continuous | gap | Tom usually ___ to work, but today he ___ the bus. | ": "ps_pc",
 "present_simple | mcq | Choose the correct option: Mina ___ at the bank, but today she is working from home. | usually works": "ps_pc",
 "present_continuous | mcq | Choose the correct option: I usually walk to work, but this week I ___ the bus because of the snow. | am taking": "ps_pc",
@@ -6360,6 +6366,7 @@ return json_decode(<<<'EF_JSON_END'
 "modal_verbs | mcq | You want to give polite advice, not an order. Choose the best option: You ___ see a doctor about that cough. | should": "should",
 "modal_verbs | mcq | Which sentence is a weak prohibition (it is better not to)? | You shouldn't talk loudly here.": "should",
 "present_continuous | mcq | Which sentence is NOT correct? | I'm not understanding this exercise.": "stative",
+"cmp_pres | mcq | Choose the correct option: Can you say it again, please? I don't ___ you. | understand": "stative",
 "present_continuous | text | Correct the mistake: I'm knowing the answer. | ": "stative",
 "present_simple | text | Correct the mistake: Sorry, I am not understanding the question. Can you say it again? | ": "stative",
 "present_continuous | mcq | Which sentence is NOT correct? | I'm not understanding the instructions.": "stative",

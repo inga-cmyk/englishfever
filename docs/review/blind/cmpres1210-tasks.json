@@ -1,0 +1,28 @@
+[
+ {
+  "id": "cmpres1210-001",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Shh! The baby ___. She always ___ after lunch. (sleep / sleep)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpres1210-002",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Can you say it again, please? I don't ___ you.",
+  "options": [
+   "understanding",
+   "understood",
+   "understands",
+   "understand"
+  ]
+ },
+ {
+  "id": "cmpres1210-003",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

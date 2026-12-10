@@ -4424,6 +4424,11 @@
 "round": "r9",
 "task": "r9-151"
 },
+"543e6ad18f5c1a6b": {
+"gate_key": "cmp_pres | A2.2 | mcq | Choose the correct option: Can you say it again, please? I don't ___ you. | understand",
+"round": "cmpres1210",
+"task": "cmpres1210-002"
+},
 "544ffcba4abc7af5": {
 "gate_key": "quantity | B1.1 | gap | Write *no* or *none*: I wanted to buy fresh bread after work, but there was ___ left. | ",
 "round": "r10",
@@ -8698,6 +8703,11 @@
 "gate_key": "present_simple_passive | B1.1 | gap | How often ___ the machines ___ ? (check) | ",
 "round": "r21-5",
 "task": "r21-5-033"
+},
+"a1a6a881a05d8095": {
+"gate_key": "cmp_pres | A2.2 | gap | A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do) | ",
+"round": "cmpres1210",
+"task": "cmpres1210-003"
 },
 "a1e27e782a03d962": {
 "gate_key": "ind_polite | B1.1 | write | You want to join an evening Italian course at a language school, but the website doesn't say when it begins. Write one polite question to the school. | ",
@@ -13658,6 +13668,11 @@
 "gate_key": "rep_questions | B2.1 | gap | The nurse told me ___ ___ touch it. | ",
 "round": "r20-4",
 "task": "r20-4-023"
+},
+"f961e0cb583e16b2": {
+"gate_key": "cmp_pres | A2.1 | gap | Shh! The baby ___. She always ___ after lunch. (sleep / sleep) | ",
+"round": "cmpres1210",
+"task": "cmpres1210-001"
 },
 "f9715d84fa0bd7da": {
 "gate_key": "used_to | B1.1 | mcq | Which sentence is NOT correct? | Did you used to play chess?",

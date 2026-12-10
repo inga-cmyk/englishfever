@@ -19702,5 +19702,17 @@
 "modal_verbs | B1.1 | gap | Our train is at 5 a.m., so tomorrow we ___ to leave very early. | ": [
 "had_to",
 "read"
+],
+"cmp_pres | A2.1 | gap | Shh! The baby ___. She always ___ after lunch. (sleep / sleep) | ": [
+"ps_pc",
+"read"
+],
+"cmp_pres | A2.2 | mcq | Choose the correct option: Can you say it again, please? I don't ___ you. | understand": [
+"stative",
+"read"
+],
+"cmp_pres | A2.2 | gap | A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do) | ": [
+"ps_pc",
+"read"
 ]
 }

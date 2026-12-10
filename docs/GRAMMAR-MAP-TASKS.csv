@@ -580,22 +580,24 @@ ps_negq,A2.1,present_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:36,present_simp
 ps_negq,A2.1,present_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:37,present_simple | B1.1 | mcq | Choose the correct option: ___ you usually take the bus to work? | Do
 ps_negq,A2.1,present_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:39,present_simple | B1.1 | mcq | Choose the correct option: What ___ this sign mean? | does
 ps_negq,A2.1,present_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:40,present_simple | B1.1 | mcq | Which sentence is NOT correct? | He doesn't goes to the gym on Sundays.
-ps_pc,A2.1,present_simple,A2.1,learn,mcq,read,ps-A21-2a,built-in,present_simple | A2.1 | mcq | Which sentence is about a habit (something you do again and again)? | I drink tea every morning.
-ps_pc,A2.1,present_continuous,A2.1,learn,mcq,read,pc-A21-2a-r2,built-in,present_continuous | A2.1 | mcq | Which sentence is about this moment? | I'm cooking dinner.
-ps_pc,A2.1,present_simple,A2.1,learn,match,read,var-ps-a21-match-01,built-in,present_simple | A2.1 | match | Match each sentence to its meaning. | I walk to work every day. = A regular habit. ; I am walking to work now. = An action in progress now. ; I walked to work yesterday. = A finished action yesterday.
-ps_pc,A2.1,present_continuous,A2.1,learn,mcq,read,,contrast-1.csv:7,"present_continuous | A2.1 | mcq | Which sentence is about now, not a habit? | She's working from home today."
-ps_pc,A2.1,present_continuous,A2.1,learn,mcq,read,,contrast-1.csv:8,present_continuous | A2.1 | mcq | Which sentence is about a habit? | I take the bus to work.
-ps_pc,A2.1,present_simple,A2.1,check,mcq,read,,gap-fill-a2-1.csv:32,present_simple | A2.1 | mcq | Choose the correct option: What time ___ you usually finish work? | do
-ps_pc,A2.1,present_continuous,A2.1,check,mcq,read,,gap-fill-a2-1.csv:33,present_continuous | A2.1 | mcq | Which sentence has a mistake? | Look! Our bus comes round the corner.
-ps_pc,A2.1,present_continuous,A2.1,check,order,read,,gap-fill-a2-1.csv:34,present_continuous | A2.1 | order | Put the words in order. | she usually swims but today she is running
-ps_pc,A2.1,present_continuous,A2.1,check,gap,read,,gap-fill-a2-1.csv:35,present_continuous | A2.1 | gap | Can I call you back? I ___ dinner. | 
-ps_pc,A2.1,present_continuous,A2.1,use,gap,read,,gap-fill-a2-1.csv:36,present_continuous | A2.1 | gap | Look! Dad ___ the dishes. He never ___ that! (wash / do) | 
-ps_pc,A2.1,present_continuous,A2.1,use,text,read,,gap-fill-a2-1.csv:37,present_continuous | A2.1 | text | Rewrite the sentence about this moment. Start with *Right now*: My sister reads the news on her phone. | 
-ps_pc,A2.1,present_continuous,A2.2,check,gap,read,,contrast-1.csv:9,"present_continuous | A2.2 | gap | Tom usually ___ to work, but today he ___ the bus. | "
-ps_pc,A2.1,present_simple,B1.1,check,mcq,read,,b1-tenses-1.csv:38,"present_simple | B1.1 | mcq | Choose the correct option: Mina ___ at the bank, but today she is working from home. | usually works"
-ps_pc,A2.1,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:78,"present_continuous | B1.1 | mcq | Choose the correct option: I usually walk to work, but this week I ___ the bus because of the snow. | am taking"
-ps_pc,A2.1,present_continuous,B1.1,use,gap,read,,b1-upgrades-1.csv:8,present_continuous | B1.1 | gap | Why ___ so much coffee these days? You usually only drink tea. (you / drink) | 
-ps_pc,A2.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:9,"present_simple | B1.1 | text | Correct the mistake: Light is travelling faster than sound, so you see the lightning before you hear the thunder. | "
+ps_pc,A2.1,cmp_pres,A2.1,learn,mcq,read,ps-A21-2a,built-in,present_simple | A2.1 | mcq | Which sentence is about a habit (something you do again and again)? | I drink tea every morning.
+ps_pc,A2.1,cmp_pres,A2.1,learn,mcq,read,pc-A21-2a-r2,built-in,present_continuous | A2.1 | mcq | Which sentence is about this moment? | I'm cooking dinner.
+ps_pc,A2.1,cmp_pres,A2.1,learn,match,read,var-ps-a21-match-01,built-in,present_simple | A2.1 | match | Match each sentence to its meaning. | I walk to work every day. = A regular habit. ; I am walking to work now. = An action in progress now. ; I walked to work yesterday. = A finished action yesterday.
+ps_pc,A2.1,cmp_pres,A2.1,use,gap,read,,cmp-pres-1.csv:2,cmp_pres | A2.1 | gap | Shh! The baby ___. She always ___ after lunch. (sleep / sleep) | 
+ps_pc,A2.1,cmp_pres,A2.1,learn,mcq,read,,contrast-1.csv:7,"present_continuous | A2.1 | mcq | Which sentence is about now, not a habit? | She's working from home today."
+ps_pc,A2.1,cmp_pres,A2.1,learn,mcq,read,,contrast-1.csv:8,present_continuous | A2.1 | mcq | Which sentence is about a habit? | I take the bus to work.
+ps_pc,A2.1,cmp_pres,A2.1,check,mcq,read,,gap-fill-a2-1.csv:32,present_simple | A2.1 | mcq | Choose the correct option: What time ___ you usually finish work? | do
+ps_pc,A2.1,cmp_pres,A2.1,check,mcq,read,,gap-fill-a2-1.csv:33,present_continuous | A2.1 | mcq | Which sentence has a mistake? | Look! Our bus comes round the corner.
+ps_pc,A2.1,cmp_pres,A2.1,check,order,read,,gap-fill-a2-1.csv:34,present_continuous | A2.1 | order | Put the words in order. | she usually swims but today she is running
+ps_pc,A2.1,cmp_pres,A2.1,check,gap,read,,gap-fill-a2-1.csv:35,present_continuous | A2.1 | gap | Can I call you back? I ___ dinner. | 
+ps_pc,A2.1,cmp_pres,A2.1,use,gap,read,,gap-fill-a2-1.csv:36,present_continuous | A2.1 | gap | Look! Dad ___ the dishes. He never ___ that! (wash / do) | 
+ps_pc,A2.1,cmp_pres,A2.1,use,text,read,,gap-fill-a2-1.csv:37,present_continuous | A2.1 | text | Rewrite the sentence about this moment. Start with *Right now*: My sister reads the news on her phone. | 
+ps_pc,A2.1,cmp_pres,A2.2,use,gap,read,,cmp-pres-1.csv:4,cmp_pres | A2.2 | gap | A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do) | 
+ps_pc,A2.1,cmp_pres,A2.2,check,gap,read,,contrast-1.csv:9,"present_continuous | A2.2 | gap | Tom usually ___ to work, but today he ___ the bus. | "
+ps_pc,A2.1,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:38,"present_simple | B1.1 | mcq | Choose the correct option: Mina ___ at the bank, but today she is working from home. | usually works"
+ps_pc,A2.1,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:78,"present_continuous | B1.1 | mcq | Choose the correct option: I usually walk to work, but this week I ___ the bus because of the snow. | am taking"
+ps_pc,A2.1,cmp_pres,B1.1,use,gap,read,,b1-upgrades-1.csv:8,present_continuous | B1.1 | gap | Why ___ so much coffee these days? You usually only drink tea. (you / drink) | 
+ps_pc,A2.1,cmp_pres,B1.1,use,text,read,,correct-mistake-1.csv:9,"present_simple | B1.1 | text | Correct the mistake: Light is travelling faster than sound, so you see the lightning before you hear the thunder. | "
 pst_irr,A2.1,past_simple,A2.1,check,mcq,read,pa-A21-1a,built-in,past_simple | A2.1 | mcq | Yesterday I ___ to the cinema. | went
 pst_irr,A2.1,past_simple,A2.1,check,mcq,rule (new or changed task),pa-A21-5a-r4,built-in,past_simple | A2.1 | mcq | Choose the correct option: I ___ a new phone yesterday. | bought
 pst_irr,A2.1,past_simple,A2.1,check,gap,read,var-pa-a21-bank-01,built-in,past_simple | A2.1 | gap | Yesterday I ___ a bus and ___ to the museum. | 
@@ -1340,7 +1342,7 @@ pas_by,A2.2,past_simple_passive,B1.1,learn,match,read,,b1-passives-1.csv:66,past
 pas_by,A2.2,past_simple_passive,B1.2,learn,match,rule (new or changed task),var-pasp-b12-match-01-r4,built-in,past_simple_passive | B1.2 | match | Match each sentence with what it means. | The manager interviewed the student. = The student answered the questions. ; The manager was interviewed by the student. = The manager answered the questions. ; Tom invited Kate to the party. = Kate got the invitation. ; Tom was invited to the party by Kate. = Tom got the invitation.
 pas_by,A2.2,past_simple_passive,B1.2,check,order,read,,b1-passives-1.csv:44,past_simple_passive | B1.2 | order | Put the words in order. | this book was written by a young teacher
 pas_by,A2.2,past_simple_passive,B1.2,check,order,read,,b1-passives-1.csv:45,past_simple_passive | B1.2 | order | Put the words in order. | the thieves were caught by the police the next day
-pas_negq,A2.2,present_simple_passive,A2.2,check,mcq,rule (new or changed task),psp-A22-5a-r4,built-in,present_simple_passive | A2.2 | mcq | 'Where can I buy tickets?' 'They ___ at the door.' Choose the correct option. | are sold
+pas_negq,A2.2,present_simple_passive,A2.2,check,mcq,rule (new or changed task),psp-A22-5a-r5,built-in,present_simple_passive | A2.2 | mcq | 'Where can I buy tickets?' 'Tickets ___ at the door.' Choose the correct option. | are sold
 pas_negq,A2.2,present_simple_passive,A2.2,check,order,read,,a2-big-1.csv:130,present_simple_passive | A2.2 | order | Put the words in order. | is this road used by many cars
 pas_negq,A2.2,present_simple_passive,A2.2,check,order,read,,a2-big-1.csv:132,present_simple_passive | A2.2 | order | Put the words in order. | bread isn't made here
 pas_negq,A2.2,present_simple_passive,A2.2,check,gap,read,,a2-big-1.csv:135,present_simple_passive | A2.2 | gap | ___ the shops closed on Sundays? | 
@@ -1607,30 +1609,30 @@ pastc_when,A2.2,cmp_ps_pc,B1.1,use,gap,read,,twins-2.csv:21,cmp_ps_pc | B1.1 | g
 pastc_when,A2.2,narrative,B1.1,check,order,read,,twins-2.csv:50,narrative | B1.1 | order | Put the words in order. | the shop was closing when we got there
 pastc_when,A2.2,past_continuous,B1.2,check,mcq,read,,b1-tenses-1.csv:139,past_continuous | B1.2 | mcq | Choose the correct option: We ___ about moving house when we got the news. | were thinking
 pastc_when,A2.2,past_continuous,B1.2,check,mcq,read,,b1-upgrades-1.csv:17,past_continuous | B1.2 | mcq | Choose the correct option: What ___ when the fire alarm went off? | were you doing
-pc_temp,A2.2,present_continuous,A2.2,check,mcq,read,pc-A22-1a-r3,built-in,"present_continuous | A2.2 | mcq | My brother ___ for an exam this week, so he is very busy. | is studying"
-pc_temp,A2.2,present_continuous,A2.2,check,mcq,rule (new or changed task),pc-A22-5a-r4,built-in,"present_continuous | A2.2 | mcq | Your home is in Liepaja, but this month you have a short job in Riga. Choose the best sentence about your flat in Riga. | I'm living in a small flat this month."
-pc_temp,A2.2,present_continuous,A2.2,learn,match,read,var-pc-a22-match-01,built-in,present_continuous | A2.2 | match | Match each sentence to what it expresses. | I work in the office every Monday. = My regular routine. ; I am working from home this week only. = A temporary situation around now. ; I am meeting Eva at the café at six tomorrow. = An arrangement for tomorrow.
-pc_temp,A2.2,present_continuous,A2.2,learn,mcq,read,,a2-extras-1.csv:30,present_continuous | A2.2 | mcq | Which sentence is about a temporary situation? | I'm staying with my uncle this week.
-pc_temp,A2.2,present_continuous,A2.2,check,mcq,read,,a2-extras-1.csv:35,present_continuous | A2.2 | mcq | Choose the correct option: My English ___ better these days. | is getting
-pc_temp,A2.2,present_continuous,A2.2,learn,match,read,,contrast-1.csv:10,present_continuous | A2.2 | match | Match each sentence with its meaning. | I live in Riga. = This is my permanent home. ; I'm living with my aunt. = This is for a short time. ; I'm moving on Saturday. = This is a plan for the future.
-pc_temp,A2.2,present_continuous,B1.1,learn,mcq,read,pc-B11-2a,built-in,present_continuous | B1.1 | mcq | Which sentence describes a change that is happening now? | The weather is getting colder.
-pc_temp,A2.2,present_continuous,B1.1,use,gap,read,pc-B11-3a-r4,built-in,present_continuous | B1.1 | gap | These days more people ___ from home. (work) | 
-pc_temp,A2.2,present_continuous,B1.1,check,mcq,read,pc-B11-5a-r4,built-in,present_continuous | B1.1 | mcq | Which sentence sounds more temporary? | I'm living with my parents.
-pc_temp,A2.2,present_continuous,B1.1,use,write,read,pc-B11-6a-r2,built-in,present_continuous | B1.1 | write | What is changing in your life or your city these days? Write one sentence. | 
-pc_temp,A2.2,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:42,present_continuous | B1.1 | order | Put the words in order. | prices are rising faster than wages these days
-pc_temp,A2.2,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:44,present_continuous | B1.1 | order | Put the words in order. | my sister is staying with us until the end of the month
-pc_temp,A2.2,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:45,present_continuous | B1.1 | order | Put the words in order. | more and more people are working from home
-pc_temp,A2.2,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:48,present_continuous | B1.1 | order | Put the words in order. | the weather is getting colder and the days are getting shorter
-pc_temp,A2.2,present_continuous,B1.1,check,gap,read,,b1-tenses-1.csv:52,"present_continuous | B1.1 | gap | Our company ___ a new office, so everything ___ chaotic this week. | "
-pc_temp,A2.2,present_continuous,B1.1,check,gap,read,,b1-tenses-1.csv:53,present_continuous | B1.1 | gap | Children ___ taller than their parents these days. | 
-pc_temp,A2.2,present_continuous,B1.1,check,gap,read,,b1-tenses-1.csv:56,"present_continuous | B1.1 | gap | Right now the traffic ___ worse, and the drivers ___ at each other. | "
-pc_temp,A2.2,present_continuous,B1.1,check,gap,read,,b1-tenses-1.csv:58,present_continuous | B1.1 | gap | Anna ___ for a new flat at the moment because her rent is too high. | 
-pc_temp,A2.2,present_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:60,"present_continuous | B1.1 | gap | My neighbour ___ his house this month, so there is a lot of noise. (paint) | "
-pc_temp,A2.2,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:71,"present_continuous | B1.1 | mcq | Choose the correct option: I ___ to find a better job at the moment, so I'm reading the adverts every day. | am trying"
-pc_temp,A2.2,present_continuous,B1.1,learn,mcq,read,,b1-tenses-1.csv:72,present_continuous | B1.1 | mcq | Which sentence describes a change that is happening in society now? | More people are choosing electric cars.
-pc_temp,A2.2,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:73,present_continuous | B1.1 | mcq | Choose the correct option: This week my sister ___ at a friend's house while her flat is painted. | is staying
-pc_temp,A2.2,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:76,present_continuous | B1.1 | mcq | Choose the correct option: At the moment the prices ___ because of the shortage. | are going up
-pc_temp,A2.2,present_continuous,B1.1,check,mcq,read,,b1-upgrades-1.csv:7,present_continuous | B1.1 | mcq | Choose the correct option: More and more people ___ electric cars because petrol is getting so expensive. | are buying
+pc_temp,A2.2,cmp_pres,A2.2,check,mcq,read,pc-A22-1a-r3,built-in,"present_continuous | A2.2 | mcq | My brother ___ for an exam this week, so he is very busy. | is studying"
+pc_temp,A2.2,cmp_pres,A2.2,check,mcq,rule (new or changed task),pc-A22-5a-r4,built-in,"present_continuous | A2.2 | mcq | Your home is in Liepaja, but this month you have a short job in Riga. Choose the best sentence about your flat in Riga. | I'm living in a small flat this month."
+pc_temp,A2.2,cmp_pres,A2.2,learn,match,read,var-pc-a22-match-01,built-in,present_continuous | A2.2 | match | Match each sentence to what it expresses. | I work in the office every Monday. = My regular routine. ; I am working from home this week only. = A temporary situation around now. ; I am meeting Eva at the café at six tomorrow. = An arrangement for tomorrow.
+pc_temp,A2.2,cmp_pres,A2.2,learn,mcq,read,,a2-extras-1.csv:30,present_continuous | A2.2 | mcq | Which sentence is about a temporary situation? | I'm staying with my uncle this week.
+pc_temp,A2.2,cmp_pres,A2.2,check,mcq,read,,a2-extras-1.csv:35,present_continuous | A2.2 | mcq | Choose the correct option: My English ___ better these days. | is getting
+pc_temp,A2.2,cmp_pres,A2.2,learn,match,read,,contrast-1.csv:10,present_continuous | A2.2 | match | Match each sentence with its meaning. | I live in Riga. = This is my permanent home. ; I'm living with my aunt. = This is for a short time. ; I'm moving on Saturday. = This is a plan for the future.
+pc_temp,A2.2,cmp_pres,B1.1,learn,mcq,read,pc-B11-2a,built-in,present_continuous | B1.1 | mcq | Which sentence describes a change that is happening now? | The weather is getting colder.
+pc_temp,A2.2,cmp_pres,B1.1,use,gap,read,pc-B11-3a-r4,built-in,present_continuous | B1.1 | gap | These days more people ___ from home. (work) | 
+pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,pc-B11-5a-r4,built-in,present_continuous | B1.1 | mcq | Which sentence sounds more temporary? | I'm living with my parents.
+pc_temp,A2.2,cmp_pres,B1.1,use,write,read,pc-B11-6a-r2,built-in,present_continuous | B1.1 | write | What is changing in your life or your city these days? Write one sentence. | 
+pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:42,present_continuous | B1.1 | order | Put the words in order. | prices are rising faster than wages these days
+pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:44,present_continuous | B1.1 | order | Put the words in order. | my sister is staying with us until the end of the month
+pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:45,present_continuous | B1.1 | order | Put the words in order. | more and more people are working from home
+pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:48,present_continuous | B1.1 | order | Put the words in order. | the weather is getting colder and the days are getting shorter
+pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:52,"present_continuous | B1.1 | gap | Our company ___ a new office, so everything ___ chaotic this week. | "
+pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:53,present_continuous | B1.1 | gap | Children ___ taller than their parents these days. | 
+pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:56,"present_continuous | B1.1 | gap | Right now the traffic ___ worse, and the drivers ___ at each other. | "
+pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:58,present_continuous | B1.1 | gap | Anna ___ for a new flat at the moment because her rent is too high. | 
+pc_temp,A2.2,cmp_pres,B1.1,use,gap,read,,b1-tenses-1.csv:60,"present_continuous | B1.1 | gap | My neighbour ___ his house this month, so there is a lot of noise. (paint) | "
+pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:71,"present_continuous | B1.1 | mcq | Choose the correct option: I ___ to find a better job at the moment, so I'm reading the adverts every day. | am trying"
+pc_temp,A2.2,cmp_pres,B1.1,learn,mcq,read,,b1-tenses-1.csv:72,present_continuous | B1.1 | mcq | Which sentence describes a change that is happening in society now? | More people are choosing electric cars.
+pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:73,present_continuous | B1.1 | mcq | Choose the correct option: This week my sister ___ at a friend's house while her flat is painted. | is staying
+pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:76,present_continuous | B1.1 | mcq | Choose the correct option: At the moment the prices ___ because of the shortage. | are going up
+pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,,b1-upgrades-1.csv:7,present_continuous | B1.1 | mcq | Choose the correct option: More and more people ___ electric cars because petrol is getting so expensive. | are buying
 plural_only,A2.2,irregular_plurals,A2.2,check,mcq,read,,a2-mistakes-1.csv:66,irregular_plurals | A2.2 | mcq | Choose the correct option: The police ___ looking for the driver. | are
 plural_only,A2.2,irregular_plurals,A2.2,check,mcq,read,,a2-mistakes-1.csv:68,irregular_plurals | A2.2 | mcq | Which sentence is NOT correct? | The police is here.
 plural_only,A2.2,irregular_plurals,A2.2,check,gap,read,,a2-mistakes-1.csv:77,irregular_plurals | A2.2 | gap | The police ___ asking questions. | 
@@ -1936,15 +1938,16 @@ should,A2.2,modal_verbs,B1.1,use,text,read,,modal-verbs-1.csv:37,modal_verbs | B
 should,A2.2,modal_verbs,B1.1,check,order,read,,modal-verbs-1.csv:38,modal_verbs | B1.1 | order | Put the words in order to make a question. | should we leave before it gets dark
 should,A2.2,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:56,"modal_verbs | B1.1 | mcq | You want to give polite advice, not an order. Choose the best option: You ___ see a doctor about that cough. | should"
 should,A2.2,modal_verbs,B1.1,learn,mcq,read,,modal-verbs-1.csv:62,modal_verbs | B1.1 | mcq | Which sentence is a weak prohibition (it is better not to)? | You shouldn't talk loudly here.
-stative,A2.2,present_continuous,A2.2,check,mcq,read,,a2-extras-1.csv:36,present_continuous | A2.2 | mcq | Which sentence is NOT correct? | I'm not understanding this exercise.
-stative,A2.2,present_continuous,A2.2,use,text,read,,contrast-1.csv:11,present_continuous | A2.2 | text | Correct the mistake: I'm knowing the answer. | 
-stative,A2.2,present_simple,A2.2,use,text,read,,correct-mistake-1.csv:7,"present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. Can you say it again? | "
-stative,A2.2,present_simple,B1.1,check,mcq,read,ps-B11-4a-r4,built-in,present_simple | B1.1 | mcq | Which sentence is NOT correct? | My uncle is owning a shop.
-stative,A2.2,present_simple,B1.1,check,mcq,read,ps-B11-5a-r3,built-in,present_simple | B1.1 | mcq | Which sentence is correct? | I want a coffee.
-stative,A2.2,present_continuous,B1.1,check,mcq,read,pc-B11-4a-r2,built-in,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | She is wanting a new phone.
-stative,A2.2,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:74,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | I'm not understanding the instructions.
-stative,A2.2,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:75,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | This umbrella is belonging to my colleague.
-stative,A2.2,present_continuous,B1.1,check,mcq,read,,b1-upgrades-1.csv:9,"present_continuous | B1.1 | mcq | Which sentence is NOT correct? | I am knowing the answer, but I don't want to say it yet."
+stative,A2.2,cmp_pres,A2.2,check,mcq,read,,a2-extras-1.csv:36,present_continuous | A2.2 | mcq | Which sentence is NOT correct? | I'm not understanding this exercise.
+stative,A2.2,cmp_pres,A2.2,check,mcq,read,,cmp-pres-1.csv:3,"cmp_pres | A2.2 | mcq | Choose the correct option: Can you say it again, please? I don't ___ you. | understand"
+stative,A2.2,cmp_pres,A2.2,use,text,read,,contrast-1.csv:11,present_continuous | A2.2 | text | Correct the mistake: I'm knowing the answer. | 
+stative,A2.2,cmp_pres,A2.2,use,text,read,,correct-mistake-1.csv:7,"present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. Can you say it again? | "
+stative,A2.2,cmp_pres,B1.1,check,mcq,read,ps-B11-4a-r4,built-in,present_simple | B1.1 | mcq | Which sentence is NOT correct? | My uncle is owning a shop.
+stative,A2.2,cmp_pres,B1.1,check,mcq,read,ps-B11-5a-r3,built-in,present_simple | B1.1 | mcq | Which sentence is correct? | I want a coffee.
+stative,A2.2,cmp_pres,B1.1,check,mcq,read,pc-B11-4a-r2,built-in,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | She is wanting a new phone.
+stative,A2.2,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:74,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | I'm not understanding the instructions.
+stative,A2.2,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:75,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | This umbrella is belonging to my colleague.
+stative,A2.2,cmp_pres,B1.1,check,mcq,read,,b1-upgrades-1.csv:9,"present_continuous | B1.1 | mcq | Which sentence is NOT correct? | I am knowing the answer, but I don't want to say it yet."
 stative,A2.2,cmp_ps_pc,B1.1,check,mcq,read,,compare-past-1.csv:6,cmp_ps_pc | B1.1 | mcq | Choose the correct option: We ___ each other well. We were good friends. | knew
 stative,A2.2,cmp_ps_pc,B1.1,use,gap,read,,compare-past-1.csv:12,"cmp_ps_pc | B1.1 | gap | Last Saturday I ___ the party, but Chris ___ to go home early. (enjoy / want) | "
 stative,A2.2,cmp_ps_pc,B1.1,check,mcq,read,,twins-2.csv:20,"cmp_ps_pc | B1.1 | mcq | Choose the correct option: We ___ the answer in yesterday's lesson, so we raised our hands. | knew"
@@ -2978,8 +2981,8 @@ some_offers,B1.1,quantity,A2.2,check,gap,read,,b1-new-1.csv:85,quantity | A2.2 |
 some_offers,B1.1,indefinite_pronouns,B1.1,check,order,read,,b1-new-5.csv:136,indefinite_pronouns | B1.1 | order | Put the words in order to make a question. | would you like something to eat before we leave
 some_offers,B1.1,indefinite_pronouns,B1.1,check,gap,read,,b1-new-5.csv:152,indefinite_pronouns | B1.1 | gap | Would you like ___ to eat? There's some pizza. | 
 some_offers,B1.1,indefinite_pronouns,B1.1,check,mcq,read,,b1-new-5.csv:160,indefinite_pronouns | B1.1 | mcq | Choose the correct option: Would you like ___ to drink? | something
-stative2,B1.1,present_continuous,B1.1,use,gap,read,,b1-tenses-1.csv:62,"present_continuous | B1.1 | gap | They ___ about moving to the coast at the moment, but they haven't decided yet. (think) | "
-stative2,B1.1,present_simple,B1.1,use,text,read,,correct-mistake-1.csv:8,"present_simple | B1.1 | text | Correct the mistake: I'm thinking this plan is too expensive for us, so let's look for another one. | "
+stative2,B1.1,cmp_pres,B1.1,use,gap,read,,b1-tenses-1.csv:62,"present_continuous | B1.1 | gap | They ___ about moving to the coast at the moment, but they haven't decided yet. (think) | "
+stative2,B1.1,cmp_pres,B1.1,use,text,read,,correct-mistake-1.csv:8,"present_simple | B1.1 | text | Correct the mistake: I'm thinking this plan is too expensive for us, so let's look for another one. | "
 sup_ever,B1.1,present_perfect,A2.2,check,order,rule (new or changed task),var-pp-a22-order-01-r2,built-in,present_perfect | A2.2 | order | Ask about life experience. | Have you ever visited this museum
 sup_ever,B1.1,comparison,A2.2,use,gap,read,,comparison-1.csv:23,comparison | A2.2 | gap | This is ___ film I have ever seen. (bad) | 
 sup_ever,B1.1,comparison,B1.2,check,mcq,read,,comparison-1.csv:40,comparison | B1.2 | mcq | Choose the correct option: It is the ___ meal I have ever eaten. | best

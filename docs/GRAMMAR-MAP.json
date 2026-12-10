@@ -191,13 +191,14 @@
    "typical_errors": "NOW-HABIT: *Look! It rains. I am going to the gym every day*",
    "sources": "Murphy 3 · TE A1: Present simple or continuous; A2: Present simple vs present continuous · EGP: A1-A2 (both forms)",
    "topics": [
+    "cmp_pres",
     "present_simple",
     "present_continuous"
    ],
    "card": "yes",
    "tasks": {
     "check": 7,
-    "use": 4,
+    "use": 6,
     "learn": 5
    },
    "task_levels": [
@@ -225,6 +226,7 @@
    "typical_errors": "NOW-HABIT: *I work from home this week* for a temporary situation",
    "sources": "Murphy 1, 3 · TE A2: Present simple vs present continuous · EGP: A2 temporary situations; B1 temporary repeated actions",
    "topics": [
+    "cmp_pres",
     "present_continuous"
    ],
    "card": "yes",
@@ -257,12 +259,13 @@
    "typical_errors": "STATE-ING: *I am knowing, I am wanting, I am needing help*",
    "sources": "Murphy 4 · TE A2: Stative vs dynamic verbs · EGP: A2 mental process verbs with the present simple",
    "topics": [
+    "cmp_pres",
     "present_continuous",
     "present_simple"
    ],
    "card": "partly",
    "tasks": {
-    "check": 9,
+    "check": 10,
     "use": 3,
     "learn": 0
    },
@@ -292,6 +295,7 @@
    "typical_errors": "*I am thinking it is a good idea*; *I have a shower* for now",
    "sources": "Murphy 4 · TE B1: Present simple or present continuous · EGP: B1 mental process verbs",
    "topics": [
+    "cmp_pres",
     "present_continuous",
     "present_simple"
    ],
@@ -2386,8 +2390,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 7,
-    "use": 5,
+    "check": 8,
+    "use": 4,
     "learn": 2
    },
    "task_levels": [

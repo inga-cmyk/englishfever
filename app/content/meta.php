@@ -9681,8 +9681,8 @@ return json_decode(<<<'EF_JSON_END'
         "have got"
        ],
        "ex": [
-        "*Do you have a pen? = Have you got a pen?*",
-        "*Have got* is more usual in British English."
+        "[[Do]] you [[have]] a pen? = [[Have]] you [[got]] a pen?",
+        "[[Have got]] is more usual in British English."
        ]
       },
       {
@@ -9713,11 +9713,11 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [
-      "The short answer follows the question: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
+      "The short answer follows the question: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
      ]
     },
     "watch": [
-     "The short answer follows the question: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
+     "The short answer follows the question: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
     ]
    },
    "rule_lv": {
@@ -9782,8 +9782,8 @@ return json_decode(<<<'EF_JSON_END'
         "have got"
        ],
        "ex": [
-        "*Do you have a pen? = Have you got a pen?*",
-        "Britu angļu valodā biežāk saka *have got*."
+        "[[Do]] you [[have]] a pen? = [[Have]] you [[got]] a pen?",
+        "Britu angļu valodā biežāk saka [[have got]]."
        ]
       },
       {
@@ -9814,11 +9814,11 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [
-      "Īsā atbilde seko jautājumam: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
+      "Īsā atbilde seko jautājumam: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
      ]
     },
     "watch": [
-     "Īsā atbilde seko jautājumam: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
+     "Īsā atbilde seko jautājumam: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
     ]
    },
    "card": "A2"

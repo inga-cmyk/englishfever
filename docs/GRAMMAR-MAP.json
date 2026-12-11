@@ -359,16 +359,18 @@
    "typical_errors": "*Do you have got? I haven't a car*; *I'm having a car*",
    "sources": "Murphy 17 · TE A1: Have got · EGP: A2 (auxiliary have; have got to)",
    "topics": [
+    "have_got",
     "aux_verbs"
    ],
    "card": "yes",
    "tasks": {
-    "check": 16,
-    "use": 8,
+    "check": 21,
+    "use": 14,
     "learn": 1
    },
    "task_levels": [
-    "A2.1"
+    "A2.1",
+    "A2.2"
    ]
   },
   {

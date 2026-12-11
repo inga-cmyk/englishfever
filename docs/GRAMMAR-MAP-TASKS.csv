@@ -263,31 +263,42 @@ going_to,A2.1,future,B1.2,check,order,read,,b1-tenses-2.csv:110,future | B1.2 | 
 going_to,A2.1,future,B1.2,check,order,read,,b1-tenses-2.csv:111,future | B1.2 | order | Put the words in order. | i'm going to ask my boss for a day off
 going_to,A2.1,future,B1.2,check,gap,read,,b1-tenses-2.csv:120,future | B1.2 | gap | He ___ to see the doctor tomorrow at ten. | 
 going_to,A2.1,future,B1.2,use,gap,read,,b1-tenses-2.csv:124,future | B1.2 | gap | We ___ the kitchen next month. We've already chosen the colour. (paint) | 
-have_got,A2.1,aux_verbs,A2.1,check,mcq,read,,gap-points-a2-1.csv:2,aux_verbs | A2.1 | mcq | Choose the correct option: ___ your neighbours got a dog? | Have
-have_got,A2.1,aux_verbs,A2.1,check,mcq,read,,gap-points-a2-1.csv:3,aux_verbs | A2.1 | mcq | Which sentence is correct? | Has your office got a kitchen?
-have_got,A2.1,aux_verbs,A2.1,check,mcq,read,,gap-points-a2-1.csv:4,aux_verbs | A2.1 | mcq | Which sentence is correct? | She doesn't have a laptop at home.
-have_got,A2.1,aux_verbs,A2.1,check,mcq,read,,gap-points-a2-1.csv:5,"aux_verbs | A2.1 | mcq | Choose the correct short answer: 'Have you got a bike?' | Yes, I have."
-have_got,A2.1,aux_verbs,A2.1,check,mcq,read,,gap-points-a2-1.csv:6,aux_verbs | A2.1 | mcq | Choose the correct option: We ___ any milk. | haven't got
-have_got,A2.1,aux_verbs,A2.1,check,mcq,read,,gap-points-a2-1.csv:7,aux_verbs | A2.1 | mcq | Which sentence is NOT correct? | My sister is having blue eyes.
-have_got,A2.1,aux_verbs,A2.1,check,mcq,read,,gap-points-a2-1.csv:8,aux_verbs | A2.1 | mcq | Choose the correct option: What kind of car ___ got? | has she
-have_got,A2.1,aux_verbs,A2.1,check,order,read,,gap-points-a2-1.csv:9,aux_verbs | A2.1 | order | Put the words in order to make a question. | have you got a minute
-have_got,A2.1,aux_verbs,A2.1,check,order,read,,gap-points-a2-1.csv:10,aux_verbs | A2.1 | order | Put the words in order. | my brother hasn't got a driving licence
-have_got,A2.1,aux_verbs,A2.1,check,order,read,,gap-points-a2-1.csv:11,aux_verbs | A2.1 | order | Put the words in order to make a question. | does your flat have a balcony
-have_got,A2.1,aux_verbs,A2.1,check,order,read,,gap-points-a2-1.csv:12,aux_verbs | A2.1 | order | Put the words in order. | we don't have time for lunch today
-have_got,A2.1,aux_verbs,A2.1,check,order,read,,gap-points-a2-1.csv:13,aux_verbs | A2.1 | order | Put the words in order. | my gym has got a new sauna
-have_got,A2.1,aux_verbs,A2.1,check,gap,read,,gap-points-a2-1.csv:14,aux_verbs | A2.1 | gap | Does this bus ___ wifi? | 
-have_got,A2.1,aux_verbs,A2.1,check,gap,read,,gap-points-a2-1.csv:15,aux_verbs | A2.1 | gap | My parents ___ ___ a big garden. | 
-have_got,A2.1,aux_verbs,A2.1,check,gap,read,,gap-points-a2-1.csv:16,"aux_verbs | A2.1 | gap | Sorry, I ___ ___ any change. | "
-have_got,A2.1,aux_verbs,A2.1,check,gap,read,,gap-points-a2-1.csv:17,aux_verbs | A2.1 | gap | ___ the room ___ a fridge? | 
-have_got,A2.1,aux_verbs,A2.1,learn,match,read,,gap-points-a2-1.csv:18,"aux_verbs | A2.1 | match | Match each question with its short answer. | Have you got a pen? = Yes, I have. ; Do they have a garden? = No, they don't. ; Has Mark got a job? = No, he hasn't. ; Does Anna have a sister? = Yes, she does."
-have_got,A2.1,aux_verbs,A2.1,use,gap,read,,gap-points-a2-1.csv:19,aux_verbs | A2.1 | gap | My sister ___ three cats. (have got) | 
-have_got,A2.1,aux_verbs,A2.1,use,gap,read,,gap-points-a2-1.csv:20,"aux_verbs | A2.1 | gap | We ___ a car, so we cycle to work. (not / have got) | "
-have_got,A2.1,aux_verbs,A2.1,use,gap,read,,gap-points-a2-1.csv:21,"aux_verbs | A2.1 | gap | 'Has the new library got a café?' 'Yes, it ___.' | "
-have_got,A2.1,aux_verbs,A2.1,use,gap,read,,gap-points-a2-1.csv:22,aux_verbs | A2.1 | gap | ___ you ___ an umbrella? (have got) | 
-have_got,A2.1,aux_verbs,A2.1,use,gap,read,,gap-points-a2-1.csv:23,aux_verbs | A2.1 | gap | My grandparents ___ a computer. (not / have) | 
-have_got,A2.1,aux_verbs,A2.1,use,text,read,,gap-points-a2-1.csv:24,aux_verbs | A2.1 | text | Make it negative: My laptop has got a camera. | 
-have_got,A2.1,aux_verbs,A2.1,use,text,read,,gap-points-a2-1.csv:25,aux_verbs | A2.1 | text | Make a yes/no question: Tom has got a motorbike. | 
-have_got,A2.1,aux_verbs,A2.1,use,text,read,,gap-points-a2-1.csv:26,aux_verbs | A2.1 | text | Make a question with *How many*: She has got two children. | 
+have_got,A2.1,have_got,A2.1,check,mcq,read,,gap-points-a2-1.csv:2,aux_verbs | A2.1 | mcq | Choose the correct option: ___ your neighbours got a dog? | Have
+have_got,A2.1,have_got,A2.1,check,mcq,read,,gap-points-a2-1.csv:3,aux_verbs | A2.1 | mcq | Which sentence is correct? | Has your office got a kitchen?
+have_got,A2.1,have_got,A2.1,check,mcq,read,,gap-points-a2-1.csv:4,aux_verbs | A2.1 | mcq | Which sentence is correct? | She doesn't have a laptop at home.
+have_got,A2.1,have_got,A2.1,check,mcq,read,,gap-points-a2-1.csv:5,"aux_verbs | A2.1 | mcq | Choose the correct short answer: 'Have you got a bike?' | Yes, I have."
+have_got,A2.1,have_got,A2.1,check,mcq,read,,gap-points-a2-1.csv:6,aux_verbs | A2.1 | mcq | Choose the correct option: We ___ any milk. | haven't got
+have_got,A2.1,have_got,A2.1,check,mcq,read,,gap-points-a2-1.csv:7,aux_verbs | A2.1 | mcq | Which sentence is NOT correct? | My sister is having blue eyes.
+have_got,A2.1,have_got,A2.1,check,mcq,read,,gap-points-a2-1.csv:8,aux_verbs | A2.1 | mcq | Choose the correct option: What kind of car ___ got? | has she
+have_got,A2.1,have_got,A2.1,check,order,read,,gap-points-a2-1.csv:9,aux_verbs | A2.1 | order | Put the words in order to make a question. | have you got a minute
+have_got,A2.1,have_got,A2.1,check,order,read,,gap-points-a2-1.csv:10,aux_verbs | A2.1 | order | Put the words in order. | my brother hasn't got a driving licence
+have_got,A2.1,have_got,A2.1,check,order,read,,gap-points-a2-1.csv:11,aux_verbs | A2.1 | order | Put the words in order to make a question. | does your flat have a balcony
+have_got,A2.1,have_got,A2.1,check,order,read,,gap-points-a2-1.csv:12,aux_verbs | A2.1 | order | Put the words in order. | we don't have time for lunch today
+have_got,A2.1,have_got,A2.1,check,order,read,,gap-points-a2-1.csv:13,aux_verbs | A2.1 | order | Put the words in order. | my gym has got a new sauna
+have_got,A2.1,have_got,A2.1,check,gap,read,,gap-points-a2-1.csv:14,aux_verbs | A2.1 | gap | Does this bus ___ wifi? | 
+have_got,A2.1,have_got,A2.1,check,gap,read,,gap-points-a2-1.csv:15,aux_verbs | A2.1 | gap | My parents ___ ___ a big garden. | 
+have_got,A2.1,have_got,A2.1,check,gap,read,,gap-points-a2-1.csv:16,"aux_verbs | A2.1 | gap | Sorry, I ___ ___ any change. | "
+have_got,A2.1,have_got,A2.1,check,gap,read,,gap-points-a2-1.csv:17,aux_verbs | A2.1 | gap | ___ the room ___ a fridge? | 
+have_got,A2.1,have_got,A2.1,learn,match,read,,gap-points-a2-1.csv:18,"aux_verbs | A2.1 | match | Match each question with its short answer. | Have you got a pen? = Yes, I have. ; Do they have a garden? = No, they don't. ; Has Mark got a job? = No, he hasn't. ; Does Anna have a sister? = Yes, she does."
+have_got,A2.1,have_got,A2.1,use,gap,read,,gap-points-a2-1.csv:19,aux_verbs | A2.1 | gap | My sister ___ three cats. (have got) | 
+have_got,A2.1,have_got,A2.1,use,gap,read,,gap-points-a2-1.csv:20,"aux_verbs | A2.1 | gap | We ___ a car, so we cycle to work. (not / have got) | "
+have_got,A2.1,have_got,A2.1,use,gap,read,,gap-points-a2-1.csv:21,"aux_verbs | A2.1 | gap | 'Has the new library got a café?' 'Yes, it ___.' | "
+have_got,A2.1,have_got,A2.1,use,gap,read,,gap-points-a2-1.csv:22,aux_verbs | A2.1 | gap | ___ you ___ an umbrella? (have got) | 
+have_got,A2.1,have_got,A2.1,use,gap,read,,gap-points-a2-1.csv:23,aux_verbs | A2.1 | gap | My grandparents ___ a computer. (not / have) | 
+have_got,A2.1,have_got,A2.1,use,text,read,,gap-points-a2-1.csv:24,aux_verbs | A2.1 | text | Make it negative: My laptop has got a camera. | 
+have_got,A2.1,have_got,A2.1,use,text,read,,gap-points-a2-1.csv:25,aux_verbs | A2.1 | text | Make a yes/no question: Tom has got a motorbike. | 
+have_got,A2.1,have_got,A2.1,use,text,read,,gap-points-a2-1.csv:26,aux_verbs | A2.1 | text | Make a question with *How many*: She has got two children. | 
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:2,"have_got | A2.2 | gap | A: Do you have a pen? B: Yes, I ___. | "
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:3,"have_got | A2.2 | gap | A: Have you got a pen? B: No, I ___. | "
+have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:4,have_got | A2.2 | mcq | Which question is NOT correct? | Do you have got a car?
+have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:5,have_got | A2.2 | mcq | Choose the correct option: We ___ a dog when I was a child. | had
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:6,have_got | A2.2 | gap | ___ you ___ a good time at the party yesterday? (have) | 
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:7,have_got | A2.2 | gap | My phone ___ much battery left. I need to charge it. (not / have) | 
+have_got,A2.1,have_got,A2.2,check,order,rule (new or changed task),,have-got-1.csv:8,have_got | A2.2 | order | Put the words in order. | has your sister got any children
+have_got,A2.1,have_got,A2.2,use,text,rule (new or changed task),,have-got-1.csv:9,have_got | A2.2 | text | Make a question with *do*: They have a garden. | 
+have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:10,have_got | A2.2 | mcq | Choose the correct option: I usually ___ breakfast at seven. | have
+have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:11,"have_got | A2.2 | mcq | Choose the correct option: Sorry, I can't talk now. I ___ lunch. | 'm having"
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:12,"have_got | A2.2 | gap | A: Does your flat have a balcony? B: No, it ___. | "
 much_many,A2.1,quantity,A2.2,check,order,read,,b1-new-1.csv:79,quantity | A2.2 | order | Put the words in order. | there is not much milk in the fridge
 much_many,A2.1,quantity,A2.2,check,order,read,,b1-new-1.csv:80,quantity | A2.2 | order | Put the words in order. | how many brothers and sisters do you have
 much_many,A2.1,quantity,A2.2,check,mcq,read,,b1-new-1.csv:96,quantity | A2.2 | mcq | Choose the correct option: How ___ people are in the room? | many

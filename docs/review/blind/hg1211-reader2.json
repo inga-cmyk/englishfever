@@ -1,0 +1,101 @@
+[
+ {
+  "id": "hg1211-001",
+  "answer": "do",
+  "other_correct": "have (less natural/ British, acceptable: 'Yes, I have.')",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-002",
+  "answer": "haven't",
+  "other_correct": "have not; 'don't' is also heard informally but less correct as a short answer to 'Have you got'",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-003",
+  "answer": "Do you have got a car?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-004",
+  "answer": "had",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-005",
+  "answer": "Did / have",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-006",
+  "answer": "doesn't have",
+  "other_correct": "does not have; 'hasn't got' is also correct English here (has not got) though 'have' is given as the cue",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-007",
+  "answer": "has your sister got any children",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-008",
+  "answer": "Do they have a garden?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-009",
+  "answer": "have",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-010",
+  "answer": "'m having",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-011",
+  "answer": "doesn't",
+  "other_correct": "does not; 'hasn't' is possible but unnatural after 'Does ... have'",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

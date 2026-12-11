@@ -28,6 +28,7 @@ final class Path
         ['a1_conj', 'And, but, or, so, because', 'A2.1', ['conj_basic']],
         ['a1_ptp', 'At, in, on', 'A2.1', ['prep_time_place']],
         ['a1_q', 'Questions: word order', 'A2.1', ['subject_object_q', 'aux_verbs']],
+        ['a1_have', 'Have or have got', 'A2.1', ['have_got']],   // teacher, 11 December
         // A2.2: the A2 list
         // past perfect, second conditional and reported speech with the tense change are B1 (teacher, 13 November, grammar map decision 1):
         // no A2.2 steps for them; their B1 steps are b1_narr, b1_c2, b1_rep
@@ -47,7 +48,7 @@ final class Path
         ['a2_ind', 'Something, anything, nothing', 'A2.2', ['indefinite_pronouns']],
         ['a2_qty', 'Much, many, few, too, enough', 'A2.2', ['quantity']],
         ['a2_rel', 'Defining relative clauses', 'A2.2', ['relative_clauses']],
-        ['a2_aux', 'Auxiliary verbs do, be, have', 'A2.2', ['aux_verbs']],
+        ['a2_aux', 'Auxiliary verbs do, be, have', 'A2.2', ['aux_verbs', 'have_got']],
         ['a2_cmp', 'Comparatives and superlatives', 'A2.2', ['comparison']],
         ['a2_conj', 'However, although, because of', 'A2.2', ['conj_linkers']],
         ['a2_q', 'Questions and subject questions', 'A2.2', ['subject_object_q']],

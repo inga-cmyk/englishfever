@@ -1,0 +1,380 @@
+{
+ "hg1211-001": {
+  "hash": "609f40c06978c47c",
+  "gate_key": "have_got | A2.2 | gap | A: Do you have a pen? B: Yes, I ___. | ",
+  "src": "have-got-1.csv:2",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "do"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3349",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "A: Do you have a pen? B: Yes, I ___.",
+   "why": "*Do you have…?* takes the short answer *Yes, I do*.",
+   "why_lv": "Uz *Do you have…?* īsā atbilde ir *Yes, I do*.",
+   "answers": [
+    [
+     "do"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:2"
+  }
+ },
+ "hg1211-002": {
+  "hash": "e6276b97e4e847ff",
+  "gate_key": "have_got | A2.2 | gap | A: Have you got a pen? B: No, I ___. | ",
+  "src": "have-got-1.csv:3",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "haven't",
+     "have not"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3350",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "A: Have you got a pen? B: No, I ___.",
+   "why": "*Have you got…?* takes the short answer *No, I haven't*.",
+   "why_lv": "Uz *Have you got…?* īsā atbilde ir *No, I haven't*.",
+   "answers": [
+    [
+     "haven't",
+     "have not"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:3"
+  }
+ },
+ "hg1211-003": {
+  "hash": "ac845ebb0c440c99",
+  "gate_key": "have_got | A2.2 | mcq | Which question is NOT correct? | Do you have got a car?",
+  "src": "have-got-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "Do you have got a car?",
+   "wrong": [
+    "Do you have a car?",
+    "Have you got a car?",
+    "Has your brother got a car?"
+   ]
+  },
+  "item": {
+   "id": "c-3351",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which question is NOT correct?",
+   "why": "*Do* goes with *have*, not with *have got*: *Do you have a car?* or *Have you got a car?*",
+   "why_lv": "*Do* lieto ar *have*, nevis ar *have got*: *Do you have a car?* vai *Have you got a car?*",
+   "correct": "Do you have got a car?",
+   "wrong": [
+    "Do you have a car?",
+    "Have you got a car?",
+    "Has your brother got a car?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:4"
+  }
+ },
+ "hg1211-004": {
+  "hash": "e7de5788e376a0a4",
+  "gate_key": "have_got | A2.2 | mcq | Choose the correct option: We ___ a dog when I was a child. | had",
+  "src": "have-got-1.csv:5",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "had",
+   "wrong": [
+    "have got",
+    "were having"
+   ]
+  },
+  "item": {
+   "id": "c-3352",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We ___ a dog when I was a child.",
+   "why": "In the past we use *had* (no *got*): *We had a dog*.",
+   "why_lv": "Pagātnē lieto *had* (bez *got*): *We had a dog*.",
+   "correct": "had",
+   "wrong": [
+    "have got",
+    "were having"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:5"
+  }
+ },
+ "hg1211-005": {
+  "hash": "1a5b9a193ea75705",
+  "gate_key": "have_got | A2.2 | gap | ___ you ___ a good time at the party yesterday? (have) | ",
+  "src": "have-got-1.csv:6",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Did"
+    ],
+    [
+     "have"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3353",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ you ___ a good time at the party yesterday? (have)",
+   "why": "*Yesterday* = past: *Did you have…?*",
+   "why_lv": "*Yesterday* = pagātne: *Did you have…?*",
+   "answers": [
+    [
+     "Did"
+    ],
+    [
+     "have"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:6"
+  }
+ },
+ "hg1211-006": {
+  "hash": "70c8ba6e900bf323",
+  "gate_key": "have_got | A2.2 | gap | My phone ___ much battery left. I need to charge it. (not / have) | ",
+  "src": "have-got-1.csv:7",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "doesn't have",
+     "does not have",
+     "hasn't got",
+     "has not got"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3354",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "My phone ___ much battery left. I need to charge it. (not / have)",
+   "why": "*My phone* = *it*: *doesn't have* or *hasn't got*.",
+   "why_lv": "*My phone* = *it*: *doesn't have* vai *hasn't got*.",
+   "answers": [
+    [
+     "doesn't have",
+     "does not have",
+     "hasn't got",
+     "has not got"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:7"
+  }
+ },
+ "hg1211-007": {
+  "hash": "18bbafea4f5df5af",
+  "gate_key": "have_got | A2.2 | order | Put the words in order. | has your sister got any children",
+  "src": "have-got-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "has your sister got any children",
+   "also": []
+  },
+  "item": {
+   "id": "c-3355",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*Has* + who + *got* + the thing?",
+   "why_lv": "*Has* + kurš + *got* + kas?",
+   "sentence": "has your sister got any children",
+   "answers": [
+    [
+     "has your sister got any children"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:8"
+  }
+ },
+ "hg1211-008": {
+  "hash": "dda5a74f6c8dfa11",
+  "gate_key": "have_got | A2.2 | text | Make a question with *do*: They have a garden. | ",
+  "src": "have-got-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Do they have a garden?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3356",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *do*: They have a garden.",
+   "why": "*Do* + *they* + *have*: *Do they have a garden?*",
+   "why_lv": "*Do* + *they* + *have*: *Do they have a garden?*",
+   "answers": [
+    [
+     "Do they have a garden?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:9"
+  }
+ },
+ "hg1211-009": {
+  "hash": "6db3b3a9a1298b9d",
+  "gate_key": "have_got | A2.2 | mcq | Choose the correct option: I usually ___ breakfast at seven. | have",
+  "src": "have-got-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "have",
+   "wrong": [
+    "have got",
+    "'m having"
+   ]
+  },
+  "item": {
+   "id": "c-3357",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: I usually ___ breakfast at seven.",
+   "why": "*Have breakfast* is an action: only *have*, no *got*.",
+   "why_lv": "*Have breakfast* ir darbība: tikai *have*, bez *got*.",
+   "correct": "have",
+   "wrong": [
+    "have got",
+    "'m having"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:10"
+  }
+ },
+ "hg1211-010": {
+  "hash": "e2a9b6aeab307901",
+  "gate_key": "have_got | A2.2 | mcq | Choose the correct option: Sorry, I can't talk now. I ___ lunch. | 'm having",
+  "src": "have-got-1.csv:11",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "'m having",
+   "wrong": [
+    "'ve got",
+    "have"
+   ]
+  },
+  "item": {
+   "id": "c-3358",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Sorry, I can't talk now. I ___ lunch.",
+   "why": "*Have lunch* is an action, and it is happening now: *I'm having lunch*.",
+   "why_lv": "*Have lunch* ir darbība, un tā notiek tagad: *I'm having lunch*.",
+   "correct": "'m having",
+   "wrong": [
+    "'ve got",
+    "have"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:11"
+  }
+ },
+ "hg1211-011": {
+  "hash": "0c3ae424d5b31277",
+  "gate_key": "have_got | A2.2 | gap | A: Does your flat have a balcony? B: No, it ___. | ",
+  "src": "have-got-1.csv:12",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "doesn't",
+     "does not"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3359",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "A: Does your flat have a balcony? B: No, it ___.",
+   "why": "*Does … have…?* takes the short answer *No, it doesn't*.",
+   "why_lv": "Uz *Does … have…?* īsā atbilde ir *No, it doesn't*.",
+   "answers": [
+    [
+     "doesn't",
+     "does not"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:12"
+  }
+ }
+}

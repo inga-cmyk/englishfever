@@ -1,0 +1,101 @@
+[
+ {
+  "id": "hg1211-001",
+  "answer": "do",
+  "other_correct": "'Yes, I have' is also acceptable (esp. British) but less natural after 'Do you have'; 'do' is the expected answer.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-002",
+  "answer": "haven't",
+  "other_correct": "'have not' (uncontracted) is also correct.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-003",
+  "answer": "Do you have got a car?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-004",
+  "answer": "had",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-005",
+  "answer": "Did / have",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-006",
+  "answer": "doesn't have",
+  "other_correct": "'does not have'",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-007",
+  "answer": "Has your sister got any children?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-008",
+  "answer": "Do they have a garden?",
+  "other_correct": "'Do they have got a garden?' is wrong; only the 'do' question is possible.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The instruction names the form (*do*), so the task only needs copying the pattern; mild give-away.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-009",
+  "answer": "have",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-010",
+  "answer": "'m having",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211-011",
+  "answer": "doesn't",
+  "other_correct": "'does not'",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

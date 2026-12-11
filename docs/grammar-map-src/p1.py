@@ -34,7 +34,7 @@ P('pc_always', "Always + continuous: an annoying habit", 'B1.2', "Shows irritati
   g='A2 present continuous with adverbs of indefinite frequency (form only)', topic='present_continuous', rx=r"(am|is|are|'s|'re|'m) (always|constantly|forever) \w+ing|annoy|irritat|complain")
 P('have_got', 'Have got and have', 'A2.1', "Talks about possession with have got / have; makes the negative and question of each (I haven't got / I don't have).",
   n='be_pres ps_negq', v='ps_negq', e="*Do you have got? I haven't a car*; *I'm having a car*", m='17', t='A1: Have got', g='A2 (auxiliary have; have got to)',
-  topic='aux_verbs', rx=r"have got|has got|haven't got|hasn't got|got a|got any")
+  topic='have_got aux_verbs', rx=r"have got|has got|haven't got|hasn't got|got a|got any")
 P('imperative', "The imperative: Open the door. Don't worry. Let's go.", 'A2.1', "Gives instructions, directions and suggestions with the base form, don't + base form and let's.",
   e="*Don't to worry; No smoke here; Let's to go*", m='', s='Not a Murphy EGiU unit', t='A1: The imperative', g="A2 affirmative, negative, let's", topic='new')
 P('would_like', "Would like: I'd like …, Would you like …?", 'A2.1', 'Asks for things and offers them politely; follows would like with a noun or to + verb.',

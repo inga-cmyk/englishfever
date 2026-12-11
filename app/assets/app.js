@@ -1007,7 +1007,7 @@
   /** Topics added lately (teacher, 3 November): a "New" group on the Topics page and a small label on their tiles for 45 days. */
   // 15 November (teacher, option A): the New group shows the new grammar points (state.meta.new_points, each with its own card and
   // practice of that point only) instead of these topics; the server sends a point only while it is new and has tasks
-  var NEW_TOPICS = { cmp_ppc: '2026-12-10', cmp_pres: '2026-12-10', adv_present: '2026-11-22', adv_past: '2026-11-23', adv_perfect: '2026-11-23', adv_will: '2026-11-23', adv_can: '2026-11-23', adv_subj: '2026-11-23', adv_agree: '2026-11-23', adv_prep: '2026-11-23', adv_part: '2026-11-23', adv_order: '2026-11-23', active_passive: '2026-11-27', adv_art_one: '2026-12-02', adv_art_gen: '2026-12-02', adv_art_names: '2026-12-02', adv_art_time: '2026-12-02' };   // the first C1 topic is also under New (teacher, 22 November)
+  var NEW_TOPICS = { have_got: '2026-12-11', cmp_ppc: '2026-12-10', cmp_pres: '2026-12-10', adv_present: '2026-11-22', adv_past: '2026-11-23', adv_perfect: '2026-11-23', adv_will: '2026-11-23', adv_can: '2026-11-23', adv_subj: '2026-11-23', adv_agree: '2026-11-23', adv_prep: '2026-11-23', adv_part: '2026-11-23', adv_order: '2026-11-23', active_passive: '2026-11-27', adv_art_one: '2026-12-02', adv_art_gen: '2026-12-02', adv_art_names: '2026-12-02', adv_art_time: '2026-12-02' };   // the first C1 topic is also under New (teacher, 22 November)
   function byNewest(a, b) { var x = NEW_TOPICS[a.id] || '', y = NEW_TOPICS[b.id] || ''; return x < y ? 1 : x > y ? -1 : byCard(a, b); }   // the newest topics first in New (teacher, 3 December)
   function isNewTopic(id) { var d = NEW_TOPICS[id]; return !!d && (Date.now() - Date.parse(d)) < 45 * 86400000; }
 
@@ -2661,7 +2661,7 @@
     agreement: 'Nobody **reads** the instructions.', irregular_plurals: '**Men** work hard. **Women** spend harder.',
     prep_time_place: 'See you **on** Friday **at** 8.',
     aux_verbs: '**Are** you listening? **Did** you hear me? **Have** you fallen asleep?',
-    cmp_ppc: "I**'ve been eating** biscuits all day. I**'ve eaten** twelve.", cmp_pres: "I **'m eating** salad today. I usually **eat** chocolate.", cmp_ps_pc: 'I **was eating** chocolate when my diet **started**.', cmp_pp_ps: "I**'ve been** to Paris. I **saw** the airport.",
+    have_got: "**Have** you **got** a minute? No? **Do** you **have** a second?", cmp_ppc: "I**'ve been eating** biscuits all day. I**'ve eaten** twelve.", cmp_pres: "I **'m eating** salad today. I usually **eat** chocolate.", cmp_ps_pc: 'I **was eating** chocolate when my diet **started**.', cmp_pp_ps: "I**'ve been** to Paris. I **saw** the airport.",
     narrative: 'The party **had** already **finished** when I **arrived** in my best shirt.', narrative_b2: "He **was** out of breath. He**'d been running**.",
     articles_b1: '**The** rich get richer. **The** cat gets **the** sofa.',
     conj_basic: "I'm on a diet, **but** I eat cake **because** it's Monday.", conj_linkers: '**Although** I set three alarms, I woke up late **because of** my cat.',

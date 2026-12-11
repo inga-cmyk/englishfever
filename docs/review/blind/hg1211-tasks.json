@@ -1,0 +1,104 @@
+[
+ {
+  "id": "hg1211-001",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: Do you have a pen? B: Yes, I ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211-002",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: Have you got a pen? B: No, I ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211-003",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which question is NOT correct?",
+  "options": [
+   "Do you have a car?",
+   "Have you got a car?",
+   "Has your brother got a car?",
+   "Do you have got a car?"
+  ]
+ },
+ {
+  "id": "hg1211-004",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We ___ a dog when I was a child.",
+  "options": [
+   "have got",
+   "were having",
+   "had"
+  ]
+ },
+ {
+  "id": "hg1211-005",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "___ you ___ a good time at the party yesterday? (have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211-006",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "My phone ___ much battery left. I need to charge it. (not / have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211-007",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "has",
+   "your",
+   "sister",
+   "children",
+   "any",
+   "got"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "hg1211-008",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Make a question with *do*: They have a garden.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "hg1211-009",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I usually ___ breakfast at seven.",
+  "options": [
+   "have got",
+   "have",
+   "'m having"
+  ]
+ },
+ {
+  "id": "hg1211-010",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Sorry, I can't talk now. I ___ lunch.",
+  "options": [
+   "have",
+   "'m having",
+   "'ve got"
+  ]
+ },
+ {
+  "id": "hg1211-011",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: Does your flat have a balcony? B: No, it ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

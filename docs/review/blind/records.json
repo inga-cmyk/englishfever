@@ -704,6 +704,11 @@
 "round": "r1c",
 "task": "answers added"
 },
+"0c3ae424d5b31277": {
+"gate_key": "have_got | A2.2 | gap | A: Does your flat have a balcony? B: No, it ___. | ",
+"round": "hg1211",
+"task": "answers added"
+},
 "0c6c2b4d2c630aa6": {
 "gate_key": "cond_first | B1.1 | mcq | Choose the correct option: ___ my visa in time, I'll fly to Toronto in May. It's not certain yet. | If I get",
 "round": "r10",
@@ -1394,6 +1399,11 @@
 "round": "r13",
 "task": "r13-130"
 },
+"18bbafea4f5df5af": {
+"gate_key": "have_got | A2.2 | order | Put the words in order. | has your sister got any children",
+"round": "hg1211",
+"task": "hg1211-007"
+},
 "18d8681c4516bf6f": {
 "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: The trains stopped ___ the strong wind. | because of",
 "round": "r1",
@@ -1458,6 +1468,11 @@
 "gate_key": "cond_third | B1.2 | match | Match each sentence with its meaning. | If I had gone, I would have met her. = I didn't go. ; If I hadn't gone, I wouldn't have met her. = I went. ; If I went, I would meet her. = I probably won't go.",
 "round": "r21c",
 "task": "r21c-009"
+},
+"1a5b9a193ea75705": {
+"gate_key": "have_got | A2.2 | gap | ___ you ___ a good time at the party yesterday? (have) | ",
+"round": "hg1211",
+"task": "hg1211-005"
 },
 "1a6b835314db3a76": {
 "gate_key": "present_perfect | B1.1 | order | Put the words in order. | she hasn't answered my email yet so i will call her",
@@ -5109,6 +5124,11 @@
 "round": "c1-6",
 "task": "c1-6-001"
 },
+"609f40c06978c47c": {
+"gate_key": "have_got | A2.2 | gap | A: Do you have a pen? B: Yes, I ___. | ",
+"round": "hg1211",
+"task": "answers added"
+},
 "60a0bebe46d5e08c": {
 "gate_key": "active_passive | B1.1 | mcq | Choose the correct option: In our office, the computers ___ by an IT company every Friday. | are checked",
 "round": "ap-1",
@@ -5924,6 +5944,11 @@
 "round": "level-b1-1208",
 "task": "answers added"
 },
+"6db3b3a9a1298b9d": {
+"gate_key": "have_got | A2.2 | mcq | Choose the correct option: I usually ___ breakfast at seven. | have",
+"round": "hg1211",
+"task": "hg1211-009"
+},
 "6dd0d20376571c30": {
 "gate_key": "future | A2.1 | order | Put the words in order to make a question. | how shall we get to the airport",
 "round": "r9",
@@ -6143,6 +6168,11 @@
 "gate_key": "adv_order | C1 | text | Start with *Had*: If I had known about the traffic, I would have left earlier. | ",
 "round": "c1-7",
 "task": "c1-7-006"
+},
+"70c8ba6e900bf323": {
+"gate_key": "have_got | A2.2 | gap | My phone ___ much battery left. I need to charge it. (not / have) | ",
+"round": "hg1211",
+"task": "answers added"
 },
 "70e5dc0897d0a1ea": {
 "gate_key": "ind_advanced | B2.2 | mcq | Choose the correct word: ___ arrives last has to wash the dishes. | Whoever",
@@ -9419,6 +9449,11 @@
 "round": "r10",
 "task": "answers added"
 },
+"ac845ebb0c440c99": {
+"gate_key": "have_got | A2.2 | mcq | Which question is NOT correct? | Do you have got a car?",
+"round": "hg1211",
+"task": "hg1211-003"
+},
 "ac9a303b621fd87d": {
 "gate_key": "more_modals | A2.2 | gap | I can't see Anna's car. She might ___ at home. (not / be) | ",
 "round": "r1",
@@ -12239,6 +12274,11 @@
 "round": "r21b-2",
 "task": "r21b-2-027"
 },
+"dda5a74f6c8dfa11": {
+"gate_key": "have_got | A2.2 | text | Make a question with *do*: They have a garden. | ",
+"round": "hg1211",
+"task": "answers added"
+},
 "dda75ae0f3287346": {
 "gate_key": "ind_advanced | B2.2 | gap | Our holiday plans depend on ___ my boss gives me the week off. | ",
 "round": "r20c",
@@ -12524,6 +12564,11 @@
 "round": "r20-2",
 "task": "r20-2-013"
 },
+"e2a9b6aeab307901": {
+"gate_key": "have_got | A2.2 | mcq | Choose the correct option: Sorry, I can't talk now. I ___ lunch. | 'm having",
+"round": "hg1211",
+"task": "hg1211-010"
+},
 "e2af8738fb86fa05": {
 "gate_key": "adv_art_one | C1 | mcq | Choose the correct option: She's applying for ___ MBA at a business school in Madrid. | an",
 "round": "art1-1",
@@ -12749,6 +12794,11 @@
 "round": "art1-2",
 "task": "art1-2-001"
 },
+"e6276b97e4e847ff": {
+"gate_key": "have_got | A2.2 | gap | A: Have you got a pen? B: No, I ___. | ",
+"round": "hg1211",
+"task": "answers added"
+},
 "e6278a9ca98bf4d7": {
 "gate_key": "adv_will | C1 | order | Put the words in order. | she would spend hours in the garden when she was a child",
 "round": "c1-18",
@@ -12888,6 +12938,11 @@
 "gate_key": "present_perfect | B1.1 | mcq | I've worked here ___ five years. | for",
 "round": "r21-2",
 "task": "r21-2-007"
+},
+"e7de5788e376a0a4": {
+"gate_key": "have_got | A2.2 | mcq | Choose the correct option: We ___ a dog when I was a child. | had",
+"round": "hg1211",
+"task": "hg1211-004"
 },
 "e80bfc0b7747a14f": {
 "gate_key": "modal_verbs | B1.1 | gap | The gym membership includes all the classes, so you ___ pay extra for yoga. | ",

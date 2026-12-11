@@ -99,6 +99,7 @@
 ],
 "name": "Have got and have",
 "topics": [
+"have_got",
 "aux_verbs"
 ]
 },
@@ -4888,6 +4889,17 @@
 "aux_verbs | text | Make it negative: My laptop has got a camera. | ": "have_got",
 "aux_verbs | text | Make a yes/no question: Tom has got a motorbike. | ": "have_got",
 "aux_verbs | text | Make a question with *How many*: She has got two children. | ": "have_got",
+"have_got | gap | A: Do you have a pen? B: Yes, I ___. | ": "have_got",
+"have_got | gap | A: Have you got a pen? B: No, I ___. | ": "have_got",
+"have_got | mcq | Which question is NOT correct? | Do you have got a car?": "have_got",
+"have_got | mcq | Choose the correct option: We ___ a dog when I was a child. | had": "have_got",
+"have_got | gap | ___ you ___ a good time at the party yesterday? (have) | ": "have_got",
+"have_got | gap | My phone ___ much battery left. I need to charge it. (not / have) | ": "have_got",
+"have_got | order | Put the words in order. | has your sister got any children": "have_got",
+"have_got | text | Make a question with *do*: They have a garden. | ": "have_got",
+"have_got | mcq | Choose the correct option: I usually ___ breakfast at seven. | have": "have_got",
+"have_got | mcq | Choose the correct option: Sorry, I can't talk now. I ___ lunch. | 'm having": "have_got",
+"have_got | gap | A: Does your flat have a balcony? B: No, it ___. | ": "have_got",
 "quantity | order | Put the words in order. | there is not much milk in the fridge": "much_many",
 "quantity | order | Put the words in order. | how many brothers and sisters do you have": "much_many",
 "quantity | mcq | Choose the correct option: How ___ people are in the room? | many": "much_many",

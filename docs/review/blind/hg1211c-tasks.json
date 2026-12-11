@@ -1,0 +1,272 @@
+[
+ {
+  "id": "hg1211c-001",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct question.",
+  "options": [
+   "Have you a car?",
+   "Do you have got a car?",
+   "Are you having a car?",
+   "Do you have a car?"
+  ]
+ },
+ {
+  "id": "hg1211c-002",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ your brother have a bike?",
+  "options": [
+   "Is",
+   "Does",
+   "Have",
+   "Has"
+  ]
+ },
+ {
+  "id": "hg1211c-003",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ your brother got a bike?",
+  "options": [
+   "Has",
+   "Does",
+   "Have",
+   "Is"
+  ]
+ },
+ {
+  "id": "hg1211c-004",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct reply: 'Do you have any brothers?'",
+  "options": [
+   "Yes, I do.",
+   "Yes, I have.",
+   "Yes, I am."
+  ]
+ },
+ {
+  "id": "hg1211c-005",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: Does Anna have a cat? B: No, she ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-006",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: Has Tom got a car? B: Yes, he ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-007",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: Do your parents have a dog? B: Yes, they ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-008",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: Have we got any bread? B: No, we ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-009",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which question is NOT correct?",
+  "options": [
+   "Have your parents got a garden?",
+   "Do we have any milk?",
+   "Does Tom have a laptop?",
+   "Has your sister a car?"
+  ]
+ },
+ {
+  "id": "hg1211c-010",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Lucy ___ a TV in her room. (not / have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-011",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Sorry, I ___ any money with me. (not / have got)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-012",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Our dog ___ a very long tail.",
+  "options": [
+   "is having",
+   "has",
+   "have"
+  ]
+ },
+ {
+  "id": "hg1211c-013",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order to make a question.",
+  "word_cards": [
+   "have",
+   "a",
+   "your",
+   "girlfriend",
+   "does",
+   "brother"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "hg1211c-014",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct reply: 'Have you got a minute?'",
+  "options": [
+   "Yes, I have.",
+   "Yes, I am.",
+   "Yes, I do."
+  ]
+ },
+ {
+  "id": "hg1211c-015",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: ___ your teacher have a car? B: No, she ___. She cycles to school.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-016",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: ___ your friends got a car? B: Yes, they ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-017",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ you have a dog when you were a child?",
+  "options": [
+   "Did",
+   "Had",
+   "Do",
+   "Have"
+  ]
+ },
+ {
+  "id": "hg1211c-018",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct question.",
+  "options": [
+   "Did you had a good weekend?",
+   "Did you have got a good weekend?",
+   "Had you a good weekend?",
+   "Did you have a good weekend?"
+  ]
+ },
+ {
+  "id": "hg1211c-019",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: Did you have breakfast this morning? B: No, I ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-020",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: Did Sam have his phone with him? B: Yes, he ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-021",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "We ___ a car when I was a child. (not / have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-022",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: She didn't ___ time to call you.",
+  "options": [
+   "had",
+   "has",
+   "have"
+  ]
+ },
+ {
+  "id": "hg1211c-023",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "When she was young, my grandmother ___ a big garden. (have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-024",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We had a great time.",
+   "Did your dad have a beard?",
+   "I didn't have any money.",
+   "Did they had a big house?"
+  ]
+ },
+ {
+  "id": "hg1211c-025",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order to make a question.",
+  "word_cards": [
+   "at",
+   "have",
+   "you",
+   "the",
+   "time",
+   "did",
+   "good",
+   "a",
+   "party"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "hg1211c-026",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct reply: 'Did you have a nice holiday?'",
+  "options": [
+   "Yes, we have.",
+   "Yes, we did.",
+   "Yes, we had."
+  ]
+ },
+ {
+  "id": "hg1211c-027",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: ___ your parents ___ a TV when they were young? (have) B: Yes, they ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211c-028",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "I ___ lunch today because I ___ time. (not / have / not / have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

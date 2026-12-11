@@ -1,0 +1,301 @@
+[
+ {
+  "id": "hg1211c-001",
+  "answer": "Do you have a car?",
+  "other_correct": "none",
+  "wrong_options_that_fit": "Have you a car? is correct British English (formal, old-fashioned, less natural); a second option that fits",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-002",
+  "answer": "Does",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-003",
+  "answer": "Has",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-004",
+  "answer": "Yes, I do.",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-005",
+  "answer": "doesn't",
+  "other_correct": [
+   "does not"
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-006",
+  "answer": "has",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-007",
+  "answer": "do",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-008",
+  "answer": "haven't",
+  "other_correct": [
+   "have not"
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-009",
+  "answer": "Has your sister a car?",
+  "other_correct": "none",
+  "wrong_options_that_fit": "Has your sister a car? is correct formal British English (less natural), so the NOT-correct question is arguable; all four are grammatical in British English",
+  "instruction_problem": "'NOT correct' is doubtful because Has your sister a car? is old-fashioned but correct, a learner may not know which to pick",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-010",
+  "answer": "doesn't have",
+  "other_correct": [
+   "does not have"
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-011",
+  "answer": "haven't got",
+  "other_correct": [
+   "have not got"
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "the bracket (not / have got) gives the form away; don't have is also correct but the bracket excludes it",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-012",
+  "answer": "has",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-013",
+  "answer": "Does your brother have a girlfriend?",
+  "other_correct": [
+   "Does your girlfriend have a brother?"
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "two sensible orders (brother/girlfriend can swap); both are correct English",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-014",
+  "answer": "Yes, I have.",
+  "other_correct": [
+   "Yes, I do."
+  ],
+  "wrong_options_that_fit": "Yes, I do. is commonly said as a reply to Have you got a minute? (natural), a borderline fit",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "Yes, I do. is a natural reply here, so the distractor is arguable"
+ },
+ {
+  "id": "hg1211c-015",
+  "answer": [
+   "Does",
+   "doesn't"
+  ],
+  "other_correct": [
+   [
+    "Does",
+    "does not"
+   ]
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-016",
+  "answer": [
+   "Have",
+   "have"
+  ],
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-017",
+  "answer": "Did",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-018",
+  "answer": "Did you have a good weekend?",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-019",
+  "answer": "didn't",
+  "other_correct": [
+   "did not"
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-020",
+  "answer": "did",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-021",
+  "answer": "didn't have",
+  "other_correct": [
+   "did not have"
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-022",
+  "answer": "have",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-023",
+  "answer": "had",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-024",
+  "answer": "Did they had a big house?",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-025",
+  "answer": "Did you have a good time at the party?",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "9 cards: the learner needs to guess the meaning; 'good time' is the phrase to build",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-026",
+  "answer": "Yes, we did.",
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-027",
+  "answer": [
+   "Did",
+   "have",
+   "did"
+  ],
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211c-028",
+  "answer": [
+   "didn't have",
+   "didn't have"
+  ],
+  "other_correct": [
+   [
+    "haven't had",
+    "haven't had"
+   ],
+   [
+    "don't have",
+    "don't have"
+   ],
+   [
+    "am not having",
+    "don't have"
+   ]
+  ],
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "no clear time/tense signal: 'today' allows present perfect (haven't had) and present (don't have) as well as past; it is unclear which tense is wanted",
+  "level_problem": "two gaps with ambiguous tense at A2.2",
+  "sense_problem": "none"
+ }
+]

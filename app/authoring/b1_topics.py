@@ -542,6 +542,7 @@ LV_CARDS.update({
 # ───────── comparing past tenses (teacher, 29 October; Murphy, English Grammar in Use, Units 6, 13-16) ─────────
 SKILLS_NEW.extend([
     ("cmp_pres", "Present simple or present continuous", "active", ["A2.1", "A2.2", "B1.1"]),   # teacher, 10 December
+    ("have_past", "Have in the past: had, did you have…?", "questions", ["A2.1", "A2.2"]),   # teacher, 11 December
     ("have_got", "Have or have got: questions and negatives", "questions", ["A2.1", "A2.2"]),   # teacher, 11 December
     ("cmp_ppc", "Present perfect simple or continuous", "active", ["B1.1", "B1.2", "B2.1"]),   # teacher, 10 December
     ("cmp_ps_pc", "Past simple or past continuous", "active", ["A2.2", "B1.1"]),
@@ -549,8 +550,10 @@ SKILLS_NEW.extend([
     ("narrative", "Narrative tenses: past simple, past continuous, past perfect", "active", ["B1.1", "B1.2"]),
     ("narrative_b2", "Narrative tenses with past perfect continuous", "active", ["B2.1", "B2.2"]),
 ])
-ABBR_NEW.update({"have_got": "hvg", "cmp_pres": "cpr", "cmp_ppc": "cppc", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
+ABBR_NEW.update({"have_past": "hvp", "have_got": "hvg", "cmp_pres": "cpr", "cmp_ppc": "cppc", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
 CARDS.update({
+    "have_past": {"form": ["*had*; questions and negatives with *did*: *Did you have…? I didn't have…*"],
+                  "use": ["*We had a dog. Did you have a dog? Yes, we did.*"], "signals": "*did, didn't, yesterday, when I was a child*", "example": "*Did you have a good weekend?*"},
     "have_got": {"form": ["*Do you have…? I don't have…* or *Have you got…? I haven't got…*. Not *Do you have got…?*"],
                  "use": ["*Have you got a pen? Yes, I have. Do you have a pen? Yes, I do.*"], "signals": "*do / does, have / has … got*", "example": "*Has your flat got a balcony? Does your flat have a balcony?*"},
     "cmp_ppc": {"form": ["*have / has been* + *-ing*: the activity, how long. *have / has* + 3rd form: the result, how much."],
@@ -567,6 +570,7 @@ CARDS.update({
                      "use": ["*It had been raining, so the ground was wet.*"], "signals": "*for, since, all day, how long*", "example": "*We'd been playing for half an hour when it started to rain.*"},
 })
 LV_CARDS.update({
+    "have_past": {"form": ["had; jautājumi un noliegumi ar did: Did you have…? I didn't have…"], "use": ["We had a dog. Did you have a dog? Yes, we did."], "signals": "did, didn't, yesterday, when I was a child"},
     "have_got": {"form": ["Do you have…? I don't have… vai Have you got…? I haven't got…. Ne Do you have got…?"], "use": ["Have you got a pen? Yes, I have. Do you have a pen? Yes, I do."], "signals": "do / does, have / has … got"},
     "cmp_ppc": {"form": ["have / has been + -ing: darbība, cik ilgi. have / has + 3. forma: rezultāts, cik daudz."], "use": ["I've been reading all afternoon. I've read three chapters."], "signals": "for, since, all day, how long, how many, twice"},
     "cmp_pres": {"form": ["am / is / are + -ing: tagad, īsu laiku. Present Simple: vispār, atkal un atkal."], "use": ["I'm working from home this week. I usually work in the office."], "signals": "now, at the moment, this week, usually, every day"},

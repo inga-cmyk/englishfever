@@ -21,7 +21,7 @@ CARD_LEVEL = {
     "future": "A2", "modal_verbs": "A2", "comparison": "A2", "cond_zero": "A2", "cond_first": "A2", "articles": "A2",
     "quantity": "A2", "subject_object_q": "A2", "aux_verbs": "A2", "verb_patterns": "A2", "two_objects": "A2", "adverbs": "A2",
     "indefinite_pronouns": "A2", "dep_prepositions": "A2", "agreement": "A2", "irregular_plurals": "A2", "prep_time_place": "A2",
-    "cmp_pres": "A2", "have_got": "A2", "cmp_ppc": "B1", "cmp_ps_pc": "A2", "conj_basic": "A2", "conj_linkers": "A2",
+    "cmp_pres": "A2", "have_got": "A2", "have_past": "A2", "cmp_ppc": "B1", "cmp_ps_pc": "A2", "conj_basic": "A2", "conj_linkers": "A2",
     # B1
     "present_perfect_continuous": "B1", "past_perfect": "B1", "used_to": "B1", "cmp_pp_ps": "B1", "narrative": "B1",
     "present_simple_passive": "A2", "past_simple_passive": "A2", "active_passive": "B1", "present_continuous_passive": "B1", "present_perfect_passive": "B1",

@@ -9429,6 +9429,185 @@
    "card": "A2"
   },
   {
+   "id": "have_past",
+   "label": "Have in the past: had, did you have…?",
+   "area": "questions",
+   "levels": [
+    "A2.1",
+    "A2.2"
+   ],
+   "rule": {
+    "form": [
+     "*had*; questions and negatives with *did*: *Did you have…? I didn't have…*"
+    ],
+    "use": [
+     "*We had a dog. Did you have a dog? Yes, we did.*"
+    ],
+    "signals": "*did, didn't, yesterday, when I was a child*",
+    "example": "*Did you have a good weekend?*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "now",
+       "in the past"
+      ],
+      "rows": [
+       [
+        "Statement",
+        "*I [[have]] a car. / I'[[ve got]] a car.*",
+        "*I [[had]] a car.*"
+       ],
+       [
+        "Question",
+        "*[[Do]] you [[have]]…? / [[Have]] you [[got]]…?*",
+        "*[[Did]] you [[have]]…?*"
+       ],
+       [
+        "Negative",
+        "*I [[don't have]]… / I [[haven't got]]…*",
+        "*I [[didn't have]]…*"
+       ],
+       [
+        "Short answer",
+        "*Yes, I [[do]]. / Yes, I [[have]].*",
+        "*Yes, I [[did]]. / No, I [[didn't]].*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "[[Had]] you a dog?",
+       "[[Did]] you [[have]] a dog?"
+      ],
+      [
+       "[[Did]] you [[had]] a good time?",
+       "[[Did]] you [[have]] a good time?"
+      ],
+      [
+       "Did you have a good holiday? Yes, we [[had]].",
+       "Did you have a good holiday? Yes, we [[did]]."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Things you owned",
+       "s": [
+        "when I was a child",
+        "last year"
+       ],
+       "ex": [
+        "We [[had]] a dog when I was a child.",
+        "We [[didn't have]] a car."
+       ]
+      },
+      {
+       "t": "Actions",
+       "s": [
+        "breakfast",
+        "a good time",
+        "a party"
+       ],
+       "ex": [
+        "[[Did]] you [[have]] a good weekend?",
+        "I [[didn't have]] breakfast."
+       ]
+      }
+     ],
+     "watch": [
+      "After *did* and *didn't*: *have*, not *had*."
+     ]
+    },
+    "watch": [
+     "After *did* and *didn't*: *have*, not *had*."
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*had*; jautājumi un *noliegumi* ar *did*: *Did you have*…? *I didn't have*…"
+    ],
+    "use": [
+     "*We had a dog.* *Did you have a dog?* *Yes, we did.*"
+    ],
+    "signals": "*did, didn't, yesterday, when I was a child*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "tagad",
+       "pagātnē"
+      ],
+      "rows": [
+       [
+        "Apgalvojums",
+        "*I [[have]] a car. / I'[[ve got]] a car.*",
+        "*I [[had]] a car.*"
+       ],
+       [
+        "Jautājums",
+        "*[[Do]] you [[have]]…? / [[Have]] you [[got]]…?*",
+        "*[[Did]] you [[have]]…?*"
+       ],
+       [
+        "Noliegums",
+        "*I [[don't have]]… / I [[haven't got]]…*",
+        "*I [[didn't have]]…*"
+       ],
+       [
+        "Īsā atbilde",
+        "*Yes, I [[do]]. / Yes, I [[have]].*",
+        "*Yes, I [[did]]. / No, I [[didn't]].*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "[[Had]] you a dog?",
+       "[[Did]] you [[have]] a dog?"
+      ],
+      [
+       "[[Did]] you [[had]] a good time?",
+       "[[Did]] you [[have]] a good time?"
+      ],
+      [
+       "Did you have a good holiday? Yes, we [[had]].",
+       "Did you have a good holiday? Yes, we [[did]]."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Kas piederēja",
+       "s": [
+        "when I was a child",
+        "last year"
+       ],
+       "ex": [
+        "We [[had]] a dog when I was a child.",
+        "We [[didn't have]] a car."
+       ]
+      },
+      {
+       "t": "Darbības",
+       "s": [
+        "breakfast",
+        "a good time",
+        "a party"
+       ],
+       "ex": [
+        "[[Did]] you [[have]] a good weekend?",
+        "I [[didn't have]] breakfast."
+       ]
+      }
+     ],
+     "watch": [
+      "Aiz *did* un *didn't*: *have*, nevis *had*."
+     ]
+    },
+    "watch": [
+     "Aiz *did* un *didn't*: *have*, nevis *had*."
+    ]
+   },
+   "card": "A2"
+  },
+  {
    "id": "have_got",
    "label": "Have or have got: questions and negatives",
    "area": "questions",
@@ -9471,16 +9650,20 @@
      },
      "mistakes": [
       [
-       "[[Do]] you [[have got]] a car?",
+       "[[Have]] you a car?",
        "[[Do]] you [[have]] a car? / [[Have]] you [[got]] a car?"
+      ],
+      [
+       "Do you have a car? Yes, I [[have]].",
+       "Do you have a car? Yes, I [[do]]."
       ],
       [
        "She [[doesn't has]] a car.",
        "She [[doesn't have]] a car."
       ],
       [
-       "I'[[m having]] a car.",
-       "I [[have]] a car. / I'[[ve got]] a car."
+       "[[Do]] you [[have got]] a car?",
+       "[[Do]] you [[have]] a car? / [[Have]] you [[got]] a car?"
       ]
      ],
      "uses": [
@@ -9496,14 +9679,16 @@
        ]
       },
       {
-       "t": "In the past: only did + have",
+       "t": "He, she, it: has, does",
        "s": [
-        "had",
-        "did"
+        "has",
+        "does",
+        "hasn't",
+        "doesn't"
        ],
        "ex": [
-        "[[Did]] you [[have]] a dog when you were a child?",
-        "We [[didn't have]] a car."
+        "She [[has]] a cat. [[Does]] she [[have]] a cat? [[Has]] she [[got]] a cat?",
+        "Tom [[doesn't have]] a car. = Tom [[hasn't got]] a car."
        ]
       },
       {
@@ -9520,11 +9705,11 @@
       }
      ],
      "watch": [
-      "*Have you a car? I haven't a car.* are old-fashioned. Say *Do you have…? / Have you got…?*"
+      "The short answer follows the question: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
      ]
     },
     "watch": [
-     "*Have you a car? I haven't a car.* are old-fashioned. Say *Do you have…? / Have you got…?*"
+     "The short answer follows the question: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
     ]
    },
    "rule_lv": {
@@ -9561,16 +9746,20 @@
      },
      "mistakes": [
       [
-       "[[Do]] you [[have got]] a car?",
+       "[[Have]] you a car?",
        "[[Do]] you [[have]] a car? / [[Have]] you [[got]] a car?"
+      ],
+      [
+       "Do you have a car? Yes, I [[have]].",
+       "Do you have a car? Yes, I [[do]]."
       ],
       [
        "She [[doesn't has]] a car.",
        "She [[doesn't have]] a car."
       ],
       [
-       "I'[[m having]] a car.",
-       "I [[have]] a car. / I'[[ve got]] a car."
+       "[[Do]] you [[have got]] a car?",
+       "[[Do]] you [[have]] a car? / [[Have]] you [[got]] a car?"
       ]
      ],
      "uses": [
@@ -9586,14 +9775,16 @@
        ]
       },
       {
-       "t": "Pagātnē: tikai did + have",
+       "t": "He, she, it: has, does",
        "s": [
-        "had",
-        "did"
+        "has",
+        "does",
+        "hasn't",
+        "doesn't"
        ],
        "ex": [
-        "[[Did]] you [[have]] a dog when you were a child?",
-        "We [[didn't have]] a car."
+        "She [[has]] a cat. [[Does]] she [[have]] a cat? [[Has]] she [[got]] a cat?",
+        "Tom [[doesn't have]] a car. = Tom [[hasn't got]] a car."
        ]
       },
       {
@@ -9610,11 +9801,11 @@
       }
      ],
      "watch": [
-      "*Have you a car? I haven't a car.* ir vecmodīgi. Saki *Do you have…? / Have you got…?*"
+      "Īsā atbilde seko jautājumam: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
      ]
     },
     "watch": [
-     "*Have you a car? I haven't a car.* ir vecmodīgi. Saki *Do you have…? / Have you got…?*"
+     "Īsā atbilde seko jautājumam: *Do you…? Yes, I do.* *Have you got…? Yes, I have.*"
     ]
    },
    "card": "A2"

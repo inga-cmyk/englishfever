@@ -1,0 +1,41 @@
+{
+ "hg1211f-001": {
+  "hash": "cd29836e3d7b56d8",
+  "gate_key": "have_got | A2.2 | gap | A: ___ he ___ any children? (have) B: Yes, he does. Two boys. | ",
+  "src": "have-got-1.csv:31",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Does"
+    ],
+    [
+     "have"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3378",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "A: ___ he ___ any children? (have) B: Yes, he does. Two boys.",
+   "why": "*Does he have…?* → *Yes, he does*.",
+   "why_lv": "*Does he have…?* → *Yes, he does*.",
+   "answers": [
+    [
+     "Does"
+    ],
+    [
+     "have"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:31"
+  }
+ }
+}

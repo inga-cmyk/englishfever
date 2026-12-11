@@ -1,0 +1,76 @@
+[
+ {
+  "id": "hg1211e-001",
+  "answer": [
+   "Have",
+   "have"
+  ],
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211e-002",
+  "answer": "Does",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211e-003",
+  "answer": "Has",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211e-004",
+  "answer": "Does he have a car?",
+  "other_correct": "",
+  "wrong_options_that_fit": "'Has he a car?' is correct, though old-fashioned and mainly British; a less natural but not wrong option.",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211e-005",
+  "answer": "does",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211e-006",
+  "answer": [
+   "Has",
+   "got",
+   "hasn't"
+  ],
+  "other_correct": "has not instead of hasn't",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The hint '(have got)' tells the learner the form; copying it is enough.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "hg1211e-007",
+  "answer": [
+   "Does",
+   "have",
+   "does"
+  ],
+  "other_correct": "Has / got / has also fits ('Has he got any children?' 'Yes, he has.'), since '(have)' does not exclude 'have got'.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'(have)' does not decide between 'have' and 'have got'; unclear what to do.",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

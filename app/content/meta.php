@@ -9658,7 +9658,11 @@ return json_decode(<<<'EF_JSON_END'
       ],
       [
        "Do you have a car? Yes, I [[have]].",
-       "Do you have a car? Yes, I [[do]]."
+       "[[Do]] you [[have]] a car? Yes, I [[do]]."
+      ],
+      [
+       "[[Has]] he a car? Does he [[has]] a car?",
+       "[[Does]] he [[have]] a car? / [[Has]] he [[got]] a car?"
       ],
       [
        "She [[doesn't has]] a car.",
@@ -9690,6 +9694,7 @@ return json_decode(<<<'EF_JSON_END'
         "doesn't"
        ],
        "ex": [
+        "He [[has]] a car. [[Does]] he [[have]] a car? [[Has]] he [[got]] a car?",
         "She [[has]] a cat. [[Does]] she [[have]] a cat? [[Has]] she [[got]] a cat?",
         "Tom [[doesn't have]] a car. = Tom [[hasn't got]] a car."
        ]
@@ -9754,7 +9759,11 @@ return json_decode(<<<'EF_JSON_END'
       ],
       [
        "Do you have a car? Yes, I [[have]].",
-       "Do you have a car? Yes, I [[do]]."
+       "[[Do]] you [[have]] a car? Yes, I [[do]]."
+      ],
+      [
+       "[[Has]] he a car? Does he [[has]] a car?",
+       "[[Does]] he [[have]] a car? / [[Has]] he [[got]] a car?"
       ],
       [
        "She [[doesn't has]] a car.",
@@ -9786,6 +9795,7 @@ return json_decode(<<<'EF_JSON_END'
         "doesn't"
        ],
        "ex": [
+        "He [[has]] a car. [[Does]] he [[have]] a car? [[Has]] he [[got]] a car?",
         "She [[has]] a cat. [[Does]] she [[have]] a cat? [[Has]] she [[got]] a cat?",
         "Tom [[doesn't have]] a car. = Tom [[hasn't got]] a car."
        ]

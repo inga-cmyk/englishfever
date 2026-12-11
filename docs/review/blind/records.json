@@ -3019,6 +3019,11 @@
 "round": "r4",
 "task": "r4-024"
 },
+"37a3cd59e5d02e71": {
+"gate_key": "have_got | A2.1 | gap | A: Does he have a phone? B: Yes, he ___. | ",
+"round": "hg1211e",
+"task": "answers added"
+},
 "37b25732d41a88ba": {
 "gate_key": "unreal_time | B1.2 | order | Put the words in order. | we'd rather not go by car",
 "round": "r8",
@@ -3718,6 +3723,11 @@
 "gate_key": "modal_verbs | B1.1 | order | Put the words in order to make a question. | should we leave before it gets dark",
 "round": "r1",
 "task": "r1-069"
+},
+"432a679802338091": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct option: ___ she got a sister? | Has",
+"round": "hg1211e",
+"task": "answers added"
 },
 "432c3b0977aaa5fa": {
 "gate_key": "used_to | A2.2 | text | Say it another way with *any more*: Ben no longer studies Spanish. | ",
@@ -6874,6 +6884,11 @@
 "round": "r21-2",
 "task": "r21-2-030"
 },
+"7e159b006caa5f17": {
+"gate_key": "have_got | A2.2 | gap | A: ___ she ___ a car? (have got) B: No, she ___. | ",
+"round": "hg1211e",
+"task": "answers added"
+},
 "7e3882dc47ea2cf7": {
 "gate_key": "relative_clauses | B1.2 | gap | ___ really annoyed me was the noise from the street. | ",
 "round": "r11",
@@ -9594,6 +9609,11 @@
 "round": "r11",
 "task": "r11-097"
 },
+"ad1f391de9b2a2ab": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct question. | Does he have a car?",
+"round": "hg1211e",
+"task": "answers added"
+},
 "ad3da4aef176af15": {
 "gate_key": "present_continuous | B1.1 | mcq | Is this statement true? 'I'm living with my parents at the moment' sounds more temporary than 'I live with my parents.' | Yes, it sounds more temporary.",
 "round": "r21-4",
@@ -11429,6 +11449,11 @@
 "round": "r21b-4",
 "task": "r21b-4-029"
 },
+"cd29836e3d7b56d8": {
+"gate_key": "have_got | A2.2 | gap | A: ___ he ___ any children? (have) B: Yes, he does. Two boys. | ",
+"round": "hg1211f",
+"task": "hg1211f-001"
+},
 "cd500283b67869aa": {
 "gate_key": "aux_verbs | A2.1 | mcq | Choose the correct option: ___ your neighbours got a dog? | Have",
 "round": "r9",
@@ -11687,6 +11712,11 @@
 "d0fd2677c1699cad": {
 "gate_key": "adv_prep | C1 | gap | Nobody explained the basis ___ which the fee was calculated. | ",
 "round": "c1-6",
+"task": "answers added"
+},
+"d13164c3cbf95bc7": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct option: ___ he have a car? | Does",
+"round": "hg1211e",
 "task": "answers added"
 },
 "d14aa333e9e3dc5d": {

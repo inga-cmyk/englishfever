@@ -1,0 +1,66 @@
+[
+ {
+  "id": "hg1211e-001",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: ___ your friends got a car? B: Yes, they ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211e-002",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ he have a car?",
+  "options": [
+   "Has",
+   "Do",
+   "Is",
+   "Does"
+  ]
+ },
+ {
+  "id": "hg1211e-003",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ she got a sister?",
+  "options": [
+   "Is",
+   "Has",
+   "Have",
+   "Does"
+  ]
+ },
+ {
+  "id": "hg1211e-004",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct question.",
+  "options": [
+   "Does he have a car?",
+   "Has he a car?",
+   "Does he has a car?",
+   "Is he having a car?"
+  ]
+ },
+ {
+  "id": "hg1211e-005",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: Does he have a phone? B: Yes, he ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211e-006",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: ___ she ___ a car? (have got) B: No, she ___.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "hg1211e-007",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "A: ___ he ___ any children? (have) B: Yes, he ___. Two boys.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

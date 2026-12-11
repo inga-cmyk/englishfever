@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hg1211g-001",
+  "answer": [
+   "Does",
+   "Have",
+   "Has",
+   "Do"
+  ],
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211g-002",
+  "answer": [
+   "Has",
+   "Do",
+   "Does",
+   "Have"
+  ],
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211g-003",
+  "answer": [
+   "doesn't",
+   "haven't",
+   "hasn't",
+   "don't"
+  ],
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ },
+ {
+  "id": "hg1211g-004",
+  "answer": [
+   "do",
+   "hasn't",
+   "does",
+   "have"
+  ],
+  "other_correct": "none",
+  "wrong_options_that_fit": "none",
+  "instruction_problem": "none",
+  "level_problem": "none",
+  "sense_problem": "none"
+ }
+]

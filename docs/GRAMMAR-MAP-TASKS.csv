@@ -303,6 +303,8 @@ have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv
 have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv:27,have_got | A2.1 | mcq | Choose the correct option: ___ she got a sister? | Has
 have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv:28,have_got | A2.1 | mcq | Choose the correct question. | Does he have a car?
 have_got,A2.1,have_got,A2.1,use,gap,rule (new or changed task),,have-got-1.csv:29,"have_got | A2.1 | gap | A: Does he have a phone? B: Yes, he ___. | "
+have_got,A2.1,have_got,A2.1,check,gap,rule (new or changed task),,have-got-1.csv:32,have_got | A2.1 | gap | Complete the questions. 1) ___ your sister have a car? 2) ___ you got a pen? 3) ___ he got a bike? 4) ___ your parents have a dog? | 
+have_got,A2.1,have_got,A2.1,check,gap,rule (new or changed task),,have-got-1.csv:33,have_got | A2.1 | gap | Complete the questions. 1) ___ your teacher got a cat? 2) ___ they have any children? 3) ___ Tom have a phone? 4) ___ we got any milk? | 
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:2,"have_got | A2.2 | gap | A: Do you have a pen? B: Yes, I ___. | "
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:3,"have_got | A2.2 | gap | A: Have you got a pen? B: No, I ___. | "
 have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:4,have_got | A2.2 | mcq | Which question is NOT correct? | Do you have got a car?
@@ -318,6 +320,8 @@ have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:2
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:25,"have_got | A2.2 | gap | A: ___ your friends got a car? B: Yes, they ___. | "
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:30,"have_got | A2.2 | gap | A: ___ she ___ a car? (have got) B: No, she ___. | "
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:31,"have_got | A2.2 | gap | A: ___ he ___ any children? (have) B: Yes, he does. Two boys. | "
+have_got,A2.1,have_got,A2.2,check,gap,rule (new or changed task),,have-got-1.csv:34,have_got | A2.2 | gap | Complete the sentences. 1) My brother ___ have a car. 2) I ___ got any money. 3) She ___ got a sister. 4) We ___ have a garden. | 
+have_got,A2.1,have_got,A2.2,check,gap,rule (new or changed task),,have-got-1.csv:35,"have_got | A2.2 | gap | Complete the answers. 1) Do you have a pen? Yes, I ___. 2) Has she got a car? No, she ___. 3) Does he have a dog? Yes, he ___. 4) Have they got a garden? Yes, they ___. | "
 much_many,A2.1,quantity,A2.2,check,order,read,,b1-new-1.csv:79,quantity | A2.2 | order | Put the words in order. | there is not much milk in the fridge
 much_many,A2.1,quantity,A2.2,check,order,read,,b1-new-1.csv:80,quantity | A2.2 | order | Put the words in order. | how many brothers and sisters do you have
 much_many,A2.1,quantity,A2.2,check,mcq,read,,b1-new-1.csv:96,quantity | A2.2 | mcq | Choose the correct option: How ___ people are in the room? | many

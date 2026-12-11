@@ -364,7 +364,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 30,
+    "check": 34,
     "use": 24,
     "learn": 1
    },

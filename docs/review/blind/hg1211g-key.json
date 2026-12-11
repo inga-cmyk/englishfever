@@ -1,0 +1,234 @@
+{
+ "hg1211g-001": {
+  "hash": "ae00751ed146afda",
+  "gate_key": "have_got | A2.1 | gap | Complete the questions. 1) ___ your sister have a car? 2) ___ you got a pen? 3) ___ he got a bike? 4) ___ your parents have a dog? | ",
+  "src": "have-got-1.csv:32",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Does"
+    ],
+    [
+     "Have"
+    ],
+    [
+     "Has"
+    ],
+    [
+     "Do"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3379",
+   "skill": "have_got",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the questions. 1) ___ your sister have a car? 2) ___ you got a pen? 3) ___ he got a bike? 4) ___ your parents have a dog?",
+   "why": "*Do / Does* + *have*; *Have / Has* + *got*. *He, she, it*: *does*, *has*.",
+   "why_lv": "*Do / Does* + *have*; *Have / Has* + *got*. *He, she, it*: *does*, *has*.",
+   "answers": [
+    [
+     "Does"
+    ],
+    [
+     "Have"
+    ],
+    [
+     "Has"
+    ],
+    [
+     "Do"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "Does",
+    "Have",
+    "Has",
+    "Do",
+    "Is"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:32"
+  }
+ },
+ "hg1211g-002": {
+  "hash": "aced7b51cee9147b",
+  "gate_key": "have_got | A2.1 | gap | Complete the questions. 1) ___ your teacher got a cat? 2) ___ they have any children? 3) ___ Tom have a phone? 4) ___ we got any milk? | ",
+  "src": "have-got-1.csv:33",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Has"
+    ],
+    [
+     "Do"
+    ],
+    [
+     "Does"
+    ],
+    [
+     "Have"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3380",
+   "skill": "have_got",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the questions. 1) ___ your teacher got a cat? 2) ___ they have any children? 3) ___ Tom have a phone? 4) ___ we got any milk?",
+   "why": "*Do / Does* + *have*; *Have / Has* + *got*. *He, she, it*: *does*, *has*.",
+   "why_lv": "*Do / Does* + *have*; *Have / Has* + *got*. *He, she, it*: *does*, *has*.",
+   "answers": [
+    [
+     "Has"
+    ],
+    [
+     "Do"
+    ],
+    [
+     "Does"
+    ],
+    [
+     "Have"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "Has",
+    "Do",
+    "Does",
+    "Have",
+    "Are"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:33"
+  }
+ },
+ "hg1211g-003": {
+  "hash": "1768a6d2e5671ee6",
+  "gate_key": "have_got | A2.2 | gap | Complete the sentences. 1) My brother ___ have a car. 2) I ___ got any money. 3) She ___ got a sister. 4) We ___ have a garden. | ",
+  "src": "have-got-1.csv:34",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "doesn't"
+    ],
+    [
+     "haven't"
+    ],
+    [
+     "hasn't"
+    ],
+    [
+     "don't"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3381",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the sentences. 1) My brother ___ have a car. 2) I ___ got any money. 3) She ___ got a sister. 4) We ___ have a garden.",
+   "why": "*don't / doesn't* + *have*; *haven't / hasn't* + *got*. *He, she, it*: *doesn't*, *hasn't*.",
+   "why_lv": "*don't / doesn't* + *have*; *haven't / hasn't* + *got*. *He, she, it*: *doesn't*, *hasn't*.",
+   "answers": [
+    [
+     "doesn't"
+    ],
+    [
+     "haven't"
+    ],
+    [
+     "hasn't"
+    ],
+    [
+     "don't"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "doesn't",
+    "haven't",
+    "hasn't",
+    "don't",
+    "isn't"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:34"
+  }
+ },
+ "hg1211g-004": {
+  "hash": "df865a5bb151b14f",
+  "gate_key": "have_got | A2.2 | gap | Complete the answers. 1) Do you have a pen? Yes, I ___. 2) Has she got a car? No, she ___. 3) Does he have a dog? Yes, he ___. 4) Have they got a garden? Yes, they ___. | ",
+  "src": "have-got-1.csv:35",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "do"
+    ],
+    [
+     "hasn't"
+    ],
+    [
+     "does"
+    ],
+    [
+     "have"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3382",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the answers. 1) Do you have a pen? Yes, I ___. 2) Has she got a car? No, she ___. 3) Does he have a dog? Yes, he ___. 4) Have they got a garden? Yes, they ___.",
+   "why": "The short answer follows the question: *Do…? → do*, *Has…got? → has / hasn't*.",
+   "why_lv": "Īsā atbilde seko jautājumam: *Do…? → do*, *Has…got? → has / hasn't*.",
+   "answers": [
+    [
+     "do"
+    ],
+    [
+     "hasn't"
+    ],
+    [
+     "does"
+    ],
+    [
+     "have"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "do",
+    "hasn't",
+    "does",
+    "have",
+    "doesn't"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:35"
+  }
+ }
+}

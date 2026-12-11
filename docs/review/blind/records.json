@@ -1339,6 +1339,11 @@
 "round": "r11",
 "task": "r11-065"
 },
+"1768a6d2e5671ee6": {
+"gate_key": "have_got | A2.2 | gap | Complete the sentences. 1) My brother ___ have a car. 2) I ___ got any money. 3) She ___ got a sister. 4) We ___ have a garden. | ",
+"round": "hg1211g",
+"task": "hg1211g-003"
+},
 "1786ddc16c977e11": {
 "gate_key": "future | B1.2 | mcq | Which sentence is NOT correct? | When I will arrive, I'll text you.",
 "round": "r21b-4",
@@ -9609,6 +9614,11 @@
 "round": "r11",
 "task": "r11-097"
 },
+"aced7b51cee9147b": {
+"gate_key": "have_got | A2.1 | gap | Complete the questions. 1) ___ your teacher got a cat? 2) ___ they have any children? 3) ___ Tom have a phone? 4) ___ we got any milk? | ",
+"round": "hg1211g",
+"task": "hg1211g-002"
+},
 "ad1f391de9b2a2ab": {
 "gate_key": "have_got | A2.1 | mcq | Choose the correct question. | Does he have a car?",
 "round": "hg1211e",
@@ -9673,6 +9683,11 @@
 "gate_key": "unreal_time | B2.2 | mcq | Which sentence has a mistake? | I'd rather to cook at home than eat out.",
 "round": "r20b-1",
 "task": "r20b-1-053"
+},
+"ae00751ed146afda": {
+"gate_key": "have_got | A2.1 | gap | Complete the questions. 1) ___ your sister have a car? 2) ___ you got a pen? 3) ___ he got a bike? 4) ___ your parents have a dog? | ",
+"round": "hg1211g",
+"task": "hg1211g-001"
 },
 "ae2f23db526be53c": {
 "gate_key": "adv_present | C1 | gap | My manager ___ taking early retirement, but she hasn't made up her mind yet. (consider) | ",
@@ -12563,6 +12578,11 @@
 "gate_key": "rep_statements | B2.1 | text | Report this. Start with *The coach told us*: 'You must warm up before every match.' | ",
 "round": "r20-5",
 "task": "r20-5-032"
+},
+"df865a5bb151b14f": {
+"gate_key": "have_got | A2.2 | gap | Complete the answers. 1) Do you have a pen? Yes, I ___. 2) Has she got a car? No, she ___. 3) Does he have a dog? Yes, he ___. 4) Have they got a garden? Yes, they ___. | ",
+"round": "hg1211g",
+"task": "hg1211g-004"
 },
 "df874f6bccc9b872": {
 "gate_key": "future_passive | B1.1 | mcq | Which sentence is correct? | The files will be checked on Monday.",

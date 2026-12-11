@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hg1211g-001",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete the questions. 1) ___ your sister have a car? 2) ___ you got a pen? 3) ___ he got a bike? 4) ___ your parents have a dog?",
+  "word_cards": [
+   "Do",
+   "Is",
+   "Has",
+   "Have",
+   "Does"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "hg1211g-002",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete the questions. 1) ___ your teacher got a cat? 2) ___ they have any children? 3) ___ Tom have a phone? 4) ___ we got any milk?",
+  "word_cards": [
+   "Have",
+   "Does",
+   "Are",
+   "Has",
+   "Do"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "hg1211g-003",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the sentences. 1) My brother ___ have a car. 2) I ___ got any money. 3) She ___ got a sister. 4) We ___ have a garden.",
+  "word_cards": [
+   "isn't",
+   "don't",
+   "haven't",
+   "doesn't",
+   "hasn't"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "hg1211g-004",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the answers. 1) Do you have a pen? Yes, I ___. 2) Has she got a car? No, she ___. 3) Does he have a dog? Yes, he ___. 4) Have they got a garden? Yes, they ___.",
+  "word_cards": [
+   "does",
+   "do",
+   "doesn't",
+   "hasn't",
+   "have"
+  ],
+  "note": "the learner drags one card into each gap"
+ }
+]

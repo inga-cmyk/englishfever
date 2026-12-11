@@ -1,0 +1,100 @@
+{
+ "hg1211b-001": {
+  "hash": "27b4120c4f09aabe",
+  "gate_key": "have_got | A2.2 | mcq | Which question is NOT correct? | Do you have got a car?",
+  "src": "have-got-1.csv:4",
+  "point": "have_got",
+  "key": {
+   "kind": "mcq",
+   "correct": "Do you have got a car?",
+   "wrong": [
+    "Does your brother have a bike?",
+    "Have they got a garage?",
+    "Has your flat got a balcony?"
+   ]
+  },
+  "item": {
+   "id": "c-3351",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which question is NOT correct?",
+   "why": "*Do* goes with *have*, not with *have got*: *Do you have a car?* or *Have you got a car?*",
+   "why_lv": "*Do* lieto ar *have*, nevis ar *have got*: *Do you have a car?* vai *Have you got a car?*",
+   "correct": "Do you have got a car?",
+   "wrong": [
+    "Does your brother have a bike?",
+    "Have they got a garage?",
+    "Has your flat got a balcony?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "have_got",
+   "src": "have-got-1.csv:4"
+  }
+ },
+ "hg1211b-002": {
+  "hash": "d0e009f7e5a34f13",
+  "gate_key": "have_got | A2.2 | order | Put the words in order to make a question. | has your sister got any children",
+  "src": "have-got-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "has your sister got any children",
+   "also": []
+  },
+  "item": {
+   "id": "c-3355",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order to make a question.",
+   "why": "*Has* + who + *got* + the thing?",
+   "why_lv": "*Has* + kurš + *got* + kas?",
+   "sentence": "has your sister got any children",
+   "answers": [
+    [
+     "has your sister got any children"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "have-got-1.csv:8"
+  }
+ },
+ "hg1211b-003": {
+  "hash": "342f95ba959ffbce",
+  "gate_key": "have_got | A2.2 | gap | My cousins live in a flat. ___ they have a garden? | ",
+  "src": "have-got-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Do"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3356",
+   "skill": "have_got",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "My cousins live in a flat. ___ they have a garden?",
+   "why": "*Have* without *got* makes questions with *do*: *Do they have…?*",
+   "why_lv": "*Have* bez *got* jautājumu veido ar *do*: *Do they have…?*",
+   "answers": [
+    [
+     "Do"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "have-got-1.csv:9"
+  }
+ }
+}

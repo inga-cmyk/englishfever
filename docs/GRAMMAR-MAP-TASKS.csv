@@ -294,8 +294,8 @@ have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv
 have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:5,have_got | A2.2 | mcq | Choose the correct option: We ___ a dog when I was a child. | had
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:6,have_got | A2.2 | gap | ___ you ___ a good time at the party yesterday? (have) | 
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:7,have_got | A2.2 | gap | My phone ___ much battery left. I need to charge it. (not / have) | 
-have_got,A2.1,have_got,A2.2,check,order,rule (new or changed task),,have-got-1.csv:8,have_got | A2.2 | order | Put the words in order. | has your sister got any children
-have_got,A2.1,have_got,A2.2,use,text,rule (new or changed task),,have-got-1.csv:9,have_got | A2.2 | text | Make a question with *do*: They have a garden. | 
+have_got,A2.1,have_got,A2.2,check,order,rule (new or changed task),,have-got-1.csv:8,have_got | A2.2 | order | Put the words in order to make a question. | has your sister got any children
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:9,have_got | A2.2 | gap | My cousins live in a flat. ___ they have a garden? | 
 have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:10,have_got | A2.2 | mcq | Choose the correct option: I usually ___ breakfast at seven. | have
 have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:11,"have_got | A2.2 | mcq | Choose the correct option: Sorry, I can't talk now. I ___ lunch. | 'm having"
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:12,"have_got | A2.2 | gap | A: Does your flat have a balcony? B: No, it ___. | "

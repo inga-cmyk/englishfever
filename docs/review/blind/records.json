@@ -2159,6 +2159,11 @@
 "round": "r21b-3",
 "task": "r21b-3-044"
 },
+"27b4120c4f09aabe": {
+"gate_key": "have_got | A2.2 | mcq | Which question is NOT correct? | Do you have got a car?",
+"round": "hg1211b",
+"task": "hg1211b-001"
+},
 "27db09bf3b496312": {
 "gate_key": "more_modals | B1.2 | gap | We ___ the whole day at the beach yesterday, but we stayed in the hotel because of the clouds. (could / spend) | ",
 "round": "r11",
@@ -2798,6 +2803,11 @@
 "gate_key": "cond_mixed | B2.2 | gap | If he ___ more confident, he ___ asked for a pay rise. | ",
 "round": "r20-3",
 "task": "r20-3-035"
+},
+"342f95ba959ffbce": {
+"gate_key": "have_got | A2.2 | gap | My cousins live in a flat. ___ they have a garden? | ",
+"round": "hg1211b",
+"task": "hg1211b-003"
 },
 "344259aa021cbeb7": {
 "gate_key": "comparison | A2.2 | text | Start with *My brother*: I cook worse than my brother. | ",
@@ -11523,6 +11533,11 @@
 "gate_key": "adv_subj | C1 | order | Put the words in order. | i'd rather we had booked somewhere with a pool",
 "round": "c1-19",
 "task": "c1-19-028"
+},
+"d0e009f7e5a34f13": {
+"gate_key": "have_got | A2.2 | order | Put the words in order to make a question. | has your sister got any children",
+"round": "hg1211b",
+"task": "hg1211b-002"
 },
 "d0e2510a608fcf89": {
 "gate_key": "cond_third | B1.2 | order | Put the words in order. | he would have won the race if he hadn't fallen",

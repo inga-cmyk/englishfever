@@ -1,0 +1,36 @@
+[
+ {
+  "id": "hg1211b-001",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which question is NOT correct?",
+  "options": [
+   "Does your brother have a bike?",
+   "Have they got a garage?",
+   "Has your flat got a balcony?",
+   "Do you have got a car?"
+  ]
+ },
+ {
+  "id": "hg1211b-002",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order to make a question.",
+  "word_cards": [
+   "any",
+   "children",
+   "sister",
+   "got",
+   "has",
+   "your"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "hg1211b-003",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "My cousins live in a flat. ___ they have a garden?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

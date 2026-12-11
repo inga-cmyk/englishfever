@@ -364,8 +364,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 21,
-    "use": 14,
+    "check": 27,
+    "use": 21,
     "learn": 1
    },
    "task_levels": [
@@ -639,8 +639,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 21,
-    "use": 24,
+    "check": 27,
+    "use": 30,
     "learn": 0
    },
    "task_levels": [

@@ -684,6 +684,11 @@
 "round": "r1",
 "task": "r1-103"
 },
+"0bad24f1c6f89fcf": {
+"gate_key": "have_got | A2.1 | gap | A: Do your parents have a dog? B: Yes, they ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-007"
+},
 "0bfe2b0a5133b3d5": {
 "gate_key": "rep_questions | B1.2 | mcq | Which sentence reports this question: 'Do you like jazz?' | He asked me if I liked jazz.",
 "round": "r21b-1",
@@ -1519,6 +1524,11 @@
 "round": "r21-4",
 "task": "r21-4-042"
 },
+"1ba6ead406892245": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct option: ___ your brother got a bike? | Has",
+"round": "hg1211c",
+"task": "hg1211c-003"
+},
 "1baeee2e0785225d": {
 "gate_key": "adj_ed_ing | B1.1 | mcq | Which sentence is NOT correct? | I am really tiring after work.",
 "round": "r21-1",
@@ -1558,6 +1568,11 @@
 "gate_key": "rep_questions | B1.2 | gap | At school, years ago: 'Do you like jazz?' → He asked me ___. | ",
 "round": "r21-6",
 "task": "r21-6-023"
+},
+"1c274a5151e189c4": {
+"gate_key": "have_got | A2.1 | gap | A: Has Tom got a car? B: Yes, he ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-006"
 },
 "1c3959bfd5eb74f5": {
 "gate_key": "adj_order | A2.1 | gap | Use the words in brackets: I need two ___ for the trip. (bag / big) | ",
@@ -1758,6 +1773,11 @@
 "gate_key": "cond_first | B1.1 | gap | My course begins on Monday. When it ___, I'll have less free time. (start) | ",
 "round": "r12",
 "task": "answers added"
+},
+"20342dc3fa535607": {
+"gate_key": "have_got | A2.1 | gap | Lucy ___ a TV in her room. (not / have) | ",
+"round": "hg1211c",
+"task": "hg1211c-010"
 },
 "2050a032a5f06941": {
 "gate_key": "verb_patterns | B1.1 | mcq | Choose the correct option: I'm looking forward to ___ you. | seeing",
@@ -4494,6 +4514,11 @@
 "round": "r17",
 "task": "r17-024"
 },
+"53cfe8a8151231bb": {
+"gate_key": "have_got | A2.2 | gap | A: ___ your teacher have a car? B: No, she ___. She cycles to school. | ",
+"round": "hg1211c",
+"task": "hg1211c-015"
+},
 "541a0daa9aa29ede": {
 "gate_key": "verb_patterns | A2.2 | mcq | Choose the correct option: We often go ___ fishing at the lake. | —",
 "round": "r9",
@@ -4533,6 +4558,11 @@
 "gate_key": "adverbs | A2.2 | text | Say it another way with *really*: We liked the new restaurant very much. | ",
 "round": "r13",
 "task": "r13-093"
+},
+"55095814913c82f0": {
+"gate_key": "have_got | A2.1 | gap | Sorry, I ___ any money with me. (not / have got) | ",
+"round": "hg1211c",
+"task": "answers added"
 },
 "5555841907ca0cf8": {
 "gate_key": "present_perfect | B1.1 | mcq | Choose the correct option: I ___ in this flat for six years, and I still love the view from the balcony. | have lived",
@@ -4638,6 +4668,11 @@
 "gate_key": "ind_polite | B1.1 | mcq | Choose the correct sentence. | Could you tell me where the station is?",
 "round": "r21-3",
 "task": "r21-3-018"
+},
+"5737a5525ecb54cd": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct question. | Do you have a car?",
+"round": "hg1211c",
+"task": "answers added"
 },
 "573b07765a232f52": {
 "gate_key": "adv_agree | C1 | gap | We need two more chairs: the manager and two of her assistants ___ coming to the meeting tomorrow. (be) | ",
@@ -4838,6 +4873,11 @@
 "gate_key": "rep_statements | B2.1 | gap | She told me she ___ in Riga for two years. (live) | ",
 "round": "r20-5",
 "task": "r20-5-057"
+},
+"5b54ff0631a7570a": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct option: Our dog ___ a very long tail. | has",
+"round": "hg1211c",
+"task": "hg1211c-012"
 },
 "5b7e825a5761d70e": {
 "gate_key": "past_simple | A2.1 | text | Correct the mistake: We was very tired after the long flight. | ",
@@ -5168,6 +5208,11 @@
 "gate_key": "adv_subj | C1 | mcq | Which sentence has a mistake? | If the landlord would raise the rent, we'd move.",
 "round": "c1-10",
 "task": "c1-10-027"
+},
+"612bbc1787ac9a35": {
+"gate_key": "have_past | A2.1 | gap | We ___ a car when I was a child. (not / have) | ",
+"round": "hg1211c",
+"task": "hg1211c-021"
 },
 "6140c258bf990ccf": {
 "gate_key": "adverbs | A2.2 | mcq | Which sentence has a mistake? | We very enjoyed the concert.",
@@ -5554,6 +5599,11 @@
 "round": "r4",
 "task": "r4-003"
 },
+"670bf3fe78e1481e": {
+"gate_key": "have_past | A2.1 | mcq | Choose the correct option: ___ you have a dog when you were a child? | Did",
+"round": "hg1211c",
+"task": "hg1211c-017"
+},
 "67385921e83d1fea": {
 "gate_key": "cond_second | B2.1 | gap | If the train ___ faster, more people would use it for work. (be) | ",
 "round": "r20-5",
@@ -5809,6 +5859,11 @@
 "round": "r20c",
 "task": "r20c-030"
 },
+"6c1bc911e8c71f46": {
+"gate_key": "have_got | A2.1 | gap | A: Have we got any bread? B: No, we ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-008"
+},
 "6c2682a91ed597d2": {
 "gate_key": "quantity | B1.1 | mcq | Choose the correct option: We asked five language schools about evening courses, but ___ them had a free place. | none of",
 "round": "gates1208",
@@ -6054,6 +6109,11 @@
 "round": "art-fix5",
 "task": "art-fix5-006"
 },
+"6f026fc25470a6a4": {
+"gate_key": "have_past | A2.2 | mcq | Which sentence is NOT correct? | Did they had a big house?",
+"round": "hg1211c",
+"task": "hg1211c-024"
+},
 "6f02c46e44b8a5c8": {
 "gate_key": "adv_order | C1 | text | Start with *What* and end with *a long holiday*: I need a long holiday. | ",
 "round": "c1-10",
@@ -6233,6 +6293,11 @@
 "gate_key": "comparison | B1.1 | mcq | Choose the correct option: The new hotel is ___ comfortable than the old one, so we will stay there again. | much more",
 "round": "r21b-4",
 "task": "r21b-4-024"
+},
+"71bb3a87394e806f": {
+"gate_key": "have_got | A2.1 | gap | A: Does Anna have a cat? B: No, she ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-005"
 },
 "71c6ef933224eff3": {
 "gate_key": "present_perfect_passive | B1.1 | text | Start with *My umbrella*: Someone has taken my umbrella. | ",
@@ -6694,6 +6759,11 @@
 "round": "c1-19",
 "task": "c1-19-024"
 },
+"7babcec4e89734d7": {
+"gate_key": "have_got | A2.2 | gap | A: ___ your friends got a car? B: Yes, they ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-016"
+},
 "7bb377640be20d61": {
 "gate_key": "adv_present | C1 | gap | You ___ ___ very difficult today. That's not like you. | ",
 "round": "c1-19",
@@ -6808,6 +6878,11 @@
 "gate_key": "relative_clauses | B1.2 | gap | ___ really annoyed me was the noise from the street. | ",
 "round": "r11",
 "task": "r11-121"
+},
+"7e417aabff714ac8": {
+"gate_key": "have_past | A2.2 | gap | I ___ lunch yesterday because I ___ time. (not / have / not / have) | ",
+"round": "hg1211c",
+"task": "answers added"
 },
 "7e5d0ec04dd76693": {
 "gate_key": "adv_perfect | C1 | mcq | Choose the correct option: She denied ___ the letter. | having read",
@@ -6999,6 +7074,11 @@
 "round": "r21-3",
 "task": "r21-3-001"
 },
+"825b87b089574fa5": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct reply: 'Do you have any brothers?' | Yes, I do.",
+"round": "hg1211c",
+"task": "hg1211c-004"
+},
 "8276dd3406152a9e": {
 "gate_key": "active_passive | B1.1 | mcq | Which sentence has a mistake? | Our guests were arrived late because of the snow.",
 "round": "ap-1",
@@ -7039,6 +7119,11 @@
 "round": "r11",
 "task": "r11-082"
 },
+"830562553b202bd2": {
+"gate_key": "have_past | A2.1 | mcq | Choose the correct question. | Did you have a good weekend?",
+"round": "hg1211c",
+"task": "hg1211c-018"
+},
 "830839864b190b06": {
 "gate_key": "adv_art_names | C1 | mcq | Which sentence has a mistake? | Late Queen Elizabeth was on the throne for seventy years.",
 "round": "art234-final",
@@ -7078,6 +7163,11 @@
 "gate_key": "verb_patterns | A2.2 | gap | Last summer we went ___ in the forest. | ",
 "round": "r9",
 "task": "r9-172"
+},
+"841ae69fc60587bc": {
+"gate_key": "have_past | A2.1 | gap | When she was young, my grandmother ___ a big garden. (have) | ",
+"round": "hg1211c",
+"task": "hg1211c-023"
 },
 "842ab7780109d08d": {
 "gate_key": "adv_art_time | C1 | mcq | Which sentence has a mistake? | She was born in spring of 1990.",
@@ -7483,6 +7573,11 @@
 "gate_key": "rep_verbs | B2.2 | mcq | The officer's words: 'I'm not going to tell you who did it.' Which word says what the officer did? | refused",
 "round": "r20-2",
 "task": "r20-2-030"
+},
+"8c157495c8e16a33": {
+"gate_key": "have_past | A2.2 | order | Put the words in order to make a question. | did you have a good time at the party",
+"round": "hg1211c",
+"task": "answers added"
 },
 "8c1bdc635708b29f": {
 "gate_key": "quantity | B1.1 | mcq | Which sentence is correct? | None of my friends could come to my party, so I cancelled it.",
@@ -8213,6 +8308,11 @@
 "gate_key": "used_to | A2.2 | gap | She is ___ my teacher. | ",
 "round": "r9",
 "task": "r9-096"
+},
+"983f2ac3480fdd97": {
+"gate_key": "have_got | A2.2 | mcq | Choose the correct reply: 'Have you got a minute?' | Yes, I have.",
+"round": "hg1211c",
+"task": "answers added"
 },
 "9841049cd7e09bd0": {
 "gate_key": "past_continuous | B1.1 | mcq | Choose the correct option: The phone rang while we ___ dinner, so I let it ring. | were having",
@@ -9789,6 +9889,11 @@
 "round": "r11",
 "task": "r11-027"
 },
+"b1f9d3bfc0edd3a1": {
+"gate_key": "have_past | A2.1 | gap | A: Did Sam have his phone with him? B: Yes, he ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-020"
+},
 "b1fc30c9f6c75dbf": {
 "gate_key": "modal_verbs | A2.2 | gap | Would you ___ me a favour? | ",
 "round": "r9",
@@ -10079,6 +10184,11 @@
 "round": "cap1206",
 "task": "cap1206-009"
 },
+"b668b5000c032993": {
+"gate_key": "have_past | A2.1 | gap | A: Did you have breakfast this morning? B: No, I ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-019"
+},
 "b68362368253d178": {
 "gate_key": "unreal_time | B1.2 | text | Start with *I'd rather*: I don't want to go to the beach. I want to go to the mountains. | ",
 "round": "r8b",
@@ -10208,6 +10318,11 @@
 "gate_key": "future | B1.2 | gap | My grandmother is very independent and ___ ___ anyone help her. | ",
 "round": "r11",
 "task": "r11-147"
+},
+"b8ca087c5dc441cb": {
+"gate_key": "have_got | A2.2 | order | Put the words in order to make a question. | does your brother have a bike",
+"round": "hg1211d",
+"task": "hg1211d-001"
 },
 "b8cf7af728496b24": {
 "gate_key": "used_to | B1.2 | mcq | Which sentence is NOT correct? | She is used to get up early.",
@@ -10564,6 +10679,11 @@
 "round": "adv1210",
 "task": "answers added"
 },
+"bf12a2f07558e678": {
+"gate_key": "have_got | A2.1 | mcq | Choose the correct option: ___ your brother have a bike? | Does",
+"round": "hg1211c",
+"task": "hg1211c-002"
+},
 "bf2a495199d208fd": {
 "gate_key": "quantity | B1.1 | gap | Write *no* or *any*: My new phone has ___ headphone jack, so I use wireless earbuds. | ",
 "round": "r10",
@@ -10838,6 +10958,11 @@
 "gate_key": "rep_questions | B2.1 | gap | She asked me how long I ___ English. (study) | ",
 "round": "r20-5",
 "task": "r20-5-059"
+},
+"c48dd4f142575035": {
+"gate_key": "have_past | A2.2 | mcq | Choose the correct reply: 'Did you have a nice holiday?' | Yes, we did.",
+"round": "hg1211c",
+"task": "answers added"
 },
 "c4a49eaf9828abb9": {
 "gate_key": "rep_questions | B2.2 | mcq | Eva's question to you: 'Where should I park?' Which sentence reports it? | She asked me where she should park.",
@@ -11473,6 +11598,11 @@
 "gate_key": "rep_statements | B1.2 | mcq | Which sentence is NOT correct? | They said they will come the next day.",
 "round": "r21-1",
 "task": "r21-1-011"
+},
+"cffe3c588d88acac": {
+"gate_key": "have_past | A2.2 | gap | A: ___ your parents ___ a TV when they were young? (have) B: Yes, they ___. | ",
+"round": "hg1211c",
+"task": "hg1211c-027"
 },
 "d01b9d7ef0cb4a87": {
 "gate_key": "present_continuous_passive | B1.2 | mcq | Which sentence is NOT correct? | The report is being write.",
@@ -12428,6 +12558,11 @@
 "gate_key": "cond_third | B2.2 | gap | He drove too fast just once and lost his licence. If he ___ (not / drive) so fast that day, he ___ (not / lose) it. | ",
 "round": "r20b-1",
 "task": "r20b-1-003"
+},
+"dfe112c82baa08a1": {
+"gate_key": "have_past | A2.1 | mcq | Choose the correct option: She didn't ___ time to call you. | have",
+"round": "hg1211c",
+"task": "hg1211c-022"
 },
 "dfe40776efb7dd3c": {
 "gate_key": "rep_statements | B1.2 | mcq | Which sentence is NOT correct? | They said they will come the next day.",

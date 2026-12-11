@@ -288,17 +288,30 @@ have_got,A2.1,have_got,A2.1,use,gap,read,,gap-points-a2-1.csv:23,aux_verbs | A2.
 have_got,A2.1,have_got,A2.1,use,text,read,,gap-points-a2-1.csv:24,aux_verbs | A2.1 | text | Make it negative: My laptop has got a camera. | 
 have_got,A2.1,have_got,A2.1,use,text,read,,gap-points-a2-1.csv:25,aux_verbs | A2.1 | text | Make a yes/no question: Tom has got a motorbike. | 
 have_got,A2.1,have_got,A2.1,use,text,read,,gap-points-a2-1.csv:26,aux_verbs | A2.1 | text | Make a question with *How many*: She has got two children. | 
+have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv:11,have_got | A2.1 | mcq | Choose the correct question. | Do you have a car?
+have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv:12,have_got | A2.1 | mcq | Choose the correct option: ___ your brother have a bike? | Does
+have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv:13,have_got | A2.1 | mcq | Choose the correct option: ___ your brother got a bike? | Has
+have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv:14,"have_got | A2.1 | mcq | Choose the correct reply: 'Do you have any brothers?' | Yes, I do."
+have_got,A2.1,have_got,A2.1,use,gap,rule (new or changed task),,have-got-1.csv:15,"have_got | A2.1 | gap | A: Does Anna have a cat? B: No, she ___. | "
+have_got,A2.1,have_got,A2.1,use,gap,rule (new or changed task),,have-got-1.csv:16,"have_got | A2.1 | gap | A: Has Tom got a car? B: Yes, he ___. | "
+have_got,A2.1,have_got,A2.1,use,gap,rule (new or changed task),,have-got-1.csv:17,"have_got | A2.1 | gap | A: Do your parents have a dog? B: Yes, they ___. | "
+have_got,A2.1,have_got,A2.1,use,gap,rule (new or changed task),,have-got-1.csv:18,"have_got | A2.1 | gap | A: Have we got any bread? B: No, we ___. | "
+have_got,A2.1,have_got,A2.1,use,gap,rule (new or changed task),,have-got-1.csv:19,have_got | A2.1 | gap | Lucy ___ a TV in her room. (not / have) | 
+have_got,A2.1,have_got,A2.1,use,gap,rule (new or changed task),,have-got-1.csv:20,"have_got | A2.1 | gap | Sorry, I ___ any money with me. (not / have got) | "
+have_got,A2.1,have_got,A2.1,check,mcq,rule (new or changed task),,have-got-1.csv:21,have_got | A2.1 | mcq | Choose the correct option: Our dog ___ a very long tail. | has
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:2,"have_got | A2.2 | gap | A: Do you have a pen? B: Yes, I ___. | "
 have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:3,"have_got | A2.2 | gap | A: Have you got a pen? B: No, I ___. | "
 have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:4,have_got | A2.2 | mcq | Which question is NOT correct? | Do you have got a car?
-have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:5,have_got | A2.2 | mcq | Choose the correct option: We ___ a dog when I was a child. | had
-have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:6,have_got | A2.2 | gap | ___ you ___ a good time at the party yesterday? (have) | 
-have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:7,have_got | A2.2 | gap | My phone ___ much battery left. I need to charge it. (not / have) | 
-have_got,A2.1,have_got,A2.2,check,order,rule (new or changed task),,have-got-1.csv:8,have_got | A2.2 | order | Put the words in order to make a question. | has your sister got any children
-have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:9,have_got | A2.2 | gap | My cousins live in a flat. ___ they have a garden? | 
-have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:10,have_got | A2.2 | mcq | Choose the correct option: I usually ___ breakfast at seven. | have
-have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:11,"have_got | A2.2 | mcq | Choose the correct option: Sorry, I can't talk now. I ___ lunch. | 'm having"
-have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:12,"have_got | A2.2 | gap | A: Does your flat have a balcony? B: No, it ___. | "
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:5,have_got | A2.2 | gap | My phone ___ much battery left. I need to charge it. (not / have) | 
+have_got,A2.1,have_got,A2.2,check,order,rule (new or changed task),,have-got-1.csv:6,have_got | A2.2 | order | Put the words in order to make a question. | has your sister got any children
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:7,have_got | A2.2 | gap | My cousins live in a flat. ___ they have a garden? | 
+have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:8,have_got | A2.2 | mcq | Choose the correct option: I usually ___ breakfast at seven. | have
+have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:9,"have_got | A2.2 | mcq | Choose the correct option: Sorry, I can't talk now. I ___ lunch. | 'm having"
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:10,"have_got | A2.2 | gap | A: Does your flat have a balcony? B: No, it ___. | "
+have_got,A2.1,have_got,A2.2,check,order,rule (new or changed task),,have-got-1.csv:22,have_got | A2.2 | order | Put the words in order to make a question. | does your brother have a bike
+have_got,A2.1,have_got,A2.2,check,mcq,rule (new or changed task),,have-got-1.csv:23,"have_got | A2.2 | mcq | Choose the correct reply: 'Have you got a minute?' | Yes, I have."
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:24,"have_got | A2.2 | gap | A: ___ your teacher have a car? B: No, she ___. She cycles to school. | "
+have_got,A2.1,have_got,A2.2,use,gap,rule (new or changed task),,have-got-1.csv:25,"have_got | A2.2 | gap | A: ___ your friends got a car? B: Yes, they ___. | "
 much_many,A2.1,quantity,A2.2,check,order,read,,b1-new-1.csv:79,quantity | A2.2 | order | Put the words in order. | there is not much milk in the fridge
 much_many,A2.1,quantity,A2.2,check,order,read,,b1-new-1.csv:80,quantity | A2.2 | order | Put the words in order. | how many brothers and sisters do you have
 much_many,A2.1,quantity,A2.2,check,mcq,read,,b1-new-1.csv:96,quantity | A2.2 | mcq | Choose the correct option: How ___ people are in the room? | many
@@ -660,6 +673,13 @@ pst_negq,A2.1,past_simple,A2.1,use,gap,read,,a2-extras-1.csv:42,past_simple | A2
 pst_negq,A2.1,past_simple,A2.1,use,text,read,,a2-extras-1.csv:43,past_simple | A2.1 | text | Make a question with *What*: She bought a new coat. | 
 pst_negq,A2.1,past_simple,A2.1,check,mcq,read,,a2-extras-1.csv:46,past_simple | A2.1 | mcq | Which sentence is NOT correct? | She didn't liked the film.
 pst_negq,A2.1,past_simple,A2.1,use,text,read,,correct-mistake-1.csv:13,past_simple | A2.1 | text | Correct the mistake: Did you went to the concert on Friday? | 
+pst_negq,A2.1,have_past,A2.1,check,mcq,rule (new or changed task),,have-past-1.csv:2,have_past | A2.1 | mcq | Choose the correct option: ___ you have a dog when you were a child? | Did
+pst_negq,A2.1,have_past,A2.1,check,mcq,rule (new or changed task),,have-past-1.csv:3,have_past | A2.1 | mcq | Choose the correct question. | Did you have a good weekend?
+pst_negq,A2.1,have_past,A2.1,use,gap,rule (new or changed task),,have-past-1.csv:4,"have_past | A2.1 | gap | A: Did you have breakfast this morning? B: No, I ___. | "
+pst_negq,A2.1,have_past,A2.1,use,gap,rule (new or changed task),,have-past-1.csv:5,"have_past | A2.1 | gap | A: Did Sam have his phone with him? B: Yes, he ___. | "
+pst_negq,A2.1,have_past,A2.1,use,gap,rule (new or changed task),,have-past-1.csv:6,have_past | A2.1 | gap | We ___ a car when I was a child. (not / have) | 
+pst_negq,A2.1,have_past,A2.1,check,mcq,rule (new or changed task),,have-past-1.csv:7,have_past | A2.1 | mcq | Choose the correct option: She didn't ___ time to call you. | have
+pst_negq,A2.1,have_past,A2.1,use,gap,rule (new or changed task),,have-past-1.csv:8,"have_past | A2.1 | gap | When she was young, my grandmother ___ a big garden. (have) | "
 pst_negq,A2.1,past_simple,A2.1,check,mcq,read,,more-1.csv:76,past_simple | A2.1 | mcq | Choose the correct option: Did you ___ the news last night? | see
 pst_negq,A2.1,past_simple,A2.1,check,mcq,read,,more-1.csv:78,past_simple | A2.1 | mcq | Choose the correct option: I ___ like the film. It was boring. | didn't
 pst_negq,A2.1,past_simple,A2.2,check,mcq,read,pa-A22-1a,built-in,past_simple | A2.2 | mcq | Where ___ you ___ last summer? | did ... go
@@ -676,6 +696,11 @@ pst_negq,A2.1,past_simple,A2.2,use,text,read,,a2-extras-1.csv:52,past_simple | A
 pst_negq,A2.1,past_simple,A2.2,check,order,read,,a2-extras-1.csv:53,past_simple | A2.2 | order | Put the words in order. | what did you do last weekend
 pst_negq,A2.1,past_simple,A2.2,check,mcq,read,,a2-extras-1.csv:54,past_simple | A2.2 | mcq | Which question is NOT correct? | Did you went to the gym?
 pst_negq,A2.1,past_simple,A2.2,use,text,read,,correct-mistake-1.csv:15,past_simple | A2.2 | text | Correct the mistake: I didn't saw your message until this morning. | 
+pst_negq,A2.1,have_past,A2.2,check,mcq,rule (new or changed task),,have-past-1.csv:9,have_past | A2.2 | mcq | Which sentence is NOT correct? | Did they had a big house?
+pst_negq,A2.1,have_past,A2.2,check,order,rule (new or changed task),,have-past-1.csv:10,have_past | A2.2 | order | Put the words in order to make a question. | did you have a good time at the party
+pst_negq,A2.1,have_past,A2.2,check,mcq,rule (new or changed task),,have-past-1.csv:11,"have_past | A2.2 | mcq | Choose the correct reply: 'Did you have a nice holiday?' | Yes, we did."
+pst_negq,A2.1,have_past,A2.2,use,gap,rule (new or changed task),,have-past-1.csv:12,"have_past | A2.2 | gap | A: ___ your parents ___ a TV when they were young? (have) B: Yes, they ___. | "
+pst_negq,A2.1,have_past,A2.2,use,gap,rule (new or changed task),,have-past-1.csv:13,have_past | A2.2 | gap | I ___ lunch yesterday because I ___ time. (not / have / not / have) | 
 pst_negq,A2.1,past_simple,A2.2,use,gap,read,,more-1.csv:83,past_simple | A2.2 | gap | She ___ the bus yesterday morning. (not / catch) | 
 pst_negq,A2.1,past_simple,A2.2,use,gap,read,,more-1.csv:84,past_simple | A2.2 | gap | Where ___ you ___ your holiday last year? (spend) | 
 pst_negq,A2.1,past_simple,A2.2,use,text,read,,more-1.csv:86,past_simple | A2.2 | text | Make a question with *Who*: You saw Tom yesterday. | 

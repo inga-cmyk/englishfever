@@ -186,3 +186,6 @@ import cards2_b1p  # noqa: E402   (B1 active or passive, 27 November)
 CARDS2.update(cards2_b1p.CARDS)
 import cards2_c1_art  # noqa: E402   (the four C1 article topics, 2 December)
 CARDS2.update(cards2_c1_art.CARDS)
+
+import cards2_m  # noqa: E402   (card watch audit additions, 12 December)
+cards2_m.merge(CARDS2)

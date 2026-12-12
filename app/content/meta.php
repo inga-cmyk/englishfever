@@ -348,6 +348,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "A: Are you tired? B: Yes, [[I'm]].",
        "A: Are you tired? B: Yes, [[I am]]."
+      ],
+      [
+       "He [[always loses]] his keys! (I'm annoyed)",
+       "He[['s always losing]] his keys!"
       ]
      ],
      "uses": [
@@ -400,6 +404,17 @@ return json_decode(<<<'EF_JSON_END'
        "tl": "future",
        "ex": [
         "I [[am meeting]] Anna at six tomorrow."
+       ]
+      },
+      {
+       "t": "Always + -ing: it annoys me",
+       "s": [
+        "always",
+        "constantly"
+       ],
+       "ex": [
+        "You[['re always leaving]] the door open!",
+        "She[['s constantly checking]] her phone."
        ]
       }
      ],
@@ -474,6 +489,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "A: Are you tired? B: Yes, [[I'm]].",
        "A: Are you tired? B: Yes, [[I am]]."
+      ],
+      [
+       "He [[always loses]] his keys! (I'm annoyed)",
+       "He[['s always losing]] his keys!"
       ]
      ],
      "uses": [
@@ -526,6 +545,17 @@ return json_decode(<<<'EF_JSON_END'
        "tl": "future",
        "ex": [
         "I [[am meeting]] Anna at six tomorrow."
+       ]
+      },
+      {
+       "t": "Always + -ing: tas kaitina",
+       "s": [
+        "always",
+        "constantly"
+       ],
+       "ex": [
+        "You[['re always leaving]] the door open!",
+        "She[['s constantly checking]] her phone."
        ]
       }
      ],
@@ -832,6 +862,17 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "It [[was raining]], and people [[were hurrying]] home."
        ]
+      },
+      {
+       "t": "A plan in the past",
+       "s": [
+        "was going to",
+        "were going to"
+       ],
+       "ex": [
+        "I [[was going to]] call you, but I forgot.",
+        "We [[were going to]] fly, but we took the train."
+       ]
       }
      ],
      "watch": [
@@ -929,6 +970,17 @@ return json_decode(<<<'EF_JSON_END'
        "t": "Stāsta fons",
        "ex": [
         "It [[was raining]], and people [[were hurrying]] home."
+       ]
+      },
+      {
+       "t": "Plāns pagātnē",
+       "s": [
+        "was going to",
+        "were going to"
+       ],
+       "ex": [
+        "I [[was going to]] call you, but I forgot.",
+        "We [[were going to]] fly, but we took the train."
        ]
       }
      ],
@@ -1641,6 +1693,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "It [[will raining]] tomorrow.",
        "It [[will rain]] tomorrow."
+      ],
+      [
+       "I'm [[about going]] out.",
+       "I'm [[about to go]] out."
       ]
      ],
      "uses": [
@@ -1677,6 +1733,26 @@ return json_decode(<<<'EF_JSON_END'
         "[[Shall]] we go?",
         "What [[shall]] we do tonight?",
         "✗ [[Will]] I open the window? (as an offer)"
+       ]
+      },
+      {
+       "t": "Won't = it refuses",
+       "s": [
+        "won't",
+        "wouldn't"
+       ],
+       "ex": [
+        "The car [[won't]] start.",
+        "He [[wouldn't]] listen to me."
+       ]
+      },
+      {
+       "t": "About to = very soon",
+       "s": [
+        "be about to"
+       ],
+       "ex": [
+        "Hurry! The train [['s about to]] leave."
        ]
       }
      ],
@@ -1746,6 +1822,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "It [[will raining]] tomorrow.",
        "It [[will rain]] tomorrow."
+      ],
+      [
+       "I'm [[about going]] out.",
+       "I'm [[about to go]] out."
       ]
      ],
      "uses": [
@@ -1782,6 +1862,26 @@ return json_decode(<<<'EF_JSON_END'
         "[[Shall]] we go?",
         "What [[shall]] we do tonight?",
         "✗ [[Will]] I open the window? (piedāvājot)"
+       ]
+      },
+      {
+       "t": "Won't = atsakās",
+       "s": [
+        "won't",
+        "wouldn't"
+       ],
+       "ex": [
+        "The car [[won't]] start.",
+        "He [[wouldn't]] listen to me."
+       ]
+      },
+      {
+       "t": "About to = tūlīt",
+       "s": [
+        "be about to"
+       ],
+       "ex": [
+        "Hurry! The train [['s about to]] leave."
        ]
       }
      ],
@@ -2776,6 +2876,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I [[must]] work late yesterday.",
        "I [[had to]] work late yesterday."
+      ],
+      [
+       "Next year I [[will must]] work on Saturdays.",
+       "Next year I [[will have to]] work on Saturdays."
       ]
      ],
      "uses": [
@@ -2804,6 +2908,17 @@ return json_decode(<<<'EF_JSON_END'
         "[[Could]] you help me, please? (you do it)",
         "[[May]] I come in? (I do it; *may* is more formal)",
         "Can I [[borrow]] your pen? = Can you [[lend]] me your pen?"
+       ]
+      },
+      {
+       "t": "Have to in the future",
+       "s": [
+        "will have to",
+        "might have to"
+       ],
+       "ex": [
+        "You[['ll have to]] wait ten minutes.",
+        "We [[might have to]] take a taxi."
        ]
       }
      ],
@@ -2873,6 +2988,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I [[must]] work late yesterday.",
        "I [[had to]] work late yesterday."
+      ],
+      [
+       "Next year I [[will must]] work on Saturdays.",
+       "Next year I [[will have to]] work on Saturdays."
       ]
      ],
      "uses": [
@@ -2901,6 +3020,17 @@ return json_decode(<<<'EF_JSON_END'
         "[[Could]] you help me, please? (to dara otrs)",
         "[[May]] I come in? (to daru es; *may* ir oficiālāk)",
         "Can I [[borrow]] your pen? = Can you [[lend]] me your pen?"
+       ]
+      },
+      {
+       "t": "Have to nākotnē",
+       "s": [
+        "will have to",
+        "might have to"
+       ],
+       "ex": [
+        "You[['ll have to]] wait ten minutes.",
+        "We [[might have to]] take a taxi."
        ]
       }
      ],
@@ -2992,6 +3122,14 @@ return json_decode(<<<'EF_JSON_END'
       [
        "It's [[the most good]] café in town.",
        "It's [[the best]] café in town."
+      ],
+      [
+       "Can you speak [[more slow]]?",
+       "Can you speak [[more slowly]]?"
+      ],
+      [
+       "He runs [[more fast]] than me.",
+       "He runs [[faster]] than me."
       ]
      ],
      "uses": [
@@ -3029,6 +3167,31 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "This one is [[much cheaper]].",
         "It's [[a bit colder]] today."
+       ]
+      },
+      {
+       "t": "How you do something",
+       "s": [
+        "more slowly",
+        "faster",
+        "better",
+        "worse"
+       ],
+       "ex": [
+        "Please drive [[more slowly]].",
+        "She sings [[better]] than her sister.",
+        "I played [[worse]] than last week."
+       ]
+      },
+      {
+       "t": "The same or different",
+       "s": [
+        "the same as",
+        "different from"
+       ],
+       "ex": [
+        "My bag is [[the same as]] yours.",
+        "This town is [[different from]] my town."
        ]
       }
      ],
@@ -3109,6 +3272,14 @@ return json_decode(<<<'EF_JSON_END'
       [
        "It's [[the most good]] café in town.",
        "It's [[the best]] café in town."
+      ],
+      [
+       "Can you speak [[more slow]]?",
+       "Can you speak [[more slowly]]?"
+      ],
+      [
+       "He runs [[more fast]] than me.",
+       "He runs [[faster]] than me."
       ]
      ],
      "uses": [
@@ -3146,6 +3317,31 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "This one is [[much cheaper]].",
         "It's [[a bit colder]] today."
+       ]
+      },
+      {
+       "t": "Kā kaut ko dara",
+       "s": [
+        "more slowly",
+        "faster",
+        "better",
+        "worse"
+       ],
+       "ex": [
+        "Please drive [[more slowly]].",
+        "She sings [[better]] than her sister.",
+        "I played [[worse]] than last week."
+       ]
+      },
+      {
+       "t": "Tāds pats vai citāds",
+       "s": [
+        "the same as",
+        "different from"
+       ],
+       "ex": [
+        "My bag is [[the same as]] yours.",
+        "This town is [[different from]] my town."
        ]
       }
      ],
@@ -3420,6 +3616,17 @@ return json_decode(<<<'EF_JSON_END'
         "[[Unless]] you hurry, you'll miss the bus.",
         "[[If]] you [[don't]] hurry, you'll miss the bus."
        ]
+      },
+      {
+       "t": "If or when?",
+       "s": [
+        "if",
+        "when"
+       ],
+       "ex": [
+        "[[If]] I see her, I'll tell her. (maybe)",
+        "[[When]] I get home, I'll call you. (I will get home)"
+       ]
       }
      ],
      "watch": [
@@ -3504,6 +3711,17 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "[[Unless]] you hurry, you'll miss the bus.",
         "[[If]] you [[don't]] hurry, you'll miss the bus."
+       ]
+      },
+      {
+       "t": "If vai when?",
+       "s": [
+        "if",
+        "when"
+       ],
+       "ex": [
+        "[[If]] I see her, I'll tell her. (varbūt)",
+        "[[When]] I get home, I'll call you. (noteikti būšu mājās)"
        ]
       }
      ],
@@ -5099,6 +5317,14 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I don't eat meat [[no more]].",
        "I [[no longer]] eat meat. / I don't eat meat [[any more]]."
+      ],
+      [
+       "I [[no more]] smoke.",
+       "I [[no longer]] smoke. / I don't smoke [[any more]]."
+      ],
+      [
+       "When I was a child, I [[would]] have a dog.",
+       "When I was a child, I [[used to]] have a dog."
       ]
      ],
      "uses": [
@@ -5138,6 +5364,28 @@ return json_decode(<<<'EF_JSON_END'
         "I [[no longer]] eat meat. (before the verb)",
         "I don't eat meat [[any more]]. (at the end, with *don't*)",
         "She is [[no longer]] my boss. (after *be*)"
+       ]
+      },
+      {
+       "t": "It isn't true now",
+       "s": [
+        "no longer",
+        "not … any more",
+        "not … any longer"
+       ],
+       "ex": [
+        "She [[no longer]] works here.",
+        "She doesn't work here [[any more]]."
+       ]
+      },
+      {
+       "t": "Would for old habits",
+       "s": [
+        "would + verb"
+       ],
+       "ex": [
+        "Every summer we [[would]] go to the sea. (an action, again and again)",
+        "We [[used to]] live by the sea. (a state: only *used to*)"
        ]
       }
      ],
@@ -5204,6 +5452,14 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I don't eat meat [[no more]].",
        "I [[no longer]] eat meat. / I don't eat meat [[any more]]."
+      ],
+      [
+       "I [[no more]] smoke.",
+       "I [[no longer]] smoke. / I don't smoke [[any more]]."
+      ],
+      [
+       "When I was a child, I [[would]] have a dog.",
+       "When I was a child, I [[used to]] have a dog."
       ]
      ],
      "uses": [
@@ -5243,6 +5499,28 @@ return json_decode(<<<'EF_JSON_END'
         "I [[no longer]] eat meat. (pirms darbības vārda)",
         "I don't eat meat [[any more]]. (beigās, ar *don't*)",
         "She is [[no longer]] my boss. (aiz *be*)"
+       ]
+      },
+      {
+       "t": "Tagad vairs nav",
+       "s": [
+        "no longer",
+        "not … any more",
+        "not … any longer"
+       ],
+       "ex": [
+        "She [[no longer]] works here.",
+        "She doesn't work here [[any more]]."
+       ]
+      },
+      {
+       "t": "Would seniem ieradumiem",
+       "s": [
+        "would + verb"
+       ],
+       "ex": [
+        "Every summer we [[would]] go to the sea. (darbība, atkal un atkal)",
+        "We [[used to]] live by the sea. (stāvoklis: tikai *used to*)"
        ]
       }
      ],
@@ -5310,6 +5588,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "[[Sun]] is hot today.",
        "[[The sun]] is hot today."
+      ],
+      [
+       "What [[nice day]]!",
+       "What [[a nice day]]!"
       ]
      ],
      "uses": [
@@ -5328,6 +5610,16 @@ return json_decode(<<<'EF_JSON_END'
        ],
        "ex": [
         "It's [[the]] best café in town."
+       ]
+      },
+      {
+       "t": "What a …!",
+       "s": [
+        "what a"
+       ],
+       "ex": [
+        "[[What a]] beautiful view!",
+        "[[What]] nice people! (more than one: no *a*)"
        ]
       }
      ],
@@ -5382,6 +5674,10 @@ return json_decode(<<<'EF_JSON_END'
        "[[Sun]] is hot today.",
        "[[The sun]] is hot today.",
        "Latviski \"saule\" bez artikula, angliski vienīgajam vajag *the*."
+      ],
+      [
+       "What [[nice day]]!",
+       "What [[a nice day]]!"
       ]
      ],
      "uses": [
@@ -5400,6 +5696,16 @@ return json_decode(<<<'EF_JSON_END'
        ],
        "ex": [
         "It's [[the]] best café in town."
+       ]
+      },
+      {
+       "t": "What a …!",
+       "s": [
+        "what a"
+       ],
+       "ex": [
+        "[[What a]] beautiful view!",
+        "[[What]] nice people! (daudzskaitlis: bez *a*)"
        ]
       }
      ],
@@ -5485,6 +5791,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "There aren't [[some]] eggs.",
        "There aren't [[any]] eggs."
+      ],
+      [
+       "Can I give you [[an advice]]?",
+       "Can I give you [[some advice]] / [[a piece of advice]]?"
       ]
      ],
      "uses": [
@@ -5521,6 +5831,17 @@ return json_decode(<<<'EF_JSON_END'
         "There's [[no]] milk. = There isn't [[any]] milk.",
         "How many came? [[None]].",
         "[[None of]] my friends came."
+       ]
+      },
+      {
+       "t": "Advice, luggage, information",
+       "s": [
+        "some advice",
+        "a piece of"
+       ],
+       "ex": [
+        "My [[luggage is]] still at the airport.",
+        "She gave me [[a piece of]] advice."
        ]
       }
      ],
@@ -5599,6 +5920,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "There aren't [[some]] eggs.",
        "There aren't [[any]] eggs."
+      ],
+      [
+       "Can I give you [[an advice]]?",
+       "Can I give you [[some advice]] / [[a piece of advice]]?"
       ]
      ],
      "uses": [
@@ -5635,6 +5960,17 @@ return json_decode(<<<'EF_JSON_END'
         "There's [[no]] milk. = There isn't [[any]] milk.",
         "How many came? [[None]].",
         "[[None of]] my friends came."
+       ]
+      },
+      {
+       "t": "Advice, luggage, information",
+       "s": [
+        "some advice",
+        "a piece of"
+       ],
+       "ex": [
+        "My [[luggage is]] still at the airport.",
+        "She gave me [[a piece of]] advice."
        ]
       }
      ],
@@ -6075,6 +6411,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "He went home, [[doesn't he]]?",
        "He went home, [[didn't he]]?"
+      ],
+      [
+       "Everybody came, [[didn't he]]?",
+       "Everybody came, [[didn't they]]?"
       ]
      ],
      "uses": [
@@ -6101,6 +6441,19 @@ return json_decode(<<<'EF_JSON_END'
         "I'm late, [[aren't I]]?",
         "Let's go, [[shall we]]?",
         "Close the door, [[will you]]?"
+       ]
+      },
+      {
+       "t": "Nothing, nobody, everybody",
+       "s": [
+        "nothing → it",
+        "nobody → they",
+        "everybody → they"
+       ],
+       "ex": [
+        "Nothing happened, [[did it]]?",
+        "Nobody called, [[did they]]?",
+        "Everybody enjoyed it, [[didn't they]]?"
        ]
       }
      ],
@@ -6165,6 +6518,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "He went home, [[doesn't he]]?",
        "He went home, [[didn't he]]?"
+      ],
+      [
+       "Everybody came, [[didn't he]]?",
+       "Everybody came, [[didn't they]]?"
       ]
      ],
      "uses": [
@@ -6191,6 +6548,19 @@ return json_decode(<<<'EF_JSON_END'
         "I'm late, [[aren't I]]?",
         "Let's go, [[shall we]]?",
         "Close the door, [[will you]]?"
+       ]
+      },
+      {
+       "t": "Nothing, nobody, everybody",
+       "s": [
+        "nothing → it",
+        "nobody → they",
+        "everybody → they"
+       ],
+       "ex": [
+        "Nothing happened, [[did it]]?",
+        "Nobody called, [[did they]]?",
+        "Everybody enjoyed it, [[didn't they]]?"
        ]
       }
      ],
@@ -6447,6 +6817,14 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I want [[that you come]].",
        "I want [[you to come]]."
+      ],
+      [
+       "The film [[made me to]] cry.",
+       "The film [[made me]] cry."
+      ],
+      [
+       "I look forward [[to see]] you.",
+       "I look forward [[to seeing]] you."
       ]
      ],
      "uses": [
@@ -6471,6 +6849,39 @@ return json_decode(<<<'EF_JSON_END'
         "[[Swimming]] is good for you.",
         "[[Learning]] a language takes time.",
         "Watching old films [[is]] relaxing. (one activity: *is*)"
+       ]
+      },
+      {
+       "t": "Go + activity",
+       "s": [
+        "go shopping",
+        "go for a walk",
+        "go to the gym",
+        "go home"
+       ],
+       "ex": [
+        "Let's [[go shopping]] on Saturday.",
+        "We [[went for a walk]] after dinner."
+       ]
+      },
+      {
+       "t": "Let and make + person + verb",
+       "s": [
+        "let me",
+        "make him"
+       ],
+       "ex": [
+        "My parents [[let me stay]] up late.",
+        "The film [[made me laugh]]."
+       ]
+      },
+      {
+       "t": "Look forward to + -ing",
+       "s": [
+        "look forward to"
+       ],
+       "ex": [
+        "I'm looking forward [[to seeing]] you."
        ]
       }
      ],
@@ -6536,6 +6947,14 @@ return json_decode(<<<'EF_JSON_END'
        "I want [[that you come]].",
        "I want [[you to come]].",
        "Latviski \"gribu, lai tu atnāc\", tāpēc rodas *that*."
+      ],
+      [
+       "The film [[made me to]] cry.",
+       "The film [[made me]] cry."
+      ],
+      [
+       "I look forward [[to see]] you.",
+       "I look forward [[to seeing]] you."
       ]
      ],
      "uses": [
@@ -6560,6 +6979,39 @@ return json_decode(<<<'EF_JSON_END'
         "[[Swimming]] is good for you.",
         "[[Learning]] a language takes time.",
         "Watching old films [[is]] relaxing. (viena darbība: *is*)"
+       ]
+      },
+      {
+       "t": "Go + nodarbe",
+       "s": [
+        "go shopping",
+        "go for a walk",
+        "go to the gym",
+        "go home"
+       ],
+       "ex": [
+        "Let's [[go shopping]] on Saturday.",
+        "We [[went for a walk]] after dinner."
+       ]
+      },
+      {
+       "t": "Let un make + cilvēks + darbības vārds",
+       "s": [
+        "let me",
+        "make him"
+       ],
+       "ex": [
+        "My parents [[let me stay]] up late.",
+        "The film [[made me laugh]]."
+       ]
+      },
+      {
+       "t": "Look forward to + -ing",
+       "s": [
+        "look forward to"
+       ],
+       "ex": [
+        "I'm looking forward [[to seeing]] you."
        ]
       }
      ],
@@ -6662,6 +7114,16 @@ return json_decode(<<<'EF_JSON_END'
         "You [[shouldn't have shouted]]. (you did, and it was wrong)",
         "We [[could have won]]. (it was possible, but it didn't happen)"
        ]
+      },
+      {
+       "t": "Needn't have: you did it, but it wasn't needed",
+       "s": [
+        "needn't have"
+       ],
+       "ex": [
+        "You [[needn't have]] brought food. We had plenty. (you brought it)",
+        "I [[didn't need to]] cook, so I didn't. (no cooking)"
+       ]
       }
      ],
      "watch": [
@@ -6753,6 +7215,16 @@ return json_decode(<<<'EF_JSON_END'
         "You [[should have told]] me. (tā būtu bijis pareizi, bet tu to neizdarīji)",
         "You [[shouldn't have shouted]]. (tu to izdarīji, un tas bija nepareizi)",
         "We [[could have won]]. (tas bija iespējams, bet nenotika)"
+       ]
+      },
+      {
+       "t": "Needn't have: izdarīji, bet nevajadzēja",
+       "s": [
+        "needn't have"
+       ],
+       "ex": [
+        "You [[needn't have]] brought food. We had plenty. (atnesi)",
+        "I [[didn't need to]] cook, so I didn't. (negatavoju)"
        ]
       }
      ],
@@ -7199,6 +7671,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I bought a present [[to]] my sister.",
        "I bought a present [[for]] my sister."
+      ],
+      [
+       "Can you [[borrow]] me your pen?",
+       "Can you [[lend]] me your pen? / Can I [[borrow]] your pen?"
       ]
      ],
      "uses": [
@@ -7276,6 +7752,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I bought a present [[to]] my sister.",
        "I bought a present [[for]] my sister."
+      ],
+      [
+       "Can you [[borrow]] me your pen?",
+       "Can you [[lend]] me your pen? / Can I [[borrow]] your pen?"
       ]
      ],
      "uses": [
@@ -7715,6 +8195,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "I [[very]] like it.",
        "I like it [[very much]]."
+      ],
+      [
+       "I can [[hard]] hear you.",
+       "I can [[hardly]] hear you."
       ]
      ],
      "uses": [
@@ -7756,6 +8240,18 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "The view was [[absolutely]] amazing.",
         "✗ The view was [[very]] amazing."
+       ]
+      },
+      {
+       "t": "Hardly, lately: a new meaning",
+       "s": [
+        "hardly",
+        "lately"
+       ],
+       "ex": [
+        "I can [[hardly]] hear you. (almost not)",
+        "I've been tired [[lately]]. (recently)",
+        "She works [[hard]]. He came home [[late]]."
        ]
       }
      ],
@@ -7819,6 +8315,10 @@ return json_decode(<<<'EF_JSON_END'
        "I [[very]] like it.",
        "I like it [[very much]].",
        "Latviski \"ļoti patīk\", bet angliski *very* viens pats nevar aprakstīt darbības vārdu: *very much* ir teikuma beigās."
+      ],
+      [
+       "I can [[hard]] hear you.",
+       "I can [[hardly]] hear you."
       ]
      ],
      "uses": [
@@ -7860,6 +8360,18 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "The view was [[absolutely]] amazing.",
         "✗ The view was [[very]] amazing."
+       ]
+      },
+      {
+       "t": "Hardly, lately: cita nozīme",
+       "s": [
+        "hardly",
+        "lately"
+       ],
+       "ex": [
+        "I can [[hardly]] hear you. (gandrīz nedzirdu)",
+        "I've been tired [[lately]]. (pēdējā laikā)",
+        "She works [[hard]]. He came home [[late]]."
        ]
       }
      ],
@@ -8146,6 +8658,18 @@ return json_decode(<<<'EF_JSON_END'
         "Let's go [[somewhere quiet]].",
         "There's [[nothing interesting]] on TV."
        ]
+      },
+      {
+       "t": "Somebody … their",
+       "s": [
+        "somebody",
+        "everybody",
+        "their"
+       ],
+       "ex": [
+        "Somebody left [[their]] umbrella here.",
+        "Everybody brought [[their]] own food."
+       ]
       }
      ],
      "watch": [
@@ -8247,6 +8771,18 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "Let's go [[somewhere quiet]].",
         "There's [[nothing interesting]] on TV."
+       ]
+      },
+      {
+       "t": "Somebody … their",
+       "s": [
+        "somebody",
+        "everybody",
+        "their"
+       ],
+       "ex": [
+        "Somebody left [[their]] umbrella here.",
+        "Everybody brought [[their]] own food."
        ]
       }
      ],
@@ -8491,6 +9027,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "Tom and Anna [[lives]] here.",
        "Tom and Anna [[live]] here."
+      ],
+      [
+       "The police [[is]] here.",
+       "The police [[are]] here."
       ]
      ],
      "uses": [
@@ -8522,6 +9062,17 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "One of my friends [[lives]] in Oslo.",
         "The people in this office [[are]] nice."
+       ]
+      },
+      {
+       "t": "People, police, children",
+       "s": [
+        "people are",
+        "the police are"
+       ],
+       "ex": [
+        "The [[people are]] friendly.",
+        "The [[police are]] looking for him."
        ]
       }
      ],
@@ -8593,6 +9144,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "Tom and Anna [[lives]] here.",
        "Tom and Anna [[live]] here."
+      ],
+      [
+       "The police [[is]] here.",
+       "The police [[are]] here."
       ]
      ],
      "uses": [
@@ -8624,6 +9179,17 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "One of my friends [[lives]] in Oslo.",
         "The people in this office [[are]] nice."
+       ]
+      },
+      {
+       "t": "People, police, children",
+       "s": [
+        "people are",
+        "the police are"
+       ],
+       "ex": [
+        "The [[people are]] friendly.",
+        "The [[police are]] looking for him."
        ]
       }
      ],
@@ -8744,6 +9310,16 @@ return json_decode(<<<'EF_JSON_END'
         "My jeans [[are]] new.",
         "Where [[are]] my glasses?"
        ]
+      },
+      {
+       "t": "Jeans, trousers, glasses",
+       "s": [
+        "a pair of"
+       ],
+       "ex": [
+        "My [[jeans are]] new.",
+        "I bought [[a pair of]] jeans."
+       ]
       }
      ],
      "watch": [
@@ -8852,6 +9428,16 @@ return json_decode(<<<'EF_JSON_END'
         "My jeans [[are]] new.",
         "Where [[are]] my glasses?"
        ]
+      },
+      {
+       "t": "Jeans, trousers, glasses",
+       "s": [
+        "a pair of"
+       ],
+       "ex": [
+        "My [[jeans are]] new.",
+        "I bought [[a pair of]] jeans."
+       ]
       }
      ],
      "watch": [
@@ -8934,6 +9520,10 @@ return json_decode(<<<'EF_JSON_END'
       [
        "We arrived [[to]] Riga.",
        "We arrived [[in]] Riga."
+      ],
+      [
+       "I go to work [[by my car]].",
+       "I go to work [[by car]]."
       ]
      ],
      "uses": [
@@ -8941,6 +9531,18 @@ return json_decode(<<<'EF_JSON_END'
        "t": "Ask yourself: a clock time, a day or a longer period? A point, a surface or inside?",
        "ex": [
         "I start work [[at]] 9 [[on]] Mondays, but [[in]] summer I work from home."
+       ]
+      },
+      {
+       "t": "By car, on foot",
+       "s": [
+        "by car",
+        "by bus",
+        "on foot"
+       ],
+       "ex": [
+        "I go to work [[by bus]].",
+        "We came [[on foot]]."
        ]
       }
      ],
@@ -9014,6 +9616,10 @@ return json_decode(<<<'EF_JSON_END'
        "We arrived [[to]] Riga.",
        "We arrived [[in]] Riga.",
        "Latviski \"atbraucām uz Rīgu\", tāpēc rodas *to*."
+      ],
+      [
+       "I go to work [[by my car]].",
+       "I go to work [[by car]]."
       ]
      ],
      "uses": [
@@ -9021,6 +9627,18 @@ return json_decode(<<<'EF_JSON_END'
        "t": "Pajautā sev: pulksteņa laiks, diena vai ilgāks laiks? Punkts, virsma vai iekšā?",
        "ex": [
         "I start work [[at]] 9 [[on]] Mondays, but [[in]] summer I work from home."
+       ]
+      },
+      {
+       "t": "By car, on foot",
+       "s": [
+        "by car",
+        "by bus",
+        "on foot"
+       ],
+       "ex": [
+        "I go to work [[by bus]].",
+        "We came [[on foot]]."
        ]
       }
      ],
@@ -12347,6 +12965,17 @@ return json_decode(<<<'EF_JSON_END'
         "I'm wondering if"
        ],
        "t": "News we have heard, and polite requests"
+      },
+      {
+       "t": "Appear, expect: two meanings",
+       "s": [
+        "appear",
+        "expect"
+       ],
+       "ex": [
+        "He [[appears]] tired. (seems) / He[['s appearing]] in a new play. (is on stage)",
+        "I [[expect]] it will rain. (think) / She[['s expecting]] a baby."
+       ]
       }
      ],
      "watch": [
@@ -12454,6 +13083,17 @@ return json_decode(<<<'EF_JSON_END'
         "I'm wondering if"
        ],
        "t": "Dzirdēta ziņa un pieklājīgs lūgums"
+      },
+      {
+       "t": "Appear, expect: divas nozīmes",
+       "s": [
+        "appear",
+        "expect"
+       ],
+       "ex": [
+        "He [[appears]] tired. (izskatās) / He[['s appearing]] in a new play. (spēlē izrādē)",
+        "I [[expect]] it will rain. (domāju) / She[['s expecting]] a baby. (gaida bērnu)"
+       ]
       }
      ],
      "watch": [
@@ -12558,6 +13198,16 @@ return json_decode(<<<'EF_JSON_END'
         "had planned"
        ],
        "t": "Plans and hopes that came to nothing"
+      },
+      {
+       "t": "I wish about the past",
+       "s": [
+        "I wish + had"
+       ],
+       "ex": [
+        "I wish I [[had studied]] harder at school.",
+        "She wishes she [[hadn't said]] that."
+       ]
       }
      ],
      "watch": [
@@ -12648,6 +13298,16 @@ return json_decode(<<<'EF_JSON_END'
         "had planned"
        ],
        "t": "Plāni un cerības, kas nepiepildījās"
+      },
+      {
+       "t": "I wish par pagātni",
+       "s": [
+        "I wish + had"
+       ],
+       "ex": [
+        "I wish I [[had studied]] harder at school.",
+        "She wishes she [[hadn't said]] that."
+       ]
       }
      ],
      "watch": [
@@ -13355,6 +14015,18 @@ return json_decode(<<<'EF_JSON_END'
         "I'd sooner"
        ],
        "t": "Preferences about other people: now and in the past"
+      },
+      {
+       "t": "Fixed phrases",
+       "s": [
+        "so be it",
+        "be that as it may",
+        "come what may"
+       ],
+       "ex": [
+        "If they want to leave, [[so be it]].",
+        "[[Come what may]], we'll finish on time."
+       ]
       }
      ],
      "watch": [
@@ -13445,6 +14117,18 @@ return json_decode(<<<'EF_JSON_END'
         "I'd sooner"
        ],
        "t": "Ko gribam no cita cilvēka: tagad un pagātnē"
+      },
+      {
+       "t": "Nemainīgas frāzes",
+       "s": [
+        "so be it",
+        "be that as it may",
+        "come what may"
+       ],
+       "ex": [
+        "If they want to leave, [[so be it]].",
+        "[[Come what may]], we'll finish on time."
+       ]
       }
      ],
      "watch": [
@@ -13935,6 +14619,18 @@ return json_decode(<<<'EF_JSON_END'
         "without (= not doing)"
        ],
        "t": "*on, by, without* + *-ing*"
+      },
+      {
+       "t": "Comment phrases",
+       "s": [
+        "judging by",
+        "generally speaking",
+        "considering"
+       ],
+       "ex": [
+        "[[Judging by]] his face, he wasn't happy.",
+        "[[Generally speaking]], people liked it."
+       ]
       }
      ],
      "watch": [
@@ -14038,6 +14734,18 @@ return json_decode(<<<'EF_JSON_END'
         "without (= nedarot)"
        ],
        "t": "*on, by, without* + *-ing*"
+      },
+      {
+       "t": "Komentāra frāzes",
+       "s": [
+        "judging by",
+        "generally speaking",
+        "considering"
+       ],
+       "ex": [
+        "[[Judging by]] his face, he wasn't happy.",
+        "[[Generally speaking]], people liked it."
+       ]
       }
      ],
      "watch": [
@@ -15160,6 +15868,17 @@ return json_decode(<<<'EF_JSON_END'
         "all week"
        ],
        "t": "The whole time: *all* + no article"
+      },
+      {
+       "t": "New Year",
+       "s": [
+        "at New Year",
+        "in the New Year"
+       ],
+       "ex": [
+        "We met [[at New Year]]. (the holiday)",
+        "Prices will rise [[in the New Year]]. (early next year)"
+       ]
       }
      ],
      "watch": [
@@ -15249,6 +15968,17 @@ return json_decode(<<<'EF_JSON_END'
         "all week"
        ],
        "t": "Viss laiks: *all* + bez artikula"
+      },
+      {
+       "t": "New Year",
+       "s": [
+        "at New Year",
+        "in the New Year"
+       ],
+       "ex": [
+        "We met [[at New Year]]. (svētkos)",
+        "Prices will rise [[in the New Year]]. (nākamā gada sākumā)"
+       ]
       }
      ],
      "watch": [

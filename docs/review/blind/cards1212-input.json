@@ -1,0 +1,840 @@
+{
+ "used_to": {
+  "mistakes": [
+   [
+    "I [[no more]] smoke.",
+    "I [[no longer]] smoke. / I don't smoke [[any more]]."
+   ],
+   [
+    "When I was a child, I [[would]] have a dog.",
+    "When I was a child, I [[used to]] have a dog."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "It isn't true now",
+    "s": [
+     "no longer",
+     "not … any more",
+     "not … any longer"
+    ],
+    "ex": [
+     "She [[no longer]] works here.",
+     "She doesn't work here [[any more]]."
+    ]
+   },
+   {
+    "t": "Would for old habits",
+    "s": [
+     "would + verb"
+    ],
+    "ex": [
+     "Every summer we [[would]] go to the sea. (an action, again and again)",
+     "We [[used to]] live by the sea. (a state: only *used to*)"
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Tagad vairs nav",
+    "s": [
+     "no longer",
+     "not … any more",
+     "not … any longer"
+    ],
+    "ex": [
+     "She [[no longer]] works here.",
+     "She doesn't work here [[any more]]."
+    ]
+   },
+   {
+    "t": "Would seniem ieradumiem",
+    "s": [
+     "would + verb"
+    ],
+    "ex": [
+     "Every summer we [[would]] go to the sea. (darbība, atkal un atkal)",
+     "We [[used to]] live by the sea. (stāvoklis: tikai *used to*)"
+    ]
+   }
+  ]
+ },
+ "present_continuous": {
+  "mistakes": [
+   [
+    "He [[always loses]] his keys! (I'm annoyed)",
+    "He[['s always losing]] his keys!"
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "Always + -ing: it annoys me",
+    "s": [
+     "always",
+     "constantly"
+    ],
+    "ex": [
+     "You[['re always leaving]] the door open!",
+     "She[['s constantly checking]] her phone."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Always + -ing: tas kaitina",
+    "s": [
+     "always",
+     "constantly"
+    ],
+    "ex": [
+     "You[['re always leaving]] the door open!",
+     "She[['s constantly checking]] her phone."
+    ]
+   }
+  ]
+ },
+ "comparison": {
+  "mistakes": [
+   [
+    "Can you speak [[more slow]]?",
+    "Can you speak [[more slowly]]?"
+   ],
+   [
+    "He runs [[more fast]] than me.",
+    "He runs [[faster]] than me."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "How you do something",
+    "s": [
+     "more slowly",
+     "faster",
+     "better",
+     "worse"
+    ],
+    "ex": [
+     "Please drive [[more slowly]].",
+     "She sings [[better]] than her sister.",
+     "I played [[worse]] than last week."
+    ]
+   },
+   {
+    "t": "The same or different",
+    "s": [
+     "the same as",
+     "different from"
+    ],
+    "ex": [
+     "My bag is [[the same as]] yours.",
+     "This town is [[different from]] my town."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Kā kaut ko dara",
+    "s": [
+     "more slowly",
+     "faster",
+     "better",
+     "worse"
+    ],
+    "ex": [
+     "Please drive [[more slowly]].",
+     "She sings [[better]] than her sister.",
+     "I played [[worse]] than last week."
+    ]
+   },
+   {
+    "t": "Tāds pats vai citāds",
+    "s": [
+     "the same as",
+     "different from"
+    ],
+    "ex": [
+     "My bag is [[the same as]] yours.",
+     "This town is [[different from]] my town."
+    ]
+   }
+  ]
+ },
+ "modal_verbs": {
+  "mistakes": [
+   [
+    "Next year I [[will must]] work on Saturdays.",
+    "Next year I [[will have to]] work on Saturdays."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "Have to in the future",
+    "s": [
+     "will have to",
+     "might have to"
+    ],
+    "ex": [
+     "You[['ll have to]] wait ten minutes.",
+     "We [[might have to]] take a taxi."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Have to nākotnē",
+    "s": [
+     "will have to",
+     "might have to"
+    ],
+    "ex": [
+     "You[['ll have to]] wait ten minutes.",
+     "We [[might have to]] take a taxi."
+    ]
+   }
+  ]
+ },
+ "verb_patterns": {
+  "mistakes": [
+   [
+    "The film [[made me to]] cry.",
+    "The film [[made me]] cry."
+   ],
+   [
+    "I look forward [[to see]] you.",
+    "I look forward [[to seeing]] you."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "Go + activity",
+    "s": [
+     "go shopping",
+     "go for a walk",
+     "go to the gym",
+     "go home"
+    ],
+    "ex": [
+     "Let's [[go shopping]] on Saturday.",
+     "We [[went for a walk]] after dinner."
+    ]
+   },
+   {
+    "t": "Let and make + person + verb",
+    "s": [
+     "let me",
+     "make him"
+    ],
+    "ex": [
+     "My parents [[let me stay]] up late.",
+     "The film [[made me laugh]]."
+    ]
+   },
+   {
+    "t": "Look forward to + -ing",
+    "s": [
+     "look forward to"
+    ],
+    "ex": [
+     "I'm looking forward [[to seeing]] you."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Go + nodarbe",
+    "s": [
+     "go shopping",
+     "go for a walk",
+     "go to the gym",
+     "go home"
+    ],
+    "ex": [
+     "Let's [[go shopping]] on Saturday.",
+     "We [[went for a walk]] after dinner."
+    ]
+   },
+   {
+    "t": "Let un make + cilvēks + darbības vārds",
+    "s": [
+     "let me",
+     "make him"
+    ],
+    "ex": [
+     "My parents [[let me stay]] up late.",
+     "The film [[made me laugh]]."
+    ]
+   },
+   {
+    "t": "Look forward to + -ing",
+    "s": [
+     "look forward to"
+    ],
+    "ex": [
+     "I'm looking forward [[to seeing]] you."
+    ]
+   }
+  ]
+ },
+ "past_continuous": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "A plan in the past",
+    "s": [
+     "was going to",
+     "were going to"
+    ],
+    "ex": [
+     "I [[was going to]] call you, but I forgot.",
+     "We [[were going to]] fly, but we took the train."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Plāns pagātnē",
+    "s": [
+     "was going to",
+     "were going to"
+    ],
+    "ex": [
+     "I [[was going to]] call you, but I forgot.",
+     "We [[were going to]] fly, but we took the train."
+    ]
+   }
+  ]
+ },
+ "future": {
+  "mistakes": [
+   [
+    "I'm [[about going]] out.",
+    "I'm [[about to go]] out."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "Won't = it refuses",
+    "s": [
+     "won't",
+     "wouldn't"
+    ],
+    "ex": [
+     "The car [[won't]] start.",
+     "He [[wouldn't]] listen to me."
+    ]
+   },
+   {
+    "t": "About to = very soon",
+    "s": [
+     "be about to"
+    ],
+    "ex": [
+     "Hurry! The train [['s about to]] leave."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Won't = atsakās",
+    "s": [
+     "won't",
+     "wouldn't"
+    ],
+    "ex": [
+     "The car [[won't]] start.",
+     "He [[wouldn't]] listen to me."
+    ]
+   },
+   {
+    "t": "About to = tūlīt",
+    "s": [
+     "be about to"
+    ],
+    "ex": [
+     "Hurry! The train [['s about to]] leave."
+    ]
+   }
+  ]
+ },
+ "adverbs": {
+  "mistakes": [
+   [
+    "I can [[hard]] hear you.",
+    "I can [[hardly]] hear you."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "Hardly, lately: a new meaning",
+    "s": [
+     "hardly",
+     "lately"
+    ],
+    "ex": [
+     "I can [[hardly]] hear you. (almost not)",
+     "I've been tired [[lately]]. (recently)",
+     "She works [[hard]]. He came home [[late]]."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Hardly, lately: cita nozīme",
+    "s": [
+     "hardly",
+     "lately"
+    ],
+    "ex": [
+     "I can [[hardly]] hear you. (gandrīz nedzirdu)",
+     "I've been tired [[lately]]. (pēdējā laikā)",
+     "She works [[hard]]. He came home [[late]]."
+    ]
+   }
+  ]
+ },
+ "quantity": {
+  "mistakes": [
+   [
+    "Can I give you [[an advice]]?",
+    "Can I give you [[some advice]] / [[a piece of advice]]?"
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "Advice, luggage, information",
+    "s": [
+     "some advice",
+     "a piece of"
+    ],
+    "ex": [
+     "My [[luggage is]] still at the airport.",
+     "She gave me [[a piece of]] advice."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Advice, luggage, information",
+    "s": [
+     "some advice",
+     "a piece of"
+    ],
+    "ex": [
+     "My [[luggage is]] still at the airport.",
+     "She gave me [[a piece of]] advice."
+    ]
+   }
+  ]
+ },
+ "cond_first": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "If or when?",
+    "s": [
+     "if",
+     "when"
+    ],
+    "ex": [
+     "[[If]] I see her, I'll tell her. (maybe)",
+     "[[When]] I get home, I'll call you. (I will get home)"
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "If vai when?",
+    "s": [
+     "if",
+     "when"
+    ],
+    "ex": [
+     "[[If]] I see her, I'll tell her. (varbūt)",
+     "[[When]] I get home, I'll call you. (noteikti būšu mājās)"
+    ]
+   }
+  ]
+ },
+ "question_tags": {
+  "mistakes": [
+   [
+    "Everybody came, [[didn't he]]?",
+    "Everybody came, [[didn't they]]?"
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "Nothing, nobody, everybody",
+    "s": [
+     "nothing → it",
+     "nobody → they",
+     "everybody → they"
+    ],
+    "ex": [
+     "Nothing happened, [[did it]]?",
+     "Nobody called, [[did they]]?",
+     "Everybody enjoyed it, [[didn't they]]?"
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Nothing, nobody, everybody",
+    "s": [
+     "nothing → it",
+     "nobody → they",
+     "everybody → they"
+    ],
+    "ex": [
+     "Nothing happened, [[did it]]?",
+     "Nobody called, [[did they]]?",
+     "Everybody enjoyed it, [[didn't they]]?"
+    ]
+   }
+  ]
+ },
+ "more_modals": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "Needn't have: you did it, but it wasn't needed",
+    "s": [
+     "needn't have"
+    ],
+    "ex": [
+     "You [[needn't have]] brought food. We had plenty. (you brought it)",
+     "I [[didn't need to]] cook, so I didn't. (no cooking)"
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Needn't have: izdarīji, bet nevajadzēja",
+    "s": [
+     "needn't have"
+    ],
+    "ex": [
+     "You [[needn't have]] brought food. We had plenty. (atnesi)",
+     "I [[didn't need to]] cook, so I didn't. (negatavoju)"
+    ]
+   }
+  ]
+ },
+ "adv_past": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "I wish about the past",
+    "s": [
+     "I wish + had"
+    ],
+    "ex": [
+     "I wish I [[had studied]] harder at school.",
+     "She wishes she [[hadn't said]] that."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "I wish par pagātni",
+    "s": [
+     "I wish + had"
+    ],
+    "ex": [
+     "I wish I [[had studied]] harder at school.",
+     "She wishes she [[hadn't said]] that."
+    ]
+   }
+  ]
+ },
+ "two_objects": {
+  "mistakes": [
+   [
+    "Can you [[borrow]] me your pen?",
+    "Can you [[lend]] me your pen? / Can I [[borrow]] your pen?"
+   ]
+  ],
+  "en_uses": [],
+  "lv_uses": []
+ },
+ "prep_time_place": {
+  "mistakes": [
+   [
+    "I go to work [[by my car]].",
+    "I go to work [[by car]]."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "By car, on foot",
+    "s": [
+     "by car",
+     "by bus",
+     "on foot"
+    ],
+    "ex": [
+     "I go to work [[by bus]].",
+     "We came [[on foot]]."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "By car, on foot",
+    "s": [
+     "by car",
+     "by bus",
+     "on foot"
+    ],
+    "ex": [
+     "I go to work [[by bus]].",
+     "We came [[on foot]]."
+    ]
+   }
+  ]
+ },
+ "irregular_plurals": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "Jeans, trousers, glasses",
+    "s": [
+     "a pair of"
+    ],
+    "ex": [
+     "My [[jeans are]] new.",
+     "I bought [[a pair of]] jeans."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Jeans, trousers, glasses",
+    "s": [
+     "a pair of"
+    ],
+    "ex": [
+     "My [[jeans are]] new.",
+     "I bought [[a pair of]] jeans."
+    ]
+   }
+  ]
+ },
+ "articles": {
+  "mistakes": [
+   [
+    "What [[nice day]]!",
+    "What [[a nice day]]!"
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "What a …!",
+    "s": [
+     "what a"
+    ],
+    "ex": [
+     "[[What a]] beautiful view!",
+     "[[What]] nice people! (more than one: no *a*)"
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "What a …!",
+    "s": [
+     "what a"
+    ],
+    "ex": [
+     "[[What a]] beautiful view!",
+     "[[What]] nice people! (daudzskaitlis: bez *a*)"
+    ]
+   }
+  ]
+ },
+ "indefinite_pronouns": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "Somebody … their",
+    "s": [
+     "somebody",
+     "everybody",
+     "their"
+    ],
+    "ex": [
+     "Somebody left [[their]] umbrella here.",
+     "Everybody brought [[their]] own food."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Somebody … their",
+    "s": [
+     "somebody",
+     "everybody",
+     "their"
+    ],
+    "ex": [
+     "Somebody left [[their]] umbrella here.",
+     "Everybody brought [[their]] own food."
+    ]
+   }
+  ]
+ },
+ "adv_present": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "Appear, expect: two meanings",
+    "s": [
+     "appear",
+     "expect"
+    ],
+    "ex": [
+     "He [[appears]] tired. (seems) / He[['s appearing]] in a new play. (is on stage)",
+     "I [[expect]] it will rain. (think) / She[['s expecting]] a baby."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Appear, expect: divas nozīmes",
+    "s": [
+     "appear",
+     "expect"
+    ],
+    "ex": [
+     "He [[appears]] tired. (izskatās) / He[['s appearing]] in a new play. (spēlē izrādē)",
+     "I [[expect]] it will rain. (domāju) / She[['s expecting]] a baby. (gaida bērnu)"
+    ]
+   }
+  ]
+ },
+ "agreement": {
+  "mistakes": [
+   [
+    "The police [[is]] here.",
+    "The police [[are]] here."
+   ]
+  ],
+  "en_uses": [
+   {
+    "t": "People, police, children",
+    "s": [
+     "people are",
+     "the police are"
+    ],
+    "ex": [
+     "The [[people are]] friendly.",
+     "The [[police are]] looking for him."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "People, police, children",
+    "s": [
+     "people are",
+     "the police are"
+    ],
+    "ex": [
+     "The [[people are]] friendly.",
+     "The [[police are]] looking for him."
+    ]
+   }
+  ]
+ },
+ "adv_subj": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "Fixed phrases",
+    "s": [
+     "so be it",
+     "be that as it may",
+     "come what may"
+    ],
+    "ex": [
+     "If they want to leave, [[so be it]].",
+     "[[Come what may]], we'll finish on time."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Nemainīgas frāzes",
+    "s": [
+     "so be it",
+     "be that as it may",
+     "come what may"
+    ],
+    "ex": [
+     "If they want to leave, [[so be it]].",
+     "[[Come what may]], we'll finish on time."
+    ]
+   }
+  ]
+ },
+ "adv_part": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "Comment phrases",
+    "s": [
+     "judging by",
+     "generally speaking",
+     "considering"
+    ],
+    "ex": [
+     "[[Judging by]] his face, he wasn't happy.",
+     "[[Generally speaking]], people liked it."
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "Komentāra frāzes",
+    "s": [
+     "judging by",
+     "generally speaking",
+     "considering"
+    ],
+    "ex": [
+     "[[Judging by]] his face, he wasn't happy.",
+     "[[Generally speaking]], people liked it."
+    ]
+   }
+  ]
+ },
+ "adv_art_time": {
+  "mistakes": [],
+  "en_uses": [
+   {
+    "t": "New Year",
+    "s": [
+     "at New Year",
+     "in the New Year"
+    ],
+    "ex": [
+     "We met [[at New Year]]. (the holiday)",
+     "Prices will rise [[in the New Year]]. (early next year)"
+    ]
+   }
+  ],
+  "lv_uses": [
+   {
+    "t": "New Year",
+    "s": [
+     "at New Year",
+     "in the New Year"
+    ],
+    "ex": [
+     "We met [[at New Year]]. (svētkos)",
+     "Prices will rise [[in the New Year]]. (nākamā gada sākumā)"
+    ]
+   }
+  ]
+ }
+}

@@ -203,7 +203,7 @@ final class Stats
         foreach (Db::all('SELECT day, seconds, answers, xp FROM activity WHERE user_id = ? AND day >= ?', [$uid, self::dayOffset(-6)]) as $r) $rows[$r['day']] = $r;
         for ($i = 6; $i >= 0; $i--) {
             $d = self::dayOffset(-$i);
-            $week[] = ['day' => $d, 'seconds' => (int) ($rows[$d]['seconds'] ?? 0), 'answers' => (int) ($rows[$d]['answers'] ?? 0)];
+            $week[] = ['day' => $d, 'seconds' => (int) ($rows[$d]['seconds'] ?? 0), 'answers' => (int) ($rows[$d]['answers'] ?? 0), 'xp' => (int) ($rows[$d]['xp'] ?? 0)];
         }
         $placement = null;
         $pr = Db::one("SELECT state, ended_at FROM psessions WHERE user_id = ? AND mode = 'placement' AND ended_at IS NOT NULL ORDER BY id DESC LIMIT 1", [$uid]);
@@ -217,6 +217,8 @@ final class Stats
                 'accuracy' => $acc['n'] ? round(100 * $acc['c'] / $acc['n']) : null],
             'streak' => self::streak($uid),
             'week' => $week,
+            // start times (unix) of practice sessions in the last 28 days: Home works out the favourite hour in the learner's own time zone (teacher, 12 December)
+            'starts' => array_map('intval', array_column(Db::all("SELECT started_at FROM psessions WHERE user_id = ? AND mode <> 'placement' AND started_at >= ? ORDER BY id DESC LIMIT 60", [$uid, time() - 28 * 86400]), 'started_at')),
             'skills' => self::skillRows($uid),
             'bloom' => self::bloomRows($uid),
             'cats' => Content::catCounts(Db::all('SELECT item_id, correct FROM attempts WHERE user_id = ? ORDER BY id DESC LIMIT 2000', [$uid])),   // three kinds of task for the learner

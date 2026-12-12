@@ -406,11 +406,11 @@
   }
   /** "Remind me every day" (teacher, 3 November): a daily event in the learner's own calendar at a time they choose.
       Nothing is stored or sent: the calendar file is made in the browser (Apple / Outlook), or Google Calendar opens with the event filled in. */
-  function reminderCard() {
+  function reminderCard(preset, direct) {
     var card = h('div', { class: 'card pad-s remind', style: 'margin-bottom:16px' });
     var now = new Date(); now.setMinutes(now.getMinutes() < 30 ? 30 : 60, 0, 0);
     var two = function (n) { return (n < 10 ? '0' : '') + n; };
-    var time = h('input', { type: 'time', value: two(now.getHours()) + ':' + two(now.getMinutes()), 'aria-label': 'Time', class: 'remind-t' });
+    var time = h('input', { type: 'time', value: preset || (two(now.getHours()) + ':' + two(now.getMinutes())), 'aria-label': 'Time', class: 'remind-t' });
     function start() {   // tomorrow at the chosen time, as local "floating" time: the calendar keeps it at that hour
       var p = (time.value || '18:00').split(':'), d = new Date(); d.setDate(d.getDate() + 1); d.setHours(+p[0], +p[1], 0, 0);
       var e = new Date(d.getTime() + 10 * 60000);
@@ -446,6 +446,7 @@
         h('span', null, '🔔 Every day at'), time, btns));
     });
     card.append(open);
+    if (direct) { card.className = 'remind tw-cal'; open.click(); }   // from This week on Home: straight to the calendar buttons
     return card;
   }
 
@@ -500,14 +501,14 @@
       }
       var ci = steps.findIndex(function (s) { return s.id === path.current; });
       var show = all ? steps.map(function (s, i) { return [s, i]; })
-        : steps.map(function (s, i) { return [s, i]; }).filter(function (p) { return ci < 0 ? p[1] >= steps.length - 3 : (p[1] >= ci && p[1] <= ci + 3); });   // the recommended step is always the first one shown (teacher, 6 November)
+        : steps.map(function (s, i) { return [s, i]; }).filter(function (p) { return ci < 0 ? p[1] >= steps.length - 3 : (p[1] >= ci - 2 && p[1] <= ci + 2); });   // two steps done before it, then the recommended step (teacher, 12 December: the path reads as an order)
       // the whole level at a glance (teacher, 16 November): "A2: 6 of 14 steps done" with a line; the level of the recommended step
       var cur = ci >= 0 ? steps[ci] : steps[steps.length - 1], L = lv(cur.level);
       var mine = steps.filter(function (x) { return lv(x.level) === L; }), nDone = mine.filter(function (x) { return x.done; }).length;
       var over = h('div', { class: 'pover' }, h('div', { class: 'pover-t' }, h('b', null, L), ': ' + nDone + ' of ' + mine.length + ' steps done'),
         h('div', { class: 'meter green', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(mine.length), 'aria-valuenow': String(nDone) }, h('i', { style: 'width:' + Math.round(100 * nDone / Math.max(1, mine.length)) + '%' })));
       card.replaceChildren(
-        h('div', { class: 'row between' }, h('h2', { style: 'margin:0' }, 'My learning path'), path.placed ? null : h('span', { class: 'small muted' }, 'based on your practice')),
+        h('h2', { style: 'margin:0' }, 'My learning path'), h('p', { class: 'muted path-sub' }, 'The recommended order. Start at the top.'),
         over,
         h('div', { class: 'ppath' }, show.map(function (p) { return node(p[0]); })),
         h('button', { type: 'button', class: 'btn ghost small', style: 'margin-top:6px', onclick: function () { all = !all; draw(); } }, all ? 'Show less' : 'All steps'));
@@ -943,7 +944,7 @@
             if (st) startPathStep(mainBtn, st, true); else { mainBtn.disabled = false; fallback.click(); }
           }).catch(function () { mainBtn.disabled = false; fallback.click(); });
         });
-        main = [h('h2', null, 'Ready to practise?'), mainBtn];   // less text (teacher, 1 December)
+        main = heroPath(mainBtn);   // Your next step: the topic, Step N of M with a ring, Practise now, or choose a topic (teacher, 12 December)
       }
       // an old level test (an earlier version, often too high): invite the learner to take it again (teacher, 16 November)
       var pst = d.placement_status;
@@ -951,8 +952,8 @@
         h('div', null, h('b', { style: 'color:var(--text)' }, 'Check your level again'),
           h('div', { class: 'small muted' }, 'The level test is more accurate now. About 10 minutes, new questions.')),
         h('a', { class: 'btn small', href: '#/placement', onclick: function () { track('retake', 'home'); } }, 'Take the test')));
-      // the other ways in: small buttons with icons, not underlined text (teacher, 27 October)
-      var links = h('div', { class: 'tiles' },
+      // the Topics / My level / Rules tiles are gone (teacher, 12 December: they doubled the menu and the level scale)
+      var links = null && h('div', { class: 'tiles' },
         h('a', { class: 'tile', href: '#/practice' }, h('span', { class: 'tile-ic' }, icon('target')), 'Topics'),
         (!started && !resume) ? null : (rep ? h('button', { type: 'button', class: 'tile', onclick: function () { showPlacementReport(rep); } }, h('span', { class: 'tile-ic' }, icon('up')), 'My level') : h('a', { class: 'tile', href: '#/placement' }, h('span', { class: 'tile-ic' }, icon('up')), 'Level test')),
         h('a', { class: 'tile', href: '#/rules' }, h('span', { class: 'tile-ic' }, icon('book')), 'Rules'),
@@ -967,26 +968,100 @@
         (d.totals.accuracy === null || d.totals.answers < 30) ? null : h('span', null, icon('check'), h('b', null, d.totals.accuracy + '%'), ' correct')) : null;   // no % in the first days: it says little yet and can discourage (teacher, 1 December)
       var first = !started && !resume;   // the first visit: nothing else on the screen (teacher, 6 November)
       nodes.push(h('div', { class: 'card focus hero-card' + (first ? ' first-visit' : '') }, first ? null : cheer, main, strip, started ? levelScale(learnerLevel(d), rep) : null));
-      nodes.push(links);   // a new visitor can look around first (teacher, 1 December): the rest of Home shows on the first visit too
-      if (adv.advent) { var advEl = adventCard(adv.advent); nodes.push(advEl); if (state.goAdvent) { state.goAdvent = false; setTimeout(function () { advEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 200); } }   // December: the Advent calendar under the main card (teacher, 29 November)
-      if (adv.tip && !(adv.advent && adv.advent.today)) nodes.push(tipCard(adv.tip));   // a short tip about learning; in Advent the doors bring the tips
+      if (started && !resume) { var dn = pathDoneNote(); if (dn) nodes.splice(nodes.length - 1, 0, dn); }
       var cb = d.comeback || { open: 0, fixed: 0 };
       if (cb.open > 0 || cb.review > 0) {   // open mistakes, or mistakes fixed a few days ago that are due for a check
         var n = Math.min(10, cb.open + (cb.review || 0));
-        nodes.push(h('div', { class: 'card pad-s fn-chance' },
-          h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:14px' },
-            h('div', null, h('b', { style: 'color:var(--text)' }, 'Second Chance'),
+        nodes.push(h('div', { class: 'card pad-s fn-chance sc-home' },
+          h('div', { class: 'row', style: 'flex-wrap:nowrap;gap:14px' },
+            h('div', { class: 'sc-n', 'aria-hidden': 'true' }, String(cb.open || cb.review)),
+            h('div', { style: 'flex:1' }, h('b', { style: 'color:var(--text)' }, 'Second Chance'),
               h('div', { class: 'small muted' }, (cb.open ? plural(cb.open, 'mistake', 'mistakes') + ' to fix' : plural(cb.review, 'earlier mistake', 'earlier mistakes') + ' to check again') + ' · ' + chanceLength(n))),
             comebackButton('btn small fn-chance', 'Start'))));
       }
+      if (adv.advent) { var advEl = adventCard(adv.advent); nodes.push(advEl); if (state.goAdvent) { state.goAdvent = false; setTimeout(function () { advEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 200); } }   // December: the Advent calendar under the main card (teacher, 29 November)
+      if (adv.tip && !(adv.advent && adv.advent.today)) nodes.push(tipCard(adv.tip));   // a short tip about learning; in Advent the doors bring the tips
       if (started) nodes.push(pathCard());   // My learning path (teacher, 28 October)
       var gb = state.user.guest ? guestBanner() : null; if (gb) nodes.push(gb);   // Log in / Create account once something is done   // guests: Log in / Create account, side by side under the main things
 
       var ic = started ? installCard(false) : null; if (ic) nodes.push(ic);
-      if (started) nodes.push(recentCard(d));   // My progress = the practices really done; the old charts and "Your topics" are gone (teacher, 7 December)
+      if (started) { var tw = thisWeekCard(d); if (tw) nodes.push(tw); nodes.push(recentCard(d, true)); }   // My progress = the practices really done; the old charts and "Your topics" are gone (teacher, 7 December)
       show(h('div', { class: 'home' }, nodes));
       if (!resume && !state.welcome) welcomeBack(d);   // a greeting when they come back (teacher, 6 November)
     }).catch(fail);
+  }
+
+  /** The main card (teacher, 12 December): "Your next step", the topic of the recommended path step, a ring "Step N of M"
+   *  for the learner's level, the Practise now button and a small "or choose a topic". Without a path: Ready to practise? */
+  function heroPath(btn) {
+    var box = h('div', { class: 'hp' }, h('h2', null, 'Ready to practise?'), btn, h('a', { class: 'hp-alt', href: '#/practice' }, 'or choose a topic'));
+    api('path').then(function (p) {
+      var steps = p.steps || [], ci = steps.findIndex(function (x) { return x.id === p.current; });
+      if (p.placed === null || ci < 0) return;
+      var st = steps[ci], L = lv(st.level), mine = steps.filter(function (x) { return lv(x.level) === L; });
+      var k = mine.indexOf(st) + 1, m = mine.length, C = 94.25;
+      var ring = h('span', { class: 'hp-ring', 'aria-hidden': 'true' });
+      ring.innerHTML = '<svg viewBox="0 0 36 36" width="58" height="58"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="4"/>' +
+        '<circle class="hp-arc" cx="18" cy="18" r="15" fill="none" stroke="var(--gold)" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 ' + C + '" transform="rotate(-90 18 18)"/>' +
+        '<text x="18" y="21.5" text-anchor="middle" fill="var(--gold)" font-size="9" font-weight="800">' + k + '/' + m + '</text></svg>';
+      box.replaceChildren(h('p', { class: 'hp-lab' }, 'Your next step'), h('h2', { class: 'hp-topic' }, st.label),
+        h('div', { class: 'hp-row' }, ring, h('div', null, h('b', null, L + ' path'), h('div', null, 'Step ' + k + ' of ' + m))),
+        btn, h('a', { class: 'hp-alt', href: '#/practice' }, 'or choose a topic'));
+      requestAnimationFrame(function () { setTimeout(function () { var a = ring.querySelector('.hp-arc'); if (a) a.setAttribute('stroke-dasharray', (C * k / Math.max(1, m)).toFixed(1) + ' ' + C); }, 60); });   // the ring fills
+    }).catch(function () {});
+    return box;
+  }
+  /** After a path practice, once: "✓ Step 3 done! Next: Past continuous" above the main card (teacher, 12 December). */
+  function pathDoneNote() {
+    var ps = state.lastPathStep; state.lastPathStep = null;
+    if (!ps) return null;
+    var note = h('div', { class: 'hp-done', role: 'status', hidden: true });
+    api('path').then(function (p) {
+      var steps = p.steps || [], i = steps.findIndex(function (x) { return x.id === ps; });
+      if (i < 0 || !steps[i].done || p.current === ps) { note.remove(); return; }
+      var L = lv(steps[i].level), k = steps.filter(function (x) { return lv(x.level) === L; }).indexOf(steps[i]) + 1;
+      var nx = steps.find(function (x) { return x.id === p.current; });
+      note.replaceChildren(icon('check'), h('span', null, 'Step ' + k + ' done!' + (nx ? ' Next: ' + nx.label : '')));
+      note.hidden = false; track('path_done_note', ps);
+    }).catch(function () { note.remove(); });
+    return note;
+  }
+  /** This week (teacher, 12 December): minutes and XP, one bar a day in the fever colours (the more practice, the hotter),
+   *  and the reminder with the time to change right there. No bars when nothing was done in the last 7 days.
+   *  The favourite hour: at least half of the last practices started within one hour of it; otherwise the "pick a time" text. */
+  function thisWeekCard(d) {
+    var wk = d.week || [], mins = 0, xp = 0, days = 0;
+    wk.forEach(function (w) { mins += w.seconds; xp += w.xp || 0; if (w.answers > 0) days++; });
+    mins = Math.round(mins / 60);
+    var nodes = [h('h2', { style: 'margin:0 0 2px' }, 'This week')];
+    if (days) {
+      var top = Math.max.apply(null, wk.map(function (w) { return w.seconds; })) || 1, today = wk[wk.length - 1].day;
+      nodes.push(h('p', { class: 'muted tw-sum' }, mins + ' min · ' + xp + ' XP'));
+      nodes.push(h('div', { class: 'tw-bars' }, wk.map(function (w) {
+        var m = w.seconds / 60, f = !w.answers ? 0 : m < 5 ? 1 : m < 12 ? 2 : m < 20 ? 3 : 4;
+        var dt = new Date(w.day + 'T12:00:00');
+        return h('div', { class: 'tw-day' + (w.day === today ? ' tw-today' : ''), title: dt.toLocaleDateString(undefined, { weekday: 'long' }) + (w.answers ? ' · ' + Math.max(1, Math.round(m)) + ' min' : '') },
+          h('span', { class: 'tw-bar f' + f, style: '--h:' + (f ? Math.max(14, Math.round(100 * w.seconds / top)) : 4) + '%' }),
+          h('span', { class: 'tw-lbl' }, dt.toLocaleDateString('en-GB', { weekday: 'short' }).slice(0, 2)));
+      })));
+    }
+    // favourite hour in the learner's own time
+    var hrs = (d.starts || []).map(function (t) { return new Date(t * 1000).getHours(); }), fav = null;
+    if (hrs.length >= 4) for (var hh = 0; hh < 24; hh++) {
+      var n = hrs.filter(function (x) { return Math.abs(x - hh) <= 1; }).length, sc = n * 100 + hrs.filter(function (x) { return x === hh; }).length;
+      if (n * 2 >= hrs.length && (fav === null || sc > fav.sc)) fav = { h: hh, n: n, sc: sc };
+    }
+    var two = function (n) { return (n < 10 ? '0' : '') + n; }, pick = fav ? fav.h : 19;
+    var sel = h('select', { class: 'tw-time', 'aria-label': 'Reminder time' });
+    for (var t = 6; t <= 22; t++) sel.appendChild(h('option', { value: String(t), selected: t === pick ? 'selected' : null }, two(t) + ':00'));
+    var rem = h('div', { class: 'tw-rem' },
+      h('p', null, '⏰ ', fav ? ['You practise most often around ', h('b', null, two(fav.h) + ':00'), '. Want a reminder?'] : 'A short practice at the same time each day helps you remember more. Pick a time that suits you:'),
+      h('div', { class: 'tw-rem-row' }, sel, h('button', { type: 'button', class: 'btn small tw-go', onclick: function () {
+        track('reminder', (fav ? 'fav' : 'pick') + ':' + sel.value + (fav && +sel.value !== fav.h ? ':changed' : ''));
+        rem.replaceChildren(reminderCard(two(+sel.value) + ':00', true));
+      } }, 'Remind me')));
+    nodes.push(rem);
+    return h('div', { class: 'card tw-card' }, nodes);
   }
 
   /** The learner's level as one colour scale A2 · B1 · B2 · C1 (teacher, 3 November, option A): the half-levels up to the
@@ -1262,8 +1337,8 @@
   }
 
   /** My earlier practices on Home: the last three, each with its score; the whole list on its own page. */
-  function recentCard(d) {
-    var wk = d && d.week && d.week.length ? weekDays(d.week) : null;
+  function recentCard(d, noWeek) {
+    var wk = !noWeek && d && d.week && d.week.length ? weekDays(d.week) : null;
     var list = h('div', { class: 'hist-list' }, loading());
     api('history', undefined, { page: 0 }).then(function (r) {
       var rows = r.sessions.slice(0, 3).map(function (x) {
@@ -2465,6 +2540,7 @@
         h('div', null, h('div', { class: 'big' }, s.accuracy + '%'), h('div', { class: 'muted small' }, 'accuracy')))));
     var ps = s.pathStep;
     if (!ps) try { var q = JSON.parse(localStorage.getItem('ef_pathstep') || 'null'); if (q && q.sid == s.session_id) ps = q.step; } catch (e) {}
+    state.lastPathStep = ps || null;   // Home shows "Step N done! Next: …" once (teacher, 12 December)
     // the wrong answers of this practice, to look at again (teacher's tester, 3 December)
     var wl = s.wrong_list || [];
     if (wl.length) {

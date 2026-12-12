@@ -47,8 +47,13 @@ h3{margin:0 0 4px;color:var(--ink);font-size:18px}
 .hero{background:#020101;border:1px solid #3a3530}.hero h2{color:var(--gold)}.hero .lab,.hero .t,.alt{color:#F7F5EE}
 .go{background:#C42350;color:#fff}.hring circle:last-of-type{stroke:var(--gold)}.hring text{fill:var(--gold)}
 .sc{border-left-color:#166B5D}.sc .n{color:#166B5D}
-.now .dot{background:var(--gold-deep);box-shadow:0 0 0 4px var(--gold-pale)}.wk span:last-child{background:#C42350!important}
-.nav b{color:#C42350}.hrem .btn{background:#020101}</style></head><body>
+.now .dot{background:var(--gold-deep);box-shadow:0 0 0 4px var(--gold-pale)}
+.nav b{color:#C42350}.hrem .btn{background:#020101}.adv{background:linear-gradient(135deg,#E9D08E,#DEC17A 60%,#C9A85E);color:#1E1E2C}.adv span[style]{opacity:.8}
+.done{text-decoration:none!important;color:var(--ink)!important}
+.wk span{border-radius:8px;box-shadow:inset 0 6px 6px -3px rgba(255,255,255,.55),0 4px 10px rgba(0,0,0,.12)}
+.f1{background:linear-gradient(#E8DDA0,#C9B46A)!important}.f2{background:linear-gradient(#E9C39A,#C79A6C)!important}
+.f3{background:linear-gradient(#E58A8A,#B85A62)!important}.f4{background:linear-gradient(#E35A85,#B02653)!important}.f0{background:#EEEAE2!important;box-shadow:none!important}
+</style></head><body>
 <div class="wrap">
 <div class="top"><b>Hi! 👋</b><div class="chips"><span class="chip">🔥 5</span><span class="chip">B1</span><button class="bell">🔔<i>2</i></button></div></div>
 <div class="hnote" id="after" hidden>✓ Step 3 done! Next: Past continuous</div>
@@ -66,10 +71,10 @@ h3{margin:0 0 4px;color:var(--ink);font-size:18px}
 <ol class="steps"><li class="done"><span class="dot">✓</span>Present simple: questions</li><li class="done" id="s2"><span class="dot">✓</span>Have or have got</li><li class="now" id="s3"><span class="dot">3</span>Past simple: questions</li><li class="next"><span class="dot">4</span>Past continuous</li></ol>
 <button class="btn ghost small" style="margin-top:6px">All steps</button></div>
 <div class="c"><h3>This week</h3><p class="sub">42 min · 180 XP · 3 topics better</p>
-<div class="wk"><span style="height:40%"></span><span style="height:70%"></span><span style="height:10%"></span><span style="height:90%"></span><span style="height:55%"></span><span style="height:5%"></span><span style="height:30%;background:var(--btn)"></span></div>
+<div class="wk"><span class="f2" style="height:40%"></span><span class="f3" style="height:70%"></span><span class="f0" style="height:10%"></span><span class="f4" style="height:90%"></span><span class="f2" style="height:55%"></span><span class="f0" style="height:5%"></span><span class="f1" style="height:30%"></span></div>
 <div class="wl"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
 <div class="hrem">⏰ You practise most at <b>20:00</b><button class="btn small">Remind me</button></div></div>
 </div>
 <div class="nav"><b>🏠 Home</b><span>✏️ Practice</span><span>🏆 Leaderboard</span><span>👤 Profile</span></div>
-<script>if(location.hash=='#after'){after.hidden=false;topic.textContent='Past continuous';st.textContent='4';num.textContent='4/14';arc.setAttribute('stroke-dasharray','27 94');s3.className='done';s3.firstChild.textContent='✓';var n=s3.nextElementSibling;n.className='now'}</script>
+<script>if(/after/.test(location.search+location.hash)){after.hidden=false;topic.textContent='Past continuous';st.textContent='4';num.textContent='4/14';arc.setAttribute('stroke-dasharray','27 94');s3.className='done';s3.firstChild.textContent='✓';var n=s3.nextElementSibling;n.className='now'}</script>
 </body></html>

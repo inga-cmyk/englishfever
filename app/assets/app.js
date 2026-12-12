@@ -2060,7 +2060,9 @@
       var tips = (good && res.notes) ? res.notes : [];
       // rule reminder = a question-mark button and the flags beside it: a flag opens the rule (and the whole explanation) in that language (teacher, 27 October)
       fb.appendChild(h('h3', { class: res.skipped ? 'skipped' : null }, icon(good ? 'check' : res.skipped ? 'arrow' : 'cross'), res.skipped ? (lv ? (ses.mode === 'placement' ? 'Nekas – lūk, atbilde' : 'Izlaists – lūk, atbilde') : (ses.mode === 'placement' ? 'No problem – here is the answer' : 'Skipped – here is the answer')) : it.kind === 'write' ? (good ? (lv ? 'Vajadzīgā forma ir' : 'The form you need is there') : (lv ? 'Pārbaudi uzdevuma prasības' : 'Check the task rules')) : (good ? (tips.length ? (lv ? 'Pareizi – ar nelielu rakstības padomu' : 'Correct – with a small spelling tip') : cheers[lastCheer = (lastCheer === null ? Math.floor(Math.random() * cheers.length) : lastCheer)]) : (res.near ? (lv ? 'Gandrīz – pārbaudi vienu vārdu' : 'Almost – one word to check') : (lv ? 'Ne gluži' : 'Not quite'))),
-        res.xp ? h('span', { class: 'pill xp xp-' + (res.xp >= 20 ? 4 : res.xp >= 14 ? 3 : res.xp >= 10 ? 2 : 1), style: 'margin-left:auto' }, '+' + res.xp + ' XP') : null));
+        res.xp ? h('span', { class: 'pill xp xp-' + (res.xp >= 20 ? 4 : res.xp >= 14 ? 3 : res.xp >= 10 ? 2 : 1) + (first ? ' xp-pop' : ''), style: 'margin-left:auto' }, '+' + res.xp + ' XP') : null,
+        hasLv ? cardFlags(function () { drawFeedback(r, ans, false); }) : null));   // the explanation in English or Latvian during the task (teacher, 12 December)
+      if (first && res.xp && !reviewing) xpFly(res.xp);
 
       if (first && !reviewing) state.wrongRun = good ? 0 : (state.wrongRun || 0) + (res.skipped ? 0 : 1);
       if (!good && !res.skipped && ses.mode !== 'placement' && (state.wrongRun || 0) >= 3) {   // three mistakes in a row: point to the rule card (teacher, 3 November)
@@ -2625,7 +2627,7 @@
       s.bonus ? bonusCard(s) : null,
       h('div', { class: 'grid g3' },
         h('div', null, h('div', { class: 'big' }, s.correct + '/' + s.n), h('div', { class: 'muted small' }, 'correct')),
-        h('div', null, h('div', { class: 'big' }, '+' + s.xp), h('div', { class: 'muted small' }, 'XP points')),
+        h('div', null, (function () { var b = h('div', { class: 'big xp-count' }, '+' + s.xp); countUp(b, s.xp); return b; })(), h('div', { class: 'muted small' }, 'XP points')),
         h('div', null, h('div', { class: 'big' }, s.accuracy + '%'), h('div', { class: 'muted small' }, 'accuracy')))));
     var ps = s.pathStep;
     if (!ps) try { var q = JSON.parse(localStorage.getItem('ef_pathstep') || 'null'); if (q && q.sid == s.session_id) ps = q.step; } catch (e) {}
@@ -2860,6 +2862,19 @@
   }
   /** A new point's own card, with a button that practises only that point (source new_point). */
   /** The language flags in the top right corner of a rule card (teacher, 16 November): a flag shows the card in that language. */
+  /** "+12 XP" rises from the feedback and the session XP counts up (teacher, 12 December: show the XP being added). */
+  function xpFly(n) {
+    var el = h('div', { class: 'xp-fly', 'aria-hidden': 'true' }, '+' + n + ' XP');
+    document.body.appendChild(el);
+    setTimeout(function () { el.remove(); }, 1400);
+  }
+  /** A number counting up from 0 (the XP on the results page). */
+  function countUp(el, to, ms) {
+    var t0 = null; ms = ms || 900;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = '+' + to; return; }
+    function step(t) { if (!t0) t0 = t; var k = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - k, 3); el.textContent = '+' + Math.round(to * e); if (k < 1) requestAnimationFrame(step); else el.classList.add('xp-done'); }
+    el.textContent = '+0'; setTimeout(function () { requestAnimationFrame(step); }, 350);
+  }
   function cardFlags(reopen) {
     var lv = state.user.lang === 'lv';
     function flag(code) {

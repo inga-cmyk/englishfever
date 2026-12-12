@@ -1366,3 +1366,29 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .sv-face:hover { transform: translateY(-2px); filter: none; }
 .sv-face.on { border-color: var(--gold-deep); filter: none; transform: scale(1.08); }
 .sv-text { width: 100%; margin-top: 6px; border-radius: 10px; border: 1px solid var(--line); padding: 8px 10px; font: inherit; background: var(--surface); color: var(--text); }
+/* header on the page background (teacher, 12 December) */
+.topbar { background: var(--bg); color: var(--text-soft); border-bottom: 1px solid var(--line); }
+.brand, .brand a.brand-site { color: var(--ink); }
+.brand-sub { color: var(--muted); }
+.nav a { color: var(--body); }
+.nav a:hover { color: var(--ink); }
+.nav a[aria-current="page"] { color: var(--btn); background: var(--btn-bg); }
+.chip-top { color: var(--ink); border-color: var(--line); background: var(--surface); }
+.chip-top svg { color: var(--btn); }
+.chip-top.bell { background: none; }
+.chip-top.bell svg { color: var(--ink); }
+.chip-top.bell.has svg { color: var(--btn); }
+.sitelink { color: var(--ink); }
+/* Check in tasks stays green (teacher, 12 December) */
+.btn.checkbtn { background: var(--chance); }
+.btn.checkbtn:hover:not([disabled]) { background: var(--chance-deep); box-shadow: 0 8px 20px rgba(22,107,93,.3); }
+/* XP being added */
+.xp-pop { animation: xpPop .6s cubic-bezier(.2,1.6,.4,1) both; }
+@keyframes xpPop { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.25); opacity: 1; } 100% { transform: scale(1); } }
+.xp-fly { position: fixed; left: 50%; top: 42%; transform: translateX(-50%); z-index: 90; pointer-events: none; font-weight: 900; font-size: 2rem; color: var(--gold-deep);
+  text-shadow: 0 2px 0 #fff, 0 6px 18px rgba(184,149,74,.45); animation: xpFly 1.3s ease-out forwards; }
+@keyframes xpFly { 0% { opacity: 0; transform: translate(-50%, 20px) scale(.6); } 20% { opacity: 1; transform: translate(-50%, 0) scale(1.15); } 100% { opacity: 0; transform: translate(-50%, -160px) scale(.9); } }
+.xp-count { color: var(--gold-deep); font-variant-numeric: tabular-nums; }
+.xp-count.xp-done { animation: xpPop .5s ease-out; }
+.feedback h3 .card-flags { margin-left: 10px; }
+@media (prefers-reduced-motion: reduce) { .xp-fly { display: none; } .xp-pop, .xp-count.xp-done { animation: none; } }

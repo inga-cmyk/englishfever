@@ -31,6 +31,8 @@ final class Usage
         'retake' => 'Opened the level test again (home: the invitation for an old test; old / due: from My level)',
         'advent' => 'Opened an Advent calendar door (the day; -late = a missed door opened later)',
         'tip' => 'Opened the tip of the day in Latvian or closed it',
+        'fix_now' => "Let's fix these right away after a practice (offer / ok / later)",
+        'path_done_note' => 'Saw "Step N done! Next" on Home after a path step',
     ];
     private const DAY_CAP = 2000;   // per learner per day: a page that loops cannot fill the table
 

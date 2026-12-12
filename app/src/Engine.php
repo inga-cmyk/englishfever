@@ -42,6 +42,20 @@ final class Engine
     // ───────── sessions ─────────
 
     /** The questions of a Second Chance: [queue, own sentences, reviews]; $skills limits it to those topics (no reviews then). */
+    /** Start "Let's fix these right away" for the mistakes of practice $from (not the level test). */
+    public static function startFixNow(int $uid, int $from): array
+    {
+        $ses = Db::one('SELECT mode FROM psessions WHERE id = ? AND user_id = ?', [$from, $uid]);
+        if (!$ses || $ses['mode'] === 'placement') throw new ApiError('Not found.', 404);
+        $ids = array_values(array_unique(array_column(Db::all("SELECT item_id FROM attempts WHERE psession_id = ? AND user_id = ? AND correct = 0 AND answer <> '(skipped)'", [$from, $uid]), 'item_id')));
+        if (!$ids) throw new ApiError('No mistakes to fix here. Nice work!', 404);
+        self::$fixOnly = $ids;
+        try { return self::start($uid, 'comeback', [], null, 10, null, 'fix_now'); } finally { self::$fixOnly = null; }
+    }
+
+    /** "Let's fix these right away" (teacher, 12 December): the mistake ids of one practice that a Second Chance takes now. */
+    public static ?array $fixOnly = null;
+
     public static function comebackQueue(int $uid, array $skills = []): array
     {
         // "Comeback": the learner's open mistakes, each met again as a similar task
@@ -49,6 +63,10 @@ final class Engine
         $review = array_slice(Mistakes::reviewDue($uid), 0, 2);   // 1-2 mistakes fixed a few days ago, checked again in a new sentence
         if ($skills) {   // "Practise this rule again" after a practice (teacher's tester, 3 December): only the open mistakes of the topics just practised
             $queue = array_slice(array_values(array_filter(Mistakes::queue($uid, 200), fn($id) => in_array(Content::item($id)['skill'] ?? '', $skills, true))), 0, 5);
+            $review = [];
+        }
+        if (self::$fixOnly !== null) {   // only the mistakes of the practice just finished, no reviews
+            $queue = array_values(array_filter(Mistakes::queue($uid, 200), fn($id) => in_array($id, self::$fixOnly, true)));
             $review = [];
         }
         if (!$queue && !$review) throw new ApiError('No mistakes are waiting right now. Nice work!', 404);
@@ -151,6 +169,7 @@ final class Engine
         if ($smart) $state['smart'] = true;
         if ($mode === 'placement') $state['plv'] = self::PLACEMENT_V;   // this version of the level test (teacher, 16 November)
         if ($mode === 'placement' && $source === 'diagnostic') { $state['notyped'] = true; $state['pl_start'] = 'A2'; }   // skipped both the self-assessment and the test: a test without typing from A2 (teacher, 1 December)
+        if ($comeback && self::$fixOnly !== null) $state['fixnow'] = true;
         if ($comeback) { $state['comeback'] = true; $state['queue'] = $queue; $state['own'] = $own; $state['review'] = array_fill_keys($review, true); }
         if (!empty($allowed)) $state['levels'] = $allowed;
         if ($point !== null) $state['point'] = $point;
@@ -275,6 +294,7 @@ final class Engine
             $xp = $skip ? 0 : 2;
         }
         if ($ok && isset($st['bonus_from']) && count($st['served']) > $st['bonus_from']) $xp *= 2;   // a bonus question after Second Chance: double XP
+        if ($ok && !empty($st['fixnow']) && $xp > 0) $xp += 5;   // a mistake fixed right away: +5 XP (teacher, 12 December)
 
         // learner estimate (Elo style)
         $theta = $st['theta'][$skill] ?? ($ses['mode'] === 'placement' ? $st['g'] : Content::BASE[$ses['level']] + 0.3);
@@ -872,7 +892,7 @@ final class Engine
     private static function bonusCount(array $ses): int
     {
         $st = $ses['state'];
-        if (empty($st['comeback']) || isset($st['bonus_from'])) return 0;
+        if (empty($st['comeback']) || isset($st['bonus_from']) || !empty($st['fixnow'])) return 0;
         $n = count(array_filter($st['queue'], fn($q) => empty($st['queue_extra'][$q]) && empty($st['review'][$q])));
         return $n >= 4 ? 2 : ($n >= 1 ? 1 : 0);
     }
@@ -1088,6 +1108,7 @@ final class Engine
             $m = Mistakes::scan((int) $ses['user_id']);
             $out['fixed'] = (int) ($ses['state']['fixed'] ?? 0);
             $out['comeback'] = !empty($ses['state']['comeback']);
+            $out['fixnow'] = !empty($ses['state']['fixnow']);
             $out['open_after'] = count($m['open']);
             $here = array_filter($m['open'], fn($o) => isset($bySkill[$o['skill']]));
             $out['open_here'] = count($here);

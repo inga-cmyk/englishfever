@@ -1057,7 +1057,7 @@
     var rem = h('div', { class: 'tw-rem' },
       h('p', null, '⏰ ', fav ? ['You practise most often around ', h('b', null, two(fav.h) + ':00'), '. Want a reminder?'] : 'A short practice at the same time each day helps you remember more. Pick a time that suits you:'),
       h('div', { class: 'tw-rem-row' }, sel, h('button', { type: 'button', class: 'btn small tw-go', onclick: function () {
-        track('reminder', (fav ? 'fav' : 'pick') + ':' + sel.value + (fav && +sel.value !== fav.h ? ':changed' : ''));
+        track('reminder', (fav ? 'fav' : 'pick') + '-' + sel.value + (fav && +sel.value !== fav.h ? '-changed' : ''));
         rem.replaceChildren(reminderCard(two(+sel.value) + ':00', true));
       } }, 'Remind me')));
     nodes.push(rem);
@@ -1238,7 +1238,7 @@
     if (hiddenAt && Date.now() - hiddenAt >= 30 * 60000) welcomeReturn();
     hiddenAt = 0;
   });
-  if (navigator.webdriver) window.__efWelcomeReturn = welcomeReturn;   // for the browser tests only
+  if (navigator.webdriver) { window.__efWelcomeReturn = welcomeReturn; window.__efSummary = function (s) { state.lastSummary = s; location.hash = '#/summary'; }; }   // for the browser tests only
   function welcomeBack(d) {
     if (!d || !d.visit || !d.totals.answers || !welcomeDue) return;
     if (document.querySelector('.modal-back')) return;   // another window is open: next time
@@ -2436,12 +2436,34 @@
   }
 
   // ───────── summary ─────────
+  function fixNowOffer(s, n) {
+    track('fix_now', 'offer');
+    var ok = h('button', { type: 'button', class: 'btn fix-ok' }, 'OK', icon('arrow'));
+    var later = h('button', { type: 'button', class: 'btn ghost' }, 'Later');
+    var m = UI.modal(h('div', { class: 'fixnow' },
+      h('div', { class: 'fixnow-ic', 'aria-hidden': 'true' }, icon('refresh')),
+      h('h2', null, "Let's fix these right away"),
+      h('p', null, (n === 1 ? 'You made 1 mistake.' : 'You made ' + n + ' mistakes.') + ' Try similar questions now: ', h('b', null, '+5 XP'), ' for each one you fix.'),
+      h('div', { class: 'row fixnow-btns' }, ok, later)));
+    later.addEventListener('click', function () { track('fix_now', 'later'); m.close(); });
+    ok.addEventListener('click', function () {
+      ok.disabled = true; track('fix_now', 'ok');
+      api('session/start', { source: 'fix_now', from: s.session_id }).then(function (r) { m.close(); state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+        .catch(function (e) { m.close(); UI.toast(e.message); });
+    });
+  }
+
   function viewSummary() {
     var s = state.lastSummary;
     if (!s) { location.hash = '#/home'; return; }
     if (s.mode === 'placement') return summaryPlacement(s);   // the level test result is shown first, undisturbed: the invitation to make an account comes after a practice (teacher, 11 November)
     var advUnlock = (s.advent_doors || []).length || (s.advent_door && s.advent_door.open);
-    if (!advUnlock) setTimeout(function () { if (location.hash === '#/summary') guestInvite(false); }, 700);   // the door popup comes first (teacher, 2 December)
+    // "Let's fix these right away" (teacher, 12 December): after a practice with mistakes (not the level test, not Second Chance itself),
+    // a popup with OK / Later; OK starts a short Second Chance with only these mistakes, +5 XP for each one fixed. Both answers are counted.
+    var wrongNow = (s.wrong_list || []).filter(function (w) { return w.given; }).length;
+    var offerFix = wrongNow > 0 && !s.comeback && !advUnlock && s.session_id;
+    if (offerFix) setTimeout(function () { if (location.hash === '#/summary') fixNowOffer(s, wrongNow); }, 600);
+    else if (!advUnlock) setTimeout(function () { if (location.hash === '#/summary') guestInvite(false); }, 700);   // the door popup comes first (teacher, 2 December)
     var nodes = [], advNodes = [];
     // a practice that unlocks a door (the door's own practice or any other, teacher 2 December): a popup, then the learner opens it in the calendar
     var unlockedNow = (s.advent_doors || []).concat(s.advent_door && s.advent_door.open ? [s.advent_door] : []);

@@ -1335,3 +1335,10 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 @media (prefers-reduced-motion: reduce) { .tw-bar, .hp-done { animation: none; } .hp-arc { transition: none; } }
 .hero-card .hp { text-align: left; }
 .hero-card .hp .btn, .hero-card .hp .btn:hover { color: #fff; }
+/* Let's fix these right away (teacher, 12 December) */
+.fixnow { text-align: center; }
+.fixnow-ic { width: 60px; height: 60px; margin: 4px auto 10px; border-radius: 50%; background: var(--chance); color: #fff; display: grid; place-items: center; }
+.fixnow-ic svg { width: 30px; height: 30px; }
+.fixnow-btns { justify-content: center; gap: 12px; margin-top: 16px; }
+.btn.fix-ok { background: var(--fever); min-width: 130px; }
+.btn.fix-ok:hover { background: var(--fever-hover); }

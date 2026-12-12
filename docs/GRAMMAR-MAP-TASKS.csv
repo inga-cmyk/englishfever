@@ -2560,7 +2560,7 @@ had_to,B1.1,modal_verbs,B1.1,check,gap,read,,modal-verbs-1.csv:40,"modal_verbs |
 had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:41,modal_verbs | B1.1 | mcq | Which sentence is NOT correct? | Tomorrow I will must work late.
 had_to,B1.1,modal_verbs,B1.1,use,text,read,,modal-verbs-1.csv:42,modal_verbs | B1.1 | text | Rewrite with *will*: I must pay. | 
 had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,modal-verbs-1.csv:53,"modal_verbs | B1.1 | mcq | Choose the correct form: The test was cancelled, so we ___ study last night. | didn't have to"
-had_to,B1.1,modal_verbs,B1.1,use,gap,read,,modal-verbs-1.csv:55,"modal_verbs | B1.1 | gap | Complete with will have to: If the bus is late, we ___ take a taxi. | "
+had_to,B1.1,modal_verbs,B1.1,use,gap,rule (new or changed task),,modal-verbs-1.csv:55,"modal_verbs | B1.1 | gap | If the bus is late, we ___ take a taxi. (have to) | "
 had_to,B1.1,modal_verbs,B1.1,use,text,read,,modal-verbs-1.csv:59,modal_verbs | B1.1 | text | Rewrite in the past: We don't have to wait. | 
 had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,more-1.csv:140,modal_verbs | B1.1 | mcq | Choose the correct option: I ___ work late yesterday. | had to
 had_to,B1.1,modal_verbs,B1.1,check,mcq,read,,twins-1.csv:2,modal_verbs | B1.1 | mcq | Choose the correct option: We ___ wait two hours at the airport last night. | had to

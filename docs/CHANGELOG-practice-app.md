@@ -20,6 +20,7 @@ Small zip `practice-changed-2026-12-10-2303.zip`: the Practice page title row (s
 
 ## Version 2026-12-10 22:58 (10 December, not uploaded on its own: it went live inside 23:03)
 
+- 2026-12-12 Leaderboard all time shows every learner with at least 1 XP; "+XP" fly-up only for right answers; "look at it again" for one wrong answer; Advent 8 Dec quiz uses three names; reported task "If the bus is late, we ___ take a taxi" no longer gives the answer in the instruction (hint "(have to)", also accepts "have to"). Research data: answers to that task before today were made with the old wording (same task id).
 - 2026-12-12 Action buttons green and full width on a phone; Enter sends the answer in typing and writing tasks; reporting a question has no Send button: the choice or comment is sent when the learner presses Continue. Research data: reports keep the same fields; a report is now saved only when a reason or a comment was given.
 - 2026-12-12 Card additions from the card watch audit: new example blocks and mistake rows in 21 rule cards (blind checked); left labels in card tables semi-bold. Research data: no effect (only card text changes).
 - 2026-12-12 New topics "Each, every, all, whole" (B1) and "Prepositions of movement" (A2), with cards and path steps. 26 existing tasks move from agreement and 10 from prep_time_place (logged via moved_from); 17 new tasks pass the blind check. Research data: old answers keep their original topic; new answers are counted under the new topics.

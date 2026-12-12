@@ -6936,7 +6936,7 @@ return json_decode(<<<'EF_JSON_END'
 "modal_verbs | mcq | Which sentence is NOT correct? | Tomorrow I will must work late.": "had_to",
 "modal_verbs | text | Rewrite with *will*: I must pay. | ": "had_to",
 "modal_verbs | mcq | Choose the correct form: The test was cancelled, so we ___ study last night. | didn't have to": "had_to",
-"modal_verbs | gap | Complete with will have to: If the bus is late, we ___ take a taxi. | ": "had_to",
+"modal_verbs | gap | If the bus is late, we ___ take a taxi. (have to) | ": "had_to",
 "modal_verbs | text | Rewrite in the past: We don't have to wait. | ": "had_to",
 "modal_verbs | mcq | Choose the correct option: I ___ work late yesterday. | had to": "had_to",
 "modal_verbs | mcq | Choose the correct option: We ___ wait two hours at the airport last night. | had to": "had_to",

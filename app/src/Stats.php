@@ -256,13 +256,13 @@ final class Stats
         $rows = Db::all("SELECT u.id, u.nickname, u.avatar, u.mood, SUM(a.xp) AS pts, SUM(a.seconds) AS secs
                          FROM activity a JOIN users u ON u.id = a.user_id
                          WHERE $where GROUP BY u.id, u.nickname, u.avatar, u.mood HAVING SUM(a.xp) > 0
-                         ORDER BY pts DESC, u.nickname ASC LIMIT 50", $p);
+                         ORDER BY pts DESC, u.nickname ASC" . ($period === 'week' ? ' LIMIT 50' : ''), $p);   // all time: everyone with at least 1 XP (teacher, 12 December)
         $out = [];
         $me = null;
         foreach ($rows as $i => $r) {
             $row = ['rank' => $i + 1, 'nickname' => $r['nickname'], 'avatar' => Auth::effectiveAvatar($r['avatar'], (int) $r['id']), 'xp' => (int) $r['pts'], 'minutes' => (int) round($r['secs'] / 60), 'mood' => Auth::validMood($r['mood'] ?? null), 'me' => (int) $r['id'] === $uid];
             if ($row['me']) $me = $row;
-            if ($i < 20) $out[] = $row;
+            if ($i < 20 || $period !== 'week') $out[] = $row;
         }
         $u = Db::one('SELECT show_on_board, role, provider FROM users WHERE id = ?', [$uid]);
         return [

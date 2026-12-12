@@ -2060,9 +2060,9 @@
       var tips = (good && res.notes) ? res.notes : [];
       // rule reminder = a question-mark button and the flags beside it: a flag opens the rule (and the whole explanation) in that language (teacher, 27 October)
       fb.appendChild(h('h3', { class: res.skipped ? 'skipped' : null }, icon(good ? 'check' : res.skipped ? 'arrow' : 'cross'), res.skipped ? (lv ? (ses.mode === 'placement' ? 'Nekas – lūk, atbilde' : 'Izlaists – lūk, atbilde') : (ses.mode === 'placement' ? 'No problem – here is the answer' : 'Skipped – here is the answer')) : it.kind === 'write' ? (good ? (lv ? 'Vajadzīgā forma ir' : 'The form you need is there') : (lv ? 'Pārbaudi uzdevuma prasības' : 'Check the task rules')) : (good ? (tips.length ? (lv ? 'Pareizi – ar nelielu rakstības padomu' : 'Correct – with a small spelling tip') : cheers[lastCheer = (lastCheer === null ? Math.floor(Math.random() * cheers.length) : lastCheer)]) : (res.near ? (lv ? 'Gandrīz – pārbaudi vienu vārdu' : 'Almost – one word to check') : (lv ? 'Ne gluži' : 'Not quite'))),
-        res.xp ? h('span', { class: 'pill xp xp-' + (res.xp >= 20 ? 4 : res.xp >= 14 ? 3 : res.xp >= 10 ? 2 : 1) + (first ? ' xp-pop' : ''), style: 'margin-left:auto' }, '+' + res.xp + ' XP') : null,
+        res.xp ? h('span', { class: 'pill xp xp-' + (res.xp >= 20 ? 4 : res.xp >= 14 ? 3 : res.xp >= 10 ? 2 : 1) + (first && res.correct ? ' xp-pop' : ''), style: 'margin-left:auto' }, '+' + res.xp + ' XP') : null,
         hasLv ? cardFlags(function () { drawFeedback(r, ans, false); }) : null));   // the explanation in English or Latvian during the task (teacher, 12 December)
-      if (first && res.xp && !reviewing) xpFly(res.xp);
+      if (first && res.xp && res.correct && !reviewing) xpFly(res.xp);
 
       if (first && !reviewing) state.wrongRun = good ? 0 : (state.wrongRun || 0) + (res.skipped ? 0 : 1);
       if (!good && !res.skipped && ses.mode !== 'placement' && (state.wrongRun || 0) >= 3) {   // three mistakes in a row: point to the rule card (teacher, 3 November)
@@ -2640,7 +2640,7 @@
     if (wl.length) {
       var lvw = state.user.lang === 'lv';
       nodes.push(h('details', { class: 'card wrong-review', style: 'margin-bottom:16px' },
-        h('summary', null, h('b', null, 'Your wrong answers (' + wl.length + ')'), h('span', { class: 'small muted' }, ' · look at them again')),
+        h('summary', null, h('b', null, 'Your wrong answers (' + wl.length + ')'), h('span', { class: 'small muted' }, wl.length === 1 ? ' · look at it again' : ' · look at them again')),
         h('ol', { class: 'wrong-list' }, wl.map(function (w) {
           return h('li', null, h('div', { class: 'wl-q' }, UI.rich(w.q)),
             h('div', { class: 'wl-given' }, h('span', { class: 'small muted' }, 'You: '), w.given ? UI.rich(w.given) : h('i', null, 'skipped')),

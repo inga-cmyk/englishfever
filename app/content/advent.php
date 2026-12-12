@@ -39,7 +39,7 @@ return [
         'ask' => 'Choose the right answer.', 'ask_lv' => 'Izvēlies pareizo atbildi.',
         'quiz' => [
             ['When you are snowed under, you…', ['feel cold', 'are very busy', 'stay at home because of snow'], 1],
-            ['Who is snowed under?', ['Anna is skiing in the Alps.', 'Anna has nothing to do today.', 'Anna has 60 emails to answer today.'], 2],
+            ['Who is snowed under?', ['Anna is skiing in the Alps.', 'Mark has nothing to do today.', 'Linda has 60 emails to answer today.'], 2],
         ]],
     9 => ['type' => 'fact', 'art' => 'shoe', 'title' => 'Iceland: the Yule Lads',
         'en' => 'In Iceland, 13 **Yule Lads** visit children before Christmas. Good children find a small gift in a shoe on the **windowsill**. **Naughty** children find a **potato**!',

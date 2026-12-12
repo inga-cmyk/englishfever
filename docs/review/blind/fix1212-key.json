@@ -1,0 +1,39 @@
+{
+ "fix1212-001": {
+  "hash": "b3a7390f5924a45c",
+  "gate_key": "modal_verbs | B1.1 | gap | If the bus is late, we ___ take a taxi. (have to) | ",
+  "src": "modal-verbs-1.csv:55",
+  "point": "had_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "will have to",
+     "'ll have to",
+     "have to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3578",
+   "skill": "modal_verbs",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "If the bus is late, we ___ take a taxi. (have to)",
+   "why": "*Must* has no future form, so we use *will have to*.",
+   "why_lv": "*Must* nav nākotnes formas, tāpēc lieto *will have to*.",
+   "answers": [
+    [
+     "will have to",
+     "'ll have to",
+     "have to"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "had_to",
+   "src": "modal-verbs-1.csv:55"
+  }
+ }
+}

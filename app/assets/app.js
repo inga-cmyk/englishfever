@@ -2399,7 +2399,8 @@
       var days = unlockedNow.map(function (d) { return d.day; });
       var doorWord = days.length === 1 ? 'door ' + days[0] : 'doors ' + days.join(' and ');
       var toCal = function () { state.goAdvent = true; location.hash = '#/home'; };
-      advNodes.push(h('div', { class: 'card pad-s cal-card', style: 'margin-bottom:16px' }, h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' },
+      var calCard;
+      advNodes.push(calCard = h('div', { class: 'card pad-s cal-card', style: 'margin-bottom:16px' }, h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' },
         h('div', null, h('b', { class: 'cal-title' }, 'You unlocked ' + doorWord + '!'),
           h('div', { class: 'small cal-line' }, 'Open it in the Advent calendar.')),
         h('button', { type: 'button', class: 'btn small', style: 'white-space:nowrap', onclick: toCal }, 'Advent calendar'))));
@@ -2409,13 +2410,19 @@
         setTimeout(function () {
           if (location.hash !== '#/summary') return;
           var old = document.querySelector('.cal-notice'); if (old) old.remove();
+          // only one message (teacher, 12 December: the notice sat right on top of the green card that says the same):
+          // the notice shows only while the green card is off screen, and goes when the card comes into view
+          var seen = function () { if (!calCard || !calCard.isConnected) return false; var r = calCard.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight; };
+          if (seen()) return;
           var note = h('div', { class: 'cal-notice', role: 'status' },
             h('span', { class: 'cal-notice-pic' }, icon('unlock')),
             h('div', { class: 'cal-notice-txt' }, h('b', null, 'Congratulations!'), h('span', null, ' You have unlocked ' + doorWord + '.')),
             h('button', { type: 'button', class: 'btn small', onclick: function () { note.remove(); toCal(); } }, 'Advent calendar'),
             h('button', { type: 'button', class: 'cal-notice-x', 'aria-label': 'Close', onclick: function () { note.remove(); } }, '×'));
           document.body.appendChild(note);
-          window.addEventListener('hashchange', function rm() { note.remove(); window.removeEventListener('hashchange', rm); });
+          var onScroll = function () { if (seen()) { note.remove(); window.removeEventListener('scroll', onScroll); } };
+          window.addEventListener('scroll', onScroll, { passive: true });
+          window.addEventListener('hashchange', function rm() { note.remove(); window.removeEventListener('scroll', onScroll); window.removeEventListener('hashchange', rm); });
         }, 600);
       }
     }

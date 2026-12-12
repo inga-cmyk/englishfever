@@ -1402,3 +1402,13 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
   main .card > .btn:not(.small):not(.ghost), main .card .row > .btn:only-child:not(.small):not(.ghost),
   .hp .btn:not(.small), .summary .btn:not(.small):not(.ghost), .fb-foot .nextbtn, .actbar .btn:not(.ghost) { width: 100%; justify-content: center; }
 }
+
+/* The level choice on a light card, not black (teacher, 12 December) */
+.hero-card:has(.self-levels), .hero-card:has(.test-sizes) { background: var(--sel-bg); border-color: var(--gold); color: var(--ink); }
+.hero-card:has(.self-levels)::after, .hero-card:has(.test-sizes)::after { display: none; }
+.hero-card:has(.self-levels) h2, .hero-card:has(.test-sizes) h2 { color: var(--ink); }
+.hero-card:has(.self-levels) p, .hero-card:has(.self-levels) .muted, .hero-card:has(.test-sizes) p, .hero-card:has(.test-sizes) .muted { color: var(--text-soft) !important; }
+.hero-card .self-lv, .hero-card .test-size, .hero-card .skip-test { background: var(--card); color: var(--ink); border-color: var(--line); }
+.hero-card .self-lv b, .hero-card .test-size b { color: var(--ink); }
+.hero-card .self-lv span, .hero-card .test-size span { color: var(--text-soft); }
+.hero-card .self-lv:hover, .hero-card .test-size:hover { border-color: var(--btn); }

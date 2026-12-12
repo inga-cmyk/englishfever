@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-12 19:34 (12 December, put in by the agent on Inga's request)
+
+Zip `practice-app-update_16.zip` (commit `fe6b86a`): 30 files, all through her browser: 27 from GitHub, checked by sha256; `card.html`, `index.html`, `src/version.php` from the zip (the Hostinger connector was signed out). `installed.php` (metadata) not uploaded. All assets answer 200, `api.php?r=config` shows 19:34. **Inga: Prepared questions → Add all → Approve all** (new `each-every-move-1.csv`, changed drafts).
+
 ## Live: version 2026-12-11 10:12 (11 December, put in by the agent on Inga's request)
 
 Small zip `practice-changed_4.zip`: new topics *have or have got* and *have in the past* (cards, `have-got-1.csv`, `have-past-1.csv`). 6 files through her browser from GitHub `68ec7fb`, checked by sha256; `card.html`, `index.html`, `src/version.php` through the connector; `installed.php` (metadata) not uploaded. All assets answer 200. **Inga: Prepared questions → Add all → Approve all.**

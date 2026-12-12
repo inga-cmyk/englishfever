@@ -508,6 +508,20 @@
    "set": {
     "5": "The first: they are equal. The second: one book is more interesting. | Both say exactly the same thing. | The first: one book is more interesting. The second: that book is not as interesting."
    }
+  },
+  {
+   "match": [
+    "text",
+    "Write one sentence with older and than: Tom is twelve. Ben is ten.",
+    "Tom is older than Ben. | Tom is two years older than Ben. | Tom is older than Ben is."
+   ],
+   "line": 13,
+   "set": {
+    "3": "Write one sentence with than: Tom is twelve. Ben is ten.",
+    "4": "Tom is older than Ben. | Tom is two years older than Ben. | Tom is older than Ben is. | Ben is younger than Tom. | Ben is two years younger than Tom. | Ben is younger than Tom is.",
+    "6": "Compare with *-er than*: *Tom is older than Ben.* / *Ben is younger than Tom.*",
+    "7": "Salīdzini ar *-er than*: *Tom is older than Ben.* / *Ben is younger than Tom.*"
+   }
   }
  ],
  "wish-rather-1.csv": [
@@ -866,6 +880,17 @@
     "4": "ate | has eaten | 's eaten",
     "13": "has eaten :: Correct too: you look at the empty plate now. Both have no *did*. :: Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*. || 's eaten :: Correct too: you look at the empty plate now. Both have no *did*. :: Arī pareizi: tu skaties uz tukšo šķīvi tagad. Abos nav *did*."
    }
+  },
+  {
+   "match": [
+    "gap",
+    "Who ___ to the cinema with? (you / go)",
+    "did you go"
+   ],
+   "line": 72,
+   "set": {
+    "3": "Who ___ to the cinema with last night? (you / go)"
+   }
   }
  ],
  "b1-tenses-1.csv": [
@@ -970,6 +995,21 @@
    "set": {
     "5": "also accepted: when the teacher walked in they were arguing loudly | they were loudly arguing when the teacher walked in | when the teacher walked in they were loudly arguing"
    }
+  },
+  {
+   "match": [
+    "gap",
+    "Children ___ taller than their parents these days.",
+    "are growing"
+   ],
+   "line": 53,
+   "set": {
+    "3": "AI tools ___ better and better every month.",
+    "4": "are getting",
+    "5": "bank: are getting | got | were getting",
+    "6": "*Better and better* = a change that is happening now: *are getting*.",
+    "7": "*Better and better* = pārmaiņa, kas notiek tagad: *are getting*."
+   }
   }
  ],
  "b1-tenses-2.csv": [
@@ -1069,6 +1109,19 @@
     "4": "had just got | 'd just got | had just gotten | was just getting",
     "13": "had just gotten :: Correct too in American English. :: Arī pareizi amerikāņu angļu valodā. || was just getting :: Correct too: she was arriving at that moment. *Had just got* = she was already home. :: Arī pareizi: viņa tieši tajā brīdī ieradās. *Had just got* = viņa jau bija mājās."
    }
+  },
+  {
+   "match": [
+    "gap",
+    "When ___ your friends ___? (arrive)",
+    "did / arrive"
+   ],
+   "line": 23,
+   "set": {
+    "3": "Your friends are here! When ___ they ___? (arrive)",
+    "6": "*When…?* asks about a finished time: past simple. *When did they arrive?*",
+    "7": "*When…?* jautā par pabeigtu laiku: Past Simple. *When did they arrive?*"
+   }
   }
  ],
  "b1-passives-1.csv": [
@@ -1081,6 +1134,34 @@
    "line": 117,
    "set": {
     "5": "also accepted: the problem hasn't yet been solved"
+   }
+  }
+ ],
+ "typical-b2c1-1.csv": [
+  {
+   "match": [
+    "gap",
+    "Sales fell sharply; ___ , the company cut its prices.",
+    "therefore | as a result | consequently | thus | as a consequence | accordingly | hence | for this reason | in response | because of this"
+   ],
+   "line": 25,
+   "set": {
+    "6": "A result as a new step after a semicolon: *therefore*, *as a result*. *So* joins with a comma instead: *Sales fell, so the company cut its prices.*",
+    "7": "Rezultāts kā jauns solis aiz semikola: *therefore, as a result*. *So* savukārt savieno ar komatu: *Sales fell, so the company cut its prices.*"
+   }
+  }
+ ],
+ "c1-order-1.csv": [
+  {
+   "match": [
+    "gap",
+    "Cold ___ it was, we went for a swim in the lake.",
+    "though | as"
+   ],
+   "line": 10,
+   "set": {
+    "6": "Adjective + *though / as* + subject + verb = although it was cold: *Cold though it was, …* (*as though* means \"as if\" and does not fit here).",
+    "7": "Īpašības vārds + *though / as* + teikuma priekšmets + darbības vārds = lai gan bija auksti: *Cold though it was*, … (*as though* nozīmē \"it kā\" un te neder)."
    }
   }
  ]

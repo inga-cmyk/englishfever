@@ -8768,6 +8768,24 @@
 "why_lv": "Past Perfect = *had* + 3. forma. Tas rāda agrāku pagātnes darbību."
 },
 {
+"id": "fu-A22-2a-r2",
+"skill": "future",
+"level": "A2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "Which sentence is a plan we made before now?",
+"correct": "I'm going to start a course in March.",
+"wrong": [
+"Your bag looks heavy. I'll carry it.",
+"I think prices will go up in March.",
+"The phone's ringing. I'll answer it."
+],
+"why": "*Going to* shows a plan or intention made before speaking.",
+"wrong_why": {},
+"why_lv": "*Going to* rāda plānu vai nodomu, kas radies pirms runāšanas.",
+"wrong_why_lv": {}
+},
+{
 "id": "fu-A22-4a-r2",
 "skill": "future",
 "level": "A2.2",

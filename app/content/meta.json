@@ -5092,6 +5092,10 @@
       [
        "I'm used to [[get]] up early.",
        "I'm used to [[getting]] up early."
+      ],
+      [
+       "I don't eat meat [[no more]].",
+       "I [[no longer]] eat meat. / I don't eat meat [[any more]]."
       ]
      ],
      "uses": [
@@ -5120,16 +5124,26 @@
         "She's [[used to]] working at night.",
         "You'll soon [[get used to]] the new job."
        ]
+      },
+      {
+       "t": "Not true now: *no longer* or *not … any more*",
+       "s": [
+        "no longer",
+        "any more"
+       ],
+       "ex": [
+        "I [[no longer]] eat meat. (before the verb)",
+        "I don't eat meat [[any more]]. (at the end, with *don't*)",
+        "She is [[no longer]] my boss. (after *be*)"
+       ]
       }
      ],
      "watch": [
-      "*would* + verb also tells about past habits, but not about states: *We [[would]] play outside every day. I [[used to]] have a dog.*",
-      "A situation has ended: *I [[no longer]] smoke.* (before the verb; after *be*: *She is [[no longer]] my boss.*) = *I don't smoke [[any more]] / [[any longer]].* (at the end, after a negative). Not *no more*."
+      "*would* + verb also tells about past habits, but not about states: *We [[would]] play outside every day. I [[used to]] have a dog.*"
      ]
     },
     "watch": [
-     "*would* + verb also tells about past habits, but not about states: *We [[would]] play outside every day. I [[used to]] have a dog.*",
-     "A situation has ended: *I [[no longer]] smoke.* (before the verb; after *be*: *She is [[no longer]] my boss.*) = *I don't smoke [[any more]] / [[any longer]].* (at the end, after a negative). Not *no more*."
+     "*would* + verb also tells about past habits, but not about states: *We [[would]] play outside every day. I [[used to]] have a dog.*"
     ]
    },
    "rule_lv": {
@@ -5183,6 +5197,10 @@
       [
        "I'm used to [[get]] up early.",
        "I'm used to [[getting]] up early."
+      ],
+      [
+       "I don't eat meat [[no more]].",
+       "I [[no longer]] eat meat. / I don't eat meat [[any more]]."
       ]
      ],
      "uses": [
@@ -5211,16 +5229,26 @@
         "She's [[used to]] working at night.",
         "You'll soon [[get used to]] the new job."
        ]
+      },
+      {
+       "t": "Tagad vairs nav: *no longer* vai *not … any more*",
+       "s": [
+        "no longer",
+        "any more"
+       ],
+       "ex": [
+        "I [[no longer]] eat meat. (pirms darbības vārda)",
+        "I don't eat meat [[any more]]. (beigās, ar *don't*)",
+        "She is [[no longer]] my boss. (aiz *be*)"
+       ]
       }
      ],
      "watch": [
-      "*would* + darbības vārds arī stāsta par ieradumiem pagātnē, bet ne par stāvokļiem: *We [[would]] play outside every day. I [[used to]] have a dog.*",
-      "Situācija ir beigusies: *I [[no longer]] smoke.* (pirms darbības vārda; aiz *be*: *She is [[no longer]] my boss.*) = *I don't smoke [[any more]] / [[any longer]].* (beigās, aiz nolieguma). Nevis *no more*."
+      "*would* + darbības vārds arī stāsta par ieradumiem pagātnē, bet ne par stāvokļiem: *We [[would]] play outside every day. I [[used to]] have a dog.*"
      ]
     },
     "watch": [
-     "*would* + darbības vārds arī stāsta par ieradumiem pagātnē, bet ne par stāvokļiem: *We [[would]] play outside every day. I [[used to]] have a dog.*",
-     "Situācija ir beigusies: *I [[no longer]] smoke.* (pirms darbības vārda; aiz *be*: *She is [[no longer]] my boss.*) = *I don't smoke [[any more]] / [[any longer]].* (beigās, aiz nolieguma). Nevis *no more*."
+     "*would* + darbības vārds arī stāsta par ieradumiem pagātnē, bet ne par stāvokļiem: *We [[would]] play outside every day. I [[used to]] have a dog.*"
     ]
    },
    "card": "B1"

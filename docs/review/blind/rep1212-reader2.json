@@ -1,0 +1,53 @@
+[
+ {
+  "id": "rep1212-001",
+  "answer": "I'm going to start a course in March.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1212-002",
+  "answer": "did you go",
+  "other_correct": "were you going (possible but less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1212-003",
+  "answer": "are getting",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1212-004",
+  "answer": [
+   "did",
+   "arrive"
+  ],
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Time reference is only implied by 'are here'; past tense is the only sensible reading.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "rep1212-005",
+  "answer": "Tom is older than Ben.",
+  "other_correct": [
+   "Ben is younger than Tom.",
+   "Tom is two years older than Ben."
+  ],
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

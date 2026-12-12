@@ -2585,12 +2585,12 @@
 "why_lv": "*Going to* lieto prognozēm, kas balstītas uz to, ko redzam tagad: *is going to* + pamatforma."
 },
 {
-"id": "fu-A22-2a-r2",
+"id": "fu-A22-2a-r3",
 "skill": "future",
 "level": "A2.2",
 "bloom": 2,
 "kind": "mcq",
-"q": "Which sentence is a plan we made before now?",
+"q": "Which sentence is about a plan?",
 "correct": "I'm going to start a course in March.",
 "wrong": [
 "Your bag looks heavy. I'll carry it.",

@@ -73,6 +73,19 @@ final class Content
         return $it;
     }
 
+    /** Word order: may the first card show a capital letter? Only for statements, where it does not give away a question's form
+     *  (teacher, 12 December: "My parents" with a capital, so learners know how to start). Grading ignores case. */
+    public static function capitalFirst(array $it): bool
+    {
+        if (preg_match('/question/i', (string) ($it['q'] ?? ''))) return false;
+        $first = mb_strtolower(strtok((string) ($it['sentence'] ?? ''), ' '), 'UTF-8');
+        $q = ['do', 'does', 'did', 'is', 'are', 'am', 'was', 'were', 'have', 'has', 'had', 'can', 'could', 'will', 'would', 'shall', 'should', 'may', 'might', 'must',
+              "don't", "doesn't", "didn't", "isn't", "aren't", "wasn't", "weren't", "haven't", "hasn't", "can't", "won't", "wouldn't", "shouldn't", "couldn't",
+              'what', 'where', 'when', 'why', 'who', 'whom', 'whose', 'which', 'how',
+              'never', 'rarely', 'seldom', 'not', 'only', 'little', 'hardly', 'scarcely', 'no', 'nowhere', 'under', 'so', 'such'];   // fronting and inversion: the first word is the point
+        return $first !== '' && !in_array($first, $q, true);
+    }
+
     /** The grammar point of a task (14 November, C1), or null when the map does not know the task. */
     public static function point(?array $it): ?string
     {
@@ -441,6 +454,7 @@ final class Content
         }
         if ($it['kind'] === 'order') {
             $words = array_map(['Grader', 'properCase'], explode(' ', $it['sentence']));
+            if (self::capitalFirst($it)) $words[0] = mb_strtoupper(mb_substr($words[0], 0, 1, 'UTF-8'), 'UTF-8') . mb_substr($words[0], 1, null, 'UTF-8');   // the first card of a statement shows a capital, so learners know where to start (teacher, 12 December)
             $out['need'] = empty($it['extra']) ? count($words) : min(array_map(fn($a) => count(explode(' ', trim($a))), $it['answers'][0] ?? [$it['sentence']]));   // with extra cards, the sentence uses only some of them (teacher, 9 December)
             $out['tokens'] = self::shuffled(array_merge($words, $it['extra'] ?? []), $seed);
         }

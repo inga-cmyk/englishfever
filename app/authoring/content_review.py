@@ -748,6 +748,7 @@ def revise(original):
     report_fix('cf-B11-1b', q='Which sentence is correct?')
     report_fix('cm-B21-5a', q='Which sentence is correct?')
     report_fix('cm-C11-5a', q='Which sentence is correct?')
+    report_fix('fu-A22-2a', q='Which sentence is about a plan?')   # learner report 11 Dec: the old wording was heavy
     report_fix('cs-B11-5a', q='Which sentence is correct?')
     report_fix('cs-B12-5a', q='Which sentence is correct?')
     report_fix('cs-B21-5a', q='Which sentence is correct?')

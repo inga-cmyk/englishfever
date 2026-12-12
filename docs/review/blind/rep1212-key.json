@@ -1,0 +1,197 @@
+{
+ "rep1212-001": {
+  "hash": "f2f91296b49923e2",
+  "gate_key": "future | A2.2 | mcq | Which sentence is about a plan? | I'm going to start a course in March.",
+  "src": "built-in",
+  "point": "will_going",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm going to start a course in March.",
+   "wrong": [
+    "Your bag looks heavy. I'll carry it.",
+    "I think prices will go up in March.",
+    "The phone's ringing. I'll answer it."
+   ]
+  },
+  "item": {
+   "id": "fu-A22-2a-r3",
+   "skill": "future",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is about a plan?",
+   "correct": "I'm going to start a course in March.",
+   "wrong": [
+    "Your bag looks heavy. I'll carry it.",
+    "I think prices will go up in March.",
+    "The phone's ringing. I'll answer it."
+   ],
+   "why": "*Going to* shows a plan or intention made before speaking.",
+   "wrong_why": [],
+   "why_lv": "*Going to* rāda plānu vai nodomu, kas radies pirms runāšanas.",
+   "wrong_why_lv": [],
+   "d": 2.2,
+   "scaffold": 0,
+   "err": [
+    "FUTURE",
+    "TIME-CLAUSE"
+   ],
+   "role": "learn",
+   "point": "will_going",
+   "src": "built-in"
+  }
+ },
+ "rep1212-002": {
+  "hash": "1a2a6aae35196757",
+  "gate_key": "subject_object_q | B1.2 | gap | Who ___ to the cinema with last night? (you / go) | ",
+  "src": "b1-new-3.csv:72",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "did you go"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1198",
+   "skill": "subject_object_q",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Who ___ to the cinema with last night? (you / go)",
+   "why": "Subject question (*Who called?*): no *did / does*. Object question (*Who did you call?*): *did / does* + subject + base verb.",
+   "why_lv": "Jautājums par teikuma priekšmetu (*Who called*?): bez *did / does*. Jautājums par papildinātāju (*Who did you call*?): *did / does* + teik. priekšmets + pamatforma.",
+   "answers": [
+    [
+     "did you go"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "b1-new-3.csv:72"
+  }
+ },
+ "rep1212-003": {
+  "hash": "5bf99423dff2ca59",
+  "gate_key": "present_continuous | B1.1 | gap | AI tools ___ better and better every month. | ",
+  "src": "b1-tenses-1.csv:53",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are getting"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1897",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "AI tools ___ better and better every month.",
+   "why": "*Better and better* = a change that is happening now: *are getting*.",
+   "why_lv": "*Better and better* = pārmaiņa, kas notiek tagad: *are getting*.",
+   "answers": [
+    [
+     "are getting"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are getting",
+    "got",
+    "were getting"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "b1-tenses-1.csv:53"
+  }
+ },
+ "rep1212-004": {
+  "hash": "004e376932211cb1",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | Your friends are here! When ___ they ___? (arrive) | ",
+  "src": "compare-past-1.csv:23",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "did"
+    ],
+    [
+     "arrive"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2518",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Your friends are here! When ___ they ___? (arrive)",
+   "why": "*When…?* asks about a finished time: past simple. *When did they arrive?*",
+   "why_lv": "*When…?* jautā par pabeigtu laiku: Past Simple. *When did they arrive?*",
+   "answers": [
+    [
+     "did"
+    ],
+    [
+     "arrive"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "compare-past-1.csv:23"
+  }
+ },
+ "rep1212-005": {
+  "hash": "a5800bacd64dbe2f",
+  "gate_key": "comparison | A2.1 | text | Write one sentence with than: Tom is twelve. Ben is ten. | ",
+  "src": "comparison-1.csv:13",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Tom is older than Ben.",
+     "Tom is two years older than Ben.",
+     "Tom is older than Ben is.",
+     "Ben is younger than Tom.",
+     "Ben is two years younger than Tom.",
+     "Ben is younger than Tom is."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2568",
+   "skill": "comparison",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Write one sentence with than: Tom is twelve. Ben is ten.",
+   "why": "Compare with *-er than*: *Tom is older than Ben.* / *Ben is younger than Tom.*",
+   "why_lv": "Salīdzini ar *-er than*: *Tom is older than Ben.* / *Ben is younger than Tom.*",
+   "answers": [
+    [
+     "Tom is older than Ben.",
+     "Tom is two years older than Ben.",
+     "Tom is older than Ben is.",
+     "Ben is younger than Tom.",
+     "Ben is two years younger than Tom.",
+     "Ben is younger than Tom is."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "comparison-1.csv:13"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "rep1212-001",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is about a plan?",
+  "options": [
+   "Your bag looks heavy. I'll carry it.",
+   "I think prices will go up in March.",
+   "The phone's ringing. I'll answer it.",
+   "I'm going to start a course in March."
+  ]
+ },
+ {
+  "id": "rep1212-002",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Who ___ to the cinema with last night? (you / go)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "rep1212-003",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "AI tools ___ better and better every month.",
+  "word_cards": [
+   "got",
+   "were getting",
+   "are getting"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "rep1212-004",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Your friends are here! When ___ they ___? (arrive)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "rep1212-005",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Write one sentence with than: Tom is twelve. Ben is ten.",
+  "note": "the learner types a whole sentence"
+ }
+]

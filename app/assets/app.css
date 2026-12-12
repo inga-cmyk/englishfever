@@ -1392,3 +1392,4 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .xp-count.xp-done { animation: xpPop .5s ease-out; }
 .feedback h3 .card-flags { margin-left: 10px; }
 @media (prefers-reduced-motion: reduce) { .xp-fly { display: none; } .xp-pop, .xp-count.xp-done { animation: none; } }
+.rc-col-r .who, .rc-choice tbody th, .rc-choice tbody td:first-child { font-weight: 600; }

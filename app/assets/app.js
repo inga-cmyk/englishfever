@@ -1996,7 +1996,7 @@
     }
 
     inputs.forEach(function (i) {
-      if (i.tagName === 'INPUT') i.addEventListener('keydown', function (e) { if (e.key === 'Enter' && canSubmit()) { e.preventDefault(); doSubmit(); } });
+      if (i.tagName === 'INPUT' || i.tagName === 'TEXTAREA') i.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); if (canSubmit()) doSubmit(); } });
     });
 
     var feedback = h('div', { 'aria-live': 'polite' });
@@ -2196,24 +2196,27 @@
         var reason = '';
         var foot = box.closest('.fb-foot') || box.parentNode;   // the panel under a fresh answer, or the row of a task looked at again
         var continueButton = foot.querySelector('.nextbtn');
-        if (continueButton) continueButton.disabled = true;
-        function unlockContinue() { if (continueButton) continueButton.disabled = false; }
+        var sent = false;
+        function unlockContinue() {}
         var chips = RATE_REASONS.map(function (x) {
           var c = h('button', { type: 'button', class: 'chip rate-c', 'aria-pressed': 'false' }, x[1]);
           c.addEventListener('click', function () { reason = reason === x[0] ? '' : x[0]; chips.forEach(function (o) { o.setAttribute('aria-pressed', 'false'); }); if (reason) c.setAttribute('aria-pressed', 'true'); });
           return c;
         });
-        var ta = h('textarea', { class: 'rate-t', rows: 2, maxlength: 400, placeholder: 'Comment', 'aria-label': 'Comment' });
-        var send = h('button', { type: 'button', class: 'btn small' }, 'Send');
+        var ta = h('textarea', { class: 'rate-t', rows: 2, maxlength: 400, placeholder: 'What is wrong? It is sent when you press Continue.', 'aria-label': 'Comment' });
         var cancel = h('button', { type: 'button', class: 'btn ghost small' }, 'Cancel');
-        var panel = h('div', { class: 'rate-p' }, h('div', { class: 'rate-cs' }, chips), ta, h('div', { class: 'row', style: 'gap:8px' }, send, cancel));
-        cancel.addEventListener('click', function () { panel.remove(); box.hidden = false; unlockContinue(); });
-        send.addEventListener('click', function () {
-          send.disabled = true;
+        var panel = h('div', { class: 'rate-p' }, h('div', { class: 'rate-cs' }, chips), ta, h('div', { class: 'row', style: 'gap:8px' }, cancel));
+        cancel.addEventListener('click', function () { sent = true; panel.remove(); box.hidden = false; });
+        // no Send button (teacher, 12 December): what the learner chose or wrote goes when they press Continue
+        function sendNow() {
+          if (sent || (!reason && !ta.value.trim())) return;
+          sent = true;
           track('report', it.skill);
-          api('report', { item_id: it.id, reason: reason, comment: ta.value }).then(function () { state.reported[it.id] = true; panel.remove(); box.hidden = false; unlockContinue(); thanks('Thanks for your feedback.'); })
-            .catch(function (e) { send.disabled = false; UI.toast(e.message); });
-        });
+          state.reported[it.id] = true;
+          api('report', { item_id: it.id, reason: reason, comment: ta.value }).then(function () { thanks('Thanks for your feedback.'); }).catch(function (e) { UI.toast(e.message); });
+        }
+        if (continueButton) continueButton.addEventListener('click', sendNow, true);
+        window.addEventListener('hashchange', sendNow, { once: true });
         box.hidden = true;
         foot.insertBefore(panel, foot.firstChild);
         var sp = foot.parentNode && foot.parentNode.parentNode && foot.parentNode.parentNode.querySelector('.fb-spacer'); if (sp) sp.style.height = (foot.parentNode.offsetHeight + 12) + 'px';

@@ -1393,3 +1393,12 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .feedback h3 .card-flags { margin-left: 10px; }
 @media (prefers-reduced-motion: reduce) { .xp-fly { display: none; } .xp-pop, .xp-count.xp-done { animation: none; } }
 .rc-col-r .who, .rc-choice tbody th, .rc-choice tbody td:first-child { font-weight: 600; }
+
+/* Action buttons green, like Check (teacher, 12 December); on a phone the main buttons take the full width */
+:root { --btn: #166B5D; --btn-hover: #0F5348; --btn-bg: #E6F2EF; --btn-glow: 0 8px 20px rgba(22,107,93,.3); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --btn: #1E8A78; --btn-hover: #26A38E; --btn-bg: #12302A; } }
+:root[data-theme="dark"] { --btn: #1E8A78; --btn-hover: #26A38E; --btn-bg: #12302A; }
+@media (max-width: 720px) {
+  main .card > .btn:not(.small):not(.ghost), main .card .row > .btn:only-child:not(.small):not(.ghost),
+  .hp .btn:not(.small), .summary .btn:not(.small):not(.ghost), .fb-foot .nextbtn, .actbar .btn:not(.ghost) { width: 100%; justify-content: center; }
+}

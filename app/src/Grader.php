@@ -403,6 +403,7 @@ final class Grader
             foreach ($acc as $k => $a) {
                 $t = self::typoMatch($v, $a, $prompt);
                 if ($t === null && !$isGap) $t = self::pluralSlip($v, $a, $prompt, $accepted[$k]);
+                if ($t === null && !$isGap) $t = self::wordSwap($v, $a, $prompt, $accepted[$k]);
                 if ($t !== null) return array_merge($notes, $t);
             }
         }
@@ -500,6 +501,44 @@ final class Grader
             }
         }
         return null;
+    }
+
+    /** Words that carry grammar: a different one is a grammar answer, never a "word slip". */
+    private const GRAMMAR_WORDS = ['a','an','the','some','any','much','many','few','little','no','not','this','that','these','those','each','every','all','both',
+        'either','neither','my','your','his','her','its','our','their','i','you','he','she','it','we','they','me','him','us','them','mine','yours','hers','ours','theirs',
+        'myself','yourself','himself','herself','itself','ourselves','themselves','who','whom','whose','which','what','where','when','why','how','if','unless','than','as',
+        'so','such','too','enough','very','more','most','less','least','already','yet','still','just','ever','never','since','for','ago','during','while','until','till',
+        'be','am','is','are','was','were','been','being','have','has','had','do','does','did','will','would','shall','should','can','could','may','might','must','ought',
+        'used','going','to','and','but','or','because','although','though','there','here','one','ones','other','another','else','own','same','only','also','even',
+        'on','in','at','by','with','from','about','of','after','before','without','near','into','onto','over','under','up','down','out','off','through','across','along','towards'];
+
+    /**
+     * A sentence task (not a gap): the grammar is right but ONE content word copied from the task is replaced by another word
+     * ("He hasn't finished his job." for "... his work."). Not a grammar mistake (teacher, 12 December): counted as correct with a
+     * note, and so it never goes to Second Chance. Only when the replaced word is in the task, both words are content words
+     * (not on GRAMMAR_WORDS), and the new word is not another form of it (work / worked, child / children).
+     */
+    private static function wordSwap(string $given, string $accepted, array $prompt, string $acceptedRaw = ''): ?array
+    {
+        $g = explode(' ', $given);
+        $a = explode(' ', $accepted);
+        if (count($g) !== count($a) || count($a) < 4) return null;
+        $diff = [];
+        foreach ($a as $i => $w) if ($g[$i] !== $w) $diff[] = $i;
+        if (count($diff) !== 1) return null;
+        $w = $a[$diff[0]]; $x = $g[$diff[0]];
+        $clean = fn($s) => trim($s, ".,!?;:'\"");
+        $wc = $clean($w); $xc = $clean($x);
+        if ($wc === '' || $xc === '' || !isset($prompt[$wc])) return null;
+        if (in_array($wc, self::GRAMMAR_WORDS, true) || in_array($xc, self::GRAMMAR_WORDS, true)) return null;
+        if (mb_strlen($wc, 'UTF-8') < 3 || mb_strlen($xc, 'UTF-8') < 3 || !preg_match('/^\p{L}+$/u', $xc)) return null;
+        $p = 0; $max = min(strlen($wc), strlen($xc));
+        while ($p < $max && $wc[$p] === $xc[$p]) $p++;
+        if ($p >= 3) return null;   // the same word in another form: that is grammar
+        foreach (preg_split('/\s+/u', $acceptedRaw) as $j => $rw) if ($j > 0 && mb_strtolower(trim($rw, ".,!?;:'\""), 'UTF-8') === $wc && preg_match('/^\p{Lu}/u', $rw)) return null;   // a name (Peter): a person, not a word slip
+        if (levenshtein($wc, $xc) <= 2 || count_chars($wc, 3) === count_chars($xc, 3)) return null;   // a misspelling (paly), not another word: the typo rules decide
+        if ($w !== $wc && $x === $xc) return null;   // punctuation lost with it: not just a word
+        return ["Grammar correct! Use the word from the task: $wc (not $xc)."];
     }
 
     /** Same words except for at most two typos in words copied from the task. Null if not. */

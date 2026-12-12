@@ -2541,9 +2541,8 @@
       var practised = (s.by_skill || []).map(function (k) { return k.id; }), one = practised.length === 1;
       repeatBox = h('div', { class: 'repeat-box' },
         here ? h('div', null,
-          s.open_here_q ? comebackButton('btn repeat-btn', (one ? 'Practise this rule again (' : 'Practise these rules again (') + plural(s.open_here_q, 'question', 'questions') + ')', practised) : null,
-          h('div', { class: 'small muted', style: s.open_here_q ? 'margin-top:6px' : '' }, (here === 1 ? 'One mistake' : here + ' mistakes') + (one ? ' on this rule ' : ' on these rules ') + (here === 1 ? 'is' : 'are') + ' waiting to be fixed.'
-            + (s.open_here_q ? (one ? ' You get new sentences on the same rule.' : ' You get new sentences on the same rules.') : (here === 1 ? ' It comes' : ' They come') + ' back tomorrow in Second Chance.'))) : null,
+          // "Practise this rule again" is gone: the "Let's fix these right away" popup does it (teacher, 12 December)
+          h('div', { class: 'small muted' }, (here === 1 ? 'One mistake' : here + ' mistakes') + (one ? ' on this rule ' : ' on these rules ') + (here === 1 ? 'waits' : 'wait') + ' in Second Chance.')) : null,
         other ? h('p', { class: 'row', style: 'gap:12px;margin:' + (here ? '12px' : '0') + ' 0 0' },
           h('span', { class: 'small muted' }, (here ? 'Other topics: ' : 'Mistakes still to fix: ') + plural(other, 'mistake', 'mistakes') + ' in Second Chance.'),
           comebackButton('btn small ghost fn-chance', 'Second Chance')) : null);

@@ -270,6 +270,8 @@ final class Engine
         $item = Content::item($itemId);
         $answer = $skip ? '' : self::cleanAnswer($answer);   // Skip = "I don't know": counted as not known, no guessing, no XP (teacher, 27 October)
         $g = Grader::grade($item, $skip ? (in_array($item['kind'], ['gap', 'order', 'match'], true) ? [] : '') : $answer);
+        // a word slip counted as correct (teacher, 12 December): noted for the teacher's review on the Usage page
+        if (!empty($g['correct']) && preg_grep('/^Grammar correct! Use the word from the task/', $g['notes'] ?? [])) Usage::record($uid, [['word_slip', $itemId]]);
         $ok = $skip ? false : $g['correct'];
         // open writing: the AI check adds what the pattern check cannot see (agreement, word order ...); without a key nothing changes
         $ai = (!$skip && $item['kind'] === 'write') ? AiGrader::check($item, is_array($answer) ? (string) ($answer[0] ?? '') : (string) $answer) : null;

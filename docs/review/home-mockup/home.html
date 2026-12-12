@@ -1,0 +1,70 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../../../app/assets/app.css">
+<style>
+body{display:block;padding:0}
+.wrap{max-width:430px;margin:0 auto;padding:12px 16px 90px}
+.top{display:flex;justify-content:space-between;align-items:center;margin:4px 0 12px}
+.top b{font-size:20px;color:var(--ink)}
+.chips{display:flex;gap:8px;align-items:center}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 10px;font-weight:600;color:var(--ink);font-size:15px}
+.bell{position:relative;font-size:22px;background:none;border:0}
+.bell i{position:absolute;top:-2px;right:-4px;background:var(--raspberry);color:#fff;border-radius:10px;font-size:11px;font-style:normal;padding:0 5px;font-weight:700}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:14px}
+.hero{background:linear-gradient(135deg,#166B5D,#1F8A77);color:#fff;border:0}
+.hero .lab{opacity:.85;font-size:14px;margin:0}
+.hero h2{color:#fff;margin:2px 0 12px;font-size:22px}
+.hring{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.hring svg{flex:none}
+.hring .t{font-size:15px}
+.go{display:block;width:100%;background:#fff;color:#166B5D;border:0;border-radius:14px;padding:14px;font-size:19px;font-weight:800}
+.alt{display:block;text-align:center;color:#fff;opacity:.9;margin-top:10px;font-size:15px;text-decoration:underline}
+.sc{display:flex;gap:12px;align-items:center;border-left:6px solid var(--raspberry)}
+.sc .n{font-size:30px;font-weight:800;color:var(--raspberry);min-width:40px;text-align:center}
+.sc b{color:var(--ink);font-size:17px}.sc .btn{margin-left:auto}
+.adv{background:#C8283C;color:#fff;border:0;display:flex;gap:12px;align-items:center}
+.adv b{font-size:17px}
+h3{margin:0 0 4px;color:var(--ink);font-size:18px}
+.sub{margin:0 0 12px;color:var(--muted);font-size:14px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:flex;gap:12px;align-items:center;padding:8px 0;font-size:16px;color:var(--ink)}
+.dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;flex:none}
+.done .dot{background:var(--good);color:#fff}
+.now .dot{background:var(--btn);color:#fff;box-shadow:0 0 0 4px var(--btn-bg)}
+.next .dot{background:var(--line);color:var(--muted)}
+.done{color:var(--muted)!important;text-decoration:line-through}
+.now{font-weight:700}
+.steps li+li{border-top:1px dashed var(--line)}
+.wk{display:flex;justify-content:space-between;align-items:end;height:70px;margin:10px 0 6px}
+.wk span{width:11%;background:var(--gold);border-radius:6px 6px 0 0}
+.wl{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.hrem{display:flex;align-items:center;gap:10px;background:var(--gold-pale);border-radius:12px;padding:10px;margin-top:12px;font-size:15px;color:var(--ink)}
+.hrem .btn{margin-left:auto}
+.nav{position:static;margin:0 -16px;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 0 10px;font-size:13px;color:var(--muted)}
+.nav b{color:var(--btn)}
+.lbl{position:absolute;left:0;background:#ffeb3b;color:#000;font:700 12px system-ui;padding:2px 6px;border-radius:4px}
+[hidden]{display:none!important}.hnote{background:var(--good-bg);border:2px solid var(--good);color:var(--good);border-radius:14px;padding:12px;font-weight:700;margin-bottom:14px;display:flex;gap:10px;align-items:center;font-size:16px}
+</style></head><body>
+<div class="wrap">
+<div class="top"><b>Hi! 👋</b><div class="chips"><span class="chip">🔥 5</span><span class="chip">B1</span><button class="bell">🔔<i>2</i></button></div></div>
+<div class="hnote" id="after" hidden>✓ Step 3 done! Next: Past continuous</div>
+<div class="c hero">
+ <p class="lab">Your next step</p>
+ <h2 id="topic">Past simple: questions</h2>
+ <div class="hring"><svg width="58" height="58" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="4"/><circle id="arc" cx="18" cy="18" r="15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="21 94" transform="rotate(-90 18 18)"/><text x="18" y="22" text-anchor="middle" fill="#fff" font-size="10" font-weight="800" id="num">3/14</text></svg>
+ <div class="t"><b>B1 path</b><br>Step <span id="st">3</span> of 14</div></div>
+ <button class="go">Practise now →</button>
+ <a class="alt">or choose a topic</a>
+</div>
+<div class="c sc"><div class="n">7</div><div><b>Second Chance</b><br><span class="small muted">Fix your mistakes</span></div><button class="btn small">Fix</button></div>
+<div class="c adv"><span style="font-size:34px">🎄</span><div><b>Advent door 12 is open!</b><br><span style="opacity:.9">Answer 1 task to see it</span></div></div>
+<div class="c"><h3>My learning path</h3><p class="sub">The recommended order. Start at the top.</p>
+<ol class="steps"><li class="done"><span class="dot">✓</span>Present simple: questions</li><li class="done" id="s2"><span class="dot">✓</span>Have or have got</li><li class="now" id="s3"><span class="dot">3</span>Past simple: questions</li><li class="next"><span class="dot">4</span>Past continuous</li></ol>
+<button class="btn ghost small" style="margin-top:6px">All steps</button></div>
+<div class="c"><h3>This week</h3><p class="sub">42 min · 180 XP · 3 topics better</p>
+<div class="wk"><span style="height:40%"></span><span style="height:70%"></span><span style="height:10%"></span><span style="height:90%"></span><span style="height:55%"></span><span style="height:5%"></span><span style="height:30%;background:var(--btn)"></span></div>
+<div class="wl"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+<div class="hrem">⏰ You practise most at <b>20:00</b><button class="btn small">Remind me</button></div></div>
+</div>
+<div class="nav"><b>🏠 Home</b><span>✏️ Practice</span><span>🏆 Leaderboard</span><span>👤 Profile</span></div>
+<script>if(location.hash=='#after'){after.hidden=false;topic.textContent='Past continuous';st.textContent='4';num.textContent='4/14';arc.setAttribute('stroke-dasharray','27 94');s3.className='done';s3.firstChild.textContent='✓';var n=s3.nextElementSibling;n.className='now'}</script>
+</body></html>

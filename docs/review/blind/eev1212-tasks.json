@@ -1,0 +1,157 @@
+[
+ {
+  "id": "eev1212-001",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Every child in the class ___ a pet. (have)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "eev1212-002",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ student needs a pencil for the test.",
+  "options": [
+   "All",
+   "Each of",
+   "Every"
+  ]
+ },
+ {
+  "id": "eev1212-003",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I was ill on Sunday, so I stayed in bed ___.",
+  "options": [
+   "every day",
+   "all day",
+   "each day"
+  ]
+ },
+ {
+  "id": "eev1212-004",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Write *all* or *every*: We go swimming ___ Saturday morning.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "eev1212-005",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: Every students in my class speaks English.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "eev1212-006",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Write *each* or *every*: She wore a ring on ___ hand, one gold and one silver.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "eev1212-007",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "All the guests have a key.",
+   "Each of the rooms have a TV.",
+   "Every flat has a kitchen.",
+   "Each room has a TV."
+  ]
+ },
+ {
+  "id": "eev1212-008",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Write *whole* or *all*: We spent the ___ weekend painting the kitchen.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "eev1212-009",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Say it another way with *whole*: I've lived in this town all my life.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "eev1212-010",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "free",
+   "a",
+   "guest",
+   "every",
+   "gets",
+   "party",
+   "drink",
+   "the",
+   "at"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "eev1212-011",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The cat jumped ___ the box and went to sleep.",
+  "options": [
+   "to",
+   "into",
+   "in"
+  ]
+ },
+ {
+  "id": "eev1212-012",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We walked ___ the bridge to the other side of the river.",
+  "options": [
+   "into",
+   "across",
+   "along"
+  ]
+ },
+ {
+  "id": "eev1212-013",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "He got ___ ___ the taxi and paid the driver.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "eev1212-014",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The train goes ___ a long tunnel under the mountain.",
+  "options": [
+   "through",
+   "across",
+   "past"
+  ]
+ },
+ {
+  "id": "eev1212-015",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: I usually go to home after work.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "eev1212-016",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "We arrived ___ London late at night. (a city)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "eev1212-017",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "He climbed ___ the ladder to fix the roof.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

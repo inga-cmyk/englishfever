@@ -9852,6 +9852,403 @@ return json_decode(<<<'EF_JSON_END'
    "card": "A2"
   },
   {
+   "id": "each_every",
+   "label": "Each, every, all, whole",
+   "area": "nouns",
+   "levels": [
+    "A2.2",
+    "B1.1",
+    "B1.2"
+   ],
+   "rule": {
+    "form": [
+     "*each / every* + one person or thing + *has, is*; *all* + the group; *all day* = the *whole* day."
+    ],
+    "use": [
+     "*Every student has a book. All the students have a book. It rained all day.*"
+    ],
+    "signals": "*each, every, each of, all, whole*",
+    "example": "*Each of my sisters lives in a different country.*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "examples"
+      ],
+      "rows": [
+       [
+        "each / every: one by one",
+        "*[[Every]] student [[has]] a book.* || *[[Each]] room [[has]] a balcony.*"
+       ],
+       [
+        "all: the group together",
+        "*[[All]] the students [[have]] a book.*"
+       ],
+       [
+        "every day: again and again",
+        "*I swim [[every]] day.* (Monday, Tuesday…)"
+       ],
+       [
+        "all day / the whole day: from start to end",
+        "*It rained [[all]] day.* = *the [[whole]] day*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "[[Every]] students [[have]] a book.",
+       "[[Every]] student [[has]] a book."
+      ],
+      [
+       "[[Each]] of the flats [[have]] a balcony.",
+       "[[Each]] of the flats [[has]] a balcony."
+      ],
+      [
+       "It rained [[every]] day yesterday.",
+       "It rained [[all]] day yesterday."
+      ],
+      [
+       "[[Every]] of my friends came.",
+       "[[Each]] of my friends came. / [[All]] my friends came."
+      ],
+      [
+       "the [[all]] team",
+       "the [[whole]] team / [[all]] the team"
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Each or every?",
+       "s": [
+        "each of",
+        "every single",
+        "two hands"
+       ],
+       "ex": [
+        "[[Each]] of my sisters [[lives]] in a different country.",
+        "She had a bag in [[each]] hand. (two hands: only *each*)",
+        "I've read [[every]] single review."
+       ]
+      },
+      {
+       "t": "All day or every day?",
+       "s": [
+        "all day",
+        "every day"
+       ],
+       "ex": [
+        "It rained [[all]] day. (one day, from morning to night)",
+        "The museum is open [[every]] day except Monday."
+       ]
+      },
+      {
+       "t": "Whole",
+       "s": [
+        "the whole",
+        "my whole life"
+       ],
+       "ex": [
+        "The [[whole]] team stayed late.",
+        "I've lived here my [[whole]] life."
+       ]
+      }
+     ],
+     "watch": [
+      "After *each* and *every*: one person or thing, so *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
+     ]
+    },
+    "watch": [
+     "After *each* and *every*: one person or thing, so *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*each / every* + viens cilvēks vai *lieta + has, is; all + visa grupa; all day = the whole day* (*visu* dienu)."
+    ],
+    "use": [
+     "*Every student has a book.* *All the students have a book.* *It rained all day.*"
+    ],
+    "signals": "*each, every, each of, all, whole*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "piemēri"
+      ],
+      "rows": [
+       [
+        "each / every: katrs atsevišķi",
+        "*[[Every]] student [[has]] a book.* || *[[Each]] room [[has]] a balcony.*"
+       ],
+       [
+        "all: visi kopā",
+        "*[[All]] the students [[have]] a book.*"
+       ],
+       [
+        "every day: katru dienu",
+        "*I swim [[every]] day.*"
+       ],
+       [
+        "all day / the whole day: visu dienu",
+        "*It rained [[all]] day.* = *the [[whole]] day*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "[[Every]] students [[have]] a book.",
+       "[[Every]] student [[has]] a book."
+      ],
+      [
+       "[[Each]] of the flats [[have]] a balcony.",
+       "[[Each]] of the flats [[has]] a balcony."
+      ],
+      [
+       "It rained [[every]] day yesterday.",
+       "It rained [[all]] day yesterday."
+      ],
+      [
+       "[[Every]] of my friends came.",
+       "[[Each]] of my friends came. / [[All]] my friends came."
+      ],
+      [
+       "the [[all]] team",
+       "the [[whole]] team / [[all]] the team"
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Each vai every?",
+       "s": [
+        "each of",
+        "every single",
+        "abās rokās"
+       ],
+       "ex": [
+        "[[Each]] of my sisters [[lives]] in a different country.",
+        "She had a bag in [[each]] hand. (divas rokas: tikai *each*)",
+        "I've read [[every]] single review."
+       ]
+      },
+      {
+       "t": "All day vai every day?",
+       "s": [
+        "all day",
+        "every day"
+       ],
+       "ex": [
+        "It rained [[all]] day. (visu dienu)",
+        "The museum is open [[every]] day except Monday. (katru dienu)"
+       ]
+      },
+      {
+       "t": "Whole",
+       "s": [
+        "the whole",
+        "my whole life"
+       ],
+       "ex": [
+        "The [[whole]] team stayed late.",
+        "I've lived here my [[whole]] life."
+       ]
+      }
+     ],
+     "watch": [
+      "Aiz *each* un *every* ir viens: *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
+     ]
+    },
+    "watch": [
+     "Aiz *each* un *every* ir viens: *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
+    ]
+   },
+   "card": "B1"
+  },
+  {
+   "id": "prep_move",
+   "label": "Prepositions of movement: into, across, through, along, past",
+   "area": "prepositions",
+   "levels": [
+    "A2.1",
+    "A2.2"
+   ],
+   "rule": {
+    "form": [
+     "*to, into, out of, across, through, along, past, up, down*; *arrive in / at*, *get to*, *go home*."
+    ],
+    "use": [
+     "*She walked into the room. We swam across the river. I went home.*"
+    ],
+    "signals": "*go, walk, run, drive, get, arrive*",
+    "example": "*Walk past the bank and turn left.*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "where you go",
+       "example"
+      ],
+      "rows": [
+       [
+        "to a place",
+        "*Let's go [[to]] the park.*"
+       ],
+       [
+        "into / out of a room, a car",
+        "*She walked [[into]] the room.* || *He got [[out of]] the car.*"
+       ],
+       [
+        "across a street, a river",
+        "*We swam [[across]] the river.*"
+       ],
+       [
+        "through a door, a tunnel, a forest",
+        "*The cat came in [[through]] the window.*"
+       ],
+       [
+        "along a road, a beach",
+        "*Let's walk [[along]] the beach.*"
+       ],
+       [
+        "past a building",
+        "*Walk [[past]] the bank and turn left.*"
+       ],
+       [
+        "up / down the stairs, a hill",
+        "*He ran [[up]] the stairs.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "I go [[to]] home at six.",
+       "I go [[home]] at six."
+      ],
+      [
+       "What time did you get [[to]] home?",
+       "What time did you get [[home]]?"
+      ],
+      [
+       "We arrived [[to]] Riga.",
+       "We arrived [[in]] Riga. / We arrived [[at]] the airport."
+      ],
+      [
+       "She walked [[in]] the room.",
+       "She walked [[into]] the room."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Arrive, get to, go home",
+       "s": [
+        "arrive in",
+        "arrive at",
+        "get to",
+        "home"
+       ],
+       "ex": [
+        "We arrived [[in]] Riga at night. (a city, a country)",
+        "We arrived [[at]] the station. (a building, a place)",
+        "What time did you [[get to]] work?",
+        "I went [[home]] early. (no *to*)"
+       ]
+      }
+     ],
+     "watch": [
+      "*in* = where something is; *into* = moving from outside to inside: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
+     ]
+    },
+    "watch": [
+     "*in* = where something is; *into* = moving from outside to inside: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*to, into, out of, across, through, along, past, up, down; arrive in / at, get to, go home*."
+    ],
+    "use": [
+     "*She walked into the room.* *We swam across the river.* *I went home.*"
+    ],
+    "signals": "*go, walk, run, drive, get, arrive*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "kurp kustas",
+       "piemērs"
+      ],
+      "rows": [
+       [
+        "uz vietu",
+        "*Let's go [[to]] the park.*"
+       ],
+       [
+        "iekšā / ārā no telpas, mašīnas",
+        "*She walked [[into]] the room.* || *He got [[out of]] the car.*"
+       ],
+       [
+        "pāri ielai, upei",
+        "*We swam [[across]] the river.*"
+       ],
+       [
+        "cauri durvīm, tunelim, mežam",
+        "*The cat came in [[through]] the window.*"
+       ],
+       [
+        "gar ceļu, pludmali",
+        "*Let's walk [[along]] the beach.*"
+       ],
+       [
+        "garām ēkai",
+        "*Walk [[past]] the bank and turn left.*"
+       ],
+       [
+        "augšā / lejā pa kāpnēm, kalnu",
+        "*He ran [[up]] the stairs.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "I go [[to]] home at six.",
+       "I go [[home]] at six."
+      ],
+      [
+       "What time did you get [[to]] home?",
+       "What time did you get [[home]]?"
+      ],
+      [
+       "We arrived [[to]] Riga.",
+       "We arrived [[in]] Riga. / We arrived [[at]] the airport."
+      ],
+      [
+       "She walked [[in]] the room.",
+       "She walked [[into]] the room."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Arrive, get to, go home",
+       "s": [
+        "arrive in",
+        "arrive at",
+        "get to",
+        "home"
+       ],
+       "ex": [
+        "We arrived [[in]] Riga at night. (pilsēta, valsts)",
+        "We arrived [[at]] the station. (ēka, vieta)",
+        "What time did you [[get to]] work?",
+        "I went [[home]] early. (bez *to*)"
+       ]
+      }
+     ],
+     "watch": [
+      "*in* = kur kaut kas ir; *into* = kustība no ārpuses iekšā: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
+     ]
+    },
+    "watch": [
+     "*in* = kur kaut kas ir; *into* = kustība no ārpuses iekšā: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
+    ]
+   },
+   "card": "A2"
+  },
+  {
    "id": "cmp_ppc",
    "label": "Present perfect simple or continuous",
    "area": "active",
@@ -15216,6 +15613,20 @@ return json_decode(<<<'EF_JSON_END'
    "to": "have_got",
    "points": [
     "have_got"
+   ]
+  },
+  {
+   "from": "agreement",
+   "to": "each_every",
+   "points": [
+    "each_every"
+   ]
+  },
+  {
+   "from": "prep_time_place",
+   "to": "prep_move",
+   "points": [
+    "prep_move"
    ]
   },
   {

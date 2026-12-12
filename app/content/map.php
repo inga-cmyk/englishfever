@@ -2018,6 +2018,7 @@ return json_decode(<<<'EF_JSON_END'
 ],
 "name": "Each, every, all, whole",
 "topics": [
+"each_every",
 "agreement"
 ]
 },
@@ -2861,6 +2862,7 @@ return json_decode(<<<'EF_JSON_END'
 ],
 "name": "Movement: to, into, out of, across, through, along, past; arrive in / at",
 "topics": [
+"prep_move",
 "prep_time_place",
 "dep_prepositions"
 ]
@@ -6247,6 +6249,13 @@ return json_decode(<<<'EF_JSON_END'
 "cmp_pp_ps | gap | Complete with one word in each gap: ___ you ___ the workshop yesterday? (enjoy) | ": "pp_ps",
 "present_perfect | mcq | Which sentence is NOT correct? | I have visited that museum last weekend.": "pp_ps",
 "present_perfect | mcq | Which sentence is NOT correct? | I have finished school in 2019.": "pp_ps",
+"prep_move | mcq | Choose the correct option: The cat jumped ___ the box and went to sleep. | into": "prep_move",
+"prep_move | mcq | Choose the correct option: We walked ___ the bridge to the other side of the river. | across": "prep_move",
+"prep_move | gap | He got ___ ___ the taxi and paid the driver. (leave) | ": "prep_move",
+"prep_move | mcq | Choose the correct option: The train goes ___ a long tunnel under the mountain. | through": "prep_move",
+"prep_move | text | Correct the mistake: I usually go to home after work. | ": "prep_move",
+"prep_move | gap | We arrived ___ London late at night. | ": "prep_move",
+"prep_move | gap | He climbed ___ the ladder and onto the roof. | ": "prep_move",
 "prep_time_place | mcq | Choose the correct option: We arrived ___ the hotel after midnight. | at": "prep_move",
 "prep_time_place | mcq | Choose the correct option: What time did you ___ the office today? | get to": "prep_move",
 "prep_time_place | mcq | Which sentence has a mistake? | We arrived to Oslo late on Friday.": "prep_move",
@@ -7598,6 +7607,16 @@ return json_decode(<<<'EF_JSON_END'
 "more_modals | mcq | Choose the correct option: Everyone outside is wearing a coat and a hat. It ___ be very cold today. | must": "deduction",
 "more_modals | mcq | Choose the correct option: This ___ be the right address. There's no number 52 on this street. | can't": "deduction",
 "more_modals | mcq | Choose the correct option: Mark works at two jobs and has three small children. He ___ be bored at home. | can't": "deduction",
+"each_every | gap | Every child in the class ___ a pet. (have) | ": "each_every",
+"each_every | mcq | Choose the correct option: ___ student needs a pencil for the test. | Every": "each_every",
+"each_every | mcq | Choose the correct option: I was ill on Sunday, so I stayed in bed ___. | all day": "each_every",
+"each_every | gap | Write *all* or *every*: There is a bus ___ ten minutes. | ": "each_every",
+"each_every | text | Correct the mistake: Every students in my class speaks English. | ": "each_every",
+"each_every | gap | Write *each* or *every*: She wore a ring on ___ hand, one gold and one silver. | ": "each_every",
+"each_every | mcq | Which sentence is NOT correct? | Each of the rooms have a TV.": "each_every",
+"each_every | gap | Write *whole* or *all*: We spent the ___ weekend painting the kitchen. | ": "each_every",
+"each_every | text | Say it another way with *whole*: I've lived in this town all my life. | ": "each_every",
+"each_every | order | Put all the words in order. More than one answer is possible. | every guest gets a free drink at the party": "each_every",
 "agreement | mcq | Choose the correct option: ___ at the conference gets a name badge and a free lunch. | Every guest": "each_every",
 "agreement | mcq | Choose the correct option: At the end of the course, each ___ a certificate, even if they missed a class. | student gets": "each_every",
 "agreement | mcq | Choose the correct option: I've known Marta ___ because our mothers were best friends. | my whole life": "each_every",

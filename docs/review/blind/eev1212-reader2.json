@@ -1,0 +1,194 @@
+[
+{
+"id": "eev1212-001",
+"answer": [
+"has"
+],
+"other_correct": [
+[
+"has got"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'(have)' hint: 'has got' is also correct (less formal).",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-002",
+"answer": "Every",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-003",
+"answer": "all day",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-004",
+"answer": [
+"every"
+],
+"other_correct": [
+[
+"all"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'all Saturday morning' is correct English but means the whole morning; with 'We go swimming' (habit) it is less natural. Learner may type 'all' and be marked wrong; consider excluding.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-005",
+"answer": "Every student in my class speaks English.",
+"other_correct": [
+"Each student in my class speaks English.",
+"All the students in my class speak English.",
+"All students in my class speak English.",
+"Every student in my class speaks English"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Instruction does not say how much to change; 'All the students ... speak' is a valid but bigger correction.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-006",
+"answer": [
+"each"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "'every hand' is not natural for two hands; only 'each' fits.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-007",
+"answer": "Each of the rooms have a TV.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'Each of the rooms have' is common in informal speech, but 'has' is the standard form; fine for the task."
+},
+{
+"id": "eev1212-008",
+"answer": [
+"whole"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-009",
+"answer": "I've lived in this town my whole life.",
+"other_correct": [
+"I've lived in this town for my whole life.",
+"I have lived in this town my whole life.",
+"I've lived in this town for the whole of my life.",
+"I've lived in this town the whole of my life."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-010",
+"answer": "every guest at the party gets a free drink",
+"other_correct": [
+"at the party every guest gets a free drink",
+"every guest gets a free drink at the party"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Natural; 'at the party' can move to start or end."
+},
+{
+"id": "eev1212-011",
+"answer": "into",
+"other_correct": "",
+"wrong_options_that_fit": "in (acceptable: 'jumped in the box', less precise than 'into')",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-012",
+"answer": "across",
+"other_correct": "",
+"wrong_options_that_fit": "along ('walked along the bridge to the other side' is also correct)",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-013",
+"answer": [
+"out",
+"of"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Two gaps with no cue; 'out of' is the only fit but 'got into the taxi and paid' could mislead (still gives one word, not two).",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-014",
+"answer": "through",
+"other_correct": "",
+"wrong_options_that_fit": "past (grammatically possible: the train passes by a tunnel, but weak with 'goes ... a long tunnel under the mountain')",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-015",
+"answer": "I usually go home after work.",
+"other_correct": [
+"I usually go back home after work.",
+"I usually go to my house after work."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-016",
+"answer": [
+"in"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Hint '(a city)' is superfluous as a cue: 'at London' is not possible anyway; it nearly gives the rule away.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "eev1212-017",
+"answer": [
+"up"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+}
+]

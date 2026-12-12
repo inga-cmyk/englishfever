@@ -27,6 +27,7 @@ final class Path
         ['a1_cmp', 'Comparatives and superlatives', 'A2.1', ['comparison']],
         ['a1_conj', 'And, but, or, so, because', 'A2.1', ['conj_basic']],
         ['a1_ptp', 'At, in, on', 'A2.1', ['prep_time_place']],
+        ['a1_pmv', 'Into, across, through, along, past', 'A2.1', ['prep_move']],   // teacher, 12 December
         ['a1_q', 'Questions: word order', 'A2.1', ['subject_object_q', 'aux_verbs']],
         ['a1_have', 'Have or have got', 'A2.1', ['have_got']],   // teacher, 11 December
         ['a1_hpast', 'Have in the past', 'A2.1', ['have_past']],
@@ -74,6 +75,7 @@ final class Path
         ['b1_rep', 'Reported speech', 'B1', ['rep_statements', 'rep_questions']],
         ['b1_ing', 'Gerund or infinitive', 'B1', ['verb_patterns']],
         ['b1_qty', 'Much, many, a lot, little, few', 'B1', ['quantity']],
+        ['b1_eev', 'Each, every, all, whole', 'B1', ['each_every']],   // teacher, 12 December
         ['b1_ind', 'Any, no, none, someone, nobody', 'B1', ['indefinite_pronouns']],
         ['b1_so', 'So, such', 'B1', ['so_such']],
         ['b1_rel', 'Defining and non-defining relative clauses', 'B1', ['relative_clauses']],

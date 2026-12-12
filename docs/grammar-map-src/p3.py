@@ -109,7 +109,7 @@ P('all_both', 'All, both, either, neither (+ of)', 'B1.2', "Talks about two or m
   g='B1 both, a few as pronouns; C1 either, neither + of / with singular nouns', topic='new')
 P('each_every', 'Each, every, all, whole', 'B1.2', "Uses a singular noun and verb after each and every, and separates all day from every day, all the book from the whole book.",
   n='agr_basic all_both', v='all_both', e="AGREE / NP-ORDER: *Every students have; all the day; my all section; each of student*", m='90, 91', t='B1+: All, most, both, either, neither, any, no, none (from memory)', g='B2 each as pronoun',
-  topic='agreement', rx=r"\b(every|each)\b (?!one|body|thing|where)", s='On the agreement card (every + singular verb), A2 in the app')
+  topic='each_every agreement', rx=r"\b(every|each)\b (?!one|body|thing|where)", s='Its own topic Each, every, all, whole (teacher, 12 December)')
 P('another_other', 'Another, other, others, the other', 'B1.1', "Chooses by number and by whether the thing is known: another coffee, other people, the other shoe, the others.",
   n='a_the plural_reg', e="*another people; others students; the another one; other one*", m='', s='Not a Murphy EGiU unit', t='B1: Another, other, others', g='B1 another; the other', topic='new')
 P('indef_form', 'Someone, anything, nobody, everywhere', 'A2.2', "Uses some- in positive sentences, any- in questions and negatives, no- with a positive verb, every- for all.",
@@ -349,7 +349,7 @@ P('prep_place2', 'Next to, under, between, behind, in front of, opposite', 'A2.1
   n='prep_place', e="*in front the house; between of; opposite of the bank; near of; behind of*", m='', s='Not a Murphy EGiU unit', t='A1: Next to, under, between…', g='A2 complex prepositions', topic='new')
 P('prep_move', 'Movement: to, into, out of, across, through, along, past; arrive in / at', 'A2.2', "Describes direction and says arrive in a city, arrive at a place, get to, go home: She walked into the room. We arrived in Riga.",
   n='prep_place', v='prep_place', e="*We arrived to Riga; go to home; enter into the room; I've been in Paris twice* (visit)", m='126', t='A2: Prepositions of movement', g='A2 simple prepositions (increasing range)',
-  topic='prep_time_place dep_prepositions', rx=r"\barriv\w+\b|\b(into|out of|across|through|along|past|towards)\b|go(es|ing)? (to )?home")
+  topic='prep_move prep_time_place dep_prepositions', rx=r"\barriv\w+\b|\b(into|out of|across|through|along|past|towards)\b|go(es|ing)? (to )?home")
 P('prep_transport', 'By car, on the bus, in a taxi, on foot', 'A2.2', "Says how somebody travels: by bus, by train; on the bus, in the car; on foot.",
   n='prep_place', e="*with bus; by foot; in the bus; on a taxi; by my car*", m='127, 128', t='no line of its own (A2: Prepositions of movement)', g='A1 preposition + no article', topic='prep_time_place', rx=r"\bby (car|bus|train|plane|taxi|bike|tram|boat)\b|on foot|(in|on) (a|the|my|his|her) (car|taxi|bus|train|plane|tram|bike)")
 P('dep_basic', 'Everyday verbs with their prepositions: listen to, look at, wait for, talk to', 'A2.1', "Uses the fixed preposition after the most common verbs and puts the object pronoun after it: Listen to me. I'm waiting for you.",

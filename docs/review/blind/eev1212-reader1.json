@@ -1,0 +1,200 @@
+[
+{
+"id": "eev1212-001",
+"answer": [
+"has"
+],
+"other_correct": [
+[
+"has got"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Hint (have) gives the verb; 'has got' is also correct (BrE).",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-002",
+"answer": "Every",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-003",
+"answer": "all day",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-004",
+"answer": [
+"every"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-005",
+"answer": "Every student in my class speaks English.",
+"other_correct": [
+"All the students in my class speak English.",
+"All students in my class speak English.",
+"Each student in my class speaks English.",
+"Every student in my class speaks English"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-006",
+"answer": [
+"each"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Fine; 'one gold and one silver' gives it away strongly but that is the point.",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-007",
+"answer": "Each of the rooms have a TV.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": "Plural verb after 'each of the rooms' is common in informal speech; 'has' is the strict form. Learners do make this mistake, OK."
+},
+{
+"id": "eev1212-008",
+"answer": [
+"whole"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-009",
+"answer": "I've lived in this town my whole life.",
+"other_correct": [
+"I have lived in this town my whole life.",
+"I've lived in this town the whole of my life.",
+"I have lived in this town for my whole life.",
+"I've lived in this town for my whole life."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-010",
+"answer": "every guest at the party gets a free drink",
+"other_correct": [
+"at the party every guest gets a free drink",
+"every guest gets a free drink at the party"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Order is quite open (3 valid orders); 'the guest at every party gets a free drink' is also grammatical but odd.",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-011",
+"answer": "into",
+"other_correct": "",
+"wrong_options_that_fit": "in: 'jumped in the box' is correct English too (esp. American/informal).",
+"instruction_problem": "",
+"level_problem": "",
+"se": "'in' fits, so the item is not clear-cut."
+},
+{
+"id": "eev1212-012",
+"answer": "across",
+"other_correct": "",
+"wrong_options_that_fit": "along: 'walked along the bridge to the other side' is acceptable, less natural.",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-013",
+"answer": [
+"out",
+"of"
+],
+"other_correct": [
+[
+"back",
+"into"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Two gaps with no hint; 'got into the taxi' is more natural for the start and does not fit two gaps; answer only deducible from 'paid the driver'. 'got out of' vs 'got in to' ambiguity; learners may type 'into' in one gap.",
+"level_problem": "",
+"se": "Getting out then paying is logical but not the only story; unclear which is intended."
+},
+{
+"id": "eev1212-014",
+"answer": "through",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-015",
+"answer": "I usually go home after work.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-016",
+"answer": [
+"in"
+],
+"other_correct": [
+[
+"at"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'at London' is possible but unusual; hint '(a city)' gives the answer away somewhat.",
+"level_problem": "",
+"se": ""
+},
+{
+"id": "eev1212-017",
+"answer": [
+"up"
+],
+"other_correct": [
+[
+"on"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'climbed on the ladder' is possible but less natural.",
+"level_problem": "",
+"se": ""
+}
+]

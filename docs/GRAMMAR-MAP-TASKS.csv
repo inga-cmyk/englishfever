@@ -1670,7 +1670,7 @@ pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:44,present_continuo
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:45,present_continuous | B1.1 | order | Put the words in order. | more and more people are working from home
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:48,present_continuous | B1.1 | order | Put the words in order. | the weather is getting colder and the days are getting shorter
 pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:52,"present_continuous | B1.1 | gap | Our company ___ a new office, so everything ___ chaotic this week. | "
-pc_temp,A2.2,present_continuous,B1.1,check,gap,rule (new or changed task),,b1-tenses-1.csv:53,"present_continuous | B1.1 | gap | These days, AI tools ___ better and better every month. | "
+pc_temp,A2.2,cmp_pres,B1.1,check,gap,rule (new or changed task),,b1-tenses-1.csv:53,"present_continuous | B1.1 | gap | These days, AI tools ___ better and better every month. | "
 pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:56,"present_continuous | B1.1 | gap | Right now the traffic ___ worse, and the drivers ___ at each other. | "
 pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:58,present_continuous | B1.1 | gap | Anna ___ for a new flat at the moment because her rent is too high. | 
 pc_temp,A2.2,cmp_pres,B1.1,use,gap,read,,b1-tenses-1.csv:60,"present_continuous | B1.1 | gap | My neighbour ___ his house this month, so there is a lot of noise. (paint) | "
@@ -1816,16 +1816,23 @@ pp_ps,A2.2,present_perfect,B1.2,check,mcq,read,pp-B12-5a-r3,built-in,"present_pe
 pp_ps,A2.2,present_perfect,B1.2,use,write,read,pp-B12-6a-r2,built-in,"present_perfect | B1.2 | write | Write two sentences: say that you have been to a place (no time), then say when you went there. | "
 pp_ps,A2.2,present_perfect,B1.2,check,mcq,read,,b1-tenses-2.csv:32,present_perfect | B1.2 | mcq | Which sentence is NOT correct? | I have visited that museum last weekend.
 pp_ps,A2.2,present_perfect,B1.2,check,mcq,read,,b1-upgrades-1.csv:21,present_perfect | B1.2 | mcq | Which sentence is NOT correct? | I have finished school in 2019.
-prep_move,A2.2,prep_time_place,A2.2,check,mcq,read,,gap-fill-a2-1.csv:85,prep_time_place | A2.2 | mcq | Choose the correct option: We arrived ___ the hotel after midnight. | at
-prep_move,A2.2,prep_time_place,A2.2,check,mcq,read,,gap-fill-a2-1.csv:86,prep_time_place | A2.2 | mcq | Choose the correct option: What time did you ___ the office today? | get to
-prep_move,A2.2,prep_time_place,A2.2,check,mcq,read,,gap-fill-a2-1.csv:87,prep_time_place | A2.2 | mcq | Which sentence has a mistake? | We arrived to Oslo late on Friday.
-prep_move,A2.2,prep_time_place,A2.2,check,mcq,read,,gap-fill-a2-1.csv:88,prep_time_place | A2.2 | mcq | Choose the correct option: Walk ___ the bank and turn left. | past
-prep_move,A2.2,prep_time_place,A2.2,check,order,read,,gap-fill-a2-1.csv:89,prep_time_place | A2.2 | order | Put the words in order. | let's walk along the beach after lunch
-prep_move,A2.2,prep_time_place,A2.2,check,gap,read,,gap-fill-a2-1.csv:90,prep_time_place | A2.2 | gap | We swam ___ the river to the other side. | 
-prep_move,A2.2,prep_time_place,A2.2,check,gap,read,,gap-fill-a2-1.csv:91,prep_time_place | A2.2 | gap | The cat came in ___ the open window. | 
-prep_move,A2.2,prep_time_place,A2.2,use,gap,read,,gap-fill-a2-1.csv:92,"prep_time_place | A2.2 | gap | Write one word in each gap: At airport security, take your laptop ___ ___ your bag. | "
-prep_move,A2.2,prep_time_place,A2.2,use,text,read,,gap-fill-a2-1.csv:93,prep_time_place | A2.2 | text | Correct the mistake: What time did you get to home last night? | 
-prep_move,A2.2,prep_time_place,A2.2,use,gap,read,,more-1.csv:73,"prep_time_place | A2.2 | gap | Write in, on or at: We arrived ___ Riga late at night. | "
+prep_move,A2.2,prep_move,A2.1,check,mcq,rule (new or changed task),,each-every-move-1.csv:12,prep_move | A2.1 | mcq | Choose the correct option: The cat jumped ___ the box and went to sleep. | into
+prep_move,A2.2,prep_move,A2.1,check,mcq,rule (new or changed task),,each-every-move-1.csv:13,prep_move | A2.1 | mcq | Choose the correct option: We walked ___ the bridge to the other side of the river. | across
+prep_move,A2.2,prep_move,A2.1,use,gap,rule (new or changed task),,each-every-move-1.csv:14,prep_move | A2.1 | gap | He got ___ ___ the taxi and paid the driver. (leave) | 
+prep_move,A2.2,prep_move,A2.1,check,mcq,rule (new or changed task),,each-every-move-1.csv:15,prep_move | A2.1 | mcq | Choose the correct option: The train goes ___ a long tunnel under the mountain. | through
+prep_move,A2.2,prep_move,A2.1,use,text,rule (new or changed task),,each-every-move-1.csv:16,prep_move | A2.1 | text | Correct the mistake: I usually go to home after work. | 
+prep_move,A2.2,prep_move,A2.1,use,gap,rule (new or changed task),,each-every-move-1.csv:17,prep_move | A2.1 | gap | We arrived ___ London late at night. | 
+prep_move,A2.2,prep_move,A2.1,use,gap,rule (new or changed task),,each-every-move-1.csv:18,prep_move | A2.1 | gap | He climbed ___ the ladder and onto the roof. | 
+prep_move,A2.2,prep_move,A2.2,check,mcq,read,,gap-fill-a2-1.csv:85,prep_time_place | A2.2 | mcq | Choose the correct option: We arrived ___ the hotel after midnight. | at
+prep_move,A2.2,prep_move,A2.2,check,mcq,read,,gap-fill-a2-1.csv:86,prep_time_place | A2.2 | mcq | Choose the correct option: What time did you ___ the office today? | get to
+prep_move,A2.2,prep_move,A2.2,check,mcq,read,,gap-fill-a2-1.csv:87,prep_time_place | A2.2 | mcq | Which sentence has a mistake? | We arrived to Oslo late on Friday.
+prep_move,A2.2,prep_move,A2.2,check,mcq,read,,gap-fill-a2-1.csv:88,prep_time_place | A2.2 | mcq | Choose the correct option: Walk ___ the bank and turn left. | past
+prep_move,A2.2,prep_move,A2.2,check,order,read,,gap-fill-a2-1.csv:89,prep_time_place | A2.2 | order | Put the words in order. | let's walk along the beach after lunch
+prep_move,A2.2,prep_move,A2.2,check,gap,read,,gap-fill-a2-1.csv:90,prep_time_place | A2.2 | gap | We swam ___ the river to the other side. | 
+prep_move,A2.2,prep_move,A2.2,check,gap,read,,gap-fill-a2-1.csv:91,prep_time_place | A2.2 | gap | The cat came in ___ the open window. | 
+prep_move,A2.2,prep_move,A2.2,use,gap,read,,gap-fill-a2-1.csv:92,"prep_time_place | A2.2 | gap | Write one word in each gap: At airport security, take your laptop ___ ___ your bag. | "
+prep_move,A2.2,prep_move,A2.2,use,text,read,,gap-fill-a2-1.csv:93,prep_time_place | A2.2 | text | Correct the mistake: What time did you get to home last night? | 
+prep_move,A2.2,prep_move,A2.2,use,gap,read,,more-1.csv:73,"prep_time_place | A2.2 | gap | Write in, on or at: We arrived ___ Riga late at night. | "
 prep_transport,A2.2,prep_time_place,A2.2,check,mcq,read,,a2-prepositions-1.csv:35,prep_time_place | A2.2 | mcq | Choose the correct option: I always read a book ___ the bus. | on
 prep_transport,A2.2,prep_time_place,A2.2,check,gap,read,,a2-prepositions-1.csv:36,"prep_time_place | A2.2 | gap | I was ___ the bus when you called, and now I'm ___ a taxi. | "
 prep_transport,A2.2,prep_time_place,A2.2,use,text,read,,a2-prepositions-1.csv:37,prep_time_place | A2.2 | text | Correct the mistake: I saw her in the train. | 
@@ -3318,31 +3325,41 @@ deduction,B1.2,more_modals,B1.2,check,mcq,read,,pairs-1.csv:4,more_modals | B1.2
 deduction,B1.2,more_modals,B1.2,check,mcq,read,,pairs-1.csv:5,more_modals | B1.2 | mcq | Choose the correct option: Everyone outside is wearing a coat and a hat. It ___ be very cold today. | must
 deduction,B1.2,more_modals,B1.2,check,mcq,read,,pairs-1.csv:6,more_modals | B1.2 | mcq | Choose the correct option: This ___ be the right address. There's no number 52 on this street. | can't
 deduction,B1.2,more_modals,B1.2,check,mcq,read,,pairs-1.csv:7,more_modals | B1.2 | mcq | Choose the correct option: Mark works at two jobs and has three small children. He ___ be bored at home. | can't
-each_every,B1.2,agreement,B1.2,check,mcq,read,,gap-points-b12-1.csv:77,agreement | B1.2 | mcq | Choose the correct option: ___ at the conference gets a name badge and a free lunch. | Every guest
-each_every,B1.2,agreement,B1.2,check,mcq,read,,gap-points-b12-1.csv:78,"agreement | B1.2 | mcq | Choose the correct option: At the end of the course, each ___ a certificate, even if they missed a class. | student gets"
-each_every,B1.2,agreement,B1.2,check,mcq,read,,gap-points-b12-1.csv:79,agreement | B1.2 | mcq | Choose the correct option: I've known Marta ___ because our mothers were best friends. | my whole life
-each_every,B1.2,agreement,B1.2,check,mcq,read,,gap-points-b12-1.csv:80,agreement | B1.2 | mcq | Choose the correct option: I was so tired after the night flight that I stayed in bed ___ on Sunday. | all day
-each_every,B1.2,agreement,B1.2,check,mcq,read,,gap-points-b12-1.csv:81,agreement | B1.2 | mcq | Which sentence is correct? | Each of the flats in our building has its own parking space.
-each_every,B1.2,agreement,B1.2,check,mcq,read,,gap-points-b12-1.csv:82,agreement | B1.2 | mcq | Which sentence is NOT correct? | Every player in our club get a free shirt in spring.
-each_every,B1.2,agreement,B1.2,check,mcq,read,,gap-points-b12-1.csv:83,"agreement | B1.2 | mcq | Choose the correct option: She was carrying a heavy bag in ___ hand, so she couldn't open the door. | each"
-each_every,B1.2,agreement,B1.2,use,gap,read,,gap-points-b12-1.csv:84,"agreement | B1.2 | gap | Write *each* or *every*: We tried three new apps for learning Spanish, and ___ of them was useful. | "
-each_every,B1.2,agreement,B1.2,use,gap,read,,gap-points-b12-1.csv:85,"agreement | B1.2 | gap | Write *all* or *every*: The museum is open ___ day except Monday, from ten until six. | "
-each_every,B1.2,agreement,B1.2,use,gap,read,,gap-points-b12-1.csv:86,"agreement | B1.2 | gap | Every laptop in our office ___ the same password, which is not very safe. (have) | "
-each_every,B1.2,agreement,B1.2,use,gap,read,,gap-points-b12-1.csv:87,agreement | B1.2 | gap | Each of the ___ on our walking tour got a free map of the old town. (visitor) | 
-each_every,B1.2,agreement,B1.2,use,gap,read,,gap-points-b12-1.csv:88,agreement | B1.2 | gap | Write *all* or *whole*: The ___ team stayed late on Friday to finish the project on time. | 
-each_every,B1.2,agreement,B1.2,use,text,read,,gap-points-b12-1.csv:89,agreement | B1.2 | text | Say it another way with *whole*: I spent all day at the airport because my flight was cancelled. | 
-each_every,B1.2,agreement,B1.2,use,text,read,,gap-points-b12-1.csv:90,agreement | B1.2 | text | Say it another way with *every*: All the lessons at our language school last ninety minutes. | 
-each_every,B1.2,agreement,B1.2,use,text,read,,gap-points-b12-1.csv:91,agreement | B1.2 | text | Make a yes/no question: Every member of the team has access to the shared folder. | 
-each_every,B1.2,agreement,B1.2,check,order,read,,gap-points-b12-1.csv:92,agreement | B1.2 | order | Put the words in order. | each of my sisters lives in a different country so we talk online
-each_every,B1.2,agreement,B1.2,check,order,read,,gap-points-b12-1.csv:93,agreement | B1.2 | order | Put the words in order to make a question. | does every guest need a ticket for tomorrow's boat trip
-each_every,B1.2,agreement,B1.2,check,order,read,,gap-points-b12-1.csv:94,agreement | B1.2 | order | Put the words in order. | we were stuck in traffic all day and missed the start of the wedding
-each_every,B1.2,agreement,B1.2,check,order,read,,gap-points-b12-1.csv:95,agreement | B1.2 | order | Put the words in order. | i missed the match because i spent the whole evening answering emails
-each_every,B1.2,agreement,B1.2,check,order,read,,gap-points-b12-1.csv:96,agreement | B1.2 | order | Put the words in order. | i've read every single review but i can't decide which phone to buy
-each_every,B1.2,agreement,B1.2,check,gap,read,,gap-points-b12-1.csv:97,"agreement | B1.2 | gap | Each of my ___ ___ a different hobby, so family weekends are never boring. | "
-each_every,B1.2,agreement,B1.2,check,gap,read,,gap-points-b12-1.csv:98,"agreement | B1.2 | gap | I've had a headache ___ ___ morning, so I'm going home early. | "
-each_every,B1.2,agreement,B1.2,check,gap,read,,gap-points-b12-1.csv:99,"agreement | B1.2 | gap | My grandmother phones me ___ ___, usually just after her lunch, to ask about the kids. | "
-each_every,B1.2,agreement,B1.2,check,gap,read,,gap-points-b12-1.csv:100,"agreement | B1.2 | gap | Almost ___ colleague in my team works from home on Fridays, so the office is very quiet. | "
-each_every,B1.2,agreement,B1.2,learn,match,read,,gap-points-b12-1.csv:101,"agreement | B1.2 | match | Match each beginning with its ending. | We invited forty people, and each of = them brought a small gift. ; It was a long night, but every = guest stayed until the end. ; The food was great, and all the = guests asked for the recipes. ; When the band started, the whole = room got up to dance."
+each_every,B1.2,each_every,A2.2,use,gap,rule (new or changed task),,each-every-move-1.csv:2,each_every | A2.2 | gap | Every child in the class ___ a pet. (have) | 
+each_every,B1.2,each_every,A2.2,check,mcq,rule (new or changed task),,each-every-move-1.csv:3,each_every | A2.2 | mcq | Choose the correct option: ___ student needs a pencil for the test. | Every
+each_every,B1.2,each_every,A2.2,check,mcq,rule (new or changed task),,each-every-move-1.csv:4,"each_every | A2.2 | mcq | Choose the correct option: I was ill on Sunday, so I stayed in bed ___. | all day"
+each_every,B1.2,each_every,A2.2,use,gap,rule (new or changed task),,each-every-move-1.csv:5,each_every | A2.2 | gap | Write *all* or *every*: There is a bus ___ ten minutes. | 
+each_every,B1.2,each_every,A2.2,use,text,rule (new or changed task),,each-every-move-1.csv:6,each_every | A2.2 | text | Correct the mistake: Every students in my class speaks English. | 
+each_every,B1.2,each_every,B1.1,use,gap,rule (new or changed task),,each-every-move-1.csv:7,"each_every | B1.1 | gap | Write *each* or *every*: She wore a ring on ___ hand, one gold and one silver. | "
+each_every,B1.2,each_every,B1.1,check,mcq,rule (new or changed task),,each-every-move-1.csv:8,each_every | B1.1 | mcq | Which sentence is NOT correct? | Each of the rooms have a TV.
+each_every,B1.2,each_every,B1.1,use,gap,rule (new or changed task),,each-every-move-1.csv:9,each_every | B1.1 | gap | Write *whole* or *all*: We spent the ___ weekend painting the kitchen. | 
+each_every,B1.2,each_every,B1.1,use,text,rule (new or changed task),,each-every-move-1.csv:10,each_every | B1.1 | text | Say it another way with *whole*: I've lived in this town all my life. | 
+each_every,B1.2,each_every,B1.1,check,order,rule (new or changed task),,each-every-move-1.csv:11,each_every | B1.1 | order | Put all the words in order. More than one answer is possible. | every guest gets a free drink at the party
+each_every,B1.2,each_every,B1.2,check,mcq,read,,gap-points-b12-1.csv:77,agreement | B1.2 | mcq | Choose the correct option: ___ at the conference gets a name badge and a free lunch. | Every guest
+each_every,B1.2,each_every,B1.2,check,mcq,read,,gap-points-b12-1.csv:78,"agreement | B1.2 | mcq | Choose the correct option: At the end of the course, each ___ a certificate, even if they missed a class. | student gets"
+each_every,B1.2,each_every,B1.2,check,mcq,read,,gap-points-b12-1.csv:79,agreement | B1.2 | mcq | Choose the correct option: I've known Marta ___ because our mothers were best friends. | my whole life
+each_every,B1.2,each_every,B1.2,check,mcq,read,,gap-points-b12-1.csv:80,agreement | B1.2 | mcq | Choose the correct option: I was so tired after the night flight that I stayed in bed ___ on Sunday. | all day
+each_every,B1.2,each_every,B1.2,check,mcq,read,,gap-points-b12-1.csv:81,agreement | B1.2 | mcq | Which sentence is correct? | Each of the flats in our building has its own parking space.
+each_every,B1.2,each_every,B1.2,check,mcq,read,,gap-points-b12-1.csv:82,agreement | B1.2 | mcq | Which sentence is NOT correct? | Every player in our club get a free shirt in spring.
+each_every,B1.2,each_every,B1.2,check,mcq,read,,gap-points-b12-1.csv:83,"agreement | B1.2 | mcq | Choose the correct option: She was carrying a heavy bag in ___ hand, so she couldn't open the door. | each"
+each_every,B1.2,each_every,B1.2,use,gap,read,,gap-points-b12-1.csv:84,"agreement | B1.2 | gap | Write *each* or *every*: We tried three new apps for learning Spanish, and ___ of them was useful. | "
+each_every,B1.2,each_every,B1.2,use,gap,read,,gap-points-b12-1.csv:85,"agreement | B1.2 | gap | Write *all* or *every*: The museum is open ___ day except Monday, from ten until six. | "
+each_every,B1.2,each_every,B1.2,use,gap,read,,gap-points-b12-1.csv:86,"agreement | B1.2 | gap | Every laptop in our office ___ the same password, which is not very safe. (have) | "
+each_every,B1.2,each_every,B1.2,use,gap,read,,gap-points-b12-1.csv:87,agreement | B1.2 | gap | Each of the ___ on our walking tour got a free map of the old town. (visitor) | 
+each_every,B1.2,each_every,B1.2,use,gap,read,,gap-points-b12-1.csv:88,agreement | B1.2 | gap | Write *all* or *whole*: The ___ team stayed late on Friday to finish the project on time. | 
+each_every,B1.2,each_every,B1.2,use,text,read,,gap-points-b12-1.csv:89,agreement | B1.2 | text | Say it another way with *whole*: I spent all day at the airport because my flight was cancelled. | 
+each_every,B1.2,each_every,B1.2,use,text,read,,gap-points-b12-1.csv:90,agreement | B1.2 | text | Say it another way with *every*: All the lessons at our language school last ninety minutes. | 
+each_every,B1.2,each_every,B1.2,use,text,read,,gap-points-b12-1.csv:91,agreement | B1.2 | text | Make a yes/no question: Every member of the team has access to the shared folder. | 
+each_every,B1.2,each_every,B1.2,check,order,read,,gap-points-b12-1.csv:92,agreement | B1.2 | order | Put the words in order. | each of my sisters lives in a different country so we talk online
+each_every,B1.2,each_every,B1.2,check,order,read,,gap-points-b12-1.csv:93,agreement | B1.2 | order | Put the words in order to make a question. | does every guest need a ticket for tomorrow's boat trip
+each_every,B1.2,each_every,B1.2,check,order,read,,gap-points-b12-1.csv:94,agreement | B1.2 | order | Put the words in order. | we were stuck in traffic all day and missed the start of the wedding
+each_every,B1.2,each_every,B1.2,check,order,read,,gap-points-b12-1.csv:95,agreement | B1.2 | order | Put the words in order. | i missed the match because i spent the whole evening answering emails
+each_every,B1.2,each_every,B1.2,check,order,read,,gap-points-b12-1.csv:96,agreement | B1.2 | order | Put the words in order. | i've read every single review but i can't decide which phone to buy
+each_every,B1.2,each_every,B1.2,check,gap,read,,gap-points-b12-1.csv:97,"agreement | B1.2 | gap | Each of my ___ ___ a different hobby, so family weekends are never boring. | "
+each_every,B1.2,each_every,B1.2,check,gap,read,,gap-points-b12-1.csv:98,"agreement | B1.2 | gap | I've had a headache ___ ___ morning, so I'm going home early. | "
+each_every,B1.2,each_every,B1.2,check,gap,read,,gap-points-b12-1.csv:99,"agreement | B1.2 | gap | My grandmother phones me ___ ___, usually just after her lunch, to ask about the kids. | "
+each_every,B1.2,each_every,B1.2,check,gap,read,,gap-points-b12-1.csv:100,"agreement | B1.2 | gap | Almost ___ colleague in my team works from home on Fridays, so the office is very quiet. | "
+each_every,B1.2,each_every,B1.2,learn,match,read,,gap-points-b12-1.csv:101,"agreement | B1.2 | match | Match each beginning with its ending. | We invited forty people, and each of = them brought a small gift. ; It was a long night, but every = guest stayed until the end. ; The food was great, and all the = guests asked for the recipes. ; When the band started, the whole = room got up to dance."
 iq_to,B1.2,rep_questions,B2.2,check,mcq,read,rq-B22-1a-r4,built-in,rep_questions | B2.2 | mcq | Tom's question to you: 'What should I do?' Which sentence reports it? | He asked me what to do.
 iq_to,B1.2,ind_advanced,B2.2,check,mcq,read,ia-B22-1a-r2,built-in,ind_advanced | B2.2 | mcq | Which is correct? 'The instructions don't explain ___ the new printer.' | how to set up
 iq_to,B1.2,ind_advanced,B2.2,learn,mcq,read,ia-B22-2a,built-in,ind_advanced | B2.2 | mcq | 'I have no idea how to start.' What does 'how to start' mean? | how I should start

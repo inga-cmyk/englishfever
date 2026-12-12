@@ -418,7 +418,7 @@ LV_CARDS.update({
 # ───────── third batch (teacher's plan, 25 October): A2 topics built around frequent mistakes (docs/ERROR-TYPES.md) ─────────
 SKILLS_NEW.extend([
     ("dep_prepositions", "Prepositions after words (listen to, good at)", "prepositions", ["A2.1", "A2.2", "B1.1"]),
-    ("agreement", "Subject and verb (my friend lives, my friends live)", "active", ["A2.1", "A2.2", "B1.2"]),   # B1.2: each / every / all / whole, prepared tasks only (teacher, 15 November)
+    ("agreement", "Subject and verb (my friend lives, my friends live)", "active", ["A2.1", "A2.2", "B1.2"]),   # B1.2: each / every / all / whole; these tasks move to each_every (teacher, 12 December), the level stays so the prepared file still imports
     ("irregular_plurals", "Plurals (buses, cities, children, people)", "nouns", ["A2.1", "A2.2"]),
 ])
 ABBR_NEW.update({"dep_prepositions": "dpr", "agreement": "agr", "irregular_plurals": "ipl"})
@@ -544,14 +544,20 @@ SKILLS_NEW.extend([
     ("cmp_pres", "Present simple or present continuous", "active", ["A2.1", "A2.2", "B1.1"]),   # teacher, 10 December
     ("have_past", "Have in the past: had, did you have…?", "questions", ["A2.1", "A2.2"]),   # teacher, 11 December
     ("have_got", "Have or have got: questions and negatives", "questions", ["A2.1", "A2.2"]),   # teacher, 11 December
+    ("each_every", "Each, every, all, whole", "nouns", ["A2.2", "B1.1", "B1.2"]),   # teacher, 12 December: its own topic (was in Subject and verb)
+    ("prep_move", "Prepositions of movement: into, across, through, along, past", "prepositions", ["A2.1", "A2.2"]),   # teacher, 12 December: its own topic (was in Prepositions of time and place)
     ("cmp_ppc", "Present perfect simple or continuous", "active", ["B1.1", "B1.2", "B2.1"]),   # teacher, 10 December
     ("cmp_ps_pc", "Past simple or past continuous", "active", ["A2.2", "B1.1"]),
     ("cmp_pp_ps", "Present perfect or past simple", "active", ["A2.2", "B1.1"]),
     ("narrative", "Narrative tenses: past simple, past continuous, past perfect", "active", ["B1.1", "B1.2"]),
     ("narrative_b2", "Narrative tenses with past perfect continuous", "active", ["B2.1", "B2.2"]),
 ])
-ABBR_NEW.update({"have_past": "hvp", "have_got": "hvg", "cmp_pres": "cpr", "cmp_ppc": "cppc", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
+ABBR_NEW.update({"each_every": "eev", "prep_move": "pmv", "have_past": "hvp", "have_got": "hvg", "cmp_pres": "cpr", "cmp_ppc": "cppc", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
 CARDS.update({
+    "each_every": {"form": ["*each / every* + one person or thing + *has, is*; *all* + the group; *all day* = the *whole* day."],
+                   "use": ["*Every student has a book. All the students have a book. It rained all day.*"], "signals": "*each, every, each of, all, whole*", "example": "*Each of my sisters lives in a different country.*"},
+    "prep_move": {"form": ["*to, into, out of, across, through, along, past, up, down*; *arrive in / at*, *get to*, *go home*."],
+                  "use": ["*She walked into the room. We swam across the river. I went home.*"], "signals": "*go, walk, run, drive, get, arrive*", "example": "*Walk past the bank and turn left.*"},
     "have_past": {"form": ["*had*; questions and negatives with *did*: *Did you have…? I didn't have…*"],
                   "use": ["*We had a dog. Did you have a dog? Yes, we did.*"], "signals": "*did, didn't, yesterday, when I was a child*", "example": "*Did you have a good weekend?*"},
     "have_got": {"form": ["*Do you have…? I don't have…* or *Have you got…? I haven't got…*. Not *Do you have got…?*"],
@@ -570,6 +576,8 @@ CARDS.update({
                      "use": ["*It had been raining, so the ground was wet.*"], "signals": "*for, since, all day, how long*", "example": "*We'd been playing for half an hour when it started to rain.*"},
 })
 LV_CARDS.update({
+    "each_every": {"form": ["each / every + viens cilvēks vai lieta + has, is; all + visa grupa; all day = the whole day (visu dienu)."], "use": ["Every student has a book. All the students have a book. It rained all day."], "signals": "each, every, each of, all, whole"},
+    "prep_move": {"form": ["to, into, out of, across, through, along, past, up, down; arrive in / at, get to, go home."], "use": ["She walked into the room. We swam across the river. I went home."], "signals": "go, walk, run, drive, get, arrive"},
     "have_past": {"form": ["had; jautājumi un noliegumi ar did: Did you have…? I didn't have…"], "use": ["We had a dog. Did you have a dog? Yes, we did."], "signals": "did, didn't, yesterday, when I was a child"},
     "have_got": {"form": ["Do you have…? I don't have… vai Have you got…? I haven't got…. Ne Do you have got…?"], "use": ["Have you got a pen? Yes, I have. Do you have a pen? Yes, I do."], "signals": "do / does, have / has … got"},
     "cmp_ppc": {"form": ["have / has been + -ing: darbība, cik ilgi. have / has + 3. forma: rezultāts, cik daudz."], "use": ["I've been reading all afternoon. I've read three chapters."], "signals": "for, since, all day, how long, how many, twice"},

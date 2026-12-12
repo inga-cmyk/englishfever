@@ -1,0 +1,574 @@
+{
+ "eev1212-001": {
+  "hash": "c5b6d5eed83157bf",
+  "gate_key": "each_every | A2.2 | gap | Every child in the class ___ a pet. (have) | ",
+  "src": "each-every-move-1.csv:2",
+  "point": "each_every",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "has",
+     "has got"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2764",
+   "skill": "each_every",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Every child in the class ___ a pet. (have)",
+   "why": "*Every* + one child: *has*, not *have*.",
+   "why_lv": "*Every* + viens bērns: *has*, nevis *have*.",
+   "answers": [
+    [
+     "has",
+     "has got"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:2"
+  }
+ },
+ "eev1212-002": {
+  "hash": "302141f51756e6ac",
+  "gate_key": "each_every | A2.2 | mcq | Choose the correct option: ___ student needs a pencil for the test. | Every",
+  "src": "each-every-move-1.csv:3",
+  "point": "each_every",
+  "key": {
+   "kind": "mcq",
+   "correct": "Every",
+   "wrong": [
+    "All",
+    "Each of"
+   ]
+  },
+  "item": {
+   "id": "c-2765",
+   "skill": "each_every",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ student needs a pencil for the test.",
+   "why": "*Every* + one person: *every student*. *All* needs *all (the) students*; *each of* needs *each of the students*.",
+   "why_lv": "*Every* + viens cilvēks: *every student*. *All* prasa *all (the) students*; *each of* prasa *each of the students*.",
+   "correct": "Every",
+   "wrong": [
+    "All",
+    "Each of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:3"
+  }
+ },
+ "eev1212-003": {
+  "hash": "a07223b29fffc560",
+  "gate_key": "each_every | A2.2 | mcq | Choose the correct option: I was ill on Sunday, so I stayed in bed ___. | all day",
+  "src": "each-every-move-1.csv:4",
+  "point": "each_every",
+  "key": {
+   "kind": "mcq",
+   "correct": "all day",
+   "wrong": [
+    "every day",
+    "each day"
+   ]
+  },
+  "item": {
+   "id": "c-2766",
+   "skill": "each_every",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: I was ill on Sunday, so I stayed in bed ___.",
+   "why": "One day from morning to night: *all day*. *Every day* = Monday, Tuesday, Wednesday…",
+   "why_lv": "Viena diena no rīta līdz vakaram: *all day*. *Every day* = katru dienu.",
+   "correct": "all day",
+   "wrong": [
+    "every day",
+    "each day"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:4"
+  }
+ },
+ "eev1212-004": {
+  "hash": "c553e315c179c9d9",
+  "gate_key": "each_every | A2.2 | gap | Write *all* or *every*: We go swimming ___ Saturday morning. | ",
+  "src": "each-every-move-1.csv:5",
+  "point": "each_every",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "every"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2767",
+   "skill": "each_every",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Write *all* or *every*: We go swimming ___ Saturday morning.",
+   "why": "Again and again, week after week: *every Saturday*.",
+   "why_lv": "Atkal un atkal, katru nedēļu: *every Saturday*.",
+   "answers": [
+    [
+     "every"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:5"
+  }
+ },
+ "eev1212-005": {
+  "hash": "08418a4d2d243fd3",
+  "gate_key": "each_every | A2.2 | text | Correct the mistake: Every students in my class speaks English. | ",
+  "src": "each-every-move-1.csv:6",
+  "point": "each_every",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Every student in my class speaks English."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2768",
+   "skill": "each_every",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: Every students in my class speaks English.",
+   "why": "After *every*: one person, so *student*, not *students*.",
+   "why_lv": "Aiz *every* ir viens: *student*, nevis *students*.",
+   "answers": [
+    [
+     "Every student in my class speaks English."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:6"
+  }
+ },
+ "eev1212-006": {
+  "hash": "582a407dc0f952f1",
+  "gate_key": "each_every | B1.1 | gap | Write *each* or *every*: She wore a ring on ___ hand, one gold and one silver. | ",
+  "src": "each-every-move-1.csv:7",
+  "point": "each_every",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "each"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2769",
+   "skill": "each_every",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *each* or *every*: She wore a ring on ___ hand, one gold and one silver.",
+   "why": "Two hands: only *each*. *Every* is for three or more.",
+   "why_lv": "Divas rokas: tikai *each*. *Every* lieto, ja ir trīs vai vairāk.",
+   "answers": [
+    [
+     "each"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:7"
+  }
+ },
+ "eev1212-007": {
+  "hash": "7f4bbdd6680e72b8",
+  "gate_key": "each_every | B1.1 | mcq | Which sentence is NOT correct? | Each of the rooms have a TV.",
+  "src": "each-every-move-1.csv:8",
+  "point": "each_every",
+  "key": {
+   "kind": "mcq",
+   "correct": "Each of the rooms have a TV.",
+   "wrong": [
+    "Each room has a TV.",
+    "Every flat has a kitchen.",
+    "All the guests have a key."
+   ]
+  },
+  "item": {
+   "id": "c-2770",
+   "skill": "each_every",
+   "level": "B1.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*Each of the rooms* = every single room, one by one: *has*.",
+   "why_lv": "*Each of the rooms* = katra istaba atsevišķi: *has*.",
+   "correct": "Each of the rooms have a TV.",
+   "wrong": [
+    "Each room has a TV.",
+    "Every flat has a kitchen.",
+    "All the guests have a key."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:8"
+  }
+ },
+ "eev1212-008": {
+  "hash": "f6bfd937ab145ea8",
+  "gate_key": "each_every | B1.1 | gap | Write *whole* or *all*: We spent the ___ weekend painting the kitchen. | ",
+  "src": "each-every-move-1.csv:9",
+  "point": "each_every",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "whole"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2771",
+   "skill": "each_every",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write *whole* or *all*: We spent the ___ weekend painting the kitchen.",
+   "why": "*the whole weekend* = all the weekend. *the all weekend* is not possible.",
+   "why_lv": "*the whole weekend* = visu nedēļas nogali. *the all weekend* nav iespējams.",
+   "answers": [
+    [
+     "whole"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:9"
+  }
+ },
+ "eev1212-009": {
+  "hash": "969bea8ab4de143c",
+  "gate_key": "each_every | B1.1 | text | Say it another way with *whole*: I've lived in this town all my life. | ",
+  "src": "each-every-move-1.csv:10",
+  "point": "each_every",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I've lived in this town my whole life.",
+     "I have lived in this town my whole life."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2772",
+   "skill": "each_every",
+   "level": "B1.1",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Say it another way with *whole*: I've lived in this town all my life.",
+   "why": "*all my life* = *my whole life*: *whole* goes after *my*.",
+   "why_lv": "*all my life* = *my whole life*: *whole* nāk aiz *my*.",
+   "answers": [
+    [
+     "I've lived in this town my whole life.",
+     "I have lived in this town my whole life."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:10"
+  }
+ },
+ "eev1212-010": {
+  "hash": "864f879771899342",
+  "gate_key": "each_every | B1.1 | order | Put the words in order. | every guest gets a free drink at the party",
+  "src": "each-every-move-1.csv:11",
+  "point": "each_every",
+  "key": {
+   "kind": "order",
+   "sentence": "every guest gets a free drink at the party",
+   "also": []
+  },
+  "item": {
+   "id": "c-2773",
+   "skill": "each_every",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*every* + one guest + *gets*.",
+   "why_lv": "*every* + viens viesis + *gets*.",
+   "sentence": "every guest gets a free drink at the party",
+   "answers": [
+    [
+     "every guest gets a free drink at the party"
+    ]
+   ],
+   "role": "check",
+   "point": "each_every",
+   "src": "each-every-move-1.csv:11"
+  }
+ },
+ "eev1212-011": {
+  "hash": "24475927dcee3289",
+  "gate_key": "prep_move | A2.1 | mcq | Choose the correct option: The cat jumped ___ the box and went to sleep. | into",
+  "src": "each-every-move-1.csv:12",
+  "point": "prep_move",
+  "key": {
+   "kind": "mcq",
+   "correct": "into",
+   "wrong": [
+    "in",
+    "to"
+   ]
+  },
+  "item": {
+   "id": "c-2774",
+   "skill": "prep_move",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The cat jumped ___ the box and went to sleep.",
+   "why": "Moving from outside to inside: *into*.",
+   "why_lv": "Kustība no ārpuses uz iekšu: *into*.",
+   "correct": "into",
+   "wrong": [
+    "in",
+    "to"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "prep_move",
+   "src": "each-every-move-1.csv:12"
+  }
+ },
+ "eev1212-012": {
+  "hash": "285a077ee7fe2223",
+  "gate_key": "prep_move | A2.1 | mcq | Choose the correct option: We walked ___ the bridge to the other side of the river. | across",
+  "src": "each-every-move-1.csv:13",
+  "point": "prep_move",
+  "key": {
+   "kind": "mcq",
+   "correct": "across",
+   "wrong": [
+    "along",
+    "into"
+   ]
+  },
+  "item": {
+   "id": "c-2775",
+   "skill": "prep_move",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We walked ___ the bridge to the other side of the river.",
+   "why": "From one side to the other: *across*.",
+   "why_lv": "No vienas puses uz otru: *across*.",
+   "correct": "across",
+   "wrong": [
+    "along",
+    "into"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "prep_move",
+   "src": "each-every-move-1.csv:13"
+  }
+ },
+ "eev1212-013": {
+  "hash": "df9eaeb71ae798ee",
+  "gate_key": "prep_move | A2.1 | gap | He got ___ ___ the taxi and paid the driver. | ",
+  "src": "each-every-move-1.csv:14",
+  "point": "prep_move",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "out"
+    ],
+    [
+     "of"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2776",
+   "skill": "prep_move",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "He got ___ ___ the taxi and paid the driver.",
+   "why": "Leaving a car or a taxi: *get out of*.",
+   "why_lv": "Izkāpt no mašīnas vai taksometra: *get out of*.",
+   "answers": [
+    [
+     "out"
+    ],
+    [
+     "of"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "prep_move",
+   "src": "each-every-move-1.csv:14"
+  }
+ },
+ "eev1212-014": {
+  "hash": "3a792a0f36c6f87c",
+  "gate_key": "prep_move | A2.1 | mcq | Choose the correct option: The train goes ___ a long tunnel under the mountain. | through",
+  "src": "each-every-move-1.csv:15",
+  "point": "prep_move",
+  "key": {
+   "kind": "mcq",
+   "correct": "through",
+   "wrong": [
+    "across",
+    "past"
+   ]
+  },
+  "item": {
+   "id": "c-2777",
+   "skill": "prep_move",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The train goes ___ a long tunnel under the mountain.",
+   "why": "In one end and out of the other: *through*.",
+   "why_lv": "Iekšā vienā galā un ārā otrā: *through*.",
+   "correct": "through",
+   "wrong": [
+    "across",
+    "past"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "prep_move",
+   "src": "each-every-move-1.csv:15"
+  }
+ },
+ "eev1212-015": {
+  "hash": "7e63f525a389fb05",
+  "gate_key": "prep_move | A2.1 | text | Correct the mistake: I usually go to home after work. | ",
+  "src": "each-every-move-1.csv:16",
+  "point": "prep_move",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I usually go home after work.",
+     "After work, I usually go home."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2778",
+   "skill": "prep_move",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "text",
+   "q": "Correct the mistake: I usually go to home after work.",
+   "why": "*Go home*, no *to*.",
+   "why_lv": "*Go home*, bez *to*.",
+   "answers": [
+    [
+     "I usually go home after work.",
+     "After work, I usually go home."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "prep_move",
+   "src": "each-every-move-1.csv:16"
+  }
+ },
+ "eev1212-016": {
+  "hash": "d5e69bdfd4b9b756",
+  "gate_key": "prep_move | A2.1 | gap | We arrived ___ London late at night. (a city) | ",
+  "src": "each-every-move-1.csv:17",
+  "point": "prep_move",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "in"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2779",
+   "skill": "prep_move",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We arrived ___ London late at night. (a city)",
+   "why": "A city or a country: *arrive in*. A building or a place: *arrive at*.",
+   "why_lv": "Pilsēta vai valsts: *arrive in*. Ēka vai vieta: *arrive at*.",
+   "answers": [
+    [
+     "in"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "prep_move",
+   "src": "each-every-move-1.csv:17"
+  }
+ },
+ "eev1212-017": {
+  "hash": "988dd25f143addbb",
+  "gate_key": "prep_move | A2.1 | gap | He climbed ___ the ladder to fix the roof. | ",
+  "src": "each-every-move-1.csv:18",
+  "point": "prep_move",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "up"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2780",
+   "skill": "prep_move",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "He climbed ___ the ladder to fix the roof.",
+   "why": "Going higher: *up*. Going lower: *down*.",
+   "why_lv": "Uz augšu: *up*. Uz leju: *down*.",
+   "answers": [
+    [
+     "up"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "prep_move",
+   "src": "each-every-move-1.csv:18"
+  }
+ }
+}

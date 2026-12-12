@@ -1469,6 +1469,11 @@
 "round": "r21-5",
 "task": "r21-5-003"
 },
+"1a21bf3edb9bb15a": {
+"gate_key": "prep_move | A2.1 | gap | He climbed ___ the ladder and onto the roof. | ",
+"round": "eev1212",
+"task": "answers added"
+},
 "1a226113aeadce44": {
 "gate_key": "present_simple | B1.1 | write | Write two sentences about a timetable: a train, a class, a shop or a film. | ",
 "round": "r1",
@@ -1993,6 +1998,11 @@
 "gate_key": "more_modals | B1.2 | order | Put the words in order. | i shouldn't have bought these shoes without trying them on",
 "round": "r11",
 "task": "r11-059"
+},
+"23c676b758bbff28": {
+"gate_key": "each_every | B1.1 | order | Put all the words in order. More than one answer is possible. | every guest gets a free drink at the party",
+"round": "eev1212",
+"task": "answers added"
 },
 "23f30b0ffabc067a": {
 "gate_key": "future | A2.1 | text | Say it another way with *Shall I*: Do you want me to book a table? | ",
@@ -2674,6 +2684,11 @@
 "round": "r22",
 "task": "r22-098"
 },
+"302141f51756e6ac": {
+"gate_key": "each_every | A2.2 | mcq | Choose the correct option: ___ student needs a pencil for the test. | Every",
+"round": "eev1212",
+"task": "eev1212-002"
+},
 "30351fa2104b772a": {
 "gate_key": "cmp_pp_ps | B1.1 | gap | It ___ this week. Everything is very dry. (not / rain) | ",
 "round": "r21b-4",
@@ -3218,6 +3233,11 @@
 "gate_key": "conj_b2 | B2.1 | order | Put the words in order. | she kept running even though her legs hurt",
 "round": "r20-3",
 "task": "r20-3-028"
+},
+"3a792a0f36c6f87c": {
+"gate_key": "prep_move | A2.1 | mcq | Choose the correct option: The train goes ___ a long tunnel under the mountain. | through",
+"round": "eev1212",
+"task": "answers added"
 },
 "3a7d70ff5e2ab283": {
 "gate_key": "adv_past | C1 | mcq | Which sentence has a mistake? | We have hoped the weather would hold, but it rained all weekend.",
@@ -4059,6 +4079,11 @@
 "round": "r21b-4",
 "task": "r21b-4-033"
 },
+"4a3749c5b4255b22": {
+"gate_key": "prep_move | A2.1 | mcq | Choose the correct option: We walked ___ the bridge to the other side of the river. | across",
+"round": "eev1212",
+"task": "answers added"
+},
 "4a8722c7eff7542a": {
 "gate_key": "verb_patterns | A2.2 | gap | Let's go ___ a ___ before dinner. | ",
 "round": "r9",
@@ -4769,6 +4794,11 @@
 "round": "cmpppc1210b",
 "task": "answers added"
 },
+"582a407dc0f952f1": {
+"gate_key": "each_every | B1.1 | gap | Write *each* or *every*: She wore a ring on ___ hand, one gold and one silver. | ",
+"round": "eev1212",
+"task": "answers added"
+},
 "5833f7b580eda420": {
 "gate_key": "adv_prep | C1 | mcq | Choose the correct option: Nobody ___ the owner has a key to the safe. | other than",
 "round": "c1-10",
@@ -4838,6 +4868,11 @@
 "gate_key": "adv_prep | C1 | gap | The report shows the extent ___ which prices have risen. | ",
 "round": "c1-6",
 "task": "c1-6-013"
+},
+"59f0f6da92ad335f": {
+"gate_key": "each_every | B1.1 | text | Say it another way with *whole*: I've lived in this town all my life. | ",
+"round": "eev1212",
+"task": "answers added"
 },
 "5a373b25b6108ffc": {
 "gate_key": "cond_third | B2.1 | text | Imagine it happened differently. Start with *If I*: I didn't see the sign, so I got a parking fine. | ",
@@ -5028,6 +5063,11 @@
 "gate_key": "more_modals | B1.2 | mcq | Which sentence is NOT correct? | You should of booked the tickets much earlier.",
 "round": "r11",
 "task": "r11-057"
+},
+"5dbb10b8ab2dae69": {
+"gate_key": "prep_move | A2.1 | text | Correct the mistake: I usually go to home after work. | ",
+"round": "eev1212",
+"task": "answers added"
 },
 "5dd42cdd8dbff0e8": {
 "gate_key": "verb_patterns | A2.1 | gap | Does your partner like ___ computer games? (play) | ",
@@ -5763,6 +5803,11 @@
 "gate_key": "conj_b2 | B2.1 | gap | I'll leave you my number in case you ___ any problems with the flat. (have) | ",
 "round": "r20b-2",
 "task": "r20b-2-044"
+},
+"6980eb73dd6a74a0": {
+"gate_key": "prep_move | A2.1 | gap | He got ___ ___ the taxi and paid the driver. (leave) | ",
+"round": "eev1212",
+"task": "answers added"
 },
 "69ab9954c90fc02c": {
 "gate_key": "cond_first | B1.1 | mcq | Which sentence is correct? | The film ends at nine, so I'll call you when it finishes.",
@@ -6979,6 +7024,11 @@
 "round": "r20-6",
 "task": "r20-6-038"
 },
+"7f4bbdd6680e72b8": {
+"gate_key": "each_every | B1.1 | mcq | Which sentence is NOT correct? | Each of the rooms have a TV.",
+"round": "eev1212",
+"task": "answers added"
+},
 "7f6960c27d06b12f": {
 "gate_key": "narrative | B1.1 | gap | The house was dirty. They ___ it for weeks. (not / clean) | ",
 "round": "r21-5",
@@ -8129,6 +8179,11 @@
 "round": "r21b-2",
 "task": "r21b-2-023"
 },
+"94788e4df081db82": {
+"gate_key": "each_every | A2.2 | gap | Write *all* or *every*: There is a bus ___ ten minutes. | ",
+"round": "eev1212",
+"task": "answers added"
+},
 "9489dcb2ebfebbc5": {
 "gate_key": "present_simple_passive | B1.2 | mcq | Choose the correct option: English ___ in many countries as a second language. | is spoken",
 "round": "r22",
@@ -8908,6 +8963,11 @@
 "gate_key": "cond_first | A2.2 | order | Put the words in order. | she will be happy if you call her",
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
+},
+"a07223b29fffc560": {
+"gate_key": "each_every | A2.2 | mcq | Choose the correct option: I was ill on Sunday, so I stayed in bed ___. | all day",
+"round": "eev1212",
+"task": "eev1212-003"
 },
 "a07ffb25b4b26f4d": {
 "gate_key": "cond_first | A2.2 | mcq | Which sentence is NOT correct? | If we will go by train, we will arrive early.",
@@ -11079,6 +11139,11 @@
 "round": "mistake1207",
 "task": "mistake1207-020"
 },
+"c5b6d5eed83157bf": {
+"gate_key": "each_every | A2.2 | gap | Every child in the class ___ a pet. (have) | ",
+"round": "eev1212",
+"task": "answers added"
+},
 "c60ef4894e52b88d": {
 "gate_key": "modal_verbs | B1.1 | mcq | Choose the correct option: I ___ finish the report before the meeting yesterday. | had to",
 "round": "r21-5",
@@ -12959,6 +13024,11 @@
 "round": "r1",
 "task": "r1-045"
 },
+"e51dbdd5fddc3c0f": {
+"gate_key": "prep_move | A2.1 | mcq | Choose the correct option: The cat jumped ___ the box and went to sleep. | into",
+"round": "eev1212",
+"task": "answers added"
+},
 "e5348b3afa32f568": {
 "gate_key": "past_simple_passive | A2.2 | order | Put the words in order. | the doors were locked at nine",
 "round": "order-fixes-2026-12-02",
@@ -13378,6 +13448,11 @@
 "gate_key": "narrative | B1.1 | gap | Ana: 'Did you have lunch with your colleagues yesterday?'\nTom: 'No, when I got to the café, they ___ eating.' (already / finish) | ",
 "round": "r21c",
 "task": "r21c-027"
+},
+"eb34bdbedb5d9450": {
+"gate_key": "each_every | A2.2 | text | Correct the mistake: Every students in my class speaks English. | ",
+"round": "eev1212",
+"task": "answers added"
 },
 "eb53a4d25533bf75": {
 "gate_key": "adv_part | C1 | gap | Keep the jar in the fridge once ___. (open) | ",
@@ -13924,6 +13999,11 @@
 "round": "r13",
 "task": "r13-121"
 },
+"f6bfd937ab145ea8": {
+"gate_key": "each_every | B1.1 | gap | Write *whole* or *all*: We spent the ___ weekend painting the kitchen. | ",
+"round": "eev1212",
+"task": "eev1212-008"
+},
 "f6e05fc64d1dd6e6": {
 "gate_key": "present_perfect_passive | B1.1 | mcq | Which sentence says the same as 'They have finished the project'? | The project has been finished.",
 "round": "r21-5",
@@ -13978,6 +14058,11 @@
 "gate_key": "articles | A2.1 | gap | Complete with *a*, *an* or *the*: We rented ___ car in Spain. ___ car was very small. | ",
 "round": "r13",
 "task": "r13-049"
+},
+"f78595aa13bce427": {
+"gate_key": "prep_move | A2.1 | gap | We arrived ___ London late at night. | ",
+"round": "eev1212",
+"task": "answers added"
 },
 "f79b09dc85cfaf94": {
 "gate_key": "used_to | B1.2 | match | Match the two halves. | He used to smoke, = but he gave it up. ; She used to live abroad, = but she moved back. ; We used to argue a lot, = but now we get on well. ; They used to have a dog, = but it died.",

@@ -6244,17 +6244,20 @@
     "x_agr_quant"
    ],
    "typical_errors": "AGREE / NP-ORDER: *Every students have; all the day; my all section; each of student*",
-   "sources": "Murphy 90, 91 · TE B1+: All, most, both, either, neither, any, no, none (from memory) · EGP: B2 each as pronoun · On the agreement card (every + singular verb), A2 in the app Decided by the teacher, 15 November: Subject and verb gets B1.2 for these tasks.",
+   "sources": "Murphy 90, 91 · TE B1+: All, most, both, either, neither, any, no, none (from memory) · EGP: B2 each as pronoun · Its own topic Each, every, all, whole (teacher, 12 December) Decided by the teacher, 15 November: Subject and verb gets B1.2 for these tasks.",
    "topics": [
+    "each_every",
     "agreement"
    ],
    "card": "yes",
    "tasks": {
-    "check": 16,
-    "use": 8,
+    "check": 20,
+    "use": 14,
     "learn": 1
    },
    "task_levels": [
+    "A2.2",
+    "B1.1",
     "B1.2"
    ]
   },
@@ -8818,16 +8821,18 @@
    "typical_errors": "*We arrived to Riga; go to home; enter into the room; I've been in Paris twice* (visit)",
    "sources": "Murphy 126 · TE A2: Prepositions of movement · EGP: A2 simple prepositions (increasing range)",
    "topics": [
+    "prep_move",
     "prep_time_place",
     "dep_prepositions"
    ],
    "card": "partly",
    "tasks": {
-    "check": 7,
-    "use": 3,
+    "check": 10,
+    "use": 7,
     "learn": 0
    },
    "task_levels": [
+    "A2.1",
     "A2.2"
    ]
   },

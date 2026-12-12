@@ -21,7 +21,7 @@ CARD_LEVEL = {
     "future": "A2", "modal_verbs": "A2", "comparison": "A2", "cond_zero": "A2", "cond_first": "A2", "articles": "A2",
     "quantity": "A2", "subject_object_q": "A2", "aux_verbs": "A2", "verb_patterns": "A2", "two_objects": "A2", "adverbs": "A2",
     "indefinite_pronouns": "A2", "dep_prepositions": "A2", "agreement": "A2", "irregular_plurals": "A2", "prep_time_place": "A2",
-    "cmp_pres": "A2", "have_got": "A2", "have_past": "A2", "cmp_ppc": "B1", "cmp_ps_pc": "A2", "conj_basic": "A2", "conj_linkers": "A2",
+    "cmp_pres": "A2", "have_got": "A2", "each_every": "B1", "prep_move": "A2", "have_past": "A2", "cmp_ppc": "B1", "cmp_ps_pc": "A2", "conj_basic": "A2", "conj_linkers": "A2",
     # B1
     "present_perfect_continuous": "B1", "past_perfect": "B1", "used_to": "B1", "cmp_pp_ps": "B1", "narrative": "B1",
     "present_simple_passive": "A2", "past_simple_passive": "A2", "active_passive": "B1", "present_continuous_passive": "B1", "present_perfect_passive": "B1",
@@ -45,6 +45,8 @@ MOVES = [
     {"from": "present_perfect", "to": "cmp_ppc", "points": ["pp_ppc"]},
     {"from": "present_perfect_continuous", "to": "cmp_ppc", "points": ["pp_ppc"]},
     {"from": "aux_verbs", "to": "have_got", "points": ["have_got"]},   # teacher, 11 December
+    {"from": "agreement", "to": "each_every", "points": ["each_every"]},   # teacher, 12 December (card watch audit)
+    {"from": "prep_time_place", "to": "prep_move", "points": ["prep_move"]},   # teacher, 12 December (card watch audit)
     {"from": "conj_linkers", "to": "time_clauses", "points": ["link_time", "fut_time_clause", "vp_prep_ing"]},
 ]
 

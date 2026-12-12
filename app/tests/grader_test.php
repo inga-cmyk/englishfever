@@ -50,8 +50,8 @@ foreach (Content::items() as $it) {
             $check(!Grader::grade($it, array_slice($toks, 1))['correct'], "$id a missing card was accepted");
             $check(!Grader::grade($it, 'anything at all')['correct'], "$id free text accepted");
             $pub = Content::publicItem($it, 7);
-            $a = $pub['tokens']; $b = $toks; sort($a); sort($b);
-            $check($a === $b && $pub['tokens'] !== $toks, "$id public cards are the same words in a different order");
+            $a = array_map(fn($w) => mb_strtolower($w, "UTF-8"), $pub["tokens"]); $b = array_map(fn($w) => mb_strtolower($w, "UTF-8"), $toks); sort($a); sort($b);   // the first card may show a capital (12 December)
+            $check($a === $b && array_map(fn($w) => mb_strtolower($w, "UTF-8"), $pub["tokens"]) !== array_map(fn($w) => mb_strtolower($w, "UTF-8"), $toks), "$id public cards are the same words in a different order");
             $check(!isset($pub['sentence']) && !isset($pub['answers']), "$id the public item leaks the answer");
             break;
         case 'match':

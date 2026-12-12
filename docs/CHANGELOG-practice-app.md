@@ -20,6 +20,7 @@ Small zip `practice-changed-2026-12-10-2303.zip`: the Practice page title row (s
 
 ## Version 2026-12-10 22:58 (10 December, not uploaded on its own: it went live inside 23:03)
 
+- 2026-12-12 Card additions from the card watch audit: new example blocks and mistake rows in 21 rule cards (blind checked); left labels in card tables semi-bold. Research data: no effect (only card text changes).
 - 2026-12-12 New topics "Each, every, all, whole" (B1) and "Prepositions of movement" (A2), with cards and path steps. 26 existing tasks move from agreement and 10 from prep_time_place (logged via moved_from); 17 new tasks pass the blind check. Research data: old answers keep their original topic; new answers are counted under the new topics.
 - 2026-12-12 Header on page background, Check button teal, LV/EN switch in task feedback, XP fly-up animation. Research data: no effect.
 - **2026-12-12 Brand colours across the app.** Buttons are English Fever raspberry (#C42350, white text 5.3:1); a chosen answer, level, switch or language is near-black on pale gold (dark mode: gold); links near-black, underlined, raspberry on hover; progress bars gold; rule buttons blue-grey; Second Chance teal; right/wrong colours unchanged. *Research data:* no change.

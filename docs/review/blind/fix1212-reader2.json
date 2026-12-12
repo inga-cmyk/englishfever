@@ -1,0 +1,44 @@
+[
+{
+"id": "fix1212-001",
+"answer": [
+"will have to"
+],
+"other_correct": [
+[
+"'ll have to"
+],
+[
+"have to"
+],
+[
+"may have to"
+],
+[
+"might have to"
+],
+[
+"are going to have to"
+],
+[
+"'re going to have to"
+],
+[
+"will probably have to"
+],
+[
+"'ll probably have to"
+],
+[
+"will just have to"
+],
+[
+"'ll just have to"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Ambiguous: the bracket (have to) does not say which tense or modality, so 'have to' (general rule), 'may/might have to' and 'are going to have to' are all correct English; the gap needs a cue such as 'will' in the start or a clear future/consequence sense. Learner must also type 3 words in one gap (unclear whether contractions are accepted).",
+"level_problem": "",
+"sense_problem": ""
+}
+]

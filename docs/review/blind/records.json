@@ -1194,6 +1194,11 @@
 "round": "r11",
 "task": "r11-124"
 },
+"14f6c9805feca560": {
+"gate_key": "modal_verbs | B1.1 | gap | If the bus is late, we ___ take a taxi. (have to) | ",
+"round": "fix1212",
+"task": "answers added"
+},
 "14fec1994749ca78": {
 "gate_key": "indefinite_pronouns | A2.2 | text | Make it negative: I bought something for Anna. | ",
 "round": "r13",

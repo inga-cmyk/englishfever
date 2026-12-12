@@ -1,0 +1,38 @@
+[
+{
+"id": "fix1212-001",
+"answer": [
+"will have to"
+],
+"other_correct": [
+[
+"'ll have to"
+],
+[
+"have to"
+],
+[
+"shall have to"
+],
+[
+"may have to"
+],
+[
+"might have to"
+],
+[
+"will probably have to"
+],
+[
+"'ll probably have to"
+],
+[
+"must"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Ambiguous: only 'will have to' is meant, but present 'have to' (habit/rule) is also correct, and 'may/might have to' fit; nothing in the instruction asks for the future. Does not say whether contraction 'll is accepted. '(have to)' names the form, so the task tests only will + have to. 'must' ignores the bracket, but is correct English.",
+"level_problem": "Slightly easy for B1.1 (first conditional, one gap, common phrase).",
+"sense_problem": "Natural sentence."
+}
+]

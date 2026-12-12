@@ -1342,3 +1342,24 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .fixnow-btns { justify-content: center; gap: 12px; margin-top: 16px; }
 .btn.fix-ok { background: var(--fever); min-width: 130px; }
 .btn.fix-ok:hover { background: var(--fever-hover); }
+/* the bell (teacher, 12 December) */
+.chip-top.bell { position: relative; background: none; border: 0; cursor: pointer; padding: 4px 6px; color: inherit; font: inherit; }
+.chip-top.bell svg { width: 22px; height: 22px; }
+.chip-top.bell.has svg { color: var(--gold); animation: bellRing 1.2s ease-in-out 1s 2; transform-origin: 50% 10%; }
+.bell-n { position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--fever); color: #fff; font-size: 11px; font-weight: 800; display: grid; place-items: center; line-height: 1; }
+@keyframes bellRing { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(14deg); } 30% { transform: rotate(-12deg); } 45% { transform: rotate(8deg); } 60% { transform: rotate(-4deg); } }
+@media (prefers-reduced-motion: reduce) { .chip-top.bell.has svg { animation: none; } }
+.bellp h2 { margin: 0 0 12px; }
+.bellp .fbk-wrap, .bellp .card { margin-bottom: 12px; }
+.bell-news { border-top: 1px solid var(--line); padding: 12px 0 4px; }
+.bell-news b { color: var(--text); display: block; margin: 2px 0 4px; }
+.bell-news p { margin: 0; }
+.bell-news.new b::after { content: ' • new'; color: var(--fever); font-size: .8rem; }
+.sv { background: var(--gold-pale); border-color: var(--gold); }
+.sv-row { margin: 10px 0; }
+.sv-row b { color: var(--text); display: block; margin-bottom: 6px; }
+.sv-faces { display: flex; gap: 6px; }
+.sv-face { flex: 1; font-size: 1.6rem; line-height: 1; padding: 8px 0; border-radius: 12px; border: 2px solid transparent; background: var(--surface); cursor: pointer; filter: grayscale(.6); transition: transform .12s, filter .12s; }
+.sv-face:hover { transform: translateY(-2px); filter: none; }
+.sv-face.on { border-color: var(--gold-deep); filter: none; transform: scale(1.08); }
+.sv-text { width: 100%; margin-top: 6px; border-radius: 10px; border: 1px solid var(--line); padding: 8px 10px; font: inherit; background: var(--surface); color: var(--text); }

@@ -257,6 +257,14 @@ final class Db
                 created_at $big NOT NULL,
                 PRIMARY KEY (user_id, year, day)
             )$tail",
+            "CREATE TABLE IF NOT EXISTS survey (
+                id $pk,
+                user_id $big NOT NULL,
+                mood $int NULL,
+                grammar $int NULL,
+                comment $txt NULL,
+                created_at $big NOT NULL
+            )$tail",
             "CREATE TABLE IF NOT EXISTS sso_used (
                 nonce $str NOT NULL PRIMARY KEY,
                 exp $big NOT NULL

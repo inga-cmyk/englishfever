@@ -32,6 +32,7 @@ final class Usage
         'advent' => 'Opened an Advent calendar door (the day; -late = a missed door opened later)',
         'tip' => 'Opened the tip of the day in Latvian or closed it',
         'word_slip' => 'Answer counted as correct although one word from the task was replaced (job for work): check the task',
+        'bell' => 'Opened the notifications bell',
         'fix_now' => "Let's fix these right away after a practice (offer / ok / later)",
         'path_done_note' => 'Saw "Step N done! Next" on Home after a path step',
     ];
@@ -92,7 +93,12 @@ final class Usage
             $idle[] = ['nickname' => $u['nickname'], 'account' => $u['provider'] === 'guest' ? 'guest' : 'registered', 'joined' => (int) $u['created_at'],
                        'last' => $lastAt, 'pages' => array_keys($pages), 'last_page' => $lastPage];
         }
-        return ['days' => $days, 'sources' => $sources, 'events' => $events, 'people' => array_values($people), 'idle' => $idle, 'source_names' => self::SOURCES];
+        // the mini survey (teacher, 12 December): averages and the comments, no names
+        $sv = Db::one("SELECT COUNT(1) AS n, SUM(CASE WHEN mood IS NULL AND grammar IS NULL THEN 1 ELSE 0 END) AS later, AVG(mood) AS mood, AVG(grammar) AS grammar FROM survey s JOIN users u ON u.id = s.user_id WHERE u.is_test = 0 AND s.created_at >= ?", [$since]) ?: [];
+        $survey = ['answers' => (int) ($sv['n'] ?? 0), 'not_now' => (int) ($sv['later'] ?? 0), 'mood' => $sv['mood'] !== null ? round((float) $sv['mood'], 1) : null, 'grammar' => $sv['grammar'] !== null ? round((float) $sv['grammar'], 1) : null,
+            'comments' => array_map(fn($r) => ['at' => (int) $r['created_at'], 'mood' => $r['mood'] !== null ? (int) $r['mood'] : null, 'grammar' => $r['grammar'] !== null ? (int) $r['grammar'] : null, 'text' => $r['comment']],
+                Db::all("SELECT s.mood, s.grammar, s.comment, s.created_at FROM survey s JOIN users u ON u.id = s.user_id WHERE u.is_test = 0 AND s.created_at >= ? AND s.comment IS NOT NULL ORDER BY s.id DESC LIMIT 50", [$since]))];
+        return ['days' => $days, 'sources' => $sources, 'events' => $events, 'people' => array_values($people), 'idle' => $idle, 'survey' => $survey, 'source_names' => self::SOURCES];
     }
 
     /** Where a session was started; sessions from before 28 October: placement, Second Chance and Surprise me are known from the saved state. */

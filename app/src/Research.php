@@ -310,6 +310,10 @@ final class Research
                 $rows[] = [$pid, self::between($start, $t->format('Y-m-d')), (int) $t->format('N'), (int) $t->format('G'), $t->format('i'), 'session_start', Usage::sourceOf($p) . ':' . (int) $p['n']];
             }
         }
+            foreach (Db::all('SELECT mood, grammar, created_at FROM survey WHERE user_id = ? AND created_at >= ? ORDER BY id', [(int) $u['id'], (int) $u['research_at']]) as $v) {   // the mini survey (teacher, 12 December): scores only, never the comment
+                $t = (new DateTime('@' . $v['created_at']))->setTimezone(Stats::tz());
+                $rows[] = [$pid, self::between($start, $t->format('Y-m-d')), (int) $t->format('N'), (int) $t->format('G'), $t->format('i'), 'survey', $v['mood'] === null && $v['grammar'] === null ? 'not_now' : 'mood' . ($v['mood'] ?? '-') . '_grammar' . ($v['grammar'] ?? '-')];
+            }
         usort($rows, fn($a, $b) => [$a[0], $a[1], $a[3], $a[4]] <=> [$b[0], $b[1], $b[3], $b[4]]);
         return self::csv(['pid', 'study_day', 'weekday', 'hour', 'minute', 'event', 'detail'], $rows);
     }

@@ -119,6 +119,15 @@ try {
             $u = Auth::require();
             out(Stats::dashboard((int) $u['id']) + ['report_news' => Reports::forLearner((int) $u['id'])]);
 
+        case 'notices':   // the bell: report answers, platform news, the mini survey (teacher, 12 December)
+            $u = Auth::require();
+            out(Notices::forUser($u));
+
+        case 'survey/answer':
+            $u = Auth::require();
+            Notices::answer((int) $u['id'], isset($in['mood']) ? (int) $in['mood'] : null, isset($in['grammar']) ? (int) $in['grammar'] : null, (string) ($in['comment'] ?? ''));
+            out(['ok' => true]);
+
         case 'advent':   // the Advent calendar (1-24 December) and the tip of the day
             $u = Auth::require();
             out(['advent' => $u['role'] === 'teacher' ? Advent::teacherState() : Advent::state((int) $u['id']), 'tip' => Advent::tip()]);

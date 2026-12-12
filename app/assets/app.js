@@ -197,6 +197,69 @@
     renderChips();
   }
 
+  // ───────── the bell (teacher, 12 December): report answers, platform news, a mini survey now and then ─────────
+  function seenNews() { try { return JSON.parse(localStorage.getItem('ef_news_seen') || '[]'); } catch (e) { return []; } }
+  function bellCount(n) {
+    if (!n) return 0;
+    var seen = seenNews(), r = n.reports || {};
+    return (n.survey ? 1 : 0) + (r.fixed || []).length + (r.dismissed || []).length + (n.news || []).filter(function (x) { return seen.indexOf(x.id) < 0; }).length;
+  }
+  function loadNotices() {
+    if (!state.user || state.user.role === 'teacher') return;
+    api('notices').then(function (n) { state.notices = n; renderChips(); }).catch(function () {});
+  }
+  function bellButton() {
+    if (!state.user || state.user.role === 'teacher') return null;
+    var k = bellCount(state.notices);
+    return h('button', { type: 'button', class: 'chip-top bell' + (k ? ' has' : ''), 'aria-label': 'Notifications' + (k ? ': ' + k + ' new' : ''), onclick: openBell },
+      icon('bell'), k ? h('span', { class: 'bell-n' }, String(k)) : null);
+  }
+  function openBell() {
+    var n = state.notices || {}, body = h('div', { class: 'bellp' });
+    var m = UI.modal(body); closeX(m);
+    track('bell', 'open');
+    function draw() {
+      var parts = [h('h2', null, 'Notifications')];
+      if (n.survey) parts.push(surveyCard(function () { n.survey = false; renderChips(); draw(); }));
+      var rn = reportNewsCard(n.reports);
+      if (rn) { rn.addEventListener('click', function (e) { if (e.target.closest('button')) setTimeout(function () { m.close(); loadNotices(); }, 300); }); parts.push(rn); }
+      var seen = seenNews();
+      (n.news || []).forEach(function (x) {
+        parts.push(h('div', { class: 'bell-news' + (seen.indexOf(x.id) < 0 ? ' new' : '') }, h('div', { class: 'small muted' }, new Date(x.date + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })),
+          h('b', null, x.title), h('p', null, x.text)));
+      });
+      if (parts.length === 1) parts.push(h('p', { class: 'muted' }, 'Nothing new right now.'));
+      body.replaceChildren.apply(body, parts);
+    }
+    draw();
+    try { localStorage.setItem('ef_news_seen', JSON.stringify(seenNews().concat((n.news || []).map(function (x) { return x.id; })).slice(-100))); } catch (e) {}
+    setTimeout(renderChips, 50);
+  }
+  /** The mini survey: two rows of five faces and an optional comment; "Not now" asks again in 4 weeks. */
+  function surveyCard(done) {
+    var FACES = ['😣', '😕', '😐', '🙂', '😄'], val = { mood: null, grammar: null };
+    function row(key, label) {
+      var btns = FACES.map(function (f, i) {
+        return h('button', { type: 'button', class: 'sv-face', 'aria-label': label + ': ' + (i + 1) + ' of 5', onclick: function () {
+          val[key] = i + 1; btns.forEach(function (b, j) { b.classList.toggle('on', j === i); }); send.disabled = !(val.mood && val.grammar);
+        } }, f);
+      });
+      return h('div', { class: 'sv-row' }, h('b', null, label), h('div', { class: 'sv-faces' }, btns));
+    }
+    var txt = h('textarea', { class: 'sv-text', rows: '2', maxlength: '300', placeholder: 'Anything to tell us? (optional)' });
+    var send = h('button', { type: 'button', class: 'btn small', disabled: true }, 'Send');
+    var later = h('button', { type: 'button', class: 'btn ghost small' }, 'Not now');
+    var card = h('div', { class: 'card sv' }, h('div', { class: 'label' }, 'Mini survey · 10 seconds'),
+      row('mood', 'How are you doing?'), row('grammar', 'How is your grammar going?'), txt, h('div', { class: 'row', style: 'gap:10px;margin-top:10px' }, send, later));
+    send.addEventListener('click', function () {
+      send.disabled = true;
+      api('survey/answer', { mood: val.mood, grammar: val.grammar, comment: txt.value }).then(function () { UI.toast('Thank you! 💛'); done(); })
+        .catch(function (e) { send.disabled = false; UI.toast(e.message); });
+    });
+    later.addEventListener('click', function () { api('survey/answer', {}).catch(function () {}); done(); });
+    return card;
+  }
+
   /** Company in the top bar, next to the streak: a green dot and a number = learning now; the people icon and a number = showed up today (while fewer than 3 are online). Never for fewer than 3. */
   function pulseChip() {
     var pu = state.pulse;
@@ -212,11 +275,13 @@
       state.user.guest ? h('button', { class: 'chip-top', style: 'background:none;cursor:pointer', title: 'Guest: results are not saved', onclick: function () { guestInvite(true); } }, 'Guest', h('span', { class: 'chip-more' }, ' · save progress')) : null,
       feat('streak') ? h('span', { class: 'chip-top', title: 'Daily streak' }, icon('flame'), String(state.streak), h('span', { class: 'chip-unit' }, ' day' + (state.streak === 1 ? '' : 's'))) : null,
       pulseChip(),
+      bellButton(),
       h('span', { class: 'chip-top hide-m', title: 'Time practised today' }, icon('clock'), UI.fmtDuration(state.todaySeconds)));
   }
 
   function refreshDash() {
     return api('dashboard').then(function (d) {
+      if (!state.notices) loadNotices();
       state.dash = d; state.todaySeconds = d.today.seconds; state.streak = d.streak.current; state.pulse = d.pulse || state.pulse;
       renderChips();
       return d;
@@ -918,7 +983,7 @@
             h('div', { class: 'small muted' }, 'Guest results moved over: ' + wl.answers + ' questions, ' + wl.xp + ' XP.')),
           h('button', { class: 'btn small', onclick: function (e) { state.welcome = null; e.target.closest('.card').remove(); } }, 'Great')));
       }
-      var rn = reportNewsCard(d.report_news); if (rn) nodes.push(rn);
+      // the answers to the learner's reports are in the bell now (teacher, 12 December)
       nodes.push(h('div', { class: 'hello' },
         h('div', { class: 'row', style: 'gap:12px;flex-wrap:nowrap' }, UI.avatar(state.user.avatar, state.user.nickname, 52),
           h('div', null, h('h1', { style: 'margin:0' }, (started ? 'Welcome back, ' : 'Welcome, ') + state.user.nickname),
@@ -1449,6 +1514,9 @@
           tbl(['Action', 'Times', 'Learners'], evRows, 'Nothing logged yet. The log starts with this version.')),
         h('div', { class: 'card', style: 'padding:0;overflow:hidden;margin-bottom:16px' }, h('h2', { style: 'padding:18px 18px 0' }, 'Per learner: sessions by start point'),
           tbl(['Learner'].concat(cols.map(function (k) { return SOURCE_NAMES[k]; })).concat(['Actions']), pRows, 'No learners yet.')),
+        u.survey ? h('div', { class: 'card', style: 'margin-bottom:16px' }, h('h2', null, 'Mini survey'),
+          h('p', { class: 'small muted' }, u.survey.answers + ' answers (' + u.survey.not_now + ' × Not now). How are you doing: ' + (u.survey.mood === null ? '–' : u.survey.mood + ' / 5') + ' · How is your grammar going: ' + (u.survey.grammar === null ? '–' : u.survey.grammar + ' / 5') + '.'),
+          u.survey.comments.length ? h('ul', { class: 'clean' }, u.survey.comments.map(function (c) { return h('li', { style: 'margin-bottom:8px' }, h('span', { class: 'small muted' }, UI.fmtAgo(c.at) + ' · ' + (c.mood || '–') + '/' + (c.grammar || '–') + ' · '), c.text); })) : h('p', { class: 'empty' }, 'No comments yet.')) : null,
         h('div', { class: 'card', style: 'padding:0;overflow:hidden' }, h('h2', { style: 'padding:18px 18px 0' }, 'Opened but never started'),
           h('p', { class: 'small muted', style: 'padding:0 18px' }, 'Joined in these days and never began a session: the pages they opened, and where they stopped.'),
           tbl(['Learner', 'Joined', 'Pages opened', 'Stopped at'], (u.idle || []).map(function (x) {

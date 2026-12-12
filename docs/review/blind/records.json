@@ -9,6 +9,11 @@
 "round": "r11",
 "task": "r11-148"
 },
+"004e376932211cb1": {
+"gate_key": "cmp_pp_ps | A2.2 | gap | Your friends are here! When ___ they ___? (arrive) | ",
+"round": "rep1212",
+"task": "answers added"
+},
 "0076625622433b0c": {
 "gate_key": "so_such | B1.1 | mcq | Choose the correct option: It was ___ a surprise. | such",
 "round": "r21-2",
@@ -1468,6 +1473,11 @@
 "gate_key": "present_simple | B1.1 | write | Write two sentences about a timetable: a train, a class, a shop or a film. | ",
 "round": "r1",
 "task": "r1-002"
+},
+"1a2a6aae35196757": {
+"gate_key": "subject_object_q | B1.2 | gap | Who ___ to the cinema with last night? (you / go) | ",
+"round": "rep1212",
+"task": "answers added"
 },
 "1a4c991c1bff3ae6": {
 "gate_key": "aux_verbs | A2.1 | gap | We ___ a car, so we cycle to work. (not / have got) | ",
@@ -4579,6 +4589,11 @@
 "round": "hg1211c",
 "task": "answers added"
 },
+"554e7c6ef99b340f": {
+"gate_key": "present_continuous | B1.1 | gap | These days, AI tools ___ better and better every month. | ",
+"round": "rep1212b",
+"task": "rep1212b-001"
+},
 "5555841907ca0cf8": {
 "gate_key": "present_perfect | B1.1 | mcq | Choose the correct option: I ___ in this flat for six years, and I still love the view from the balcony. | have lived",
 "round": "r21-3",
@@ -4673,6 +4688,11 @@
 "gate_key": "ind_polite | B1.2 | order | Put the words in order to make a question. | do you know where the car park is",
 "round": "r5",
 "task": "r5-012"
+},
+"56e6955f2a1cb90c": {
+"gate_key": "cmp_ppc | B2.1 | gap | I ___ you since nine o'clock, and I ___ you six times! Why don't you answer? (call / call) | ",
+"round": "rep1212",
+"task": "answers added"
 },
 "571b40b156b3cfe9": {
 "gate_key": "used_to | B1.2 | order | Put the words in order. | when we lived by the sea we would swim before breakfast",
@@ -6453,6 +6473,11 @@
 "gate_key": "ind_advanced | B2.2 | mcq | Which sentence is NOT correct? | We still can't decide whether moving to a bigger flat.",
 "round": "r20b-3",
 "task": "r20b-3-012"
+},
+"74752b586f5ebcdb": {
+"gate_key": "cmp_ppc | B2.1 | gap | The company ___ its prices three times this year, and customers ___ about it for months. (raise / complain) | ",
+"round": "rep1212",
+"task": "answers added"
 },
 "74779b727d0c1062": {
 "gate_key": "adv_order | C1 | gap | Write one word in each gap: Rarely ___ I ___ such a beautiful sunset. (have / see) | ",
@@ -9163,6 +9188,11 @@
 "gate_key": "narrative_b2 | B2.2 | gap | I hope the bus comes soon. I ___ for twenty minutes. (wait) | ",
 "round": "r20-2",
 "task": "r20-2-060"
+},
+"a5800bacd64dbe2f": {
+"gate_key": "comparison | A2.1 | text | Write one sentence with than: Tom is twelve. Ben is ten. | ",
+"round": "rep1212",
+"task": "answers added"
 },
 "a580916e4de20c41": {
 "gate_key": "modal_verbs | A2.2 | mcq | Which sentence is NOT correct? | May you help me with this form?",
@@ -13723,6 +13753,11 @@
 "gate_key": "future_passive | B1.2 | text | Rewrite the sentence. Start with *The winner*: They will announce the winner on Friday. | ",
 "round": "r21d",
 "task": "r21d-008"
+},
+"f2f91296b49923e2": {
+"gate_key": "future | A2.2 | mcq | Which sentence is about a plan? | I'm going to start a course in March.",
+"round": "rep1212",
+"task": "answers added"
 },
 "f2fb132fbe6a83d8": {
 "gate_key": "relative_clauses | A2.2 | match | Match each beginning with its ending. | A baker is a person = who makes bread. ; A fridge is a machine = which keeps food cold. ; A tourist is someone = who travels for fun. ; A map is a drawing = which shows roads and towns.",

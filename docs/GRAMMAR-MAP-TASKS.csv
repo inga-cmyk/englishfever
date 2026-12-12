@@ -152,7 +152,7 @@ cmp_er,A2.1,comparison,A2.1,learn,mcq,read,,comparison-1.csv:7,comparison | A2.1
 cmp_er,A2.1,comparison,A2.1,use,gap,read,,comparison-1.csv:8,comparison | A2.1 | gap | A bus is ___ than a taxi. (cheap) | 
 cmp_er,A2.1,comparison,A2.1,use,gap,read,,comparison-1.csv:9,comparison | A2.1 | gap | Today is ___ than yesterday. (hot) | 
 cmp_er,A2.1,comparison,A2.1,check,mcq,read,,comparison-1.csv:12,comparison | A2.1 | mcq | Which sentence is NOT correct? | She is more tall than her brother.
-cmp_er,A2.1,comparison,A2.1,use,text,read,,comparison-1.csv:13,comparison | A2.1 | text | Write one sentence with older and than: Tom is twelve. Ben is ten. | 
+cmp_er,A2.1,comparison,A2.1,use,text,rule (new or changed task),,comparison-1.csv:13,comparison | A2.1 | text | Write one sentence with than: Tom is twelve. Ben is ten. | 
 cmp_er,A2.1,comparison,A2.1,check,order,read,,comparison-1.csv:14,comparison | A2.1 | order | Put the words in order. | riga is smaller than london
 cmp_er,A2.1,comparison,A2.1,learn,match,read,,comparison-1.csv:15,comparison | A2.1 | match | Match each word with the form that fits 'This one is ___ than that one.' | big = bigger ; happy = happier ; nice = nicer ; good = better
 cmp_er,A2.1,comparison,A2.1,check,mcq,read,,more-1.csv:124,comparison | A2.1 | mcq | Choose the correct option: My brother is ___ than me. | taller
@@ -1670,7 +1670,7 @@ pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:44,present_continuo
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:45,present_continuous | B1.1 | order | Put the words in order. | more and more people are working from home
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:48,present_continuous | B1.1 | order | Put the words in order. | the weather is getting colder and the days are getting shorter
 pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:52,"present_continuous | B1.1 | gap | Our company ___ a new office, so everything ___ chaotic this week. | "
-pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:53,present_continuous | B1.1 | gap | Children ___ taller than their parents these days. | 
+pc_temp,A2.2,present_continuous,B1.1,check,gap,rule (new or changed task),,b1-tenses-1.csv:53,"present_continuous | B1.1 | gap | These days, AI tools ___ better and better every month. | "
 pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:56,"present_continuous | B1.1 | gap | Right now the traffic ___ worse, and the drivers ___ at each other. | "
 pc_temp,A2.2,cmp_pres,B1.1,check,gap,read,,b1-tenses-1.csv:58,present_continuous | B1.1 | gap | Anna ___ for a new flat at the moment because her rent is too high. | 
 pc_temp,A2.2,cmp_pres,B1.1,use,gap,read,,b1-tenses-1.csv:60,"present_continuous | B1.1 | gap | My neighbour ___ his house this month, so there is a lot of noise. (paint) | "
@@ -1798,7 +1798,7 @@ pp_ps,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,compare-past-1.csv:18,cmp_pp_ps | A2.2
 pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:20,cmp_pp_ps | A2.2 | gap | It ___ very cold yesterday. (be) | 
 pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:21,cmp_pp_ps | A2.2 | gap | Paul and Lucy ___ ten minutes ago. (arrive) | 
 pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:22,cmp_pp_ps | A2.2 | gap | Tom ___ his key. He can't get into the house now. (lose) | 
-pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:23,cmp_pp_ps | A2.2 | gap | When ___ your friends ___? (arrive) | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,rule (new or changed task),,compare-past-1.csv:23,cmp_pp_ps | A2.2 | gap | Your friends are here! When ___ they ___? (arrive) | 
 pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:29,"cmp_pp_ps | A2.2 | gap | Mozart, who died in 1791, ___ more than 600 pieces of music. (write) | "
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:12,present_perfect | A2.2 | mcq | Which sentence is correct? | I saw that film last week.
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:13,present_perfect | A2.2 | mcq | Which sentence does not say when? | I've lost my keys again.
@@ -1857,7 +1857,6 @@ q_prep_end,A2.2,dep_prepositions,B1.1,check,mcq,read,,twins-1.csv:42,dep_preposi
 q_prep_end,A2.2,subject_object_q,B1.2,check,order,read,,b1-new-3.csv:57,subject_object_q | B1.2 | order | Put the words in order. | who did you give the tickets to
 q_prep_end,A2.2,subject_object_q,B1.2,check,order,read,,b1-new-3.csv:58,subject_object_q | B1.2 | order | Put the words in order. | which of these companies did you apply to last year
 q_prep_end,A2.2,subject_object_q,B1.2,check,gap,read,,b1-new-3.csv:65,subject_object_q | B1.2 | gap | Who ___ she live with? | 
-q_prep_end,A2.2,subject_object_q,B1.2,use,gap,read,,b1-new-3.csv:72,subject_object_q | B1.2 | gap | Who ___ to the cinema with? (you / go) | 
 q_prep_end,A2.2,subject_object_q,B1.2,check,mcq,read,,b1-new-3.csv:83,subject_object_q | B1.2 | mcq | Choose the correct option: Who ___ with last night? | did you go
 q_prep_end,A2.2,subject_object_q,B1.2,check,mcq,read,,b1-new-3.csv:84,subject_object_q | B1.2 | mcq | Which sentence is correct? | Who did you talk to at the party?
 q_prep_end,A2.2,subject_object_q,B1.2,use,text,read,,b1-new-3.csv:93,subject_object_q | B1.2 | text | Ask about *Tom* with *Who*: Anna lent her bike to Tom. | 
@@ -1896,6 +1895,7 @@ q_subject,A2.2,subject_object_q,B1.1,use,text,read,,b1-new-3.csv:97,subject_obje
 q_subject,A2.2,subject_object_q,B1.1,learn,match,read,,b1-new-3.csv:100,subject_object_q | B1.1 | match | Match each statement with its question. | Tom ate the pizza. (who?) = Who ate the pizza? ; Tom ate the pizza. (what?) = What did Tom eat? ; The car stopped. (what?) = What stopped? ; Maria saw a ghost. (who?) = Who saw a ghost?
 q_subject,A2.2,subject_object_q,B1.2,check,gap,read,,b1-new-3.csv:64,subject_object_q | B1.2 | gap | Who ___ you to the party? Sam invited me. | 
 q_subject,A2.2,subject_object_q,B1.2,check,gap,read,,b1-new-3.csv:66,subject_object_q | B1.2 | gap | What ___ to the old cinema last year? | 
+q_subject,A2.2,subject_object_q,B1.2,use,gap,rule (new or changed task),,b1-new-3.csv:72,subject_object_q | B1.2 | gap | Who ___ to the cinema with last night? (you / go) | 
 q_subject,A2.2,subject_object_q,B1.2,check,mcq,read,,b1-new-3.csv:86,subject_object_q | B1.2 | mcq | Which sentence is NOT correct? | Which colleague did suggested the new plan?
 q_subject,A2.2,subject_object_q,B1.2,check,mcq,read,,b1-new-3.csv:87,subject_object_q | B1.2 | mcq | Choose the correct option: ___ is responsible for this mistake? | Who
 q_subject,A2.2,subject_object_q,B1.2,use,text,read,,b1-new-3.csv:92,subject_object_q | B1.2 | text | Make a question about the person who did the action: Someone has taken my umbrella. | 
@@ -2217,7 +2217,7 @@ vp_to,A2.2,verb_patterns,B1.1,check,mcq,read,,b1-new-3.csv:134,verb_patterns | B
 vp_to,A2.2,verb_patterns,B1.1,check,mcq,read,,b1-new-3.csv:135,verb_patterns | B1.1 | mcq | Which sentence is NOT correct? | She promised helping me with the move.
 vp_to,A2.2,verb_patterns,B1.2,check,gap,read,,b1-new-3.csv:118,verb_patterns | B1.2 | gap | He pretended ___ asleep. | 
 will_going,A2.2,future,A2.2,check,mcq,read,fu-A22-1a,built-in,future | A2.2 | mcq | Look at those clouds! It ___ rain. | is going to
-will_going,A2.2,future,A2.2,learn,mcq,read,fu-A22-2a-r2,built-in,future | A2.2 | mcq | Which sentence is a plan we made before now? | I'm going to start a course in March.
+will_going,A2.2,future,A2.2,learn,mcq,rule (new or changed task),fu-A22-2a-r3,built-in,future | A2.2 | mcq | Which sentence is about a plan? | I'm going to start a course in March.
 will_going,A2.2,future,A2.2,learn,mcq,read,fu-A22-5a-r3,built-in,future | A2.2 | mcq | You see dark clouds. Which sentence is a prediction from what you can see now? | It's going to rain.
 will_going,A2.2,future,A2.2,check,gap,read,var-fu-a22-bank-01-r2,built-in,future | A2.2 | gap | I decided yesterday: I ___ a course next month. The phone is ringing — I ___ it! | 
 will_going,A2.2,future,A2.2,check,gap,read,,a2-big-1.csv:116,future | A2.2 | gap | Look at the sky! It ___ snow. | 

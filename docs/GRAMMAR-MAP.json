@@ -4641,7 +4641,7 @@
    "card": "yes",
    "tasks": {
     "check": 19,
-    "use": 14,
+    "use": 15,
     "learn": 5
    },
    "task_levels": [
@@ -4705,7 +4705,7 @@
    "card": "partly",
    "tasks": {
     "check": 13,
-    "use": 3,
+    "use": 2,
     "learn": 0
    },
    "task_levels": [

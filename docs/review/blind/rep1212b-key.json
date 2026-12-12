@@ -1,0 +1,40 @@
+{
+ "rep1212b-001": {
+  "hash": "554e7c6ef99b340f",
+  "gate_key": "present_continuous | B1.1 | gap | These days, AI tools ___ better and better every month. | ",
+  "src": "b1-tenses-1.csv:53",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are getting"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1897",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "These days, AI tools ___ better and better every month.",
+   "why": "*Better and better* = a change that is happening now: *are getting*.",
+   "why_lv": "*Better and better* = pārmaiņa, kas notiek tagad: *are getting*.",
+   "answers": [
+    [
+     "are getting"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are getting",
+    "got",
+    "were getting"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "b1-tenses-1.csv:53"
+  }
+ }
+}

@@ -1412,3 +1412,5 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .hero-card .self-lv b, .hero-card .test-size b { color: var(--ink); }
 .hero-card .self-lv span, .hero-card .test-size span { color: var(--text-soft); }
 .hero-card .self-lv:hover, .hero-card .test-size:hover { border-color: var(--btn); }
+.start-own, .test-sizes > .test-size.ts-quick:only-child, .hero-card .test-sizes > button.test-size { justify-content: center; text-align: center; }
+.hero-card .test-sizes .test-size:not(.ts-medium):not(.ts-full), .hero-card .test-sizes .start-own { justify-content: center; text-align: center; }

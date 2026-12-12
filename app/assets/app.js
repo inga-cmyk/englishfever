@@ -1201,7 +1201,7 @@
     // a level of their own: two clear choices, and each button says what it starts (teacher's tester, 3 December: "Skip the test"
     // started 5 questions without saying so). The 5 questions are the first step of the path at that level.
     var lv = sl === 'C1' ? 'C1' : sl;
-    var go = h('button', { type: 'button', class: 'test-size ts-medium pulse start-own' }, h('b', null, 'Start 5 questions at ' + lv), h('span', null, '2 min'));
+    var go = h('button', { type: 'button', class: 'test-size ts-medium pulse start-own' }, h('b', null, 'Start 5 questions at ' + lv));
     go.addEventListener('click', function () {
       go.disabled = true;
       api('path').then(function (p) {
@@ -1210,9 +1210,9 @@
       }).catch(fail);
     });
     var box = h('div');
-    var testBtn = h('button', { type: 'button', class: 'test-size ts-quick' }, h('b', null, 'Take a level test'), h('span', null, '5 to 18 min'));
+    var testBtn = h('button', { type: 'button', class: 'test-size ts-quick' }, h('b', null, 'Take a level test'));
     testBtn.addEventListener('click', function () {
-      box.replaceChildren(h('div', { class: 'small', style: 'margin-top:14px;color:#F3EFE6' }, 'How long a test?'), sizes(false));
+      box.replaceChildren(h('div', { class: 'small', style: 'margin-top:14px' }, 'How long a test?'), sizes(false));
     });
     box.appendChild(testBtn);
     return [h('h2', null, 'Where do you want to start?'), h('div', { class: 'test-sizes' }, go, box)];

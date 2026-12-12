@@ -43,7 +43,7 @@ h3{margin:0 0 4px;color:var(--ink);font-size:18px}
 .nav b{color:var(--btn)}
 .lbl{position:absolute;left:0;background:#ffeb3b;color:#000;font:700 12px system-ui;padding:2px 6px;border-radius:4px}
 [hidden]{display:none!important}.hnote{background:var(--good-bg);border:2px solid var(--good);color:var(--good);border-radius:14px;padding:12px;font-weight:700;margin-bottom:14px;display:flex;gap:10px;align-items:center;font-size:16px}
-.top{background:#020101;margin:-12px -16px 14px;padding:12px 16px}.top b{color:var(--gold)}.chip{background:#1a1816;border-color:#3a3530;color:#F7F5EE}
+
 .hero{background:#020101;border:1px solid #3a3530}.hero h2{color:var(--gold)}.hero .lab,.hero .t,.alt{color:#F7F5EE}
 .go{background:#C42350;color:#fff}.hring circle:last-of-type{stroke:var(--gold)}.hring text{fill:var(--gold)}
 .sc{border-left-color:#166B5D}.sc .n{color:#166B5D}
@@ -53,6 +53,8 @@ h3{margin:0 0 4px;color:var(--ink);font-size:18px}
 .wk span{border-radius:8px;box-shadow:inset 0 6px 6px -3px rgba(255,255,255,.55),0 4px 10px rgba(0,0,0,.12)}
 .f1{background:linear-gradient(#E8DDA0,#C9B46A)!important}.f2{background:linear-gradient(#E9C39A,#C79A6C)!important}
 .f3{background:linear-gradient(#E58A8A,#B85A62)!important}.f4{background:linear-gradient(#E35A85,#B02653)!important}.f0{background:#EEEAE2!important;box-shadow:none!important}
+.hrem{flex-wrap:wrap}.hrem .tx{flex:1 1 100%;margin-bottom:8px}
+.tsel{width:auto!important;flex:0 0 auto;margin-right:10px;font:700 18px system-ui;padding:8px 10px;border-radius:10px;border:2px solid var(--gold-deep);background:#fff;color:var(--ink)}
 </style></head><body>
 <div class="wrap">
 <div class="top"><b>Hi! 👋</b><div class="chips"><span class="chip">🔥 5</span><span class="chip">B1</span><button class="bell">🔔<i>2</i></button></div></div>
@@ -73,8 +75,8 @@ h3{margin:0 0 4px;color:var(--ink);font-size:18px}
 <div class="c"><h3>This week</h3><p class="sub">42 min · 180 XP · 3 topics better</p>
 <div class="wk"><span class="f2" style="height:40%"></span><span class="f3" style="height:70%"></span><span class="f0" style="height:10%"></span><span class="f4" style="height:90%"></span><span class="f2" style="height:55%"></span><span class="f0" style="height:5%"></span><span class="f1" style="height:30%"></span></div>
 <div class="wl"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
-<div class="hrem">⏰ You practise most at <b>20:00</b><button class="btn small">Remind me</button></div></div>
+<div class="hrem"><div class="tx" id="remtx">⏰ You practise most often around <b>20:00</b>. Want a reminder?</div><select class="tsel" aria-label="Reminder time"><option>07:00</option><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option selected>20:00</option><option>21:00</option><option>22:00</option></select><button class="btn small">Remind me</button></div></div>
 </div>
 <div class="nav"><b>🏠 Home</b><span>✏️ Practice</span><span>🏆 Leaderboard</span><span>👤 Profile</span></div>
-<script>if(/after/.test(location.search+location.hash)){after.hidden=false;topic.textContent='Past continuous';st.textContent='4';num.textContent='4/14';arc.setAttribute('stroke-dasharray','27 94');s3.className='done';s3.firstChild.textContent='✓';var n=s3.nextElementSibling;n.className='now'}</script>
+<script>if(/after/.test(location.search+location.hash)){after.hidden=false;topic.textContent='Past continuous';st.textContent='4';num.textContent='4/14';arc.setAttribute('stroke-dasharray','27 94');s3.className='done';s3.firstChild.textContent='✓';var n=s3.nextElementSibling;n.className='now'};if(/rare/.test(location.search)){remtx.innerHTML='⏰ A short practice at the same time each day helps you remember more. Pick a time that suits you:';document.querySelector('.tsel').value='19:00';document.querySelector('.wk').outerHTML='<p class="sub" style="margin:8px 0">You practised on 2 days this week. Even 5 minutes counts!</p>';document.querySelector('.wl').remove();document.querySelector('.sub:not(.x)').textContent;document.querySelectorAll('.c h3')[1].nextElementSibling.textContent='12 min · 40 XP'}</script>
 </body></html>

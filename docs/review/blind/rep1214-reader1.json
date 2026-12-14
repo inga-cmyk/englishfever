@@ -1,0 +1,62 @@
+[
+{
+"id": "rep1214-001",
+"answer": "I'm living with my parents.",
+"other_correct": "",
+"wrong_options_that_fit": "I have lived with my parents. (present perfect can also describe a situation up to now, but does not signal 'temporary'; weaker fit). 'I live with my parents.' is also true for a temporary stay in everyday speech, but is the neutral/permanent form.",
+"instruction_problem": "Uses quotation of meaning only; fine. Slightly abstract for B1.1 ('for ever' is spelled 'forever' in most modern usage). Grammar-term free.",
+"level_problem": "",
+"sense_problem": "'I live with my parents' can be temporary too (no strict 'permanent'), so the contrast is a tendency, not absolute; 'I lived' is clearly a distractor but the others are close."
+},
+{
+"id": "rep1214-002",
+"answer": "mix",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Zero conditional is fine for A2.2. 'mixed' and 'will mix' are believable errors; 'mixes' (wrong subject agreement with 'you') is a form few A2 learners would write."
+},
+{
+"id": "rep1214-003",
+"answer": [
+"However"
+],
+"other_correct": [
+[
+"Nevertheless"
+],
+[
+"Nonetheless"
+],
+[
+"Still"
+],
+[
+"Yet"
+],
+[
+"Even so"
+],
+[
+"But"
+],
+[
+"Finally"
+],
+[
+"Then"
+],
+[
+"Afterwards"
+],
+[
+"So"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open: 'Complete with one word' does not say what relation (contrast) is wanted, so many linkers fit (However, Still, Yet, Nevertheless, Finally, Then, Afterwards). 'Even so' is two words. Needs a hint or restriction (e.g. contrast) or a different design. 'But,' with comma is awkward but sometimes written.",
+"level_problem": "'However' / 'Nevertheless' / 'Nonetheless' are B1-B2 linkers, too high for A2.2.",
+"sense_problem": "Natural sentence, but the gap has no single determinable answer."
+}
+]

@@ -1,0 +1,56 @@
+[
+{
+"id": "rep1214-001",
+"answer": "I'm living with my parents.",
+"other_correct": "",
+"wrong_options_that_fit": "'I have lived with my parents.' can also suggest a situation that is not permanent (up to now), so it is weakly arguable; 'I live with my parents.' could be temporary in context too, but is neutral.",
+"instruction_problem": "Quoted meaning 'for now, not for ever' is clear, but a learner may not know it means 'temporary'; fine. Options 1 and 3 are not strictly excluded by meaning alone.",
+"level_problem": "",
+"sense_problem": "Present simple vs continuous for temporary situations is a real learner choice; okay. Option 3 is a believable distractor but arguably also fits."
+},
+{
+"id": "rep1214-002",
+"answer": "mix",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "Zero conditional (general truth) is slightly high for A2.2, but the sentence is simple.",
+"sense_problem": "'mixes' is a mistake only if the learner ignores 'you'; weak distractor. 'mixed' is a believable mistake."
+},
+{
+"id": "rep1214-003",
+"answer": [
+"However"
+],
+"other_correct": [
+[
+"Nevertheless"
+],
+[
+"Nonetheless"
+],
+[
+"Still"
+],
+[
+"Even so"
+],
+[
+"Yet"
+],
+[
+"All the same"
+],
+[
+"Anyway"
+],
+[
+"But"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Nothing says which kind of word (contrast) is wanted, so many linkers fit: However, Nevertheless, Nonetheless, Still, Yet, Even so (two words, breaks 'one word'). 'But' and 'Anyway' are less natural after a full stop. Task is open-ended and cannot be marked reliably; give the first letter or the meaning ('contrast') or make it MCQ.",
+"level_problem": "Contrast adverbs (however/nevertheless) are B1-B2, too high for A2.2; the only A2 answer is 'But' (conjunction, not usually sentence-initial after a full stop).",
+"sense_problem": "Logic is fine (tired / still finished), but 'So' or 'Then' as a learner guess would be wrong, so the task is guesswork."
+}
+]

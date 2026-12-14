@@ -785,17 +785,17 @@
 "why_lv": "*Want* ir stāvokļa darbības vārds, tāpēc lieto Present Simple: *She wants a new phone.*"
 },
 {
-"id": "pc-B11-5a-r4",
+"id": "pc-B11-5a-r5",
 "skill": "present_continuous",
 "level": "B1.1",
 "bloom": 5,
 "kind": "mcq",
-"q": "Which sentence sounds more temporary?",
+"q": "Which sentence means 'for now, not for ever'?",
 "correct": "I'm living with my parents.",
 "wrong": [
 "I live with my parents.",
-"Both sound the same.",
-"Both sound permanent."
+"I lived with my parents.",
+"I have lived with my parents."
 ],
 "why": "*I'm living with my parents* sounds temporary (for now, not for ever). *I live with my parents* sounds permanent.",
 "wrong_why": {},
@@ -4487,17 +4487,17 @@
 "why_lv": "Pēc *if* nelieto *will*. Saki: *If you heat ice, it melts.*"
 },
 {
-"id": "cz-A22-5a-r2",
+"id": "cz-A22-5a-r3",
 "skill": "cond_zero",
 "level": "A2.2",
 "bloom": 5,
 "kind": "mcq",
-"q": "A learner wrote: 'If you will mix blue and yellow, you get green.' Choose the correct option.",
-"correct": "Remove will before mix.",
+"q": "Choose the correct option: If you ___ blue and yellow, you get green.",
+"correct": "mix",
 "wrong": [
-"Add will before get.",
-"Change mix to mixes.",
-"Keep it; it is correct."
+"will mix",
+"mixes",
+"mixed"
 ],
 "why": "In the zero conditional both verbs are in the present simple. *Will* is not used.",
 "wrong_why": {},

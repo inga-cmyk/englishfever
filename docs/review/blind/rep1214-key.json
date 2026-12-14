@@ -1,0 +1,120 @@
+{
+ "rep1214-001": {
+  "hash": "8c567f092853a6bd",
+  "gate_key": "present_continuous | B1.1 | mcq | Which sentence means 'for now, not for ever'? | I'm living with my parents.",
+  "src": "built-in",
+  "point": "pc_temp",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm living with my parents.",
+   "wrong": [
+    "I live with my parents.",
+    "I lived with my parents.",
+    "I have lived with my parents."
+   ]
+  },
+  "item": {
+   "id": "pc-B11-5a-r5",
+   "skill": "cmp_pres",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Which sentence means 'for now, not for ever'?",
+   "correct": "I'm living with my parents.",
+   "wrong": [
+    "I live with my parents.",
+    "I lived with my parents.",
+    "I have lived with my parents."
+   ],
+   "why": "*I'm living with my parents* sounds temporary (for now, not for ever). *I live with my parents* sounds permanent.",
+   "wrong_why": [],
+   "why_lv": "*I'm living with my parents* izklausās pēc pagaidu situācijas (pagaidām, ne uz visiem laikiem). *I live with my parents* izklausās pastāvīgi.",
+   "wrong_why_lv": [],
+   "moved_from": "present_continuous",
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "learn",
+   "point": "pc_temp",
+   "src": "built-in"
+  }
+ },
+ "rep1214-002": {
+  "hash": "b0c69306c2fd3d95",
+  "gate_key": "cond_zero | A2.2 | mcq | Choose the correct option: If you ___ blue and yellow, you get green. | mix",
+  "src": "built-in",
+  "point": "c0",
+  "key": {
+   "kind": "mcq",
+   "correct": "mix",
+   "wrong": [
+    "will mix",
+    "mixes",
+    "mixed"
+   ]
+  },
+  "item": {
+   "id": "cz-A22-5a-r3",
+   "skill": "cond_zero",
+   "level": "A2.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Choose the correct option: If you ___ blue and yellow, you get green.",
+   "correct": "mix",
+   "wrong": [
+    "will mix",
+    "mixes",
+    "mixed"
+   ],
+   "why": "In the zero conditional both verbs are in the present simple. *Will* is not used.",
+   "wrong_why": [],
+   "why_lv": "Zero conditional abi darbības vārdi ir Present Simple. *Will* nelieto.",
+   "wrong_why_lv": [],
+   "d": 2.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "c0",
+   "src": "built-in"
+  }
+ },
+ "rep1214-003": {
+  "hash": "19c09c043395fbda",
+  "gate_key": "conj_linkers | A2.2 | gap | Complete with one word: I was very tired. ___, I finished the report. | ",
+  "src": "conjunctions-1.csv:42",
+  "point": "link_however",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "However",
+     "Nevertheless",
+     "Still",
+     "Anyway"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2648",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word: I was very tired. ___, I finished the report.",
+   "why": "*However* starts a new sentence and has a comma after it.",
+   "why_lv": "*However* sāk *jaunu* teikumu, aiz tā liek komatu.",
+   "answers": [
+    [
+     "However",
+     "Nevertheless",
+     "Still",
+     "Anyway"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "conjunctions-1.csv:42"
+  }
+ }
+}

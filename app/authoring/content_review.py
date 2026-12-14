@@ -926,6 +926,11 @@ def revise(original):
     # explanations use the task's own sentence, not another task's (tester, 22 November)
     for _base, _ch in _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'explain_fixes_20261122.json'), encoding='utf-8')).items():
         report_fix(_base, **_ch)
+    # learners' reports, 14 December: no "a learner wrote" task here; "temporary" asked in plain words
+    fix_again('cz-A22-5a', 'A plain gap instead of correcting another learner.',
+        q="Choose the correct option: If you ___ blue and yellow, you get green.", correct="mix", wrong=["will mix", "mixes", "mixed"])
+    fix_again('pc-B11-5a', 'Plain question; real verb forms as wrong options.',
+        q="Which sentence means 'for now, not for ever'?", wrong=["I live with my parents.", "I lived with my parents.", "I have lived with my parents."])
     # learners' flags, 29 November: a mixed conditional (*If I hadn't changed my career, I wouldn't be working there now*) is a
     # correct answer to "imagine you had not made it": the result may be in the past or now (agent proposal, 29 November)
     # word order with the people swapped is also right (teacher, 2 December: c-0896 and the order-task check)

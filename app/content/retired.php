@@ -8986,6 +8986,24 @@ return json_decode(<<<'EF_JSON_END'
 "why_lv": "*will be* + 3. forma."
 },
 {
+"id": "cz-A22-5a-r2",
+"skill": "cond_zero",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "A learner wrote: 'If you will mix blue and yellow, you get green.' Choose the correct option.",
+"correct": "Remove will before mix.",
+"wrong": [
+"Add will before get.",
+"Change mix to mixes.",
+"Keep it; it is correct."
+],
+"why": "In the zero conditional both verbs are in the present simple. *Will* is not used.",
+"wrong_why": {},
+"why_lv": "Zero conditional abi darbības vārdi ir Present Simple. *Will* nelieto.",
+"wrong_why_lv": {}
+},
+{
 "id": "cz-B11-1a-r3",
 "skill": "cond_zero",
 "level": "B1.1",
@@ -10418,6 +10436,24 @@ return json_decode(<<<'EF_JSON_END'
 ]
 ],
 "display_answer": "Whether the plan will work remains uncertain."
+},
+{
+"id": "pc-B11-5a-r4",
+"skill": "present_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence sounds more temporary?",
+"correct": "I'm living with my parents.",
+"wrong": [
+"I live with my parents.",
+"Both sound the same.",
+"Both sound permanent."
+],
+"why": "*I'm living with my parents* sounds temporary (for now, not for ever). *I live with my parents* sounds permanent.",
+"wrong_why": {},
+"why_lv": "*I'm living with my parents* izklausās pēc pagaidu situācijas (pagaidām, ne uz visiem laikiem). *I live with my parents* izklausās pastāvīgi.",
+"wrong_why_lv": {}
 },
 {
 "id": "pa-A21-5a-r3",

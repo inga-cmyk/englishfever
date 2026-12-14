@@ -1,0 +1,33 @@
+[
+ {
+  "id": "rep1214-001",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence means 'for now, not for ever'?",
+  "options": [
+   "I live with my parents.",
+   "I lived with my parents.",
+   "I have lived with my parents.",
+   "I'm living with my parents."
+  ]
+ },
+ {
+  "id": "rep1214-002",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: If you ___ blue and yellow, you get green.",
+  "options": [
+   "mixed",
+   "mix",
+   "mixes",
+   "will mix"
+  ]
+ },
+ {
+  "id": "rep1214-003",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word: I was very tired. ___, I finished the report.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

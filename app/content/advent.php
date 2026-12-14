@@ -109,14 +109,15 @@ return [
     18 => ['type' => 'avatar', 'title' => 'A winter friend',
         'en' => 'A {avatar} joins your avatars.',
         'lv' => 'Tavos avataros ienāk {avatar_lv}.'],
-    19 => ['type' => 'idiom', 'art' => 'mugs', 'title' => 'Idiom',
-        'en' => '**the more, the merrier** – more people make it more fun
-*Can I bring a friend? – Of course, **the more, the merrier**!*',
-        'lv' => '**the more, the merrier** – jo vairāk, jo jautrāk
-*Can I bring a friend? – Of course, **the more, the merrier**!* – Vai drīkstu atvest draugu? Protams, jo vairāk, jo jautrāk!',
+    19 => ['type' => 'words', 'art' => 'turkey', 'title' => 'Christmas dinner',   // teacher, 14 December: a clearer door than the idiom
+        'en' => 'In the UK, the big Christmas meal is **Christmas dinner** on 25 December. What is on the table?',
+        'lv' => 'Lielbritānijā lielās Ziemassvētku pusdienas (**Christmas dinner**) ēd 25. decembrī. Kas ir uz galda?',
+        'pics' => [['turkey', 'roast turkey', 'cepts tītars'], ['potatoes', 'roast potatoes', 'cepti kartupeļi'], ['pudding', 'Christmas pudding', 'Ziemassvētku pudiņš'], ['cracker', 'a cracker', 'krekeris ar pārsteigumu']],
+        'ask' => 'Which word is right?', 'ask_lv' => 'Kurš vārds der?',
         'quiz' => [
-            ['"Can I bring my sister to the party?" "Of course, ___!"', ['the sooner, the better', 'the more, the merrier', 'the bigger, the better'], 1],
-            ['Who says "the more, the merrier"?', ['The host, when more people want to come.', 'A guest who is leaving early.', 'A person who wants to be alone.'], 0],
+            ['The big bird in the middle of the table is a ___.', ['cracker', 'turkey', 'pudding'], 1],
+            ['Two people pull a ___. It goes BANG, and there is a paper hat inside.', ['cracker', 'turkey', 'potato'], 0],
+            ['After the meal, we eat a dark, sweet ___ with dried fruit.', ['roast potato', 'cracker', 'Christmas pudding'], 2],
         ]],
     20 => ['type' => 'poem', 'art' => 'letter', 'title' => 'A Christmas card',
         'ask' => 'Drag the words into the Christmas card.',
@@ -135,9 +136,14 @@ return [
     22 => ['type' => 'avatar', 'title' => 'The last winter avatar',
         'en' => 'A {avatar} joins your avatars. A question for you: what can you do now that you could not do in September? Write one sentence for yourself.',
         'lv' => 'Tavos avataros ienāk {avatar_lv}. Jautājums tev: ko tu tagad proti, ko septembrī vēl neprati? Uzraksti sev vienu teikumu.'],
-    23 => ['type' => 'rhyme', 'art' => 'tree', 'title' => 'A rhyme for the Christmas tree',
-        'en' => "An old English Christmas rhyme. Learn it and say it by the tree!\n*Christmas is coming, the **geese** are getting fat,*\n*Please put a **penny** in the old man's hat.*\n*If you haven't got a penny, a **ha'penny** will do,*\n*If you haven't got a ha'penny, then God bless you!*\n**geese** – one goose, two geese · **ha'penny** – half a penny",
-        'lv' => "Sens angļu Ziemassvētku pantiņš. Iemācies un noskaiti pie eglītes!\n*Christmas is coming, the **geese** are getting fat,*\n*Please put a **penny** in the old man's hat.*\n*If you haven't got a penny, a **ha'penny** will do,*\n*If you haven't got a ha'penny, then God bless you!*\nZiemassvētki nāk, zosis kļūst treknas, lūdzu, ieliec penniju vecīša cepurē. Ja tev nav pennija, derēs puspennijs; ja nav puspennija, lai Dievs tevi svētī!\n**geese** – zosis (one goose, two geese) · **ha'penny** – puspennijs"],
+    23 => ['type' => 'poem', 'art' => 'tree', 'title' => 'A rhyme for the Christmas tree',   // teacher, 14 December: something to do, not only to read
+        'en' => "An old English Christmas rhyme. Tip: the last words of two lines rhyme.\n**penny** – a small coin · **ha'penny** – half a penny",
+        'lv' => "Sens angļu Ziemassvētku pantiņš. Padoms: divu rindu pēdējie vārdi rimējas.\n**penny** – maza monēta · **ha'penny** – puse pennija",
+        'ask' => 'Drag the words into the rhyme. Then say it by the tree!',
+        'ask_lv' => 'Ievelc vārdus pantiņā. Tad noskaiti to pie eglītes!',
+        'poem' => ["Christmas is coming, the ___ are getting fat,\nPlease put a penny in the old man's ___.\nIf you haven't got a penny, a ha'penny will ___,\nIf you haven't got a ha'penny, then God bless ___!",
+            ['geese', 'hat', 'do', 'you', 'goose', 'cat', 'go'],
+            ['geese', 'hat', 'do', 'you']]],
     24 => ['type' => 'fact', 'art' => 'tree', 'title' => 'Christmas Eve',   // teacher, 6 December
         'en' => "In Britain, the **twelve days of Christmas** last from 25 December to 5 January. An old tradition says: eat one **mince pie** on each day for twelve happy months next year. On 5 January, **Twelfth Night**, people take down the **decorations**.\n**Merry Christmas!**",
         'lv' => "Lielbritānijā **divpadsmit Ziemassvētku dienas** ilgst no 25. decembra līdz 5. janvārim. Sena tradīcija vēsta: apēd katrā dienā vienu **mince pie**, un jaunajā gadā būs divpadsmit laimīgu mēnešu. 5. janvārī, **Twelfth Night**, noņem Ziemassvētku **rotājumus**.\n**Priecīgus Ziemassvētkus!**"],

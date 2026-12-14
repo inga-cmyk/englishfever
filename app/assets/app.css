@@ -1420,3 +1420,6 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .adv-pic svg { background: var(--sel-bg); border-radius: 14px; padding: 6px; }
 .adv-pic figcaption { display: flex; flex-direction: column; font-size: .92rem; line-height: 1.25; }
 .adv-pic figcaption span { color: var(--text-soft); font-size: .84rem; }
+.adv-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); }
+.adv-pic figcaption { font-size: .86rem; overflow-wrap: anywhere; }
+.adv-pic figcaption span { font-size: .78rem; }

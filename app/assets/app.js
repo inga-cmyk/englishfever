@@ -705,6 +705,17 @@
     '<path d="M6 40Q19 58 32 40T58 40" stroke="' + AG + '" stroke-width="7" stroke-linecap="round" fill="none"/>' +
     '<path d="M6 40Q19 58 32 40T58 40" stroke="#FFF3C4" stroke-width="2.4" stroke-dasharray="1.5 3" stroke-linecap="round" fill="none"/>' +
     '<path d="M48 8L49.5 12L53.5 13.5L49.5 15L48 19L46.5 15L42.5 13.5L46.5 12Z" fill="' + AG + '"/><path d="M14 50L15 52.5L17.5 53.5L15 54.5L14 57L13 54.5L10.5 53.5L13 52.5Z" fill="#C9CED6"/>';
+  // day 19, Christmas dinner (teacher, 14 December): a roast turkey and roast potatoes
+  ADV_ART.turkey = '<ellipse cx="32" cy="50" rx="27" ry="6" fill="' + AC + '" stroke="#D8D2C4"/>' +
+    '<path d="M12 42C12 28 22 20 34 20C46 20 54 29 54 40C54 46 48 48 32 48C17 48 12 47 12 42Z" fill="#B8732F"/>' +
+    '<path d="M18 36C20 29 26 25 33 25" stroke="#D9A25E" stroke-width="3" stroke-linecap="round" fill="none"/>' +
+    '<path d="M50 30L57 22" stroke="#B8732F" stroke-width="5" stroke-linecap="round"/><circle cx="58.5" cy="20.5" r="3.4" fill="' + AC + '"/>' +
+    '<path d="M14 34L7 28" stroke="#B8732F" stroke-width="5" stroke-linecap="round"/><circle cx="5.5" cy="26.5" r="3.4" fill="' + AC + '"/>' +
+    '<circle cx="20" cy="49" r="2.2" fill="' + AR + '"/><circle cx="44" cy="49" r="2.2" fill="' + AR + '"/><path d="M24 50l3-3 3 3-3 2z" fill="' + AGR + '"/>';
+  ADV_ART.potatoes = '<ellipse cx="32" cy="46" rx="26" ry="9" fill="' + AC + '" stroke="#D8D2C4"/>' +
+    '<ellipse cx="22" cy="40" rx="9" ry="7" fill="#D99A3D"/><ellipse cx="38" cy="38" rx="10" ry="7.5" fill="#E0A848"/><ellipse cx="31" cy="45" rx="9" ry="6.5" fill="#C98A2E"/>' +
+    '<path d="M17 37C19 35 22 34 25 35M33 35C36 33 40 33 43 35" stroke="#F3D08A" stroke-width="2" stroke-linecap="round" fill="none"/>' +
+    '<path d="M44 44l3-4 2 4-2 2z M14 45l2-3 2 3-2 1z" fill="' + AGR + '"/>';
   /** Small labelled pictures under a door's text (day 12: wreath, stocking, tinsel), so the words can be guessed. */
   function advPics(pics, lvOn) {
     return h('div', { class: 'adv-pics' }, pics.map(function (x) {

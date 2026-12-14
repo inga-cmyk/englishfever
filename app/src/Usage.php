@@ -98,7 +98,12 @@ final class Usage
         $survey = ['answers' => (int) ($sv['n'] ?? 0), 'not_now' => (int) ($sv['later'] ?? 0), 'mood' => $sv['mood'] !== null ? round((float) $sv['mood'], 1) : null, 'grammar' => $sv['grammar'] !== null ? round((float) $sv['grammar'], 1) : null,
             'comments' => array_map(fn($r) => ['at' => (int) $r['created_at'], 'mood' => $r['mood'] !== null ? (int) $r['mood'] : null, 'grammar' => $r['grammar'] !== null ? (int) $r['grammar'] : null, 'text' => $r['comment']],
                 Db::all("SELECT s.mood, s.grammar, s.comment, s.created_at FROM survey s JOIN users u ON u.id = s.user_id WHERE u.is_test = 0 AND s.created_at >= ? AND s.comment IS NOT NULL ORDER BY s.id DESC LIMIT 50", [$since]))];
-        return ['days' => $days, 'sources' => $sources, 'events' => $events, 'people' => array_values($people), 'idle' => $idle, 'survey' => $survey, 'source_names' => self::SOURCES];
+        // Advent (teacher, 14 December): how many learners opened each door this year (test accounts left out)
+        $advent = [];
+        foreach (Db::all("SELECT a.day, COUNT(DISTINCT a.user_id) AS n, SUM(CASE WHEN u.provider = 'guest' THEN 1 ELSE 0 END) AS guests, SUM(CASE WHEN a.via = 'task' THEN 1 ELSE 0 END) AS via_task
+                          FROM advent_opens a JOIN users u ON u.id = a.user_id WHERE a.year = ? AND u.is_test = 0 AND u.role = 'student' GROUP BY a.day ORDER BY a.day", [(int) date('Y')]) as $r)
+            $advent[] = ['day' => (int) $r['day'], 'learners' => (int) $r['n'], 'guests' => (int) $r['guests'], 'via_task' => (int) $r['via_task']];
+        return ['days' => $days, 'sources' => $sources, 'events' => $events, 'people' => array_values($people), 'idle' => $idle, 'survey' => $survey, 'advent' => $advent, 'source_names' => self::SOURCES];
     }
 
     /** Where a session was started; sessions from before 28 October: placement, Second Chance and Surprise me are known from the saved state. */

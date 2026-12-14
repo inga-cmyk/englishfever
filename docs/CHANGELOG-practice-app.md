@@ -24,6 +24,7 @@ Small zip `practice-changed-2026-12-10-2303.zip`: the Practice page title row (s
 
 ## Version 2026-12-10 22:58 (10 December, not uploaded on its own: it went live inside 23:03)
 
+- 2026-12-14 Usage: table "Advent calendar: who opened each door" (learners per day, guests, opened later). Research data: no effect (reads existing advent_opens).
 - 2026-12-14 Advent 12 December: three labelled pictures (a wreath, a stocking, tinsel; Latvian words under them in LV) above the quiz. Research data: no effect.
 - 2026-12-14 Other teachers see and export only the learners enrolled in their own englishfever.com courses (Students list, a learner's page, Export answers CSV); the full export, adding learners by hand, hiding names and test accounts are admin only. Research data: no effect.
 - 2026-12-14 Admin = englishfever.com user 1. The learning-study box and its CSV downloads on Students are admin only too (403 for other teachers). Research data: no effect.

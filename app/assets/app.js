@@ -699,6 +699,19 @@
     letter: '<rect x="8" y="20" width="48" height="32" rx="3" fill="' + AC + '"/><path d="M9 22L32 39L55 22" stroke="' + AG + '" stroke-width="2.5" stroke-linejoin="round" fill="none"/>' +
       '<path d="M47 14C47 9.5 52.5 8.5 54 13C55.5 8.5 61 9.5 61 14C61 19 54 23.5 54 23.5C54 23.5 47 19 47 14Z" fill="' + AR + '"/>'
   };
+  // tinsel: a shiny silver and gold garland (teacher, 14 December: day 12 needs pictures of the words)
+  ADV_ART.tinsel = '<path d="M6 22Q19 40 32 22T58 22" stroke="#C9CED6" stroke-width="7" stroke-linecap="round" fill="none"/>' +
+    '<path d="M6 22Q19 40 32 22T58 22" stroke="#EEF1F5" stroke-width="2.4" stroke-dasharray="1.5 3" stroke-linecap="round" fill="none"/>' +
+    '<path d="M6 40Q19 58 32 40T58 40" stroke="' + AG + '" stroke-width="7" stroke-linecap="round" fill="none"/>' +
+    '<path d="M6 40Q19 58 32 40T58 40" stroke="#FFF3C4" stroke-width="2.4" stroke-dasharray="1.5 3" stroke-linecap="round" fill="none"/>' +
+    '<path d="M48 8L49.5 12L53.5 13.5L49.5 15L48 19L46.5 15L42.5 13.5L46.5 12Z" fill="' + AG + '"/><path d="M14 50L15 52.5L17.5 53.5L15 54.5L14 57L13 54.5L10.5 53.5L13 52.5Z" fill="#C9CED6"/>';
+  /** Small labelled pictures under a door's text (day 12: wreath, stocking, tinsel), so the words can be guessed. */
+  function advPics(pics, lvOn) {
+    return h('div', { class: 'adv-pics' }, pics.map(function (x) {
+      var svg = advArt(x[0]); svg.setAttribute('width', '64'); svg.setAttribute('height', '64');
+      return h('figure', { class: 'adv-pic' }, svg, h('figcaption', null, h('b', null, x[1]), lvOn && x[2] ? h('span', null, x[2]) : null));
+    }));
+  }
   function advArt(name) {
     var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     svg.setAttribute('viewBox', '0 0 64 64'); svg.setAttribute('width', '104'); svg.setAttribute('height', '104'); svg.setAttribute('aria-hidden', 'true');
@@ -832,6 +845,7 @@
           h('div', null, h('div', { class: 'label' }, day + ' December'), h('h2', { style: 'margin:4px 0 10px' }, c.title || 'Advent')),
           c.lv ? cardFlags(function () { track('tip', 'advent-' + state.user.lang); draw(); }) : null),
         adventText(c, lvOn),
+        c.pics ? advPics(c.pics, lvOn) : null,
         c.quiz ? adventTask(lvOn, lvOn ? (c.ask_lv || c.ask || 'Izvēlies pareizo atbildi.') : (c.ask || 'Choose the right answer.'), adventQuiz(c.quiz, lvOn ? (c.after_lv || c.after) : c.after)) : null,
         c.poem ? adventTask(lvOn, lvOn ? (c.ask_lv || c.ask) : c.ask, adventPoem(c.poem)) : null,
         c.link === 'reminder' ? reminderCard() : null,

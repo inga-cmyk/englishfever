@@ -254,7 +254,7 @@ final class Advent
         $en = trim((string) ($d['en'] ?? $d['text_en'] ?? $d['text'] ?? ''));
         $lv = trim((string) ($d['lv'] ?? $d['text_lv'] ?? ''));
         $out = ['type' => $d['type'] ?? 'tip', 'title' => $d['title'] ?? '', 'en' => $en !== '' ? $en : $lv, 'lv' => $lv !== '' ? $lv : $en];   // never an empty door: one language stands in for the other (2 December)
-        foreach (['avatar', 'art', 'link', 'quiz', 'poem', 'after', 'after_lv', 'ask', 'ask_lv'] as $k) if (isset($d[$k])) $out[$k] = $d[$k];
+        foreach (['avatar', 'art', 'link', 'quiz', 'poem', 'after', 'after_lv', 'ask', 'ask_lv', 'pics'] as $k) if (isset($d[$k])) $out[$k] = $d[$k];
         return $out;
     }
 

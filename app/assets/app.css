@@ -1415,3 +1415,8 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .start-own, .test-sizes > .test-size.ts-quick:only-child, .hero-card .test-sizes > button.test-size { justify-content: center; text-align: center; }
 .hero-card .test-sizes .test-size:not(.ts-medium):not(.ts-full), .hero-card .test-sizes .start-own { justify-content: center; text-align: center; }
 .hero-card .test-sizes .test-size:hover:not([disabled]), .hero-card .self-lv:hover { border-color: var(--btn); box-shadow: 0 8px 20px rgba(22,107,93,.28); }
+.adv-pics { display: flex; justify-content: space-around; gap: 10px; margin: 12px 0 4px; }
+.adv-pic { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.adv-pic svg { background: var(--sel-bg); border-radius: 14px; padding: 6px; }
+.adv-pic figcaption { display: flex; flex-direction: column; font-size: .92rem; line-height: 1.25; }
+.adv-pic figcaption span { color: var(--text-soft); font-size: .84rem; }

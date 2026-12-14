@@ -65,6 +65,7 @@ return [
         'en' => 'Twelve doors open! You are halfway to Christmas.',
         'lv' => 'Divpadsmit durtiņas atvērtas! Līdz Ziemassvētkiem ir palicis pusceļš.',
         'ask' => 'Which Christmas word is right?', 'ask_lv' => 'Kurš Ziemassvētku vārds der?',
+        'pics' => [['wreath', 'a wreath', 'vainags'], ['stocking', 'a stocking', 'zeķe dāvanām'], ['tinsel', 'tinsel', 'spīdīga virtene']],   // pictures of the three words (teacher, 14 December)
         'quiz' => [
             ['On the front door we hang a round ___ of green leaves.', ['stocking', 'wreath', 'tinsel'], 1],
             ['Children hang a ___ by the fireplace for small presents.', ['stocking', 'tinsel', 'wreath'], 0],

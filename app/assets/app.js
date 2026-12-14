@@ -3350,7 +3350,8 @@
     api('teacher/students').then(function (r) {
       var all = r.students, sortKey = 'last_seen', dir = -1, q = '';
       // who the list shows: my students (enrolled in my Tutor courses, or added by me), all registered users, or everyone including guests
-      var VIEWS = [['mine', 'My students'], ['registered', 'Registered'], ['all', 'Everyone']];
+      // a teacher who is not the admin gets only the learners in their own courses, from the server (teacher, 14 December)
+      var VIEWS = state.user.admin ? [['mine', 'My students'], ['registered', 'Registered'], ['all', 'Everyone']] : [['mine', 'My students']];
       function inView(s, v) { return v === 'all' || (v === 'registered' && s.provider !== 'guest') || (v === 'mine' && !!s.mine); }
       var view = null; try { view = localStorage.getItem('ef_tview'); } catch (e) {}
       if (!VIEWS.some(function (x) { return x[0] === view; })) view = all.some(function (s) { return s.mine; }) ? 'mine' : 'registered';
@@ -3444,7 +3445,7 @@
     api('teacher/student', undefined, { id: id }).then(function (r) {
       var u = r.user, d = r.dashboard;
       var again = function () { viewTeacherStudent(id); };
-      var moder = h('div', { class: 'row' },
+      var moder = !state.user.admin ? (u.mine === 'course' ? h('div', { class: 'row' }, h('span', { class: 'pill good' }, 'In your Tutor course')) : null) : h('div', { class: 'row' },
         u.provider === 'guest' ? null : h('button', { class: 'btn ghost small', onclick: function () { api('teacher/moderate', { user_id: u.id, hide: !u.board_hidden }).then(again).catch(fail); } }, u.board_hidden ? 'Show on leaderboard' : 'Hide from leaderboard'),
         u.mine === 'course' ? h('span', { class: 'pill good' }, 'In your Tutor course')
           : h('button', { class: 'btn ghost small', onclick: function () { api('teacher/mine', { user_id: u.id, mine: u.mine !== 'added' }).then(again).catch(fail); } }, u.mine === 'added' ? 'Remove from my students' : 'Add to my students'),

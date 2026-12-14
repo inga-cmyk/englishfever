@@ -325,19 +325,19 @@ try {
 
         case 'teacher/students':
             $t = Auth::requireTeacher();
-            out(Stats::teacherStudents((int) $t['id']));
+            out(Stats::teacherStudents((int) $t['id'], !Auth::isAdmin($t)) + ['admin' => Auth::isAdmin($t)]);
 
         case 'teacher/student':
             $t = Auth::requireTeacher();
-            out(Stats::teacherStudent((int) ($_GET['id'] ?? 0), (int) $t['id']));
+            out(Stats::teacherStudent((int) ($_GET['id'] ?? 0), (int) $t['id'], !Auth::isAdmin($t)));
 
         case 'teacher/test-account':   // the teacher's own or a test account: left out of evidence, research and usage numbers (teacher, 1 November)
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             Db::q("UPDATE users SET is_test = ? WHERE id = ? AND role = 'student'", [!empty($in['test']) ? 1 : 0, (int) ($in['user_id'] ?? 0)]);
             out(['ok' => true]);
 
         case 'teacher/mine':
-            $t = Auth::requireTeacher();
+            $t = Auth::requireAdmin();
             $sid = (int) ($in['user_id'] ?? 0);
             if (!Db::one("SELECT id FROM users WHERE id = ? AND role = 'student'", [$sid])) throw new ApiError('Student not found.', 404);
             Db::q('DELETE FROM teacher_mine WHERE teacher_id = ? AND student_id = ?', [$t['id'], $sid]);
@@ -345,7 +345,7 @@ try {
             out(['ok' => true]);
 
         case 'teacher/moderate':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             $sid = (int) ($in['user_id'] ?? 0);
             $target = Db::one("SELECT id, provider FROM users WHERE id = ? AND role = 'student'", [$sid]);
             if (!$target) throw new ApiError('Student not found.', 404);
@@ -359,6 +359,7 @@ try {
         case 'teacher/export':
             $t = Auth::requireTeacher();
             $view = in_array($_GET['view'] ?? '', ['mine', 'registered'], true) ? $_GET['view'] : 'all';
+            if (!Auth::isAdmin($t)) $view = 'course';   // other teachers: only the learners in their own courses (teacher, 14 December)
             while (ob_get_level() > 0) ob_end_clean();   // a stray blank line from a server file (e.g. config.php) must not start the CSV (export of 26 October)
             header('Content-Type: text/csv; charset=utf-8');
             header('Content-Disposition: attachment; filename="practice-attempts-' . $view . '-' . date('Y-m-d') . '.csv"');

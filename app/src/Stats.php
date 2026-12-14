@@ -292,7 +292,8 @@ final class Stats
         return null;
     }
 
-    public static function teacherStudents(int $teacherId = 0): array
+    /** $courseOnly (teacher, 14 December): a teacher who is not the admin sees only the learners in their own englishfever.com courses. */
+    public static function teacherStudents(int $teacherId = 0, bool $courseOnly = false): array
     {
         $users = Db::all("SELECT id, provider, external_id, nickname, avatar, full_name, created_at, last_seen FROM users WHERE role = 'student' ORDER BY nickname");
         $map = self::mineMap($teacherId);
@@ -313,6 +314,7 @@ final class Stats
         $out = [];
         foreach ($users as $u) {
             $id = $u['id'];
+            if ($courseOnly && self::mineState($map, $u) !== 'course') continue;
             $level = null;
             if (!empty($th[$id]) && $th[$id]['n'] >= 5) $level = Content::levelFromTheta($th[$id]['tn'] / $th[$id]['n']);
             $out[] = [
@@ -331,10 +333,11 @@ final class Stats
         return ['students' => $out, 'roster_ok' => $map[0] !== null];
     }
 
-    public static function teacherStudent(int $id, int $teacherId = 0): array
+    public static function teacherStudent(int $id, int $teacherId = 0, bool $courseOnly = false): array
     {
         $u = Db::one("SELECT id, provider, external_id, nickname, avatar, full_name, created_at, last_seen, show_on_board, board_hidden, is_test FROM users WHERE id = ? AND role = 'student'", [$id]);
         if (!$u) throw new ApiError('Student not found.', 404);
+        if ($courseOnly && self::mineState(self::mineMap($teacherId), $u) !== 'course') throw new ApiError('Not in your courses.', 403);
         $dash = self::dashboard($id);
         $days = [];
         $rows = [];
@@ -370,10 +373,10 @@ final class Stats
     public static function exportAttempts(string $view = 'all', int $teacherId = 0): string
     {
         $only = null;
-        if ($view === 'registered' || $view === 'mine') {
+        if ($view === 'registered' || $view === 'mine' || $view === 'course') {
             $only = [];
-            foreach (self::teacherStudents($teacherId)['students'] as $s) {
-                if ($view === 'mine' ? $s['mine'] !== null : $s['provider'] !== 'guest') $only[$s['id']] = true;
+            foreach (self::teacherStudents($teacherId, $view === 'course')['students'] as $s) {
+                if ($view === 'course' || ($view === 'mine' ? $s['mine'] !== null : $s['provider'] !== 'guest')) $only[$s['id']] = true;
             }
         }
         $fh = fopen('php://temp', 'w+');

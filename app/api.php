@@ -187,11 +187,11 @@ try {
             out(['ok' => Usage::record((int) $u['id'], (array) ($in['events'] ?? []))]);
 
         case 'teacher/usage':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             out(Usage::summary(max(1, min(365, (int) ($_GET['days'] ?? 30)))));
 
         case 'teacher/usage-export':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             while (ob_get_level() > 0) ob_end_clean();
             header('Content-Type: text/csv; charset=utf-8');
             header('Content-Disposition: attachment; filename="practice-usage-' . date('Y-m-d') . '.csv"');
@@ -274,16 +274,16 @@ try {
             out(['ok' => true]);
 
         case 'teacher/reports':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             out(Reports::forTeacher((string) ($_GET['status'] ?? 'open')));
 
         case 'teacher/report-status':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             Reports::setStatus((string) ($in['item_id'] ?? ''), (string) ($in['status'] ?? ''));
             out(['ok' => true, 'open' => Reports::openCount()]);
 
         case 'teacher/reports-export':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             while (ob_get_level() > 0) ob_end_clean();   // a stray blank line from a server file (e.g. config.php) must not start the CSV (export of 26 October)
             header('Content-Type: text/csv; charset=utf-8');
             header('Content-Disposition: attachment; filename="reported-tasks-' . date('Y-m-d') . '.csv"');
@@ -291,24 +291,24 @@ try {
             exit;
 
         case 'teacher/items':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             out(['items' => CustomItems::listAll(), 'topics' => array_map(fn($s) => $s['label'], Content::meta()['skills'])]);
 
         case 'teacher/items-import':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             out(CustomItems::import((string) ($in['csv'] ?? ''), !empty($in['confirm'])));
 
         case 'teacher/items-import-prepared':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             out(CustomItems::importPrepared(!empty($in['confirm'])));
 
         case 'teacher/items-status':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             $ids = is_array($in['ids'] ?? null) ? array_slice($in['ids'], 0, 3000) : [];
             out(['ok' => true, 'changed' => CustomItems::setStatus($ids, (string) ($in['status'] ?? ''))]);
 
         case 'teacher/items-template':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             while (ob_get_level() > 0) ob_end_clean();   // a stray blank line from a server file (e.g. config.php) must not start the CSV (export of 26 October)
             header('Content-Type: text/csv; charset=utf-8');
             header('Content-Disposition: attachment; filename="tasks-template.csv"');
@@ -320,7 +320,7 @@ try {
             out(Wp::status());
 
         case 'teacher/evidence':   // numbers only: does "slip or gap" and "locked in" work? open it in the browser while signed in as a teacher
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             out(Mistakes::evidence());
 
         case 'teacher/students':

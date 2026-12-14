@@ -72,6 +72,25 @@ final class Auth
         return $u;
     }
 
+    /** The site owner's englishfever.com (WordPress) user ids (teacher, 14 December): only they see Reports, Add questions
+     *  and Usage. Decided here on the server from the signed-in account, never from what the browser sends.
+     *  config 'admin_wp_ids' can add more ids. */
+    private const ADMIN_WP_IDS = [];
+
+    public static function isAdmin(?array $u): bool
+    {
+        if (!$u || $u['role'] !== 'teacher' || $u['provider'] !== 'wp') return false;
+        $ids = array_map('intval', array_merge(self::ADMIN_WP_IDS, (array) Config::get('admin_wp_ids', [])));
+        return in_array((int) $u['external_id'], $ids, true);
+    }
+
+    public static function requireAdmin(): array
+    {
+        $u = self::requireTeacher();
+        if (!self::isAdmin($u)) throw new ApiError('Admin only.', 403);
+        return $u;
+    }
+
     public static function publicUser(array $u): array
     {
         return [
@@ -86,7 +105,8 @@ final class Auth
             'research' => (int) ($u['research'] ?? 0),               // 0 not asked, 1 takes part in the study, 2 said no or left
             'cond' => Research::arms($u) ?: new stdClass(),          // features hidden for this learner by the study, e.g. {"streak":"off"}
             'winter' => Advent::unlockedAvatars((int) $u['id']),   // winter avatars opened in the Advent calendar
-            'reports_open' => $u['role'] === 'teacher' ? Reports::openCount() : 0, // reports waiting for the teacher
+            'admin' => self::isAdmin($u),
+            'reports_open' => self::isAdmin($u) ? Reports::openCount() : 0, // reports waiting for the teacher
         ];
     }
 

@@ -177,7 +177,7 @@
     if (!state.user) { chrome.replaceChildren(); return; }
     var teacher = state.user.role === 'teacher';
     var items = teacher
-      ? [['#/teacher', 'Students', 'users'], ['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up'], ['#/practice', 'Practice', 'target'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']]
+      ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/practice', 'Practice', 'target'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']])
       : [['#/home', 'Home', 'home'], ['#/practice', 'Practice', 'target'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']];
     if (!feat('leaderboard')) items = items.filter(function (i) { return i[0] !== '#/leaderboard'; });
     var nav = h('nav', { class: 'nav', 'aria-label': 'Main' }, items.map(function (i) {
@@ -339,7 +339,9 @@
       leaderboard: viewLeaderboard, profile: viewProfile, teacher: function () { return parts[1] === 'student' ? viewTeacherStudent(parts[2]) : viewTeacher(); },
       history: viewHistory, nickname: viewNickname, rules: viewRules, topic: viewTopicLink, reports: viewReports, tasks: viewTasks, evidence: viewEvidence, usage: viewUsage,
     }[name];
-    if ((name.indexOf('teacher') === 0 || name === 'reports' || name === 'tasks' || name === 'evidence') && u.role !== 'teacher') { location.hash = '#/home'; return; }
+    if ((name.indexOf('teacher') === 0 || name === 'reports' || name === 'tasks' || name === 'evidence' || name === 'usage') && u.role !== 'teacher') { location.hash = '#/home'; return; }
+    // Reports, Add questions and Usage: the site owner only (teacher, 14 December); the server also refuses them (403)
+    if ((name === 'reports' || name === 'tasks' || name === 'evidence' || name === 'usage') && !u.admin) { location.hash = '#/teacher'; return; }
     (v || viewHome)(parts);
   }
 
@@ -3428,7 +3430,7 @@
       }).catch(function () {});
       show(h('div', null,
         h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Teacher'), h('h1', { style: 'margin:0' }, 'Students')),
-          h('span', { class: 'row', style: 'gap:14px' }, h('a', { class: 'linkbtn small', href: '#/evidence' }, 'Learning evidence'), exportLink)),
+          h('span', { class: 'row', style: 'gap:14px' }, state.user.admin ? h('a', { class: 'linkbtn small', href: '#/evidence' }, 'Learning evidence') : null, exportLink)),
         tabs, statsBox,
         h('div', { id: 'calbox' }),
         h('div', { id: 'syncbox' }),

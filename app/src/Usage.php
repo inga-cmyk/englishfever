@@ -94,7 +94,7 @@ final class Usage
                        'last' => $lastAt, 'pages' => array_keys($pages), 'last_page' => $lastPage];
         }
         // the mini survey (teacher, 12 December): averages and the comments, no names
-        $sv = Db::one("SELECT COUNT(1) AS n, SUM(CASE WHEN mood IS NULL AND grammar IS NULL THEN 1 ELSE 0 END) AS later, AVG(mood) AS mood, AVG(grammar) AS grammar FROM survey s JOIN users u ON u.id = s.user_id WHERE u.is_test = 0 AND s.created_at >= ?", [$since]) ?: [];
+        $sv = Db::one("SELECT COUNT(1) AS n, SUM(CASE WHEN s.mood IS NULL AND s.grammar IS NULL THEN 1 ELSE 0 END) AS later, AVG(s.mood) AS mood, AVG(s.grammar) AS grammar FROM survey s JOIN users u ON u.id = s.user_id WHERE u.is_test = 0 AND s.created_at >= ?", [$since]) ?: [];
         $survey = ['answers' => (int) ($sv['n'] ?? 0), 'not_now' => (int) ($sv['later'] ?? 0), 'mood' => $sv['mood'] !== null ? round((float) $sv['mood'], 1) : null, 'grammar' => $sv['grammar'] !== null ? round((float) $sv['grammar'], 1) : null,
             'comments' => array_map(fn($r) => ['at' => (int) $r['created_at'], 'mood' => $r['mood'] !== null ? (int) $r['mood'] : null, 'grammar' => $r['grammar'] !== null ? (int) $r['grammar'] : null, 'text' => $r['comment']],
                 Db::all("SELECT s.mood, s.grammar, s.comment, s.created_at FROM survey s JOIN users u ON u.id = s.user_id WHERE u.is_test = 0 AND s.created_at >= ? AND s.comment IS NOT NULL ORDER BY s.id DESC LIMIT 50", [$since]))];

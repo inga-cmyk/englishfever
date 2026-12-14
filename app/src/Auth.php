@@ -75,7 +75,7 @@ final class Auth
     /** The site owner's englishfever.com (WordPress) user ids (teacher, 14 December): only they see Reports, Add questions
      *  and Usage. Decided here on the server from the signed-in account, never from what the browser sends.
      *  config 'admin_wp_ids' can add more ids. */
-    private const ADMIN_WP_IDS = [];
+    private const ADMIN_WP_IDS = [1];
 
     public static function isAdmin(?array $u): bool
     {

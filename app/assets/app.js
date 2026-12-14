@@ -3418,7 +3418,7 @@
           st.students_waiting ? h('span', { class: 'small muted' }, ' · ' + st.students_waiting + ' waiting') : null,
           bad ? h('div', { class: 'small', style: 'margin-top:6px;color:var(--bad)' }, st.last_error) : null));
       }).catch(function () {});
-      api('teacher/research').then(function (st) {
+      if (state.user.admin) api('teacher/research').then(function (st) {
         var box = document.getElementById('researchbox');
         if (!box) return;
         function dl(file, label) { return h('a', { class: 'btn ghost small', href: 'api.php?r=teacher/research-export&file=' + file, download: '' }, label); }

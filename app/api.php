@@ -366,11 +366,11 @@ try {
             exit;
 
         case 'teacher/research':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             out(Research::summary());
 
         case 'teacher/research-export':
-            Auth::requireTeacher();
+            Auth::requireAdmin();
             $file = (string) ($_GET['file'] ?? '');
             $stamp = date('Y-m-d');
             if ($file === 'readme') {

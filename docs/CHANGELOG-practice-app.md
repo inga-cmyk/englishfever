@@ -24,6 +24,7 @@ Small zip `practice-changed-2026-12-10-2303.zip`: the Practice page title row (s
 
 ## Version 2026-12-10 22:58 (10 December, not uploaded on its own: it went live inside 23:03)
 
+- 2026-12-14 Admin = englishfever.com user 1. The learning-study box and its CSV downloads on Students are admin only too (403 for other teachers). Research data: no effect.
 - 2026-12-14 Reports, Add questions and Usage (and Learning evidence) for the admin only: the server answers 403 to other teachers, their menu hides the three items and the Reports count, direct links go to Students. Fixed the Usage page error from the mini survey (ambiguous column). Research data: no effect.
 - 2026-12-12 Leaderboard all time shows every learner with at least 1 XP; "+XP" fly-up only for right answers; "look at it again" for one wrong answer; Advent 8 Dec quiz uses three names; reported task "If the bus is late, we ___ take a taxi" no longer gives the answer in the instruction (hint "(have to)", also accepts "have to"). Research data: answers to that task before today were made with the old wording (same task id).
 - 2026-12-12 Action buttons green and full width on a phone; Enter sends the answer in typing and writing tasks; reporting a question has no Send button: the choice or comment is sent when the learner presses Continue. Research data: reports keep the same fields; a report is now saved only when a reason or a comment was given.

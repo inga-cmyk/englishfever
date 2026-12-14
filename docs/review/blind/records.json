@@ -4329,6 +4329,11 @@
 "round": "r1",
 "task": "r1-093"
 },
+"4f480381598d12a7": {
+"gate_key": "present_continuous | B1.1 | mcq | Which sentence means 'for now, not for ever'? | I'm living with my parents.",
+"round": "rep1214",
+"task": "answers added"
+},
 "4fbcbb3cf44e3c28": {
 "gate_key": "cond_mixed | B2.1 | order | Put the words in order. | if I had saved more money I would own a flat now",
 "round": "r20-5",
@@ -7199,6 +7204,11 @@
 "round": "r13",
 "task": "r13-065"
 },
+"82bfc1c7ad35cbfa": {
+"gate_key": "conj_linkers | A2.2 | gap | Complete with one word: I was very tired. ___, I finished the report. | ",
+"round": "rep1214",
+"task": "answers added"
+},
 "82cee792dc2e059d": {
 "gate_key": "cond_first | B1.1 | mcq | Which sentence is NOT correct? | If I will see her, I will tell her.",
 "round": "r21-1",
@@ -9972,6 +9982,11 @@
 "b0c56f9194af6e75": {
 "gate_key": "adv_art_one | B1.2 | gap | He was ___ FBI agent before he became ___ TV presenter. | ",
 "round": "level-b1-1208",
+"task": "answers added"
+},
+"b0c69306c2fd3d95": {
+"gate_key": "cond_zero | A2.2 | mcq | Choose the correct option: If you ___ blue and yellow, you get green. | mix",
+"round": "rep1214",
 "task": "answers added"
 },
 "b0ced4d4772a56d3": {

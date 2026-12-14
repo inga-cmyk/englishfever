@@ -628,6 +628,7 @@ ps_pc,A2.1,cmp_pres,A2.1,use,gap,read,,gap-fill-a2-1.csv:36,present_continuous |
 ps_pc,A2.1,cmp_pres,A2.1,use,text,read,,gap-fill-a2-1.csv:37,present_continuous | A2.1 | text | Rewrite the sentence about this moment. Start with *Right now*: My sister reads the news on her phone. | 
 ps_pc,A2.1,cmp_pres,A2.2,use,gap,read,,cmp-pres-1.csv:4,cmp_pres | A2.2 | gap | A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do) | 
 ps_pc,A2.1,cmp_pres,A2.2,check,gap,read,,contrast-1.csv:9,"present_continuous | A2.2 | gap | Tom usually ___ to work, but today he ___ the bus. | "
+ps_pc,A2.1,cmp_pres,B1.1,learn,mcq,rule (new or changed task),pc-B11-5a-r5,built-in,"present_continuous | B1.1 | mcq | Which sentence means 'for now, not for ever'? | I'm living with my parents."
 ps_pc,A2.1,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:38,"present_simple | B1.1 | mcq | Choose the correct option: Mina ___ at the bank, but today she is working from home. | usually works"
 ps_pc,A2.1,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:78,"present_continuous | B1.1 | mcq | Choose the correct option: I usually walk to work, but this week I ___ the bus because of the snow. | am taking"
 ps_pc,A2.1,cmp_pres,B1.1,use,gap,read,,b1-upgrades-1.csv:8,present_continuous | B1.1 | gap | Why ___ so much coffee these days? You usually only drink tea. (you / drink) | 
@@ -892,7 +893,7 @@ c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-1a-r3,built-in,"cond_zero | A2.2 | 
 c0,A2.2,cond_zero,A2.2,learn,match,read,cz-A22-2a-r2,built-in,"cond_zero | A2.2 | match | Match each beginning with the right ending. These are things that are always true. | If you heat pure water to its boiling point, = it boils. ; If you don't sleep enough, = you feel tired. ; If the traffic light is red, = cars stop. ; If you mix red and blue paint, = you get purple."
 c0,A2.2,cond_zero,A2.2,use,gap,read,cz-A22-3a,built-in,"cond_zero | A2.2 | gap | If you ___ the button, the coffee machine ___. (press / start) | "
 c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-4a-r2,built-in,"cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you will heat ice, it melts."
-c0,A2.2,cond_zero,A2.2,check,mcq,read,cz-A22-5a-r2,built-in,"cond_zero | A2.2 | mcq | A learner wrote: 'If you will mix blue and yellow, you get green.' Choose the correct option. | Remove will before mix."
+c0,A2.2,cond_zero,A2.2,check,mcq,rule (new or changed task),cz-A22-5a-r3,built-in,"cond_zero | A2.2 | mcq | Choose the correct option: If you ___ blue and yellow, you get green. | mix"
 c0,A2.2,cond_zero,A2.2,use,write,read,cz-A22-6a-r2,built-in,cond_zero | A2.2 | write | What always happens at home or at work in a certain situation? Write one sentence with *if*. | 
 c0,A2.2,cond_zero,A2.2,check,order,rule (new or changed task),var-cz-a22-order-01-r2,built-in,cond_zero | A2.2 | order | Make a general rule. | If you heat butter it melts
 c0,A2.2,cond_zero,A2.2,check,order,rule,,a2-big-1.csv:191,cond_zero | A2.2 | order | Put the words in order. | if you heat ice it melts
@@ -1663,7 +1664,6 @@ pc_temp,A2.2,cmp_pres,A2.2,check,mcq,read,,a2-extras-1.csv:35,present_continuous
 pc_temp,A2.2,cmp_pres,A2.2,learn,match,read,,contrast-1.csv:10,present_continuous | A2.2 | match | Match each sentence with its meaning. | I live in Riga. = This is my permanent home. ; I'm living with my aunt. = This is for a short time. ; I'm moving on Saturday. = This is a plan for the future.
 pc_temp,A2.2,cmp_pres,B1.1,learn,mcq,read,pc-B11-2a,built-in,present_continuous | B1.1 | mcq | Which sentence describes a change that is happening now? | The weather is getting colder.
 pc_temp,A2.2,cmp_pres,B1.1,use,gap,read,pc-B11-3a-r4,built-in,present_continuous | B1.1 | gap | These days more people ___ from home. (work) | 
-pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,pc-B11-5a-r4,built-in,present_continuous | B1.1 | mcq | Which sentence sounds more temporary? | I'm living with my parents.
 pc_temp,A2.2,cmp_pres,B1.1,use,write,read,pc-B11-6a-r2,built-in,present_continuous | B1.1 | write | What is changing in your life or your city these days? Write one sentence. | 
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:42,present_continuous | B1.1 | order | Put the words in order. | prices are rising faster than wages these days
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:44,present_continuous | B1.1 | order | Put the words in order. | my sister is staying with us until the end of the month

@@ -1485,6 +1485,12 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .cal-sheet .cal-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 /* the Advent bar on Home: as wide as the calendar sheet, centred (teacher, 15 December) */
 .cal-peek { max-width: 480px; margin-left: auto; margin-right: auto; }
+/* top left: the main website's logo and a small arrow out (teacher, 15 December) */
+.brand-logo { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; color: var(--muted); flex-shrink: 0; }
+.brand-logo .site-logo { height: 30px; width: auto; display: block; }
+.brand-logo .site-arrow { font-size: .85rem; font-weight: 700; line-height: 1; align-self: flex-start; margin-top: 2px; }
+.brand-logo:hover .site-arrow { color: var(--ink); }
+@media (max-width: 420px) { .brand-logo .site-logo { height: 24px; } }
 /* the tabs on a phone: icons only (teacher, 15 December) */
 .tabbar .tab-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .tabbar a { position: relative; justify-content: center; min-height: 56px; }

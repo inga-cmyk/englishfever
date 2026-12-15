@@ -191,10 +191,8 @@
     // the name in the corner always leads home in the app; the website is the small link on the right (teacher, 14 December, learner
     // feedback: "I pressed English Fever and landed on another website")
     var bar = h('header', { class: 'topbar' }, h('div', { class: 'topbar-in' },
-      h('span', { class: 'brand' }, h('a', { class: 'dot', href: teacher ? '#/teacher' : '#/home', 'aria-label': 'Practice home' }), h('a', { class: 'brand-site', href: teacher ? '#/teacher' : '#/home' }, 'English Fever'), h('a', { class: 'brand-sub', href: teacher ? '#/teacher' : '#/home' }, 'Practice')),
-      state.config && state.config.beta ? betaPill() : null,
-      nav, h('div', { class: 'spacer' }),
-      dashboardUrl() ? h('a', { class: 'sitelink' + (state.user.guest ? ' sitelink-guest' : ''), target: '_blank', rel: 'noopener', href: state.user.guest ? (state.config.site_url || dashboardUrl()) : dashboardUrl() }, h('span', { class: 'sl-long' }, state.user.guest ? 'englishfever.com ↗' : 'My dashboard ↗'), h('span', { class: 'sl-short', 'aria-hidden': 'true' }, 'Site ↗')) : null, chips,
+      siteLogo(teacher),
+      nav, h('div', { class: 'spacer' }), chips,
       h('a', { class: 'avatar-link', href: '#/profile', 'aria-label': 'Your profile' }, UI.avatar(state.user.avatar, state.user.nickname, 32))));
     chrome.replaceChildren(bar, tabs);
     renderChips();
@@ -276,7 +274,7 @@
     if (!c || !state.user || state.user.role === 'teacher') return;
     c.replaceChildren(
       state.user.guest ? h('button', { class: 'chip-top', style: 'background:none;cursor:pointer', title: 'Guest: results are not saved', onclick: function () { guestInvite(true); } }, 'Guest', h('span', { class: 'chip-more' }, ' · save progress')) : null,
-      feat('streak') ? h('span', { class: 'chip-top', title: 'Daily streak' }, icon('flame'), String(state.streak), h('span', { class: 'chip-unit' }, ' day' + (state.streak === 1 ? '' : 's'))) : null,
+      feat('streak') ? h('span', { class: 'chip-top', title: 'Days you practised' }, icon('flame'), String(state.streak), h('span', { class: 'chip-unit' }, ' day' + (state.streak === 1 ? '' : 's'))) : null,   // all days with practice, not the streak (teacher, 15 December)
       pulseChip(),
       bellButton(),
       h('span', { class: 'chip-top hide-m', title: 'Time practised today' }, icon('clock'), UI.fmtDuration(state.todaySeconds)));
@@ -285,7 +283,7 @@
   function refreshDash() {
     return api('dashboard').then(function (d) {
       if (!state.notices) loadNotices();
-      state.dash = d; state.todaySeconds = d.today.seconds; state.streak = d.streak.current; state.pulse = d.pulse || state.pulse;
+      state.dash = d; state.todaySeconds = d.today.seconds; state.streak = d.streak.days != null ? d.streak.days : d.streak.current; state.pulse = d.pulse || state.pulse;
       renderChips();
       return d;
     });
@@ -1843,6 +1841,15 @@
   }
 
   // ───────── test version notice ─────────
+  /** Top left (teacher, 15 December): the main website's logo with a small ↗, so it is clear it leaves the app. No second "English Fever",
+   *  no "Test version" pill. The app's own home is the Home tab. Without a website address the logo leads to Home. */
+  function siteLogo(teacher) {
+    var url = state.user.guest ? ((state.config && state.config.site_url) || dashboardUrl()) : dashboardUrl();
+    var img = h('img', { class: 'site-logo', src: (state.config && state.config.site_logo) || 'https://englishfever.com/wp-content/uploads/2026/07/FeverLogoDarkTransparent-207x50.png', alt: 'English Fever', width: '207', height: '50' });
+    if (!url) return h('a', { class: 'brand brand-logo', href: teacher ? '#/teacher' : '#/home' }, img);
+    return h('a', { class: 'brand brand-logo', href: url, target: '_blank', rel: 'noopener', title: state.user.guest ? 'englishfever.com (opens in a new tab)' : 'My dashboard on englishfever.com (opens in a new tab)' },
+      img, h('span', { class: 'site-arrow', 'aria-hidden': 'true' }, '↗'));
+  }
   function betaPill() { return h('span', { class: 'betapill', title: 'This is a test version: the questions are still being checked' }, h('span', { class: 'long' }, 'Test version'), h('span', { class: 'short' }, 'Test')); }
   // ───────── placement ─────────
   function viewPlacementIntro() {
@@ -2425,9 +2432,17 @@
   }
 
   function stopSession(ses) {
-    var m = UI.modal(h('div', null, h('h2', null, 'Quit now?'), h('p', null, 'Your answers so far are saved.'),
-      h('div', { class: 'row' }, h('button', { class: 'btn', id: 'yes' }, 'Quit and see result'), h('button', { class: 'btn ghost', id: 'no' }, 'Keep going'))));
+    var none = !(state.sess && state.sess.history && state.sess.history.length) && !(ses.n > 0);   // nothing answered: no 0/0 result to save
+    var m = UI.modal(h('div', null, h('h2', null, 'Quit now?'), h('p', null, none ? 'You have not answered anything yet.' : 'Save this result, or quit without saving it.'),
+      h('div', { class: 'row' }, none ? null : h('button', { class: 'btn', id: 'yes' }, 'Quit and see result'), h('button', { class: none ? 'btn' : 'btn ghost', id: 'drop' }, 'Quit without saving'), h('button', { class: 'btn ghost', id: 'no' }, 'Keep going'))));
     m.el.querySelector('#no').onclick = m.close;
+    // Quit without saving (teacher, 15 December: quitting often saved a 0/0 result): no result page, back to Home
+    m.el.querySelector('#drop').onclick = function () {
+      m.close();
+      track('quit', 'discard');
+      api('session/discard', { session_id: ses.id }).then(function () { state.sess = null; try { localStorage.removeItem('ef_pathstep'); } catch (e) {} go('#/home'); }).catch(fail);
+    };
+    if (none) return;
     m.el.querySelector('#yes').onclick = function () {
       m.close();
       track('quit', String(ses.mode || ''));

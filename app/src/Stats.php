@@ -51,7 +51,7 @@ final class Stats
     public static function streak(int $uid): array
     {
         $days = array_column(Db::all('SELECT day FROM activity WHERE user_id = ? AND answers > 0 ORDER BY day DESC', [$uid]), 'day');
-        if (!$days) return ['current' => 0, 'best' => 0, 'today_done' => false];
+        if (!$days) return ['current' => 0, 'best' => 0, 'today_done' => false, 'days' => 0];
         $set = array_flip($days);
         $today = self::today();
         $todayDone = isset($set[$today]);
@@ -77,7 +77,7 @@ final class Stats
             $best = max($best, $run);
             $prev = $day;
         }
-        return ['current' => $cur, 'best' => max($best, $cur), 'today_done' => $todayDone];
+        return ['current' => $cur, 'best' => max($best, $cur), 'today_done' => $todayDone, 'days' => count($days)];   // days: every day with answers, for the top bar (teacher, 15 December)
     }
 
     private static function skillRows(int $uid): array
@@ -358,7 +358,7 @@ final class Stats
             ];
         }
         $sessions = [];
-        foreach (Db::all('SELECT id, mode, level, n, n_correct, xp, started_at, ended_at FROM psessions WHERE user_id = ? AND n > 0 ORDER BY id DESC LIMIT 20', [$id]) as $r) {
+        foreach (Db::all('SELECT id, mode, level, n, n_correct, xp, started_at, ended_at FROM psessions WHERE user_id = ? AND n > 0 AND state NOT LIKE \'%"discarded":true%\' ORDER BY id DESC LIMIT 20', [$id]) as $r) {
             $sessions[] = ['mode' => $r['mode'], 'level' => $r['level'], 'n' => (int) $r['n'], 'correct' => (int) $r['n_correct'], 'xp' => (int) $r['xp'], 'at' => (int) $r['started_at']];
         }
         return [

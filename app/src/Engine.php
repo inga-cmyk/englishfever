@@ -435,6 +435,20 @@ final class Engine
         return self::buildSummary($ses);
     }
 
+    /**
+     * "Quit without saving" (teacher, 15 December: quitting often left a 0/0 result): an empty practice is deleted; one with answers
+     * is ended and left out of the learner's results and history. The answers stay (mistakes, Second Chance, research data).
+     */
+    public static function discard(int $uid, int $sid): void
+    {
+        $ses = self::load($uid, $sid);
+        if ((int) $ses['n'] === 0) { Db::q('DELETE FROM psessions WHERE id = ? AND user_id = ?', [$sid, $uid]); return; }
+        if ($ses['ended_at'] === null) $ses['ended_at'] = time();
+        $ses['state']['current'] = null;
+        $ses['state']['discarded'] = true;
+        self::save($ses);
+    }
+
     public static function summary(int $uid, int $sid): array
     {
         return self::buildSummary(self::load($uid, $sid));
@@ -448,7 +462,7 @@ final class Engine
     {
         $per = 20;
         $rows = Db::all('SELECT p.id, p.started_at, p.source, p.mode, COUNT(a.id) AS n, SUM(a.correct) AS c FROM psessions p JOIN attempts a ON a.psession_id = p.id
-            WHERE p.user_id = ? GROUP BY p.id, p.started_at, p.source, p.mode ORDER BY p.started_at DESC, p.id DESC LIMIT ' . ($per + 1) . ' OFFSET ' . (max(0, $page) * $per), [$uid]);
+            WHERE p.user_id = ? AND p.state NOT LIKE \'%"discarded":true%\' GROUP BY p.id, p.started_at, p.source, p.mode ORDER BY p.started_at DESC, p.id DESC LIMIT ' . ($per + 1) . ' OFFSET ' . (max(0, $page) * $per), [$uid]);
         $more = count($rows) > $per;
         return ['sessions' => array_map(fn($r) => ['id' => (int) $r['id'], 'at' => (int) $r['started_at'], 'source' => $r['source'], 'mode' => $r['mode'],
             'n' => (int) $r['n'], 'correct' => (int) $r['c']], array_slice($rows, 0, $per)), 'more' => $more];

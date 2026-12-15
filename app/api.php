@@ -43,6 +43,7 @@ try {
                 'register_url' => Config::get('register_url', ''),
                 'site_url' => Config::get('site_url', ''),
                 'dashboard_url' => Config::get('dashboard_url', ''),
+                'site_logo' => Config::get('site_logo', ''),   // the main website's logo in the top bar; empty = the WordPress logo file (teacher, 15 December)
                 'research' => Research::enabled(),
                 'research_info_url' => (string) Config::get('research_info_url', ''),
                 'research_text' => (string) Config::get('research_text', ''),
@@ -238,6 +239,11 @@ try {
             $sum = Engine::quit((int) $u['id'], (int) ($in['session_id'] ?? 0));
             Wp::afterResponse((int) $u['id'], true);
             out(['summary' => $sum]);
+
+        case 'session/discard':   // Quit without saving (teacher, 15 December)
+            $u = Auth::require();
+            Engine::discard((int) $u['id'], (int) ($in['session_id'] ?? 0));
+            out(['ok' => true]);
 
         case 'session/summary':
             $u = Auth::require();

@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-15 19:42 (15 December, on Inga's OK)
+
+First visit (no answers yet): Home shows only the level choice / test offer, no Advent calendar or tip; the calendar comes on the new Home after the first practice (e.g. after Skip the test). Level and test buttons 520 px wide, centred, title centred. app.js + app.css, sha256 checked.
+
 ## Live: version 2026-12-15 19:33 (15 December, on Inga's OK)
 
 The rule button "?" in a task: brand green, 40 px (44 px on phones); the small "?" elsewhere green too. app.css only, sha256 checked.

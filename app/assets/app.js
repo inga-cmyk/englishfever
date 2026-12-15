@@ -470,7 +470,8 @@
     var check = st.status === 'likely' || !!st.check;   // probably known, or not asked in the level test: a 5-task quick check of check / use tasks (teacher, 3 November)
     api('session/start', { mode: 'practice', skills: st.topics, levels: st.levels || [st.level], length: len || (check ? 5 : 10), source: check ? 'path_check' : 'path', recommended: !!recommended }).then(function (r) {
       state.sess = newSess(r.session, r.item); state.sess.pathStep = st.id;
-      try { localStorage.setItem('ef_pathstep', JSON.stringify({ sid: r.session.id, step: st.id })); } catch (e) {}   // survives a reload in the middle
+      if (r.review) state.sess.pathStep = null;   // the server made it a review of earlier steps: it is not this step's practice (teacher, 15 December)
+      try { if (r.review) localStorage.removeItem('ef_pathstep'); else localStorage.setItem('ef_pathstep', JSON.stringify({ sid: r.session.id, step: st.id })); } catch (e) {}   // survives a reload in the middle
       location.hash = '#/session';
     }).catch(function (e) { el.disabled = false; UI.toast(e.message); });
   }
@@ -1135,7 +1136,9 @@
       go = startPath;
       api('path').then(function (p) {
         var st = p.placed !== null && p.steps.find(function (x) { return x.id === p.current; });
-        topic.textContent = st ? st.label : 'Mixed practice';
+        // every other time the recommended training reviews earlier steps (server, reviewPlan): name what really comes (teacher, 15 December)
+        var rv = st && Array.isArray(p.review) ? p.steps.filter(function (x) { return p.review.indexOf(x.id) >= 0; }).map(function (x) { return x.label; }) : [];
+        topic.textContent = rv.length ? 'Review: ' + (rv.length > 1 ? rv.slice(0, -1).join(', ') + ' and ' + rv[rv.length - 1] : rv[0]) : (st ? st.label : 'Mixed practice');
       }).catch(function () { topic.textContent = 'Mixed practice'; });
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });

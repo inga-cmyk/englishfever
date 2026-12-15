@@ -138,7 +138,11 @@ try {
 
         case 'path':   // My learning path: the course-book order and what this learner has mastered
             $u = Auth::require();
-            out(Path::forUser((int) $u['id']));
+            $p = Path::forUser((int) $u['id']);
+            // what the recommended training will really be (teacher, 15 December: Home named the step, the practice was a review)
+            $rv = Path::reviewPlan((int) $u['id']);
+            $p['review'] = $rv ? $rv['steps'] : null;
+            out($p);
 
         case 'heartbeat':
             $u = Auth::require();
@@ -180,7 +184,9 @@ try {
                 $r['session']['advent_day'] = $day;
                 out($r);
             }
-            out(Engine::start((int) $u['id'], (string) ($in['mode'] ?? 'practice'), (array) ($in['skills'] ?? []), $in['level'] ?? null, (int) ($in['length'] ?? 10), isset($in['levels']) ? (array) $in['levels'] : null, isset($in['source']) ? (string) $in['source'] : null, isset($in['point']) ? (string) $in['point'] : null));
+            $started = Engine::start((int) $u['id'], (string) ($in['mode'] ?? 'practice'), (array) ($in['skills'] ?? []), $in['level'] ?? null, (int) ($in['length'] ?? 10), isset($in['levels']) ? (array) $in['levels'] : null, isset($in['source']) ? (string) $in['source'] : null, isset($in['point']) ? (string) $in['point'] : null);
+            if (($in['source'] ?? '') === 'path_review') $started['review'] = true;   // the page then does not name the step it was started from
+            out($started);
 
         case 'event':   // what the learner opens and presses (Usage page): a fixed list of names, no text
             $u = Auth::require();

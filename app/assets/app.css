@@ -1536,6 +1536,7 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .home-more a { display: inline-flex; align-items: center; gap: 6px; color: var(--text-soft); text-decoration: none; font-weight: 600; }
 .home-more a:hover { color: var(--ink); text-decoration: underline; }
 .home-more svg { width: 18px; height: 18px; }
+.home-sc-n { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: var(--btn); color: #fff; font-size: 12px; line-height: 20px; text-align: center; font-weight: 700; }
 .test-size b + span { margin-left: .4em; }
 .start-sheet h2 { text-align: center; margin-top: 0; }
 .start-sheet .test-size, .start-sheet .self-lv { background: var(--card); color: var(--ink); border: 1px solid var(--line); }

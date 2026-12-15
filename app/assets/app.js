@@ -1147,7 +1147,20 @@
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });
     var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic,
-      h('div', { class: 'home-more' }, h('a', { href: '#/practice' }, icon('target'), 'Choose a topic'), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')))];
+      h('div', { class: 'home-more' }, firstVisit ? null : chanceLink(), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')))];
+    // Second Chance instead of "Choose a topic", which only repeated the Practice tab (teacher, 15 December); the number = mistakes waiting
+    function chanceLink() {
+      var n = (cb.open || 0) + (cb.review || 0);
+      var a = h('a', { href: '#/', class: 'home-sc' }, icon('refresh'), 'Second Chance', n ? h('span', { class: 'home-sc-n' }, String(Math.min(n, 99))) : null);
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (!n) { UI.toast('No mistakes waiting. Mistakes you make come back here.'); return; }
+        track('home_go', 'second_chance_link');
+        api('session/start', { mode: 'comeback', source: 'second_chance' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+          .catch(function (er) { UI.toast(er.message); });
+      });
+      return a;
+    }
     // Start practice on the first visit: the level question, then the test offer, in a sheet over Home (teacher, 15 December)
     function startSheet() {
       var box = h('div', { class: 'start-sheet' });

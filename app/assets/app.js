@@ -1004,7 +1004,7 @@
       var d = r[0], resume = r[1].resume, adv = r[2] || {};
       var started = d.totals.answers > 0;
       var rep = d.placement && d.placement.report;
-      if (started || resume) { homeMain(d, resume, adv); return; }   // the new Home (teacher, 15 December); the first visit stays as it was
+      homeMain(d, resume, adv); return;   // the new Home for everyone (teacher, 15 December: the first visit too; the level and the test come after Start practice)
       var nodes = [];
       if (state.welcome) {
         var wl = state.welcome;
@@ -1094,7 +1094,9 @@
     var name = state.user.nickname, wl = state.welcome;
     var greet = wl ? 'Your account is ready, ' + name : (resume ? 'Welcome back, ' + name : 'Good to see you, ' + name);
     if (wl) { state.welcome = null; setTimeout(function () { UI.toast('Guest results moved over: ' + wl.answers + ' questions, ' + wl.xp + ' XP.'); }, 400); }
-    var label = h('span', null, resume ? 'Continue' : 'Keep going');
+    var firstVisit = !resume && !(d.totals && d.totals.answers > 0);
+    if (firstVisit && !wl) greet = 'Welcome, ' + name;   // nothing answered yet (teacher, 15 December): a calm Home, the level and the test after Start practice
+    var label = h('span', null, resume ? 'Continue' : (firstVisit ? 'Start practice' : 'Keep going'));
     var ring = h('button', { type: 'button', class: 'home-ring' }, h('span', { class: 'home-ring-in' }, label, icon('arrow')));
     var topic = h('p', { class: 'home-topic' }, ' ');
     var go = null;
@@ -1122,6 +1124,9 @@
         var st = (p.steps || []).find(function (x) { return x.id === ps.step; }); if (st) topic.textContent = st.label;
       }).catch(function () {});
       go = function () { track('home_go', 'resume'); state.sess = newSess(resume.session, resume.item); location.hash = '#/session'; };
+    } else if (firstVisit) {
+      topic.textContent = 'Short grammar questions, feedback after each answer';
+      go = function () { track('home_go', 'first'); startSheet(); };
     } else if (!scDone && (cb.open || 0) + (cb.review || 0) >= 3) {
       topic.textContent = 'Second Chance';
       go = function () {
@@ -1141,7 +1146,18 @@
       }).catch(function () { topic.textContent = 'Mixed practice'; });
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });
-    var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic)];
+    var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic,
+      firstVisit ? h('div', { class: 'home-more' }, h('a', { href: '#/practice' }, icon('target'), 'Choose a topic'), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')) : null)];
+    // Start practice on the first visit: the level question, then the test offer, in a sheet over Home (teacher, 15 December)
+    function startSheet() {
+      var box = h('div', { class: 'start-sheet' });
+      var m = UI.modal(box); m.el.classList.add('modal-sheet'); closeX(m);
+      function draw() { box.replaceChildren.apply(box, firstSteps(draw, function () {
+        // no test: the first step of the path at the chosen level, or mixed practice for "I don't know"
+        m.close(); startPath();
+      })); }
+      draw();
+    }
     if (adv.advent) nodes.push(adventPeek(adv.advent));
     show(h('div', { class: 'home home-new' }, nodes));
     if (state.goAdvent && adv.advent) { state.goAdvent = false; openAdvent(adv.advent); }
@@ -1274,7 +1290,7 @@
   var SELF_LEVELS = [['A2', 'I can talk about everyday things.'], ['B1', 'I can manage most situations.'], ['B2', 'I can discuss most topics with ease.'],
     ['C1', 'I can speak fluently about almost anything.'], ['unknown', "I don't know"]];
   var askLevelAgain = false;
-  function firstSteps(redraw) {
+  function firstSteps(redraw, onSkip) {
     var sl = state.user.self_level;
     if (!sl || askLevelAgain) {
       return [h('h2', null, "What's your English level?"),
@@ -1296,10 +1312,11 @@
     function size(cls, name, mins, len) { return h('button', { type: 'button', class: 'test-size ' + cls, onclick: test(len) }, h('b', null, name), h('span', null, mins)); }
     function sizes(pulse) { return h('div', { class: 'test-sizes' }, size('ts-quick', 'Quick', '5 min', 12), size('ts-medium' + (pulse ? ' pulse' : ''), 'Medium', '10 min', 24), size('ts-full', 'Full', '18 min', 40)); }
     if (!known) {
-      var later = h('button', { type: 'button', class: 'skip-test' }, 'Skip the test');
+      var later = h('button', { type: 'button', class: 'skip-test' }, onSkip ? 'Practise without a test' : 'Skip the test');
       // Skip the test = no test at all (teacher, 15 December: it started the 24-question test): a short mixed practice instead
       later.addEventListener('click', function () {
         later.disabled = true; track('skip_test');
+        if (onSkip) return onSkip();
         api('session/start', { mode: 'smart', length: 10, source: 'surprise' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
           .catch(function (e) { later.disabled = false; UI.toast(e.message); });
       });

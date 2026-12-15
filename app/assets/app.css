@@ -1423,3 +1423,64 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .adv-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); }
 .adv-pic figcaption { font-size: .86rem; overflow-wrap: anywhere; }
 .adv-pic figcaption span { font-size: .78rem; }
+
+/* ───── 14 December: learner feedback round ───── */
+/* Check: dark, calm; green stays for "right", red for mistakes (teacher, 14 December, option A) */
+.btn.checkbtn { background: #1E1E2C; color: #fff; }
+.btn.checkbtn:hover:not([disabled]) { background: #000; box-shadow: 0 8px 20px rgba(2,1,1,.25); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn.checkbtn { background: var(--gold); color: #1E1E2C; } :root:not([data-theme="light"]) .btn.checkbtn:hover:not([disabled]) { background: #EBD08E; } }
+:root[data-theme="dark"] .btn.checkbtn { background: var(--gold); color: #1E1E2C; }
+:root[data-theme="dark"] .btn.checkbtn:hover:not([disabled]) { background: #EBD08E; }
+/* one look for every help "?" (agent proposal, 14 December): the same blue-grey circle as on the task */
+.task-rule, .ttile-rule, .rule-q, .stuck-q { background: var(--ref); color: #fff; border: 0; border-radius: 50%; font-weight: 800; box-shadow: none; }
+.ttile-rule:hover { background: var(--ref); filter: brightness(1.1); }
+/* Quit in a task: a clear ✕ that is always there */
+.quitbtn { display: inline-flex; align-items: center; gap: 6px; background: none; border: 1.5px solid var(--line); border-radius: 999px; padding: 5px 12px 5px 9px; color: var(--text); font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; min-height: 36px; }
+.quitbtn svg { width: 16px; height: 16px; }
+.quitbtn:hover { border-color: var(--text); }
+/* the website link: small and quiet, also on a phone (teacher, 14 December) */
+.sitelink, .sitelink-guest { display: inline; font-size: .78rem; color: var(--muted); padding: 4px 2px; }
+.sitelink:hover { color: var(--ink); }
+/* the whole sentence after an answer */
+.feedback .full-sentence mark.ins { background: var(--good-bg); color: var(--good); }
+.sitelink .sl-short { display: none; }
+@media (max-width: 560px) { .sitelink .sl-long { display: none; } .sitelink .sl-short { display: inline; } .sitelink { font-size: .72rem; } }
+@media (max-width: 420px) { .sitelink, .sitelink-guest { display: none; } }   /* a phone: the top bar was wider than the screen and hid the bell and the tabs; the website link is in the footer (15 December) */
+
+/* 15 December (teacher, stage 2): the new Home: a greeting, one big round button with a shimmering gold and pink edge, the topic under it */
+.home-new { min-height: calc(100vh - 190px); display: flex; flex-direction: column; }
+.home-min { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px 0 32px; }
+.home-hi { font-size: 1.6rem; line-height: 1.25; margin: 0 0 32px; color: var(--text); }
+.home-ring { --ring-fill: #FBF3DF; --ring-gold: #C9A24A; --ring-hl: #C9A24A; --ring-pink: #C42350; --ring-sh: rgba(168,131,47,.28);
+  position: relative; width: 200px; height: 200px; border-radius: 50%; border: 0; padding: 0; cursor: pointer; font: inherit;
+  background: var(--ring-fill); color: var(--text); box-shadow: 0 14px 36px var(--ring-sh), 0 0 0 8px color-mix(in srgb, var(--ring-gold) 14%, transparent);
+  transition: transform .15s ease; }
+.home-ring::before { content: ''; position: absolute; inset: 0; border-radius: 50%; padding: 11px;
+  background: conic-gradient(var(--ring-gold), var(--ring-pink) 22%, var(--ring-gold) 45%, var(--ring-hl) 60%, var(--ring-pink) 78%, var(--ring-gold));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: home-ring-spin 12s cubic-bezier(.45,.05,.4,1) 2; }
+.home-ring:hover { transform: scale(1.03); }
+.home-ring:active { transform: scale(.97); }
+.home-ring:focus-visible { outline: 3px solid var(--ring-gold); outline-offset: 6px; }
+.home-ring[aria-busy="true"] { opacity: .7; }
+.home-ring-in { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; font-weight: 800; font-size: 1.3rem; }
+.home-ring-in svg { width: 30px; height: 30px; color: var(--ring-pink); stroke-width: 2.4; }
+@keyframes home-ring-spin { 0% { transform: rotate(0); } 20% { transform: rotate(80deg); } 30% { transform: rotate(60deg); } 52% { transform: rotate(200deg); }
+  63% { transform: rotate(175deg); } 82% { transform: rotate(310deg); } 100% { transform: rotate(360deg); } }
+.home-topic { margin: 24px 0 0; font-size: 1.05rem; font-weight: 600; color: var(--muted); max-width: 260px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); } }
+:root[data-theme="dark"] .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); }
+@media (prefers-reduced-motion: reduce) { .home-ring::before { animation: none; } }
+/* December: the Advent bar at the bottom of Home opens the calendar, as it is, in a sheet */
+.adv-peek { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 56px; padding: 12px 18px; border: 1px solid #C9A85E; position: relative; overflow: hidden;
+  border-radius: 18px; background: linear-gradient(135deg, #E9D08E, #DEC17A 60%, #C9A85E); color: #141212; font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; }
+.adv-peek::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: repeating-linear-gradient(90deg, #D7263D 0 18px, #F2C14E 18px 36px, #3FA34D 36px 54px, #2E86DE 54px 72px); }
+.adv-peek-door { display: inline-flex; align-items: center; gap: 6px; }
+.adv-peek svg { width: 20px; height: 20px; }
+.modal.modal-sheet { padding: 44px 12px 12px; }
+.modal-sheet .cal-card { margin: 0; }
+/* the tabs on a phone: icons only (teacher, 15 December) */
+.tabbar .tab-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tabbar a { position: relative; justify-content: center; min-height: 56px; }
+.tabbar a svg { width: 26px; height: 26px; }

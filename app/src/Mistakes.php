@@ -33,6 +33,11 @@ final class Mistakes
             if ((int) $r['correct'] && !self::demonstratesTarget($task, $r['answer'] ?? '')) continue;
             $day = date('Y-m-d', (int) $r['created_at']);
             if (!(int) $r['correct'] && isset($corrected[$id])) continue;   // rule C: a mistake on a task that was faulty and has been corrected
+            // how often an open mistake has come back since it was made (its own sentence or a task that stood for it): Second Chance
+            // puts the ones met least first, so the same few mistakes do not open every round (agent proposal, 14 December)
+            $forShown = $r['for_item'] ?? null;
+            if ($forShown !== null && $forShown !== $id && isset($open[$forShown])) $open[$forShown]['shown'] = ($open[$forShown]['shown'] ?? 0) + 1;
+            if (isset($open[$id])) $open[$id]['shown'] = ($open[$id]['shown'] ?? 0) + 1;
             if (!(int) $r['correct']) {
                 if (!isset($open[$id])) $open[$id] = ['item_id' => $id, 'skill' => $r['skill'], 'level' => $r['level'], 'bloom' => (int) $r['bloom'], 'tries' => 0, 'day' => $day, 'ses' => (int) $r['psession_id']];
                 $open[$id]['tries']++;
@@ -177,12 +182,21 @@ final class Mistakes
         return array_map('strval', array_keys($due));
     }
 
-    /** Open mistakes in a good teaching order: oldest first, but different topics take turns. @return string[] item ids */
+    /**
+     * Open mistakes in a good teaching order: the ones met least often since they were made first, then the oldest; different
+     * topics take turns. Before 14 December it was the oldest first only, so a learner who kept missing them met the same five
+     * mistakes in every Second Chance (learner feedback, 14 December). @return string[] item ids
+     */
     public static function queue(int $uid, int $max = 10): array
     {
+        $open = self::scan($uid)['open'];
+        $order = array_keys($open);
+        $pos = array_flip($order);
+        usort($order, fn($a, $b) => (($open[$a]['shown'] ?? 0) <=> ($open[$b]['shown'] ?? 0)) ?: ($pos[$a] <=> $pos[$b]));
         $by = [];
-        foreach (self::scan($uid)['open'] as $id => $m) {
-            if (Content::item($id)) $by[$m['skill']][] = $id;
+        foreach ($order as $id) {
+            $id = (string) $id;
+            if (Content::item($id)) $by[$open[$id]['skill']][] = $id;
         }
         $out = [];
         while ($by && count($out) < $max) {
@@ -236,7 +250,7 @@ final class Mistakes
             if ($levels && !in_array($it['level'], $levels, true)) continue;
             if ($it['kind'] === 'write' && $m['kind'] !== 'write') continue;   // open writing never stands in for a short task
             if ($only !== null && Content::point($it) !== $only) continue;
-            $cost = (isset($seen[$it['id']]) ? 0.8 * min(3, $seen[$it['id']]) : 0)
+            $cost = (isset($seen[$it['id']]) ? 1.0 * min(5, $seen[$it['id']]) : 0)   // a sentence met before weighs more, so a new one comes first (learner feedback, 14 December: "the same sentences every time")
                 + ($angle ? ($it['kind'] === $m['kind'] ? 0.3 : 0) : ($it['kind'] === $m['kind'] ? 0 : 0.3)) + abs($it['bloom'] - $m['bloom']) * 0.2 + random_int(0, 30) / 100;
             if ($code !== null && !in_array($code, $it['err'] ?? [], true)) $cost += 0.6;
             // the check after a mistake tests the same rule, not a harder or longer sentence with new words (Cowork test, 26 October)

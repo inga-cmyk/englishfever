@@ -38,7 +38,7 @@
       en: 'Explanations after each answer: English or Latvian.', lv: 'Skaidrojumi pēc atbildes: angliski vai latviski.' },
     { page: 'profile', find: function () { return navLink('#/home'); }, tap: 'home',
       en: 'Back to <b>Home</b>.', lv: 'Atpakaļ uz <b>Home</b>.' },
-    { page: 'home', find: function () { return byText('#app button, #app a', /^(Start \d+ questions|Practise now|Continue|Start the test|Take a level test)/) || card(byText('#app h2', /^What's your English level\?$/)); }, tap: 'inside', last: true,
+    { page: 'home', find: function () { return byText('#app button, #app a', /^(Start \d+ questions|Practise now|Keep going|Continue|Start the test|Take a level test)/) || card(byText('#app h2', /^What's your English level\?$/)); }, tap: 'inside', last: true,
       en: 'Ready? Start your first questions.', lv: 'Gatavs? Sāc pirmos jautājumus!' }
   ];
   // one-time tips in the first practice session

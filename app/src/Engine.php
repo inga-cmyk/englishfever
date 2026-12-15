@@ -84,9 +84,12 @@ final class Engine
             $hasTwin = $pt === null || Mistakes::twinOfPoint($uid, $mid, $openIds, $pt) !== null;
             $madeToday = ($openDay[$mid]['day'] ?? '') === $today;
             if ($madeToday && !$hasTwin) continue;
-            $need = $madeToday ? 1 : ($hasTwin ? 2 : 1);
+            // the learner's own sentence comes back once; after that only other sentences of the same point, while there are any
+            // (teacher, 14 December, option C: "the same sentences every time")
+            $ownAgain = !$madeToday && (!$hasTwin || ($openDay[$mid]['shown'] ?? 0) === 0);
+            $need = ($ownAgain ? 1 : 0) + ($hasTwin ? 1 : 0);
             if (count($q2) + $need > 10 - count($review)) break;
-            if (!$madeToday) { $own[count($q2)] = true; $q2[] = $mid; }
+            if ($ownAgain) { $own[count($q2)] = true; $q2[] = $mid; }
             if ($hasTwin) $q2[] = $mid;   // no other task of the point: the sentence alone
         }
         if (!$q2 && !$review) throw new ApiError('Your mistakes from today will come back tomorrow in Second Chance. Nice work!', 404);

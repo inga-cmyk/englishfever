@@ -184,14 +184,17 @@
       return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
     }));
     var tabs = h('nav', { class: 'tabbar', 'aria-label': 'Main' }, items.map(function (i) {
-      return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, i[2] === 'user' ? UI.avatar(state.user.avatar, state.user.nickname, 24) : icon(i[2]), i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
+      // icons only, no words under them (teacher, 15 December); the name stays for screen readers
+      return h('a', { href: i[0], 'aria-label': i[1], 'aria-current': active === i[0] ? 'page' : null }, i[2] === 'user' ? UI.avatar(state.user.avatar, state.user.nickname, 28) : icon(i[2]), h('span', { class: 'tab-lbl' }, i[1]), i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
     }));
     var chips = h('div', { class: 'chips', id: 'chips' });
+    // the name in the corner always leads home in the app; the website is the small link on the right (teacher, 14 December, learner
+    // feedback: "I pressed English Fever and landed on another website")
     var bar = h('header', { class: 'topbar' }, h('div', { class: 'topbar-in' },
-      h('span', { class: 'brand' }, h('a', { class: 'dot', href: teacher ? '#/teacher' : '#/home', 'aria-label': 'Practice home' }), mainSiteUrl() ? h('a', { class: 'brand-site', href: mainSiteUrl(), target: '_blank', rel: 'noopener' }, 'English Fever') : h('a', { class: 'brand-site', href: teacher ? '#/teacher' : '#/home' }, 'English Fever'), h('a', { class: 'brand-sub', href: teacher ? '#/teacher' : '#/home' }, 'Practice')),
+      h('span', { class: 'brand' }, h('a', { class: 'dot', href: teacher ? '#/teacher' : '#/home', 'aria-label': 'Practice home' }), h('a', { class: 'brand-site', href: teacher ? '#/teacher' : '#/home' }, 'English Fever'), h('a', { class: 'brand-sub', href: teacher ? '#/teacher' : '#/home' }, 'Practice')),
       state.config && state.config.beta ? betaPill() : null,
       nav, h('div', { class: 'spacer' }),
-      dashboardUrl() ? h('a', { class: 'sitelink' + (state.user.guest ? ' sitelink-guest' : ''), target: '_blank', rel: 'noopener', href: state.user.guest ? (state.config.site_url || dashboardUrl()) : dashboardUrl() }, state.user.guest ? 'englishfever.com ↗' : 'My dashboard ↗') : null, chips,
+      dashboardUrl() ? h('a', { class: 'sitelink' + (state.user.guest ? ' sitelink-guest' : ''), target: '_blank', rel: 'noopener', href: state.user.guest ? (state.config.site_url || dashboardUrl()) : dashboardUrl() }, h('span', { class: 'sl-long' }, state.user.guest ? 'englishfever.com ↗' : 'My dashboard ↗'), h('span', { class: 'sl-short', 'aria-hidden': 'true' }, 'Site ↗')) : null, chips,
       h('a', { class: 'avatar-link', href: '#/profile', 'aria-label': 'Your profile' }, UI.avatar(state.user.avatar, state.user.nickname, 32))));
     chrome.replaceChildren(bar, tabs);
     renderChips();
@@ -1002,6 +1005,7 @@
       var d = r[0], resume = r[1].resume, adv = r[2] || {};
       var started = d.totals.answers > 0;
       var rep = d.placement && d.placement.report;
+      if (started || resume) { homeMain(d, resume, adv); return; }   // the new Home (teacher, 15 December); the first visit stays as it was
       var nodes = [];
       if (state.welcome) {
         var wl = state.welcome;
@@ -1083,6 +1087,75 @@
     }).catch(fail);
   }
 
+  /** The new Home (teacher, 15 December, stage 2): a greeting, one big round button and under it the topic it starts.
+   *  The button chooses: an unfinished practice first; then, once a day, Second Chance when 3 or more mistakes wait;
+   *  otherwise the recommended step of My learning path (the server makes every other one a review); without a path, Surprise me.
+   *  Everything that was on Home before is on Practice now, as it was. In December an Advent bar opens the whole calendar. */
+  function homeMain(d, resume, adv) {
+    var name = state.user.nickname, wl = state.welcome;
+    var greet = wl ? 'Your account is ready, ' + name : (resume ? 'Welcome back, ' + name : 'Good to see you, ' + name);
+    if (wl) { state.welcome = null; setTimeout(function () { UI.toast('Guest results moved over: ' + wl.answers + ' questions, ' + wl.xp + ' XP.'); }, 400); }
+    var label = h('span', null, resume ? 'Continue' : 'Keep going');
+    var ring = h('button', { type: 'button', class: 'home-ring' }, h('span', { class: 'home-ring-in' }, label, icon('arrow')));
+    var topic = h('p', { class: 'home-topic' }, ' ');
+    var go = null;
+    function busy(on) { ring.disabled = on; ring.setAttribute('aria-busy', on ? 'true' : 'false'); }
+    function startPath() {
+      busy(true);
+      api('path').then(function (p) {
+        var st = p.placed !== null && p.steps.find(function (x) { return x.id === p.current; });
+        if (st) { track('home_go', 'path'); startPathStep(ring, st, true); }
+        else surprise();
+      }).catch(surprise);
+    }
+    function surprise() {
+      busy(true); track('home_go', 'surprise');
+      api('session/start', { mode: 'smart', length: 12, source: 'surprise' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+        .catch(function (e) { busy(false); UI.toast(e.message); });
+    }
+    var today = new Date().toDateString(), cb = d.comeback || { open: 0, review: 0 }, scDone = false;
+    try { scDone = localStorage.getItem('ef_home_sc') === today; } catch (e) {}
+    if (resume) {
+      var sk = resume.session.skills, s0 = Array.isArray(sk) && sk.length === 1 ? skillById(sk[0]) : null;
+      topic.textContent = resume.session.mode === 'placement' ? 'Level test' : (resume.session.comeback ? 'Second Chance' : (s0 ? s0.label.replace(/\s*[(:].*$/, '') : 'Mixed practice'));
+      var ps = null; try { ps = JSON.parse(localStorage.getItem('ef_pathstep') || 'null'); } catch (e) {}
+      if (ps && ps.sid === resume.session.id) api('path').then(function (p) {   // a path step: its name, as on the path
+        var st = (p.steps || []).find(function (x) { return x.id === ps.step; }); if (st) topic.textContent = st.label;
+      }).catch(function () {});
+      go = function () { track('home_go', 'resume'); state.sess = newSess(resume.session, resume.item); location.hash = '#/session'; };
+    } else if (!scDone && (cb.open || 0) + (cb.review || 0) >= 3) {
+      topic.textContent = 'Second Chance';
+      go = function () {
+        busy(true);
+        try { localStorage.setItem('ef_home_sc', today); } catch (e) {}
+        api('session/start', { mode: 'comeback', source: 'second_chance' }).then(function (r) { track('home_go', 'second_chance'); state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+          .catch(startPath);   // only today's mistakes, which come back tomorrow: the path step instead
+      };
+    } else {
+      go = startPath;
+      api('path').then(function (p) {
+        var st = p.placed !== null && p.steps.find(function (x) { return x.id === p.current; });
+        topic.textContent = st ? st.label : 'Mixed practice';
+      }).catch(function () { topic.textContent = 'Mixed practice'; });
+    }
+    ring.addEventListener('click', function () { if (!ring.disabled) go(); });
+    var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic)];
+    if (adv.advent) nodes.push(adventPeek(adv.advent));
+    show(h('div', { class: 'home home-new' }, nodes));
+    if (state.goAdvent && adv.advent) { state.goAdvent = false; openAdvent(adv.advent); }
+    if (!resume && !wl) welcomeBack(d);
+  }
+  /** December: a green bar at the bottom of Home; it opens the Advent calendar as it is, in a sheet (teacher, 15 December). */
+  function adventPeek(a) {
+    var door = a.today || (a.doors.filter(function (x) { return x.need !== null; }).pop() || {}).day;
+    return h('button', { type: 'button', class: 'adv-peek', onclick: function () { track('advent_peek'); openAdvent(state.advent || a); } },
+      h('span', null, '🎄 Advent calendar'), h('span', { class: 'adv-peek-door' }, door ? 'Door ' + door : '', icon('arrow')));
+  }
+  function openAdvent(a) {
+    var m = UI.modal(h('div', { class: 'adv-sheet' }, adventCard(a)));
+    m.el.classList.add('modal-sheet');
+    closeX(m);
+  }
   /** The main card (teacher, 12 December): "Your next step", the topic of the recommended path step, a ring "Step N of M"
    *  for the learner's level, the Practise now button and a small "or choose a topic". Without a path: Ready to practise? */
   function heroPath(btn) {
@@ -1910,10 +1983,47 @@
       }).catch(function (e) { startBtn.disabled = false; startBtn.removeAttribute('aria-busy'); redraw(); err.replaceChildren(h('div', { class: 'err', role: 'alert' }, e.message)); });
     });
     redraw();
-    show(h('div', { class: 'sess' }, h('div', { class: 'card' },
-      // title, topic search, Surprise me in one row; Second Chance only on Home (teacher, 10 December)
+    var learner = state.user.role !== 'teacher', started = d.totals && d.totals.answers > 0;
+    var above = learner && started ? homeCardsAbove(d) : [], below = learner && started ? homeCardsBelow(d) : [];
+    show(h('div', { class: 'sess' }, above, h('div', { class: 'card' },
+      // title, topic search, Surprise me in one row (teacher, 10 December)
       h('div', { class: 'row practice-head' }, h('h1', { style: 'margin:0' }, 'Practice'), h('div', { class: 'search-wrap' }, icon('search'), search), surpriseButton('btn small fn-surprise')),
-      holder, err, bar)));
+      holder, err, bar), below));
+  }
+  /** What was on Home until 15 December comes to Practice as it was (teacher, stage 2): above the topics what starts a practice,
+   *  below them the learner's level, the tip, the install card, This week and the earlier practices. */
+  function homeCardsAbove(d) {
+    var out = [], rep = d.placement && d.placement.report;
+    var dn = pathDoneNote(); if (dn) out.push(dn);
+    var pst = d.placement_status;
+    if (pst && pst.has && pst.old) out.push(h('div', { class: 'card pad-s row between', style: 'margin-bottom:16px' },
+      h('div', null, h('b', { style: 'color:var(--text)' }, 'Check your level again'),
+        h('div', { class: 'small muted' }, 'The level test is more accurate now. About 10 minutes, new questions.')),
+      h('a', { class: 'btn small', href: '#/placement', onclick: function () { track('retake', 'practice'); } }, 'Take the test')));
+    var cb = d.comeback || { open: 0, fixed: 0 };
+    if (cb.open > 0 || cb.review > 0) {
+      var n = Math.min(10, cb.open + (cb.review || 0));
+      out.push(h('div', { class: 'card pad-s fn-chance sc-home', style: 'margin-bottom:16px' },
+        h('div', { class: 'row', style: 'flex-wrap:nowrap;gap:14px' },
+          h('div', { class: 'sc-n', 'aria-hidden': 'true' }, String(cb.open || cb.review)),
+          h('div', { style: 'flex:1' }, h('b', { style: 'color:var(--text)' }, 'Second Chance'),
+            h('div', { class: 'small muted' }, (cb.open ? plural(cb.open, 'mistake', 'mistakes') + ' to fix' : plural(cb.review, 'earlier mistake', 'earlier mistakes') + ' to check again') + ' · ' + chanceLength(n))),
+          comebackButton('btn small fn-chance', 'Start'))));
+    }
+    out.push(pathCard());
+    return out;
+  }
+  function homeCardsBelow(d) {
+    var out = [], rep = d.placement && d.placement.report;
+    var ls = levelScale(learnerLevel(d), rep); if (ls) out.push(h('div', { class: 'card pad-s', style: 'margin:16px 0' }, ls));
+    var tip = h('div');
+    api('advent').then(function (a) { if (a && a.tip && !(a.advent && a.advent.today)) tip.replaceChildren(tipCard(a.tip)); }).catch(function () {});
+    out.push(tip);
+    var gb = state.user.guest ? guestBanner() : null; if (gb) out.push(gb);
+    var ic = installCard(false); if (ic) out.push(ic);
+    var tw = thisWeekCard(d); if (tw) out.push(tw);
+    out.push(recentCard(d, true));
+    return out;
   }
 
   // ───────── session ─────────
@@ -2106,8 +2216,15 @@
       if (cmp) fb.appendChild(h('div', { class: 'compare' },
         h('div', { class: 'cmp-row' }, h('span', { class: 'cmp-mark bad', 'aria-hidden': 'true' }, '✗'), h('span', { class: 'sr' }, lv ? 'Tava atbilde: ' : 'Your answer: '), h('span', null, cmp[0])),
         h('div', { class: 'cmp-row' }, h('span', { class: 'cmp-mark good', 'aria-hidden': 'true' }, '✓'), h('span', { class: 'sr' }, lv ? 'Pareizi: ' : 'Correct: '), h('span', null, cmp[1]))));
-      if (!good && !res.skipped && it.kind === 'mcq' && chosen) fb.appendChild(h('p', null, h('b', null, lv ? 'Tu izvēlējies: ' : 'You chose: '), h('span', { class: 'mine' }, chosen)));
-      if (!good && !res.skipped && (it.kind === 'gap' || (it.kind === 'text' && !cmp))) {
+      // the whole sentence with the right words in it, every time (teacher, 14 December, from learner feedback): a gap or a one-gap
+      // choice task showed only the missing word; now the learner reads the full correct sentence, and after a mistake their own above it
+      var fullOk = (it.kind === 'gap' || it.kind === 'mcq') && typeof res.show === 'string' && res.show ? fillBlanks(it.q, splitAns(res.show), 'ins') : null;
+      var fullMine = fullOk && !good && !res.skipped ? fillBlanks(it.q, it.kind === 'gap' ? (Array.isArray(ans) ? ans : [ans]) : splitAns(chosen || ''), 'del') : null;
+      if (fullOk) fb.appendChild(h('div', { class: 'compare full-sentence' },
+        fullMine ? h('div', { class: 'cmp-row' }, h('span', { class: 'cmp-mark bad', 'aria-hidden': 'true' }, '✗'), h('span', { class: 'sr' }, lv ? 'Tava atbilde: ' : 'Your answer: '), h('span', null, fullMine)) : null,
+        h('div', { class: 'cmp-row' }, h('span', { class: 'cmp-mark good', 'aria-hidden': 'true' }, '✓'), h('span', { class: 'sr' }, lv ? 'Pareizi: ' : 'Correct: '), h('span', null, fullOk))));
+      if (!fullOk && !good && !res.skipped && it.kind === 'mcq' && chosen) fb.appendChild(h('p', null, h('b', null, lv ? 'Tu izvēlējies: ' : 'You chose: '), h('span', { class: 'mine' }, chosen)));
+      if (!good && !res.skipped && ((it.kind === 'gap' && !fullMine) || (it.kind === 'text' && !cmp))) {
         var given = Array.isArray(ans) ? ans.join(' / ') : ans;
         fb.appendChild(h('p', null, h('b', null, lv ? 'Tu uzrakstīji: ' : 'You wrote: '), h('span', { class: 'mine' }, given)));
       }
@@ -2126,7 +2243,7 @@
         if (it.kind === 'match') {
           if (!good && res.pairs) fb.appendChild(h('div', { class: 'ans' }, h('b', null, lv ? 'Pareizi: ' : 'Correct pairs: '),
             h('ul', { class: 'pairs' }, res.pairs.map(function (p) { return h('li', null, p[0], ' → ', h('b', null, p[1])); }))));
-        } else if ((!good || it.kind !== 'mcq') && !cmp && !(good && (it.kind === 'gap' || it.kind === 'text') && String(Array.isArray(ans) ? ans.join(' / ') : ans).trim().toLowerCase() === String(res.show).trim().toLowerCase())) {
+        } else if ((!good || it.kind !== 'mcq') && !cmp && !(fullOk && !(good && it.kind === 'gap')) && !(good && (it.kind === 'gap' || it.kind === 'text') && String(Array.isArray(ans) ? ans.join(' / ') : ans).trim().toLowerCase() === String(res.show).trim().toLowerCase())) {
           var findWrong = it.kind === 'mcq' && /^Which sentence (is NOT correct|has a mistake)\?/.test(it.q || '');   // the answer is the faulty sentence: do not call it "correct"
           fb.appendChild(h('div', { class: 'ans' }, h('b', null, good ? (altWhy || it.kind === 'gap' || it.kind === 'text' ? (lv ? 'Iespējams arī: ' : 'Also possible: ') : (lv ? 'Atbilde: ' : 'Answer: ')) : findWrong ? (lv ? 'Nepareizais teikums: ' : 'The wrong sentence: ') : (lv ? 'Pareizā atbilde: ' : 'Correct answer: ')), good || findWrong ? res.show : h('span', { class: 'right-ans' }, res.show)));
         }
@@ -2282,7 +2399,7 @@
     drawDots(); drawPrev();
     show(h('div', { class: 'sess' + (ses.comeback ? ' mode-chance' : '') },
       h('div', { class: 'sess-top' }, h('span', null, phaseLabel, h('span', { class: 'sr' }, ' · Question ' + (at + 1) + ' of ' + ses.length), reviewing ? ' · looking back' : ''),   // the dots show the count (teacher, 5 November)
-        h('span', { class: 'row', style: 'gap:16px;flex-wrap:nowrap' }, prevSlot, soundButton(), h('button', { class: 'linkbtn small', onclick: function () { stopSession(ses); } }, 'Quit'))),
+        h('span', { class: 'row', style: 'gap:16px;flex-wrap:nowrap' }, prevSlot, soundButton(), h('button', { type: 'button', class: 'quitbtn', 'aria-label': 'Quit', title: 'Quit (your answers are saved)', onclick: function () { stopSession(ses); } }, icon('cross'), h('span', null, 'Quit')))),   // a clear ✕ to stop at any moment (teacher, 14 December, learner feedback)
       h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(ses.length), 'aria-valuenow': String(done) }, h('i', { id: 'prog', style: 'width:' + Math.round(100 * done / ses.length) + '%' })),
       dotsEl,
       h('div', { class: 'card task' },
@@ -2317,6 +2434,25 @@
   }
 
   /** Word-by-word comparison: the words that differ are marked in your answer (red) and in the right one (green). */
+  /** "had / would" → ['had', 'would'] (two gaps); one answer stays whole. */
+  function splitAns(s) { return String(s).split(' / '); }
+  /**
+   * The task sentence with its gaps filled in, the filled words marked (cls 'ins' right, 'del' the learner's), or null when the task
+   * has no gap or the words do not match the gaps. The instruction before the sentence and the hint in brackets at the end go.
+   */
+  function fillBlanks(q, words, cls) {
+    var t = String(q || '').replace(/^(Choose the correct (option|form|word)|Complete( the sentences?)?|Which words fit[^:]*|Use [^:]*|Make a [^:]*|Ask about [^:]*)\s*[:.]\s*/i, '');
+    t = t.replace(/\s*\((?:[^()]*\/[^()]*|[a-z' ]{1,30})\)\s*([.?!]?)\s*$/i, '$1');   // the hint: (not / like), (start)
+    var parts = t.split(/_{2,}/);
+    if (parts.length < 2 || parts.length - 1 !== words.length) return null;
+    var out = [];
+    parts.forEach(function (p, i) {
+      if (p) out.push(UI.rich ? UI.rich(p) : p);
+      if (i < words.length) out.push(h('mark', { class: cls }, String(words[i] || '').trim() || '…'));
+    });
+    return out;
+  }
+
   function wordDiff(a, b) {
     var A = a.trim().split(/\s+/).filter(Boolean), B = b.trim().split(/\s+/).filter(Boolean);
     var n = function (w) { return w.toLowerCase().replace(/[^a-z0-9'’]/g, ''); };

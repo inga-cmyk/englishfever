@@ -1528,3 +1528,6 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .task-rule, .ttile-rule, .rule-q, .stuck-q { background: var(--btn); color: #fff; }
 .task-rule { width: 40px; height: 40px; font-size: 1.3rem; box-shadow: 0 2px 6px rgba(22,107,93,.35); }
 @media (max-width: 600px) { .task-rule { width: 44px; height: 44px; } }
+/* the first visit: the level choices and test lengths not across the whole page, centred (teacher, 15 December) */
+.hero-card.first-visit h2 { text-align: center; }
+.hero-card.first-visit .self-levels, .hero-card.first-visit .test-sizes { max-width: 520px; margin-left: auto; margin-right: auto; }

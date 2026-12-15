@@ -1074,8 +1074,8 @@
               h('div', { class: 'small muted' }, (cb.open ? plural(cb.open, 'mistake', 'mistakes') + ' to fix' : plural(cb.review, 'earlier mistake', 'earlier mistakes') + ' to check again') + ' · ' + chanceLength(n))),
             comebackButton('btn small fn-chance', 'Start'))));
       }
-      if (adv.advent) { var advEl = adventCard(adv.advent); nodes.push(advEl); if (state.goAdvent) { state.goAdvent = false; setTimeout(function () { advEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 200); } }   // December: the Advent calendar under the main card (teacher, 29 November)
-      if (adv.tip && !(adv.advent && adv.advent.today)) nodes.push(tipCard(adv.tip));   // a short tip about learning; in Advent the doors bring the tips
+      if (adv.advent && !first) { var advEl = adventCard(adv.advent); nodes.push(advEl); if (state.goAdvent) { state.goAdvent = false; setTimeout(function () { advEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 200); } }   // December: the Advent calendar under the main card (teacher, 29 November)
+      if (adv.tip && !first && !(adv.advent && adv.advent.today)) nodes.push(tipCard(adv.tip));   // the first visit: only the level choice, no calendar or tip (teacher, 15 December)   // a short tip about learning; in Advent the doors bring the tips
       if (started) nodes.push(pathCard());   // My learning path (teacher, 28 October)
       var gb = state.user.guest ? guestBanner() : null; if (gb) nodes.push(gb);   // Log in / Create account once something is done   // guests: Log in / Create account, side by side under the main things
 

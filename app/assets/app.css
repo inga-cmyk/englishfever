@@ -1524,3 +1524,7 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 /* dark theme: the level choices and test buttons were light boxes with light text (teacher, 15 December) */
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --card: #171515; } }
 :root[data-theme="dark"] { --card: #171515; }
+/* the rule button "?" in a task: brand green like the main buttons, bigger, easy to spot (teacher, 15 December: small and greyish) */
+.task-rule, .ttile-rule, .rule-q, .stuck-q { background: var(--btn); color: #fff; }
+.task-rule { width: 40px; height: 40px; font-size: 1.3rem; box-shadow: 0 2px 6px rgba(22,107,93,.35); }
+@media (max-width: 600px) { .task-rule { width: 44px; height: 44px; } }

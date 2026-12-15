@@ -2681,13 +2681,13 @@
   // ───────── summary ─────────
   function fixNowOffer(s, n) {
     track('fix_now', 'offer');
-    var ok = h('button', { type: 'button', class: 'btn fix-ok' }, 'OK', icon('arrow'));
+    var ok = h('button', { type: 'button', class: 'btn fix-ok' }, 'Fix now', icon('arrow'));
     var later = h('button', { type: 'button', class: 'btn ghost' }, 'Later');
     var m = UI.modal(h('div', { class: 'fixnow' },
       h('div', { class: 'fixnow-ic', 'aria-hidden': 'true' }, icon('refresh')),
       h('h2', null, "Let's fix these right away"),
       h('p', null, (n === 1 ? 'You made 1 mistake.' : 'You made ' + n + ' mistakes.') + ' Try similar questions now: ', h('b', null, '+5 XP'), ' for each one you fix.'),
-      h('div', { class: 'row fixnow-btns' }, ok, later)));
+      h('div', { class: 'row fixnow-btns' }, later, ok)));   // Later on the left like Skip, the forward button on the right (teacher, 15 December)
     later.addEventListener('click', function () { track('fix_now', 'later'); m.close(); });
     ok.addEventListener('click', function () {
       ok.disabled = true; track('fix_now', 'ok');

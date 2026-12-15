@@ -1104,8 +1104,8 @@
     function startPath() {
       busy(true);
       api('path').then(function (p) {
-        var st = p.placed !== null && p.steps.find(function (x) { return x.id === p.current; });
-        if (st) { track('home_go', 'path'); startPathStep(ring, st, true); }
+        var st = p.placed !== null && nextStep(p);
+        if (st) { track('home_go', 'path'); startPathStep(ring, st, st.id === p.current); }
         else surprise();
       }).catch(surprise);
     }
@@ -1135,7 +1135,8 @@
     } else {
       go = startPath;
       api('path').then(function (p) {
-        var st = p.placed !== null && p.steps.find(function (x) { return x.id === p.current; });
+        var st = p.placed !== null && nextStep(p);
+        if (st && st.id !== p.current) p.review = null;   // the step after one practised today: that step itself, no review
         // every other time the recommended training reviews earlier steps (server, reviewPlan): name what really comes (teacher, 15 December)
         var rv = st && Array.isArray(p.review) ? p.steps.filter(function (x) { return p.review.indexOf(x.id) >= 0; }).map(function (x) { return x.label; }) : [];
         topic.textContent = rv.length ? 'Review: ' + (rv.length > 1 ? rv.slice(0, -1).join(', ') + ' and ' + rv[rv.length - 1] : rv[0]) : (st ? st.label : 'Mixed practice');
@@ -2735,6 +2736,14 @@
         h('div', null, h('b', { class: 'cal-title' }, (al.today ? "Today's door" : 'Door ' + al.day) + ': almost there'),
           h('div', { class: 'small cal-line' }, alLine)), more)));
     }
+    // every door up to today is already open or unlocked: this practice could not open one, so say why (teacher, 15 December)
+    if (!unlockedNow.length && !s.advent_door && s.advent_left && s.advent_left.all_done) {
+      var wt = s.advent_left.waiting || [];
+      var wtBtn = wt.length ? h('button', { type: 'button', class: 'btn small', style: 'white-space:nowrap', onclick: function () { state.goAdvent = true; location.hash = '#/home'; } }, 'Open calendar') : null;
+      advNodes.push(h('div', { class: 'card pad-s cal-card', style: 'margin-bottom:16px' }, h('div', { class: 'row between', style: 'flex-wrap:nowrap;gap:12px' },
+        h('div', null, h('b', { class: 'cal-title' }, wt.length ? (wt.length === 1 ? 'Door ' + wt[0] + ' is waiting for you' : 'Doors ' + wt.join(', ') + ' are waiting for you') : 'All doors up to today are open'),
+          h('div', { class: 'small cal-line' }, wt.length ? (wt.length === 1 ? 'You unlocked it earlier. Open it in the Advent calendar.' : 'You unlocked them earlier. Open them in the Advent calendar.') : (s.advent_left.last ? 'You opened the whole calendar. Well done!' : 'A new door opens tomorrow.'))), wtBtn)));
+    }
     if (unlockedNow.length) {
       var days = unlockedNow.map(function (d) { return d.day; });
       var doorWord = days.length === 1 ? 'door ' + days[0] : 'doors ' + days.join(' and ');
@@ -2804,7 +2813,8 @@
         h('div', null, h('div', { class: 'big' }, s.accuracy + '%'), h('div', { class: 'muted small' }, 'accuracy')))));
     var ps = s.pathStep;
     if (!ps) try { var q = JSON.parse(localStorage.getItem('ef_pathstep') || 'null'); if (q && q.sid == s.session_id) ps = q.step; } catch (e) {}
-    state.lastPathStep = ps || null;   // Home shows "Step N done! Next: …" once (teacher, 12 December)
+    state.lastPathStep = ps || null;
+    if (ps && s.n >= 5) markDoneToday(ps);   // Home then offers the next step, as "Next topic" below does (teacher, 15 December)   // Home shows "Step N done! Next: …" once (teacher, 12 December)
     // the wrong answers of this practice, to look at again (teacher's tester, 3 December)
     var wl = s.wrong_list || [];
     if (wl.length) {
@@ -2839,6 +2849,20 @@
 
   /** What next after a practice (teacher, 3 November): one topic under 75% → Try again (same level); one topic at 75%+ → Try harder
       (the next level of that topic, if it has tasks) or Next topic; a mixed session → Next topic only. Next topic = My learning path. */
+  /** Steps practised today (a step session to the end), so Home and the summary agree on what comes next (teacher, 15 December). */
+  function doneToday() {
+    try { var v = JSON.parse(localStorage.getItem('ef_donesteps') || 'null'); return v && v.day === new Date().toDateString() ? v.ids : []; } catch (e) { return []; }
+  }
+  function markDoneToday(id) {
+    try { var ids = doneToday(); if (ids.indexOf(id) < 0) ids.push(id); localStorage.setItem('ef_donesteps', JSON.stringify({ day: new Date().toDateString(), ids: ids })); } catch (e) {}
+  }
+  /** The step to offer: the recommended one, or, if it was practised today, the next open one after it (as "Next topic" in the summary). */
+  function nextStep(p, also) {
+    var steps = p.steps || [], skip = doneToday().concat(also ? [also] : []);
+    var st = steps.find(function (x) { return x.id === p.current; });
+    if (st && skip.indexOf(st.id) >= 0) st = steps.slice(steps.indexOf(st) + 1).find(function (x) { return !x.done && x.status !== 'likely' && skip.indexOf(x.id) < 0; }) || st;
+    return st || null;
+  }
   function nextActions(s, doneStep) {
     var card = h('div', { class: 'card next-act', style: 'margin-bottom:16px' }, h('h2', null, 'What next?'));
     var one = (s.skills || []).length === 1 ? s.skills[0] : null, sk = one ? skillById(one) : null;
@@ -2867,6 +2891,7 @@
       var ids = p.steps.map(function (x) { return x.id; });
       var nx = p.steps.find(function (x) { return x.id === p.current; });
       if (nx && nx.id === doneStep) nx = p.steps.slice(ids.indexOf(doneStep) + 1).find(function (x) { return !x.done && x.status !== 'likely'; }) || null;
+      else if (nx) nx = nextStep(p, doneStep);   // the same choice Home makes
       if (!nx) { if (btns.length === 1) card.remove(); return; }
       var b = h('button', { type: 'button', class: btns.length > 1 ? 'btn ghost' : 'btn' }, 'Next topic: ' + nx.label, icon('arrow'));
       b.addEventListener('click', function () { track('next', 'topic'); startPathStep(b, nx); });

@@ -126,8 +126,13 @@ final class Advent
     {
         $s = self::season(self::today());
         if (!$s) return null;
-        $day = self::nextDoor($s, self::opened($uid, $s['year']), self::unlocked($uid, $s['year']));
-        if ($day === null) return null;
+        $opened = self::opened($uid, $s['year']);
+        $day = self::nextDoor($s, $opened, self::unlocked($uid, $s['year']));
+        if ($day === null) {
+            // every door up to today is open or unlocked, so this practice could not open one: say so, or the learner thinks it broke (teacher, 15 December)
+            $waiting = array_values(array_filter(self::unlocked($uid, $s['year']), fn($d) => !isset($opened[$d])));
+            return ['all_done' => true, 'waiting' => $waiting, 'last' => $s['day'] >= 24];
+        }
         [$n, $c, $need] = self::pool($uid, $s['year']);
         return ['day' => $day, 'today' => $day === min($s['day'], 24), 'answers' => $n, 'correct' => $c, 'need' => $need, 'pass' => self::TASK_PASS, 'len' => self::TASK_LEN];
     }

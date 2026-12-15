@@ -1297,7 +1297,12 @@
     function sizes(pulse) { return h('div', { class: 'test-sizes' }, size('ts-quick', 'Quick', '5 min', 12), size('ts-medium' + (pulse ? ' pulse' : ''), 'Medium', '10 min', 24), size('ts-full', 'Full', '18 min', 40)); }
     if (!known) {
       var later = h('button', { type: 'button', class: 'skip-test' }, 'Skip the test');
-      later.addEventListener('click', function () { later.disabled = true; startDiagnostic(later); });   // "I don't know" and no test: the diagnostic test without typing (teacher, 1 December)
+      // Skip the test = no test at all (teacher, 15 December: it started the 24-question test): a short mixed practice instead
+      later.addEventListener('click', function () {
+        later.disabled = true; track('skip_test');
+        api('session/start', { mode: 'smart', length: 10, source: 'surprise' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+          .catch(function (e) { later.disabled = false; UI.toast(e.message); });
+      });
       return [h('h2', null, 'Take the level test?'), sizes(true), later];
     }
     // a level of their own: two clear choices, and each button says what it starts (teacher's tester, 3 December: "Skip the test"
@@ -1845,7 +1850,11 @@
    *  no "Test version" pill. The app's own home is the Home tab. Without a website address the logo leads to Home. */
   function siteLogo(teacher) {
     var url = state.user.guest ? ((state.config && state.config.site_url) || dashboardUrl()) : dashboardUrl();
-    var img = h('img', { class: 'site-logo', src: (state.config && state.config.site_logo) || 'https://englishfever.com/wp-content/uploads/2026/07/FeverLogoDarkTransparent-207x50.png', alt: 'English Fever', width: '207', height: '50' });
+    // the logo files are copies in assets/ (the WordPress file by its address showed as a broken image, 15 December): dark logo on the
+    // light theme, gold logo on the dark theme; if a file is missing, the words "English Fever" take its place, never a broken icon
+    var fall = function (e) { var a = e.target.parentNode; if (a && !a.querySelector('.site-name')) { a.querySelectorAll('img').forEach(function (i) { i.remove(); }); a.insertBefore(h('span', { class: 'site-name' }, 'English Fever'), a.firstChild); } };
+    var img = [h('img', { class: 'site-logo logo-on-light', src: (state.config && state.config.site_logo) || 'assets/site-logo-dark.png', alt: 'English Fever', width: '207', height: '50', onerror: fall }),
+      h('img', { class: 'site-logo logo-on-dark', src: 'assets/site-logo-gold.png', alt: '', width: '206', height: '50', onerror: fall })];
     if (!url) return h('a', { class: 'brand brand-logo', href: teacher ? '#/teacher' : '#/home' }, img);
     return h('a', { class: 'brand brand-logo', href: url, target: '_blank', rel: 'noopener', title: state.user.guest ? 'englishfever.com (opens in a new tab)' : 'My dashboard on englishfever.com (opens in a new tab)' },
       img, h('span', { class: 'site-arrow', 'aria-hidden': 'true' }, '↗'));

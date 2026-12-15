@@ -399,7 +399,7 @@
     var guestLink = cfg.register_url ? registerLink('lp-link', 'Or create a free account') : null;
 
     show(h('div', { class: 'lp' },
-      h('div', { class: 'lp-top' }, h('span', { class: 'lp-brand' }, 'englishfever'), cfg.beta ? h('span', { class: 'lp-beta' }, 'Beta') : null, h('span', { class: 'spacer' }), loginBtn),
+      h('div', { class: 'lp-top' }, h('span', { class: 'lp-brand' }, 'englishfever'),   // no Beta label (teacher, 15 December) h('span', { class: 'spacer' }), loginBtn),
       h('section', { class: 'lp-band lp-hero' },
         h('p', { class: 'lp-eyebrow' }, 'English grammar · A2–C1'),
         h('h1', null, 'I didn’t use to ', h('span', { class: 'lp-acc' }, 'understand grammar.')),

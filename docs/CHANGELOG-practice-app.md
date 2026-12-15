@@ -2,6 +2,18 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Version 2026-12-15 16:43 (15 December, ready, not uploaded yet)
+
+Small zip `zip/practice-changed-2026-12-15-1643.zip` (5 files: `assets/app.css`, `assets/app.js`, `index.html`, `card.html`, `src/version.php`) on top of what is live (2026-12-15 09:01):
+- Home on a phone: the Advent bar sits whole just above the tab bar on every phone (it hung too low behind the browser bar; teacher, 15 December); the ring gets smaller on short screens.
+- The calendar classes no longer start with `adv-` (ad blockers hid `.adv-peek` / `.adv-pics`): now `cal-peek`, `cal-pics`, `cal-pic`, `cal-sheet`.
+- The top bar fits narrow phones (a guest's bar was 6-30 px wider than the screen); the TEST pill is hidden under 400 px.
+Research data: no effect.
+
+## Live: version 2026-12-15 09:01 (put in by a session outside the project; brought into git on 15 December, commit 19bc9a9)
+
+The new Home (greeting, one round button, Advent bar), the old Home cards moved to Practice, tab icons without words, the 14 December learner feedback round (dark Check, Quit with a cross, the whole sentence after an answer, the website link, Second Chance order: mistakes met least first and new sentences first). It went live without a push; the files were read back from the server (app.js, app.css, tour.js match the live sha256, PHP files byte for byte). `dist/DEPLOYED.json` still describes 12 December.
+
 ## Live: version 2026-12-12 19:34 (12 December, put in by the agent on Inga's request)
 
 Zip `practice-app-update_16.zip` (commit `fe6b86a`): 30 files, all through her browser: 27 from GitHub, checked by sha256; `card.html`, `index.html`, `src/version.php` from the zip (the Hostinger connector was signed out). `installed.php` (metadata) not uploaded. All assets answer 200, `api.php?r=config` shows 19:34. **Inga: Prepared questions → Add all → Approve all** (new `each-every-move-1.csv`, changed drafts).

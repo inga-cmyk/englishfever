@@ -2,6 +2,11 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## 2026-12-15 21:55 (live)
+- First visit: calm Home with "Start practice"; level question and test offer only after it, in a sheet; "Practise without a test" starts the first step. Quick/Medium/Full minutes no longer glued.
+- Home links "Choose a topic" and "Grammar rules" on every visit.
+- Tour: tips anchored to the new Home (big button, Grammar rules link); compact card, never full width; steps whose button is missing go on.
+
 ## Live: version 2026-12-15 19:42 (15 December, on Inga's OK)
 
 First visit (no answers yet): Home shows only the level choice / test offer, no Advent calendar or tip; the calendar comes on the new Home after the first practice (e.g. after Skip the test). Level and test buttons 520 px wide, centred, title centred. app.js + app.css, sha256 checked.

@@ -721,9 +721,9 @@
     '<path d="M44 44l3-4 2 4-2 2z M14 45l2-3 2 3-2 1z" fill="' + AGR + '"/>';
   /** Small labelled pictures under a door's text (day 12: wreath, stocking, tinsel), so the words can be guessed. */
   function advPics(pics, lvOn) {
-    return h('div', { class: 'adv-pics' }, pics.map(function (x) {
+    return h('div', { class: 'cal-pics' }, pics.map(function (x) {
       var svg = advArt(x[0]); svg.setAttribute('width', '64'); svg.setAttribute('height', '64');
-      return h('figure', { class: 'adv-pic' }, svg, h('figcaption', null, h('b', null, x[1]), lvOn && x[2] ? h('span', null, x[2]) : null));
+      return h('figure', { class: 'cal-pic' }, svg, h('figcaption', null, h('b', null, x[1]), lvOn && x[2] ? h('span', null, x[2]) : null));
     }));
   }
   function advArt(name) {
@@ -1148,11 +1148,11 @@
   /** December: a green bar at the bottom of Home; it opens the Advent calendar as it is, in a sheet (teacher, 15 December). */
   function adventPeek(a) {
     var door = a.today || (a.doors.filter(function (x) { return x.need !== null; }).pop() || {}).day;
-    return h('button', { type: 'button', class: 'adv-peek', onclick: function () { track('advent_peek'); openAdvent(state.advent || a); } },
-      h('span', null, '🎄 Advent calendar'), h('span', { class: 'adv-peek-door' }, door ? 'Door ' + door : '', icon('arrow')));
+    return h('button', { type: 'button', class: 'cal-peek', onclick: function () { track('advent_peek'); openAdvent(state.advent || a); } },
+      h('span', null, '🎄 Advent calendar'), h('span', { class: 'cal-peek-door' }, door ? 'Door ' + door : '', icon('arrow')));
   }
   function openAdvent(a) {
-    var m = UI.modal(h('div', { class: 'adv-sheet' }, adventCard(a)));
+    var m = UI.modal(h('div', { class: 'cal-sheet' }, adventCard(a)));
     m.el.classList.add('modal-sheet');
     closeX(m);
   }

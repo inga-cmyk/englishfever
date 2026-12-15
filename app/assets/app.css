@@ -1415,14 +1415,14 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .start-own, .test-sizes > .test-size.ts-quick:only-child, .hero-card .test-sizes > button.test-size { justify-content: center; text-align: center; }
 .hero-card .test-sizes .test-size:not(.ts-medium):not(.ts-full), .hero-card .test-sizes .start-own { justify-content: center; text-align: center; }
 .hero-card .test-sizes .test-size:hover:not([disabled]), .hero-card .self-lv:hover { border-color: var(--btn); box-shadow: 0 8px 20px rgba(22,107,93,.28); }
-.adv-pics { display: flex; justify-content: space-around; gap: 10px; margin: 12px 0 4px; }
-.adv-pic { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
-.adv-pic svg { background: var(--sel-bg); border-radius: 14px; padding: 6px; }
-.adv-pic figcaption { display: flex; flex-direction: column; font-size: .92rem; line-height: 1.25; }
-.adv-pic figcaption span { color: var(--text-soft); font-size: .84rem; }
-.adv-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); }
-.adv-pic figcaption { font-size: .86rem; overflow-wrap: anywhere; }
-.adv-pic figcaption span { font-size: .78rem; }
+.cal-pics { display: flex; justify-content: space-around; gap: 10px; margin: 12px 0 4px; }
+.cal-pic { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.cal-pic svg { background: var(--sel-bg); border-radius: 14px; padding: 6px; }
+.cal-pic figcaption { display: flex; flex-direction: column; font-size: .92rem; line-height: 1.25; }
+.cal-pic figcaption span { color: var(--text-soft); font-size: .84rem; }
+.cal-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); }
+.cal-pic figcaption { font-size: .86rem; overflow-wrap: anywhere; }
+.cal-pic figcaption span { font-size: .78rem; }
 
 /* ───── 14 December: learner feedback round ───── */
 /* Check: dark, calm; green stays for "right", red for mistakes (teacher, 14 December, option A) */
@@ -1473,14 +1473,35 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 :root[data-theme="dark"] .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); }
 @media (prefers-reduced-motion: reduce) { .home-ring::before { animation: none; } }
 /* December: the Advent bar at the bottom of Home opens the calendar, as it is, in a sheet */
-.adv-peek { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 56px; padding: 12px 18px; border: 1px solid #C9A85E; position: relative; overflow: hidden;
+.cal-peek { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 56px; padding: 12px 18px; border: 1px solid #C9A85E; position: relative; overflow: hidden;
   border-radius: 18px; background: linear-gradient(135deg, #E9D08E, #DEC17A 60%, #C9A85E); color: #141212; font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; }
-.adv-peek::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: repeating-linear-gradient(90deg, #D7263D 0 18px, #F2C14E 18px 36px, #3FA34D 36px 54px, #2E86DE 54px 72px); }
-.adv-peek-door { display: inline-flex; align-items: center; gap: 6px; }
-.adv-peek svg { width: 20px; height: 20px; }
+.cal-peek::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: repeating-linear-gradient(90deg, #D7263D 0 18px, #F2C14E 18px 36px, #3FA34D 36px 54px, #2E86DE 54px 72px); }
+.cal-peek-door { display: inline-flex; align-items: center; gap: 6px; }
+.cal-peek svg { width: 20px; height: 20px; }
 .modal.modal-sheet { padding: 44px 12px 12px; }
 .modal-sheet .cal-card { margin: 0; }
 /* the tabs on a phone: icons only (teacher, 15 December) */
 .tabbar .tab-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .tabbar a { position: relative; justify-content: center; min-height: 56px; }
 .tabbar a svg { width: 26px; height: 26px; }
+/* the Advent bar on a phone: always whole above the tab bar, never under it or the browser's own bar (teacher, 15 December).
+   100vh on a phone counts the space behind the browser's address bar, so a bar pinned to the bottom of 100vh could sit too low;
+   a fixed bar sits just above the tab bar on every phone, and the ring gets smaller on short screens so nothing hides behind it */
+@media (max-width: 720px) {
+  .home-new { min-height: calc(100vh - 250px); min-height: calc(100dvh - 250px); padding-bottom: 76px; }
+  .home-min { padding: 8px 0 16px; }
+  .home-hi { margin-bottom: 24px; }
+  .home-ring { width: min(200px, 30vh); height: min(200px, 30vh); width: min(200px, 30dvh); height: min(200px, 30dvh); }
+  .home-topic { margin-top: 18px; }
+  .home-new .cal-peek { position: fixed; left: 16px; right: 16px; width: auto; bottom: calc(66px + env(safe-area-inset-bottom)); z-index: 25;
+    box-shadow: 0 6px 18px rgba(20,18,18,.18); }
+}
+/* a narrow phone: the top bar fits the screen (a guest has one chip more; it was 10-30 px wider than an iPhone and the page slid sideways) */
+@media (max-width: 420px) {
+  .topbar-in { gap: 6px; padding: 0 10px; }
+  .chips { gap: 5px; }
+  .chip-top { padding: 4px 7px; gap: 4px; }
+  .brand { font-size: .9rem; gap: 6px; }
+}
+@media (max-width: 400px) { .topbar .betapill { display: none; } .chip-top.bell { margin-right: 4px; } }
+@media (max-width: 340px) { .brand { font-size: .8rem; } .chip-top { padding: 3px 5px; font-size: .78rem; } }

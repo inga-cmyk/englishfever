@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-15 17:09 (15 December, put in by the agent on Inga's request)
+
+Home: when the recommended training is the review half (every other time, Path::reviewPlan), the line under the round button names the review ("Review: Present simple, Present continuous and ..."), not the next step; a review no longer leaves "Step N done" on Home. Teacher, 15 December: the label said Present simple or continuous, the practice had other topics. 5 files by in-place edits through the Hostinger connector (api.php, app.js, index.html, card.html, version.php), sha256 checked on the server. Research data: no effect (`path` answer gets `review`, `session/start` gets `review: true` for a review).
+
 ## Live: version 2026-12-15 16:43 (15 December, put in by the agent on Inga's request)
 
 Put in with the Hostinger connector (in-place edits of app.js, app.css, index.html, card.html, version.php; sha256 of all five checked on the server against the package). The stray `practice-app-update 17.zip` in public_html deleted on her request.

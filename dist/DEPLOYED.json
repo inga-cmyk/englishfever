@@ -1,11 +1,11 @@
 {
 "files": {
 ".htaccess": "c11ef2de2155c1994070346048841ef47f15ece3a3a103ccbd8ec62590097b7c",
-"api.php": "7afb1de1b2f99d6d52eba7f50ae88b3abadc6dbe6cba3d39af5e17af30a47c56",
+"api.php": "9582c1c5463ed6eaba52168f694dc4eae42c12ff6670004bd9ff319f0afab6c9",
 "assets/.htaccess": "1623b99a2516d083f5a65dc682d46a103bb2e31eb2b82fb29e2a1875eaa4af2a",
 "assets/advent-text.json": "63a832dab0bed90760fc6e594c6cd37bd0f9db0ceb0d51351a4012dd2fcca818",
 "assets/app.css": "b4447b9e9be69f1f431b18774746dc36aedc9fd7181c6e8277ed1a65c2b53287",
-"assets/app.js": "62991d1af52bd33ba02dda57a04e18c1a645de7cc32be3764644a902455c7341",
+"assets/app.js": "d52f57216398a443b82e76144383891304967c76138b1777680e4cd22ebdbddf",
 "assets/cast.js": "c50f109f2158d1663bbb8c413172ed9f3fd1a86c79bd145ac28af5df73a5ef88",
 "assets/dnd.js": "c6e25734b1a60d569712bb8c156e1670ccff45831ae981e4c3207794c5fc5ece",
 "assets/sound.js": "0b6c58a1f8d63eab7871f7eecc52a80aee7608fe3db1f22c12c9d3e33a98c97e",
@@ -13,7 +13,7 @@
 "assets/ui.js": "3f702baf3b2f11a434f739414a0b63551785e9c2fd108fc1eedbd562f5305c2b",
 "bin/.htaccess": "1022bad15b8aa0499bf6e8ee661c5ae213d273d44da556df97512cd4c768da40",
 "bin/sync-wp.php": "683d02181e0ed7555792fd918133953cff35edf92a30ec9e327c3e26925d1934",
-"card.html": "bd54c201ae98444570baa7cd64751d245eccc096a8cfba24c94d3218d9502924",
+"card.html": "5b6e8af9defed6a76f2e2c614fc54e3a0a3e71140960b7fce0d1fff84da5b915",
 "content/.htaccess": "1022bad15b8aa0499bf6e8ee661c5ae213d273d44da556df97512cd4c768da40",
 "content/advent.php": "b1279eee32c68884968a9193db45807f61e418e96ebd37753f4801c440059a23",
 "content/drafts/a2-big-1.csv": "813360f2a6b385f8d13bcd27a8935dab3948eda2d1db1eb47e4a930cfa1c9d11",
@@ -92,7 +92,7 @@
 "icons/icon-192.png": "df67b13b36b0f9379e5a4867816cca32b1d5af24f3cb1f71714162c2e4f7895a",
 "icons/icon-512.png": "6c9df7e33b72da875c4b349137e898b27b9a930c7212c3ab8167c3fd9a7b5fab",
 "icons/icon-maskable-512.png": "5242437788a16d01c8eca76edf2b880921612fcce397291dbba1a7808a9ec315",
-"index.html": "8b76b7a525a5f2ff92000e8c20ab91bbb8540aac6e37e539034182663e730ee8",
+"index.html": "238727998b64493928bf49e81f47f428e31ccef73e13e8f6731a8a740c911114",
 "manifest.webmanifest": "e619571ef9f4f360b9f0d132e725bf7325389cf03e43b1a8066f7c64a205744d",
 "register.php": "b7af40e6dfa41422717b6bd8053d902ce1b6251826b2e341b144e3f2082371a2",
 "src/.htaccess": "1022bad15b8aa0499bf6e8ee661c5ae213d273d44da556df97512cd4c768da40",
@@ -114,7 +114,7 @@
 "src/Usage.php": "147049353e0ab907b391bcfaedab1755b0a0640e108edc78d9c6615dd8a6d4b0",
 "src/Wp.php": "4d2f0a87e9d087430ea8e7f529bf8a9490e10bf6def2d002273ae4efd3882d03",
 "src/bootstrap.php": "c3cf7b9244a0cbe62a18eb509e6a2a20ea43c453bf45d9ed2ff8d7334e47774f",
-"src/version.php": "b15a447218ac03b333ad8ff857307731deca76057151f9d55966920232720a0a",
+"src/version.php": "86231cfd54b8662babcdbee84c4e1716870dd73d47908d3aa11e1dc10b9bbdab",
 "sso.php": "447af20f3614fca3e7da8ae7599e5c36ff100b7ab894f8eec00d943fb4ff2265",
 "sw.js": "53bb4210ed7d5b6808e9e89c5c0a53530c54cdd8e9440b1c58793f86cb54fa34",
 "vendor/.htaccess": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934",
@@ -4292,6 +4292,6 @@
 "vendor/symfony/polyfill-php82/bootstrap.php": "f4a5641764aaa41b558a156a334c49ad6aaf94b15462323dfe64ff461b89516a",
 "vendor/symfony/polyfill-php82/composer.json": "66a184e065d6e5d5f42f5f285f66063806438a88892cf571a86b8318d54bcaf7"
 },
-"version": "2026-12-15 16:43",
+"version": "2026-12-15 17:09",
 "zip": "practice-app-update.zip"
 }

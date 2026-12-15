@@ -2,7 +2,9 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
-## Version 2026-12-15 16:43 (15 December, ready, not uploaded yet)
+## Live: version 2026-12-15 16:43 (15 December, put in by the agent on Inga's request)
+
+Put in with the Hostinger connector (in-place edits of app.js, app.css, index.html, card.html, version.php; sha256 of all five checked on the server against the package). The stray `practice-app-update 17.zip` in public_html deleted on her request.
 
 Small zip `zip/practice-changed-2026-12-15-1643.zip` (5 files: `assets/app.css`, `assets/app.js`, `index.html`, `card.html`, `src/version.php`) on top of what is live (2026-12-15 09:01):
 - Home on a phone: the Advent bar sits whole just above the tab bar on every phone (it hung too low behind the browser bar; teacher, 15 December); the ring gets smaller on short screens.

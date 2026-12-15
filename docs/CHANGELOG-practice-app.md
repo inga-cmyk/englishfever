@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-15 18:02 (15 December, put in by the agent on Inga's request)
+
+Fix now popup: a skipped task is not counted as a mistake (the popup said 1 mistake, OK found none); buttons Later (left) and Fix now → (right), like Skip. Home: after a step practised today the round button offers the next step, the same as "Next topic" in the summary (localStorage ef_donesteps). Summary: when every Advent door up to today is already open or unlocked, a card says so ("Door N is waiting for you" + Open calendar, or "All doors up to today are open"). Advent calendar sheet: 4 rows of 6 doors on a computer too, 480 px wide. 7 files by in-place edits through the Hostinger connector, sha256 checked on the server. Research data: no effect (summary wrong_list gets `skipped`, advent_left may be `{all_done, waiting, last}`).
+
 ## Live: version 2026-12-15 17:09 (15 December, put in by the agent on Inga's request)
 
 Home: when the recommended training is the review half (every other time, Path::reviewPlan), the line under the round button names the review ("Review: Present simple, Present continuous and ..."), not the next step; a review no longer leaves "Step N done" on Home. Teacher, 15 December: the label said Present simple or continuous, the practice had other topics. 5 files by in-place edits through the Hostinger connector (api.php, app.js, index.html, card.html, version.php), sha256 checked on the server. Research data: no effect (`path` answer gets `review`, `session/start` gets `review: true` for a review).

@@ -1480,6 +1480,9 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .cal-peek svg { width: 20px; height: 20px; }
 .modal.modal-sheet { padding: 44px 12px 12px; }
 .modal-sheet .cal-card { margin: 0; }
+/* the calendar sheet on a computer too: 4 rows of 6 doors, as on a phone (teacher, 15 December) */
+.modal.modal-sheet { max-width: 480px; }
+.cal-sheet .cal-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 /* the tabs on a phone: icons only (teacher, 15 December) */
 .tabbar .tab-lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .tabbar a { position: relative; justify-content: center; min-height: 56px; }

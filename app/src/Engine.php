@@ -1125,7 +1125,8 @@ final class Engine
                 $raw = json_decode((string) $w['answer'], true) ?? $w['answer'];
                 $given = is_array($raw) ? implode($wit['kind'] === 'order' ? ' ' : ' / ', array_map('strval', $raw)) : (string) $raw;
                 $g = Grader::grade($wit, $raw);
-                $out['wrong_list'][] = ['q' => Content::shownQ($wit['q']), 'given' => trim($given), 'show' => $g['show'], 'why' => $wit['why'] ?? '', 'why_lv' => $wit['why_lv'] ?? null];
+                $out['wrong_list'][] = ['q' => Content::shownQ($wit['q']), 'given' => trim($given), 'show' => $g['show'], 'why' => $wit['why'] ?? '', 'why_lv' => $wit['why_lv'] ?? null,
+                    'skipped' => (string) $w['answer'] === '(skipped)'];   // a skip is not a mistake for "Let's fix these right away" (startFixNow leaves it out; teacher, 15 December)
             }
             $out['open_here_q'] = 0;   // how many questions that Second Chance asks (0: today's mistakes have no other task yet, they come back tomorrow)
             if ($here) { try { $out['open_here_q'] = count(self::comebackQueue((int) $ses['user_id'], array_keys($bySkill))[0]); } catch (ApiError $e) {} }   // open mistakes in this session's topics: "Practise this rule again (1 question)" (teacher's tester, 3 December)

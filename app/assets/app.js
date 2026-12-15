@@ -2703,7 +2703,7 @@
     var advUnlock = (s.advent_doors || []).length || (s.advent_door && s.advent_door.open);
     // "Let's fix these right away" (teacher, 12 December): after a practice with mistakes (not the level test, not Second Chance itself),
     // a popup with OK / Later; OK starts a short Second Chance with only these mistakes, +5 XP for each one fixed. Both answers are counted.
-    var wrongNow = (s.wrong_list || []).filter(function (w) { return w.given; }).length;
+    var wrongNow = (s.wrong_list || []).filter(function (w) { return w.given && !w.skipped; }).length;   // skipped tasks are not offered (the popup said 1 mistake, OK found none; teacher, 15 December)
     var offerFix = wrongNow > 0 && !s.comeback && !advUnlock && s.session_id;
     if (offerFix) setTimeout(function () { if (location.hash === '#/summary') fixNowOffer(s, wrongNow); }, 600);
     else if (!advUnlock) setTimeout(function () { if (location.hash === '#/summary') guestInvite(false); }, 700);   // the door popup comes first (teacher, 2 December)

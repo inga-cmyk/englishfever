@@ -1147,7 +1147,7 @@
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });
     var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic,
-      firstVisit ? h('div', { class: 'home-more' }, h('a', { href: '#/practice' }, icon('target'), 'Choose a topic'), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')) : null)];
+      h('div', { class: 'home-more' }, h('a', { href: '#/practice' }, icon('target'), 'Choose a topic'), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')))];
     // Start practice on the first visit: the level question, then the test offer, in a sheet over Home (teacher, 15 December)
     function startSheet() {
       var box = h('div', { class: 'start-sheet' });

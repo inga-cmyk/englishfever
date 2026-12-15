@@ -18,9 +18,9 @@
   // Each step: where (page), what to light, the words (EN + LV), and how it goes on:
   // tap = the learner taps the lit thing (the step goes on by itself), next = a "Next" button.
   var STEPS = [
-    { page: 'home', find: function () { return card(byText('#app h2', /^What's your English level\?$/)); }, skipIfMissing: true, tap: 'inside',
-      en: 'First, choose your level. Not sure? Tap <b>I don’t know</b>.', lv: 'Vispirms izvēlies līmeni. Nezini? Spied <b>I don’t know</b>.' },
-    { page: 'home', find: function () { return byText('#app .tile', /^Rules$/); }, tap: 'rules',
+    { page: 'home', find: function () { return document.querySelector('#app .home-ring') || card(byText('#app h2', /^What's your English level\?$/)); }, skipIfMissing: true, next: true,
+      en: 'Start here. You choose your level, then a short test or practice right away.', lv: 'Sāc šeit. Izvēlies līmeni, tad īsu testu vai uzreiz treniņu.' },
+    { page: 'home', find: function () { return document.querySelector('#app .home-more a[href="#/rules"]') || byText('#app .tile', /^Rules$/); }, tap: 'rules',
       en: '<b>Rules</b>: a short card for each grammar point. Tap to open.', lv: '<b>Rules</b>: īsa kartīte katram gramatikas punktam. Atver!' },
     { page: 'rules', find: function () { return document.querySelector('#app .langswitch'); }, next: true,
       en: 'Read the cards in English or Latvian: tap a flag.', lv: 'Kartītes var lasīt angliski vai latviski: spied karodziņu.' },
@@ -38,8 +38,8 @@
       en: 'Explanations after each answer: English or Latvian.', lv: 'Skaidrojumi pēc atbildes: angliski vai latviski.' },
     { page: 'profile', find: function () { return navLink('#/home'); }, tap: 'home',
       en: 'Back to <b>Home</b>.', lv: 'Atpakaļ uz <b>Home</b>.' },
-    { page: 'home', find: function () { return byText('#app button, #app a', /^(Start \d+ questions|Practise now|Keep going|Continue|Start the test|Take a level test)/) || card(byText('#app h2', /^What's your English level\?$/)); }, tap: 'inside', last: true,
-      en: 'Ready? Start your first questions.', lv: 'Gatavs? Sāc pirmos jautājumus!' }
+    { page: 'home', find: function () { return document.querySelector('#app .home-ring') || byText('#app button, #app a', /^(Start \d+ questions|Practise now|Keep going|Continue|Start the test|Take a level test)/); }, tap: 'inside', last: true,
+      en: 'Ready? Tap the big button to start.', lv: 'Gatavs? Spied lielo pogu un sāc!' }
   ];
   // one-time tips in the first practice session
   var TIPS = [
@@ -61,7 +61,7 @@
   function place() {
     if (!cur || !box || box.style.display === 'none') return;
     var el = cur.el, vw = window.innerWidth, vh = window.innerHeight;
-    if (!el || !document.body.contains(el)) { ring.style.display = 'none'; box.style.left = '16px'; box.style.right = '16px'; box.style.top = (vh / 2 - 60) + 'px'; return; }
+    if (!el || !document.body.contains(el)) { ring.style.display = 'none'; var fw = Math.min(340, vw - 32); box.style.width = fw + 'px'; box.style.right = 'auto'; box.style.left = ((vw - fw) / 2) + 'px'; box.style.top = Math.max(8, vh - box.offsetHeight - 96) + 'px'; return; }
     var r = el.getBoundingClientRect(), pad = 6;
     ring.style.display = 'block';
     ring.style.left = (r.left - pad) + 'px'; ring.style.top = (r.top - pad) + 'px';
@@ -110,7 +110,7 @@
     var st = STEPS[i];
     if (page() !== st.page) return;   // waits until the learner is there (route change calls run again)
     find(st.find, function (el) {
-      if (!el) { if (st.skipIfMissing) return goTo(i + 1); }
+      if (!el) { if (st.tap && st.tap !== 'inside' && page() !== st.tap) { set(KEY, String(i + 1)); location.hash = '#/' + st.tap; return; } if (!st.last) return goTo(i + 1); }
       if (page() !== st.page || step() !== i) return;
       var count = (i + 1) + ' / ' + STEPS.length;
       var opts = { el: el, count: count, skip: finish };
@@ -148,7 +148,7 @@
   function maybeStart() {
     if (step() !== null || page() !== 'home') return;
     if (document.querySelector('.nav a[href="#/teacher"], .tabbar a[href="#/teacher"]')) return;
-    find(function () { return byText('#app h2', /^(What's your English level\?|Where do you want to start\?)$/) || byText('#app h2', /^My learning path$/); }, function (h) {
+    find(function () { return byText('#app .home-ring', /^Start practice/) || byText('#app h2', /^(What's your English level\?|Where do you want to start\?)$/) || byText('#app h2', /^My learning path$/); }, function (h) {
       if (!h || step() !== null || /My learning path/.test(h.textContent)) return;
       set(KEY, '0'); run();
     });

@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-15 19:20 (15 December, put in by the agent on Inga's request)
+
+Top bar: the main website's logo (WordPress FeverLogoDarkTransparent-207x50.png by absolute URL; config `site_logo` overrides) with a small ↗, to englishfever.com for guests and the dashboard for learners, new tab; no second "English Fever", no "Test version" pill, no separate site link. Landing page: no Beta label. Flame chip = all days with answers (`streak.days`), not the streak. Quit dialog: Quit and see result / Quit without saving / Keep going; nothing answered = no result button, the empty practice is deleted (`session/discard`); with answers the practice gets `state.discarded` and is left out of history and the teacher's session list (answers stay). Advent bar on Home 480 px, centred. 8 files by in-place edits, sha256 checked on the server.
+
 ## Live: version 2026-12-15 18:02 (15 December, put in by the agent on Inga's request)
 
 Fix now popup: a skipped task is not counted as a mistake (the popup said 1 mistake, OK found none); buttons Later (left) and Fix now → (right), like Skip. Home: after a step practised today the round button offers the next step, the same as "Next topic" in the summary (localStorage ef_donesteps). Summary: when every Advent door up to today is already open or unlocked, a card says so ("Door N is waiting for you" + Open calendar, or "All doors up to today are open"). Advent calendar sheet: 4 rows of 6 doors on a computer too, 480 px wide. 7 files by in-place edits through the Hostinger connector, sha256 checked on the server. Research data: no effect (summary wrong_list gets `skipped`, advent_left may be `{all_done, waiting, last}`).

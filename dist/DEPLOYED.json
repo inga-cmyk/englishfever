@@ -4,7 +4,7 @@
 "api.php": "2ed370c2f2390816f7a21d2f52544dabb7d9203cd60a165e9ae322f269831d5a",
 "assets/.htaccess": "1623b99a2516d083f5a65dc682d46a103bb2e31eb2b82fb29e2a1875eaa4af2a",
 "assets/advent-text.json": "63a832dab0bed90760fc6e594c6cd37bd0f9db0ceb0d51351a4012dd2fcca818",
-"assets/app.css": "6abaeeca627f4fb99a276aa17135156193a4968a464b288f6d0d60e786df6e7e",
+"assets/app.css": "c26badd1043401ead5f056a28d38c09c35cd4fbdd938f360988d5a7e36b737e0",
 "assets/app.js": "94cd9274809672bd627a23c41dfbc2661324c802f5cb2286856e54a0dbcae8ee",
 "assets/cast.js": "c50f109f2158d1663bbb8c413172ed9f3fd1a86c79bd145ac28af5df73a5ef88",
 "assets/dnd.js": "c6e25734b1a60d569712bb8c156e1670ccff45831ae981e4c3207794c5fc5ece",
@@ -13,7 +13,7 @@
 "assets/ui.js": "3f702baf3b2f11a434f739414a0b63551785e9c2fd108fc1eedbd562f5305c2b",
 "bin/.htaccess": "1022bad15b8aa0499bf6e8ee661c5ae213d273d44da556df97512cd4c768da40",
 "bin/sync-wp.php": "683d02181e0ed7555792fd918133953cff35edf92a30ec9e327c3e26925d1934",
-"card.html": "5f5c41cabc90bbf4417e8637d49fbd41dc39783674dd9c3976fd0732701b13d5",
+"card.html": "2d3e05285fd0aeeedf0664cd8e5028ad43c25e16e4ffa45b6c125c4496d4731c",
 "content/.htaccess": "1022bad15b8aa0499bf6e8ee661c5ae213d273d44da556df97512cd4c768da40",
 "content/advent.php": "b1279eee32c68884968a9193db45807f61e418e96ebd37753f4801c440059a23",
 "content/drafts/a2-big-1.csv": "813360f2a6b385f8d13bcd27a8935dab3948eda2d1db1eb47e4a930cfa1c9d11",
@@ -92,7 +92,7 @@
 "icons/icon-192.png": "df67b13b36b0f9379e5a4867816cca32b1d5af24f3cb1f71714162c2e4f7895a",
 "icons/icon-512.png": "6c9df7e33b72da875c4b349137e898b27b9a930c7212c3ab8167c3fd9a7b5fab",
 "icons/icon-maskable-512.png": "5242437788a16d01c8eca76edf2b880921612fcce397291dbba1a7808a9ec315",
-"index.html": "1876d8eb86bb8937a212207becdc1768824311bc9e53534cdfa9eb974e1687f6",
+"index.html": "58acc7b4fd9df8f1f1269e689432f4b7a53a44a63b6a059438172a1a222ab9d9",
 "manifest.webmanifest": "e619571ef9f4f360b9f0d132e725bf7325389cf03e43b1a8066f7c64a205744d",
 "register.php": "b7af40e6dfa41422717b6bd8053d902ce1b6251826b2e341b144e3f2082371a2",
 "src/.htaccess": "1022bad15b8aa0499bf6e8ee661c5ae213d273d44da556df97512cd4c768da40",
@@ -114,7 +114,7 @@
 "src/Usage.php": "147049353e0ab907b391bcfaedab1755b0a0640e108edc78d9c6615dd8a6d4b0",
 "src/Wp.php": "4d2f0a87e9d087430ea8e7f529bf8a9490e10bf6def2d002273ae4efd3882d03",
 "src/bootstrap.php": "c3cf7b9244a0cbe62a18eb509e6a2a20ea43c453bf45d9ed2ff8d7334e47774f",
-"src/version.php": "23762171bae63d87c1436320e74cd1eea35c6bfd0e2ff0304470cdd63d6a4059",
+"src/version.php": "de93ef2eef3369384177ed17343283a7a3c049b46cb036ceb5f85c62c8d5a29d",
 "sso.php": "447af20f3614fca3e7da8ae7599e5c36ff100b7ab894f8eec00d943fb4ff2265",
 "sw.js": "53bb4210ed7d5b6808e9e89c5c0a53530c54cdd8e9440b1c58793f86cb54fa34",
 "vendor/.htaccess": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934",
@@ -4292,6 +4292,6 @@
 "vendor/symfony/polyfill-php82/bootstrap.php": "f4a5641764aaa41b558a156a334c49ad6aaf94b15462323dfe64ff461b89516a",
 "vendor/symfony/polyfill-php82/composer.json": "66a184e065d6e5d5f42f5f285f66063806438a88892cf571a86b8318d54bcaf7"
 },
-"version": "2026-12-15 19:32",
+"version": "2026-12-15 19:33",
 "zip": "practice-app-update.zip"
 }

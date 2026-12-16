@@ -10,7 +10,7 @@ async function newLearner(browser, name, opts) {
   page.on('pageerror', e => errors.push('pageerror: ' + e.message));
   page.on('console', m => { if (m.type() === 'error' && !/403|401/.test(m.text())) errors.push('console: ' + m.text()); });
   await page.goto(BASE + '/sso-demo.php?uid=' + (uidSeq++) + '&name=' + encodeURIComponent(name));
-  await page.waitForSelector('#fn'); await page.click('button[type=submit]'); await page.waitForSelector('.hello h1');
+  await page.waitForSelector('#fn'); await page.click('button[type=submit]'); await page.waitForSelector('.home h1, .hello h1');
   return { ctx, page };
 }
 const me = page => page.evaluate(() => fetch('api.php?r=me').then(r => r.json()).then(j => j.user));
@@ -21,7 +21,7 @@ const me = page => page.evaluate(() => fetch('api.php?r=me').then(r => r.json())
   // 1. no invitation, no study card: everyone is in the study; Profile → Your data → Research explains it (teacher, 5 November)
   let { ctx, page } = await newLearner(browser, 'Ada Study');
   if (await page.locator('text=learning study').count()) errors.push('there should be no study invitation on Home');
-  const dashLinks = await page.locator('a:has-text("My dashboard")').evaluateAll(a => a.map(x => [x.getAttribute('target'), x.getAttribute('rel')]));
+  const dashLinks = await page.locator('a.brand-logo, a:has-text("My dashboard")')   /* the top bar logo leads to the dashboard since 15 December */.evaluateAll(a => a.map(x => [x.getAttribute('target'), x.getAttribute('rel')]));
   if (dashLinks.length < 1 || dashLinks.some(d => d[0] !== '_blank' || !/noopener/.test(d[1] || ''))) errors.push('"My dashboard" links should open in a new tab: ' + JSON.stringify(dashLinks));
   let u = await me(page);
   if (u.research !== 0 || Object.keys(u.cond).length) errors.push('a new learner should be in the study without conditions: ' + JSON.stringify(u));
@@ -39,7 +39,7 @@ const me = page => page.evaluate(() => fetch('api.php?r=me').then(r => r.json())
   await page.click('.modal button:has-text("Take part again")'); await page.waitForSelector('.toast');
   u = await me(page);
   if (u.research !== 1) errors.push('"Take part again" did not stick: ' + JSON.stringify(u));
-  if (!(await page.locator('nav.nav a[href="#/leaderboard"]').count()) || !(await page.locator('.chip-top[title="Daily streak"]').count())) errors.push('everyone sees the streak and the leaderboard');
+  if (!(await page.locator('nav.nav a[href="#/leaderboard"]').count()) || !(await page.locator('.chip-top[title="Days you practised"]').count()   /* renamed: all days practised (15 December) */)) errors.push('everyone sees the streak and the leaderboard');
   await ctx.close();
 
   // 3. Latvian wording, on a phone
@@ -55,7 +55,7 @@ const me = page => page.evaluate(() => fetch('api.php?r=me').then(r => r.json())
 
   // 4. a guest has no Research link (a guest is not in the study)
   const gc = await browser.newContext(); const gp = await gc.newPage();
-  await gp.goto(BASE + '/'); await gp.waitForSelector('#nick'); await gp.waitForTimeout(1400); await gp.click('button:has-text("Continue as guest")'); await gp.waitForSelector('.hello h1');
+  await gp.goto(BASE + '/'); await gp.waitForSelector('#nick'); await gp.waitForTimeout(1400); await gp.click('button:has-text("Continue as guest")'); await gp.waitForSelector('.home h1, .hello h1');
   await gp.goto(BASE + '/#/profile'); await gp.waitForSelector('h2:has-text("Profile")');
   if (await gp.locator('.study-link').count()) errors.push('guest should not see the Research link');
   await gc.close();

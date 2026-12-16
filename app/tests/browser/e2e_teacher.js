@@ -12,7 +12,7 @@ const OUT = __dirname + '/shots/';
   for (const nm of ['Rita Reg', 'Sam Student']) {
     const lc = await browser.newContext(); const lp = await lc.newPage();
     await lp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 2000) + '&name=' + encodeURIComponent(nm));
-    await lp.waitForSelector('#fn'); await lp.click('button[type=submit]'); await lp.waitForSelector('.hello h1'); await lc.close();
+    await lp.waitForSelector('#fn'); await lp.click('button[type=submit]'); await lp.waitForSelector('.home h1, .hello h1'); await lc.close();
   }
   await page.goto(BASE + '/sso-demo.php?teacher=1&uid=1&name=Inga%20Teacher');
   await page.waitForSelector('table');
@@ -35,7 +35,7 @@ const OUT = __dirname + '/shots/';
   await page.screenshot({ path: OUT + '20-teacher-list.png', fullPage: true });
   // add the first registered learner to my students from their page
   await page.locator('td.name a').first().click();
-  await page.waitForSelector('.hello h1');
+  await page.waitForSelector('.home h1, .hello h1');
   await page.click('button:has-text("Add to my students")');
   await page.waitForSelector('button:has-text("Remove from my students")');
   await page.click('a:has-text("All students")');
@@ -48,7 +48,7 @@ const OUT = __dirname + '/shots/';
   if (!/^My students \(1\)/.test(await page.locator('[role=tab][aria-selected=true]').innerText())) errors.push('choice not remembered after reload');
   await page.screenshot({ path: OUT + '20b-teacher-mine.png', fullPage: true });
   await page.locator('td.name a').first().click();
-  await page.waitForSelector('.hello h1'); await page.waitForTimeout(400);
+  await page.waitForSelector('.home h1, .hello h1'); await page.waitForTimeout(400);
   await page.screenshot({ path: OUT + '21-teacher-student.png', fullPage: true });
   // dark mode + mobile
   const dctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, colorScheme: 'dark' });
@@ -56,7 +56,7 @@ const OUT = __dirname + '/shots/';
   dp.on('pageerror', e => errors.push('dark pageerror: ' + e.message));
   await dp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random()*900000)+1000) + '&name=Dark%20Tester');
   await dp.waitForSelector('#fn'); const pre = await dp.inputValue('#fn'); if (pre !== 'Dark') errors.push('name not prefilled with the first name: ' + pre); const heading = await dp.locator('h1').innerText(); if (!/How should we show your name/.test(heading)) errors.push('nickname screen heading wrong: ' + heading); await dp.screenshot({ path: OUT + '24-dark-name-screen.png' }); await dp.click('button[type=submit]');
-  await dp.waitForSelector('.hello h1'); await dp.waitForTimeout(400);
+  await dp.waitForSelector('.home h1, .hello h1'); await dp.waitForTimeout(400);
   await dp.screenshot({ path: OUT + '22-dark-mobile-home.png', fullPage: false });
   await dp.goto(BASE + '/index.html#/practice'); await dp.waitForSelector('details.picker-group'); await dp.locator('details.picker-group summary').first().click(); await dp.waitForSelector('.chipsel'); await dp.screenshot({ path: OUT + '23-dark-mobile-picker.png', fullPage: false });
   console.log(errors.length ? 'ERRORS:\n' + errors.join('\n') : 'no errors');

@@ -34,7 +34,7 @@ const check = (n, c, x) => { ok = ok && !!c; console.log((c ? 'PASS ' : 'FAIL ')
   await p.evaluate(() => navigator.serviceWorker.ready); await p.reload(); await p.waitForSelector('.lp-hero'); await p.waitForTimeout(500);
   check('service worker active and controlling the page', await p.evaluate(() => !!navigator.serviceWorker.controller));
   // sign in as guest so the API gets used, then check what is cached
-  await p.fill('#nick', 'Pwa tester'); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+  await p.fill('#nick', 'Pwa tester'); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
   await p.goto(BASE + '/index.html#/leaderboard'); await p.waitForTimeout(800);
   const cached = await p.evaluate(async () => { const out = []; for (const k of await caches.keys()) { const c = await caches.open(k); out.push(...(await c.keys()).map(r => r.url)); } return out; });
   check('app files are cached', cached.some(u => /assets\/app\.js/.test(u)) && cached.some(u => /index\.html|\/$/.test(u)), cached.length);
@@ -44,30 +44,30 @@ const check = (n, c, x) => { ok = ok && !!c; console.log((c ? 'PASS ' : 'FAIL ')
   check('offline: the app opens and says so politely (no blank page)', /You are offline/.test(txt) && /Try again/.test(txt), txt.slice(0, 120));
   await ctx.setOffline(false);
   // desktop home: no install card, profile has it
-  await p.goto(BASE + '/index.html'); await p.waitForSelector('.hello h1'); await p.waitForTimeout(300);
+  await p.goto(BASE + '/index.html'); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300);
   check('desktop home: no install card', !(await p.locator('#install-card').count()));
   await p.goto(BASE + '/index.html#/profile'); await p.waitForSelector('#pn');
   check('desktop profile without a browser install button: nothing to say, no card', (await p.locator('#install-card').count()) === 0);
   await p.evaluate(() => { const e = new Event('beforeinstallprompt'); e.prompt = () => Promise.resolve(); e.userChoice = Promise.resolve({ outcome: 'dismissed' }); window.dispatchEvent(e); });
-  await p.goto(BASE + '/index.html#/home'); await p.waitForSelector('.hello h1'); await p.goto(BASE + '/index.html#/profile'); await p.waitForSelector('#install-card', { timeout: 3000 }).catch(() => {});
+  await p.goto(BASE + '/index.html#/home'); await p.waitForSelector('.home h1, .hello h1'); await p.goto(BASE + '/index.html#/profile'); await p.waitForSelector('#install-card', { timeout: 3000 }).catch(() => {});
   const dtxt = await p.locator('#install-card').count() ? await p.locator('#install-card').innerText() : '';
   check('desktop with a browser install button: "Install the app on this computer"', /Install the app on this computer/.test(dtxt) && /Install the app/.test(dtxt) && !/phone/i.test(dtxt), dtxt);
 
   // ---- iPhone Safari
   const ip = await b.newContext({ ...devices['iPhone 13'] }); const i = await ip.newPage(); i.on('pageerror', e => errs.push(e.message));
-  await i.goto(BASE + '/index.html'); await i.waitForSelector('.lp-hero'); await i.fill('#nick', 'Phone tester'); await i.click('button[type=submit]'); await i.waitForSelector('.hello h1'); await practise(i);
+  await i.goto(BASE + '/index.html'); await i.waitForSelector('.lp-hero'); await i.fill('#nick', 'Phone tester'); await i.click('button[type=submit]'); await i.waitForSelector('.home h1, .hello h1'); await practise(i);
   const ic = i.locator('#install-card'); await ic.waitFor();
   const it = await ic.innerText();
   check('iPhone: card explains Share > Add to Home Screen', /Share/.test(it) && /Add to Home Screen/.test(it), it);
   check('iPhone: the title says phone', /phone’s home screen/i.test(it), it);
   await i.screenshot({ path: __dirname + '/shots/60-iphone-install.png' });
   await i.click('#install-card button:has-text("Not now")');
-  await i.goto(BASE + '/index.html#/home'); await i.waitForSelector('.hello h1'); await i.waitForTimeout(300);
+  await i.goto(BASE + '/index.html#/home'); await i.waitForSelector('.home h1, .hello h1'); await i.waitForTimeout(300);
   check('"Not now" hides it (remembered)', !(await i.locator('#install-card').count()));
 
   // ---- installed (standalone): never shown
   const st = await b.newContext({ ...devices['iPhone 13'] }); await st.addInitScript(() => { Object.defineProperty(navigator, 'standalone', { get: () => true }); });
-  const s = await st.newPage(); await s.goto(BASE + '/index.html'); await s.waitForSelector('.lp-hero'); await s.fill('#nick', 'Installed'); await s.click('button[type=submit]'); await s.waitForSelector('.hello h1');
+  const s = await st.newPage(); await s.goto(BASE + '/index.html'); await s.waitForSelector('.lp-hero'); await s.fill('#nick', 'Installed'); await s.click('button[type=submit]'); await s.waitForSelector('.home h1, .hello h1');
   await s.goto(BASE + '/index.html#/profile'); await s.waitForSelector('#pn');
   check('installed app: no install hint anywhere', !(await s.locator('#install-card').count()));
 
@@ -75,13 +75,13 @@ const check = (n, c, x) => { ok = ok && !!c; console.log((c ? 'PASS ' : 'FAIL ')
   const an = await b.newContext({ ...devices['Pixel 7'] }); const a = await an.newPage(); a.on('pageerror', e => errs.push(e.message));
   await a.goto(BASE + '/index.html'); await a.waitForSelector('.lp-hero');
   await a.evaluate(() => { window.__prompted = 0; const e = new Event('beforeinstallprompt'); e.prompt = () => { window.__prompted++; return Promise.resolve(); }; e.userChoice = Promise.resolve({ outcome: 'accepted' }); window.dispatchEvent(e); });
-  await a.fill('#nick', 'Droid'); await a.click('button[type=submit]'); await a.waitForSelector('.hello h1'); await practise(a);
+  await a.fill('#nick', 'Droid'); await a.click('button[type=submit]'); await a.waitForSelector('.home h1, .hello h1'); await practise(a);
   const btn = a.locator('#install-card button:has-text("Install the app")'); await btn.waitFor();
   await btn.click(); await a.waitForTimeout(300);
   check('Android: "Install the app" calls the browser prompt', (await a.evaluate(() => window.__prompted)) === 1);
 
   const an2 = await b.newContext({ ...devices['Pixel 7'] }); const a2 = await an2.newPage(); a2.on('pageerror', e => errs.push(e.message));
-  await a2.goto(BASE + '/index.html'); await a2.waitForSelector('.lp-hero'); await a2.fill('#nick', 'Droid2'); await a2.click('button[type=submit]'); await a2.waitForSelector('.hello h1'); await practise(a2);
+  await a2.goto(BASE + '/index.html'); await a2.waitForSelector('.lp-hero'); await a2.fill('#nick', 'Droid2'); await a2.click('button[type=submit]'); await a2.waitForSelector('.home h1, .hello h1'); await practise(a2);
   const at = await a2.locator('#install-card').innerText();
   check('Android without a prompt: menu wording, for the phone', /On your phone/.test(at) && /Install app/.test(at) && /Add to Home screen/.test(at), at);
   console.log(errs.length ? 'ERRORS: ' + errs.join('; ') : 'no page errors');

@@ -11,7 +11,7 @@ const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   async function learner(opts) {
     const ctx = await b.newContext(opts); const p = await ctx.newPage();
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
-    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
     return { ctx, p };
   }
   const post = (p, r, d) => p.evaluate(async ([r, d]) => (await fetch('api.php?r=' + r, { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(d) })).json(), [r, d]);
@@ -44,20 +44,20 @@ const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     check('an order task was served', !!pub);
     const it = ITEMS[pub.id]; const toks = it.sentence.split(' ');
     const shown = await p.locator('.dnd-bank .chip').allInnerTexts();
-    check('the cards are the words of the sentence, in a different order', JSON.stringify([...shown].sort()) === JSON.stringify([...toks].sort()) && shown.join(' ') !== toks.join(' '), shown);
+    check('the cards are the words of the sentence, in a different order', JSON.stringify(shown.map(x => x.toLowerCase()).sort()) === JSON.stringify(toks.map(x => x.toLowerCase()).sort()) && shown.join(' ').toLowerCase() !== toks.join(' ').toLowerCase(), shown);
     check('Check answer is off until every card is placed', await p.locator('.task .checkbtn').isDisabled());
     await p.screenshot({ path: OUT + '90-order-start.png', fullPage: true });
     // first card by mouse drag into the line, the rest by tapping
-    const first = p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(toks[0]) + '$') }).first();
+    const first = p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(toks[0]) + '$', 'i') }).first();
     await mouseDrag(p, first, p.locator('.dnd-line'));
-    check('dragging a card into the line works', (await p.locator('.dnd-line .chip').allInnerTexts()).join(' ') === toks[0], await p.locator('.dnd-line .chip').allInnerTexts());
+    check('dragging a card into the line works', (await p.locator('.dnd-line .chip').allInnerTexts()).join(' ').toLowerCase() === toks[0].toLowerCase(), await p.locator('.dnd-line .chip').allInnerTexts());
     // drag it back to the bank
     await mouseDrag(p, p.locator('.dnd-line .chip').first(), p.locator('.dnd-bank'));
     check('dragging it back to the bank works', (await p.locator('.dnd-line .chip').count()) === 0 && (await p.locator('.dnd-bank .chip').count()) === toks.length);
     // keyboard: focus a card and press Enter
-    await p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(toks[0]) + '$') }).first().focus(); await p.keyboard.press('Enter');
+    await p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(toks[0]) + '$', 'i') }).first().focus(); await p.keyboard.press('Enter');
     check('Enter on a focused card places it', (await p.locator('.dnd-line .chip').count()) === 1);
-    for (let i = 1; i < toks.length; i++) await p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(toks[i]) + '$') }).first().click();
+    for (let i = 1; i < toks.length; i++) await p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(toks[i]) + '$', 'i') }).first().click();
     check('Check answer turns on when all cards are placed', !(await p.locator('.task .checkbtn').isDisabled()));
     await p.click('.task .checkbtn'); await p.waitForSelector('.feedback');
     check('the right order is marked correct', (await p.locator('.feedback.good').count()) === 1 && (await p.locator('.dnd-line.ok').count()) === 1, await p.locator('.feedback').innerText());
@@ -67,7 +67,7 @@ const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     await p.click('.feedback .btn');
     const pub2 = await serve(p, 'order', ['cond_first', 'cond_second', 'rep_questions', 'ind_polite'], 'B1.1');
     const toks2 = ITEMS[pub2.id].sentence.split(' ');
-    for (const t of [...toks2].reverse()) await p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(t) + '$') }).first().click();
+    for (const t of [...toks2].reverse()) await p.locator('.dnd-bank .chip', { hasText: new RegExp('^' + esc(t) + '$', 'i') }).first().click();
     await p.click('.task .checkbtn'); await p.waitForSelector('.feedback');
     const txt = await p.locator('.feedback').innerText();
     check('a wrong order is marked wrong and shows the correct sentence', (await p.locator('.feedback.bad').count()) === 1 && /Correct answer|Correct:/.test(txt) && (await p.locator(".feedback .compare mark.ins").count()) > 0 && (await p.locator('.dnd-line.bad').count()) === 1, txt.slice(0, 120));

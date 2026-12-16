@@ -12,7 +12,7 @@ const BASE = 'http://127.0.0.1:8099';
     const u = r.url(); if (!/api\.php\?r=session(\/|%2F)(start|answer|resume)/.test(u)) return;
     try { const j = await r.json(); console.log('RESP', u.split('?r=')[1], 'item=', j.item && j.item.id, 'next=', j.next && j.next.id, 'resume=', j.resume && j.resume.item && j.resume.item.id); curId = (j.item && j.item.id) || (j.next && j.next.id) || (j.resume && j.resume.item && j.resume.item.id) || curId; } catch (e) {}
   });
-  await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+  await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
   const post = (r, d) => p.evaluate(async ([r, d]) => (await fetch('api.php?r=' + r, { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(d) })).json(), [r, d]);
   const s0 = await post('session/start', { mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 10 }); curId = s0.item.id;
   await p.goto(BASE + '/index.html#/session'); await p.reload(); await p.waitForSelector('.task');

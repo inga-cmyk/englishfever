@@ -16,7 +16,7 @@ const LV = META.levels; const idx = l => LV.indexOf(l);
       createGain() { return { gain: { setValueAtTime() {}, exponentialRampToValueAtTime() {} }, connect() {} }; } resume() {} };
   });
   const p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message));
-  await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+  await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
   const post = (r, d) => p.evaluate(async ([r, d]) => (await fetch('api.php?r=' + r, { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(d) })).json(), [r, d]);
 
   // topics without any approved question are not shown to learners (Modal verbs and Comparison until their questions are approved)
@@ -28,7 +28,7 @@ const LV = META.levels; const idx = l => LV.indexOf(l);
     const it = ITEMS[c0.item.id]; const ans = it.kind === 'mcq' ? it.correct : (it.kind === 'gap' ? it.answers.map(a => a[0]) : (it.kind === 'order' ? it.sentence.split(' ') : (it.kind === 'match' ? it.pairs.map(x => x[1]) : it.answers[0][0])));
     await post('session/answer', { session_id: c0.session.id, item_id: c0.item.id, answer: ans, time_ms: 2000 });
     await post('session/quit', { session_id: c0.session.id });
-    await p.reload(); await p.waitForSelector('.hello h1');
+    await p.reload(); await p.waitForSelector('.home h1, .hello h1');
   }
   await p.locator('details.card.fold > summary:has-text("Your topics")').click(); await p.waitForTimeout(150);   // Home keeps the topics folded
   const folds = () => p.locator('details.area-fold');
@@ -43,7 +43,7 @@ const LV = META.levels; const idx = l => LV.indexOf(l);
   await p.evaluate(() => document.querySelectorAll('details.area-fold').forEach(d => { d.open = true; })); await p.waitForTimeout(100);
   check('after the link every topic is listed', (await p.locator('.skill').count()) === META.skills.length, await p.locator('.skill').count());
   check('the link now offers to hide them again', (await p.locator('button:has-text("Hide topics for higher levels")').count()) === 1);
-  await p.reload(); await p.waitForSelector('.hello h1');
+  await p.reload(); await p.waitForSelector('.home h1, .hello h1');
   check('the choices are remembered after a reload (all shown, areas stay open)', (await p.locator('.skill').count()) === META.skills.length, await p.locator('.skill').count());
   await p.locator('button:has-text("Hide topics for higher levels")').click();
   await p.screenshot({ path: OUT + '70-home-topics.png', fullPage: true });
@@ -55,7 +55,7 @@ const LV = META.levels; const idx = l => LV.indexOf(l);
   let cur = await post('session/start', { mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 10 });
   for (let i = 0; i < 2; i++) { const it = ITEMS[cur.item.id]; const ans = it.kind === 'mcq' ? it.correct : (it.kind === 'gap' ? it.answers.map(a => a[0]) : (it.kind === 'order' ? it.sentence.split(' ') : (it.kind === 'match' ? it.pairs.map(x => x[1]) : it.answers[0][0]))); cur = await post('session/answer', { session_id: cur.session.id, item_id: cur.item.id, answer: ans, time_ms: 2000 }); cur = { session: cur.session, item: cur.next }; }
   await post('session/quit', { session_id: cur.session.id });
-  await p.goto(BASE + '/index.html#/home'); await p.reload(); await p.waitForSelector('.hello h1');
+  await p.goto(BASE + '/index.html#/home'); await p.reload(); await p.waitForSelector('.home h1, .hello h1');
   const c2 = p.locator('.skill', { hasText: 'Present simple' }).first();
   check('after two answers: "Started" and "2 done · 100% correct"', (await c2.locator('.pill').innerText()) === 'Started' && /2 done · 100% correct/.test(await c2.innerText()), await c2.innerText());
   check('no card says "tasks" as if there were a limit', !(await p.locator('.skill').allInnerTexts()).some(t => /\btasks?\b/.test(t)));
@@ -66,7 +66,7 @@ const LV = META.levels; const idx = l => LV.indexOf(l);
   check('Practise starts the session at once, in that topic', /Question 1 of 10/.test(lab) && (await p.locator('.task .pill.dark').first().innerText()) === 'Present simple', lab);
   await post('session/quit', { session_id: (await p.evaluate(async () => (await (await fetch('api.php?r=session%2Fresume')).json()).resume.session.id)) });
   // Options → the picker with the topic chosen
-  await p.goto(BASE + '/index.html#/home'); await p.waitForSelector('.hello h1');
+  await p.goto(BASE + '/index.html#/home'); await p.waitForSelector('.home h1, .hello h1');
   await p.locator('.skill', { hasText: 'Present simple' }).first().locator('button:has-text("Options")').click(); await p.waitForSelector('.picker-group');
   check('Options opens the picker with that topic chosen', (await p.locator('.chipsel input:checked').count()) === 1 && /Present simple/.test(await p.locator('.chipsel label:has(input:checked)').innerText()));
   check('the picker has no "higher levels" link: the level buttons do that job', (await p.locator('button:has-text("Show topics for higher levels")').count()) === 0 && (await p.locator('.lvseg input:checked').count()) === 1);

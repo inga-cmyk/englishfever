@@ -29,7 +29,7 @@ const OUT = __dirname + '/shots/';
   if (/Remember it|teacher can help|do not use your real name/i.test(wtxt)) errors.push('old long hint texts still on the welcome page');
   await page.fill('#nick', nick);
   await page.click('button[type=submit]');
-  await page.waitForSelector('.hello h1');
+  await page.waitForSelector('.home h1, .hello h1');
   await page.waitForTimeout(400);
   await noJunk(page,'02-home-new'); await page.screenshot({ path: OUT + '02-home-new.png', fullPage: true });
 
@@ -114,16 +114,30 @@ const OUT = __dirname + '/shots/';
     await page.click('.feedback .btn');
   }
   console.log('practice kinds served:', kinds.join(' '));
+  // fix it now (16 December): the wrong ones come back at the end of the row; answer them right
+  for (let k = 0; k < 20; k++) {
+    await page.waitForSelector('.big, .task .q, .popscreen');
+    if (await page.locator('.popscreen').count()) { await page.click('.popscreen'); continue; }
+    if (await page.locator('.big').count()) break;
+    const rs = await page.evaluate(async () => (await (await fetch('api.php?r=session/resume')).json()).resume);   // other answers (Advent) also carry done
+    if (!rs) { await page.waitForTimeout(300); continue; }   // the session has ended: the summary is on its way
+    if (await page.locator('.feedback').count()) { await page.waitForTimeout(200); continue; }
+    current = rs.item;
+    await answerCurrent(true); await page.click('.feedback .btn');
+  }
   await page.waitForSelector('.big');
-  await page.waitForSelector('.modal', { timeout: 5000 });
-  const mtxt = await page.locator('.modal').innerText();
-  if (!/Save your results with a free account/.test(mtxt) || !/Create free account/.test(mtxt) || !/I already have an account/.test(mtxt)) errors.push('guest invitation popup incomplete: ' + mtxt.slice(0, 80));
-  await page.screenshot({ path: OUT + '10b-guest-invite.png' });
-  await page.click('#later');
+  // the guest invitation; in December an unlocked Advent door takes its place (the door comes first, teacher 2 December)
+  await page.waitForTimeout(1200);
+  if (await page.locator('.modal').count()) {
+    const mtxt = await page.locator('.modal').innerText();
+    if (!/Save your results with a free account/.test(mtxt) || !/Create free account/.test(mtxt) || !/I already have an account/.test(mtxt)) errors.push('guest invitation popup incomplete: ' + mtxt.slice(0, 80));
+    await page.screenshot({ path: OUT + '10b-guest-invite.png' });
+    await page.click('#later');
+  } else if (!(await page.locator('.cal-card').count())) errors.push('after the practice: neither the guest invitation nor an Advent door');
   await noJunk(page,'10-summary'); await page.screenshot({ path: OUT + '10-summary.png', fullPage: true });
 
-  await page.goto(BASE + '/index.html#/home'); await page.waitForSelector('.card.focus'); await page.waitForTimeout(300);
-  if (!(await page.locator('.guestbar a:has-text("Log in")').count()) || !(await page.locator('.guestbar a:has-text("Create account")').count())) errors.push('guest banner missing on home');
+  await page.goto(BASE + '/index.html#/home'); await page.waitForSelector('.home-ring'); await page.waitForTimeout(300);
+  if (!(await page.locator('.chip-top:has-text("Guest")').count())) errors.push('guest chip (save progress) missing in the top bar');   // the new Home has no guest bar (15 December)
   await noJunk(page,'11-home-active'); await page.screenshot({ path: OUT + '11-home-active.png', fullPage: true });
   await page.goto(BASE + '/index.html#/leaderboard'); await page.waitForSelector('text=Guests are not ranked'); await noJunk(page,'12-leaderboard'); await page.screenshot({ path: OUT + '12-leaderboard.png', fullPage: true });
   await page.goto(BASE + '/index.html#/profile'); await page.waitForSelector('#pn'); await noJunk(page,'13-profile'); await page.screenshot({ path: OUT + '13-profile.png', fullPage: true });
@@ -133,9 +147,9 @@ const OUT = __dirname + '/shots/';
   const mp = await m.newPage();
   mp.on('pageerror', e => errors.push('mobile pageerror: ' + e.message));
   await mp.goto(BASE + '/index.html'); await mp.waitForSelector('.lp-hero'); await mp.screenshot({ path: OUT + '14-mobile-welcome.png', fullPage: true });
-  await mp.click('button[type=submit]'); await mp.waitForSelector('.hello h1'); const gname = await mp.locator('.hello h1').innerText(); if (!/^Welcome, Guest \d{4}$/.test(gname)) errors.push('anonymous guest name wrong: ' + gname); await mp.waitForTimeout(400);
+  await mp.click('button[type=submit]'); await mp.waitForSelector('.home h1, .hello h1'); const gname = await mp.locator('.home h1, .hello h1').first().innerText(); if (!/^Welcome, Guest \d{4}$/.test(gname)) errors.push('anonymous guest name wrong: ' + gname); await mp.waitForTimeout(400);
   await mp.screenshot({ path: OUT + '15-mobile-home.png', fullPage: true });
 
   console.log(errors.length ? 'ERRORS:\n' + errors.join('\n') : 'no console or server errors');
   await browser.close();
-})().catch(e => { console.error('FAILED', e); process.exit(1); });
+})().catch(e => { console.error('FAILED', e, e && e.stack); process.exit(1); });

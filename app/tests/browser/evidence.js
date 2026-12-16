@@ -18,7 +18,7 @@ const BASE = 'http://127.0.0.1:8099';
   check('a sound button works without turning learners\' sound on', !(await page.evaluate(() => localStorage.getItem('ef_sound') === '1')));
   // a learner is sent home
   const lc = await b.newContext(); const lp = await lc.newPage();
-  await lp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Lena'); await lp.waitForSelector('#fn'); await lp.click('button[type=submit]'); await lp.waitForSelector('.hello h1');
+  await lp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Lena'); await lp.waitForSelector('#fn'); await lp.click('button[type=submit]'); await lp.waitForSelector('.home h1, .hello h1');
   await lp.goto(BASE + '/#/evidence'); await lp.waitForTimeout(800);
   check('a learner cannot open it', (await lp.locator('h1:has-text("Learning evidence")').count()) === 0);
   check('no page errors', errors.length === 0 && true);

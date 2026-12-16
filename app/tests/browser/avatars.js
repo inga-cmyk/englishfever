@@ -7,7 +7,7 @@ const tok = (uid, name, teacher) => { const x = Buffer.from(JSON.stringify({ uid
   const errs = [];
   async function learner(uid, name, avatar, extra) {
     const ctx = await b.newContext(); const p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message));
-    await p.goto(BASE + '/sso.php?token=' + tok(uid, name)); await p.waitForSelector('#fn'); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+    await p.goto(BASE + '/sso.php?token=' + tok(uid, name)); await p.waitForSelector('#fn'); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
     await p.evaluate(async (av) => { const post = (r, d) => fetch('api.php?r=' + r, { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(d) }).then(r => r.json());
       if (av) await post('account/profile', { avatar: av });
       const s = await post('session/start', { mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 5 }); await post('session/answer', { session_id: s.session.id, item_id: s.item.id, answer: 'x', time_ms: 2000 }); }, avatar);
@@ -30,7 +30,7 @@ const tok = (uid, name, teacher) => { const x = Buffer.from(JSON.stringify({ uid
   check('the header and top bar show the new avatar at once', /Captain, plum/g.test(await main.locator('.avatar-link svg').getAttribute('aria-label')) && /Captain, plum/g.test(await main.locator('.card:has(.avpanel) svg.avatar').first().getAttribute('aria-label')));
   await main.reload(); await main.waitForSelector('.avatar-link');
   check('the avatar is still there after a reload (saved on the server)', /Captain, plum/g.test(await main.locator('.avatar-link svg').getAttribute('aria-label')));
-  await main.goto(BASE + '/index.html#/home'); await main.waitForSelector('.hello h1'); await main.waitForTimeout(300);
+  await main.goto(BASE + '/index.html#/home'); await main.waitForSelector('.home h1, .hello h1'); await main.waitForTimeout(300);
   check('the home greeting shows it', /Captain, plum/g.test(await main.locator('.hello svg.avatar').first().getAttribute('aria-label')));
   await main.screenshot({ path: __dirname + '/shots/71-home-avatar.png' });
   await main.goto(BASE + '/index.html#/leaderboard'); await main.waitForSelector('.lb-row'); await main.waitForTimeout(300);
@@ -48,7 +48,7 @@ const tok = (uid, name, teacher) => { const x = Buffer.from(JSON.stringify({ uid
   check('teacher list shows avatars', (await t.locator('td.name svg.avatar').count()) >= 6);
   await t.screenshot({ path: __dirname + '/shots/73-teacher-avatars.png' });
   // phone: tab bar uses the avatar
-  const m = await b.newContext({ ...devices['iPhone 13'] }); const mp = await m.newPage(); await mp.goto(BASE + '/sso.php?token=' + tok(7777 + Math.floor(Math.random() * 100), 'Phone Pat')); await mp.waitForSelector('#fn'); await mp.click('button[type=submit]'); await mp.waitForSelector('.hello h1');
+  const m = await b.newContext({ ...devices['iPhone 13'] }); const mp = await m.newPage(); await mp.goto(BASE + '/sso.php?token=' + tok(7777 + Math.floor(Math.random() * 100), 'Phone Pat')); await mp.waitForSelector('#fn'); await mp.click('button[type=submit]'); await mp.waitForSelector('.home h1, .hello h1');
   check('phone: the Profile tab shows the avatar', (await mp.locator('.tabbar a svg.avatar').count()) === 1);
   const over = await mp.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1); check('phone: no sideways scrolling', !over);
   await mp.screenshot({ path: __dirname + '/shots/74-phone-avatar.png' });

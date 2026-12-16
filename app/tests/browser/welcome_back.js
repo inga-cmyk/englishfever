@@ -7,10 +7,10 @@ const BASE = 'http://127.0.0.1:8099', OUT = __dirname + '/shots/';
   async function open(visit, today, level, shot, scheme) {
     const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: shot ? 2 : 1, colorScheme: scheme || 'light' }); const p = await ctx.newPage();
     p.on('pageerror', e => errs.push(e.message));
-    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.fill('#nick', 'Welcome Tester'); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.fill('#nick', 'Welcome Tester'); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
     await p.route(/api\.php\?r=dash/, async r => { const res = await r.fetch(); const j = await res.json();
       j.totals.answers = 40; j.today.answers = today; j.visit = visit; j.level_now = { level: level, from: 'answers', n: 40 }; r.fulfill({ response: res, json: j }); });
-    await p.evaluate(() => sessionStorage.removeItem('ef_welcomed')); await p.goto(BASE + '/index.html#/home'); await p.reload(); await p.waitForSelector('.hello h1'); await p.waitForTimeout(500);
+    await p.evaluate(() => sessionStorage.removeItem('ef_welcomed')); await p.goto(BASE + '/index.html#/home'); await p.reload(); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(500);
     const box = p.locator('.welcome-back');
     const txt = (await box.count()) ? await box.innerText() : null;
     if (shot) await p.screenshot({ path: OUT + shot });
@@ -37,10 +37,10 @@ const BASE = 'http://127.0.0.1:8099', OUT = __dirname + '/shots/';
   // the app left open: back after a break of 30 minutes or more (teacher, 6 November); not again within 3 hours
   {
     const ctx = await b.newContext({ viewport: { width: 390, height: 844 } }); const p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message));
-    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.fill('#nick', 'Open Tab'); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.fill('#nick', 'Open Tab'); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
     await p.route(/api\.php\?r=dash/, async r => { const res = await r.fetch(); const j = await res.json();
       j.totals.answers = 40; j.today.answers = 6; j.visit = { gap: 1, yesterday: { seconds: 300, answers: 10 }, week_days: 2, week_seconds: 900 }; j.level_now = { level: 'B1.1', from: 'answers', n: 40 }; r.fulfill({ response: res, json: j }); });
-    await p.goto(BASE + '/index.html#/home'); await p.reload(); await p.waitForSelector('.hello h1'); await p.waitForTimeout(400);
+    await p.goto(BASE + '/index.html#/home'); await p.reload(); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(400);
     check('opened once today, already practised: no message yet', (await p.locator('.welcome-back').count()) === 0);
     await p.evaluate(() => window.__efWelcomeReturn()); await p.waitForTimeout(600);
     const t = (await p.locator('.welcome-back').count()) ? await p.locator('.welcome-back').innerText() : null;

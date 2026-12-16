@@ -10,7 +10,7 @@ const OUT = __dirname + '/shots/';
   async function guest(opts, name) {
     const ctx = await b.newContext(opts); const p = await ctx.newPage();
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
-    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); if (name) await p.fill('#nick', name); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+    await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); if (name) await p.fill('#nick', name); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
     return { ctx, p };
   }
 
@@ -30,7 +30,7 @@ const OUT = __dirname + '/shots/';
     await p.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json();
       await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: 'x' }) });
       await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); });
-    await p.reload(); await p.waitForSelector('.hello h1'); await p.waitForTimeout(300);
+    await p.reload(); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300);
     check('the topics and progress are folded away by default (after the first answers)', (await p.locator('details.card.fold[open]').count()) === 0 && (await p.locator('details.card.fold > summary .h3').allInnerTexts()).join('|') === 'My progress|Your topics', await p.locator('details.card.fold > summary .h3').allInnerTexts());
     await p.locator('details.card.fold > summary:has-text("Your topics")').click(); await p.waitForTimeout(150);
     check('a guest sees the website link, not "My dashboard"', (await p.locator('.sitelink').textContent()) === 'englishfever.com ↗' && (await p.locator('a:has-text("My dashboard")').count()) === 0);
@@ -67,13 +67,13 @@ const OUT = __dirname + '/shots/';
     check('practice starts with a conditional topic', /conditional|Mixed|Advanced/i.test(label), label);
 
     // surprise me from the home card
-    await p.goto(BASE + '/index.html#/home'); await p.waitForSelector('.hello h1'); await p.waitForTimeout(300);
+    await p.goto(BASE + '/index.html#/home'); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300);
     check('with a session left open, Home offers to continue it (and nothing else to start)', /Continue where you stopped/.test(await p.locator('.card.focus').innerText()) && (await p.locator('.card.focus button:has-text("Continue")').count()) === 1, await p.locator('.card.focus').innerText());
     const rs = await p.evaluate(async () => (await (await fetch('api.php?r=session%2Fresume')).json()).resume);
     const it0 = ITEMS[rs.item.id]; const a0 = it0.kind === 'mcq' ? it0.correct : (it0.kind === 'gap' ? it0.answers.map(a => a[0]) : (it0.answers ? it0.answers[0][0] : 'x'));
     await post(p, 'session/answer', { session_id: rs.session.id, item_id: rs.item.id, answer: a0, time_ms: 2000 });   // one answer: now Home offers "Practise now"
     await post(p, 'session/quit', { session_id: rs.session.id });
-    await p.reload(); await p.waitForSelector('.hello h1'); await p.waitForTimeout(300);
+    await p.reload(); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300);
     await p.click('.card.focus button:has-text("Practise now")'); await p.waitForSelector('.task');
     check('Surprise me starts a session without a quick check', /Practice · Question 1 of (8|12)/.test((await p.locator('.sess-top').textContent()).replace(/\s+/g, ' ')), await p.locator('.sess-top').textContent());
 
@@ -91,12 +91,12 @@ const OUT = __dirname + '/shots/';
   {
     const ctx = await b.newContext({ viewport: { width: 1200, height: 900 } }); const p = await ctx.newPage();
     p.on('pageerror', e => errs.push(e.message));
-    await p.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Dash%20Board'); await p.waitForSelector('#fn'); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1'); await p.waitForTimeout(300); await p.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await p.reload(); await p.waitForSelector('.tiles');   // past the first visit (the links come after the first answer)
+    await p.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Dash%20Board'); await p.waitForSelector('#fn'); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300); await p.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await p.reload(); await p.waitForSelector('.tiles');   // past the first visit (the links come after the first answer)
     check('a registered learner has "My dashboard" in the top bar', (await p.locator('.sitelink').innerText()) === 'My dashboard ↗' && /dashboard-demo/.test(await p.locator('.sitelink').getAttribute('href')));
     check('...and in the Home links (shown on phones only: on a computer the top bar has it)', (await p.locator('.tiles a:has-text("My dashboard")').count()) === 1 && !(await p.locator('.tiles a:has-text("My dashboard")').isVisible()) && (await p.locator('.sitelink').isVisible()));
     await p.screenshot({ path: OUT + '98-home-dashboard.png' });
     const m = await ctx.browser().newContext({ ...devices['iPhone 13'] }); const mp = await m.newPage();
-    await mp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Phone%20Dash'); await mp.waitForSelector('#fn'); await mp.click('button[type=submit]'); await mp.waitForSelector('.hello h1'); await mp.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await mp.reload(); await mp.waitForSelector('.tiles');   // past the first visit (the links come after the first answer)
+    await mp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Phone%20Dash'); await mp.waitForSelector('#fn'); await mp.click('button[type=submit]'); await mp.waitForSelector('.home h1, .hello h1'); await mp.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await mp.reload(); await mp.waitForSelector('.tiles');   // past the first visit (the links come after the first answer)
     check('on a phone the Home link is there (the top bar link is hidden)', (await mp.locator('.tiles a:has-text("My dashboard")').isVisible()) && !(await mp.locator('.sitelink').isVisible()));
     const over = await mp.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
     check('phone: no sideways scrolling on Home', !over);

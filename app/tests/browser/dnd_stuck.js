@@ -7,7 +7,7 @@ const BASE = 'http://127.0.0.1:8099';
   const check = (n, c, x) => { ok = ok && !!c; console.log((c ? 'PASS ' : 'FAIL ') + n + (c ? '' : ' -> ' + JSON.stringify(x))); };
   const ctx = await b.newContext({ viewport: { width: 1200, height: 900 } }); const p = await ctx.newPage();
   p.on('pageerror', e => errs.push(e.message));
-  await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.hello h1');
+  await p.goto(BASE + '/index.html'); await p.waitForSelector('#nick'); await p.waitForTimeout(1400); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1');
   const post = (r, d) => p.evaluate(async ([r, d]) => (await fetch('api.php?r=' + r, { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify(d) })).json(), [r, d]);
   async function serveOrder() {
     for (let round = 0; round < 25; round++) {
@@ -80,7 +80,7 @@ const BASE = 'http://127.0.0.1:8099';
 
   // 8. leaving the task while dragging (new task / another page) clears it
   pos = await startDrag(); await p.evaluate(() => { location.hash = '#/home'; });
-  await p.waitForSelector('.hello h1'); await p.waitForTimeout(150);
+  await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(150);
   check('leaving the task: no floating copy', (await ghosts()) === 0 && !(await flag()), await ghosts()); await settle();
 
   // 9. a stale copy does not cover the next task

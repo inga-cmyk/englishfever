@@ -53,7 +53,7 @@
    ],
    "set": {
     "3": "I need a train ticket to Riga. How much ___ it ___? (cost)",
-    "4": "does | will / cost",
+    "4": "does | will | would / cost",
     "9": "How much ___ a ticket to the capital ___ ? (cost)"
    }
   }
@@ -66,7 +66,7 @@
     "My flatmate is always leaving = the front door unlocked. ; Our manager is constantly changing = the meeting times. ; My cousin is forever borrowing = my phone charger. ; The neighbours' dogs are always barking = at the postman."
    ],
    "set": {
-    "4": "My flatmate = is always leaving the front door unlocked. ; Our manager = is constantly changing the meeting times. ; My cousins = are forever borrowing my phone charger. ; The neighbours' dogs = are always barking at the postman.",
+    "4": "My cat = is always sleeping on my keyboard. ; Our manager = is constantly changing the meeting times. ; My cousins = are forever borrowing my phone charger. ; The neighbours' dogs = are always barking at the postman.",
     "9": "My flatmate is always leaving = the front door unlocked. ; Our manager is constantly changing = the meeting times. ; My cousin is forever borrowing = my phone charger. ; The neighbours' dogs are always barking = at the postman."
    }
   }

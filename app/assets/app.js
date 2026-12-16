@@ -1149,8 +1149,8 @@
       }).catch(function () { topic.firstChild.textContent = 'Mixed practice'; });
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });
-    var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic,
-      h('div', { class: 'home-more' }, h('a', { href: '#/rules' }, icon('book'), h('span', null, 'Grammar rules'))))];
+    // no links under the ring: Grammar rules has its own tab in the menu now (teacher, 16 December)
+    var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic)];
     // The line under the ring is a choice (teacher, 16 December): the program's suggestion stays first; the learner may pick
     // the next or started topic, Second Chance or Mixed practice instead, and the ring then starts that. No other links under the ring.
     if (!firstVisit) {

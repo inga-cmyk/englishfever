@@ -129,10 +129,12 @@ const OUT = __dirname + '/shots/';
     check('and can be switched back to English', await p.locator('input[name=lang][value=en]').isChecked());
     await p.locator('label:has(input[name=lang][value=lv])').click(); await p.waitForTimeout(400);
     // rule cards page in Latvian, grouped by area
-    await p.goto(BASE + '/index.html#/rules'); await p.waitForSelector('.ttile-btn');
-    const areasN = await p.locator('.area-block h2').count();
-    await p.locator('.ttile-btn').first().click(); await p.waitForSelector('.rulecard');   // a tile opens its card
-    check('the rule cards page is grouped by area, shows one level (a level picker, 23 November) and a card opens in Latvian', /Kā to veido/.test(await p.locator('.rulecard').first().innerText()) && areasN >= 2 && (await p.locator('input[name=rules-level]:checked').count()) === 1, areasN);
+    await p.goto(BASE + '/index.html#/rules'); await p.waitForSelector('.rtile');
+    const areasN = await p.locator('.rrow h2').count();
+    await p.locator('.rtile').first().click();   // a tile is chosen: the bar with Start appears (16 December)
+    const chosen = await p.locator('.rbar:not([hidden]) .btn').count();
+    await p.locator('.rtile .rtile-rule').first().click(); await p.waitForSelector('.rulecard');   // "?" opens its card
+    check('Grammar rules: rows by area, one level choice (All by default), a tile is chosen with a Start bar, "?" opens the card in Latvian', /Kā to veido/.test(await p.locator('.rulecard').first().innerText()) && areasN >= 2 && chosen === 1 && (await p.locator('input[name=rules-level]:checked').count()) === 1, areasN);
     await p.screenshot({ path: OUT + '99c-rules-lv.png', fullPage: true });
     // above B1.2 there is no Latvian: a mixed conditional task
     r = await post(p, 'session/start', { mode: 'practice', skills: ['cond_mixed'], level: 'B2.1', length: 5 });

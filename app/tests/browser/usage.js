@@ -6,7 +6,7 @@ const res = []; const check = (n, ok, x) => { res.push(ok); console.log((ok ? 'P
   // a student: open pages, a rule card, Surprise me, skip, quit
   const s = await (await b.newContext({ viewport: { width: 1200, height: 900 } })).newPage(); s.on('pageerror', e => errs.push(e.message));
   await s.goto(BASE + '/index.html'); await s.waitForSelector('#nick'); await s.fill('#nick', 'Usage tester'); await s.click('button[type=submit]'); await s.waitForSelector('.home h1, .hello h1');
-  await s.evaluate(() => { location.hash = '#/rules'; }); await s.waitForSelector('.ttile-btn'); await s.locator('.ttile-btn').first().click(); await s.waitForSelector('.rulecard');
+  await s.evaluate(() => { location.hash = '#/rules'; }); await s.waitForSelector('.rtile-rule'); await s.locator('.rtile-rule').first().click(); await s.waitForSelector('.rulecard');
   await s.locator('#c').click();
   const r = await s.evaluate(async () => (await (await fetch('api.php?r=session%2Fstart', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'smart', length: 12, source: 'surprise' }) })).json()));
   await s.goto(BASE + '/index.html#/session'); await s.reload(); await s.waitForSelector('.task');

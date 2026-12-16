@@ -32,8 +32,8 @@ const errors = [];
     if (await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth)) errors.push(scheme + ': sideways scroll');
     // skill card
     // topic tiles on Rules (a new learner's Home has no topic list)
-    await page.goto(BASE + '/index.html#/rules'); await page.waitForSelector('.ttile-btn');
-    const sb2 = page.locator('.ttile-btn').first(); await sb2.scrollIntoViewIfNeeded(); await sb2.hover(); await page.waitForTimeout(350);
+    await page.goto(BASE + '/index.html#/rules'); await page.waitForSelector('.rtile');
+    const sb2 = page.locator('.rtile').first(); await sb2.scrollIntoViewIfNeeded(); await sb2.hover(); await page.waitForTimeout(350);
     const st = await sb2.locator('.ttile').evaluate(e => getComputedStyle(e).transform); if (st === 'none') errors.push(scheme + ': topic tile does not lift');
     await ctx.close();
   }

@@ -3242,43 +3242,106 @@
     return h('span', { class: 'ttile-prog', 'aria-label': 'Progress' }, h('i', { style: 'width:' + Math.max(4, Math.round(100 * (row.progress || 0))) + '%' }));
   }
 
+  /** Grammar rules = the rule cards and the topic picker in one page (teacher, 16 December): a topic search, the levels All / A2 / B1 …,
+   *  every area as a row that slides sideways (like an audiobook app), each tile with its level, a "?" button that opens the rule
+   *  and the learner's progress line. Tapping a tile chooses it (a gold frame); a bar at the bottom shows the choice, the number
+   *  of questions (5-20, 10 by default) and Start. "?" never chooses the tile. */
   function viewRules() {
+    if (!state.dash && state.user.role !== 'teacher') return refreshDash().then(viewRules).catch(fail);   // the progress lines on the tiles
     var lv = state.user.lang === 'lv';
-    function flagBtn(code) {   // the same flags as under the feedback, no words
+    var R = state.rulesPick || (state.rulesPick = { level: 'All', selected: {}, length: 10, query: '' });
+    function flagBtn(code) {   // the same flags as under the feedback, no words: the language of the rule cards
       var on = (code === 'lv') === lv;
       return h('button', { type: 'button', class: 'langbtn ' + code + (on ? ' on' : ''), 'aria-pressed': on ? 'true' : 'false', 'aria-label': code === 'lv' ? 'Latviski' : 'English', title: code === 'lv' ? 'Latviski' : 'English', onclick: function () {
         if (on) return; state.user.lang = code; track('lang', code); api('account/profile', { lang: code }).catch(function () {}); viewRules();
       } });
     }
     var toggle = h('span', { class: 'langswitch' }, flagBtn('lv'), flagBtn('en'));
-    // a level picker, as on Practice (teacher, 23 November): the cards of the chosen level only, so C1 cards show only at C1
+    var FULL = state.meta.full_levels, SKC = state.meta.skill_counts || {};
     function fullOf(l) { return String(l || '').slice(0, 2); }
-    var LVS = ['A2', 'B1', 'B2', 'C1'].filter(function (l) { return state.meta.skills.some(function (s) { return (s.levels || []).some(function (x) { return fullOf(x) === l; }); }); });
-    if (LVS.indexOf(state.rulesLevel) < 0) { var g = fullOf(learnerLevel(state.dash) || 'A2'); state.rulesLevel = LVS.indexOf(g) >= 0 ? g : LVS[0]; }
-    var at = state.rulesLevel;
-    function hasLevel(levels) { return (levels || []).some(function (x) { return fullOf(x) === at; }); }
-    var levelRow = h('div', { class: 'seg lvseg', role: 'radiogroup', 'aria-label': 'Level', style: 'margin:0 0 16px' }, LVS.map(function (l) {
-      var inp = h('input', { type: 'radio', name: 'rules-level', value: l, checked: l === at, onchange: function () { state.rulesLevel = l; track('rules_level', l); viewRules(); } });
+    var LVS = ['A2', 'B1', 'B2', 'C1'].filter(function (l) { return state.meta.skills.some(function (s) { return (SKC[s.id] || {})[l]; }); });
+    if (R.level !== 'All' && LVS.indexOf(R.level) < 0) R.level = 'All';
+    function chosenLevels() { return R.level === 'All' ? FULL.filter(function (l) { return LVS.indexOf(l) >= 0; }) : [R.level]; }
+    function countAt(s) { return chosenLevels().reduce(function (n, l) { return n + ((SKC[s.id] || {})[l] || 0); }, 0); }
+    function fold(t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9' -]+/g, ' '); }
+    function matches(text, words) {
+      var hay = ' ' + fold(text).replace(/\s+/g, ' ');
+      return words.every(function (w) { return hay.indexOf(' ' + w) >= 0 || (w.length > 3 && hay.indexOf(w) >= 0); });
+    }
+    var body = h('div'), bar = h('div', { class: 'rbar', hidden: true });
+    function tile(s) {   // a topic tile: tap = choose; "?" = the rule
+      var on = !!R.selected[s.id];
+      var at = chosenLevels().filter(function (l) { return (SKC[s.id] || {})[l]; });
+      var badge = R.level !== 'All' && at.length && at.indexOf(cardLevel(s)) < 0 ? at[0] : null;   // the level that will be practised
+      var rule = h('button', { type: 'button', class: 'rtile-rule', 'aria-label': (lv ? 'Likums: ' : 'Rule: ') + s.label, title: lv ? 'Lasīt likumu' : 'Read the rule',
+        onclick: function (e) { e.preventDefault(); e.stopPropagation(); rulesModal(s.id); } }, '?');
+      var b = h('div', { class: 'rtile' + (on ? ' on' : ''), role: 'checkbox', tabindex: '0', 'aria-checked': on ? 'true' : 'false', 'aria-label': s.label },
+        topicTile(s, null, badge), rule);
+      function flip() { R.selected[s.id] = !R.selected[s.id]; if (!R.selected[s.id]) delete R.selected[s.id]; b.classList.toggle('on', !!R.selected[s.id]); b.setAttribute('aria-checked', R.selected[s.id] ? 'true' : 'false'); track('rules_pick', s.id); drawBar(); }
+      b.addEventListener('click', flip);
+      b.addEventListener('keydown', function (e) { if (e.target === b && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); flip(); } });
+      return b;
+    }
+    function row(title, items) {
+      if (!items.length) return null;
+      return h('section', { class: 'rrow' }, h('h2', null, title), h('div', { class: 'rslider' }, items));
+    }
+    function draw() {
+      var words = fold(R.query).split(/\s+/).filter(Boolean).map(function (w) { return w.length > 5 ? w.replace(/(ing|ed|es|s)$/, '') : w; });
+      var skills = state.meta.skills.filter(function (s) { return countAt(s) > 0; });
+      var out = [];
+      if (words.length) {   // the search looks in every area of the chosen level(s): topic names first, then the area names
+        var found = skills.filter(function (sk) { return matches([sk.label].concat((skillById(sk.id) || sk).aka || []).join(' '), words); });
+        if (!found.length) found = skills.filter(function (sk) { return matches((state.meta.areas.filter(function (a) { return a.id === sk.area; })[0] || {}).label || '', words); });
+        found.sort(byCard);
+        out.push(found.length ? row((lv ? 'Atrastas tēmas: ' : 'Topics found: ') + found.length, found.map(tile))
+          : h('p', { class: 'muted', style: 'margin:18px 0' }, 'No topic found. Try one word, e.g. passive, conditional, article.'));
+      } else {
+        var ch = chosenLevels();
+        var pts = (state.meta.new_points || []).filter(function (p) { return (p.levels || []).some(function (l) { return ch.indexOf(fullOf(l)) >= 0; }); });
+        var newOnes = skills.filter(function (s) { return isNewTopic(s.id); }).sort(byNewest);
+        out.push(row('New', newOnes.map(tile).concat(pts.map(function (p) {
+          var all = state.meta.new_points || [];
+          return h('button', { type: 'button', class: 'ttile-btn', onclick: function () { pointModal(p); } }, pointTile(p, all.indexOf(p)));
+        }))));
+        state.meta.areas.forEach(function (a) {
+          out.push(row(a.label, skills.filter(function (s) { return inArea(s, a.id); }).sort(byCard).map(tile)));
+        });
+      }
+      body.replaceChildren.apply(body, out.filter(Boolean));
+      drawBar();
+    }
+    var lenDrop = h('select', { class: 'ptop-len', 'aria-label': 'Number of questions', title: 'Number of questions', onchange: function (e) { R.length = +e.target.value; } },
+      [5, 10, 15, 20].map(function (k) { return h('option', { value: String(k), selected: k === R.length }, String(k)); }));
+    var startBtn = h('button', { class: 'btn', type: 'button' }, 'Start', icon('arrow'));
+    function drawBar() {
+      var ids = Object.keys(R.selected);
+      bar.hidden = !ids.length;
+      if (!ids.length) return;
+      var names = ids.map(function (id) { var s = skillById(id); return s ? s.label.replace(/\s*[(:].*$/, '') : id; });
+      bar.replaceChildren(h('div', { class: 'pbar-what' }, h('b', null, ids.length === 1 ? '1 topic' : ids.length + ' topics'), h('span', { class: 'small muted' }, names.join(' + '))), lenDrop, startBtn);
+    }
+    startBtn.addEventListener('click', function () {
+      var ids = Object.keys(R.selected); if (!ids.length) return;
+      // the levels: the chosen one, or (All) every level where these topics have questions
+      var lvls = R.level !== 'All' ? [R.level] : FULL.filter(function (l) { return ids.some(function (id) { return (SKC[id] || {})[l]; }); });
+      startBtn.disabled = true; startBtn.setAttribute('aria-busy', 'true');
+      api('session/start', { mode: 'practice', skills: ids, levels: lvls, length: R.length, source: 'practice_page' }).then(function (r) {
+        R.selected = {}; state.sess = newSess(r.session, r.item); location.hash = '#/session';
+      }).catch(function (e) { startBtn.disabled = false; startBtn.removeAttribute('aria-busy'); UI.toast(e.message); });
+    });
+    var search = h('input', { type: 'search', class: 'topic-search', 'aria-label': 'Find a topic', placeholder: 'Search a topic, e.g. "used to"', autocomplete: 'off', spellcheck: 'false', value: R.query,
+      oninput: function () { R.query = search.value.trim(); draw(); },
+      onchange: function () { if (R.query) track('topic_search', R.query.slice(0, 40)); } });
+    var levelRow = h('div', { class: 'seg lvseg', role: 'radiogroup', 'aria-label': 'Level' }, ['All'].concat(LVS).map(function (l) {
+      var inp = h('input', { type: 'radio', name: 'rules-level', value: l, checked: l === R.level, onchange: function () { R.level = l; track('rules_level', l); draw(); } });
       return h('label', null, inp, h('span', null, l));
     }));
-    var pts = (state.meta.new_points || []).filter(function (p) { return hasLevel(p.levels); });
-    var newTopics = state.meta.skills.filter(function (s) { return isNewTopic(s.id) && hasLevel(s.levels); }).sort(byNewest);
-    show(h('div', null, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Reference'), h('h1', { style: 'margin:0' }, 'Rule cards')), toggle),
-      levelRow,
-      (pts.length || newTopics.length) ? h('div', { class: 'area-block' }, h('h2', null, 'New'), h('div', { class: 'tilegrid' },
-        newTopics.map(function (s) {   // new topics are under New too, as on Practice (teacher, 3 December)
-          return h('button', { type: 'button', class: 'ttile-btn', onclick: function () { rulesModal(s.id); } }, topicTile(s));
-        }),
-        pts.map(function (p, i) {   // the new grammar points first (teacher, 15 November)
-        return h('button', { type: 'button', class: 'ttile-btn', onclick: function () { pointModal(p); } }, pointTile(p, i));
-      }))) : null,
-      state.meta.areas.map(function (a, i) {   // tiles by area; a tile opens its rule card
-        var list = state.meta.skills.filter(function (s) { return inArea(s, a.id) && hasLevel(s.levels); }).sort(byCard);
-        if (!list.length) return null;
-        return h('div', { class: 'area-block' }, h('h2', null, a.label), h('div', { class: 'tilegrid' }, list.map(function (s) {
-          return h('button', { type: 'button', class: 'ttile-btn', onclick: function () { rulesModal(s.id); } }, topicTile(s));
-        })));
-      })));
+    draw();
+    show(h('div', { class: 'rpage' }, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Practice'), h('h1', { style: 'margin:0' }, 'Grammar rules')), toggle),
+      h('div', { class: 'search-wrap' }, icon('search'), search), levelRow,
+      h('p', { class: 'small muted rhint' }, lv ? 'Pieskaries kartītēm, lai izvēlētos tēmas. ? atver likumu.' : 'Tap cards to choose topics. ? opens the rule.'),
+      body, bar));
   }
   function rulesModal(id, inTask, note) {
     var s = skillById(id);

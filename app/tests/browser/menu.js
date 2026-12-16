@@ -18,38 +18,34 @@ const OUT = __dirname + '/shots/';
   {
     const { ctx, p } = await guest({ viewport: { width: 1200, height: 900 } });
     await p.waitForTimeout(300);
-    const txt = await p.locator('main').innerText();
-    check('a new learner\'s Home asks the level first (teacher, 6 November): five choices and nothing else', (await p.locator('.card.focus').count()) === 1 && (await p.locator('.card.focus .self-lv').count()) === 5 && /What's your English level\?/.test(await p.locator('.card.focus').innerText()) && (await p.locator('.tiles .tile').count()) === 0 && !/option [123]/i.test(txt) && (await p.locator('.stat').count()) === 0, [await p.locator('.card.focus').innerText()]);
+    // the new Home (teacher, 15 December): a greeting, one round button, two links; the level and the test come in a sheet after Start practice
+    check('a new learner\'s Home is calm: greeting, Start practice, Choose a topic, Grammar rules', /^Welcome, /.test(await p.locator('.home-hi').innerText()) && /Start practice/.test(await p.locator('.home-ring').innerText()) && (await p.locator('.home-more a').allInnerTexts()).join('|').replace(/\s+/g, ' ').trim() === 'Choose a topic|Grammar rules', await p.locator('.home-more a').allInnerTexts());
+    await p.click('.home-ring'); await p.waitForSelector('.modal .self-lv');
+    check('Start practice asks the level first: five choices', (await p.locator('.modal .self-lv').count()) === 5 && /What's your English level\?/.test(await p.locator('.modal').innerText()));
     await p.locator('.self-lv', { hasText: 'B1' }).click(); await p.waitForSelector('.test-sizes');
-    check('then the level test: three lengths and "Skip the test", nothing else on the screen', (await p.locator('.test-sizes .test-size').count()) === 3 && (await p.locator('.skip-test').count()) === 1 && (await p.locator('.tiles').count()) === 0 && (await p.locator('main a:has-text("Create account"), main button:has-text("Log in")').count()) === 0);
+    check('with a level: start 5 questions at that level, or take the test', /Start 5 questions at B1/.test(await p.locator('.modal').innerText()) && (await p.locator('.modal button:has-text("Take a level test")').count()) === 1, await p.locator('.modal').innerText());
+    await p.locator('.modal button:has-text("Take a level test")').dispatchEvent('click');   // the sheet slides in: a plain click can land while it moves
+    check('the level test: three lengths', (await p.locator('.modal .test-sizes .test-size').count()) >= 3 && /Quick[\s\S]*Medium[\s\S]*Full/.test(await p.locator('.modal').innerText()), await p.locator('.modal').innerText());
     check('the level is stored', (await p.evaluate(async () => (await (await fetch('api.php?r=me')).json()).user.self_level)) === 'B1');
-
     await p.screenshot({ path: OUT + '01-first-visit.png' });
-    await post(p, 'account/profile', { self_level: 'unknown' });   // the checks below expect no own level (Practise now = Surprise me)
-    check('a new learner has no Your topics list yet (the Topics button is there)', (await p.locator('details.card.fold').count()) === 0);
-    await p.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json();
-      await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: 'x' }) });
-      await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); });
-    await p.reload(); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300);
-    check('the topics and progress are folded away by default (after the first answers)', (await p.locator('details.card.fold[open]').count()) === 0 && (await p.locator('details.card.fold > summary .h3').allInnerTexts()).join('|') === 'My progress|Your topics', await p.locator('details.card.fold > summary .h3').allInnerTexts());
-    await p.locator('details.card.fold > summary:has-text("Your topics")').click(); await p.waitForTimeout(150);
-    check('a guest sees the website link, not "My dashboard"', (await p.locator('.sitelink').textContent()) === 'englishfever.com ↗' && (await p.locator('a:has-text("My dashboard")').count()) === 0);
-    check('"Your topics" is grouped by area (fold-away sections)', (await p.locator('details.area-fold > summary .h3').allInnerTexts()).join('|').toLowerCase() === 'active tenses|passive tenses|conditionals|reported speech|questions inside sentences', await p.locator('details.area-fold > summary .h3').allInnerTexts());
-    await p.screenshot({ path: OUT + '95-home-areas.png', fullPage: true });
-
+    await p.keyboard.press('Escape'); await p.goto(BASE + '/index.html#/home'); await p.reload(); await p.waitForSelector('.home-ring');
+    await post(p, 'account/profile', { self_level: 'unknown' });   // the checks below expect no own level (Keep going = Surprise me)
+    await p.reload(); await p.waitForSelector('.home-ring');   // the page reads the level again
+    check('a guest\'s logo link goes to the website, in a new tab', (await p.locator('a.brand-logo').getAttribute('target')) === '_blank' && /englishfever\.com/.test(await p.locator('a.brand-logo').getAttribute('title')));
     // picker
     await p.goto(BASE + '/index.html#/practice'); await p.waitForSelector('.picker-group');
     const M = await (await p.request.get(BASE + '/api.php?r=meta')).json();
     const has = (s, lvls) => lvls.some(l => ((M.skill_counts[s.id] || {})[l] || 0) > 0);
     const topicsAt = lvls => M.skills.filter(s => has(s, lvls)).length;
     check('the picker shows only the levels that have questions (A2 to B2); A1, C1 and C2 are not shown', (await p.locator('.lvseg label').count()) === 3 && (await p.locator('.lvseg input:disabled').count()) === 0 && (await p.locator('.lvseg input[value=A1]').count()) === 0 && (await p.locator('.lvseg input[value=C2]').count()) === 0);
-    check('only one level is chosen to start with, and it is A2 for a new learner', (await p.locator('.lvseg input:checked').count()) === 1 && (await p.locator('.lvseg input[value=A2]').isChecked()));
+    check('only one level is chosen to start with, and it is A2 for a new learner', (await p.locator('.lvseg input:checked').count()) === 1 && (await p.locator('.lvseg input[value=A2]').isChecked()), await p.locator('.lvseg input').evaluateAll(xs => xs.map(x => x.value + (x.checked ? '+' : ''))));
     check('all areas start closed', (await p.locator('details.picker-group[open]').count()) === 0);
     await p.evaluate(() => document.querySelectorAll('details.picker-group').forEach(d => { d.open = true; }));
-    check('at A2 only the topics that have A2 questions are listed (' + topicsAt(['A2']) + ')', (await p.locator('.chipsel label').count()) === topicsAt(['A2']), await p.locator('.chipsel label').count());
+    const uniq = async () => new Set(await p.locator('.chipsel input').evaluateAll(xs => xs.map(x => x.value))).size;   // a topic can sit in the New group and in a second area too (22 November)
+    check('at A2 only the topics that have A2 questions are listed (' + topicsAt(['A2']) + ')', (await uniq()) === topicsAt(['A2']), await uniq());
     await p.locator('.lvseg label', { hasText: /^B1$/ }).click(); await p.waitForTimeout(100);
     await p.evaluate(() => document.querySelectorAll('details.picker-group').forEach(d => { d.open = true; }));
-    check('pressing B1 adds the B1 topics (' + topicsAt(['A2', 'B1']) + ' in all)', (await p.locator('.chipsel label').count()) === topicsAt(['A2', 'B1']), await p.locator('.chipsel label').count());
+    check('pressing B1 adds the B1 topics (' + topicsAt(['A2', 'B1']) + ' in all)', (await uniq()) === topicsAt(['A2', 'B1']), await uniq());
     await p.locator('.lvseg label', { hasText: /^B1$/ }).click(); await p.waitForTimeout(100);
     check('Surprise me is on the Practice page too', (await p.locator('button:has-text("Surprise me")').count()) === 1);
     const cond = p.locator('details.picker-group', { hasText: 'Conditionals' });
@@ -68,13 +64,13 @@ const OUT = __dirname + '/shots/';
 
     // surprise me from the home card
     await p.goto(BASE + '/index.html#/home'); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300);
-    check('with a session left open, Home offers to continue it (and nothing else to start)', /Continue where you stopped/.test(await p.locator('.card.focus').innerText()) && (await p.locator('.card.focus button:has-text("Continue")').count()) === 1, await p.locator('.card.focus').innerText());
+    check('with a session left open, the round button continues it', /Continue/.test(await p.locator('.home-ring').innerText()), await p.locator('.home-ring').innerText());
     const rs = await p.evaluate(async () => (await (await fetch('api.php?r=session%2Fresume')).json()).resume);
     const it0 = ITEMS[rs.item.id]; const a0 = it0.kind === 'mcq' ? it0.correct : (it0.kind === 'gap' ? it0.answers.map(a => a[0]) : (it0.answers ? it0.answers[0][0] : 'x'));
     await post(p, 'session/answer', { session_id: rs.session.id, item_id: rs.item.id, answer: a0, time_ms: 2000 });   // one answer: now Home offers "Practise now"
     await post(p, 'session/quit', { session_id: rs.session.id });
     await p.reload(); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300);
-    await p.click('.card.focus button:has-text("Practise now")'); await p.waitForSelector('.task');
+    await p.click('.home-ring'); await p.waitForSelector('.task');
     check('Surprise me starts a session without a quick check', /Practice · Question 1 of (8|12)/.test((await p.locator('.sess-top').textContent()).replace(/\s+/g, ' ')), await p.locator('.sess-top').textContent());
 
     // placement sizes
@@ -91,13 +87,12 @@ const OUT = __dirname + '/shots/';
   {
     const ctx = await b.newContext({ viewport: { width: 1200, height: 900 } }); const p = await ctx.newPage();
     p.on('pageerror', e => errs.push(e.message));
-    await p.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Dash%20Board'); await p.waitForSelector('#fn'); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300); await p.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await p.reload(); await p.waitForSelector('.tiles');   // past the first visit (the links come after the first answer)
-    check('a registered learner has "My dashboard" in the top bar', (await p.locator('.sitelink').innerText()) === 'My dashboard ↗' && /dashboard-demo/.test(await p.locator('.sitelink').getAttribute('href')));
-    check('...and in the Home links (shown on phones only: on a computer the top bar has it)', (await p.locator('.tiles a:has-text("My dashboard")').count()) === 1 && !(await p.locator('.tiles a:has-text("My dashboard")').isVisible()) && (await p.locator('.sitelink').isVisible()));
+    await p.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Dash%20Board'); await p.waitForSelector('#fn'); await p.click('button[type=submit]'); await p.waitForSelector('.home h1, .hello h1'); await p.waitForTimeout(300); await p.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await p.reload(); await p.waitForSelector('.home-ring');   // past the first visit (the links come after the first answer)
+    check('a registered learner\'s logo link goes to My dashboard, in a new tab (15 December)', /dashboard-demo/.test(await p.locator('a.brand-logo').getAttribute('href')) && (await p.locator('a.brand-logo').getAttribute('target')) === '_blank' && /My dashboard/.test(await p.locator('a.brand-logo').getAttribute('title')));
     await p.screenshot({ path: OUT + '98-home-dashboard.png' });
     const m = await ctx.browser().newContext({ ...devices['iPhone 13'] }); const mp = await m.newPage();
-    await mp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Phone%20Dash'); await mp.waitForSelector('#fn'); await mp.click('button[type=submit]'); await mp.waitForSelector('.home h1, .hello h1'); await mp.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await mp.reload(); await mp.waitForSelector('.tiles');   // past the first visit (the links come after the first answer)
-    check('on a phone the Home link is there (the top bar link is hidden)', (await mp.locator('.tiles a:has-text("My dashboard")').isVisible()) && !(await mp.locator('.sitelink').isVisible()));
+    await mp.goto(BASE + '/sso-demo.php?uid=' + (Math.floor(Math.random() * 900000) + 3000) + '&name=Phone%20Dash'); await mp.waitForSelector('#fn'); await mp.click('button[type=submit]'); await mp.waitForSelector('.home h1, .hello h1'); await mp.evaluate(async () => { const r = await (await fetch('api.php?r=session/start', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ mode: 'practice', skills: ['present_simple'], level: 'A2.1', length: 3 }) })).json(); await fetch('api.php?r=session/answer', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id, item_id: r.item.id, answer: '', skip: true }) }); await fetch('api.php?r=session/quit', { method: 'POST', headers: { 'X-EF': '1', 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: r.session.id }) }); }); await mp.reload(); await mp.waitForSelector('.home-ring');   // past the first visit (the links come after the first answer)
+    check('on a phone the logo link to My dashboard is there too', (await mp.locator('a.brand-logo').isVisible()) && /dashboard-demo/.test(await mp.locator('a.brand-logo').getAttribute('href')));
     const over = await mp.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
     check('phone: no sideways scrolling on Home', !over);
     await m.close(); await ctx.close();
@@ -122,7 +117,8 @@ const OUT = __dirname + '/shots/';
     await p.click('.task .checkbtn'); await p.waitForSelector('.feedback');
     const fbLv = await p.locator('.feedback').innerText();
     check('with Latvian chosen the explanation is in Latvian', /Kāpēc:/.test(fbLv) && !/Why:/.test(fbLv), fbLv.slice(0, 120));
-    check('no rule or flags under the feedback, a fun line instead', (await p.locator('.feedback details.rule, .feedback .langbtn').count()) === 0 && (await p.locator('.feedback .fun-line').count()) === 1);
+    check('no rule under the feedback, a fun line, and the language flags at the top (12 December)', (await p.locator('.feedback details.rule').count()) === 0 && (await p.locator('.feedback .fun-line').count()) === 1 && (await p.locator('.feedback .langbtn').count()) === 2,
+      [await p.locator('.feedback details.rule').count(), await p.locator('.feedback .fun-line').count(), await p.locator('.feedback .langbtn').count()]);
     await p.screenshot({ path: OUT + '99-latvian-feedback.png', fullPage: true });
     // remembered: the profile shows the choice, and the next feedback is Latvian at once
     await p.goto(BASE + '/index.html#/profile'); await p.waitForSelector('input[name=lang]');

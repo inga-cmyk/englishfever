@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-16 13:52 (16 December, commit 01e9b43, deployed by the agent on Inga's request)
+- **Grammar rules page = rule cards + topic picker:** search, levels All / A2 / B1 / B2 (All by default), every area a row that slides sideways, tile = level top left, raised "?" button top right (opens the rule, never chooses), progress line; tap a tile to choose it (gold frame), a bar at the bottom shows the choice, 5/10/15/20 questions and Start. The Practice tab is unchanged for now.
+- **Light theme:** edges of fields and choosers greyish beige #948C7C (about 3:1).
+
 ## Live: version 2026-12-16 13:46 (16 December, commit b1eb2c6, deployed by the agent on Inga's request)
 - **Home:** one word "Review" under the ring; its topics are listed in the choice sheet.
 - **Dark theme:** edges of text fields, gaps, level and count choosers visible (#968F85, about 5:1), gaps and fields a slightly lighter fill.

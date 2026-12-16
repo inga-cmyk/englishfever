@@ -58,7 +58,7 @@ const OUT = __dirname + '/shots/';
   await dp.waitForSelector('#fn'); const pre = await dp.inputValue('#fn'); if (pre !== 'Dark') errors.push('name not prefilled with the first name: ' + pre); const heading = await dp.locator('h1').innerText(); if (!/How should we show your name/.test(heading)) errors.push('nickname screen heading wrong: ' + heading); await dp.screenshot({ path: OUT + '24-dark-name-screen.png' }); await dp.click('button[type=submit]');
   await dp.waitForSelector('.home h1, .hello h1'); await dp.waitForTimeout(400);
   await dp.screenshot({ path: OUT + '22-dark-mobile-home.png', fullPage: false });
-  await dp.goto(BASE + '/index.html#/practice'); await dp.waitForSelector('details.picker-group'); await dp.locator('details.picker-group summary').first().click(); await dp.waitForSelector('.chipsel'); await dp.screenshot({ path: OUT + '23-dark-mobile-picker.png', fullPage: false });
+  await dp.goto(BASE + '/index.html#/topics'); await dp.waitForSelector('details.picker-group'); await dp.locator('details.picker-group summary').first().click(); await dp.waitForSelector('.chipsel'); await dp.screenshot({ path: OUT + '23-dark-mobile-picker.png', fullPage: false });
   console.log(errors.length ? 'ERRORS:\n' + errors.join('\n') : 'no errors');
   await browser.close();
 })().catch(e => { console.error('FAILED', e); process.exit(1); });

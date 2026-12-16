@@ -12,7 +12,7 @@ async function practise(pg) {
   // the install card shows from the third day of use: pretend two earlier visit days
   await pg.evaluate(() => { const d = n => new Date(Date.now() - n * 86400000).toDateString(); localStorage.setItem('ef_visit_days', JSON.stringify([d(2), d(1)])); });
   await pg.evaluate(() => { location.hash = '#/rules'; }); await pg.waitForTimeout(200);
-  await pg.evaluate(() => { location.hash = '#/practice'; }); await pg.reload(); await pg.waitForSelector('.picker-group');   // the cards that were on Home are on Practice now (15 December)
+  await pg.evaluate(() => { location.hash = '#/topics'; }); await pg.reload(); await pg.waitForSelector('.picker-group');   // the cards that were on Home are on Practice now (15 December)
 }
 const errs = []; let ok = true;
 const check = (n, c, x) => { ok = ok && !!c; console.log((c ? 'PASS ' : 'FAIL ') + n + (c ? '' : '  -> ' + JSON.stringify(x))); };
@@ -49,7 +49,7 @@ const check = (n, c, x) => { ok = ok && !!c; console.log((c ? 'PASS ' : 'FAIL ')
   await p.goto(BASE + '/index.html#/profile'); await p.waitForSelector('#pn');
   check('desktop profile without a browser install button: nothing to say, no card', (await p.locator('#install-card').count()) === 0);
   await p.evaluate(() => { const e = new Event('beforeinstallprompt'); e.prompt = () => Promise.resolve(); e.userChoice = Promise.resolve({ outcome: 'dismissed' }); window.dispatchEvent(e); });
-  await p.goto(BASE + '/index.html#/practice'); await p.waitForSelector('.picker-group'); await p.goto(BASE + '/index.html#/profile'); await p.waitForSelector('#install-card', { timeout: 3000 }).catch(() => {});
+  await p.goto(BASE + '/index.html#/topics'); await p.waitForSelector('.picker-group'); await p.goto(BASE + '/index.html#/profile'); await p.waitForSelector('#install-card', { timeout: 3000 }).catch(() => {});
   const dtxt = await p.locator('#install-card').count() ? await p.locator('#install-card').innerText() : '';
   check('desktop with a browser install button: "Install the app on this computer"', /Install the app on this computer/.test(dtxt) && /Install the app/.test(dtxt) && !/phone/i.test(dtxt), dtxt);
 
@@ -78,7 +78,7 @@ const check = (n, c, x) => { ok = ok && !!c; console.log((c ? 'PASS ' : 'FAIL ')
   await a.fill('#nick', 'Droid'); await a.click('button[type=submit]'); await a.waitForSelector('.home h1, .hello h1'); await practise(a);
   // practise() reloads the page (the Practice page reads the answers then): the browser offers the install prompt again
   await a.evaluate(() => { window.__prompted = 0; const e = new Event('beforeinstallprompt'); e.prompt = () => { window.__prompted++; return Promise.resolve(); }; e.userChoice = Promise.resolve({ outcome: 'accepted' }); window.dispatchEvent(e); location.hash = '#/rules'; });
-  await a.waitForTimeout(200); await a.evaluate(() => { location.hash = '#/practice'; }); await a.waitForSelector('.picker-group');
+  await a.waitForTimeout(200); await a.evaluate(() => { location.hash = '#/topics'; }); await a.waitForSelector('.picker-group');
   const btn = a.locator('#install-card button:has-text("Install the app")'); await btn.waitFor();
   await btn.click(); await a.waitForTimeout(300);
   check('Android: "Install the app" calls the browser prompt', (await a.evaluate(() => window.__prompted)) === 1);

@@ -336,7 +336,7 @@
     if (['home', 'practice', 'rules', 'leaderboard', 'profile', 'placement', 'summary'].indexOf(name) >= 0) track('page', name);
     show(loading());
     var v = {
-      home: viewHome, practice: viewPractice, placement: viewPlacementIntro, session: viewSession, summary: viewSummary,
+      home: viewHome, practice: viewPractice, topics: function () { viewPracticePicker(); }, placement: viewPlacementIntro, session: viewSession, summary: viewSummary,
       leaderboard: viewLeaderboard, profile: viewProfile, teacher: function () { return parts[1] === 'student' ? viewTeacherStudent(parts[2]) : viewTeacher(); },
       history: viewHistory, nickname: viewNickname, rules: viewRules, topic: viewTopicLink, reports: viewReports, tasks: viewTasks, evidence: viewEvidence, usage: viewUsage,
     }[name];
@@ -536,7 +536,7 @@
 
   /** My learning path: the course-book order and what this learner has mastered (docs/LEARNING-PATH.md).
       Shows the current step with a button, the next few steps and how many are done; "All steps" opens the whole path. */
-  function pathCard() {
+  function pathCard(nextOnly) {   // nextOnly: the recommended step and the 2 after it, See more = up to 10 further steps (progress page, teacher, 16 December)
     var card = h('div', { class: 'card pathcard' }, h('div', { class: 'row between' }, h('h2', { style: 'margin:0' }, 'My learning path'), h('span', { class: 'small muted' }, '…')));
     var all = false;
     function start(el, st) { startPathStep(el, st, st.id === path.current); }
@@ -565,11 +565,13 @@
         card.replaceChildren(h('h2', { style: 'margin:0 0 6px' }, 'My learning path'),
           h('p', { class: 'muted', style: 'margin:0 0 12px' }, 'Find your level first, and your path appears here.'),
           h('div', { class: 'row', style: 'gap:14px;align-items:center' }, h('a', { class: 'btn', href: '#/placement' }, 'Find my level', icon('arrow')),
-            h('a', { class: 'linkbtn', href: '#/practice' }, 'or choose a topic')));
+            h('a', { class: 'linkbtn', href: '#/rules' }, 'or choose a topic')));
         return;
       }
       var ci = steps.findIndex(function (s) { return s.id === path.current; });
-      var show = all ? steps.map(function (s, i) { return [s, i]; })
+      var from = ci < 0 ? 0 : ci, rest = steps.slice(from + 3, from + 13).length;
+      var show = nextOnly ? steps.map(function (s, i) { return [s, i]; }).filter(function (p) { return p[1] >= from && p[1] < from + (all ? 13 : 3); })
+        : all ? steps.map(function (s, i) { return [s, i]; })
         : steps.map(function (s, i) { return [s, i]; }).filter(function (p) { return ci < 0 ? p[1] >= steps.length - 3 : (p[1] >= ci - 2 && p[1] <= ci + 2); });   // two steps done before it, then the recommended step (teacher, 12 December: the path reads as an order)
       // the whole level at a glance (teacher, 16 November): "A2: 6 of 14 steps done" with a line; the level of the recommended step
       var cur = ci >= 0 ? steps[ci] : steps[steps.length - 1], L = lv(cur.level);
@@ -577,10 +579,10 @@
       var over = h('div', { class: 'pover' }, h('div', { class: 'pover-t' }, h('b', null, L), ': ' + nDone + ' of ' + mine.length + ' steps done'),
         h('div', { class: 'meter green', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(mine.length), 'aria-valuenow': String(nDone) }, h('i', { style: 'width:' + Math.round(100 * nDone / Math.max(1, mine.length)) + '%' })));
       card.replaceChildren(
-        h('h2', { style: 'margin:0' }, 'My learning path'), h('p', { class: 'muted path-sub' }, 'The recommended order. Start at the top.'),
+        h('h2', { style: 'margin:0' }, 'My learning path'), h('p', { class: 'muted path-sub' }, nextOnly ? 'Your next steps.' : 'The recommended order. Start at the top.'),
         over,
         h('div', { class: 'ppath' }, show.map(function (p) { return node(p[0]); })),
-        h('button', { type: 'button', class: 'btn ghost small', style: 'margin-top:6px', onclick: function () { all = !all; draw(); } }, all ? 'Show less' : 'All steps'));
+        nextOnly && !rest ? null : h('button', { type: 'button', class: 'btn ghost small', style: 'margin-top:6px', onclick: function () { all = !all; draw(); } }, all ? 'Show less' : (nextOnly ? 'See more (' + rest + ' next steps)' : 'All steps')));
     }
     api('path').then(function (r) { var k = 0; r.steps.forEach(function (st) { if (!st.needs) st.num = ++k; }); path = r; draw(); }).catch(function () { card.remove(); });
     return card;
@@ -1936,8 +1938,39 @@
   }
 
   // ───────── practice picker ─────────
+  /** The Practice tab (target icon) = the learner's own progress on one screen (teacher, 16 December): This week with the reminder,
+   *  My level (with the level test offered to those who never took it or took it long ago), My progress (the practices done)
+   *  and My learning path (the next 3 steps, See more = up to 10 further). Topics are chosen on Grammar rules now. */
   function viewPractice() {
-    if (!state.dash) { var pf = state.prefill; return refreshDash().then(function () { state.prefill = pf; viewPractice(); }).catch(fail); }
+    if (state.user.role === 'teacher' || state.prefill) return viewPracticePicker();
+    if (!state.dash) return refreshDash().then(viewPractice).catch(fail);
+    var d = state.dash, started = d.totals && d.totals.answers > 0;
+    var out = [h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'You'), h('h1', { style: 'margin:0' }, 'My progress')))];
+    if (!started) {   // nothing answered yet: no empty charts, only where to begin
+      out.push(h('div', { class: 'card' }, h('h2', { style: 'margin:0 0 6px' }, 'Your progress shows here'),
+        h('p', { class: 'muted', style: 'margin:0 0 14px' }, 'After your first practice you will see your week, your level and your next steps.'),
+        h('div', { class: 'row', style: 'gap:14px;align-items:center' }, h('a', { class: 'btn', href: '#/home' }, 'Start practice', icon('arrow')),
+          h('a', { class: 'linkbtn', href: '#/placement' }, 'or find my level'))));
+      var gb0 = state.user.guest ? guestBanner() : null; if (gb0) out.push(gb0);
+      show(h('div', { class: 'sess progress-page' }, out)); return;
+    }
+    var tw = thisWeekCard(d); if (tw) out.push(tw);
+    // My level, with the test offered when it was never taken, is from an older test version, or is due again
+    var rep = d.placement && d.placement.report, pst = d.placement_status || {};
+    var ls = levelScale(learnerLevel(d), rep), invite = null;
+    if (!pst.has) invite = ['Check your level', 'You have not taken the level test yet. About 10 minutes.', 'Take the level test'];
+    else if (pst.old || pst.can_retake) invite = ['Check your level again', pst.old ? 'The level test is more accurate now. About 10 minutes, new questions.' : 'Your last test was on ' + new Date(pst.at * 1000).toLocaleDateString() + '. See how far you have come.', 'Take the test'];
+    out.push(h('div', { class: 'card pad-s', style: 'margin:16px 0' }, ls,
+      invite ? h('div', { class: 'lvl-invite' }, h('div', null, h('b', null, invite[0]), h('div', { class: 'small muted' }, invite[1])),
+        h('a', { class: 'btn small', href: '#/placement', onclick: function () { track('retake', 'progress'); } }, invite[2])) : null));
+    out.push(recentCard(d, true));
+    out.push(pathCard(true));
+    var gb = state.user.guest ? guestBanner() : null; if (gb) out.push(gb);
+    var ic = installCard(false); if (ic) out.push(ic);
+    show(h('div', { class: 'sess progress-page' }, out));
+  }
+  function viewPracticePicker() {
+    if (!state.dash) { var pf = state.prefill; return refreshDash().then(function () { state.prefill = pf; viewPracticePicker(); }).catch(fail); }
     var d = state.dash;
     var pre = state.prefill; state.prefill = null;
     var FULL = state.meta.full_levels, COUNT = state.meta.level_counts, SKC = state.meta.skill_counts || {};

@@ -94,7 +94,7 @@ const OUT = __dirname + '/shots/';
   } await page.screenshot({ path: OUT + '06-placement-result.png', fullPage: true });
 
   // practice picker + session of 10 with all kinds
-  await page.goto(BASE + '/index.html#/practice');
+  await page.goto(BASE + '/index.html#/topics');
   await page.waitForSelector('.lvseg');
   for (const l of ['A2', 'B1', 'B2']) {   // B1 only (no C1 level since 12 November)
     const on = await page.locator('.lvseg input[value="' + l + '"]').isChecked();

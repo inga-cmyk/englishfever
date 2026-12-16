@@ -33,7 +33,7 @@ const OUT = __dirname + '/shots/';
     await p.reload(); await p.waitForSelector('.home-ring');   // the page reads the level again
     check('a guest\'s logo link goes to the website, in a new tab', (await p.locator('a.brand-logo').getAttribute('target')) === '_blank' && /englishfever\.com/.test(await p.locator('a.brand-logo').getAttribute('title')));
     // picker
-    await p.goto(BASE + '/index.html#/practice'); await p.waitForSelector('.picker-group');
+    await p.goto(BASE + '/index.html#/topics'); await p.waitForSelector('.picker-group');
     const M = await (await p.request.get(BASE + '/api.php?r=meta')).json();
     const has = (s, lvls) => lvls.some(l => ((M.skill_counts[s.id] || {})[l] || 0) > 0);
     const topicsAt = lvls => M.skills.filter(s => has(s, lvls)).length;

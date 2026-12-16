@@ -53,7 +53,7 @@ const tok = (uid, name, teacher) => { const x = Buffer.from(JSON.stringify({ uid
   await t.screenshot({ path: __dirname + '/shots/73-teacher-avatars.png' });
   // phone: tab bar uses the avatar
   const m = await b.newContext({ ...devices['iPhone 13'] }); const mp = await m.newPage(); await mp.goto(BASE + '/sso.php?token=' + tok(7777 + Math.floor(Math.random() * 100), 'Phone Pat')); await mp.waitForSelector('#fn'); await mp.click('button[type=submit]'); await mp.waitForSelector('.home h1, .hello h1');
-  check('phone: the Profile tab shows the avatar', (await mp.locator('.tabbar a svg.avatar').count()) === 1);
+  check('phone: the avatar in the top right corner leads to the profile (teacher, 16 December)', (await mp.locator('.topbar .avatar-link svg.avatar').isVisible()) && (await mp.locator('.tabbar a svg.avatar').count()) === 0 && (await mp.locator('.tabbar a[href="#/rules"]').count()) === 1);
   const over = await mp.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1); check('phone: no sideways scrolling', !over);
   await mp.screenshot({ path: __dirname + '/shots/74-phone-avatar.png' });
   check('no page errors', errs.length === 0, errs); console.log(ok ? '\nALL PASS' : '\nSOME FAILED'); await b.close(); process.exit(ok ? 0 : 1);

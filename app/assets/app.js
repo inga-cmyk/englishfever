@@ -178,10 +178,10 @@
     var teacher = state.user.role === 'teacher';
     var items = teacher
       ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/practice', 'Practice', 'target'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']])
-      : [['#/home', 'Home', 'home'], ['#/practice', 'Practice', 'target'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']];
+      : [['#/home', 'Home', 'home'], ['#/rules', 'Rules', 'book'], ['#/practice', 'Progress', 'target'], ['#/leaderboard', 'Ranking', 'trophy']];   // the profile is the round avatar in the top right corner on every screen; Rules took its tab (teacher, 16 December)
     if (!feat('leaderboard')) items = items.filter(function (i) { return i[0] !== '#/leaderboard'; });
     var nav = h('nav', { class: 'nav', 'aria-label': 'Main' }, items.map(function (i) {
-      return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
+      return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, { Rules: 'Grammar rules', Ranking: 'Leaderboard' }[i[1]] || i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
     }));
     var tabs = h('nav', { class: 'tabbar', 'aria-label': 'Main' }, items.map(function (i) {
       // icons only, no words under them (teacher, 15 December); the name stays for screen readers

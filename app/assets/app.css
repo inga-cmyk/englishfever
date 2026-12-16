@@ -383,7 +383,8 @@ h1[tabindex="-1"]:focus, main:focus { outline: none; }
 .avcolors { display: flex; gap: 10px; flex-wrap: wrap; }
 .avcolor { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--line); cursor: pointer; padding: 0; }
 .avcolor[aria-checked="true"] { outline: 3px solid var(--sel); outline-offset: 2px; }
-@media (max-width: 560px) { .avatar-link { display: none; } }
+/* the avatar stays in the top right corner on a phone too: it is the way to the profile (teacher, 16 December) */
+@media (max-width: 560px) { .avatar-link .avatar { width: 30px !important; height: 30px !important; } }
 
 /* drag-and-drop tasks */
 .dnd { margin-bottom: 18px; }

@@ -1615,8 +1615,8 @@ input[type="text"], input[type="password"], input[type="search"], input[type="em
 
 /* Rule card popup: a round close cross in the popup's own top right corner (teacher, 16 December); the language flags sit left of it. */
 .modal:has(.card-x) { position: relative; }
-.card-tools { flex: none; display: flex; align-items: center; gap: 10px; margin-top: 2px; margin-right: 34px; }
+.card-tools { flex: none; display: flex; align-items: center; gap: 10px; margin-top: 2px; margin-right: 22px; }
 .card-tools .card-flags { margin-top: 0; }
-.card-x { position: absolute; top: 10px; right: 10px; z-index: 2; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--field-line, var(--line)); background: var(--surface); color: var(--ink); font-size: 24px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0 0 2px; }
+.card-x { position: absolute; top: 5px; right: 5px; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--field-line, var(--line)); background: var(--surface); color: var(--ink); font-size: 24px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0 0 2px; }
 .card-x:hover { background: var(--bg); }
 .card-x:focus-visible { outline: 3px solid var(--brand, #1F6B57); outline-offset: 2px; }

@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-16 23:23 (16 December, commit 60248ab, deployed by the agent on Inga's request)
+- **Home:** no Grammar rules link under the ring any more (Rules has its own tab). The tour points at the Rules tab, explains choosing cards on Grammar rules, the Progress page and the avatar for the profile.
+- Only assets/app.js, assets/tour.js, index.html, card.html and src/version.php were uploaded, on top of live 21:15 (content files unchanged). The package tool could not run: item_gates stops on 8 report-fixed tasks of 16 December without a blind check, so dist/DEPLOYED.json still lists 21:15.
+
 ## Live: version 2026-12-16 18:30 (16 December, commit 55e72b1, deployed by the agent on Inga's request)
 - **Navigation:** the profile is the round avatar in the top right corner on every screen (phone too). Phone tabs (icons only): Home, Rules, Progress, Ranking. Desktop menu: Home, Grammar rules, Progress, Leaderboard.
 - **Level test invite** on My progress: "Find your exact level. About 10 minutes."

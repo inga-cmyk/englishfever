@@ -28,11 +28,13 @@ _P11 = Path(__file__).with_name('draft_fixes_20261122j.json')   # last look at t
 FIXES11 = json.loads(_P11.read_text()) if _P11.exists() else {}
 _P12 = Path(__file__).with_name('draft_fixes_20261207.json')   # near-copy pairs in 'has a mistake' tasks and joins that only copy (gates mistake, copy; 7 December)
 FIXES12 = json.loads(_P12.read_text()) if _P12.exists() else {}
+_P13 = Path(__file__).with_name('draft_fixes_20261216.json')   # learners' reports, 16 December (docs/task-drafts/reports-2026-12-16.md)
+FIXES13 = json.loads(_P13.read_text()) if _P13.exists() else {}
 
 
 def apply(name, row):
     row = _apply(FIXES, name, row)
-    for fixes in (FIXES2, FIXES3, FIXES4, FIXES5, FIXES6, FIXES7, FIXES8, FIXES9, FIXES10, FIXES11, FIXES12):
+    for fixes in (FIXES2, FIXES3, FIXES4, FIXES5, FIXES6, FIXES7, FIXES8, FIXES9, FIXES10, FIXES11, FIXES12, FIXES13):
         if row is not None: row = _apply(fixes, name, row)
     return row
 

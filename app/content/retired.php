@@ -8807,6 +8807,24 @@ return json_decode(<<<'EF_JSON_END'
 "wrong_why_lv": {}
 },
 {
+"id": "fu-A22-5a-r3",
+"skill": "future",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "You see dark clouds. Which sentence is a prediction from what you can see now?",
+"correct": "It's going to rain.",
+"wrong": [
+"It rains a lot here.",
+"It rained last night.",
+"It will rain next May."
+],
+"why": "*It is going to rain* highlights evidence visible now. *It will rain* is also a possible prediction, but does not highlight that evidence as directly.",
+"wrong_why": {},
+"why_lv": "*It is going to rain* uzsver tagad redzamās pazīmes. Arī *It will rain* var izteikt prognozi, bet neuzsver redzamo pamatojumu tik tieši.",
+"wrong_why_lv": {}
+},
+{
 "id": "fu-B11-5a-r3",
 "skill": "future",
 "level": "B1.1",
@@ -10542,6 +10560,24 @@ return json_decode(<<<'EF_JSON_END'
 "why": "This is how it usually works, and who sells the tickets is not important: present simple passive, *are* + 3rd form: *Tickets are sold at the door.* *Tickets* is plural, so *are*, not *is*.",
 "wrong_why": {},
 "why_lv": "Tā tas notiek parasti, un nav svarīgi, kas pārdod: Present Simple ciešamā kārta, *are* + 3. forma: *Tickets are sold at the door.* *Tickets* ir daudzskaitlī, tāpēc *are*, nevis *is*.",
+"wrong_why_lv": {}
+},
+{
+"id": "pc-B11-5a-r5",
+"skill": "present_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence means 'for now, not for ever'?",
+"correct": "I'm living with my parents.",
+"wrong": [
+"I live with my parents.",
+"I lived with my parents.",
+"I lived with my parents for ten years."
+],
+"why": "*I'm living with my parents* sounds temporary (for now, not for ever). *I live with my parents* sounds permanent.",
+"wrong_why": {},
+"why_lv": "*I'm living with my parents* izklausās pēc pagaidu situācijas (pagaidām, ne uz visiem laikiem). *I live with my parents* izklausās pastāvīgi.",
 "wrong_why_lv": {}
 }
 ]

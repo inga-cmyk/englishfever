@@ -20056,5 +20056,77 @@
 "why": "For advice we say: *If I were you, I would* + base verb.",
 "wrong_why": {},
 "why_lv": "Padomam saka: *If I were you, I would* + pamatforma."
+},
+{
+"id": "pc-B11-5a-r5",
+"skill": "present_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Which sentence means 'for now, not for ever'?",
+"correct": "I'm living with my parents.",
+"wrong": [
+"I live with my parents.",
+"I lived with my parents.",
+"I lived with my parents for ten years."
+],
+"why": "*I'm living with my parents* sounds temporary (for now, not for ever). *I live with my parents* sounds permanent.",
+"wrong_why": {},
+"why_lv": "*I'm living with my parents* izklausās pēc pagaidu situācijas (pagaidām, ne uz visiem laikiem). *I live with my parents* izklausās pastāvīgi.",
+"wrong_why_lv": {}
+},
+{
+"id": "fu-A22-2a-r3",
+"skill": "future",
+"level": "A2.2",
+"bloom": 2,
+"kind": "mcq",
+"q": "Which sentence is about a plan?",
+"correct": "I'm going to start a course in March.",
+"wrong": [
+"Your bag looks heavy. I'll carry it.",
+"I think prices will go up in March.",
+"The phone's ringing. I'll answer it."
+],
+"why": "*Going to* shows a plan or intention made before speaking.",
+"wrong_why": {},
+"why_lv": "*Going to* rāda plānu vai nodomu, kas radies pirms runāšanas.",
+"wrong_why_lv": {}
+},
+{
+"id": "psp-A22-5a-r5",
+"skill": "present_simple_passive",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "'Where can I buy tickets?' 'Tickets ___ at the door.' Choose the correct option.",
+"correct": "are sold",
+"wrong": [
+"is sold",
+"were sold",
+"are selling"
+],
+"why": "This is how it usually works, and who sells the tickets is not important: present simple passive, *are* + 3rd form: *Tickets are sold at the door.* *Tickets* is plural, so *are*, not *is*.",
+"wrong_why": {},
+"why_lv": "Tā tas notiek parasti, un nav svarīgi, kas pārdod: Present Simple ciešamā kārta, *are* + 3. forma: *Tickets are sold at the door.* *Tickets* ir daudzskaitlī, tāpēc *are*, nevis *is*.",
+"wrong_why_lv": {}
+},
+{
+"id": "cz-A22-5a-r3",
+"skill": "cond_zero",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Choose the correct option: If you ___ blue and yellow, you get green.",
+"correct": "mix",
+"wrong": [
+"will mix",
+"mixes",
+"mixed"
+],
+"why": "In the zero conditional both verbs are in the present simple. *Will* is not used.",
+"wrong_why": {},
+"why_lv": "Zero conditional abi darbības vārdi ir Present Simple. *Will* nelieto.",
+"wrong_why_lv": {}
 }
 ]

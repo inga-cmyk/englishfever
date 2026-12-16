@@ -1,0 +1,89 @@
+{
+ "typical-b2c1-1.csv": [
+  {
+   "match": [
+    "gap",
+    "I'll leave you my number in case you ___ any problems with the flat. (have)",
+    "have | should have | happen to have | do have"
+   ],
+   "set": {
+    "2": "mcq",
+    "3": "Choose the correct option: I'll leave you my number in case you ___ any problems with the flat.",
+    "4": "have",
+    "5": "will have | would have | had had",
+    "9": "Take an umbrella in case it ___ later. (rain) || I'll leave you my number in case you ___ any problems with the flat. (have)",
+    "13": ""
+   }
+  }
+ ],
+ "correct-mistake-1.csv": [
+  {
+   "match": [
+    "text",
+    "Correct the mistake: Sorry, I am not understanding the question. Can you say it again?",
+    "Sorry, I don't understand the question. Can you say it again? | Sorry, I can't understand the question. Can you say it again? | Sorry, I didn't understand the question. Can you say it again?"
+   ],
+   "set": {
+    "3": "Correct the mistake: Sorry, I am not understanding the question.",
+    "4": "Sorry, I don't understand the question. | Sorry, I do not understand the question. | Sorry, I can't understand the question. | Sorry, I didn't understand the question.",
+    "9": "Correct the mistake: Sorry, I am not understanding the question. Can you say it again?",
+    "13": "Sorry, I can't understand the question. :: Also correct: *can't understand* says you are not able to understand it. *understand* is a state verb, so never *am understanding*."
+   }
+  }
+ ],
+ "b1-passives-1.csv": [
+  {
+   "match": [
+    "gap",
+    "I can't answer now: my application ___ checked.",
+    "is being"
+   ],
+   "set": {
+    "3": "I'm still waiting for an answer. At the moment my visa application ___ checked.",
+    "9": "I can't answer now: my application ___ checked."
+   }
+  }
+ ],
+ "b1-tenses-1.csv": [
+  {
+   "match": [
+    "gap",
+    "How much ___ a ticket to the capital ___ ? (cost)",
+    "does | did | will | would / cost"
+   ],
+   "set": {
+    "3": "I need a train ticket to Riga. How much ___ it ___? (cost)",
+    "4": "does | will / cost",
+    "9": "How much ___ a ticket to the capital ___ ? (cost)"
+   }
+  }
+ ],
+ "gap-points-b12-1.csv": [
+  {
+   "match": [
+    "match",
+    "Match each beginning with its ending.",
+    "My flatmate is always leaving = the front door unlocked. ; Our manager is constantly changing = the meeting times. ; My cousin is forever borrowing = my phone charger. ; The neighbours' dogs are always barking = at the postman."
+   ],
+   "set": {
+    "4": "My flatmate = is always leaving the front door unlocked. ; Our manager = is constantly changing the meeting times. ; My cousins = are forever borrowing my phone charger. ; The neighbours' dogs = are always barking at the postman.",
+    "9": "My flatmate is always leaving = the front door unlocked. ; Our manager is constantly changing = the meeting times. ; My cousin is forever borrowing = my phone charger. ; The neighbours' dogs are always barking = at the postman."
+   }
+  }
+ ],
+ "gap-points-a2-1.csv": [
+  {
+   "match": [
+    "mcq",
+    "Choose the correct option: I ___ eat meat.",
+    "no longer"
+   ],
+   "set": {
+    "3": "Which sentence is correct?",
+    "4": "I no longer eat meat.",
+    "5": "I don't eat meat no more. | I no more eat meat. | I don't any more eat meat.",
+    "9": "Choose the correct option: I ___ eat meat."
+   }
+  }
+ ]
+}

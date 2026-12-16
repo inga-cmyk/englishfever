@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Not uploaded yet (16 December, later)
+- **A report written while looking back at an earlier task is no longer lost:** with no Send button (12 December) it was sent only with Continue or a page change; looking back there is no Continue, so Previous, Next or Back to question dropped it. Now any button that leaves the task sends it. Research data: none (reports only).
+- **Tests brought up to date** with the December app (new Home, Practice page, admin-only pages, fix it now, no XP for wrong answers, rule cards with a capital first word); every test of `app/tests/browser/run_all.sh` passes again. The two logo files (`assets/site-logo-dark.png`, `site-logo-gold.png`) are in git now (copied from the live app), so the dev server has them too. Test teachers are admins only in `config/config.local.php` (the dev config).
+
 ## Live: version 2026-12-16 08:17 (16 December, put in by Inga from the small zip)
 
 The first upload gave 403: the zip's files had permissions 600 (`writestr` with a plain name). Inga fixed the permissions on the server; the agent checked: the page, `card.html`, `api.php?r=config` and every `assets/*.js|css` answer 200, `app.js` and `app.css` match the package. Since then `tools/package_practice_app.py` and `tools/deploy_plan.py --zip` write every file as rw-r--r-- and the packaging stops when one is not.

@@ -2416,6 +2416,9 @@
         }
         if (continueButton) continueButton.addEventListener('click', sendNow, true);
         window.addEventListener('hashchange', sendNow, { once: true });
+        // looking back there is no Continue: any button that leaves this task (Previous, Next, Back to question, a dot) sends it (16 December: it was lost)
+        var scope = box.closest('.sess') || document;
+        scope.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('button'); if (b && !panel.contains(b) && !sent) sendNow(); }, true);
         box.hidden = true;
         foot.insertBefore(panel, foot.firstChild);
         var sp = foot.parentNode && foot.parentNode.parentNode && foot.parentNode.parentNode.querySelector('.fb-spacer'); if (sp) sp.style.height = (foot.parentNode.offsetHeight + 12) + 'px';

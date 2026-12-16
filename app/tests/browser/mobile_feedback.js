@@ -51,7 +51,7 @@ const APP = path.resolve(__dirname, '../..');
       await page.screenshot({path:path.join(process.env.EF_REVIEW_SHOTS,'feedback-'+lang+'.png'),fullPage:true});
     }
     await page.getByRole('button',{name:'Something is wrong',exact:true}).click();
-    assert(!(await page.getByRole('button',{name:'See my results',exact:true}).isEnabled())); checks++;
+    assert(await page.getByRole('button',{name:'See my results',exact:true}).isEnabled()); checks++;   // no Send button: the comment goes with Continue / See my results (12 December)
     await page.getByRole('textbox',{name:'Comment',exact:true}).fill('Regression test comment');
     await page.getByRole('button',{name:'Cancel',exact:true}).click();
     assert(await page.getByRole('button',{name:'See my results',exact:true}).isEnabled()); checks++;

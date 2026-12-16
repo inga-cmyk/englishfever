@@ -61,8 +61,12 @@ const BASE = 'http://127.0.0.1:8099';
   await p.locator('.feedback .rate .rate-b[aria-label="Something is wrong"]').click(); await p.waitForSelector('.feedback .rate-p');
   check('looking back: 👎 opens the reasons and the comment box', (await p.locator('.feedback .rate-p .rate-c').count()) === 5 && (await p.locator('.feedback .rate-p textarea').count()) === 1);
   await p.locator('.feedback .rate-p .rate-c').nth(4).click(); await p.fill('.feedback .rate-p textarea', 'The example is from another sentence.');
-  await p.locator('.feedback .rate-p button:has-text("Send")').click(); await p.waitForSelector('.feedback .rate .rate-q:has-text("Thanks for your feedback.")');
-  check('looking back: the report is sent', (await p.locator('.feedback .rate-p').count()) === 0);
+  // no Send button (12 December): leaving the task sends it, also while looking back (16 December: Previous / Next lost it)
+  const sentReq = p.waitForResponse(r => /api\.php\?r=report\b/.test(r.url()) && r.request().method() === 'POST', { timeout: 5000 }).then(() => true).catch(() => false);
+  await p.click('.feedback button:has-text("Previous")'); await p.waitForTimeout(300);
+  check('looking back: the report is sent when the learner moves on', await sentReq);
+  await p.click('.feedback button:has-text("Next")'); await p.waitForSelector('.feedback .rate .rate-q:has-text("Thanks for your feedback.")');
+  check('back on task 4: it says thanks, no report box', (await p.locator('.feedback .rate-p').count()) === 0);
   const t4 = answered[3];
   const lockedAll = await p.evaluate(() => [...document.querySelectorAll('.task input')].every(i => i.disabled));
   check('task 4 is read-only and shows the saved answer', lockedAll && (t4.kind === 'order' || t4.kind === 'match' || (t4.kind === 'gap' && (await p.locator('.task input[type=text]').count()) === 0) ? true : t4.kind === 'mcq' ? (await p.locator('.task input[type=radio]:checked').getAttribute('value')) === t4.given : (await p.locator('.task input[type=text]').evaluateAll(a => a.map(x => x.value))).join('|') === [].concat(t4.given).join('|')), t4);

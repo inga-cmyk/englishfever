@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-16 13:46 (16 December, commit b1eb2c6, deployed by the agent on Inga's request)
+- **Home:** one word "Review" under the ring; its topics are listed in the choice sheet.
+- **Dark theme:** edges of text fields, gaps, level and count choosers visible (#968F85, about 5:1), gaps and fields a slightly lighter fill.
+
 ## Live: version 2026-12-16 10:58 (16 December, commit db109a9, deployed by the agent on Inga's request)
 - **Home:** under the round button only an underlined Grammar rules link; the topic line under the button opens a choice (suggested / next or started topic / Second Chance / Mixed practice) and the button then starts it.
 - **A report written while looking back at an earlier task is no longer lost:** with no Send button (12 December) it was sent only with Continue or a page change; looking back there is no Continue, so Previous, Next or Back to question dropped it. Now any button that leaves the task sends it. Research data: none (reports only).

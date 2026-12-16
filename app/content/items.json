@@ -785,21 +785,21 @@
 "why_lv": "*Want* ir stāvokļa darbības vārds, tāpēc lieto Present Simple: *She wants a new phone.*"
 },
 {
-"id": "pc-B11-5a-r5",
+"id": "pc-B11-5a-r6",
 "skill": "present_continuous",
 "level": "B1.1",
 "bloom": 5,
 "kind": "mcq",
-"q": "Which sentence means 'for now, not for ever'?",
-"correct": "I'm living with my parents.",
+"q": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+"correct": "I'm living in Riga this month.",
 "wrong": [
-"I live with my parents.",
-"I lived with my parents.",
-"I lived with my parents for ten years."
+"I live in Riga.",
+"I lived in Riga.",
+"I've lived in Riga for years."
 ],
-"why": "*I'm living with my parents* sounds temporary (for now, not for ever). *I live with my parents* sounds permanent.",
+"why": "Only for now, not your real home: *I'm living in Riga this month.* *I live in Riga* would mean Riga is your home.",
 "wrong_why": {},
-"why_lv": "*I'm living with my parents* izklausās pēc pagaidu situācijas (pagaidām, ne uz visiem laikiem). *I live with my parents* izklausās pastāvīgi.",
+"why_lv": "Tikai pagaidām, ne tavas īstās mājas: *I'm living in Riga this month.* *I live in Riga* nozīmētu, ka Rīga ir tavas mājas.",
 "wrong_why_lv": {}
 },
 {
@@ -2655,21 +2655,21 @@
 "wrong_why_lv": {}
 },
 {
-"id": "fu-A22-5a-r3",
+"id": "fu-A22-5a-r4",
 "skill": "future",
 "level": "A2.2",
 "bloom": 5,
 "kind": "mcq",
-"q": "You see dark clouds. Which sentence is a prediction from what you can see now?",
+"q": "Look at those dark clouds! Which sentence fits?",
 "correct": "It's going to rain.",
 "wrong": [
 "It rains a lot here.",
 "It rained last night.",
 "It will rain next May."
 ],
-"why": "*It is going to rain* highlights evidence visible now. *It will rain* is also a possible prediction, but does not highlight that evidence as directly.",
+"why": "You can see the clouds now, so you know what will happen: *It's going to rain.*",
 "wrong_why": {},
-"why_lv": "*It is going to rain* uzsver tagad redzamās pazīmes. Arī *It will rain* var izteikt prognozi, bet neuzsver redzamo pamatojumu tik tieši.",
+"why_lv": "Mākoņus tu redzi tagad, tāpēc zini, kas notiks: *It's going to rain.*",
 "wrong_why_lv": {}
 },
 {

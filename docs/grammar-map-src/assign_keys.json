@@ -19714,5 +19714,9 @@
 "cmp_pres | A2.2 | gap | A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do) | ": [
 "ps_pc",
 "read"
+],
+"present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. | ": [
+"stative",
+"read"
 ]
 }

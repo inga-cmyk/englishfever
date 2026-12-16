@@ -541,6 +541,7 @@ ps_form,A2.1,present_simple,B1.1,check,gap,read,,b1-tenses-1.csv:17,present_simp
 ps_form,A2.1,present_simple,B1.1,check,gap,read,,b1-tenses-1.csv:19,present_simple | B1.1 | gap | The company ___ over two hundred people and ___ offices in five countries. | 
 ps_form,A2.1,present_simple,B1.1,learn,gap,read,,b1-tenses-1.csv:20,present_simple | B1.1 | gap | The sun ___ in the east and ___ in the west. | 
 ps_form,A2.1,present_simple,B1.1,use,gap,read,,b1-tenses-1.csv:21,"present_simple | B1.1 | gap | He usually ___ his emails first thing in the morning, before he ___ a coffee. (check / make) | "
+ps_form,A2.1,present_simple,B1.1,learn,gap,rule (new or changed task),,b1-tenses-1.csv:24,present_simple | B1.1 | gap | I need a train ticket to Riga. How much ___ it ___? (cost) | 
 ps_form,A2.1,present_simple,B1.1,learn,text,read,,b1-tenses-1.csv:27,present_simple | B1.1 | text | Rewrite with never: I don't eat fast food. | 
 ps_form,A2.1,present_simple,B1.1,learn,match,read,,b1-tenses-1.csv:29,present_simple | B1.1 | match | Match each sentence with its use. | The sun rises in the east. = a general truth ; I go to the gym on Tuesdays. = a habit ; The bus leaves at 6.15. = a timetable ; She works in a bank. = a permanent situation
 ps_form,A2.1,present_simple,B1.1,learn,match,read,,b1-tenses-1.csv:30,present_simple | B1.1 | match | Match each beginning with its ending. | My brother always forgets = his keys. ; The shops never open = on Sundays. ; Our teacher usually gives = us homework. ; They sometimes eat = out on Fridays.
@@ -604,7 +605,6 @@ ps_negq,A2.1,present_simple,B1.1,check,order,read,,b1-tenses-1.csv:11,present_si
 ps_negq,A2.1,present_simple,B1.1,check,gap,read,,b1-tenses-1.csv:15,"present_simple | B1.1 | gap | Your sister speaks Italian, but ___ she speak French? | "
 ps_negq,A2.1,present_simple,B1.1,learn,gap,read,,b1-tenses-1.csv:18,present_simple | B1.1 | gap | I ___ understand why she ___ always late. | 
 ps_negq,A2.1,present_simple,B1.1,learn,gap,read,,b1-tenses-1.csv:23,present_simple | B1.1 | gap | She ___ meat because she is a vegetarian. (not / eat) | 
-ps_negq,A2.1,present_simple,B1.1,learn,gap,read,,b1-tenses-1.csv:24,present_simple | B1.1 | gap | How much ___ a ticket to the capital ___ ? (cost) | 
 ps_negq,A2.1,present_simple,B1.1,learn,text,read,,b1-tenses-1.csv:25,present_simple | B1.1 | text | Make it negative: My colleagues work from home on Fridays. | 
 ps_negq,A2.1,present_simple,B1.1,learn,text,read,,b1-tenses-1.csv:26,present_simple | B1.1 | text | Make a question with How often: He visits his parents. | 
 ps_negq,A2.1,present_simple,B1.1,learn,text,read,,b1-tenses-1.csv:28,present_simple | B1.1 | text | Make a question with What time: The bank opens at nine. | 
@@ -628,7 +628,6 @@ ps_pc,A2.1,cmp_pres,A2.1,use,gap,read,,gap-fill-a2-1.csv:36,present_continuous |
 ps_pc,A2.1,cmp_pres,A2.1,use,text,read,,gap-fill-a2-1.csv:37,present_continuous | A2.1 | text | Rewrite the sentence about this moment. Start with *Right now*: My sister reads the news on her phone. | 
 ps_pc,A2.1,cmp_pres,A2.2,use,gap,read,,cmp-pres-1.csv:4,cmp_pres | A2.2 | gap | A: What ___ you ___? B: I'm a nurse. I work at the children's hospital. (do / do) | 
 ps_pc,A2.1,cmp_pres,A2.2,check,gap,read,,contrast-1.csv:9,"present_continuous | A2.2 | gap | Tom usually ___ to work, but today he ___ the bus. | "
-ps_pc,A2.1,cmp_pres,B1.1,learn,mcq,rule (new or changed task),pc-B11-5a-r5,built-in,"present_continuous | B1.1 | mcq | Which sentence means 'for now, not for ever'? | I'm living with my parents."
 ps_pc,A2.1,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:38,"present_simple | B1.1 | mcq | Choose the correct option: Mina ___ at the bank, but today she is working from home. | usually works"
 ps_pc,A2.1,cmp_pres,B1.1,check,mcq,read,,b1-tenses-1.csv:78,"present_continuous | B1.1 | mcq | Choose the correct option: I usually walk to work, but this week I ___ the bus because of the snow. | am taking"
 ps_pc,A2.1,cmp_pres,B1.1,use,gap,read,,b1-upgrades-1.csv:8,present_continuous | B1.1 | gap | Why ___ so much coffee these days? You usually only drink tea. (you / drink) | 
@@ -1348,7 +1347,7 @@ mustnt_dont,A2.2,modal_verbs,B1.1,learn,mcq,read,,modal-verbs-1.csv:29,modal_ver
 mustnt_dont,A2.2,modal_verbs,B1.1,learn,match,read,,modal-verbs-1.csv:36,modal_verbs | B1.1 | match | Match each sentence with its meaning. | You must wear a seat belt. = It is the law. ; You don't have to come. = It is not necessary. ; You mustn't park here. = It is not allowed. ; You should sleep more. = It is good advice.
 mustnt_dont,A2.2,modal_verbs,B1.1,use,text,read,,modal-verbs-1.csv:61,modal_verbs | B1.1 | text | Rewrite with mustn't: It is not allowed to use phones in the cinema. | 
 mustnt_dont,A2.2,modal_verbs,B1.1,check,order,read,,twins-1.csv:9,modal_verbs | B1.1 | order | Put the words in order. | you don't have to bring any food
-no_longer,A2.2,used_to,A2.2,check,mcq,read,,gap-points-a2-1.csv:77,used_to | A2.2 | mcq | Choose the correct option: I ___ eat meat. | no longer
+no_longer,A2.2,used_to,A2.2,check,mcq,rule (new or changed task),,gap-points-a2-1.csv:77,used_to | A2.2 | mcq | Which sentence is correct? | I no longer eat meat.
 no_longer,A2.2,used_to,A2.2,check,mcq,read,,gap-points-a2-1.csv:78,used_to | A2.2 | mcq | Choose the correct option: She doesn't work here ___. | any more
 no_longer,A2.2,used_to,A2.2,check,mcq,read,,gap-points-a2-1.csv:79,used_to | A2.2 | mcq | Which sentence is correct? | We are no longer friends.
 no_longer,A2.2,used_to,A2.2,check,mcq,read,,gap-points-a2-1.csv:80,used_to | A2.2 | mcq | Which sentence is correct? | He no longer plays the guitar.
@@ -1664,6 +1663,7 @@ pc_temp,A2.2,cmp_pres,A2.2,check,mcq,read,,a2-extras-1.csv:35,present_continuous
 pc_temp,A2.2,cmp_pres,A2.2,learn,match,read,,contrast-1.csv:10,present_continuous | A2.2 | match | Match each sentence with its meaning. | I live in Riga. = This is my permanent home. ; I'm living with my aunt. = This is for a short time. ; I'm moving on Saturday. = This is a plan for the future.
 pc_temp,A2.2,cmp_pres,B1.1,learn,mcq,read,pc-B11-2a,built-in,present_continuous | B1.1 | mcq | Which sentence describes a change that is happening now? | The weather is getting colder.
 pc_temp,A2.2,cmp_pres,B1.1,use,gap,read,pc-B11-3a-r4,built-in,present_continuous | B1.1 | gap | These days more people ___ from home. (work) | 
+pc_temp,A2.2,cmp_pres,B1.1,check,mcq,rule (new or changed task),pc-B11-5a-r6,built-in,"present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm living in Riga this month."
 pc_temp,A2.2,cmp_pres,B1.1,use,write,read,pc-B11-6a-r2,built-in,present_continuous | B1.1 | write | What is changing in your life or your city these days? Write one sentence. | 
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:42,present_continuous | B1.1 | order | Put the words in order. | prices are rising faster than wages these days
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:44,present_continuous | B1.1 | order | Put the words in order. | my sister is staying with us until the end of the month
@@ -1994,7 +1994,7 @@ should,A2.2,modal_verbs,B1.1,learn,mcq,read,,modal-verbs-1.csv:62,modal_verbs | 
 stative,A2.2,cmp_pres,A2.2,check,mcq,read,,a2-extras-1.csv:36,present_continuous | A2.2 | mcq | Which sentence is NOT correct? | I'm not understanding this exercise.
 stative,A2.2,cmp_pres,A2.2,check,mcq,read,,cmp-pres-1.csv:3,"cmp_pres | A2.2 | mcq | Choose the correct option: Can you say it again, please? I don't ___ you. | understand"
 stative,A2.2,cmp_pres,A2.2,use,text,read,,contrast-1.csv:11,present_continuous | A2.2 | text | Correct the mistake: I'm knowing the answer. | 
-stative,A2.2,cmp_pres,A2.2,use,text,read,,correct-mistake-1.csv:7,"present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. Can you say it again? | "
+stative,A2.2,cmp_pres,A2.2,use,text,read,,correct-mistake-1.csv:7,"present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. | "
 stative,A2.2,cmp_pres,B1.1,check,mcq,read,ps-B11-4a-r4,built-in,present_simple | B1.1 | mcq | Which sentence is NOT correct? | My uncle is owning a shop.
 stative,A2.2,cmp_pres,B1.1,check,mcq,read,ps-B11-5a-r3,built-in,present_simple | B1.1 | mcq | Which sentence is correct? | I want a coffee.
 stative,A2.2,cmp_pres,B1.1,check,mcq,read,pc-B11-4a-r2,built-in,present_continuous | B1.1 | mcq | Which sentence is NOT correct? | She is wanting a new phone.
@@ -2225,7 +2225,7 @@ vp_to,A2.2,verb_patterns,B1.1,check,mcq,read,,b1-new-3.csv:135,verb_patterns | B
 vp_to,A2.2,verb_patterns,B1.2,check,gap,read,,b1-new-3.csv:118,verb_patterns | B1.2 | gap | He pretended ___ asleep. | 
 will_going,A2.2,future,A2.2,check,mcq,read,fu-A22-1a,built-in,future | A2.2 | mcq | Look at those clouds! It ___ rain. | is going to
 will_going,A2.2,future,A2.2,learn,mcq,rule (new or changed task),fu-A22-2a-r3,built-in,future | A2.2 | mcq | Which sentence is about a plan? | I'm going to start a course in March.
-will_going,A2.2,future,A2.2,learn,mcq,read,fu-A22-5a-r3,built-in,future | A2.2 | mcq | You see dark clouds. Which sentence is a prediction from what you can see now? | It's going to rain.
+will_going,A2.2,future,A2.2,check,mcq,rule (new or changed task),fu-A22-5a-r4,built-in,future | A2.2 | mcq | Look at those dark clouds! Which sentence fits? | It's going to rain.
 will_going,A2.2,future,A2.2,check,gap,read,var-fu-a22-bank-01-r2,built-in,future | A2.2 | gap | I decided yesterday: I ___ a course next month. The phone is ringing — I ___ it! | 
 will_going,A2.2,future,A2.2,check,gap,read,,a2-big-1.csv:116,future | A2.2 | gap | Look at the sky! It ___ snow. | 
 will_going,A2.2,future,A2.2,learn,mcq,read,,a2-big-1.csv:123,future | A2.2 | mcq | A man carries a very full cup. Which sentence is a prediction? | He's going to spill it.
@@ -3551,7 +3551,7 @@ pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,,b1-passives-1.csv:
 pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,,b1-passives-1.csv:89,present_continuous_passive | B1.2 | gap | Please wait. Your food ___ prepared. | 
 pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,,b1-passives-1.csv:90,"present_continuous_passive | B1.2 | gap | Sorry, the computers ___ updated, so you can't use them. | "
 pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,,b1-passives-1.csv:91,present_continuous_passive | B1.2 | gap | Look! The old building ___ down. | 
-pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,,b1-passives-1.csv:92,present_continuous_passive | B1.2 | gap | I can't answer now: my application ___ checked. | 
+pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule (new or changed task),,b1-passives-1.csv:92,present_continuous_passive | B1.2 | gap | I'm still waiting for an answer. At the moment my visa application ___ checked. | 
 pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,,b1-passives-1.csv:93,present_continuous_passive | B1.2 | gap | At the moment the patients ___ looked after by two nurses. | 
 pas_cont,B1.2,present_continuous_passive,B1.2,check,gap,rule,,b1-passives-1.csv:94,present_continuous_passive | B1.2 | gap | A film ___ ___ in our street this week. | 
 pas_cont,B1.2,present_continuous_passive,B1.2,use,gap,rule,,b1-passives-1.csv:95,present_continuous_passive | B1.2 | gap | The road ___ at the moment. (repair) | 
@@ -3627,7 +3627,7 @@ pc_always,B1.2,present_continuous,B1.2,check,gap,read,,gap-points-b12-1.csv:22,"
 pc_always,B1.2,present_continuous,B1.2,check,gap,read,,gap-points-b12-1.csv:23,"present_continuous | B1.2 | gap | When I was a student, my landlord ___ always ___ round without calling first. | "
 pc_always,B1.2,present_continuous,B1.2,check,gap,read,,gap-points-b12-1.csv:24,present_continuous | B1.2 | gap | My parents ___ always ___ me when I'm going to find a better job. | 
 pc_always,B1.2,present_continuous,B1.2,check,gap,read,,gap-points-b12-1.csv:25,"present_continuous | B1.2 | gap | My phone ___ constantly ___ me to update my apps, and I keep ignoring it. | "
-pc_always,B1.2,present_continuous,B1.2,learn,match,read,,gap-points-b12-1.csv:26,present_continuous | B1.2 | match | Match each beginning with its ending. | My flatmate is always leaving = the front door unlocked. ; Our manager is constantly changing = the meeting times. ; My cousin is forever borrowing = my phone charger. ; The neighbours' dogs are always barking = at the postman.
+pc_always,B1.2,present_continuous,B1.2,learn,match,rule (new or changed task),,gap-points-b12-1.csv:26,present_continuous | B1.2 | match | Match each beginning with its ending. | My cat = is always sleeping on my keyboard. ; Our manager = is constantly changing the meeting times. ; My cousins = are forever borrowing my phone charger. ; The neighbours' dogs = are always barking at the postman.
 pp_first_time,B1.2,present_perfect,A2.2,check,mcq,read,,a2-relabelled-1.csv:8,present_perfect | A2.2 | mcq | It's the first time I ___ this dish. | have tried
 pp_first_time,B1.2,present_perfect,B1.2,check,mcq,read,pp-B12-1a,built-in,present_perfect | B1.2 | mcq | It's the first time I ___ this dish. | have tried
 pp_first_time,B1.2,present_perfect,B1.2,check,order,read,,b1-tenses-2.csv:8,present_perfect | B1.2 | order | Put the words in order. | it's the first time that i have tried sushi
@@ -4123,7 +4123,7 @@ in_case,B2.1,conj_b2,B2.1,check,mcq,read,,conjunctions-1.csv:88,conj_b2 | B2.1 |
 in_case,B2.1,conj_b2,B2.1,check,mcq,read,,conjunctions-1.csv:97,conj_b2 | B2.1 | mcq | Choose the correct option: Write the code down ___ you forget it. | in case
 in_case,B2.1,conj_b2,B2.1,use,gap,read,,conjunctions-1.csv:104,conj_b2 | B2.1 | gap | Complete with one word: I'll take some cash in ___ the card machine isn't working. | 
 in_case,B2.1,conj_b2,B2.1,use,text,read,,conjunctions-1.csv:105,conj_b2 | B2.1 | text | Correct the mistake: Save a copy on a USB stick in case your laptop will crash. | 
-in_case,B2.1,conj_b2,B2.1,use,gap,read,,typical-b2c1-1.csv:15,conj_b2 | B2.1 | gap | I'll leave you my number in case you ___ any problems with the flat. (have) | 
+in_case,B2.1,conj_b2,B2.1,check,mcq,rule (new or changed task),,typical-b2c1-1.csv:15,conj_b2 | B2.1 | mcq | Choose the correct option: I'll leave you my number in case you ___ any problems with the flat. | have
 iq_whether,B2.1,ind_advanced,B2.2,check,mcq,read,ia-B22-4a-r2,built-in,ind_advanced | B2.2 | mcq | Which sentence is NOT correct? | We still can't decide whether moving to a bigger flat.
 iq_whether,B2.1,ind_advanced,B2.2,check,mcq,read,ia-C11-2a-r6,built-in,ind_advanced | B2.2 | mcq | The decision depends on ___ the budget is approved. | whether
 iq_whether,B2.1,ind_advanced,B2.2,check,mcq,read,ia-C11-5a-r3,built-in,ind_advanced | B2.2 | mcq | Choose the correct option: The question is ___. | whether the project is worth the cost

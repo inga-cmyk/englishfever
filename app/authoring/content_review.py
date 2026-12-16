@@ -931,6 +931,16 @@ def revise(original):
         q="Choose the correct option: If you ___ blue and yellow, you get green.", correct="mix", wrong=["will mix", "mixes", "mixed"])
     fix_again('pc-B11-5a', 'Plain question; real verb forms as wrong options.',
         q="Which sentence means 'for now, not for ever'?", wrong=["I live with my parents.", "I lived with my parents.", "I lived with my parents for ten years."])
+    # learners' reports, 16 December: a situation instead of "for now, not for ever"; a shorter question about the clouds
+    fix_again('pc-B11-5a', 'A situation shows that it is temporary, not an abstract phrase.',
+        q="Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+        correct="I'm living in Riga this month.", wrong=["I live in Riga.", "I lived in Riga.", "I've lived in Riga for years."],
+        why="Only for now, not your real home: *I'm living in Riga this month.* *I live in Riga* would mean Riga is your home.",
+        why_lv="Tikai pagaidām, ne tavas īstās mājas: *I'm living in Riga this month.* *I live in Riga* nozīmētu, ka Rīga ir tavas mājas.")
+    fix_again('fu-A22-5a', 'A shorter question.',
+        q="Look at those dark clouds! Which sentence fits?",
+        why="You can see the clouds now, so you know what will happen: *It's going to rain.*",
+        why_lv="Mākoņus tu redzi tagad, tāpēc zini, kas notiks: *It's going to rain.*")
     # learners' flags, 29 November: a mixed conditional (*If I hadn't changed my career, I wouldn't be working there now*) is a
     # correct answer to "imagine you had not made it": the result may be in the past or now (agent proposal, 29 November)
     # word order with the people swapped is also right (teacher, 2 December: c-0896 and the order-task check)

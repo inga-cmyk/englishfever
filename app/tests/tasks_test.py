@@ -224,7 +224,7 @@ seen_c = 0
 for _ in range(3):
     ss = student.api("session/start", {"mode": "practice", "skills": ["past_simple", "past_continuous"], "levels": ["A2", "B1"], "length": 9})
     sid3, cur = ss["session"]["id"], ss["item"]
-    while cur:
+    for _q in range(9):   # the 9 main questions only: the wrong ones that come back after them (fix it now) would only hit the answer rate limit
         seen_c += cur["id"] in cids
         rr = student.api("session/answer", {"session_id": sid3, "item_id": cur["id"], "answer": "x", "time_ms": 1000})
         if rr["done"]: break

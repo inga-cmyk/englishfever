@@ -63,7 +63,11 @@ s, body, h = C().raw("/content/items.php"); check("requesting the answer file sh
 js = open(os.path.join(APP, "assets", "app.js")).read() + open(os.path.join(APP, "assets", "ui.js")).read()
 inner = [l.strip() for l in js.splitlines() if "innerHTML" in l]
 check("no eval / document.write in the app code", not re.search(r"eval\(|document\.write|new Function|insertAdjacentHTML", js))
-check("innerHTML is only used for the built-in icon and avatar shapes (fixed strings)", len(inner) == 3 and all(re.match(r"(s|grp)\.innerHTML = (ICONS\[name\] \|\| ''|AV_GLYPHS\[parts\[0\]\];|AV_CHARS\[parts\[0\]\];)", l) for l in inner), inner)
+# every innerHTML in app.js / ui.js, each read on 16 December: fixed SVG strings from the file, with only numbers computed in the code (day, steps) put in
+INNER_OK = [r"(s|grp)\.innerHTML = (ICONS\[name\] \|\| ''|AV_GLYPHS\[parts\[0\]\];|AV_CHARS\[parts\[0\]\];)",
+            r"svg\.innerHTML = ADV_ART\[name\];", r"svg\.innerHTML = flakes \+ snow \+ g \+ lights;", r"svg\.innerHTML = \(open \? '<path",
+            r"ring\.innerHTML = '<svg viewBox=\"0 0 36 36\"", r"function wkIcon\(path\) \{ var x = document\.createElement\('span'\); x\.className = 'wk-ic'; x\.innerHTML = '<svg"]
+check("innerHTML is only used for built-in icons, avatar shapes and drawings (fixed strings and numbers)", all(any(re.match(p_, l) for p_ in INNER_OK) for l in inner), [l for l in inner if not any(re.match(p_, l) for p_ in INNER_OK)])
 check("no third-party hosts in the app code (links the learner opens: the app itself, Google Calendar)", not re.search(r"https?://(?!127\.0\.0\.1|www\.w3\.org|practice\.englishfever\.com/|calendar\.google\.com/calendar/render)", js), re.findall(r"https?://[^'\" )]+", js)[:3])
 
 # ---- 2. API basics
@@ -138,15 +142,16 @@ check("a teacher demoted on the website loses the role at the next login", tc.ap
 sso(tc, 7000 + int(time.time()) % 900, "Real Teacher", True)
 
 # ---- 7. moderation
+ta = C(); sso(ta, 9001, "Admin Teacher", True)   # moderation and the full learner list are the admin's (teacher, 14 December); 9001 is an admin in config.local.php
 bad = C(); sso(bad, 8800 + int(time.time()) % 90, "Rude Person"); bad.api("account/profile", {"nickname": "Rude Person", "show_on_board": True})
 practise = bad.api("session/start", {"mode": "practice", "skills": ["present_simple"], "level": "A2.1", "length": 5}); it = practise["item"]
 bad.api("session/answer", {"session_id": practise["session"]["id"], "item_id": it["id"], "answer": correct(ITEMS[it["id"]]), "time_ms": 3000})
 check("registered learner is on the leaderboard", any(x["nickname"] == "Rude Person" for x in bad.api("leaderboard", period="all")["rows"]))
 bid = bad.api("me")["user"]["id"]
-check("teacher can hide a name", tc.api("teacher/moderate", {"user_id": bid, "hide": True})["_status"] == 200 and not any(x["nickname"] == "Rude Person" for x in bad.api("leaderboard", period="all")["rows"]))
-check("teacher can reset a name", tc.api("teacher/moderate", {"user_id": bid, "reset_name": True})["_status"] == 200 and bad.api("me")["user"]["nickname"].startswith("Learner "))
-check("teacher can show the learner again", tc.api("teacher/moderate", {"user_id": bid, "hide": False})["_status"] == 200)
-check("moderation of a missing learner is a clean 404", tc.api("teacher/moderate", {"user_id": 999999, "hide": True})["_status"] == 404)
+check("teacher can hide a name", ta.api("teacher/moderate", {"user_id": bid, "hide": True})["_status"] == 200 and not any(x["nickname"] == "Rude Person" for x in bad.api("leaderboard", period="all")["rows"]))
+check("teacher can reset a name", ta.api("teacher/moderate", {"user_id": bid, "reset_name": True})["_status"] == 200 and bad.api("me")["user"]["nickname"].startswith("Learner "))
+check("teacher can show the learner again", ta.api("teacher/moderate", {"user_id": bid, "hide": False})["_status"] == 200)
+check("moderation of a missing learner is a clean 404", ta.api("teacher/moderate", {"user_id": 999999, "hide": True})["_status"] == 404)
 
 # ---- 7b. avatars: a fixed list, nothing else
 av = C(); av.guest("Avatar fan")
@@ -160,7 +165,7 @@ for good_av in ["fox-gold", "vera-plum", "nova-ink", "prof-sand", "sleuth-gold",
     check(f"character / initial avatar accepted: {good_av}", av.api("account/profile", {"avatar": good_av})["user"]["avatar"] == good_av)
 check("a character alone (no colour) is refused", av.api("account/profile", {"avatar": "fox"})["_status"] == 400)
 av.api("account/profile", {"avatar": "spark-gold"})
-check("a guest's avatar shows to the teacher", any(x["avatar"] == "spark-gold" for x in tc.api("teacher/students")["students"]))
+check("a guest's avatar shows to the teacher", any(x["avatar"] == "spark-gold" for x in ta.api("teacher/students")["students"]))
 rw = C(); sso(rw, 9500 + int(time.time()) % 90, "Avatar Reg"); rw.api("account/profile", {"nickname": "Avatar Reg", "show_on_board": True, "avatar": "sun-ink"})
 pr = rw.api("session/start", {"mode": "practice", "skills": ["present_simple"], "level": "A2.1", "length": 5}); it = pr["item"]
 rw.api("session/answer", {"session_id": pr["session"]["id"], "item_id": it["id"], "answer": correct(ITEMS[it["id"]]), "time_ms": 3000})
@@ -174,37 +179,39 @@ check("register.php leaves a short-lived marker", "ef_return=" in ck and "HttpOn
 m_ = re.search(r"Max-Age=(\d+)", " ".join(v for k, v in C().guest("Long sign in")["_headers"].items() if k.lower() == "set-cookie"))
 check("people stay signed in for about 90 days", m_ and 85 * 86400 <= int(m_.group(1)) <= 91 * 86400, m_.group(1) if m_ else None)
 
-# ---- 7d. teacher filter: my students / registered / everyone
-fl = tc.api("teacher/students")
+# ---- 7d. teacher filter: my students / registered / everyone (the admin; teacher, 14 December: other teachers see only their own course learners)
+fl_other = tc.api("teacher/students")
+check("a teacher who is not the admin sees only learners in their own courses (none on the dev server)", fl_other.get("admin") is False and fl_other["students"] == [], fl_other.get("admin"))
+fl = ta.api("teacher/students")
 check("the list says which learners are mine (nobody yet) and whether the website roster is known", all(x["mine"] is None for x in fl["students"]) and fl["roster_ok"] is False, fl.get("roster_ok"))
 reg_sid = next(x["id"] for x in fl["students"] if x["nickname"] == "Avatar Reg"); guest_sid = next(x["id"] for x in fl["students"] if x["provider"] == "guest")
 check("a student cannot add anyone to a teacher's list", rw.api("teacher/mine", {"user_id": guest_sid, "mine": True})["_status"] == 403)
 check("a guest cannot either", av.api("teacher/mine", {"user_id": guest_sid, "mine": True})["_status"] == 403)
-check("adding someone who does not exist is a clean 404", tc.api("teacher/mine", {"user_id": 999999, "mine": True})["_status"] == 404)
-check("the teacher adds a registered student", tc.api("teacher/mine", {"user_id": reg_sid, "mine": True})["_status"] == 200)
-fl = tc.api("teacher/students")
+check("adding someone who does not exist is a clean 404", ta.api("teacher/mine", {"user_id": 999999, "mine": True})["_status"] == 404)
+check("the teacher adds a registered student", ta.api("teacher/mine", {"user_id": reg_sid, "mine": True})["_status"] == 200)
+fl = ta.api("teacher/students")
 check("that student is now 'added' and others are not", [x["mine"] for x in fl["students"] if x["id"] == reg_sid] == ["added"] and sum(1 for x in fl["students"] if x["mine"]) == 1)
-check("the detail page knows it", tc.api("teacher/student", id=reg_sid)["user"]["mine"] == "added")
-s, csv_mine, _ = tc.raw("/api.php?r=teacher/export&view=mine")
-s, csv_reg, _ = tc.raw("/api.php?r=teacher/export&view=registered")
-s, csv_all, _ = tc.raw("/api.php?r=teacher/export&view=all")
-s, csv_bad, _ = tc.raw("/api.php?r=teacher/export&view=%27%3Bdrop")
+check("the detail page knows it", ta.api("teacher/student", id=reg_sid)["user"]["mine"] == "added")
+s, csv_mine, _ = ta.raw("/api.php?r=teacher/export&view=mine")
+s, csv_reg, _ = ta.raw("/api.php?r=teacher/export&view=registered")
+s, csv_all, _ = ta.raw("/api.php?r=teacher/export&view=all")
+s, csv_bad, _ = ta.raw("/api.php?r=teacher/export&view=%27%3Bdrop")
 check("export 'mine' holds only my student's answers", "Avatar Reg" in csv_mine and "Formula" not in csv_mine and "guest" not in csv_mine, csv_mine[:200])
 check("export 'registered' has no guests", "guest" not in csv_reg.replace("\"guest\"", "") and "Avatar Reg" in csv_reg)
 check("export 'all' has guests too and a strange view falls back to it", "guest" in csv_all and csv_bad == csv_all)
 # a second teacher (Madara): her own list, separate from the first teacher's
-tm = C(); sso(tm, 8000 + int(time.time()) % 900, "Second Teacher", True)
+tm = C(); sso(tm, 9101, "Second Teacher", True)
 check("a second teacher starts with nobody in her list", all(x["mine"] is None for x in tm.api("teacher/students")["students"]))
 check("the second teacher sees every registered learner in the Registered list too", any(x["id"] == reg_sid for x in tm.api("teacher/students")["students"]))
 tm.api("teacher/mine", {"user_id": reg_sid, "mine": True})
-check("her students are hers: both teachers can follow the same learner", [x["mine"] for x in tm.api("teacher/students")["students"] if x["id"] == reg_sid] == ["added"] and [x["mine"] for x in tc.api("teacher/students")["students"] if x["id"] == reg_sid] == ["added"])
+check("her students are hers: both teachers can follow the same learner", [x["mine"] for x in tm.api("teacher/students")["students"] if x["id"] == reg_sid] == ["added"] and [x["mine"] for x in ta.api("teacher/students")["students"] if x["id"] == reg_sid] == ["added"])
 tm.api("teacher/mine", {"user_id": reg_sid, "mine": False})
-check("removing it for one teacher leaves the other's list alone", [x["mine"] for x in tc.api("teacher/students")["students"] if x["id"] == reg_sid] == ["added"])
-tc.api("teacher/mine", {"user_id": reg_sid, "mine": False})
-check("and can take them out again", all(x["mine"] is None for x in tc.api("teacher/students")["students"]))
-tc.api("teacher/mine", {"user_id": guest_sid, "mine": True})
-check("a guest can be added too (a known person)", any(x["id"] == guest_sid and x["mine"] == "added" for x in tc.api("teacher/students")["students"]))
-tc.api("teacher/mine", {"user_id": guest_sid, "mine": False})
+check("removing it for one teacher leaves the other's list alone", [x["mine"] for x in ta.api("teacher/students")["students"] if x["id"] == reg_sid] == ["added"])
+ta.api("teacher/mine", {"user_id": reg_sid, "mine": False})
+check("and can take them out again", all(x["mine"] is None for x in ta.api("teacher/students")["students"]))
+ta.api("teacher/mine", {"user_id": guest_sid, "mine": True})
+check("a guest can be added too (a known person)", any(x["id"] == guest_sid and x["mine"] == "added" for x in ta.api("teacher/students")["students"]))
+ta.api("teacher/mine", {"user_id": guest_sid, "mine": False})
 
 # ---- 7e. new task kinds, odd answers, language setting
 od = C(); od.guest("Odd answers")

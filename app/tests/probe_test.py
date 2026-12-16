@@ -40,7 +40,7 @@ twin_pos = [i for i, (it, r) in enumerate(out) if i > 0 and sim(first, it)]
 check("after a miss, a similar task (same topic, level and thinking level within one step) comes within 3 questions", twin_pos and twin_pos[0] <= 3, twin_pos)
 check("the first question is wrong and the next one is not the same task", out[1][0]["id"] != first["id"])
 check("a right answer to the similar task is a slip: no gap flag", not any(r["gap"] for _, r in out))
-check("the miss counts as fixed through a task of the same grammar point", any(r["fixed"] for _, r in out) or not any(i > 0 and sim_point(first, it) for i, (it, r) in enumerate(out)), (first["id"], POINT.get(first["id"])))
+check("the miss counts as fixed through a task of the same grammar point", any(r["fixed"] for _, r in out) or not any(i > 0 and it["id"] != first["id"] and sim_point(first, it) for i, (it, r) in enumerate(out)), (first["id"], POINT.get(first["id"])))   # the same sentence again at the end (fix it now) is memory, not a fix
 
 # 2. missed again = a gap: the gap flag, then more tasks of that kind from other angles
 c2 = login(9203, "Probe Three")
@@ -54,10 +54,11 @@ while item:
     item = r["next"]
 gap_at = [i for i, (it, r) in enumerate(out) if r["gap"]]
 check("a wrong answer to the similar task is a gap (flag)", len(gap_at) >= 1, gap_at)
-check("all tasks of the session are different", len({it["id"] for it, _ in out}) == len(out))
+main = out[:15]   # after the 15 main questions the wrong ones come back on purpose (fix it now, 16 December)
+check("all tasks of the main part are different", len({it["id"] for it, _ in main}) == len(main))
 t0 = login(9207, "Probe Teacher Two", True)
 ev0 = t0.api("teacher/evidence")["probes"]
-check("the gap probe is counted and the chosen session length is kept", ev0["gaps"] >= 1 and len(out) == 15, ev0)
+check("the gap probe is counted and the chosen session length is kept", ev0["gaps"] >= 1 and len(out) >= 15 and all(r.get("xp", 0) in (0, 3, 5) for _, r in out[15:]), ev0)
 
 # 3. fixed -> locked in on another day -> reopened
 c = login(9204, "Probe Four")

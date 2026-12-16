@@ -82,7 +82,7 @@ for k in range(4):
         groups.append(group(item))
         a = mix_learner.api("session/answer", {"session_id": sid, "item_id": item["id"], "answer": "zzz" if item["kind"] in ("text", "write") else ([] if item["kind"] in ("order", "match") else (["zzz"] if item["kind"] == "gap" else item["options"][0])), "time_ms": 2000})
         item = a.get("next")
-    mixes.append(groups)
+    mixes.append(groups[:10])   # the 10 main questions; the wrong ones come back after them on purpose (fix it now, 16 December)
 sent = [g.count("sentence") for g in mixes]; word = [g.count("word") for g in mixes]; drag = [g.count("drag") for g in mixes]; choose = [g.count("choose") for g in mixes]
 check("at most 3 whole-sentence typed questions in 10 (the aim is about 1; per session: %s)" % sent, max(sent) <= 3, sent)
 check("at most 3 type-a-word questions in 10 (per session: %s)" % word, max(word) <= 3, word)

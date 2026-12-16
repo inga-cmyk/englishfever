@@ -111,11 +111,13 @@ check("the export holds no learner names", "Rita" not in body and "Report guest"
 check("a formula in a comment cannot run in a spreadsheet", all(not c.startswith("=") for r in rows for c in r.values()))
 
 # ---- status changes
-check("mark as fixed", teacher.api("teacher/report-status", {"item_id": item_id, "status": "fixed"})["_status"] == 200)
-check("fixed tasks leave the open list", teacher.api("teacher/reports", status="open")["groups"] == [] and len(teacher.api("teacher/reports", status="fixed")["groups"]) == 1)
+# a task can be marked fixed only after a corrected version is live (Reports::setStatus); this one is not corrected
+check("fixed is refused while the task is not corrected", teacher.api("teacher/report-status", {"item_id": item_id, "status": "fixed"})["_status"] == 409)
+check("dismissed tasks leave the open list", teacher.api("teacher/report-status", {"item_id": item_id, "status": "dismissed"})["_status"] == 200
+      and teacher.api("teacher/reports", status="open")["groups"] == [] and len(teacher.api("teacher/reports", status="dismissed")["groups"]) == 1)
 check("a wrong status is refused", teacher.api("teacher/report-status", {"item_id": item_id, "status": "deleted"})["_status"] == 400)
 check("a task with no reports cannot be marked", teacher.api("teacher/report-status", {"item_id": list(ITEMS)[-1], "status": "fixed"})["_status"] == 404)
-check("a new report on a fixed task opens it again", g.api("report", {"item_id": item_id, "reason": "ambiguous"})["_status"] == 200 and len(teacher.api("teacher/reports", status="open")["groups"]) == 1)
+check("a new report on a dismissed task opens it again", g.api("report", {"item_id": item_id, "reason": "ambiguous"})["_status"] == 200 and len(teacher.api("teacher/reports", status="open")["groups"]) == 1)
 check("dismiss", teacher.api("teacher/report-status", {"item_id": item_id, "status": "dismissed"})["_status"] == 200 and len(teacher.api("teacher/reports", status="dismissed")["groups"]) == 1)
 
 # ---- tasks that most learners get wrong

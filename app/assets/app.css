@@ -1492,6 +1492,7 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .pick-opt { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card, var(--surface)); color: var(--text); font: inherit; cursor: pointer; }
 .pick-opt span { display: grid; gap: 2px; }
 .pick-opt small { color: var(--muted); }
+.pick-topics { margin: 4px 0 0; padding-left: 18px; color: var(--text-soft); font-size: .9em; display: grid; gap: 2px; }
 .pick-opt.on { border-color: var(--btn); box-shadow: 0 0 0 1px var(--btn); }
 .pick-opt svg { width: 20px; height: 20px; color: var(--btn); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); } }

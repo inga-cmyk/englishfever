@@ -1114,7 +1114,7 @@
       api('session/start', { mode: 'smart', length: 12, source: 'surprise' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
         .catch(function (e) { busy(false); UI.toast(e.message); });
     }
-    var today = new Date().toDateString(), cb = d.comeback || { open: 0, review: 0 }, scDone = false;
+    var reviewOf = null, today = new Date().toDateString(), cb = d.comeback || { open: 0, review: 0 }, scDone = false;
     try { scDone = localStorage.getItem('ef_home_sc') === today; } catch (e) {}
     if (resume) {
       var sk = resume.session.skills, s0 = Array.isArray(sk) && sk.length === 1 ? skillById(sk[0]) : null;
@@ -1142,7 +1142,8 @@
         if (st && st.id !== p.current) p.review = null;   // the step after one practised today: that step itself, no review
         // every other time the recommended training reviews earlier steps (server, reviewPlan): name what really comes (teacher, 15 December)
         var rv = st && Array.isArray(p.review) ? p.steps.filter(function (x) { return p.review.indexOf(x.id) >= 0; }).map(function (x) { return x.label; }) : [];
-        topic.firstChild.textContent = rv.length ? 'Review: ' + (rv.length > 1 ? rv.slice(0, -1).join(', ') + ' and ' + rv[rv.length - 1] : rv[0]) : (st ? st.label : 'Mixed practice');
+        reviewOf = rv.length ? rv : null;
+        topic.firstChild.textContent = rv.length ? 'Review' : (st ? st.label : 'Mixed practice');   // one word under the ring; the topics show when the line is tapped (teacher, 16 December)
       }).catch(function () { topic.firstChild.textContent = 'Mixed practice'; });
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });
@@ -1165,7 +1166,8 @@
         function opt(txt, sub, fn, rec) {
           var cur = topic.firstChild.textContent === txt;
           list.appendChild(h('button', { type: 'button', class: 'pick-opt' + (cur ? ' on' : ''), onclick: function () { pick(txt, fn, rec); track('home_pick', rec ? 'suggested' : sub); m.close(); } },
-            h('span', null, h('b', null, txt), h('small', null, rec ? (resume ? 'Continue where you stopped' : 'Suggested for you') : sub)), cur ? icon('check') : null));
+            h('span', null, h('b', null, txt), h('small', null, rec ? (resume ? 'Continue where you stopped' : (reviewOf && txt === 'Review' ? 'Suggested for you. Topics in it:' : 'Suggested for you')) : sub),
+              rec && reviewOf && txt === 'Review' ? h('ul', { class: 'pick-topics' }, reviewOf.map(function (x) { return h('li', null, x); })) : null), cur ? icon('check') : null));
         }
         opt(recLabel, '', goRec, true);
         var n = (cb.open || 0) + (cb.review || 0);

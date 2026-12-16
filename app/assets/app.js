@@ -1118,17 +1118,17 @@
     try { scDone = localStorage.getItem('ef_home_sc') === today; } catch (e) {}
     if (resume) {
       var sk = resume.session.skills, s0 = Array.isArray(sk) && sk.length === 1 ? skillById(sk[0]) : null;
-      topic.textContent = resume.session.mode === 'placement' ? 'Level test' : (resume.session.comeback ? 'Second Chance' : (s0 ? s0.label.replace(/\s*[(:].*$/, '') : 'Mixed practice'));
+      topic.firstChild.textContent = resume.session.mode === 'placement' ? 'Level test' : (resume.session.comeback ? 'Second Chance' : (s0 ? s0.label.replace(/\s*[(:].*$/, '') : 'Mixed practice'));
       var ps = null; try { ps = JSON.parse(localStorage.getItem('ef_pathstep') || 'null'); } catch (e) {}
       if (ps && ps.sid === resume.session.id) api('path').then(function (p) {   // a path step: its name, as on the path
-        var st = (p.steps || []).find(function (x) { return x.id === ps.step; }); if (st) topic.textContent = st.label;
+        var st = (p.steps || []).find(function (x) { return x.id === ps.step; }); if (st) topic.firstChild.textContent = st.label;
       }).catch(function () {});
       go = function () { track('home_go', 'resume'); state.sess = newSess(resume.session, resume.item); location.hash = '#/session'; };
     } else if (firstVisit) {
-      topic.textContent = 'Short grammar questions, feedback after each answer';
+      topic.firstChild.textContent = 'Short grammar questions, feedback after each answer';
       go = function () { track('home_go', 'first'); startSheet(); };
     } else if (!scDone && (cb.open || 0) + (cb.review || 0) >= 3) {
-      topic.textContent = 'Second Chance';
+      topic.firstChild.textContent = 'Second Chance';
       go = function () {
         busy(true);
         try { localStorage.setItem('ef_home_sc', today); } catch (e) {}
@@ -1142,26 +1142,48 @@
         if (st && st.id !== p.current) p.review = null;   // the step after one practised today: that step itself, no review
         // every other time the recommended training reviews earlier steps (server, reviewPlan): name what really comes (teacher, 15 December)
         var rv = st && Array.isArray(p.review) ? p.steps.filter(function (x) { return p.review.indexOf(x.id) >= 0; }).map(function (x) { return x.label; }) : [];
-        topic.textContent = rv.length ? 'Review: ' + (rv.length > 1 ? rv.slice(0, -1).join(', ') + ' and ' + rv[rv.length - 1] : rv[0]) : (st ? st.label : 'Mixed practice');
-      }).catch(function () { topic.textContent = 'Mixed practice'; });
+        topic.firstChild.textContent = rv.length ? 'Review: ' + (rv.length > 1 ? rv.slice(0, -1).join(', ') + ' and ' + rv[rv.length - 1] : rv[0]) : (st ? st.label : 'Mixed practice');
+      }).catch(function () { topic.firstChild.textContent = 'Mixed practice'; });
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });
     var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic,
-      h('div', { class: 'home-more' }, firstVisit ? null : topicLink(), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')))];
-    // Under the ring, instead of "Choose a topic" (= the Practice tab): the next or started grammar topic of My learning path as an option (teacher, 16 December).
-    // The ring stays the smart button; when it already starts that same topic, the link offers the step after it.
-    function topicLink() {
-      var a = h('a', { href: '#/', class: 'home-topic-link', style: 'display:none' }, icon('flag'), h('span', null, ''));
-      api('path').then(function (p) {
-        if (p.placed === null) return;
-        var st = nextStep(p);
-        if (st && !resume && go === startPath && !(st.id === p.current && Array.isArray(p.review) && p.review.length)) st = nextStep(p, st.id);   // the ring starts this one already
-        if (!st || (resume && topic.textContent === st.label)) return;
-        a.lastChild.textContent = st.label.replace(/\s*[(:].*$/, '');
-        a.style.display = '';
-        a.addEventListener('click', function (e) { e.preventDefault(); track('home_go', 'topic_link'); startPathStep(a, st, false); });
-      }).catch(function () {});
-      return a;
+      h('div', { class: 'home-more' }, h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')))];
+    // The line under the ring is a choice (teacher, 16 December): the program's suggestion stays first; the learner may pick
+    // the next or started topic, Second Chance or Mixed practice instead, and the ring then starts that. No other links under the ring.
+    if (!firstVisit) {
+      topic.classList.add('home-pick'); topic.setAttribute('role', 'button'); topic.tabIndex = 0;
+      topic.setAttribute('aria-label', 'Change what the button starts');
+      var caret = h('span', { class: 'home-pick-caret', 'aria-hidden': 'true' }, '▾');
+      var goRec = null, recLabel = null, ringLabel = label.textContent;
+      function pick(txt, fn, rec) {
+        topic.firstChild.textContent = txt; go = fn; label.textContent = rec ? ringLabel : 'Start';
+      }
+      function chooser() {
+        if (goRec === null) { goRec = go; recLabel = topic.firstChild.textContent; }
+        var list = h('div', { class: 'pick-list' }), box = h('div', null, h('h2', { style: 'margin:0 0 4px' }, 'What do you want to practise?'), h('p', { class: 'muted small', style: 'margin:0 0 12px' }, 'The big button starts your choice.'), list);
+        var m = UI.modal(box); m.el.classList.add('modal-sheet'); closeX(m);
+        function opt(txt, sub, fn, rec) {
+          var cur = topic.firstChild.textContent === txt;
+          list.appendChild(h('button', { type: 'button', class: 'pick-opt' + (cur ? ' on' : ''), onclick: function () { pick(txt, fn, rec); track('home_pick', rec ? 'suggested' : sub); m.close(); } },
+            h('span', null, h('b', null, txt), h('small', null, rec ? (resume ? 'Continue where you stopped' : 'Suggested for you') : sub)), cur ? icon('check') : null));
+        }
+        opt(recLabel, '', goRec, true);
+        var n = (cb.open || 0) + (cb.review || 0);
+        api('path').then(function (p) {
+          var st = p.placed !== null && nextStep(p);
+          if (st && st.label === recLabel) { var nx = nextStep(p, st.id); st = nx && nx.id !== st.id ? nx : null; }   // the button starts it already: the step after it
+          if (st && st.label !== recLabel) opt(st.label, st.status === 'new' ? 'Next topic' : 'Your topic now', function () { track('home_go', 'pick_topic'); startPathStep(ring, st, false); });
+        }).catch(function () {}).then(function () {
+          if (n && recLabel !== 'Second Chance') opt('Second Chance', plural(n, 'mistake', 'mistakes') + ' to fix', function () {
+            busy(true); track('home_go', 'pick_second_chance');
+            api('session/start', { mode: 'comeback', source: 'second_chance' }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; }).catch(function (e) { busy(false); UI.toast(e.message); });
+          });
+          if (recLabel !== 'Mixed practice') opt('Mixed practice', 'Questions from all your topics', surprise);
+        });
+      }
+      topic.appendChild(caret);
+      topic.addEventListener('click', chooser);
+      topic.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); chooser(); } });
     }
     // Start practice on the first visit: the level question, then the test offer, in a sheet over Home (teacher, 15 December)
     function startSheet() {

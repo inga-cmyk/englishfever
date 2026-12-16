@@ -1485,6 +1485,15 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 @keyframes home-ring-spin { 0% { transform: rotate(0); } 20% { transform: rotate(80deg); } 30% { transform: rotate(60deg); } 52% { transform: rotate(200deg); }
   63% { transform: rotate(175deg); } 82% { transform: rotate(310deg); } 100% { transform: rotate(360deg); } }
 .home-topic { margin: 24px 0 0; font-size: 1.05rem; font-weight: 600; color: var(--muted); max-width: 260px; }
+.home-topic.home-pick { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); max-width: 300px; }
+.home-topic.home-pick:hover, .home-topic.home-pick:focus-visible { color: var(--text); border-color: var(--text-soft); }
+.home-pick-caret { font-size: .8em; }
+.pick-list { display: grid; gap: 8px; }
+.pick-opt { display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card, var(--surface)); color: var(--text); font: inherit; cursor: pointer; }
+.pick-opt span { display: grid; gap: 2px; }
+.pick-opt small { color: var(--muted); }
+.pick-opt.on { border-color: var(--btn); box-shadow: 0 0 0 1px var(--btn); }
+.pick-opt svg { width: 20px; height: 20px; color: var(--btn); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); } }
 :root[data-theme="dark"] .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); }
 @media (prefers-reduced-motion: reduce) { .home-ring::before { animation: none; } }

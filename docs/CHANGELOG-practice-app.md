@@ -2,6 +2,10 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-16 18:30 (16 December, commit 55e72b1, deployed by the agent on Inga's request)
+- **Navigation:** the profile is the round avatar in the top right corner on every screen (phone too). Phone tabs (icons only): Home, Rules, Progress, Ranking. Desktop menu: Home, Grammar rules, Progress, Leaderboard.
+- **Level test invite** on My progress: "Find your exact level. About 10 minutes."
+
 ## Live: version 2026-12-16 18:23 (16 December, commit b37718a, deployed by the agent on Inga's request)
 - **Practice (target) tab = My progress:** This week + reminder, My level (+ "Check your level" / "Take the level test" when never taken or long ago), My progress (last sessions), My learning path (next 3 steps + "See more", up to 10 more). A learner with no answers sees one card "Your progress shows here". Teachers keep the old topic picker; the picker is also at #/topics.
 - **Rule card popup:** plain close cross (no circle) in the very top right corner; language flags left of it.

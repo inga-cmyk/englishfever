@@ -441,15 +441,19 @@
     "x_inv_place"
    ],
    "typical_errors": "IT-THERE: *In my town is a park. There is two cafés. It is a park near here*",
-   "sources": "Murphy 84 · TE A1: There is / are, there was / were · EGP: A1 there is, there are; A2 + uncountable, a lot of · Mentioned on the agreement card (there is + one, there are + more than one)",
-   "topics": [],
-   "card": "no",
+   "sources": "Murphy 84 · TE A1: There is / are, there was / were · EGP: A1 there is, there are; A2 + uncountable, a lot of · Its own topic There is, there are, there was, there were (teacher, 16 December)",
+   "topics": [
+    "there_is",
+    "agreement"
+   ],
+   "card": "yes",
    "tasks": {
-    "check": 2,
-    "use": 2,
-    "learn": 0
+    "check": 15,
+    "use": 8,
+    "learn": 1
    },
    "task_levels": [
+    "A2.1",
     "A2.2"
    ]
   },
@@ -470,14 +474,18 @@
    ],
    "typical_errors": "IT-THERE: *Is cold today. There is cold. It is a problem with my phone*",
    "sources": "Murphy 84 · TE A1: There or it · EGP: A1-A2 (there is / are)",
-   "topics": [],
-   "card": "no",
+   "topics": [
+    "there_is"
+   ],
+   "card": "yes",
    "tasks": {
     "check": 0,
-    "use": 0,
+    "use": 1,
     "learn": 0
    },
-   "task_levels": []
+   "task_levels": [
+    "A2.2"
+   ]
   },
   {
    "id": "demonstr",
@@ -2686,6 +2694,7 @@
    "typical_errors": "*You should told me; You should have tell me; You should had told me; You must have told me* as criticism",
    "sources": "Murphy 27, 33 · TE no line of its own (B1+: Past modals of deduction; B2: Modals, from memory) · EGP: B1 should: past affirmative, past negative, regret; B2 could: regret · Decided by the teacher, 15 November: tasks in More modals at B1.2.",
    "topics": [
+    "should_have",
     "more_modals"
    ],
    "card": "no",
@@ -6126,13 +6135,16 @@
    ],
    "leads_to": [],
    "typical_errors": "*too cold for swim; It's too heavy that I carry; enough old to drive; too cold to swimming*",
-   "sources": "Murphy 103 · TE A2: Too, too much, enough (from memory) · EGP: B1 too + to-infinitive; B2 enough + to-infinitive · Level: EGP B1-B2; the A2 list line is from memory.",
-   "topics": [],
-   "card": "no",
+   "sources": "Murphy 103 · TE A2: Too, too much, enough (from memory) · EGP: B1 too + to-infinitive; B2 enough + to-infinitive · Its own topic Too … to, … enough to (teacher, 16 December) Level: EGP B1-B2; the A2 list line is from memory.",
+   "topics": [
+    "too_to",
+    "adverbs"
+   ],
+   "card": "yes",
    "tasks": {
-    "check": 3,
-    "use": 1,
-    "learn": 0
+    "check": 17,
+    "use": 8,
+    "learn": 1
    },
    "task_levels": [
     "B1.1",

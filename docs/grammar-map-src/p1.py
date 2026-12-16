@@ -42,9 +42,9 @@ P('would_like', "Would like: I'd like …, Would you like …?", 'A2.1', 'Asks f
   g='A1 would like: wishes, invitations', topic='new')
 P('there_is', 'There is / are, there was / were', 'A2.1', 'Says that something exists or is somewhere; chooses is or are by the noun; asks Is there…? Are there…?',
   n='be_pres', v='there_it', e='IT-THERE: *In my town is a park. There is two cafés. It is a park near here*', m='84', t='A1: There is / are, there was / were',
-  g='A1 there is, there are; A2 + uncountable, a lot of', topic='new', s='Mentioned on the agreement card (there is + one, there are + more than one)')
+  g='A1 there is, there are; A2 + uncountable, a lot of', topic='there_is agreement', s='Its own topic There is, there are, there was, there were (teacher, 16 December)')
 P('there_it', 'There or it', 'A2.1', "Uses there to introduce something new and it to talk about it again, or for weather, time and distance: There's a café. It's very good. It's cold.",
-  n='there_is', v='there_is', e='IT-THERE: *Is cold today. There is cold. It is a problem with my phone*', m='84', t='A1: There or it', g='A1-A2 (there is / are)', topic='new')
+  n='there_is', v='there_is', e='IT-THERE: *Is cold today. There is cold. It is a problem with my phone*', m='84', t='A1: There or it', g='A1-A2 (there is / are)', topic='there_is')
 P('demonstr', 'This, that, these, those', 'A2.1', 'Points at things near and far, singular and plural, before a noun or alone.',
   n='be_pres', e='*This shoes; these book; that are my friends*', m='', s='Not a Murphy EGiU unit', t='A1: This, that, these, those; A1: This or it', g='A1 determiners; A2 pronouns', topic='new')
 

@@ -123,7 +123,10 @@
 "plural_reg"
 ],
 "name": "There is / are, there was / were",
-"topics": []
+"topics": [
+"there_is",
+"agreement"
+]
 },
 "there_it": {
 "level": "A2.1",
@@ -131,7 +134,9 @@
 "there_is"
 ],
 "name": "There or it",
-"topics": []
+"topics": [
+"there_is"
+]
 },
 "demonstr": {
 "level": "A2.1",
@@ -842,6 +847,7 @@
 ],
 "name": "Should have, could have done: criticism and regret",
 "topics": [
+"should_have",
 "more_modals"
 ]
 },
@@ -1976,7 +1982,10 @@
 "vp_adj_to"
 ],
 "name": "Too … to, … enough to",
-"topics": []
+"topics": [
+"too_to",
+"adverbs"
+]
 },
 "no_none": {
 "level": "B1.1",
@@ -5376,10 +5385,31 @@
 "comparison | gap | This is the ___ day of the year. (hot) | ": "sup",
 "comparison | mcq | Which sentence is NOT correct? | She is the more experienced player in the team.": "sup",
 "comparison | text | Say the same, starting with *Mount Hill*: No other mountain in this country is as high as Mount Hill. | ": "sup",
+"there_is | mcq | Which sentence is correct? | Is there a cash machine near the station?": "there_is",
+"there_is | mcq | Choose the correct option: There ___ two bathrooms in our new flat. | are": "there_is",
+"there_is | gap | In my street ___ ___ a good Italian restaurant. | ": "there_is",
+"there_is | gap | ___ ___ any milk in the fridge? I want a coffee. | ": "there_is",
+"there_is | gap | Sorry, there ___ any free tables right now. (not / be) | ": "there_is",
+"there_is | text | Make a yes/no question: There is a gym in your hotel. | ": "there_is",
+"there_is | text | Make it negative: There are many shops in my village. | ": "there_is",
+"there_is | order | Put the words in order. | how many hotels are there in your town": "there_is",
+"there_is | order | Put the words in order. | there is a supermarket next to my office": "there_is",
+"there_is | match | Match each question with its answer. | Is there a lift in the hotel? = No, there isn't. Take the stairs. ; Is the lift working today? = No, it isn't. It's broken. ; Are there any towels in the room? = Yes, there are. They're in the bathroom. ; Are the towels clean? = Yes, they are. They're new.": "there_is",
+"there_is | mcq | Which sentence has a mistake? | In my town have many old churches.": "there_is",
+"there_is | gap | Look! There ___ a spider on your shoulder. (be) | ": "there_is",
+"there_is | gap | How many students ___ ___ in your English class now? | ": "there_is",
 "agreement | mcq | Choose the correct option: There ___ a big park near my house. | is": "there_is",
 "agreement | gap | There ___ two cafés near my house. | ": "there_is",
 "agreement | gap | Look! There ___ three chairs in the room. (be) | ": "there_is",
 "agreement | gap | Complete with the correct form of *be* or *do*: Now there ___ two banks in my street. | ": "there_is",
+"there_is | mcq | Choose the correct option: There ___ a lot of snow last winter. | was": "there_is",
+"there_is | mcq | Choose the correct option: There ___ some great bands at the festival last summer. | were": "there_is",
+"there_is | gap | When I arrived at the party, there ___ only three people in the room. (be) | ": "there_is",
+"there_is | gap | ___ ___ any problems with your hotel room last night? | ": "there_is",
+"there_is | text | Make it negative: There was a lot of traffic this morning. | ": "there_is",
+"there_is | mcq | Which sentence is correct? | There is a lot of noise in the street.": "there_is",
+"there_is | order | Put the words in order. | there were a lot of tourists in the museum": "there_is",
+"there_is | gap | Complete with *there* or *it*: There's a new café on my street. ___ is open until midnight. | ": "there_it",
 "verb_patterns | mcq | Choose the correct option: My brother hates ___ early. | getting up": "vp_like_ing",
 "verb_patterns | gap | My dad loves ___ old films. (watch) | ": "vp_like_ing",
 "verb_patterns | order | Put the words in order to make a question. | do you want to come with us": "vp_like_ing",
@@ -7366,6 +7396,28 @@
 "question_tags | gap | Complete the short question at the end: I'm not late, ___ I? | ": "tag_basic",
 "question_tags | match | Match each pattern with its meaning. | falling voice on the tag = you expect agreement ; rising voice on the tag = you really ask ; positive sentence = negative tag ; negative sentence = positive tag": "tag_basic",
 "adverbs | gap | The water is warm ___ to swim. | ": "too_to",
+"too_to | mcq | Choose the correct option: The sea is ___ cold to swim in today, so let's go for a walk instead. | too": "too_to",
+"too_to | mcq | Choose the correct option: My son is only sixteen, so he isn't ___ to drive yet. | old enough": "too_to",
+"too_to | mcq | Which sentence is correct? | This suitcase is too heavy for me to lift.": "too_to",
+"too_to | mcq | Which sentence has a mistake? | She isn't enough tall to reach the top shelf.": "too_to",
+"too_to | mcq | Choose the correct option: The film was ___ for the children to watch, so we switched it off. | too scary": "too_to",
+"too_to | mcq | Choose the correct option: The restaurant was too expensive ___ us to eat there every week. | for": "too_to",
+"too_to | gap | Complete with one word in each gap: I'm sorry, I'm ___ busy ___ talk now. Can I call you back in an hour? | ": "too_to",
+"too_to | gap | Write the missing word: Our flat isn't big ___ for a family of five, so we're looking for a new one. | ": "too_to",
+"too_to | text | Say it another way with *enough*: Lisa is too young to go to the concert alone. | ": "too_to",
+"too_to | gap | Write the missing word: It's too dark ___ me to read in here. Can you turn on the light? | ": "too_to",
+"too_to | gap | The shop was ___ ___ ___ get into, so we waited outside. | ": "too_to",
+"too_to | gap | She's eighty, but she isn't ___ ___ ___ learn new things. | ": "too_to",
+"too_to | gap | Are you ___ ___ ___ climb that mountain? It takes eight hours. | ": "too_to",
+"too_to | gap | There weren't ___ ___ for everyone, so some of us had to stand. | ": "too_to",
+"too_to | order | Put the words in order. | the water wasn't warm enough to swim in": "too_to",
+"too_to | order | Put the words in order. | she was too nervous to say anything at the meeting": "too_to",
+"too_to | order | Put the words in order. | this flat is too expensive for us to rent": "too_to",
+"too_to | order | Put the words in order. | are you old enough to vote in your country": "too_to",
+"too_to | text | Say it another way with *enough*: The ladder is too short to reach the roof. | ": "too_to",
+"too_to | text | Say it another way with *too*: I'm not old enough to rent a car. | ": "too_to",
+"too_to | text | Join the sentences with *too … to*: It was very windy. We couldn't play tennis. | ": "too_to",
+"too_to | match | Match each sentence with what it means. | The bag is too heavy to carry. = I can't carry it. ; The bag is light enough to carry. = I can carry it. ; The bag isn't big enough for my laptop. = My laptop doesn't fit in it. ; The bag is too expensive for me. = I can't buy it.": "too_to",
 "adverbs | gap | She's ___ tired to drive. | ": "too_to",
 "adverbs | gap | Complete: This coffee is ___ hot to drink. I can't drink it. | ": "too_to",
 "adverbs | mcq | Choose the correct option: The soup wasn't hot ___ to eat, so I heated it up again. | enough": "too_to",

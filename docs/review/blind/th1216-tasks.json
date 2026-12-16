@@ -1,0 +1,594 @@
+[
+ {
+  "id": "th1216-001",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+  "options": [
+   "I live in Riga.",
+   "I lived in Riga.",
+   "I've lived in Riga for years.",
+   "I'm living in Riga this month."
+  ]
+ },
+ {
+  "id": "th1216-002",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Look at those dark clouds! Which sentence fits?",
+  "options": [
+   "It will rain next May.",
+   "It's going to rain.",
+   "It rained last night.",
+   "It rains a lot here."
+  ]
+ },
+ {
+  "id": "th1216-003",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "I'm still waiting for an answer. At the moment my visa application ___ checked.",
+  "word_cards": [
+   "is being",
+   "was",
+   "has been"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-004",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I need a train ticket to Riga. How much ___ it ___? (cost)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-005",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: Sorry, I am not understanding the question.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216-006",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "I don't eat meat no more.",
+   "I no longer eat meat.",
+   "I don't any more eat meat.",
+   "I no more eat meat."
+  ]
+ },
+ {
+  "id": "th1216-007",
+  "level": "B1.2",
+  "kind": "match",
+  "instruction_and_task": "Match each beginning with its ending.",
+  "left": [
+   "My cat",
+   "Our manager",
+   "My cousins",
+   "The neighbours' dogs"
+  ],
+  "right": [
+   "are always barking at the postman.",
+   "is constantly changing the meeting times.",
+   "is always sleeping on my keyboard.",
+   "are forever borrowing my phone charger."
+  ]
+ },
+ {
+  "id": "th1216-008",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "Is near the station a cash machine?",
+   "Is there a cash machine near the station?",
+   "Has a cash machine near the station?",
+   "Are there a cash machine near the station?"
+  ]
+ },
+ {
+  "id": "th1216-009",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: There ___ two bathrooms in our new flat.",
+  "options": [
+   "are",
+   "is",
+   "has"
+  ]
+ },
+ {
+  "id": "th1216-010",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "In my street ___ ___ a good Italian restaurant.",
+  "word_cards": [
+   "have",
+   "is",
+   "there",
+   "are"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-011",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "___ ___ any milk in the fridge? I want a coffee.",
+  "word_cards": [
+   "Is",
+   "there",
+   "Are",
+   "it"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-012",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Sorry, there ___ any free tables right now. (not / be)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-013",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Make a yes/no question: There is a gym in your hotel.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216-014",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Make it negative: There are many shops in my village.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216-015",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "there",
+   "in",
+   "are",
+   "your",
+   "many",
+   "hotels",
+   "how",
+   "town"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216-016",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "my",
+   "next",
+   "big",
+   "there",
+   "office",
+   "to",
+   "supermarket",
+   "a",
+   "is"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216-017",
+  "level": "A2.1",
+  "kind": "match",
+  "instruction_and_task": "Match each question with its answer.",
+  "left": [
+   "Is there a lift in the hotel?",
+   "Is the lift working today?",
+   "Are there any towels in the room?",
+   "Are the towels clean?"
+  ],
+  "right": [
+   "No, there isn't. Take the stairs.",
+   "No, it isn't. It's broken.",
+   "Yes, there are. They're in the bathroom.",
+   "Yes, they are. They're new."
+  ]
+ },
+ {
+  "id": "th1216-018",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "There is a nice beach near our hotel.",
+   "In my town are many old churches.",
+   "Our village has a small cinema.",
+   "There are two bakeries in my street."
+  ]
+ },
+ {
+  "id": "th1216-019",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Look! There ___ a spider on your shoulder. (be)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-020",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "How many students ___ ___ in your English class now?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-021",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: There ___ a lot of snow last winter.",
+  "options": [
+   "is",
+   "had",
+   "were",
+   "was"
+  ]
+ },
+ {
+  "id": "th1216-022",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: There ___ some great bands at the festival last summer.",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "had"
+  ]
+ },
+ {
+  "id": "th1216-023",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "When I arrived at the party, there ___ only three people there. (be)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-024",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "___ ___ any problems with your hotel room last night?",
+  "word_cards": [
+   "there",
+   "Were",
+   "Was",
+   "it"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-025",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Make it negative: There was a lot of traffic this morning.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216-026",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "There are a lot of noise in the street.",
+   "There have a lot of noise in the street.",
+   "Is a lot of noise in the street.",
+   "There is a lot of noise in the street."
+  ]
+ },
+ {
+  "id": "th1216-027",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete with *there* or *it*: There's a new café on my street. ___ is open until midnight.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-028",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "there",
+   "lot",
+   "tourists",
+   "a",
+   "in",
+   "of",
+   "town",
+   "the",
+   "were",
+   "old"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216-029",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The sea is ___ cold to swim in today, so let's go for a walk instead.",
+  "options": [
+   "enough",
+   "too",
+   "too much"
+  ]
+ },
+ {
+  "id": "th1216-030",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: My son is only sixteen, so he isn't ___ to drive yet.",
+  "options": [
+   "old enough",
+   "so old",
+   "enough old"
+  ]
+ },
+ {
+  "id": "th1216-031",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "This suitcase is too heavy for me lift.",
+   "This suitcase is too much heavy for me to lift.",
+   "This suitcase is too heavy for me to lift.",
+   "This suitcase is too heavy that I can lift it."
+  ]
+ },
+ {
+  "id": "th1216-032",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "He's too young to watch this film alone.",
+   "We were too tired to cook dinner last night.",
+   "She isn't enough tall to reach the top shelf.",
+   "They're rich enough to buy a second house."
+  ]
+ },
+ {
+  "id": "th1216-033",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The film was ___ for the children to watch, so we switched it off.",
+  "options": [
+   "enough scary",
+   "too much scary",
+   "too scary"
+  ]
+ },
+ {
+  "id": "th1216-034",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The restaurant was too expensive ___ us to eat there every week.",
+  "options": [
+   "that",
+   "to",
+   "for"
+  ]
+ },
+ {
+  "id": "th1216-035",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word in each gap: I'm sorry, I'm ___ busy ___ talk now. Can I call you back in an hour?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-036",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Write the missing word: Our flat isn't big ___ for a family of five, so we're looking for a new one.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-037",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Lisa is only twelve. She's ___ to go to the concert alone. (not / old / enough)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-038",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Write the missing word: It's too dark ___ me to read in here. Can you turn on the light?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216-039",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "The shop was ___ ___ ___ get into, so we waited outside.",
+  "word_cards": [
+   "too",
+   "enough",
+   "to",
+   "crowded",
+   "for"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-040",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "She's eighty, but she isn't ___ ___ ___ learn new things.",
+  "word_cards": [
+   "enough",
+   "old",
+   "to",
+   "too",
+   "for"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-041",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Are you ___ ___ ___ climb that mountain? It takes eight hours.",
+  "word_cards": [
+   "for",
+   "enough",
+   "too",
+   "to",
+   "fit"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-042",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "There wasn't ___ ___ for everyone in the car, so two of us took the bus.",
+  "word_cards": [
+   "very",
+   "space",
+   "too",
+   "enough"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216-043",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "enough",
+   "warm",
+   "water",
+   "the",
+   "to",
+   "swim",
+   "wasn't",
+   "in"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216-044",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "at",
+   "to",
+   "she",
+   "too",
+   "nervous",
+   "was",
+   "meeting",
+   "anything",
+   "the",
+   "say"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216-045",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "to",
+   "us",
+   "this",
+   "for",
+   "expensive",
+   "rent",
+   "is",
+   "flat",
+   "too"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216-046",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "enough",
+   "are",
+   "vote",
+   "country",
+   "you",
+   "in",
+   "to",
+   "your",
+   "old"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216-047",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Say it another way with *enough*: The ladder is too short to reach the roof.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216-048",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Say it another way with *too*: I'm not old enough to rent a car.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216-049",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Join the sentences with *too … to*: It was very windy. We couldn't play tennis.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216-050",
+  "level": "B1.1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with what it means.",
+  "left": [
+   "The bag is too heavy to carry.",
+   "The bag is light enough to carry.",
+   "The bag isn't big enough.",
+   "The bag is too big."
+  ],
+  "right": [
+   "I need a smaller one.",
+   "I need a bigger one.",
+   "I can carry it.",
+   "I can't carry it."
+  ]
+ },
+ {
+  "id": "th1216-051",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I'll leave you my number in case you ___ any problems with the flat.",
+  "options": [
+   "have",
+   "would have",
+   "had had",
+   "will have"
+  ]
+ }
+]

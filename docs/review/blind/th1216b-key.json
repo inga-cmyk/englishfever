@@ -1,0 +1,498 @@
+{
+ "th1216b-001": {
+  "hash": "d4cbd191a75c3fc5",
+  "gate_key": "there_is | A2.1 | order | Put the words in order. | how many hotels are there in your town",
+  "src": "there-too-1.csv:9",
+  "point": "there_is",
+  "key": {
+   "kind": "order",
+   "sentence": "how many hotels are there in your town",
+   "also": [
+    "how many hotels in your town are there"
+   ]
+  },
+  "item": {
+   "id": "c-3829",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Question: *Is there* + one thing, *Are there* + two or more.",
+   "why_lv": "Jautājums: *Is there* + viena lieta, *Are there* + divas vai vairāk.",
+   "sentence": "how many hotels are there in your town",
+   "answers": [
+    [
+     "how many hotels are there in your town",
+     "how many hotels in your town are there"
+    ]
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:9"
+  }
+ },
+ "th1216b-002": {
+  "hash": "eeded42c7e2fed49",
+  "gate_key": "there_is | A2.1 | order | Put the words in order. | there is a supermarket next to my office",
+  "src": "there-too-1.csv:10",
+  "point": "there_is",
+  "key": {
+   "kind": "order",
+   "sentence": "there is a supermarket next to my office",
+   "also": [
+    "next to my office there is a supermarket"
+   ]
+  },
+  "item": {
+   "id": "c-3830",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "To say that something is in a place, start with *There is / There are*, not *In my town is* or *have*.",
+   "why_lv": "Lai pateiktu, ka kaut kas kaut kur ir, sāc ar *There is / There are.* Tulkojot burtiski \"Manā pilsētā ir…\", gribas *In my town is* vai *have*.",
+   "sentence": "there is a supermarket next to my office",
+   "answers": [
+    [
+     "there is a supermarket next to my office",
+     "next to my office there is a supermarket"
+    ]
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:10"
+  }
+ },
+ "th1216b-003": {
+  "hash": "1c4c3db814f19e52",
+  "gate_key": "there_is | A2.1 | mcq | Which sentence has a mistake? | In my town have many old churches.",
+  "src": "there-too-1.csv:12",
+  "point": "there_is",
+  "key": {
+   "kind": "mcq",
+   "correct": "In my town have many old churches.",
+   "wrong": [
+    "There is a nice beach near our hotel.",
+    "There are two bakeries in my street.",
+    "Our village has a small cinema."
+   ]
+  },
+  "item": {
+   "id": "c-3832",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "To say that something is in a place, start with *There is / There are*, not *In my town is* or *have*.",
+   "why_lv": "Lai pateiktu, ka kaut kas kaut kur ir, sāc ar *There is / There are.* Tulkojot burtiski \"Manā pilsētā ir…\", gribas *In my town is* vai *have*.",
+   "correct": "In my town have many old churches.",
+   "wrong": [
+    "There is a nice beach near our hotel.",
+    "There are two bakeries in my street.",
+    "Our village has a small cinema."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:12"
+  }
+ },
+ "th1216b-004": {
+  "hash": "97acad7b7992b937",
+  "gate_key": "there_is | A2.1 | gap | How many students ___ ___ in your English class now? | ",
+  "src": "there-too-1.csv:14",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are"
+    ],
+    [
+     "there"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3834",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "How many students ___ ___ in your English class now?",
+   "why": "A question with *How many* + two or more: *How many … are there?*",
+   "why_lv": "Jautājums ar *How many* + vairākas lietas: *How many* … *are there*?",
+   "answers": [
+    [
+     "are"
+    ],
+    [
+     "there"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are",
+    "there",
+    "is",
+    "it"
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:14"
+  }
+ },
+ "th1216b-005": {
+  "hash": "121e16a1fe975c69",
+  "gate_key": "there_is | A2.2 | gap | When I arrived at the party, there ___ only three people in the room. (be) | ",
+  "src": "there-too-1.csv:17",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "were"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3837",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "When I arrived at the party, there ___ only three people in the room. (be)",
+   "why": "In the past: *there was* + one thing or a mass (*snow, traffic*), *there were* + two or more.",
+   "why_lv": "Pagātnē: *there was* + viena lieta vai neskaitāms (*snow, traffic*), *there were* + vairākas lietas.",
+   "answers": [
+    [
+     "were"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:17"
+  }
+ },
+ "th1216b-006": {
+  "hash": "7687b40b34cafd89",
+  "gate_key": "there_is | A2.2 | order | Put the words in order. | there were a lot of tourists in the museum",
+  "src": "there-too-1.csv:22",
+  "point": "there_is",
+  "key": {
+   "kind": "order",
+   "sentence": "there were a lot of tourists in the museum",
+   "also": [
+    "in the museum there were a lot of tourists"
+   ]
+  },
+  "item": {
+   "id": "c-3842",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "In the past: *there was* + one thing or a mass (*snow, traffic*), *there were* + two or more.",
+   "why_lv": "Pagātnē: *there was* + viena lieta vai neskaitāms (*snow, traffic*), *there were* + vairākas lietas.",
+   "sentence": "there were a lot of tourists in the museum",
+   "answers": [
+    [
+     "there were a lot of tourists in the museum",
+     "in the museum there were a lot of tourists"
+    ]
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:22"
+  }
+ },
+ "th1216b-007": {
+  "hash": "4ab004ccdc516b5e",
+  "gate_key": "too_to | B1.1 | text | Say it another way with *enough*: Lisa is too young to go to the concert alone. | ",
+  "src": "there-too-1.csv:31",
+  "point": "too_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Lisa isn't old enough to go to the concert alone.",
+     "Lisa is not old enough to go to the concert alone."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3851",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say it another way with *enough*: Lisa is too young to go to the concert alone.",
+   "why": "*too young* = *not old enough*: *enough* after the adjective.",
+   "why_lv": "*too young = not old enough*: *enough* aiz īpašības vārda.",
+   "answers": [
+    [
+     "Lisa isn't old enough to go to the concert alone.",
+     "Lisa is not old enough to go to the concert alone."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:31"
+  }
+ },
+ "th1216b-008": {
+  "hash": "6ca90e81381292c4",
+  "gate_key": "too_to | B1.1 | gap | There weren't ___ ___ for everyone, so some of us had to stand. | ",
+  "src": "there-too-1.csv:36",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "enough"
+    ],
+    [
+     "chairs"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3856",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "There weren't ___ ___ for everyone, so some of us had to stand.",
+   "why": "*enough* comes before a thing: *enough chairs*.",
+   "why_lv": "*enough* ir pirms lietas: *enough chairs*.",
+   "answers": [
+    [
+     "enough"
+    ],
+    [
+     "chairs"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "enough",
+    "chairs",
+    "too",
+    "very"
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:36"
+  }
+ },
+ "th1216b-009": {
+  "hash": "8d238657ee6fb1a7",
+  "gate_key": "too_to | B1.1 | order | Put the words in order. | she was too nervous to say anything at the meeting",
+  "src": "there-too-1.csv:38",
+  "point": "too_to",
+  "key": {
+   "kind": "order",
+   "sentence": "she was too nervous to say anything at the meeting",
+   "also": [
+    "at the meeting she was too nervous to say anything",
+    "she was too nervous at the meeting to say anything"
+   ]
+  },
+  "item": {
+   "id": "c-3858",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "sentence": "she was too nervous to say anything at the meeting",
+   "answers": [
+    [
+     "she was too nervous to say anything at the meeting",
+     "at the meeting she was too nervous to say anything",
+     "she was too nervous at the meeting to say anything"
+    ]
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:38"
+  }
+ },
+ "th1216b-010": {
+  "hash": "97a7f46153d3990d",
+  "gate_key": "too_to | B1.1 | order | Put the words in order. | this flat is too expensive for us to rent",
+  "src": "there-too-1.csv:39",
+  "point": "too_to",
+  "key": {
+   "kind": "order",
+   "sentence": "this flat is too expensive for us to rent",
+   "also": [
+    "this flat is too expensive to rent for us"
+   ]
+  },
+  "item": {
+   "id": "c-3859",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "A person goes before *to* with *for*: *too expensive for us to rent*.",
+   "why_lv": "Cilvēku pievieno ar *for*: *too expensive for us to rent*.",
+   "sentence": "this flat is too expensive for us to rent",
+   "answers": [
+    [
+     "this flat is too expensive for us to rent",
+     "this flat is too expensive to rent for us"
+    ]
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:39"
+  }
+ },
+ "th1216b-011": {
+  "hash": "13ce3feeabbcabde",
+  "gate_key": "too_to | B1.1 | order | Put the words in order. | are you old enough to vote in your country",
+  "src": "there-too-1.csv:40",
+  "point": "too_to",
+  "key": {
+   "kind": "order",
+   "sentence": "are you old enough to vote in your country",
+   "also": [
+    "in your country are you old enough to vote",
+    "are you old enough in your country to vote",
+    "you are old enough to vote in your country",
+    "in your country you are old enough to vote",
+    "you are old enough in your country to vote"
+   ]
+  },
+  "item": {
+   "id": "c-3860",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*. In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*. Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "are you old enough to vote in your country",
+   "answers": [
+    [
+     "are you old enough to vote in your country",
+     "in your country are you old enough to vote",
+     "are you old enough in your country to vote",
+     "you are old enough to vote in your country",
+     "in your country you are old enough to vote",
+     "you are old enough in your country to vote"
+    ]
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:40"
+  }
+ },
+ "th1216b-012": {
+  "hash": "6a8f38d0926cb3f1",
+  "gate_key": "too_to | B1.1 | text | Join the sentences with *too … to*: It was very windy. We couldn't play tennis. | ",
+  "src": "there-too-1.csv:43",
+  "point": "too_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "It was too windy to play tennis.",
+     "It was too windy for us to play tennis.",
+     "It was too windy for me to play tennis."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3863",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the sentences with *too … to*: It was very windy. We couldn't play tennis.",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "answers": [
+    [
+     "It was too windy to play tennis.",
+     "It was too windy for us to play tennis.",
+     "It was too windy for me to play tennis."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:43"
+  }
+ },
+ "th1216b-013": {
+  "hash": "b4e140f4d6fc5bac",
+  "gate_key": "too_to | B1.1 | match | Match each sentence with what it means. | The bag is too heavy to carry. = I can't carry it. ; The bag is light enough to carry. = I can carry it. ; The bag isn't big enough for my laptop. = My laptop doesn't fit in it. ; The bag is too expensive for me. = I can't buy it.",
+  "src": "there-too-1.csv:44",
+  "point": "too_to",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "The bag is too heavy to carry.",
+     "I can't carry it."
+    ],
+    [
+     "The bag is light enough to carry.",
+     "I can carry it."
+    ],
+    [
+     "The bag isn't big enough for my laptop.",
+     "My laptop doesn't fit in it."
+    ],
+    [
+     "The bag is too expensive for me.",
+     "I can't buy it."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3864",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each sentence with what it means.",
+   "why": "*too* = more than is good: it is a problem. *enough* = as much as we need.",
+   "why_lv": "*too* = vairāk nekā vajag: tā ir problēma. *enough* = tik, cik vajag.",
+   "pairs": [
+    [
+     "The bag is too heavy to carry.",
+     "I can't carry it."
+    ],
+    [
+     "The bag is light enough to carry.",
+     "I can carry it."
+    ],
+    [
+     "The bag isn't big enough for my laptop.",
+     "My laptop doesn't fit in it."
+    ],
+    [
+     "The bag is too expensive for me.",
+     "I can't buy it."
+    ]
+   ],
+   "role": "learn",
+   "point": "too_to",
+   "src": "there-too-1.csv:44"
+  }
+ }
+}

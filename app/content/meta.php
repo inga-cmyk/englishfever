@@ -10821,6 +10821,531 @@ return json_decode(<<<'EF_JSON_END'
    "card": "A2"
   },
   {
+   "id": "there_is",
+   "label": "There is, there are, there was, there were",
+   "area": "nouns",
+   "levels": [
+    "A2.1",
+    "A2.2"
+   ],
+   "rule": {
+    "form": [
+     "*there is* + one thing; *there are* + two or more; past: *there was / there were*. Question: *Is there…? Are there…?*"
+    ],
+    "use": [
+     "*There's a café near the station. There are three hotels in the old town. Was there a lot of rain?*"
+    ],
+    "signals": "*a, an, some, any, a lot of, two, many*",
+    "example": "*There's a spider in the bath. There are two now.*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "examples"
+      ],
+      "rows": [
+       [
+        "there is: one thing",
+        "*[[There's]] a café near the station.* || *[[There is]] some milk in the fridge.*"
+       ],
+       [
+        "there are: two or more",
+        "*[[There are]] three hotels in the old town.* || *[[There are]] a lot of tourists here.*"
+       ],
+       [
+        "in the past: there was / there were",
+        "*[[There was]] a lot of rain in May.* || *[[There were]] fifty people at the party.*"
+       ],
+       [
+        "questions and short answers",
+        "*[[Is there]] a pool? Yes, [[there is]].* || *[[Are there]] any shops? No, [[there aren't]].*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "In my town [[is]] a big park.",
+       "[[There is]] a big park in my town."
+      ],
+      [
+       "[[There is]] two cafés here.",
+       "[[There are]] two cafés here."
+      ],
+      [
+       "In Riga [[have]] many parks.",
+       "[[There are]] many parks in Riga."
+      ],
+      [
+       "[[Are there]] a gym in the hotel?",
+       "[[Is there]] a gym in the hotel?"
+      ],
+      [
+       "[[It is]] a new shop in my street.",
+       "[[There is]] a new shop in my street."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Negatives",
+       "s": [
+        "isn't",
+        "aren't",
+        "wasn't",
+        "weren't"
+       ],
+       "ex": [
+        "[[There isn't]] a bank in my village.",
+        "[[There aren't]] any shops near here.",
+        "[[There wasn't]] a bus, so we walked."
+       ]
+      },
+      {
+       "t": "There or it?",
+       "s": [
+        "there: something new",
+        "it: the same thing again"
+       ],
+       "ex": [
+        "[[There's]] a good film on TV tonight. [[It]] starts at nine."
+       ]
+      }
+     ],
+     "watch": [
+      "*a lot of* + a word without *-s* (*traffic, snow, noise*): *[[there is]]* or *[[there was]]*."
+     ]
+    },
+    "watch": [
+     "*a lot of* + a word without *-s* (*traffic, snow, noise*): *[[there is]]* or *[[there was]]*."
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*there is* + viena *lieta; there are* + divas vai vairāk; pagātnē: *there was / there were*. Jautājums: *Is there*…? *Are there*…?"
+    ],
+    "use": [
+     "*There's a caf*é *near the station*. *There are three hotels in the old town.* *Was there a lot of rain?*"
+    ],
+    "signals": "*a, an, some, any, a lot of, two, many*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "piemēri"
+      ],
+      "rows": [
+       [
+        "there is: viena lieta",
+        "*[[There's]] a café near the station.* || *[[There is]] some milk in the fridge.*"
+       ],
+       [
+        "there are: divas vai vairāk",
+        "*[[There are]] three hotels in the old town.* || *[[There are]] a lot of tourists here.*"
+       ],
+       [
+        "pagātnē: there was / there were",
+        "*[[There was]] a lot of rain in May.* || *[[There were]] fifty people at the party.*"
+       ],
+       [
+        "jautājumi un īsās atbildes",
+        "*[[Is there]] a pool? Yes, [[there is]].* || *[[Are there]] any shops? No, [[there aren't]].*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "In my town [[is]] a big park.",
+       "[[There is]] a big park in my town.",
+       "Tulkojot burtiski \"Manā pilsētā ir parks\", gribas *In my town is*; angliski teikums sākas ar *There is*."
+      ],
+      [
+       "[[There is]] two cafés here.",
+       "[[There are]] two cafés here."
+      ],
+      [
+       "In Riga [[have]] many parks.",
+       "[[There are]] many parks in Riga.",
+       "Tulkojot burtiski \"Rīgā ir daudz parku\", gribas *have*; angliski: *There are*."
+      ],
+      [
+       "[[Are there]] a gym in the hotel?",
+       "[[Is there]] a gym in the hotel?"
+      ],
+      [
+       "[[It is]] a new shop in my street.",
+       "[[There is]] a new shop in my street."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Noliegumi",
+       "s": [
+        "isn't",
+        "aren't",
+        "wasn't",
+        "weren't"
+       ],
+       "ex": [
+        "[[There isn't]] a bank in my village.",
+        "[[There aren't]] any shops near here.",
+        "[[There wasn't]] a bus, so we walked."
+       ]
+      },
+      {
+       "t": "There vai it?",
+       "s": [
+        "there: kaut kas jauns",
+        "it: tas pats vēlreiz"
+       ],
+       "ex": [
+        "[[There's]] a good film on TV tonight. [[It]] starts at nine."
+       ]
+      }
+     ],
+     "watch": [
+      "*a lot of* + vārds bez *-s* (*traffic, snow, noise*): *[[there is]]* vai *[[there was]]*."
+     ]
+    },
+    "watch": [
+     "*a lot of* + vārds bez *-s* (*traffic, snow, noise*): *[[there is]]* vai *[[there was]]*."
+    ]
+   },
+   "card": "A2"
+  },
+  {
+   "id": "too_to",
+   "label": "Too … to, … enough to",
+   "area": "adjectives",
+   "levels": [
+    "B1.1",
+    "B1.2"
+   ],
+   "rule": {
+    "form": [
+     "*too* + adjective + *to* + verb; *not* + adjective + *enough* + *to* + verb; *enough* + noun + *to*; *for me / for us* before *to*."
+    ],
+    "use": [
+     "*It's too cold to go out. She's old enough to vote. This bag is too heavy for me to carry.*"
+    ],
+    "signals": "*too, enough, for me, for us*",
+    "example": "*It's too early to get up.*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "examples"
+      ],
+      "rows": [
+       [
+        "too + adjective + to: it is not possible",
+        "*It's [[too cold to]] go out.*"
+       ],
+       [
+        "adjective + enough + to: it is possible",
+        "*She's [[old enough to]] vote.* || *He isn't [[fit enough to]] run.*"
+       ],
+       [
+        "enough + thing + to",
+        "*We have [[enough time to]] see the museum.*"
+       ],
+       [
+        "for me / for us before to",
+        "*This bag is [[too heavy for me to]] carry.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "He isn't [[enough old]] to drive.",
+       "He isn't [[old enough]] to drive."
+      ],
+      [
+       "It's too cold [[for swim]].",
+       "It's too cold [[to swim]]."
+      ],
+      [
+       "It's [[too much]] expensive to buy.",
+       "It's [[too]] expensive to buy."
+      ],
+      [
+       "It's too heavy [[that I carry]].",
+       "It's too heavy [[for me to carry]]."
+      ],
+      [
+       "She was too tired [[to driving]].",
+       "She was too tired [[to drive]]."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "The same idea two ways",
+       "s": [
+        "too short",
+        "not long enough"
+       ],
+       "ex": [
+        "I'm [[too short to]] reach the shelf. = I'm [[not tall enough to]] reach the shelf."
+       ]
+      },
+      {
+       "t": "Too or very, quite?",
+       "s": [
+        "too: a problem",
+        "very, quite: only a lot"
+       ],
+       "ex": [
+        "The room is [[very]] warm, but it's nice.",
+        "The room is [[too]] warm [[to]] sleep in. (I can't sleep.)"
+       ]
+      }
+     ],
+     "watch": [
+      "*enough* comes after an adjective (*warm [[enough]]*) and before a thing (*[[enough]] money*)."
+     ]
+    },
+    "watch": [
+     "*enough* comes after an adjective (*warm [[enough]]*) and before a thing (*[[enough]] money*)."
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*too* + īpašības vārds + to + darbības vārds; *not* + īpašības vārds + *enough + to* + darbības vārds; *enough* + lietvārds + *to; for me / for us* pirms to."
+    ],
+    "use": [
+     "*It's too cold to go out.* *She's old enough to vote.* *This bag is too heavy for me to carry.*"
+    ],
+    "signals": "*too, enough, for me, for us*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "piemēri"
+      ],
+      "rows": [
+       [
+        "too + īpašības vārds + to: nav iespējams",
+        "*It's [[too cold to]] go out.*"
+       ],
+       [
+        "īpašības vārds + enough + to: ir iespējams",
+        "*She's [[old enough to]] vote.* || *He isn't [[fit enough to]] run.*"
+       ],
+       [
+        "enough + lieta + to",
+        "*We have [[enough time to]] see the museum.*"
+       ],
+       [
+        "for me / for us pirms to",
+        "*This bag is [[too heavy for me to]] carry.*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "He isn't [[enough old]] to drive.",
+       "He isn't [[old enough]] to drive.",
+       "Tulkojot burtiski \"pietiekami vecs\", gribas *enough old*; angliski *enough* ir aiz īpašības vārda."
+      ],
+      [
+       "It's too cold [[for swim]].",
+       "It's too cold [[to swim]]."
+      ],
+      [
+       "It's [[too much]] expensive to buy.",
+       "It's [[too]] expensive to buy."
+      ],
+      [
+       "It's too heavy [[that I carry]].",
+       "It's too heavy [[for me to carry]]."
+      ],
+      [
+       "She was too tired [[to driving]].",
+       "She was too tired [[to drive]]."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Viena doma divos veidos",
+       "s": [
+        "too short",
+        "not long enough"
+       ],
+       "ex": [
+        "I'm [[too short to]] reach the shelf. = I'm [[not tall enough to]] reach the shelf."
+       ]
+      },
+      {
+       "t": "Too vai very, quite?",
+       "s": [
+        "too: problēma",
+        "very, quite: tikai ļoti"
+       ],
+       "ex": [
+        "The room is [[very]] warm, but it's nice.",
+        "The room is [[too]] warm [[to]] sleep in. (Nevaru aizmigt.)"
+       ]
+      }
+     ],
+     "watch": [
+      "*enough* ir aiz īpašības vārda (*warm [[enough]]*) un pirms lietas (*[[enough]] money*)."
+     ]
+    },
+    "watch": [
+     "*enough* ir aiz īpašības vārda (*warm [[enough]]*) un pirms lietas (*[[enough]] money*)."
+    ]
+   },
+   "card": "B1"
+  },
+  {
+   "id": "should_have",
+   "label": "Should have, could have: criticism and regret",
+   "area": "modals",
+   "levels": [
+    "B1.2"
+   ],
+   "rule": {
+    "form": [
+     "*should have / shouldn't have / could have* + 3rd form."
+    ],
+    "use": [
+     "*You should have asked me. I shouldn't have stayed up so late. We could have gone by train.*"
+    ],
+    "signals": "*but, why didn't you, I'm sorry*",
+    "example": "*I should have saved the file.*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "examples"
+      ],
+      "rows": [
+       [
+        "should have: it didn't happen, and that was a mistake",
+        "*You [[should have asked]] me.*"
+       ],
+       [
+        "shouldn't have: it happened, and that was a mistake",
+        "*I [[shouldn't have stayed]] up so late.*"
+       ],
+       [
+        "could have: it was possible, but it didn't happen",
+        "*We [[could have gone]] by train.* || *You [[could have called]] me! (Why didn't you?)*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "You [[should told]] me.",
+       "You [[should have told]] me."
+      ],
+      [
+       "You should have [[tell]] me.",
+       "You should have [[told]] me."
+      ],
+      [
+       "You [[should had]] told me.",
+       "You [[should have]] told me."
+      ],
+      [
+       "You should [[of]] booked earlier.",
+       "You should [[have]] booked earlier."
+      ],
+      [
+       "You [[must have told]] me! (criticism)",
+       "You [[should have told]] me!"
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Questions",
+       "s": [
+        "Should I have…?",
+        "What should I have…?"
+       ],
+       "ex": [
+        "[[Should I have called]] the hotel first?",
+        "What [[should we have done]]?"
+       ]
+      }
+     ],
+     "watch": [
+      "We say *should've*, but we write *should have*, never *should of*."
+     ]
+    },
+    "watch": [
+     "We say *should've*, but we write *should have*, never *should of*."
+    ]
+   },
+   "rule_lv": {
+    "form": [
+     "*should have / shouldn't have / could have* + 3. forma."
+    ],
+    "use": [
+     "*You should have asked me.* *I shouldn't have stayed up so late.* *We could have gone by train.*"
+    ],
+    "signals": "*but, why didn't you, I'm sorry*",
+    "v2": {
+     "choice": {
+      "cols": [
+       "piemēri"
+      ],
+      "rows": [
+       [
+        "should have: tas nenotika, un tā bija kļūda",
+        "*You [[should have asked]] me.*"
+       ],
+       [
+        "shouldn't have: tas notika, un tā bija kļūda",
+        "*I [[shouldn't have stayed]] up so late.*"
+       ],
+       [
+        "could have: tas bija iespējams, bet nenotika",
+        "*We [[could have gone]] by train.* || *You [[could have called]] me! (Kāpēc nepiezvanīji?)*"
+       ]
+      ]
+     },
+     "mistakes": [
+      [
+       "You [[should told]] me.",
+       "You [[should have told]] me.",
+       "Tulkojot burtiski \"vajadzēja pateikt\", gribas *should told*; pagātni rāda *have* + 3. forma."
+      ],
+      [
+       "You should have [[tell]] me.",
+       "You should have [[told]] me."
+      ],
+      [
+       "You [[should had]] told me.",
+       "You [[should have]] told me."
+      ],
+      [
+       "You should [[of]] booked earlier.",
+       "You should [[have]] booked earlier."
+      ],
+      [
+       "You [[must have told]] me! (pārmetums)",
+       "You [[should have told]] me!",
+       "*must have* ir secinājums (droši vien pateici), nevis pārmetums."
+      ]
+     ],
+     "uses": [
+      {
+       "t": "Jautājumi",
+       "s": [
+        "Should I have…?",
+        "What should I have…?"
+       ],
+       "ex": [
+        "[[Should I have called]] the hotel first?",
+        "What [[should we have done]]?"
+       ]
+      }
+     ],
+     "watch": [
+      "Runā saka *should've*, bet raksta *should have*, nekad *should of*."
+     ]
+    },
+    "watch": [
+     "Runā saka *should've*, bet raksta *should have*, nekad *should of*."
+    ]
+   },
+   "card": "B1"
+  },
+  {
    "id": "cmp_ppc",
    "label": "Present perfect simple or continuous",
    "area": "active",
@@ -16315,6 +16840,28 @@ return json_decode(<<<'EF_JSON_END'
    "to": "prep_move",
    "points": [
     "prep_move"
+   ]
+  },
+  {
+   "from": "agreement",
+   "to": "there_is",
+   "points": [
+    "there_is",
+    "there_it"
+   ]
+  },
+  {
+   "from": "adverbs",
+   "to": "too_to",
+   "points": [
+    "too_to"
+   ]
+  },
+  {
+   "from": "more_modals",
+   "to": "should_have",
+   "points": [
+    "should_have"
    ]
   },
   {

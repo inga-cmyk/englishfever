@@ -1147,7 +1147,22 @@
     }
     ring.addEventListener('click', function () { if (!ring.disabled) go(); });
     var nodes = [h('div', { class: 'home-min' }, h('h1', { class: 'home-hi' }, greet), ring, topic,
-      h('div', { class: 'home-more' }, h('a', { href: '#/practice' }, icon('target'), 'Choose a topic'), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')))];
+      h('div', { class: 'home-more' }, firstVisit ? null : topicLink(), h('a', { href: '#/rules' }, icon('book'), 'Grammar rules')))];
+    // Under the ring, instead of "Choose a topic" (= the Practice tab): the next or started grammar topic of My learning path as an option (teacher, 16 December).
+    // The ring stays the smart button; when it already starts that same topic, the link offers the step after it.
+    function topicLink() {
+      var a = h('a', { href: '#/', class: 'home-topic-link', style: 'display:none' }, icon('flag'), h('span', null, ''));
+      api('path').then(function (p) {
+        if (p.placed === null) return;
+        var st = nextStep(p);
+        if (st && !resume && go === startPath && !(st.id === p.current && Array.isArray(p.review) && p.review.length)) st = nextStep(p, st.id);   // the ring starts this one already
+        if (!st || (resume && topic.textContent === st.label)) return;
+        a.lastChild.textContent = st.label.replace(/\s*[(:].*$/, '');
+        a.style.display = '';
+        a.addEventListener('click', function (e) { e.preventDefault(); track('home_go', 'topic_link'); startPathStep(a, st, false); });
+      }).catch(function () {});
+      return a;
+    }
     // Start practice on the first visit: the level question, then the test offer, in a sheet over Home (teacher, 15 December)
     function startSheet() {
       var box = h('div', { class: 'start-sheet' });

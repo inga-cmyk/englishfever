@@ -19,7 +19,7 @@ const OUT = __dirname + '/shots/';
     const { ctx, p } = await guest({ viewport: { width: 1200, height: 900 } });
     await p.waitForTimeout(300);
     // the new Home (teacher, 15 December): a greeting, one round button, two links; the level and the test come in a sheet after Start practice
-    check('a new learner\'s Home is calm: greeting, Start practice, Choose a topic, Grammar rules', /^Welcome, /.test(await p.locator('.home-hi').innerText()) && /Start practice/.test(await p.locator('.home-ring').innerText()) && (await p.locator('.home-more a').allInnerTexts()).join('|').replace(/\s+/g, ' ').trim() === 'Choose a topic|Grammar rules', await p.locator('.home-more a').allInnerTexts());
+    check('a new learner\'s Home is calm: greeting, Start practice, Grammar rules', /^Welcome, /.test(await p.locator('.home-hi').innerText()) && /Start practice/.test(await p.locator('.home-ring').innerText()) && (await p.locator('.home-more a').allInnerTexts()).filter(function (t) { return t.trim(); }).join('|').replace(/\s+/g, ' ').trim() === 'Grammar rules', await p.locator('.home-more a').allInnerTexts());
     await p.click('.home-ring'); await p.waitForSelector('.modal .self-lv');
     check('Start practice asks the level first: five choices', (await p.locator('.modal .self-lv').count()) === 5 && /What's your English level\?/.test(await p.locator('.modal').innerText()));
     await p.locator('.self-lv', { hasText: 'B1' }).click(); await p.waitForSelector('.test-sizes');

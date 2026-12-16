@@ -11,6 +11,8 @@ Model lesson: "Out the door on time" (course My English / English Reboot). Every
 
 **Test before going live.** On englishfever.com a lesson saved inside a published course is live at once. Build and check new lessons in an unpublished or pilot course first.
 
+**Keep Going courses (A2 / B1 / B2):** read section 6 first. It lists every change made on the site after 12.12.2026, why it was made, and where it overrides this file or the blueprint.
+
 Lessons are WordPress pages built from **Custom HTML blocks** (`<!-- wp:html -->` … `<!-- /wp:html -->`), all styles inline, interactive parts as H5P shortcodes `[h5p id="N"]`.
 
 ## 1. Lesson structure
@@ -227,3 +229,71 @@ When asked for a new lesson: confirm topic, level, audience and grammar point if
 (d) the lesson saved in the pilot course for the teacher to review, after the checks in 4b, with a short list of what she should listen to or check by eye.
 Before anything goes live, scramble matching items and option rows so they are not in answer order.
 When asked for a single task, deliver just that `<section>` in the same markup.
+## 6. Keep Going: changes after 12.12.2026 (change log with reasons)
+
+Recorded on 16.12.2026 by a second session that compared the live site (REST, read only) with the state checked on 12–13.12. The changes were made on the site by the teacher's iMac session on 13–15.12. Where the reason was not written down anywhere (no commit, note or snippet text), the entry says **Reason: not recorded – ask the teacher** and gives only what can be seen. Do not treat a "probable" reason as a rule until the teacher confirms it. When an entry is confirmed, replace "not recorded" with her reason and the date.
+
+Status words: **done** = on the site in all three levels; **A2 L1–3 only** = model pattern so far, still to be rolled out; **open** = waiting for the teacher.
+
+### 6.1 Course structure: 8 units × 6 lessons (14.12.2026, done in A2, B1, B2)
+- **What:** each course now has **8 units**, each with **2 topics × 3 lessons = 6 lessons**. Units: 1 Why we stop · 2 Start again · 3 Habits that stick · 4 Goals and plans · 5 Speak up · 6 Keep improving · 7 You're not alone · 8 Your plan from here. Each unit has a one-line summary. Lessons are numbered **inside the unit**: "Lesson 1 | <topic>" … "Lesson 6 | <topic>"; quizzes "Lessons 1–3 quiz | <topic>" and "Lessons 4–6 quiz | <topic>". A former "part" (Lesson N.1/N.2/N.3) is now a full "Lesson". Done by the one-time snippet 85 "EF: one-time, Keep Going 8 units x 6 lessons (14.12.2026)" (inactive now; backup of the old order in the options `ef_kg_8units_backup_<course id>`).
+- **Overrides:** blueprint §2 (4 units × 4 lessons) and §2a titles "Lesson N.M" / "Lesson N quiz". Inside lessons, write "Lesson 1", "Lesson 4" … (never "Part 1", "Part 2 of 3").
+- **Reason:** not recorded – ask the teacher. Visible effect: one daily lesson is a full lesson in the course menu, so learners see their progress per lesson, and a unit fits three weeks of the daily plan.
+
+### 6.2 A2 Lesson 4–6 topic renamed "Why didn't I study?" (13.12.2026, A2 only)
+- **What:** the A2 topic "What gets in the way?" became **"Why didn't I study?"**. Three of the six phrases changed: *put off, run out of time, get in the way* → **work late, be ill, check my messages**. Kept: be too tired, have no time, forget about. Task 1, Task 2 dialogue (new audio `kga2-02v2_t2_dialogue.mp3`), Task 4 email, grammar examples (*ran* → *had*, ✗ *We haved no time*), Task 7–8 prompts and placeholders, and dictation sentences 3–5 (`kga2-02v2_dictation-3..5.mp3`) were rewritten to match. B1 and B2 keep "What gets in the way?".
+- **Reason:** not recorded – ask the teacher. Probable: *get in the way*, *put off* and *run out of time* are above A2 (skill §1a: literal, high-frequency phrases at A2), and "Why didn't I study?" practises the A2 grammar (past simple negatives) in the title itself.
+- **Open:** check that H5P 1017 (Task 3) and dictation sentences 1–2 no longer use the old phrases.
+
+### 6.3 No "In this part …" intro (15.12.2026, A2 Lessons 1–3 only)
+- **What:** the opening line "In this part: … Part X of 3 · about NN minutes." is removed. The lesson starts with the first h2 or task.
+- **Overrides:** blueprint §2a ("Each part opens with In this part …") and README check 4.
+- **Reason:** not recorded – ask the teacher. Probable: with the new numbering there are no "parts" any more, and the course description now gives the time once ("Short daily parts of 20–30 minutes").
+- **Open:** A2 Lessons 4–6 still have an "In this part" line; B1/B2 still have the full "Part X of 3 · about NN minutes" line.
+
+### 6.4 Section headings in the first lesson of a topic (15.12.2026, A2 Lesson 1 only)
+- **What:** h2 headings **Before you listen** (before Task 1) → **Listen** (before Task 2) → **Useful phrases** (before Task 3). Colour #103b3b, same h2 style as before. The other lessons keep Grammar / Read / Speak & write.
+- **Reason:** not recorded – ask the teacher. Probable: the single "Listen" heading stood above Task 1, which is not a listening task.
+- **Open:** A2 Lesson 4 still has one "Listen" heading above Task 1.
+
+### 6.5 Task 3 vocabulary exercise: "Choose the correct word or phrase" (15.12.2026, A2 Lesson 1 only)
+- **What:** H5P 1013 was replaced by **H5P 1023**, instruction "Choose the correct word or phrase for each sentence." Snippet 84 "EF: H5P one sentence at a time, auto next" moves an H5P question set whose title contains "(one at a time)" to the next sentence after a correct answer.
+- **Reason:** not recorded – ask the teacher. Probable: one sentence at a time with automatic "next" is easier at A2 than a drag-and-drop text with all gaps at once.
+- **Open:** A2 Lesson 4 still uses H5P 1017.
+
+### 6.6 HTML dictation instead of H5P Dictation (15.12.2026, A2 Lesson 2; B1 sample since 12.12)
+- **What:** "↺ Remember the phrases" uses the HTML dictation of snippet 73 "EF: Dictation" (`<div class="ef-dict">` with one `<div class="ef-dict-item" data-audio="…mp3" data-text="…">` per sentence, link "Sentence N – listen" inside as a fallback). Instruction: "You can listen again or play the audio more slowly. Each gap under the box is for one word. Short forms like don't, I'm and doesn't count as one word. Select Check …". The snippet ignores capital letters, apostrophes and punctuation, shows one slot per word, and has a Slower button (0.7×). The A2 Lesson 2 sentences are read by the teacher (files `*-inga.mp3`).
+- **Overrides:** blueprint §6 "Dictation (H5P.Dictation 1.3)" for lessons that are rebuilt.
+- **Reason:** the B1 sample (12.12) was made because H5P Dictation has no case option (every capital and apostrophe needed `|` alternatives). Why the teacher's own voice is used: not recorded – ask the teacher.
+- **Open:** A2 Lesson 5 (H5P 1021), B1 Lesson 5 (H5P 1010) and B2 Lessons 2 and 5 (H5P 1007, 1008) still use H5P Dictation. B1 Lesson 2 has the HTML dictation sample. Ask whether the teacher's voice should be used in every level.
+
+### 6.7 Task 4 noticing: write in the notebook, then "Check your examples" (13–15.12.2026, A2 Lessons 2 and 5)
+- **What:** the instruction now says "… which are in group (a)? … Write them in your notebook. Then open **Check your examples**." (no drag-and-drop). The A2 Lesson 2 text (Laura's message) was rewritten.
+- **Reason:** not recorded – ask the teacher. Note: the B1 drag-and-drop sample (H5P 1011, 12.12) is still waiting for her decision.
+
+### 6.8 "✓ Can you do it now?" at the end of the third lesson of a topic (13–15.12.2026, A2 Lessons 3 and 6)
+- **What:** a teal box after Task 8 / Bonus, before the feedback block: "Read each sentence. Can you say "yes"?" + 4 "☐ I can …" lines (the grammar, the six phrases, the speaking and writing aim) + "**Not sure?** Go back to that task and try again, or ask Lingo."
+- **Reason:** not recorded – ask the teacher. Probable: self-assessment before the topic quiz (can-do statements).
+- **Open:** B1 and B2 don't have it yet.
+
+### 6.9 Lesson feedback block in every lesson (13.12.2026, A2 Lessons 1–6)
+- **What:** shortcode `[ef_lesson_feedback]` right before the Lingo box. Snippet 77 "EF Lesson feedback (block + admin page)" saves one rating (good / ok / bad) and an optional comment per learner per lesson; admin page "Lesson feedback" with a summary and CSV export.
+- **Reason (from the snippet):** the teacher gets feedback on each lesson from the learners. Order at the end of a lesson is now: last task → (Can you do it now?) → `[ef_lesson_feedback]` → Lingo box + chatbot → Sources.
+- **Open:** B1 and B2 don't have it yet.
+
+### 6.10 Bonus video: own A2 video, marked "Optional." (15.12.2026, A2 Lesson 3)
+- **What:** the TED-Ed YouTube embed was replaced by an own 79-second video `how-to-practise-better-a2.mp4` (illustrations + screenshots of the course's phrase cards), shown with `<video controls preload="metadata" playsinline>`. The questions were rewritten for this video. The instruction starts with "**Optional.**"
+- **Reason:** not recorded – ask the teacher. Probable: the TED-Ed video is too hard for A2.
+- **Conflict:** the blueprint (§2a) says nothing in a lesson is marked optional. Ask the teacher which rule wins, then apply it to all lessons.
+
+### 6.11 Phrase card snippets (13.12.2026, all levels)
+- **What:** snippet 83 "EF: phrase cards, scrolling and arrows" makes the card row scrollable and adds arrow buttons (in addition to snippet 70). The A2 Lesson 1 instruction now reads "read each example, say it aloud and open **Meaning**".
+- **Reason (from the snippet):** easier moving between cards on a computer, where swiping is not possible.
+
+### 6.12 Course pages and guests (13–15.12.2026)
+- **What:** A2 · Keep Going (12031) is **published** (15.12.2026, 22:47). Snippet 81 shows a demo notice and registration invitation to guests in the first lesson of the Keep Going courses; snippets 74, 75, 80 changed the home and course pages (video, learner reviews). Course descriptions no longer say "45 minutes" / "2 lessons a week"; A2 says "Short daily parts of 20–30 minutes".
+- **Reason:** the teacher decides publishing (README working rules). Nothing to change.
+
+### 6.13 Still to check after these changes
+- Quizzes "Lessons 1–3 quiz" / "Lessons 4–6 quiz" and the drip days after the renumbering (not visible through REST).
+- Repo docs (README, blueprint, level docs) still describe the old 4 × 4 structure; update them when the teacher confirms 6.1–6.10.

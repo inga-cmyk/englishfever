@@ -1569,3 +1569,13 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 .start-sheet h2 { text-align: center; margin-top: 0; }
 .start-sheet .test-size, .start-sheet .self-lv { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
 .start-sheet .skip-test { color: var(--ink); background: none; }
+
+/* Dark theme: edges of things you type in or choose (text fields, gaps, level and count choosers) were 1.3:1 against the card and
+   disappeared (teacher, 16 December). They get their own colour with at least 3:1 (WCAG 1.4.11) and a slightly lighter fill,
+   so a gap reads as a place to write; card borders stay quiet. Light theme unchanged. */
+:root { --field-line: var(--line); --field-bg: var(--surface); }
+:root[data-theme="dark"] { --field-line: #7A746D; --field-bg: #221F1D; --line: #3A3632; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --field-line: #7A746D; --field-bg: #221F1D; --line: #3A3632; } }
+input[type="text"], input[type="password"], input[type="search"], input[type="email"], textarea, select,
+.task .q .blank, .task .q input.blank { border-color: var(--field-line); background: var(--field-bg); }
+.seg, .chipsel:not(.tilesel) span { border-color: var(--field-line); }

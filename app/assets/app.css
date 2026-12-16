@@ -1612,3 +1612,10 @@ input[type="text"], input[type="password"], input[type="search"], input[type="em
 .lvl-invite { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--gold-pale, #F6EED8); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 .lvl-invite > div { flex: 1; min-width: 180px; }
 .lvl-invite b { color: var(--text); }
+
+/* Rule card popup: language flags + a round close cross at the top right (teacher, 16 December) */
+.card-tools { flex: none; display: flex; align-items: center; gap: 10px; margin-top: 2px; }
+.card-tools .card-flags { margin-top: 0; }
+.card-x { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--field-line, var(--line)); background: var(--surface); color: var(--ink); font-size: 26px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0 0 2px; }
+.card-x:hover { background: var(--bg); }
+.card-x:focus-visible { outline: 3px solid var(--brand, #1F6B57); outline-offset: 2px; }

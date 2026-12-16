@@ -3254,10 +3254,14 @@
     }
     return h('span', { class: 'langswitch card-flags' }, flag('lv'), flag('en'));
   }
+  /** The round close cross at the top right of a rule card popup (teacher, 16 December); the language flags sit left of it. */
+  function cardClose(m) {
+    return h('button', { type: 'button', class: 'card-x', 'aria-label': 'Close', title: 'Close', onclick: function () { m.close(); } }, '\u00d7');
+  }
   function pointModal(p, inTask) {
     track('rule_card', (inTask ? 'task-point-' : 'point-') + p.id);
     var go = inTask ? h('span') : h('button', { class: 'btn', type: 'button' }, 'Practise', icon('arrow')), errBox = h('div');
-    var m = UI.modal(h('div', null, h('div', { class: 'card-head' }, h('h2', null, h('span', { class: 'pill new-pill' }, 'New'), ' ', p.label), cardFlags(function () { m.close(); pointModal(p, inTask); })), ruleCard(p, state.user.lang === 'lv'), errBox,
+    var m = UI.modal(h('div', null, h('div', { class: 'card-head' }, h('h2', null, h('span', { class: 'pill new-pill' }, 'New'), ' ', p.label), h('span', { class: 'card-tools' }, cardFlags(function () { m.close(); pointModal(p, inTask); }), cardClose({ close: function () { m.close(); } }))), ruleCard(p, state.user.lang === 'lv'), errBox,
       h('div', { class: 'row', style: 'margin-top:14px;gap:10px' }, go, h('button', { class: 'btn ghost', id: 'c' }, inTask ? 'Back to the task' : 'Close'))));
     m.el.classList.add('modal-wide');
     m.el.querySelector('#c').onclick = m.close;
@@ -3380,7 +3384,7 @@
     var s = skillById(id);
     track('rule_card', note ? 'recap-' + id : inTask ? 'task-' + id : id);   // recap: shown by the app after mistakes (24 November)
     var go = inTask ? null : h('button', { class: 'btn', type: 'button' }, 'Practise', icon('arrow'));   // straight from the rule to the tasks (teacher, 28 October); not from inside a task
-    var m = UI.modal(h('div', null, h('div', { class: 'card-head' }, h('h2', null, s.label), cardFlags(function () { m.close(); rulesModal(id, inTask, note); })), note ? h('p', { class: 'recap-note' }, note) : null, inTask ? null : lessonCodes(s.id), ruleCard(s, state.user.lang === 'lv'),
+    var m = UI.modal(h('div', null, h('div', { class: 'card-head' }, h('h2', null, s.label), h('span', { class: 'card-tools' }, cardFlags(function () { m.close(); rulesModal(id, inTask, note); }), cardClose({ close: function () { m.close(); } }))), note ? h('p', { class: 'recap-note' }, note) : null, inTask ? null : lessonCodes(s.id), ruleCard(s, state.user.lang === 'lv'),
       h('div', { class: 'row', style: 'margin-top:14px;gap:10px' }, go, h('button', { class: 'btn ghost', id: 'c' }, inTask ? 'Back to the task' : 'Close'))));
     m.el.classList.add('modal-wide');   // room for the form table
     m.el.querySelector('#c').onclick = m.close;

@@ -2,7 +2,8 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
-## Not uploaded yet (16 December, later)
+## Live: version 2026-12-16 10:58 (16 December, commit db109a9, deployed by the agent on Inga's request)
+- **Home:** under the round button only an underlined Grammar rules link; the topic line under the button opens a choice (suggested / next or started topic / Second Chance / Mixed practice) and the button then starts it.
 - **A report written while looking back at an earlier task is no longer lost:** with no Send button (12 December) it was sent only with Continue or a page change; looking back there is no Continue, so Previous, Next or Back to question dropped it. Now any button that leaves the task sends it. Research data: none (reports only).
 - **Tests brought up to date** with the December app (new Home, Practice page, admin-only pages, fix it now, no XP for wrong answers, rule cards with a capital first word); every test of `app/tests/browser/run_all.sh` passes again. The two logo files (`assets/site-logo-dark.png`, `site-logo-gold.png`) are in git now (copied from the live app), so the dev server has them too. Test teachers are admins only in `config/config.local.php` (the dev config).
 

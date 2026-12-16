@@ -92,11 +92,17 @@ for _z in (out, upd):
     _tmp = _z + ".tmp"
     with zipfile.ZipFile(_z) as zin, zipfile.ZipFile(_tmp, "w", zipfile.ZIP_DEFLATED) as zout:
         for info in zin.infolist():
-            zout.writestr("practice/" + info.filename, zin.read(info.filename))
+            # rw-r--r-- on every file: writestr(name, ...) gives 600, and after extracting such a zip Hostinger answered 403 (16 December)
+            entry = zipfile.ZipInfo("practice/" + info.filename, info.date_time)
+            entry.compress_type, entry.external_attr = zipfile.ZIP_DEFLATED, 0o100644 << 16
+            zout.writestr(entry, zin.read(info.filename))
     os.replace(_tmp, _z)
     with zipfile.ZipFile(_z) as zchk:
         assert all(n.startswith("practice/") for n in zchk.namelist()), _z
-print("both zips: every entry under practice/")
+        assert not any(n.startswith(("practice/config/", "practice/var/")) for n in zchk.namelist()) or _z == out, _z + ": config/ or var/ in an update zip"
+        bad = [i.filename for i in zchk.infolist() if (i.external_attr >> 16) & 0o777 != 0o644]
+        assert not bad, _z + ": files without rw-r--r--: " + ", ".join(bad[:5])
+print("both zips: every entry under practice/, every file rw-r--r--")
 
 plug = os.path.join(DIST, "ef-practice-sso.zip")
 src = os.path.join(APP, "wp-plugin", "ef-practice-sso")

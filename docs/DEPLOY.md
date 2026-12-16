@@ -25,6 +25,16 @@ The **Hostinger connector** in your session (its tools are named `Hostinger_Conn
 6. **Record:** `python3 tools/deploy_plan.py dist/practice-app-update.zip --record`, add a line to the top of `docs/CHANGELOG-practice-app.md` (*Live: version …, deployed by the agent on Inga's request, date*), commit and push both.
 7. **Tell Inga** in Latvian: the version that is live, and what she has to do herself, if anything (e.g. *Prepared questions → Add all → Approve all*, or a Retire by hand). The WordPress plugin (`dist/ef-practice-sso.zip`) is still uploaded by Inga in WordPress; never touch WordPress.
 
+## Zip file permissions (Inga, 16 December)
+
+After the 2026-12-16 zip was extracted, practice.englishfever.com answered **403**: its files had permissions 600, because the packaging wrote them with `writestr(name, ...)`. Now:
+1. `tools/package_practice_app.py` (the loop `for _z in (out, upd):`) and `tools/deploy_plan.py --zip` write each file with `ZipInfo` and `external_attr = 0o100644 << 16`; the packaging stops when a file is not rw-r--r-- or an update zip has `practice/config/` or `practice/var/`.
+2. Before giving a zip to Inga, check: `unzip -Z dist/practice-changed.zip | grep '^[-?]' | awk '{print $1}' | sort | uniq -c`: every line `-rw-r--r--` (or `?rw-r--r--`). With `rw-------` the zip is not given.
+3. Every file is under `practice/`; she extracts the zip in `public_html` (not in `practice/`), replacing the files.
+4. After extracting, check not only the version (`api.php?r=config`) but that the start page, `card.html` and every `assets/*.js` and `*.css` answer 200: PHP can work while the rest gives 403.
+5. If there is a 403 anyway: in the Hostinger terminal, `chmod 644` on the extracted files.
+6. After the check, the zip in `public_html` is deleted (ask Inga first).
+
 ## Never
 
 - write into `public_html/` outside `practice/`, or into `practice/config/` or `practice/var/`;

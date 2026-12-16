@@ -88,7 +88,10 @@ def main():
         small = os.path.join(ROOT, "dist", "practice-changed.zip")
         with zipfile.ZipFile(zip_path) as zin, zipfile.ZipFile(small, "w", zipfile.ZIP_DEFLATED) as zout:
             for f in order:
-                zout.writestr(zin.getinfo("practice/" + f), zin.read("practice/" + f))
+                src = zin.getinfo("practice/" + f)
+                entry = zipfile.ZipInfo(src.filename, src.date_time)   # rw-r--r--, never 600 (403 on Hostinger, 16 December)
+                entry.compress_type, entry.external_attr = zipfile.ZIP_DEFLATED, 0o100644 << 16
+                zout.writestr(entry, zin.read("practice/" + f))
         print(f"Small zip with only these files: {os.path.relpath(small, ROOT)} (top folder practice/)")
     print("\nNo problems found. Upload the files in the order above (the pages and version.php last).")
     return 0

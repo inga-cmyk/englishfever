@@ -2,7 +2,11 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
-## Not uploaded yet (16 December)
+## Live: version 2026-12-16 08:17 (16 December, put in by Inga from the small zip)
+
+The first upload gave 403: the zip's files had permissions 600 (`writestr` with a plain name). Inga fixed the permissions on the server; the agent checked: the page, `card.html`, `api.php?r=config` and every `assets/*.js|css` answer 200, `app.js` and `app.css` match the package. Since then `tools/package_practice_app.py` and `tools/deploy_plan.py --zip` write every file as rw-r--r-- and the packaging stops when one is not.
+
+## In version 2026-12-16 08:17 (16 December)
 - **Fix it now (teacher, 16 December):** in a practice, after the last question the wrong ones pop out of the row of dots like bubbles (a short "pop", only with sound on; sound is off by default) and come up again at the end of the row. The learner answers the same sentence again (options shuffled; a written twin when the bank has one). Right at the first try +5 XP, at the second +3; after two wrong tries the answer and the rule are shown and the dot turns gold: it comes back tomorrow in Second Chance. Skip stays: a skipped task keeps its place (striped grey) and does not go to the end; the summary shows the row and *Back to skipped (n)*. No extra text during the task. No XP for a wrong answer any more (was +2). The popup *Let's fix these right away* is not shown after such a practice. The fixes do not count for the level, *Learned*, mistakes or accuracy. Andragogy review (agent, 16 December) taken in: two tries, the explanation not shown again before the retry, mistakes alternate, fixed dots look different from right-first-time dots. Tests: `tests/fix_now_row_test.php`, `tests/browser/fix_now_ui.js`.
 
 ## 2026-12-15 21:55 (live)

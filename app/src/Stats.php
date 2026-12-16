@@ -108,7 +108,7 @@ final class Stats
     private static function bloomRows(int $uid): array
     {
         $out = [];
-        foreach (Db::all('SELECT bloom, COUNT(1) AS n, SUM(correct) AS c FROM attempts WHERE user_id = ? GROUP BY bloom', [$uid]) as $r) {
+        foreach (Db::all("SELECT bloom, COUNT(1) AS n, SUM(correct) AS c FROM attempts WHERE user_id = ? AND COALESCE(served_why, '') <> 'fix_same_session' GROUP BY bloom", [$uid]) as $r) {
             $out[(string) $r['bloom']] = ['n' => (int) $r['n'], 'correct' => (int) $r['c']];
         }
         ksort($out);
@@ -139,7 +139,7 @@ final class Stats
     public static function levelNow(int $uid, ?array $placement = null): ?array
     {
         $pts = []; $practice = 0;
-        foreach (Db::all('SELECT a.item_id, a.level, a.bloom, a.correct, p.mode FROM attempts a LEFT JOIN psessions p ON p.id = a.psession_id WHERE a.user_id = ? ORDER BY a.id DESC LIMIT 200', [$uid]) as $r) {
+        foreach (Db::all("SELECT a.item_id, a.level, a.bloom, a.correct, p.mode FROM attempts a LEFT JOIN psessions p ON p.id = a.psession_id WHERE a.user_id = ? AND COALESCE(a.served_why, '') <> 'fix_same_session' ORDER BY a.id DESC LIMIT 200", [$uid]) as $r) {
             $it = Content::item($r['item_id']);
             if (!$it || Content::role($it) === 'learn') continue;
             $pts[] = [Content::difficulty($r['level'], (int) $r['bloom']), (int) $r['correct']];
@@ -197,7 +197,7 @@ final class Stats
         $today = self::today();
         $t = Db::one('SELECT seconds, answers, xp FROM activity WHERE user_id = ? AND day = ?', [$uid, $today]) ?: ['seconds' => 0, 'answers' => 0, 'xp' => 0];
         $tot = Db::one('SELECT COALESCE(SUM(seconds),0) AS s, COALESCE(SUM(answers),0) AS a, COALESCE(SUM(xp),0) AS x FROM activity WHERE user_id = ?', [$uid]);
-        $acc = Db::one('SELECT COUNT(1) AS n, COALESCE(SUM(correct),0) AS c FROM attempts WHERE user_id = ?', [$uid]);
+        $acc = Db::one("SELECT COUNT(1) AS n, COALESCE(SUM(correct),0) AS c FROM attempts WHERE user_id = ? AND COALESCE(served_why, '') <> 'fix_same_session'", [$uid]);
         $week = [];
         $rows = [];
         foreach (Db::all('SELECT day, seconds, answers, xp FROM activity WHERE user_id = ? AND day >= ?', [$uid, self::dayOffset(-6)]) as $r) $rows[$r['day']] = $r;
@@ -221,7 +221,7 @@ final class Stats
             'starts' => array_map('intval', array_column(Db::all("SELECT started_at FROM psessions WHERE user_id = ? AND mode <> 'placement' AND started_at >= ? ORDER BY id DESC LIMIT 60", [$uid, time() - 28 * 86400]), 'started_at')),
             'skills' => self::skillRows($uid),
             'bloom' => self::bloomRows($uid),
-            'cats' => Content::catCounts(Db::all('SELECT item_id, correct FROM attempts WHERE user_id = ? ORDER BY id DESC LIMIT 2000', [$uid])),   // three kinds of task for the learner
+            'cats' => Content::catCounts(Db::all("SELECT item_id, correct FROM attempts WHERE user_id = ? AND COALESCE(served_why, '') <> 'fix_same_session' ORDER BY id DESC LIMIT 2000", [$uid])),   // three kinds of task for the learner
             'placement' => $placement,
             'level_now' => self::levelNow($uid, $placement),
             'placement_status' => Engine::placementStatus($uid),   // an old test and when the test may be taken again (teacher, 16 November)

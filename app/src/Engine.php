@@ -289,19 +289,27 @@ final class Engine
         $skill = $item['skill'];
         $d = $item['d'];
 
+        // fix it now (teacher, 16 December): in a practice, the wrong answers come back at the end of the same session
+        $fixOn = self::fixEligible($ses);
+        $fixing = $fixOn && !empty($st['fixing']);
+        $fe = $fixing ? $st['fixq'][$st['fixcur']] : null;
         // XP only once per day per item when correct, so repeating one easy task does not farm points
         $xp = 0;
-        if ($ok) {
+        if ($fixing) {
+            $xp = $ok ? (($fe['tries'] ?? 0) === 0 ? 5 : 3) : 0;   // fixed at the first try +5, at the second +3; wrong or skipped 0
+        } elseif ($ok) {
             $xp = 8 + 2 * $item['bloom'];
             $dup = Db::val('SELECT COUNT(1) FROM attempts WHERE user_id = ? AND item_id = ? AND correct = 1 AND created_at > ?', [$uid, $itemId, time() - 86400]);
             if ($dup) $xp = 0;
         } else {
-            $xp = $skip ? 0 : 2;
+            $xp = 0;   // no XP for a wrong answer any more (teacher, 16 December; before: +2)
         }
         if ($ok && isset($st['bonus_from']) && count($st['served']) > $st['bonus_from']) $xp *= 2;   // a bonus question after Second Chance: double XP
         if ($ok && !empty($st['fixnow']) && $xp > 0) $xp += 5;   // a mistake fixed right away: +5 XP (teacher, 12 December)
 
-        // learner estimate (Elo style)
+        // learner estimate (Elo style); a fix of a sentence just shown is memory, not evidence: no estimate, no level, no mistake record
+        $theta = $st['theta'][$skill] ?? null;
+        if (!$fixing) {
         $theta = $st['theta'][$skill] ?? ($ses['mode'] === 'placement' ? $st['g'] : Content::BASE[$ses['level']] + 0.3);
         $seen = count(array_filter($st['last'], fn($h) => $h['skill'] === $skill));
         $k = $seen < 2 ? 0.5 : 0.3;
@@ -312,16 +320,17 @@ final class Engine
         $st['g'] = round(max(0.5, min(9.5, $st['g'] + 0.4 * (($ok ? 1 : 0) - $pg))), 3);
         $st['last'][] = ['skill' => $skill, 'correct' => $ok ? 1 : 0, 'd' => $d, 'bloom' => $item['bloom'], 'level' => substr($item['level'], 0, 2), 'sc' => Content::scaffold($item)];
         if ($ses['mode'] === 'placement') self::plAdvance($st, substr($item['level'], 0, 2), $ok);
+        }
 
         // the kinds of mistake this answer is evidence for (background only): a wrong option or hint that names one, else the task's own list
         $errCodes = (!$ok && !empty($g['err'])) ? [$g['err']] : Content::errors($item);
-        $before = $ses['mode'] === 'placement' ? null : Mistakes::scan($uid);
+        $before = ($ses['mode'] === 'placement' || $fixing) ? null : Mistakes::scan($uid);
         $now = time();
         // research fields: how often this learner has met the task, and why it was served (judged before this answer is stored)
         $prev = Db::one('SELECT COUNT(1) AS c, (SELECT correct FROM attempts WHERE user_id = ? AND item_id = ? ORDER BY id DESC LIMIT 1) AS last FROM attempts WHERE user_id = ? AND item_id = ?', [$uid, $itemId, $uid, $itemId]);
         $seen = (int) ($prev['c'] ?? 0);
-        $why = !empty($ses['bonus']) || (isset($st['bonus_from']) && count($st['served']) > $st['bonus_from']) ? 'bonus'
-            : (!empty($st['comeback']) ? 'second_chance' : ($st['why'][$itemId] ?? ($seen === 0 ? 'new' : ((int) $prev['last'] === 1 ? 'again_after_right' : 'again_after_wrong'))));   // same_point / needs_point: chosen by the grammar map after a mistake (14 November)
+        $why = $fixing ? 'fix_same_session' : (!empty($ses['bonus']) || (isset($st['bonus_from']) && count($st['served']) > $st['bonus_from']) ? 'bonus'
+            : (!empty($st['comeback']) ? 'second_chance' : ($st['why'][$itemId] ?? ($seen === 0 ? 'new' : ((int) $prev['last'] === 1 ? 'again_after_right' : 'again_after_wrong')))));   // same_point / needs_point: chosen by the grammar map after a mistake (14 November)
         static $ver = null; $ver ??= (string) ((@include __DIR__ . '/version.php')['version'] ?? '');
         $lang = (string) (Db::val('SELECT lang FROM users WHERE id = ?', [$uid]) ?? '');
         Db::insert('attempts', [
@@ -336,8 +345,9 @@ final class Engine
         ]);
         // a task reported before it was answered (the placement test's Report link sits above the task): the report gets this answer, so the teacher sees it (teacher, 30 November)
         Db::q('UPDATE reports SET answer = ?, correct = ? WHERE user_id = ? AND item_id = ? AND answer IS NULL', [$skip ? '(skipped)' : mb_substr(is_array($answer) ? implode($item['kind'] === 'order' ? ' ' : ' / ', array_map('strval', $answer)) : (string) $answer, 0, 500), $ok ? 1 : 0, $uid, $itemId]);
-        $row = Db::one('SELECT n, n_correct FROM skill_state WHERE user_id = ? AND skill = ?', [$uid, $skill]);
-        if ($row) {
+        $row = $fixing ? false : Db::one('SELECT n, n_correct FROM skill_state WHERE user_id = ? AND skill = ?', [$uid, $skill]);
+        if ($fixing) {
+        } elseif ($row) {
             Db::update('skill_state', ['theta' => $theta, 'n' => $row['n'] + 1, 'n_correct' => $row['n_correct'] + ($ok ? 1 : 0), 'updated_at' => $now], 'user_id = ? AND skill = ?', [$uid, $skill]);
         } else {
             Db::insert('skill_state', ['user_id' => $uid, 'skill' => $skill, 'theta' => $theta, 'n' => 1, 'n_correct' => $ok ? 1 : 0, 'updated_at' => $now]);
@@ -354,18 +364,36 @@ final class Engine
             foreach (array_diff_key($after['solid'], $before['solid']) as $fid => $_) $st['fixed_ids'][] = (string) $fid;   // which ones, for the summary
         }
         if ($lockedNow) $st['locked'] = ($st['locked'] ?? 0) + 1;
-        $gapNow = self::probeAnswered($st, $itemId, $ok, $ses);
+        $gapNow = $fixing ? false : self::probeAnswered($st, $itemId, $ok, $ses);
         if (!empty($st['comeback'])) $gapNow = self::comebackGap($st, $ses, $itemId, $ok) || $gapNow;
 
-        if (!$ok && $ses['mode'] === 'practice' && empty($st['comeback'])) self::probeSchedule($st, $item, $errCodes, count($st['served']), (int) $ses['target_len']);
+        // a similar task of the same point soon (and a point it stands on after another miss) stays; the sentence itself also comes back at the end (fix it now)
+        if (!$ok && !$fixing && $ses['mode'] === 'practice' && empty($st['comeback'])) self::probeSchedule($st, $item, $errCodes, count($st['served']), (int) $ses['target_len']);
+        $mainAt = $ses['n'] - count($st['fixlog'] ?? []);   // the place of this answer among the main questions
+        if (!$fixing) {
+            $ses['n_correct'] += $ok ? 1 : 0;
+            if ($fixOn) {
+                $st['mres'][$mainAt] = $skip ? 's' : ($ok ? 'g' : 'r');
+                if (!$ok && !$skip) $st['fixq'][] = ['id' => $itemId, 'n' => $mainAt, 'tries' => 0, 'st' => 'todo', 'ns' => []];
+            }
+            if (($ses['source'] ?? '') !== 'advent' && ($door = Advent::practiceAnswer($uid, $ok))) $st['advent_doors'][] = $door;   // other practice opens doors too (teacher, 2 December)
+        } else {
+            $st['fixlog'][] = $st['fixcur'];
+            $f = &$st['fixq'][$st['fixcur']];
+            if ($skip) $f['st'] = 'skipped';
+            elseif ($ok) $f['st'] = 'fixed';
+            elseif (++$f['tries'] >= 2) $f['st'] = 'tomorrow';   // two tries at most, then Second Chance takes it tomorrow (andragogy review, 16 December)
+            unset($f);
+            array_shift($st['fixord']);
+            if ($st['fixq'][$st['fixcur']]['st'] === 'todo') $st['fixord'][] = $st['fixcur'];   // wrong again: to the end of the row again
+        }
         $ses['n']++;
-        $ses['n_correct'] += $ok ? 1 : 0;
-        if (($ses['source'] ?? '') !== 'advent' && ($door = Advent::practiceAnswer($uid, $ok))) $st['advent_doors'][] = $door;   // other practice opens doors too (teacher, 2 December)
         $ses['xp'] += $xp;
-        $done = $ses['n'] >= $ses['target_len'];
+        $mainDone = ($ses['n'] - count($st['fixlog'] ?? [])) >= $ses['target_len'];
+        $done = $mainDone;
         $next = null;
         $adapt = 'same';
-        if (!$done) {
+        if (!$fixing && !$mainDone) {
             $next = self::pickNext($ses);
             if (!$next) {
                 $done = true;
@@ -373,6 +401,22 @@ final class Engine
                 $diff = $next['d'] - $d;
                 // after a wrong answer the next task is never announced as harder, after a right one never as easier (guest test report)
                 $adapt = ($ok && $diff > 0.15) ? 'harder' : ((!$ok && $diff < -0.15) ? 'easier' : 'same');
+                $st['current'] = $next['id'];
+                $st['served'][] = $next['id'];
+            }
+        }
+        if ($fixOn && $done) {
+            if (empty($st['fixing'])) {   // the main part is over: the wrong ones go to the end of the row, in the order they were missed
+                $st['fixord'] = array_keys($st['fixq'] ?? []);
+                $st['fixing'] = (bool) $st['fixord'];
+            }
+            $nf = !empty($st['fixing']) ? ($st['fixord'][0] ?? null) : null;
+            if ($nf !== null) {
+                $done = false;
+                $adapt = 'same';
+                $next = self::fixTask($st, $nf);
+                $st['fixcur'] = $nf;
+                $st['fixq'][$nf]['ns'][] = $ses['n'];
                 $st['current'] = $next['id'];
                 $st['served'][] = $next['id'];
             }
@@ -573,6 +617,48 @@ final class Engine
         ], 'id = ?', [$ses['id']]);
     }
 
+    /** Sessions whose wrong answers come back at the end of the same session (teacher, 16 December): practice and Surprise me, not the level test and not Second Chance. */
+    private static function fixEligible(array $ses): bool
+    {
+        return $ses['mode'] !== 'placement' && empty($ses['state']['comeback']) && empty($ses['state']['nofix']);
+    }
+
+    /** The task for one mistake at the end of the row: a twin written for it (same kind of task and form, other words; first try only), else the same sentence. */
+    private static function fixTask(array $st, int $k): array
+    {
+        $f = $st['fixq'][$k];
+        if ((int) $f['tries'] === 0) {
+            $served = array_flip($st['served']);
+            foreach (Content::items() as $it) if (($it['twin_of'] ?? null) === $f['id'] && !isset($served[$it['id']])) return $it;
+        }
+        return Content::item($f['id']);
+    }
+
+    /** The row of dots after the main questions: the right ones, the skipped ones and the mistakes at the end with what became of them. */
+    private static function fixRow(array $ses): ?array
+    {
+        $st = $ses['state'];
+        if (!self::fixEligible($ses) || empty($st['mres'])) return null;
+        $fix = [];
+        foreach ($st['fixq'] ?? [] as $k => $f) $fix[] = ['n' => (int) $f['n'], 'st' => $f['st'], 'tries' => (int) $f['tries'], 'at' => $f['ns'], 'cur' => (!empty($st['fixing']) && ($st['fixcur'] ?? null) === $k && $st['current'] !== null)];
+        $main = [];
+        ksort($st['mres']);
+        foreach ($st['mres'] as $i => $v) $main[] = ['n' => (int) $i, 'r' => $v];
+        return ['main' => $main, 'fix' => $fix, 'fixing' => !empty($st['fixing'])];
+    }
+
+    /** "Back to skipped": the tasks skipped in practice $from, once more. */
+    public static function startSkipped(int $uid, int $from): array
+    {
+        $ses = self::load($uid, $from);
+        $ids = [];
+        foreach ($ses['state']['mres'] ?? [] as $i => $v) if ($v === 's') { $id = $ses['state']['served'][$i] ?? null; if ($id) $ids[] = $id; }
+        foreach ($ses['state']['fixq'] ?? [] as $f) if ($f['st'] === 'skipped') $ids[] = $f['id'];
+        $ids = array_values(array_unique($ids));
+        if (!$ids) throw new ApiError('Nothing was skipped here.', 404);
+        return self::startList($uid, $ids, 'skipped');
+    }
+
     private static function pub(array $ses): array
     {
         return [
@@ -582,6 +668,7 @@ final class Engine
             'smart' => !empty($ses['state']['smart']),
             'comeback' => !empty($ses['state']['comeback']),
             'bonus' => isset($ses['state']['bonus_from']),
+            'fixrow' => self::fixRow($ses),
         ];
     }
 
@@ -1091,7 +1178,7 @@ final class Engine
 
     private static function buildSummary(array $ses): array
     {
-        $rows = Db::all('SELECT item_id, skill, level, bloom, correct FROM attempts WHERE psession_id = ?', [$ses['id']]);
+        $rows = Db::all("SELECT item_id, skill, level, bloom, correct FROM attempts WHERE psession_id = ? AND COALESCE(served_why, '') <> 'fix_same_session'", [$ses['id']]);
         $bySkill = [];
         $byBloom = [];
         foreach ($rows as $r) {
@@ -1105,7 +1192,7 @@ final class Engine
             $meta = Content::skill($s);
             $theta = $ses['state']['theta'][$s] ?? $ses['state']['g'];
             // how this topic went before today's session: only shown when there is enough history to be fair
-            $before = Db::all('SELECT correct FROM attempts WHERE user_id = ? AND skill = ? AND created_at < ? ORDER BY id DESC LIMIT 20', [$ses['user_id'], $s, $ses['started_at']]);
+            $before = Db::all("SELECT correct FROM attempts WHERE user_id = ? AND skill = ? AND created_at < ? AND COALESCE(served_why, '') <> 'fix_same_session' ORDER BY id DESC LIMIT 20", [$ses['user_id'], $s, $ses['started_at']]);
             $prev = count($before) >= 6 ? (int) round(100 * array_sum(array_column($before, 'correct')) / count($before)) : null;
             $skills[] = [
                 'id' => $s, 'label' => $meta['label'], 'area' => $meta['area'], 'n' => $v['n'], 'correct' => $v['c'],
@@ -1118,12 +1205,14 @@ final class Engine
         foreach ($byBloom as $b => $v) $bloomOut[(string) $b] = ['n' => $v['n'], 'correct' => $v['c']];
         ksort($bloomOut);
 
-        $acc = $ses['n'] ? round(100 * $ses['n_correct'] / $ses['n']) : 0;
+        $mainN = $ses['n'] - count($ses['state']['fixlog'] ?? []);   // the answers at the end of the row (fix it now) are not counted here
+        $acc = $mainN ? round(100 * $ses['n_correct'] / $mainN) : 0;
         $out = [
-            'session_id' => (int) $ses['id'], 'mode' => $ses['mode'], 'n' => $ses['n'], 'correct' => $ses['n_correct'], 'accuracy' => $acc,
+            'session_id' => (int) $ses['id'], 'mode' => $ses['mode'], 'n' => $mainN, 'correct' => $ses['n_correct'], 'accuracy' => $acc,
             'xp' => $ses['xp'], 'by_skill' => $skills, 'by_bloom' => $bloomOut, 'by_cat' => Content::catCounts($rows), 'finished' => $ses['ended_at'] !== null,
         ];
         if ($ses['mode'] !== 'placement') {
+            $out['fixrow'] = self::fixRow($ses);
             $m = Mistakes::scan((int) $ses['user_id']);
             $out['fixed'] = (int) ($ses['state']['fixed'] ?? 0);
             $out['comeback'] = !empty($ses['state']['comeback']);
@@ -1133,7 +1222,7 @@ final class Engine
             $out['open_here'] = count($here);
             // the wrong answers of this session, to look at again (teacher's tester, 3 December): the task, what the learner gave, the right answer, why
             $out['wrong_list'] = [];
-            foreach (Db::all('SELECT item_id, answer FROM attempts WHERE psession_id = ? AND correct = 0 ORDER BY id ASC LIMIT 30', [$ses['id']]) as $w) {
+            foreach (Db::all("SELECT item_id, answer FROM attempts WHERE psession_id = ? AND correct = 0 AND COALESCE(served_why, '') <> 'fix_same_session' ORDER BY id ASC LIMIT 30", [$ses['id']]) as $w) {
                 $wit = Content::item((string) $w['item_id']);
                 if (!$wit || Content::role($wit) === 'learn') continue;
                 $raw = json_decode((string) $w['answer'], true) ?? $w['answer'];

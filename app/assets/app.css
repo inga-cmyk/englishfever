@@ -400,6 +400,22 @@ em { font-style: italic; }
 .dot.good { background: var(--good-bg); border-color: var(--good); color: var(--good); }
 .dot.bad { background: var(--bad-bg); border-color: var(--bad); border-style: dashed; color: var(--bad); }
 .dot.now { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--gold-deep); }
+/* fix it now (teacher, 16 December): the wrong ones move to the end of the row */
+.dot.skip { background: repeating-linear-gradient(45deg, var(--surface) 0 3px, var(--line) 3px 6px); border-color: var(--muted); color: var(--muted); }
+.dot.fixed { background: var(--good-bg); border-color: var(--good); color: var(--good); box-shadow: 0 0 0 2px var(--surface), 0 0 0 3.5px var(--good); }
+.dot.tom { background: var(--surface); border-color: var(--gold-deep); color: var(--gold-deep); }
+.dot.now.fixed { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--gold-deep); }
+.popscreen { min-height: 60vh; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 24px 0; }
+.poprow { justify-content: center; gap: 8px; margin: 0; }
+.poprow .dot { cursor: default; }
+.poprow .pop { animation: dotpop .42s ease-in forwards; }
+@keyframes dotpop { 0% { transform: scale(1); } 35% { transform: scale(1.35); } 100% { transform: scale(0); width: 0; margin: 0 -4px; padding: 0; border-width: 0; opacity: 0; } }
+.poprow .born { transform: scale(0); animation: dotborn .4s cubic-bezier(.3, 1.6, .5, 1) forwards; }
+@keyframes dotborn { to { transform: scale(1); } }
+.fixrow-card { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin: 4px 0 12px; }
+.fixrow-card .dots { margin: 0; }
+.fixrow-card .dot { cursor: default; }
+@media (prefers-reduced-motion: reduce) { .poprow .pop, .poprow .born { animation-duration: .01s; } }
 @media (hover: hover) { .dot:not(:disabled):hover { transform: translateY(-2px); } }
 html.dnd-dragging, html.dnd-dragging * { user-select: none; -webkit-user-select: none; cursor: grabbing !important; }
 .chip.ghost { position: fixed; z-index: 1000; pointer-events: none; box-shadow: 0 8px 20px rgba(0,0,0,.25); transform: rotate(-2deg); cursor: grabbing; margin: 0; }

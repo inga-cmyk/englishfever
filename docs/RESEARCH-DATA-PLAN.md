@@ -21,7 +21,7 @@ so results before and after it are not mixed.
 | correct | 1 / 0 (a skip counts as 0) | start |
 | skipped | 1 = "I don't know" | 1 Nov 2026 |
 | exposure | 1 = first time this learner meets this task, 2 = second ... | 1 Nov 2026 |
-| served_why | new, again_after_wrong, again_after_right (no new task left), second_chance, bonus; same_point, needs_point (grammar map, from the upload after 14 Nov 2026) | 1 Nov 2026 |
+| served_why | new, again_after_wrong, again_after_right (no new task left), second_chance, bonus; same_point, needs_point (grammar map, from the upload after 14 Nov 2026); fix_same_session (the same sentence again at the end of the session, from the version after 16 Dec 2026) | 1 Nov 2026 |
 | source | where the session started: placement, path, path_check, surprise, second_chance, home_topic, practice_page, rule_card, summary (a button on the results page, from 3 Nov 2026) | 28 Oct 2026 (older: partly unknown) |
 | lang | explanation language set for the learner then (en / lv) | 1 Nov 2026 |
 | feedback_seconds | time from the feedback to Next: reading the explanation | 1 Nov 2026 |
@@ -44,7 +44,7 @@ so results before and after it are not mixed.
 ## Leave out before analysis
 1. Test accounts (`is_test`; the teacher marks them on the student's page). Already left out of the research export,
    Learning evidence and Usage.
-2. Answers with `served_why = again_after_right` when measuring learning: the learner may remember the sentence.
+2. Answers with `served_why = again_after_right` when measuring learning: the learner may remember the sentence. Answers with `served_why = fix_same_session` always: the learner saw the right answer a minute earlier (the app already leaves them out of the level, Learned, mistakes and accuracy).
    For learning curves use `exposure = 1` only.
 3. Answers to a task version that was later corrected because it was faulty (a newer `-rN` exists, or the teacher marked
    its report fixed), when judging a topic.
@@ -74,6 +74,7 @@ Not changed yet; listed so that they are decided before the analysis. Comparison
 - **Support shown**: the welcome greetings and reminder clicks are tracked in the app but are not in the research `events.csv` yet.
 
 ## Changes
+- 16 Dec 2026 (version after 2026-12-15 21:55): **fix it now**. In a practice (not the level test, not Second Chance) the wrong answers come back at the end of the same session, after the last question, as the same sentence with the options shuffled (a written twin when one exists: `twin_of` in the bank, none yet). At most two tries each; a mistake not fixed in two tries is marked for tomorrow. These answers are stored with `served_why = fix_same_session`; they do not change the level, *My level*, *Learned*, the mistakes (Second Chance), accuracy or item statistics. XP: a wrong answer now gives 0 (before +2); a fix +5 at the first try, +3 at the second. Skipped tasks do not go to the end; the summary offers *Back to skipped* (source `skipped`). The popup *Let's fix these right away* is no longer offered after such a practice. Sessions are longer when there are mistakes (at most 10 + 2 per mistake). To measure: share of mistakes fixed at the first and second try; next-day Second Chance accuracy for items fixed now vs. before this date; skip rate before and after (XP for wrong answers removed); session completion and next-day return.
 - 27 Nov 2026: new session source `lesson_link`: ten tasks of one topic started from the button under a rule card in a Tutor LMS lesson (`[ef_rule_card]`, link `#/topic/ID`). The rule card views inside lessons are not counted as `rule_card` events (the card page has no learner).
 - 27 Nov 2026: 28 new *Correct the mistake* tasks (`docs/task-drafts/correct-mistake-1.csv`, role *use*) in Present simple, Past simple and Future, the first of this type in these topics. More typed tasks are served there; scoring and definitions are unchanged.
 - 26-27 Nov 2026: from zip 2026-11-27 00:20, 68 new C1 drag-and-drop tasks (`docs/task-drafts/c1-drag-1.csv`, role *check*), six or seven per C1 topic; the C1 question mix changes from 9% to 41% drag-and-drop.

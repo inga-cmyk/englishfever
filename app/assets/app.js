@@ -2188,6 +2188,7 @@
       if (skip === true) track('skip', it.skill);
       var fbMs = state.fbMs || 0; state.fbMs = 0;
       api('session/answer', { session_id: ses.id, item_id: it.id, answer: ans, skip: skip === true, time_ms: Date.now() - taskStart, fb_ms: fbMs, card: cardOpened }).then(function (r) {
+        S.wasFixing = !!(S.session.fixrow && S.session.fixrow.fixing);   // to know when the fix part starts
         S.session = r.session; S.last = r; state.todaySeconds = state.todaySeconds;
         S.history = H.filter(function (e) { return e.n !== at; }).concat([{ n: at, item: it, ans: ans, result: r.result }]); H = S.history; saveHistory(S);
         lock(); showFeedback(r, ans); drawDots(); drawPrev();
@@ -2222,7 +2223,7 @@
       if (board && !res.skipped) board.mark(it.kind === 'match' ? res.marks : res.correct);
       drawFeedback(r, ans, true);
       var prog = document.getElementById('prog');
-      if (prog) prog.style.width = Math.round(100 * ses.n / ses.length) + '%';
+      if (prog) prog.style.width = Math.min(100, Math.round(100 * ses.n / ses.length)) + '%';
     }
 
     // The explanation can be shown in English or Latvian. The learner's choice is remembered.
@@ -2337,6 +2338,8 @@
       if (fbShownAt) { state.fbMs = Date.now() - fbShownAt; fbShownAt = 0; }   // how long the feedback was read (research, teacher 1 November)
       if (r.done) { if (r.summary && state.sess) r.summary.pathStep = state.sess.pathStep; state.sess = null; state.lastSummary = r.summary; Sound.play((r.summary && r.summary.fixed) ? 'fixed' : 'done'); go('#/summary'); return; }
       state.sess = newSess(r.session, r.next, S.history);
+      var fr = r.session.fixrow;
+      if (fr && fr.fixing && !S.wasFixing) { popRow(fr, viewSession); return; }   // after the last main question: the wrong ones move to the end of the row
       viewSession();
       // after more mistakes in a C1 point and no fitting task: a short look at the rule card, then the tasks go on (teacher, 24 November)
       if (r.next && r.next.recap && skillById(r.next.recap)) rulesModal(r.next.recap, true, state.user.lang === 'lv' ? 'Īsi atkārtosim likumu, tad turpināsim ar uzdevumiem.' : 'A quick look at the rule, then back to the tasks.');
@@ -2347,14 +2350,25 @@
     function drawDots() {
 
       var items = [];
+      var fr = ses.fixrow && ses.fixrow.fixing ? ses.fixrow : null, moved = {};   // fixing: the wrong ones have moved to the end of the row (teacher, 16 December)
+      if (fr) fr.fix.forEach(function (f) { moved[f.n] = true; });
       for (var i = 0; i < ses.length; i++) {
+        if (moved[i]) continue;
         (function (i) {
-          var e = entry(i), on = i === at, isCur = i === S.curN;
-          var label = 'Question ' + (i + 1) + (e ? (e.result.correct ? ', correct' : ', not correct') + (on ? ', shown now' : ', look back') : (isCur ? ', the question you are on' : ', not done yet'));
-          items.push(h('button', { type: 'button', class: 'dot' + (e ? (e.result.correct ? ' good' : ' bad') : '') + (on ? ' now' : ''), 'aria-label': label, title: 'Question ' + (i + 1), 'aria-current': on ? 'step' : null, disabled: !e && !isCur,
+          var e = entry(i), on = i === at, isCur = i === S.curN, sk = e && e.result.skipped;
+          var label = 'Question ' + (i + 1) + (e ? (sk ? ', skipped' : e.result.correct ? ', correct' : ', not correct') + (on ? ', shown now' : ', look back') : (isCur ? ', the question you are on' : ', not done yet'));
+          items.push(h('button', { type: 'button', class: 'dot' + (e ? (sk ? ' skip' : e.result.correct ? ' good' : ' bad') : '') + (on ? ' now' : ''), 'aria-label': label, title: 'Question ' + (i + 1), 'aria-current': on ? 'step' : null, disabled: !e && !isCur,
             onclick: function () { if (isCur) { if (reviewing) viewSession(); } else if (e) viewSession(i); } }, String(i + 1)));
         })(i);
       }
+      if (fr) fr.fix.forEach(function (f) {   // the mistakes at the end of the row, each with its own number
+        var tries = f.at.filter(function (n) { return entry(n); }), last = tries.length ? tries[tries.length - 1] : null;
+        var isCur = f.cur, on = isCur ? at === S.curN : (last !== null && at === last);
+        var cls = f.st === 'fixed' ? ' fixed' : f.st === 'tomorrow' ? ' tom' : f.st === 'skipped' ? ' skip' : ' bad';
+        items.push(h('button', { type: 'button', class: 'dot' + cls + (on ? ' now' : ''), 'aria-label': 'Question ' + (f.n + 1) + ' again' + (f.st === 'fixed' ? ', fixed' : f.st === 'tomorrow' ? ', comes back tomorrow' : ''),
+          'aria-current': on ? 'step' : null, disabled: !isCur && last === null,
+          onclick: function () { if (isCur) { if (reviewing) viewSession(); } else if (last !== null) viewSession(last); } }, String(f.n + 1)));
+      });
       dotsEl.replaceChildren.apply(dotsEl, items);
     }
     var prevSlot = h('span');
@@ -2437,7 +2451,7 @@
     show(h('div', { class: 'sess' + (ses.comeback ? ' mode-chance' : '') },
       h('div', { class: 'sess-top' }, h('span', null, phaseLabel, h('span', { class: 'sr' }, ' · Question ' + (at + 1) + ' of ' + ses.length), reviewing ? ' · looking back' : ''),   // the dots show the count (teacher, 5 November)
         h('span', { class: 'row', style: 'gap:16px;flex-wrap:nowrap' }, prevSlot, soundButton(), h('button', { type: 'button', class: 'quitbtn', 'aria-label': 'Quit', title: 'Quit (your answers are saved)', onclick: function () { stopSession(ses); } }, icon('cross'), h('span', null, 'Quit')))),   // a clear ✕ to stop at any moment (teacher, 14 December, learner feedback)
-      h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(ses.length), 'aria-valuenow': String(done) }, h('i', { id: 'prog', style: 'width:' + Math.round(100 * done / ses.length) + '%' })),
+      h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(ses.length), 'aria-valuenow': String(done) }, h('i', { id: 'prog', style: 'width:' + Math.min(100, Math.round(100 * done / ses.length)) + '%' })),
       dotsEl,
       h('div', { class: 'card task' },
         h('h1', { class: 'sr' }, 'Question ' + (at + 1)),
@@ -2738,6 +2752,45 @@
     });
   }
 
+  /** After the main questions (teacher, 16 December): the row of dots, the wrong ones pop like bubbles and come up again at the end; no words. */
+  function popRow(fr, then) {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var step = reduce ? 0.05 : 0.35, dots = [], k = 0, done = false;
+    fr.main.forEach(function (m) {
+      var d = h('span', { class: 'dot' + (m.r === 's' ? ' skip' : m.r === 'g' ? ' good' : ' bad pop'), 'aria-hidden': 'true' }, String(m.n + 1));
+      if (m.r === 'r') { d.style.animationDelay = (0.3 + step * k) + 's'; setTimeout(function () { Sound.play('pop'); }, (300 + step * 1000 * k)); k++; }
+      dots.push(d);
+    });
+    var t0 = 0.3 + step * k + (reduce ? 0 : 0.25);
+    fr.fix.forEach(function (f, i) {
+      var d = h('span', { class: 'dot bad born', 'aria-hidden': 'true' }, String(f.n + 1));
+      d.style.animationDelay = (t0 + step * i) + 's';
+      setTimeout(function () { Sound.play('pop'); }, (t0 + step * i) * 1000);
+      dots.push(d);
+    });
+    var go = function () { if (done) return; done = true; then(); };
+    var row = h('div', { class: 'dots poprow', role: 'img', 'aria-label': fr.fix.length === 1 ? 'One question comes back at the end' : fr.fix.length + ' questions come back at the end' }, dots);
+    show(h('div', { class: 'popscreen', onclick: go }, row));
+    setTimeout(go, (t0 + step * fr.fix.length) * 1000 + (reduce ? 400 : 900));
+  }
+
+  /** The row of dots in the summary: right, skipped, and the mistakes at the end (fixed, or back tomorrow). */
+  function fixRowCard(s) {
+    var fr = s.fixrow; if (!fr || !fr.main.length) return null;
+    var moved = {}; fr.fix.forEach(function (f) { moved[f.n] = true; });
+    var dots = [];
+    fr.main.forEach(function (m) { if (!moved[m.n]) dots.push(h('span', { class: 'dot' + (m.r === 's' ? ' skip' : ' good'), 'aria-hidden': 'true' }, String(m.n + 1))); });
+    fr.fix.forEach(function (f) { dots.push(h('span', { class: 'dot' + (f.st === 'fixed' ? ' fixed' : f.st === 'skipped' ? ' skip' : ' tom'), 'aria-hidden': 'true' }, String(f.n + 1))); });
+    var skipped = fr.main.filter(function (m) { return m.r === 's'; }).length + fr.fix.filter(function (f) { return f.st === 'skipped'; }).length;
+    var back = null;
+    if (skipped && s.session_id) back = h('button', { type: 'button', class: 'btn ghost small', onclick: function () {
+      back.disabled = true; track('skipped', 'back');
+      api('session/start', { source: 'skipped', from: s.session_id }).then(function (r) { state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+        .catch(function (e) { back.disabled = false; UI.toast(e.message); });
+    } }, 'Back to skipped (' + skipped + ')');
+    return h('div', { class: 'fixrow-card' }, h('div', { class: 'dots' }, dots), back);
+  }
+
   function viewSummary() {
     var s = state.lastSummary;
     if (!s) { location.hash = '#/home'; return; }
@@ -2746,7 +2799,7 @@
     // "Let's fix these right away" (teacher, 12 December): after a practice with mistakes (not the level test, not Second Chance itself),
     // a popup with OK / Later; OK starts a short Second Chance with only these mistakes, +5 XP for each one fixed. Both answers are counted.
     var wrongNow = (s.wrong_list || []).filter(function (w) { return w.given && !w.skipped; }).length;   // skipped tasks are not offered (the popup said 1 mistake, OK found none; teacher, 15 December)
-    var offerFix = wrongNow > 0 && !s.comeback && !advUnlock && s.session_id;
+    var offerFix = wrongNow > 0 && !s.comeback && !advUnlock && s.session_id && !s.fixrow;   // fixed already at the end of the row (teacher, 16 December)
     if (offerFix) setTimeout(function () { if (location.hash === '#/summary') fixNowOffer(s, wrongNow); }, 600);
     else if (!advUnlock) setTimeout(function () { if (location.hash === '#/summary') guestInvite(false); }, 700);   // the door popup comes first (teacher, 2 December)
     var nodes = [], advNodes = [];
@@ -2842,6 +2895,7 @@
     }
     nodes.push(h('div', { class: 'card', style: 'margin-bottom:16px' },
       h('div', { class: 'label' }, s.comeback ? 'Second Chance' : 'Practice finished'), h('h1', null, headline),
+      fixRowCard(s),
       repeatBox,
       h('p', { class: 'quip' }, quip(s.accuracy)),
       wins.length ? h('ul', { class: 'clean wins' }, wins) : null,

@@ -93,7 +93,9 @@ for ($round = 0; $round < 6; $round++) {
     foreach ($st['probes'] ?? [] as $p) if (isset($p['code'])) $perCode[$p['code']] = ($perCode[$p['code']] ?? 0) + 1;
     check(!$perCode || max($perCode) <= 2, 'never more than 2 extra tasks for one kind of mistake in a session: ' . json_encode($perCode));
     check(count($st['probes'] ?? []) <= intdiv(15, 3), 'extra tasks take at most a third of the session');
-    check(count(array_unique(array_column($served, 'id'))) === count($served), 'no task twice in a session');
+    $main = array_slice($served, 0, 15);   // after the 15 main questions the wrong ones come back on purpose (fix it now, teacher, 16 December)
+    check(count(array_unique(array_column($main, 'id'))) === count($main), 'no task twice in the main part of a session');
+    check(count($served) <= 15 + 2 * 15, 'the fix part is at most two tries per mistake: ' . count($served));
 }
 check($missesWithRoom > 0 && $easierNext / $missesWithRoom >= 0.5, "after a miss the next task is usually easier (more support): $easierNext of $missesWithRoom");
 

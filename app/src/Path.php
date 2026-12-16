@@ -158,7 +158,7 @@ final class Path
         $p = array_merge([$uid, $skill], $levels ?: []);
         $corrected = Reports::correctedIds();
         $rows = [];   // oldest first, evidence only
-        foreach (Db::all("SELECT item_id, correct, created_at FROM attempts WHERE user_id = ? AND skill = ?$lv ORDER BY id ASC", $p) as $r) {
+        foreach (Db::all("SELECT item_id, correct, created_at FROM attempts WHERE user_id = ? AND skill = ?$lv AND COALESCE(served_why, '') <> 'fix_same_session' ORDER BY id ASC", $p) as $r) {
             $it = Content::item((string) $r['item_id']);
             if (!$it || Content::role($it) === 'learn') continue;
             if (!(int) $r['correct'] && isset($corrected[$r['item_id']])) continue;
@@ -205,7 +205,7 @@ final class Path
                      && count(array_unique(array_map(fn($r) => preg_replace('/-r\d+$/', '', (string) $r['item_id']), $tail))) === 3;
         $failedCheck = (bool) array_filter($tail, fn($r) => !(int) $r['correct']);
         $progress = $learned ? 1.0 : min($bank >= self::LEARN_N ? 0.95 : 0.9, ($distinct / self::LEARN_N) * ($acc >= 0.8 || !$last ? 1 : $acc / 0.8));
-        $allRow = Db::one("SELECT COUNT(1) AS n, SUM(correct) AS c, MAX(created_at) AS last FROM attempts WHERE user_id = ? AND skill = ?$lv", $p);
+        $allRow = Db::one("SELECT COUNT(1) AS n, SUM(correct) AS c, MAX(created_at) AS last FROM attempts WHERE user_id = ? AND skill = ?$lv AND COALESCE(served_why, '') <> 'fix_same_session'", $p);
         $fresh = $allRow && (int) $allRow['last'] > time() - self::FRESH_DAYS * 86400;
         // what is still missing for Learned, said to the learner as "3 more to go" (teacher, 16 November): different right tasks first,
         // then accuracy, then an answer the learner writes, then a second day
@@ -289,7 +289,7 @@ final class Path
         $placedIdx = $placed === null ? -1 : array_search($placed, self::LEVELS, true);
         // evidence per topic above a level: right answers at higher levels make the lower level probably known (teacher, 3 November)
         $high = [];
-        foreach (Db::all('SELECT skill, level, correct, item_id FROM attempts WHERE user_id = ?', [$uid]) as $a) {
+        foreach (Db::all("SELECT skill, level, correct, item_id FROM attempts WHERE user_id = ? AND COALESCE(served_why, '') <> 'fix_same_session'", [$uid]) as $a) {
             if (Content::role(Content::item((string) $a['item_id'])) === 'learn') continue;
             $h = &$high[$a['skill']][$a['level']]; $h = $h ?? [0, 0]; $h[0]++; $h[1] += (int) $a['correct']; unset($h);
         }

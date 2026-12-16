@@ -222,7 +222,7 @@ final class Reports
     /** Tasks answered at least 8 times in the last 60 days with 70% or more wrong: often a faulty task, not a hard topic. */
     private static function hard(): array
     {
-        $rows = Db::all('SELECT item_id, COUNT(1) AS n, SUM(1 - correct) AS wrong FROM attempts WHERE created_at > ? GROUP BY item_id HAVING COUNT(1) >= 8 AND SUM(1 - correct) * 10 >= COUNT(1) * 7 ORDER BY SUM(1 - correct) * 1.0 / COUNT(1) DESC, COUNT(1) DESC LIMIT 15', [time() - 60 * 86400]);
+        $rows = Db::all('SELECT item_id, COUNT(1) AS n, SUM(1 - correct) AS wrong FROM attempts WHERE created_at > ? AND COALESCE(served_why, \'\') <> \'fix_same_session\' GROUP BY item_id HAVING COUNT(1) >= 8 AND SUM(1 - correct) * 10 >= COUNT(1) * 7 ORDER BY SUM(1 - correct) * 1.0 / COUNT(1) DESC, COUNT(1) DESC LIMIT 15', [time() - 60 * 86400]);
         return array_map(fn($r) => ['task' => self::describe($r['item_id']), 'n' => (int) $r['n'], 'wrong' => (int) $r['wrong'], 'pct' => (int) round(100 * $r['wrong'] / $r['n'])], $rows);
     }
 

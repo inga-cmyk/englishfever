@@ -20,7 +20,7 @@ final class Mistakes
      */
     public static function scan(int $uid, array $plLevels = []): array
     {
-        $rows = Db::all('SELECT item_id, skill, level, bloom, correct, answer, created_at, for_item, psession_id FROM attempts WHERE user_id = ? AND created_at > ? ORDER BY id ASC LIMIT ' . self::SCAN_LIMIT, [$uid, time() - self::DAYS * 86400]);
+        $rows = Db::all('SELECT item_id, skill, level, bloom, correct, answer, created_at, for_item, psession_id FROM attempts WHERE user_id = ? AND created_at > ? AND COALESCE(served_why, \'\') <> \'fix_same_session\' ORDER BY id ASC LIMIT ' . self::SCAN_LIMIT, [$uid, time() - self::DAYS * 86400]);
         $open = [];
         $solid = [];      // fixed, not yet locked in: id => kind of task, the day it was fixed, the tasks that fixed it
         $fixed = $locked = $reopened = 0;

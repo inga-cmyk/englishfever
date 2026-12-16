@@ -171,7 +171,8 @@ try {
                 if (!$ids) throw new ApiError('These tasks are not available any more.', 404);
                 out(Engine::startList((int) $u['id'], $ids, 'reported'));
             }
-            if (($in['source'] ?? '') === 'fix_now') out(Engine::startFixNow((int) $u['id'], (int) ($in['from'] ?? 0)));   // "Let's fix these right away" (teacher, 12 December)
+            if (($in['source'] ?? '') === 'fix_now') out(Engine::startFixNow((int) $u['id'], (int) ($in['from'] ?? 0)));
+            if (($in['source'] ?? '') === 'skipped') out(Engine::startSkipped((int) $u['id'], (int) ($in['from'] ?? 0)));   // "Back to skipped" after a practice (teacher, 16 December)   // "Let's fix these right away" (teacher, 12 December)
             if (($in['source'] ?? '') === 'history') {   // "Try it" on a skipped task in My earlier practices (teacher, 6 December)
                 $id = (string) ($in['item'] ?? '');
                 if (!Db::val("SELECT 1 FROM attempts WHERE user_id = ? AND item_id = ? AND answer = '(skipped)'", [(int) $u['id'], $id])) throw new ApiError('Not found.', 404);

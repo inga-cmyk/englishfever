@@ -21,7 +21,7 @@ final class ErrorModel
     public static function scan(int $uid, ?int $now = null): array
     {
         $now = $now ?? time();
-        $rows = Db::all('SELECT item_id, correct, err, created_at FROM attempts WHERE user_id = ? AND created_at > ? ORDER BY id ASC', [$uid, $now - self::DAYS * 86400]);
+        $rows = Db::all('SELECT item_id, correct, err, created_at FROM attempts WHERE user_id = ? AND created_at > ? AND COALESCE(served_why, \'\') <> \'fix_same_session\' ORDER BY id ASC', [$uid, $now - self::DAYS * 86400]);
         $out = [];
         foreach ($rows as $r) {
             $codes = $r['err'] !== null && $r['err'] !== '' ? explode(',', (string) $r['err']) : null;

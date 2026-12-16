@@ -1958,7 +1958,7 @@
     // My level, with the test offered when it was never taken, is from an older test version, or is due again
     var rep = d.placement && d.placement.report, pst = d.placement_status || {};
     var ls = levelScale(learnerLevel(d), rep), invite = null;
-    if (!pst.has) invite = ['Check your level', 'You have not taken the level test yet. About 10 minutes.', 'Take the level test'];
+    if (!pst.has) invite = ['Check your level', 'Find your exact level. About 10 minutes.', 'Take the level test'];
     else if (pst.old || pst.can_retake) invite = ['Check your level again', pst.old ? 'The level test is more accurate now. About 10 minutes, new questions.' : 'Your last test was on ' + new Date(pst.at * 1000).toLocaleDateString() + '. See how far you have come.', 'Take the test'];
     out.push(h('div', { class: 'card pad-s', style: 'margin:16px 0' }, ls,
       invite ? h('div', { class: 'lvl-invite' }, h('div', null, h('b', null, invite[0]), h('div', { class: 'small muted' }, invite[1])),

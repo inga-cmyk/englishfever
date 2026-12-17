@@ -1652,3 +1652,6 @@ input[type="text"], input[type="password"], input[type="search"], input[type="em
 .rc-rel-a { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--link); text-decoration: none; font-weight: 600; background: var(--card); }
 .rc-rel-a:hover { border-color: var(--gold-deep); }
 .rc-rel-lvl { font-size: .72rem; color: var(--muted); font-weight: 700; }
+ul.rc-main { margin-left: 0; margin-right: 0; padding: 12px 14px 12px 34px; list-style: disc; }
+ul.rc-main li { margin: 2px 0; }
+ul.rc-main li::marker { color: var(--good); }

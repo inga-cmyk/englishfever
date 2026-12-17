@@ -2739,17 +2739,20 @@
   function ruleCard2(v, lv, watch) {
     var parts = [];
     var T = lv ? { form: 'Kā to veido', rule: 'Noteikums', bad: 'Biežākās kļūdas', use: 'Kad to lieto', watch: 'Uzmanies' } : { form: 'How to make it', rule: 'The rule', bad: 'Typical mistakes', use: 'When we use it', watch: 'Watch out' };
-    if (v.key) parts.push(h('p', { class: 'rc-main' }, richHl(v.key)));   // the one thing to remember, first (teacher, 17 December)
+    if (v.key) {   // the one thing to remember, first; one point per line (teacher, 17 December)
+      var pts = String(v.key).split(/;\s+|(?<=[.?!])\s+(?=[*A-ZĀČĒĢĪĶĻŅŠŪŽ])/).map(function (x) { x = x.replace(/[.;]\s*$/, '').trim(); return x.charAt(0).toUpperCase() + x.slice(1); }).filter(Boolean);
+      parts.push(pts.length > 1 ? h('ul', { class: 'rc-main' }, pts.map(function (x) { return h('li', null, richHl(x)); })) : h('p', { class: 'rc-main' }, richHl(v.key)));
+    }
     if (v.rel && v.rel.length && state.meta) {   // related topics, easier and next, open their own card (teacher, 17 December)
       var relGroup = function (k, label) {
-        var items = v.rel.filter(function (r) { return r.k === k; }).map(function (r) { return skillById(r.id); }).filter(Boolean);
+        var items = v.rel.filter(function (r) { return !k || r.k === k; }).map(function (r) { return skillById(r.id); }).filter(Boolean);
         if (!items.length) return null;
         return h('span', { class: 'rc-rel-g' }, h('span', { class: 'rc-rel-l' }, label), items.map(function (sk) {
           var lvl = (sk.levels && sk.levels[0] || '').slice(0, 2);
           return h('a', { class: 'rc-rel-a', href: '#', onclick: function (e) { e.preventDefault(); openRuleLink(sk.id, lv); } }, sk.label.split(/[:(]/)[0].trim(), lvl ? h('span', { class: 'rc-rel-lvl' }, lvl) : null);
         }));
       };
-      parts.push(h('div', { class: 'rc-rel' }, relGroup('easier', lv ? 'Vieglāk:' : 'Easier:'), relGroup('next', lv ? 'Tālāk:' : 'Next:')));
+      parts.push(h('div', { class: 'rc-rel' }, relGroup(null, lv ? 'Saistītās tēmas:' : 'Related topics:')));
     }
     var ruleCols = v.choice && /^(form|forma|examples?|piemēri|piemērs|when|kad|meaning|nozīme)$/i.test(String(v.choice.cols[0]).trim());   // a table of rules, not of forms
     parts.push(h('h3', { class: 'rc-h' }, v.head || (ruleCols ? T.rule : T.form)));
@@ -2768,7 +2771,7 @@
     }
     if (v.choice) {
       var plainLen = function (c) { return String(c).replace(/\[\[|\]\]|\*|\{\{|\}\}/g, '').split(/ ;; |\|\| /).reduce(function (m, x) { return Math.max(m, x.trim().length); }, 0); };
-      var keep = v.choice.stack !== 'rows' && v.choice.cols.length <= 2 && v.choice.rows.every(function (r) { return r.slice(1).every(function (c) { return plainLen(c) <= 40; }); });   // short cells: the side-by-side table also on a phone (teacher, 17 December)
+      var keep = v.choice.stack !== 'rows' && v.choice.cols.length <= 2 && v.choice.cols.every(function (c) { return String(c).length <= 15; }) && v.choice.rows.every(function (r) { return r.slice(1).every(function (c) { return plainLen(c) <= 40; }); });   // short cells: the side-by-side table also on a phone (teacher, 17 December)
       parts.push(h('div', { class: 'rc-scroll rc-wide' + (keep ? ' rc-keep' : '') }, h('table', { class: 'rc-table rc-choice' },
         h('thead', null, h('tr', null, h('th', null, ''), v.choice.cols.map(function (c) { return h('th', { class: 'big' }, c); }))),
         h('tbody', null, v.choice.rows.map(function (r) {

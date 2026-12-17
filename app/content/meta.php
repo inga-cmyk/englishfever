@@ -4954,12 +4954,12 @@ return json_decode(<<<'EF_JSON_END'
       ],
       "rows": [
        [
-        "Tense",
+        "The tense goes back",
         "|| *\"I am tired.\"* ;; || *\"I work here.\"* ;; || *\"I saw it.\"* ;; || *\"I will help.\"* ;; || *\"I can swim.\"*",
         "|| *She said she [[was]] tired.* ;; || *He said he [[worked]] there.* ;; || *She said she [[had seen]] it.* ;; || *He said he [[would]] help.* ;; || *She said she [[could]] swim.*"
        ],
        [
-        "Words",
+        "Time and place words",
         "|| *now, today, tomorrow, here*",
         "|| *[[then]], [[that day]], [[the next day]], [[there]]*"
        ],
@@ -5041,12 +5041,12 @@ return json_decode(<<<'EF_JSON_END'
       ],
       "rows": [
        [
-        "Laiks",
+        "Laiks pāriet atpakaļ",
         "|| *\"I am tired.\"* ;; || *\"I work here.\"* ;; || *\"I saw it.\"* ;; || *\"I will help.\"* ;; || *\"I can swim.\"*",
         "|| *She said she [[was]] tired.* ;; || *He said he [[worked]] there.* ;; || *She said she [[had seen]] it.* ;; || *He said he [[would]] help.* ;; || *She said she [[could]] swim.*"
        ],
        [
-        "Vārdi",
+        "Laika un vietas vārdi",
         "|| *now, today, tomorrow, here*",
         "|| *[[then]], [[that day]], [[the next day]], [[there]]*"
        ],

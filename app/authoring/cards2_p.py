@@ -492,3 +492,12 @@ def merge_notes(cards2):
     for sid, uses in NOTE_USE.items():
         for lang, u in zip(("en", "lv"), uses):
             c = cards2[sid][lang]; c["choice"].pop("note", None); c.setdefault("uses", []).insert(1, u)
+
+
+# rep_statements: "Tense" / "Words" did not say what changes (teacher, 17 Dec)
+REP_LABELS = {"en": ["The tense goes back", "Time and place words"], "lv": ["Laiks pāriet atpakaļ", "Laika un vietas vārdi"]}
+_merge_notes0 = merge_notes
+def merge_notes(cards2):
+    _merge_notes0(cards2)
+    for lang, labels in REP_LABELS.items():
+        for row, lab in zip(cards2["rep_statements"][lang]["choice"]["rows"], labels): row[0] = lab

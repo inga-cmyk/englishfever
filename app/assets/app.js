@@ -177,8 +177,8 @@
     if (!state.user) { chrome.replaceChildren(); return; }
     var teacher = state.user.role === 'teacher';
     var items = teacher
-      ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/rules', 'Grammar rules', 'book'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']])   // teachers choose topics on Grammar rules like learners (teacher, 16 December); the old picker stays at #/topics
-      : [['#/home', 'Home', 'home'], ['#/rules', 'Rules', 'book'], ['#/practice', 'Progress', 'target'], ['#/leaderboard', 'Ranking', 'trophy']];   // the profile is the round avatar in the top right corner on every screen; Rules took its tab (teacher, 16 December)
+      ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/rules', 'Grammar rules', 'bookopen'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']])   // teachers choose topics on Grammar rules like learners (teacher, 16 December); the old picker stays at #/topics
+      : [['#/home', 'Home', 'home'], ['#/rules', 'Rules', 'bookopen'], ['#/practice', 'Progress', 'target'], ['#/leaderboard', 'Ranking', 'trophy']];   // the profile is the round avatar in the top right corner on every screen; Rules took its tab (teacher, 16 December)
     if (!feat('leaderboard')) items = items.filter(function (i) { return i[0] !== '#/leaderboard'; });
     var nav = h('nav', { class: 'nav', 'aria-label': 'Main' }, items.map(function (i) {
       return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, { Rules: 'Grammar rules', Ranking: 'Leaderboard' }[i[1]] || i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);

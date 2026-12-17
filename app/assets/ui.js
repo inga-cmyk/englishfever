@@ -55,6 +55,7 @@
     down: '<path d="m6 10 6 6 6-6"/>',
     flag: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
     book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19a2 2 0 0 1 2-2h13"/>',
+    bookopen: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',   // an open book: Grammar rules in the menu (teacher, 17 December)
     logout: '<path d="M9 4H5v16h4M16 8l4 4-4 4M20 12H9"/>',
   };
 

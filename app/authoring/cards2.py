@@ -195,3 +195,4 @@ import cards2_o  # noqa: E402   (card review of 17 December: key line, pilot car
 cards2_o.merge(CARDS2)
 import cards2_p  # noqa: E402   (all cards after the pilot, 17 December: key lines, key words marked, repeats removed)
 cards2_p.merge(CARDS2)
+cards2_p.merge_pilot2(CARDS2)

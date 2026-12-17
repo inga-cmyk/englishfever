@@ -2740,6 +2740,17 @@
     var parts = [];
     var T = lv ? { form: 'Kā to veido', rule: 'Noteikums', bad: 'Biežākās kļūdas', use: 'Kad to lieto', watch: 'Uzmanies' } : { form: 'How to make it', rule: 'The rule', bad: 'Typical mistakes', use: 'When we use it', watch: 'Watch out' };
     if (v.key) parts.push(h('p', { class: 'rc-main' }, richHl(v.key)));   // the one thing to remember, first (teacher, 17 December)
+    if (v.rel && v.rel.length && state.meta) {   // related topics, easier and next, open their own card (teacher, 17 December)
+      var relGroup = function (k, label) {
+        var items = v.rel.filter(function (r) { return r.k === k; }).map(function (r) { return skillById(r.id); }).filter(Boolean);
+        if (!items.length) return null;
+        return h('span', { class: 'rc-rel-g' }, h('span', { class: 'rc-rel-l' }, label), items.map(function (sk) {
+          var lvl = (sk.levels && sk.levels[0] || '').slice(0, 2);
+          return h('a', { class: 'rc-rel-a', href: '#', onclick: function (e) { e.preventDefault(); openRuleLink(sk.id, lv); } }, sk.label.split(/[:(]/)[0].trim(), lvl ? h('span', { class: 'rc-rel-lvl' }, lvl) : null);
+        }));
+      };
+      parts.push(h('div', { class: 'rc-rel' }, relGroup('easier', lv ? 'Vieglāk:' : 'Easier:'), relGroup('next', lv ? 'Tālāk:' : 'Next:')));
+    }
     var ruleCols = v.choice && /^(form|forma|examples?|piemēri|piemērs|when|kad|meaning|nozīme)$/i.test(String(v.choice.cols[0]).trim());   // a table of rules, not of forms
     parts.push(h('h3', { class: 'rc-h' }, v.head || (ruleCols ? T.rule : T.form)));
     if (v.table) {
@@ -3392,12 +3403,18 @@
       h('p', { class: 'small muted rhint' }, lv ? 'Pieskaries kartītēm, lai izvēlētos tēmas. ? atver likumu.' : 'Tap cards to choose topics. ? opens the rule.'),
       body, bar));
   }
+  function openRuleLink(id, lv) {   // a related topic link on a rule card
+    if (document.body.getAttribute('data-embed') === 'card') { location.href = 'card.html?' + (lv ? 'lang=lv&' : '') + 't=' + id + '#/card/' + id; return; }
+    if (state.ruleModal) state.ruleModal.close();
+    rulesModal(id, false);
+  }
   function rulesModal(id, inTask, note) {
     var s = skillById(id);
     track('rule_card', note ? 'recap-' + id : inTask ? 'task-' + id : id);   // recap: shown by the app after mistakes (24 November)
     var go = inTask ? null : h('button', { class: 'btn', type: 'button' }, 'Practise', icon('arrow'));   // straight from the rule to the tasks (teacher, 28 October); not from inside a task
     var m = UI.modal(h('div', null, h('div', { class: 'card-head' }, h('h2', null, s.label), h('span', { class: 'card-tools' }, cardFlags(function () { m.close(); rulesModal(id, inTask, note); }), cardClose({ close: function () { m.close(); } }))), note ? h('p', { class: 'recap-note' }, note) : null, inTask ? null : lessonCodes(s.id), ruleCard(s, state.user.lang === 'lv'),
       h('div', { class: 'row', style: 'margin-top:14px;gap:10px' }, go, h('button', { class: 'btn ghost', id: 'c' }, inTask ? 'Back to the task' : 'Close'))));
+    state.ruleModal = m;
     m.el.classList.add('modal-wide');   // room for the form table
     m.el.querySelector('#c').onclick = m.close;
     if (go) go.onclick = function () { var dash = state.dash; startTopic(go, Object.assign({}, s, (dash && dash.skills || []).find(function (k) { return k.id === s.id; }) || {}), dash, 'rule_card'); m.close(); };

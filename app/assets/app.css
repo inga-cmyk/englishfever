@@ -1646,3 +1646,9 @@ input[type="text"], input[type="password"], input[type="search"], input[type="em
 .rc-ch .rc-seg .rc-eg { margin-top: 0; }
 .rc-ch .rc-seg.more { margin-top: 12px; }
 .rc-ch .rc-seg > .rc-eg:only-child { grid-column: 2; }
+.rc-rel { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: -4px 0 14px; font-size: .9rem; }
+.rc-rel-g { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.rc-rel-l { color: var(--muted); font-weight: 600; }
+.rc-rel-a { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--link); text-decoration: none; font-weight: 600; background: var(--card); }
+.rc-rel-a:hover { border-color: var(--gold-deep); }
+.rc-rel-lvl { font-size: .72rem; color: var(--muted); font-weight: 700; }

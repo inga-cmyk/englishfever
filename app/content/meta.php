@@ -2824,18 +2824,23 @@ return json_decode(<<<'EF_JSON_END'
       "rows": [
        [
         "Meaning",
-        "ability || *I [[can]] swim.* ;; permission || *[[Can]] I sit here?*",
-        "advice || *You [[should]] see a doctor.*",
-        "it is necessary || *You [[must]] wear a seat belt.* ;; a rule or a duty || *I [[have to]] wear a uniform.*"
+        "ability || *She [[can]] swim.* ;; permission || *[[Can]] I sit here?*",
+        "advice || *You [[should]] see a doctor.* ;; asking for advice || *[[Should]] I call her?*",
+        "it is necessary || *You [[must]] wear a seat belt.* ;; a rule or a duty || *She [[has to]] wear a uniform.* ;; a question || *[[Do]] you [[have to]] wear one?*"
        ],
        [
         "Negative",
-        "|| *I [[can't]] swim.*",
+        "|| *She [[can't]] swim.*",
         "|| *You [[shouldn't]] eat so late.*",
         "not allowed || *You [[mustn't]] park here.* ;; not necessary || *You [[don't have to]] pay.*"
+       ],
+       [
+        "Past",
+        "|| *I [[could]] swim when I was five.*",
+        "|| *You [[should have]] called.*",
+        "|| *We [[had to]] wait an hour.* ;; || *I [[didn't have to]] pay.*"
        ]
-      ],
-      "note": "*can / should / must* + base verb, no *-s*: *She [[can]] swim.* *have to* changes: *She [[has to]] go. [[Do]] you [[have to]] go?* In British English *must* often shows the speaker's own feeling (*I [[must]] call my mum more often*), *have to* a rule (*I [[have to]] wear a badge at work*); very often both are possible."
+      ]
      },
      "mistakes": [
       [
@@ -2868,14 +2873,6 @@ return json_decode(<<<'EF_JSON_END'
        ]
       },
       {
-       "t": "In the past: *could* and *had to*",
-       "ex": [
-        "I [[could]] swim when I was five.",
-        "We [[had to]] wait an hour.",
-        "I [[didn't have to]] pay. [[Did]] you [[have to]] wait?"
-       ]
-      },
-      {
        "t": "Polite requests and permission",
        "s": [
         "Can / Could / Would you…?",
@@ -2903,7 +2900,21 @@ return json_decode(<<<'EF_JSON_END'
       "*Must I…?* sounds formal; *Do I have to…?* is more common: *[[Do]] I [[have to]] sign here?*",
       "*may* asks for permission only with *I / we*: *[[May]] I sit here?* (not *May you help me?*)"
      ],
-     "key": "*can, should, must* + base verb: no *to*, no *-s*. *mustn't* = not allowed; *don't have to* = not necessary."
+     "key": "*can, should, must* + base verb: no *to*, no *-s*. *mustn't* = not allowed; *don't have to* = not necessary.",
+     "rel": [
+      {
+       "id": "present_simple",
+       "k": "easier"
+      },
+      {
+       "id": "more_modals",
+       "k": "next"
+      },
+      {
+       "id": "should_have",
+       "k": "next"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -2935,18 +2946,23 @@ return json_decode(<<<'EF_JSON_END'
       "rows": [
        [
         "Nozīme",
-        "spēja || *I [[can]] swim.* ;; atļauja || *[[Can]] I sit here?*",
-        "padoms || *You [[should]] see a doctor.*",
-        "nepieciešams || *You [[must]] wear a seat belt.* ;; noteikums vai pienākums || *I [[have to]] wear a uniform.*"
+        "spēja || *She [[can]] swim.* ;; atļauja || *[[Can]] I sit here?*",
+        "padoms || *You [[should]] see a doctor.* ;; padoma jautājums || *[[Should]] I call her?*",
+        "nepieciešams || *You [[must]] wear a seat belt.* ;; noteikums vai pienākums || *She [[has to]] wear a uniform.* ;; jautājums || *[[Do]] you [[have to]] wear one?*"
        ],
        [
         "Noliegums",
-        "|| *I [[can't]] swim.*",
+        "|| *She [[can't]] swim.*",
         "|| *You [[shouldn't]] eat so late.*",
         "nedrīkst || *You [[mustn't]] park here.* ;; nav vajadzīgs || *You [[don't have to]] pay.*"
+       ],
+       [
+        "Pagātne",
+        "|| *I [[could]] swim when I was five.*",
+        "|| *You [[should have]] called.*",
+        "|| *We [[had to]] wait an hour.* ;; || *I [[didn't have to]] pay.*"
        ]
-      ],
-      "note": "*can / should / must* + pamatforma, bez *-s*: *She [[can]] swim.* *have to* mainās: *She [[has to]] go. [[Do]] you [[have to]] go?* Britu angļu valodā *must* bieži izsaka paša runātāja sajūtu (*I [[must]] call my mum more often*), *have to* noteikumu (*I [[have to]] wear a badge at work*); ļoti bieži der abi."
+      ]
      },
      "mistakes": [
       [
@@ -2979,14 +2995,6 @@ return json_decode(<<<'EF_JSON_END'
        ]
       },
       {
-       "t": "Pagātnē: *could* un *had to*",
-       "ex": [
-        "I [[could]] swim when I was five.",
-        "We [[had to]] wait an hour.",
-        "I [[didn't have to]] pay. [[Did]] you [[have to]] wait?"
-       ]
-      },
-      {
        "t": "Pieklājīgi lūgumi un atļauja",
        "s": [
         "Can / Could / Would you…?",
@@ -3014,7 +3022,21 @@ return json_decode(<<<'EF_JSON_END'
       "*Must I…?* izklausās oficiāli; biežāk saka *Do I have to…?*: *[[Do]] I [[have to]] sign here?*",
       "Ar *may* atļauju lūdz tikai *I / we*: *[[May]] I sit here?* (nevis *May you help me?*)"
      ],
-     "key": "*can, should, must* + pamatforma: bez *to*, bez *-s*. *mustn't* = aizliegts; *don't have to* = nav vajadzīgs."
+     "key": "*can, should, must* + pamatforma: bez *to*, bez *-s*. *mustn't* = aizliegts; *don't have to* = nav vajadzīgs.",
+     "rel": [
+      {
+       "id": "present_simple",
+       "k": "easier"
+      },
+      {
+       "id": "more_modals",
+       "k": "next"
+      },
+      {
+       "id": "should_have",
+       "k": "next"
+      }
+     ]
     }
    },
    "card": "A2"

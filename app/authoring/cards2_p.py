@@ -320,3 +320,47 @@ def merge(cards2):
         # the right sentence showed "bought" in colour, but the mistake is the extra "it"
         for m in (rc or {}).get("mistakes", []):
             if m[1] == "The book that I [[bought]] is great.": m[1] = "The book that I bought is great."
+
+
+# Pilot 2 (teacher, 17 December 09:00): nothing important under the table: questions, negatives, he / she / it and the past
+# go into the table itself; related topics (easier, next) as links that open their cards.
+MODAL_ROWS = {
+    "en": [["Meaning",
+            "ability || *She [[can]] swim.* ;; permission || *[[Can]] I sit here?*",
+            "advice || *You [[should]] see a doctor.* ;; asking for advice || *[[Should]] I call her?*",
+            "it is necessary || *You [[must]] wear a seat belt.* ;; a rule or a duty || *She [[has to]] wear a uniform.* ;; a question || *[[Do]] you [[have to]] wear one?*"],
+           ["Negative",
+            "|| *She [[can't]] swim.*",
+            "|| *You [[shouldn't]] eat so late.*",
+            "not allowed || *You [[mustn't]] park here.* ;; not necessary || *You [[don't have to]] pay.*"],
+           ["Past",
+            "|| *I [[could]] swim when I was five.*",
+            "|| *You [[should have]] called.*",
+            "|| *We [[had to]] wait an hour.* ;; || *I [[didn't have to]] pay.*"]],
+    "lv": [["Nozīme",
+            "spēja || *She [[can]] swim.* ;; atļauja || *[[Can]] I sit here?*",
+            "padoms || *You [[should]] see a doctor.* ;; padoma jautājums || *[[Should]] I call her?*",
+            "nepieciešams || *You [[must]] wear a seat belt.* ;; noteikums vai pienākums || *She [[has to]] wear a uniform.* ;; jautājums || *[[Do]] you [[have to]] wear one?*"],
+           ["Noliegums",
+            "|| *She [[can't]] swim.*",
+            "|| *You [[shouldn't]] eat so late.*",
+            "nedrīkst || *You [[mustn't]] park here.* ;; nav vajadzīgs || *You [[don't have to]] pay.*"],
+           ["Pagātne",
+            "|| *I [[could]] swim when I was five.*",
+            "|| *You [[should have]] called.*",
+            "|| *We [[had to]] wait an hour.* ;; || *I [[didn't have to]] pay.*"]],
+}
+REL = {   # topic: [(topic id, "easier" | "next")]
+    "modal_verbs": [("present_simple", "easier"), ("more_modals", "next"), ("should_have", "next")],
+}
+
+
+def merge_pilot2(cards2):
+    for lang in ("en", "lv"):
+        c = cards2["modal_verbs"][lang]
+        c["choice"]["rows"] = MODAL_ROWS[lang]
+        c["choice"].pop("note", None)
+        c["uses"] = [u for u in c["uses"] if "could* and *had to" not in u["t"] and "could* un *had to" not in u["t"]]   # the past is in the table now
+    for sid, rel in REL.items():
+        for lang in ("en", "lv"):
+            if cards2.get(sid, {}).get(lang): cards2[sid][lang]["rel"] = [{"id": i, "k": k} for i, k in rel]

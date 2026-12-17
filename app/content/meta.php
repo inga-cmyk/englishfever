@@ -4954,7 +4954,7 @@ return json_decode(<<<'EF_JSON_END'
       ],
       "rows": [
        [
-        "The tense goes back",
+        "Tense change",
         "|| *\"I am tired.\"* ;; || *\"I work here.\"* ;; || *\"I saw it.\"* ;; || *\"I will help.\"* ;; || *\"I can swim.\"*",
         "|| *She said she [[was]] tired.* ;; || *He said he [[worked]] there.* ;; || *She said she [[had seen]] it.* ;; || *He said he [[would]] help.* ;; || *She said she [[could]] swim.*"
        ],
@@ -5041,7 +5041,7 @@ return json_decode(<<<'EF_JSON_END'
       ],
       "rows": [
        [
-        "Laiks pāriet atpakaļ",
+        "Laiku maiņa",
         "|| *\"I am tired.\"* ;; || *\"I work here.\"* ;; || *\"I saw it.\"* ;; || *\"I will help.\"* ;; || *\"I can swim.\"*",
         "|| *She said she [[was]] tired.* ;; || *He said he [[worked]] there.* ;; || *She said she [[had seen]] it.* ;; || *He said he [[would]] help.* ;; || *She said she [[could]] swim.*"
        ],
@@ -5075,7 +5075,7 @@ return json_decode(<<<'EF_JSON_END'
      ],
      "uses": [
       {
-       "t": "Atstāsta, ko teica cits: laiks pāriet vienu soli atpakaļ",
+       "t": "Atstāsta, ko teica cits: darbības vārds pagātnes formā",
        "ex": [
         "\"I'm busy.\" → She said she [[was]] busy."
        ]
@@ -5090,7 +5090,7 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*that* var izlaist: *She said ([[that]]) she was tired.*"
      ],
-     "key": "Netiešā runā laiks parasti pāriet vienu soli atpakaļ (*is → was, will → would*).",
+     "key": "Netiešajā runā darbības vārdu parasti liek pagātnes formā (*is → was, will → would*).",
      "rel": [
       {
        "id": "past_simple"
@@ -5269,7 +5269,7 @@ return json_decode(<<<'EF_JSON_END'
      ],
      "uses": [
       {
-       "t": "Laiks pāriet atpakaļ, kā atstāstītos apgalvojumos",
+       "t": "Darbības vārds pagātnes formā, kā atstāstītos apgalvojumos",
        "ex": [
         "\"Where do you work?\" → She asked me where I [[worked]]."
        ]

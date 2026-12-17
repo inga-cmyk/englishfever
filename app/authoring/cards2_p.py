@@ -47,7 +47,7 @@ KEY = {
     "cond_advanced": ("Other ways to say *if*: *Had I known*, *but for*, *unless*, *as long as*. For regrets: *wish / if only* + past.",
                       "Citi veidi, kā pateikt *if*: *Had I known*, *but for*, *unless*, *as long as*. Nožēlai: *wish / if only* + pagātne."),
     "rep_statements": ("Reported speech: the tense usually goes one step back (*is → was, will → would*).",
-                       "Netiešā runā laiks parasti pāriet vienu soli atpakaļ (*is → was, will → would*)."),
+                       "Netiešajā runā darbības vārdu parasti liek pagātnes formā (*is → was, will → would*)."),
     "rep_questions": ("Reported questions: statement word order, no question mark; *if / whether* for yes / no questions.",
                       "Netiešie jautājumi: apgalvojuma vārdu secība, bez jautājuma zīmes; jā / nē jautājumiem *if / whether*."),
     "rep_verbs": ("A reporting verb says what the person meant; each verb has its own pattern (*to*, *-ing*, *that*).",
@@ -495,7 +495,7 @@ def merge_notes(cards2):
 
 
 # rep_statements: "Tense" / "Words" did not say what changes (teacher, 17 Dec)
-REP_LABELS = {"en": ["The tense goes back", "Time and place words"], "lv": ["Laiks pāriet atpakaļ", "Laika un vietas vārdi"]}
+REP_LABELS = {"en": ["Tense change", "Time and place words"], "lv": ["Laiku maiņa", "Laika un vietas vārdi"]}
 _merge_notes0 = merge_notes
 def merge_notes(cards2):
     _merge_notes0(cards2)

@@ -2671,9 +2671,15 @@
     var out = document.createDocumentFragment();
     String(t || '').split('*').forEach(function (part, i) {
       if (!part) return;
-      if (i % 2) { var em = document.createElement('em'); em.appendChild(hl(part)); out.appendChild(em); } else out.appendChild(hl(part));
+      if (i % 2) { var em = document.createElement('em'); if (isKw(part)) em.className = 'kw'; em.appendChild(hl(part)); out.appendChild(em); } else out.appendChild(hl(part));
     });
     return out;
+  }
+  /** A key word or ending inside an explanation (*to*, *-ing*, *since*, *the most*), not an example sentence: marked apart from the explanation text (teacher, 17 December). */
+  function isKw(t) {
+    t = String(t).trim();
+    if (!t || t.indexOf('[[') >= 0 || t.indexOf('{{') >= 0 || /[.?!]$/.test(t)) return false;
+    return t.split(/\s*[,;\/]\s*/).every(function (x) { return x.split(/\s+/).length <= 3; });
   }
   var TL_X = { repeat: [18, 36, 54, 72, 90, 108], experience: [26, 46], recent: [70], point: [36], future: [100] };
   function timeline(kind, lv) {   // a small picture of the meaning: past - now - future
@@ -2733,18 +2739,18 @@
   function ruleCard2(v, lv, watch) {
     var parts = [];
     var T = lv ? { form: 'Kā to veido', rule: 'Noteikums', bad: 'Biežākās kļūdas', use: 'Kad to lieto', watch: 'Uzmanies' } : { form: 'How to make it', rule: 'The rule', bad: 'Typical mistakes', use: 'When we use it', watch: 'Watch out' };
-    if (v.key) parts.push(h('p', { class: 'rc-key' }, richHl(v.key)));   // the one thing to remember, first (teacher, 17 December)
+    if (v.key) parts.push(h('p', { class: 'rc-main' }, richHl(v.key)));   // the one thing to remember, first (teacher, 17 December)
     var ruleCols = v.choice && /^(form|forma|examples?|piemēri|piemērs|when|kad|meaning|nozīme)$/i.test(String(v.choice.cols[0]).trim());   // a table of rules, not of forms
     parts.push(h('h3', { class: 'rc-h' }, v.head || (ruleCols ? T.rule : T.form)));
     if (v.table) {
       parts.push(h('div', { class: 'rc-scroll rc-wide' + (v.table.plain ? ' rc-keep' : '') }, h('table', { class: 'rc-table' + (v.table.plain ? ' rc-plain' : '') },
         h('thead', null, h('tr', null, h('th', null, ''), v.table.cols.map(function (c, i) { return h('th', { class: 'c' + i }, c); }))),
         h('tbody', null, v.table.rows.map(function (r) {
-          return h('tr', null, h('th', { scope: 'row' }, r[0]), r.slice(1).map(function (c, i) { return h('td', { class: 'c' + i }, cellHl(c)); }));
+          return h('tr', null, h('th', { scope: 'row' }, richHl(r[0])), r.slice(1).map(function (c, i) { return h('td', { class: 'c' + i }, cellHl(c)); }));
         })))));
       parts.push(h('div', { class: 'rc-stack' + (v.table.plain ? ' rc-plain' : '') }, v.table.cols.map(function (c, i) {   // the same table for a phone: one block per column
         return h('div', { class: 'rc-col c' + i }, h('div', { class: 'rc-col-h' }, c), v.table.rows.map(function (r) {
-          return h('div', { class: 'rc-col-r' }, h('span', { class: 'who' }, r[0]), h('span', null, cellHl(r[i + 1])));
+          return h('div', { class: 'rc-col-r' }, h('span', { class: 'who' }, richHl(r[0])), h('span', null, cellHl(r[i + 1])));
         }));
       })));
       if (v.table.short) parts.push(h('p', { class: 'rc-note' }, richHl(v.table.short)));
@@ -2755,7 +2761,7 @@
       parts.push(h('div', { class: 'rc-scroll rc-wide' + (keep ? ' rc-keep' : '') }, h('table', { class: 'rc-table rc-choice' },
         h('thead', null, h('tr', null, h('th', null, ''), v.choice.cols.map(function (c) { return h('th', { class: 'big' }, c); }))),
         h('tbody', null, v.choice.rows.map(function (r) {
-          return h('tr', null, h('th', { scope: 'row' }, r[0]), r.slice(1).map(function (c) { return h('td', null, cellRich(c)); }));
+          return h('tr', null, h('th', { scope: 'row' }, richHl(r[0])), r.slice(1).map(function (c) { return h('td', null, cellRich(c)); }));
         })))));
       if (keep) { /* no stacked copy */ } else if (v.choice.stack === 'rows') {   // phone: one block per row, the form and its example together (teacher, 2 November); a row without a label goes on with the group above
         var groups = [];
@@ -2764,13 +2770,13 @@
           groups[groups.length - 1].rows.push(r);
         });
         parts.push(h('div', { class: 'rc-stack' }, groups.map(function (g) {
-          return h('div', { class: 'rc-col' }, g.label ? h('div', { class: 'rc-col-h big' }, g.label) : null, g.rows.map(function (r) {
+          return h('div', { class: 'rc-col' }, g.label ? h('div', { class: 'rc-col-h big' }, richHl(g.label)) : null, g.rows.map(function (r) {
             return h('div', { class: 'rc-row-b' }, r.slice(1).map(function (c, i) { return h('div', { class: i ? 'rc-row-eg' : 'rc-row-d' }, cellRich(c)); }));
           }));
         })));
       } else parts.push(h('div', { class: 'rc-stack' }, v.choice.cols.map(function (c, i) {
         return h('div', { class: 'rc-col' }, h('div', { class: 'rc-col-h big' }, c), v.choice.rows.map(function (r) {
-          return h('div', { class: 'rc-col-r' }, h('span', { class: 'who' }, r[0]), h('span', null, cellRich(r[i + 1])));
+          return h('div', { class: 'rc-col-r' }, h('span', { class: 'who' }, richHl(r[0])), h('span', null, cellRich(r[i + 1])));
         }));
       })));
       if (v.choice.note) parts.push(h('p', { class: 'rc-note' }, richHl(v.choice.note)));

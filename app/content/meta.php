@@ -13801,7 +13801,7 @@ return json_decode(<<<'EF_JSON_END'
         "*By Friday I[['ll have finished]] the report. Probably.*"
        ],
        [
-        "After to and after -ing",
+        "After *to* and after *-ing*",
         "*to have* + 3rd form; *having* + 3rd form",
         "*She seems [[to have forgotten]] our meeting. He admitted [[having eaten]] my yoghurt.*"
        ]
@@ -13915,7 +13915,7 @@ return json_decode(<<<'EF_JSON_END'
         "*By Friday I[['ll have finished]] the report. Probably.*"
        ],
        [
-        "Aiz to un aiz -ing",
+        "Aiz *to* un aiz *-ing*",
         "*to have* + 3. forma; *having* + 3. forma",
         "*She seems [[to have forgotten]] our meeting. He admitted [[having eaten]] my yoghurt.*"
        ]

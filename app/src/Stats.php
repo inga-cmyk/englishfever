@@ -136,19 +136,34 @@ final class Stats
      * answers come in, its answers drop out of the window. With fewer than 15 practice answers the level test result is shown.
      * @return array{level: string, from: string, n: int}|null
      */
+    /** Answers at or above the test level needed before My level may show less than the test (17 December). */
+    public const LEVEL_DOWN_N = 10;
     public static function levelNow(int $uid, ?array $placement = null): ?array
     {
-        $pts = []; $practice = 0;
+        $pts = []; $practice = 0; $at = [];
         foreach (Db::all("SELECT a.item_id, a.level, a.bloom, a.correct, p.mode FROM attempts a LEFT JOIN psessions p ON p.id = a.psession_id WHERE a.user_id = ? AND COALESCE(a.served_why, '') <> 'fix_same_session' ORDER BY a.id DESC LIMIT 200", [$uid]) as $r) {
             $it = Content::item($r['item_id']);
             if (!$it || Content::role($it) === 'learn') continue;
             $pts[] = [Content::difficulty($r['level'], (int) $r['bloom']), (int) $r['correct']];
-            if (($r['mode'] ?? '') !== 'placement') $practice++;
+            if (($r['mode'] ?? '') !== 'placement') { $practice++; $at[] = [(string) $r['level'], (int) $r['correct']]; }
             if (count($pts) >= 60) break;
         }
         $test = $placement['report']['overall_level'] ?? null;
+        if ($test !== null && strncmp((string) $test, 'C1', 2) === 0) $test = 'B2.2';   // old tests said C1.1 / C1.2: B2.2 is the top now (U3 A)
         if ($practice < 15) return $test ? ['level' => $test, 'from' => 'test', 'n' => $practice] : (count($pts) >= 10 ? ['level' => Content::levelFromAbility(Engine::fitAbility($pts)), 'from' => 'answers', 'n' => count($pts)] : null);
-        return ['level' => Content::levelFromAbility(Engine::fitAbility($pts)), 'from' => 'answers', 'n' => count($pts)];
+        $fit = Content::levelFromAbility(Engine::fitAbility($pts));
+        // the answers can only show the level of the tasks the app served: practice below the test level says little about the test
+        // level itself (17 December, real data: 14 of 21 tested learners were shown a lower level than their test, e.g. B2.2 -> A2.2).
+        // Lower than the test only when the learner's answers AT or above the test level are mostly wrong.
+        $order = array_keys(Content::BASE);
+        if ($test && isset(Content::BASE[$test]) && array_search($fit, $order, true) < array_search($test, $order, true)) {
+            $n = 0; $c = 0; $nb = 0; $cb = 0;
+            foreach ($at as [$lvl, $ok]) if (isset(Content::BASE[$lvl])) { if (Content::BASE[$lvl] >= Content::BASE[$test]) { $n++; $c += $ok; } else { $nb++; $cb += $ok; } }
+            $wrongAtTest = $n >= self::LEVEL_DOWN_N && $c / $n < 0.5;
+            $wrongBelow = $nb >= 2 * self::LEVEL_DOWN_N && $cb / $nb < 0.6;   // even the easier tasks are often wrong
+            if (!$wrongAtTest && !$wrongBelow) return ['level' => $test, 'from' => 'test', 'n' => count($pts)];
+        }
+        return ['level' => $fit, 'from' => 'answers', 'n' => count($pts)];
     }
 
     /** What the welcome-back message needs (teacher, 6 November): the last day with practice before today, yesterday, this week. */

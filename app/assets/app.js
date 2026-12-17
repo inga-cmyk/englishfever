@@ -2359,7 +2359,7 @@
         }
         fb.appendChild(h('p', null, h('b', null, lv ? 'Kāpēc: ' : 'Why: '), UI.rich(why)));
       }
-      fb.appendChild(funLine(good, res.skipped, (!r.done && ses.mode === 'practice') ? res.adapt : 'same'));   // instead of the rule and the flags: the ? is already on the task (teacher, 5 November)
+      fb.appendChild(funLine(good, res.skipped));   // instead of the rule and the flags: the ? is already on the task (teacher, 5 November)
 
       var nextText = r.done ? 'See my results' : 'Continue';   // the long button turns into Continue in the same place (teacher, 5 November)
       var nextBtn = h('button', { class: 'btn block nextbtn', onclick: function () { next(r); } }, nextText);
@@ -2605,11 +2605,11 @@
     skip: ['Now you know it 💡'],
   };
   var funLast = -1;
-  function funLine(good, skipped, adapt) {
+  function funLine(good, skipped) {
     var list = FUN[skipped ? 'skip' : good ? 'good' : 'bad'];
     var i = Math.floor(Math.random() * list.length); if (list.length > 1 && i === funLast) i = (i + 1) % list.length; funLast = i;
-    var next = adapt === 'harder' ? ' Next one is a bit harder.' : adapt === 'easier' ? ' Next one is a bit easier.' : '';
-    return h('p', { class: 'fun-line' }, list[i], next);
+    // no "Next one is a bit harder / easier" until the task difficulties are measured from real answers (teacher, 17 December)
+    return h('p', { class: 'fun-line' }, list[i]);
   }
 
   function ruleDetails(skillId, open, lv, flags) {

@@ -389,7 +389,9 @@ final class Engine
         }
         $ses['n']++;
         $ses['xp'] += $xp;
-        $mainDone = ($ses['n'] - count($st['fixlog'] ?? [])) >= $ses['target_len'];
+        // the main part is over when it reached its length, or when the fix-it-now row has started (the bank ran out early, e.g. a topic
+        // with 7 tasks: before 17 December the answer after the last fix came back with no next task and the practice could not end)
+        $mainDone = !empty($st['fixing']) || ($ses['n'] - count($st['fixlog'] ?? [])) >= $ses['target_len'];
         $done = $mainDone;
         $next = null;
         $adapt = 'same';

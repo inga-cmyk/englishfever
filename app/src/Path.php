@@ -120,7 +120,13 @@ final class Path
                            'B2' => ['B2.1', 'B2.2']];
     private const HALVES = ['A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2'];
     private const LEVELS = ['A2', 'B1', 'B2'];
-    private const FRESH_DAYS = 21;   // a mastered topic asks for a refresh after three weeks without practice
+    private const FRESH_DAYS = 21;
+    /** The level moves with recent answers (17 December): window, answers needed at the level, and the share right to go up / down. */
+    public const MOVE_WINDOW = 40;
+    public const MOVE_N = 20;   // up
+    public const MOVE_N_DOWN = 10;   // down: a clear signal needs fewer answers (a weak learner meets fewer tasks at a level too high)
+    public const MOVE_UP = 0.85;
+    public const MOVE_DOWN = 0.5;   // a mastered topic asks for a refresh after three weeks without practice
 
     /** The topics of a full level (A2, B1, B2, C1) in the order of My learning path: the level test asks them in this order (teacher, 3 November). */
     public static function topicOrder(string $level): array
@@ -149,9 +155,11 @@ final class Path
      * confirmed = a quick check passed: the last 3 evidence answers right, on 3 different tasks (used when the topic is
      *            probably known already, e.g. from a higher level or the level test);
      * progress = the green line: different right tasks out of 10, held back while accuracy is under 80%.
-     * A topic with fewer than 10 check / use tasks at these levels cannot be learned yet ("almost there").
+     * A topic with fewer than 10 check / use tasks at these levels is learned when all of them are answered right (17 December).
+     * Once learned, a topic stays learned until the last 12 answers fall under LOSE_ACC (17 December).
      */
     public const LEARN_N = 10;
+    public const LOSE_ACC = 0.6;
     public const MAX_ORDERS = 3;   // word orders that count towards Learned in a topic about a form (teacher, 12 November, U1 B)
     /** Topics where the word order is the skill itself: there every word order counts. */
     public const ORDER_SKILLS = ['rep_questions', 'ind_polite', 'ind_advanced', 'adverbs', 'adj_order', 'subject_object_q', 'aux_verbs'];
@@ -168,54 +176,76 @@ final class Path
             $r['it'] = $it; $rows[] = $r;
         }
         $n = count($rows);
-        $last = array_slice($rows, -12);
-        $acc = $last ? array_sum(array_map(fn($r) => (int) $r['correct'], $last)) / count($last) : 0.0;
-        $right = []; $cats = []; $typed = false; $days = []; $firstSeen = []; $orders = 0;
+        static $banks = [];   // check / use tasks per topic and level
+        static $bankCats = [];   // the kinds of task each topic and level has: a topic can only ask for the kinds it has (17 December)
+        if (!$banks) {   // different sentences, word orders at most 3 where the form is the skill (the same rule as below)
+            $keys = [];
+            foreach (Content::items() as $it) {
+                if (Content::role($it) === 'learn') continue;
+                $keys[$it['skill']][$it['level']][$it['kind'] === 'order' && !in_array($it['skill'], self::ORDER_SKILLS, true) ? 'o' : 'x'][Content::sentenceKey($it)] = true;
+                $bankCats[$it['skill']][$it['level']][Content::taskCat($it)] = true;
+                if (Content::role($it) === 'use') $bankCats[$it['skill']][$it['level']]['typed'] = true;
+            }
+            foreach ($keys as $sk => $byL) foreach ($byL as $l => $g) $banks[$sk][$l] = count($g['x'] ?? []) + min(self::MAX_ORDERS, count($g['o'] ?? []));
+        }
+        $bank = 0; $has = [];
+        foreach ($banks[$skill] ?? [] as $l => $c) if (!$levels || in_array($l, $levels, true)) { $bank += $c; $has += $bankCats[$skill][$l] ?? []; }
+        // a topic with fewer than 10 tasks at these levels is learned when every one of them has been answered right (17 December:
+        // before, such a step could never be finished, e.g. present perfect simple or continuous at B2.1 with 7 tasks)
+        $needN = min(self::LEARN_N, $bank);
+        // Learned is reached once and then kept (17 December, real data: steps stayed "in progress" for months because one wrong
+        // answer took the last 12 under 80% again); it is lost only when the last 12 answers fall under 60% (LOSE_ACC)
+        $right = []; $cats = []; $typed = false; $days = []; $firstSeen = []; $orders = 0; $win = []; $learnedAt = null;
         $orderIsSkill = in_array($skill, self::ORDER_SKILLS, true);
         foreach ($rows as $r) {
             $id = preg_replace('/-r\d+$/', '', (string) $r['item_id']);
             $firstSeen[$id] ??= (int) $r['created_at'];
-            if (!(int) $r['correct']) continue;
-            // one sentence counts once, in whatever kind of task (U4 A); at most 3 word orders where the form is the skill (U1 B, teacher, 12 November)
-            $sk = Content::sentenceKey($r['it']);
-            if (!isset($right[$sk])) {
-                if ($r['it']['kind'] === 'order' && !$orderIsSkill) { if ($orders >= self::MAX_ORDERS) continue; $orders++; }
-                $right[$sk] = true;
+            $win[] = (int) $r['correct']; if (count($win) > 12) array_shift($win);
+            if ((int) $r['correct']) {
+                // one sentence counts once, in whatever kind of task (U4 A); at most 3 word orders where the form is the skill (U1 B, teacher, 12 November)
+                $sk = Content::sentenceKey($r['it']);
+                $countIt = true;
+                if (!isset($right[$sk])) {
+                    if ($r['it']['kind'] === 'order' && !$orderIsSkill) { if ($orders >= self::MAX_ORDERS) $countIt = false; else $orders++; }
+                    if ($countIt) $right[$sk] = true;
+                }
+                if ($countIt) {
+                    $cats[Content::taskCat($r['it'])] = true;
+                    if (Content::role($r['it']) === 'use') $typed = true;
+                    $days[date('Y-m-d', (int) $r['created_at'])] = true;
+                }
             }
-            $cats[Content::taskCat($r['it'])] = true;
-            if (Content::role($r['it']) === 'use') $typed = true;
-            $days[date('Y-m-d', (int) $r['created_at'])] = true;
+            $wacc = array_sum($win) / count($win);
+            if ($learnedAt === null) {
+                if ($needN > 0 && count($right) >= $needN && $wacc >= 0.8 && count($days) >= 2
+                    && (isset($cats['recognise']) || empty($has['recognise']))
+                    && (isset($cats['use']) || isset($cats['write']) || (empty($has['use']) && empty($has['write'])))
+                    && ($typed || empty($has['typed']))) $learnedAt = (int) $r['created_at'];
+            } elseif (count($win) >= 12 && $wacc < self::LOSE_ACC) $learnedAt = null;
         }
-        static $banks = [];   // check / use tasks per topic and level
-        if (!$banks) {   // different sentences, word orders at most 3 where the form is the skill (the same rule as above)
-            $keys = [];
-            foreach (Content::items() as $it) if (Content::role($it) !== 'learn') $keys[$it['skill']][$it['level']][$it['kind'] === 'order' && !in_array($it['skill'], self::ORDER_SKILLS, true) ? 'o' : 'x'][Content::sentenceKey($it)] = true;
-            foreach ($keys as $sk => $byL) foreach ($byL as $l => $g) $banks[$sk][$l] = count($g['x'] ?? []) + min(self::MAX_ORDERS, count($g['o'] ?? []));
-        }
-        $bank = 0;
-        foreach ($banks[$skill] ?? [] as $l => $c) if (!$levels || in_array($l, $levels, true)) $bank += $c;
+        $acc = $win ? array_sum($win) / count($win) : 0.0;
         $distinct = count($right);
-        $learned = $bank >= self::LEARN_N && $distinct >= self::LEARN_N && $acc >= 0.8 && isset($cats['recognise']) && (isset($cats['use']) || isset($cats['write'])) && $typed && count($days) >= 2;
+        $learned = $learnedAt !== null;
         $mastered = false;
-        if ($learned) {   // the day it became learned: the 10th different right task
-            $seen = []; $at = null;
-            foreach ($rows as $r) { if ((int) $r['correct']) { $seen[Content::sentenceKey($r['it'])] = true; if (count($seen) >= self::LEARN_N) { $at = (int) $r['created_at']; break; } } }
-            $later = array_values(array_filter($rows, fn($r) => $at !== null && (int) $r['created_at'] >= $at + 3 * 86400 && $firstSeen[preg_replace('/-r\d+$/', '', (string) $r['item_id'])] >= $at + 3 * 86400));
+        if ($learned) {   // later (3+ days) three tasks the learner had never seen, all right
+            $at = $learnedAt;
+            $later = array_values(array_filter($rows, fn($r) => (int) $r['created_at'] >= $at + 3 * 86400 && $firstSeen[preg_replace('/-r\d+$/', '', (string) $r['item_id'])] >= $at + 3 * 86400));
             $mastered = count($later) >= 3 && !in_array(0, array_map(fn($r) => (int) $r['correct'], array_slice($later, -3)), true);
         }
         $tail = array_slice($rows, -3);
         $confirmed = count($tail) === 3 && !in_array(0, array_map(fn($r) => (int) $r['correct'], $tail), true)
                      && count(array_unique(array_map(fn($r) => preg_replace('/-r\d+$/', '', (string) $r['item_id']), $tail))) === 3;
         $failedCheck = (bool) array_filter($tail, fn($r) => !(int) $r['correct']);
-        $progress = $learned ? 1.0 : min($bank >= self::LEARN_N ? 0.95 : 0.9, ($distinct / self::LEARN_N) * ($acc >= 0.8 || !$last ? 1 : $acc / 0.8));
+        $progress = $learned ? 1.0 : ($needN ? min(0.95, ($distinct / $needN) * ($acc >= 0.8 || !$win ? 1 : $acc / 0.8)) : 0.0);
         $allRow = Db::one("SELECT COUNT(1) AS n, SUM(correct) AS c, MAX(created_at) AS last FROM attempts WHERE user_id = ? AND skill = ?$lv AND COALESCE(served_why, '') <> 'fix_same_session'", $p);
         $fresh = $allRow && (int) $allRow['last'] > time() - self::FRESH_DAYS * 86400;
         // what is still missing for Learned, said to the learner as "3 more to go" (teacher, 16 November): different right tasks first,
         // then accuracy, then an answer the learner writes, then a second day
-        $left = $bank >= self::LEARN_N ? max(0, self::LEARN_N - $distinct) : 0;
+        $left = max(0, $needN - $distinct);
         $need = null;
-        if (!$learned && $bank >= self::LEARN_N) {
-            $need = $left > 0 ? 'tasks' : ($acc < 0.8 ? 'accuracy' : ((!isset($cats['recognise']) || !(isset($cats['use']) || isset($cats['write'])) || !$typed) ? 'typed' : (count($days) < 2 ? 'day' : null)));
+        if (!$learned && $needN > 0) {
+            $kindsMissing = (!isset($cats['recognise']) && !empty($has['recognise'])) || (!isset($cats['use']) && !isset($cats['write']) && (!empty($has['use']) || !empty($has['write']))) || (!$typed && !empty($has['typed']));
+            $need = $left > 0 ? 'tasks' : ($acc < 0.8 ? 'accuracy' : ($kindsMissing ? 'typed' : (count($days) < 2 ? 'day' : null)));
         }
         return ['left' => $left, 'need' => $need, 'n' => (int) ($allRow['n'] ?? 0), 'pct' => (int) ($allRow['n'] ?? 0) ? (int) round(100 * (int) $allRow['c'] / (int) $allRow['n']) : null,
                 'evidence' => $n, 'distinct' => $distinct, 'acc' => round($acc, 2), 'bank' => $bank,
@@ -276,19 +306,50 @@ final class Path
         if ($pr) {
             $st = json_decode((string) $pr['state'], true);
             if (!empty($st['report']['overall_level'])) $placed = substr($st['report']['overall_level'], 0, 2);
+            if ($placed === 'C1') $placed = 'B2';   // an old test said C1.1 / C1.2: B2 is the top of the path (U3 A); before 17 December such a learner was sent back to the first A2 step
             foreach (Db::all('SELECT skill, correct FROM attempts WHERE psession_id = ?', [(int) $pr['id']]) as $a) { if ((int) $a['correct']) $plRight[$a['skill']] = true; else $plWrong[$a['skill']] = true; }
             // a level test of an older version overestimated the level (teacher, 16 November): with enough practice answers the
             // path starts from the level the practice shows, and the old test's answers no longer mark topics as known
             if ($placed !== null && (int) ($st['plv'] ?? 1) < Engine::PLACEMENT_V && self::practiceEvidence($uid) >= self::PRACTICE_OVER_OLD_TEST) {
-                $now = Stats::levelNow($uid, null);
+                $now = Stats::levelNow($uid, ['report' => $st['report']]);   // lower than the old test only with wrong answers at its level (17 December)
                 if ($now && $now['from'] === 'answers') { $placed = substr($now['level'], 0, 2); $plRight = []; $plWrong = []; $byPractice = true; }
             }
         }
         $self = false;
         if ($placed === null) {   // no level test yet: start from the level the learner gave (teacher, 6 November)
             $sl = (string) Db::val('SELECT self_level FROM users WHERE id = ?', [$uid]);
+            if ($sl === 'C1') $sl = 'B2';   // B2 is the top of the path (U3 A)
             if (in_array($sl, self::LEVELS, true)) { $placed = $sl; $self = true; }
         }
+        // the level moves with the learner's recent answers (17 December, after the adaptivity study: a strong learner stayed on A2.1
+        // for weeks at 93%, a weak one on B1 at 45%): among the last MOVE_WINDOW answers, MOVE_N or more at the path's level and
+        // MOVE_UP right or more: one level up; MOVE_N_DOWN or more and under MOVE_DOWN right: one level down. No level yet counts as A2.
+        $moved = 0;
+        $recent = [];
+        foreach (Db::all("SELECT a.item_id, a.level, a.correct FROM attempts a LEFT JOIN psessions p ON p.id = a.psession_id WHERE a.user_id = ? AND COALESCE(p.mode, '') <> 'placement' AND COALESCE(a.served_why, '') <> 'fix_same_session' ORDER BY a.id DESC LIMIT " . (self::MOVE_WINDOW * 2), [$uid]) as $a) {
+            if (Content::role(Content::item((string) $a['item_id'])) === 'learn') continue;
+            $b = substr((string) $a['level'], 0, 2); if ($b === 'C1') $b = 'B2';
+            $recent[] = [$b, (int) $a['correct']];
+            if (count($recent) >= self::MOVE_WINDOW) break;
+        }
+        $bandAcc = function (string $band, int $min = self::MOVE_N) use ($recent): ?float {
+            $n = 0; $c = 0; foreach ($recent as [$b, $ok]) if ($b === $band) { $n++; $c += $ok; }
+            return $n >= $min ? $c / $n : null;
+        };
+        $cur = $placed ?? 'A2';
+        for ($guard = 0; $guard < 3; $guard++) {
+            $i = array_search($cur, self::LEVELS, true);
+            $a = $bandAcc($cur);
+            if ($a !== null && $a >= self::MOVE_UP && isset(self::LEVELS[$i + 1])) { $cur = self::LEVELS[$i + 1]; $moved++; continue; }
+            $a = $bandAcc($cur, self::MOVE_N_DOWN);
+            if ($a !== null && $a < self::MOVE_DOWN && $i > 0 && $moved <= 0) { $cur = self::LEVELS[$i - 1]; $moved--; }
+            break;
+        }
+        if ($moved === 0) for ($j = 0, $i = (int) array_search($cur, self::LEVELS, true); $j < $i; $j++) {   // a lower level mostly wrong: back to it
+            $a = $bandAcc(self::LEVELS[$j], self::MOVE_N_DOWN);
+            if ($a !== null && $a < self::MOVE_DOWN) { $moved = $j - $i; $cur = self::LEVELS[$j]; break; }
+        }
+        if ($moved !== 0) { $placed = $cur; $self = false; $byPractice = true; }
         $placedIdx = $placed === null ? -1 : array_search($placed, self::LEVELS, true);
         // evidence per topic above a level: right answers at higher levels make the lower level probably known (teacher, 3 November)
         $high = [];

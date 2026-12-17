@@ -2,6 +2,9 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-17 07:40 (17 December, commit a97208f, deployed by the agent on Inga's request)
+- **Grammar rules tab:** open book icon in the phone tab bar (ui.js icon "bookopen").
+
 ## Live: version 2026-12-17 07:10 (17 December, commit 7bdef1d, deployed by the agent on Inga's request)
 - Grammar rules: every topic tile the same size (fixed picture and name heights).
 - Three new topics (below). Uploaded 10 files (vendor unchanged); backup of the old files on the server in ~/bak1217/.

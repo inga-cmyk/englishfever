@@ -205,9 +205,21 @@
     var seen = seenNews(), r = n.reports || {};
     return (n.survey ? 1 : 0) + (r.fixed || []).length + (r.dismissed || []).length + (n.news || []).filter(function (x) { return seen.indexOf(x.id) < 0; }).length;
   }
+  var noticesSeq = 0;
   function loadNotices() {
     if (!state.user || state.user.role === 'teacher') return;
-    api('notices').then(function (n) { state.notices = n; renderChips(); }).catch(function () {});
+    var my = ++noticesSeq;   // only the newest answer counts: an older one could bring back a card the learner has just dealt with
+    api('notices').then(function (n) { if (my === noticesSeq) { state.notices = n; renderChips(); } }).catch(function () {});
+  }
+  /** The learner has dealt with these report answers (Try all / OK): they leave the bell and its number at once, then the server
+      list is read again once it has saved that (teacher, 17 December: after Try all the card stayed in the bell with its 6). */
+  function reportsTold(ids) {
+    var r = state.notices && state.notices.reports;
+    if (r) ['fixed', 'dismissed'].forEach(function (k) {
+      r[k] = (r[k] || []).filter(function (x) { return !x.reports.some(function (id) { return ids.indexOf(id) >= 0; }); });
+    });
+    noticesSeq++; renderChips();
+    return api('report/told', { item_ids: ids }).then(loadNotices, function () {});
   }
   function bellButton() {
     if (!state.user || state.user.role === 'teacher') return null;
@@ -970,7 +982,7 @@
     var fixed = rn.fixed || [], dis = rn.dismissed || [];
     if (!fixed.length && !dis.length) return null;
     var wrap = h('div', { class: 'fbk-wrap' });
-    var told = function (list) { var ids = []; list.forEach(function (x) { ids = ids.concat(x.reports); }); return api('report/told', { item_ids: ids }).catch(function () {}); };
+    var told = function (list) { var ids = []; list.forEach(function (x) { ids = ids.concat(x.reports); }); return reportsTold(ids); };
     if (fixed.length) {
       var tasks = fixed.filter(function (f) { return f.task; });
       var n = fixed.length, card = h('div', { class: 'card fbk' });

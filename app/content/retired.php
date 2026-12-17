@@ -10579,6 +10579,24 @@ return json_decode(<<<'EF_JSON_END'
 "wrong_why": {},
 "why_lv": "*I'm living with my parents* izklausās pēc pagaidu situācijas (pagaidām, ne uz visiem laikiem). *I live with my parents* izklausās pastāvīgi.",
 "wrong_why_lv": {}
+},
+{
+"id": "pc-B11-5a-r6",
+"skill": "present_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+"correct": "I'm living in Riga this month.",
+"wrong": [
+"I live in Riga.",
+"I lived in Riga.",
+"I've lived in Riga for years."
+],
+"why": "Only for now, not your real home: *I'm living in Riga this month.* *I live in Riga* would mean Riga is your home.",
+"wrong_why": {},
+"why_lv": "Tikai pagaidām, ne tavas īstās mājas: *I'm living in Riga this month.* *I live in Riga* nozīmētu, ka Rīga ir tavas mājas.",
+"wrong_why_lv": {}
 }
 ]
 EF_JSON_END

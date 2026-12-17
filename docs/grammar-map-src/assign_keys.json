@@ -19922,5 +19922,33 @@
 "too_to | B1.1 | match | Match each sentence with what it means. | The bag is too heavy to carry. = I can't carry it. ; The bag is light enough to carry. = I can carry it. ; The bag isn't big enough for my laptop. = My laptop doesn't fit in it. ; The bag is too expensive for me. = I can't buy it.": [
 "too_to",
 "read"
+],
+"comparison | A2.1 | text | Write one sentence with than: Tom is twelve. Ben is ten. | ": [
+"cmp_er",
+"read"
+],
+"present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm staying in Riga this month.": [
+"pc_temp",
+"read"
+],
+"present_continuous | B1.1 | gap | These days, AI tools ___ better and better every month. | ": [
+"pc_temp",
+"read"
+],
+"cmp_pp_ps | A2.2 | gap | Your friends are here! When ___ they ___? (arrive) | ": [
+"pp_ps",
+"read"
+],
+"subject_object_q | B1.2 | gap | Who ___ to the cinema with last night? (you / go) | ": [
+"q_subject",
+"read"
+],
+"modal_verbs | B1.1 | mcq | Choose the correct option: The bus might be late tomorrow. If it is, we ___ take a taxi. | will have to": [
+"had_to",
+"read"
+],
+"present_continuous | B1.2 | mcq | Which sentence is correct? | My flatmate is always leaving the front door unlocked!": [
+"pc_always",
+"read"
 ]
 }

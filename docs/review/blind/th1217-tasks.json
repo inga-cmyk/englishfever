@@ -1,0 +1,52 @@
+[
+ {
+  "id": "th1217-001",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+  "options": [
+   "I stay in Riga this month.",
+   "I usually stay in Riga.",
+   "I've stayed in Riga for years.",
+   "I'm staying in Riga this month."
+  ]
+ },
+ {
+  "id": "th1217-002",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Write it about last night. Start with *Last night I*, and use *when*: I'm cooking dinner. Suddenly the smoke alarm goes off.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1217-003",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Write one sentence with than: Tom is twelve. Ben is ten.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1217-004",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "My flatmate is always leave the front door unlocked!",
+   "My flatmate is always leaving the front door unlocked!",
+   "My flatmate are always leaving the front door unlocked!",
+   "My flatmate is leaving always the front door unlocked!"
+  ]
+ },
+ {
+  "id": "th1217-005",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The bus might be late tomorrow. If it is, we ___ take a taxi.",
+  "options": [
+   "will have to",
+   "had to",
+   "would have to",
+   "have had to"
+  ]
+ }
+]

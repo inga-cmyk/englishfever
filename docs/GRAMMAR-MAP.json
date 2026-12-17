@@ -332,9 +332,9 @@
    ],
    "card": "partly",
    "tasks": {
-    "check": 17,
+    "check": 18,
     "use": 6,
-    "learn": 2
+    "learn": 1
    },
    "task_levels": [
     "B1.2"
@@ -2402,8 +2402,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 8,
-    "use": 4,
+    "check": 9,
+    "use": 3,
     "learn": 2
    },
    "task_levels": [

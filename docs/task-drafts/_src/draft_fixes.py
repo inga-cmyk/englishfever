@@ -30,11 +30,13 @@ _P12 = Path(__file__).with_name('draft_fixes_20261207.json')   # near-copy pairs
 FIXES12 = json.loads(_P12.read_text()) if _P12.exists() else {}
 _P13 = Path(__file__).with_name('draft_fixes_20261216.json')   # learners' reports, 16 December (docs/task-drafts/reports-2026-12-16.md)
 FIXES13 = json.loads(_P13.read_text()) if _P13.exists() else {}
+_P14 = Path(__file__).with_name('draft_fixes_20261217.json')   # learners' reports, 17 December (docs/task-drafts/reports-2026-12-17.md)
+FIXES14 = json.loads(_P14.read_text()) if _P14.exists() else {}
 
 
 def apply(name, row):
     row = _apply(FIXES, name, row)
-    for fixes in (FIXES2, FIXES3, FIXES4, FIXES5, FIXES6, FIXES7, FIXES8, FIXES9, FIXES10, FIXES11, FIXES12, FIXES13):
+    for fixes in (FIXES2, FIXES3, FIXES4, FIXES5, FIXES6, FIXES7, FIXES8, FIXES9, FIXES10, FIXES11, FIXES12, FIXES13, FIXES14):
         if row is not None: row = _apply(fixes, name, row)
     return row
 

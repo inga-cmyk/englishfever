@@ -1,0 +1,97 @@
+{
+ "b1-tenses-1.csv": [
+  {
+   "match": [
+    "text",
+    "Write it about last night. Start with *Last night I*, and use *when*: I'm cooking dinner. Suddenly the smoke alarm goes off.",
+    "Last night I was cooking dinner when the smoke alarm went off. | Last night I was cooking dinner when suddenly the smoke alarm went off. | Last night I was cooking dinner when the smoke alarm suddenly went off."
+   ],
+   "set": {
+    "4": "Last night I was cooking dinner when the smoke alarm went off. | Last night I was cooking dinner when suddenly the smoke alarm went off. | Last night I was cooking dinner when the smoke alarm suddenly went off. | Last night I was cooking dinner when the smoke alarm went off suddenly. | Last night when I was cooking dinner, the smoke alarm went off. | Last night when I was cooking dinner, the smoke alarm suddenly went off. | Last night when I was cooking dinner, suddenly the smoke alarm went off."
+   }
+  },
+  {
+   "match": [
+    "gap",
+    "These days, AI tools ___ better and better every month.",
+    "are getting"
+   ],
+   "set": {
+    "9": "Children ___ taller than their parents these days."
+   }
+  }
+ ],
+ "gap-points-b12-1.csv": [
+  {
+   "match": [
+    "match",
+    "Match each beginning with its ending.",
+    "My cat = is always sleeping on my keyboard. ; Our manager = is constantly changing the meeting times. ; My cousins = are forever borrowing my phone charger. ; The neighbours' dogs = are always barking at the postman."
+   ],
+   "set": {
+    "2": "mcq",
+    "3": "Which sentence is correct?",
+    "4": "My flatmate is always leaving the front door unlocked!",
+    "5": "My flatmate is leaving always the front door unlocked! | My flatmate are always leaving the front door unlocked! | My flatmate is always leave the front door unlocked!",
+    "6": "A habit that annoys you: *is / are* + *always* + verb-*ing*. *Always* goes between *is* and the *-ing* form: *My flatmate is always leaving the door unlocked!*",
+    "7": "Ieradums, kas kaitina: *is / are* + *always* + darbības vārds ar *-ing*. *Always* stāv starp *is* un *-ing* formu: *My flatmate is always leaving the door unlocked!*",
+    "9": "My cat = is always sleeping on my keyboard. ; Our manager = is constantly changing the meeting times. ; My cousins = are forever borrowing my phone charger. ; The neighbours' dogs = are always barking at the postman."
+   }
+  }
+ ],
+ "modal-verbs-1.csv": [
+  {
+   "match": [
+    "gap",
+    "If the bus is late, we ___ take a taxi. (have to)",
+    "will have to | 'll have to | have to | might have to | may have to | are going to have to | 're going to have to | will probably have to | 'll probably have to | will just have to | 'll just have to | must"
+   ],
+   "set": {
+    "2": "mcq",
+    "3": "Choose the correct option: The bus might be late tomorrow. If it is, we ___ take a taxi.",
+    "4": "will have to",
+    "5": "had to | would have to | have had to",
+    "6": "A possible future: *will have to*. *Must* has no future form of its own.",
+    "7": "Iespējama nākotne: *will have to*. *Must* nav savas nākotnes formas.",
+    "9": "Complete with will have to: If the bus is late, we ___ take a taxi."
+   }
+  }
+ ],
+ "b1-new-3.csv": [
+  {
+   "match": [
+    "gap",
+    "Who ___ to the cinema with last night? (you / go)",
+    "did you go"
+   ],
+   "set": {
+    "9": "Who ___ to the cinema with? (you / go)"
+   }
+  }
+ ],
+ "comparison-1.csv": [
+  {
+   "match": [
+    "text",
+    "Write one sentence with than: Tom is twelve. Ben is ten.",
+    "Tom is older than Ben. | Tom is two years older than Ben. | Tom is older than Ben is. | Ben is younger than Tom. | Ben is two years younger than Tom. | Ben is younger than Tom is."
+   ],
+   "set": {
+    "4": "Tom is older than Ben. | Tom is two years older than Ben. | Tom is older than Ben is. | Ben is younger than Tom. | Ben is two years younger than Tom. | Ben is younger than Tom is. | Tom's older than Ben. | Tom's two years older than Ben.",
+    "9": "Write one sentence with older and than: Tom is twelve. Ben is ten."
+   }
+  }
+ ],
+ "compare-past-1.csv": [
+  {
+   "match": [
+    "gap",
+    "Your friends are here! When ___ they ___? (arrive)",
+    "did / arrive"
+   ],
+   "set": {
+    "9": "Use the present perfect or the past simple: When ___ your friends ___? (arrive) || When ___ your friends ___? (arrive)"
+   }
+  }
+ ]
+}

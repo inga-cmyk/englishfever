@@ -1684,7 +1684,7 @@ pc_temp,A2.2,cmp_pres,A2.2,check,mcq,read,,a2-extras-1.csv:35,present_continuous
 pc_temp,A2.2,cmp_pres,A2.2,learn,match,read,,contrast-1.csv:10,present_continuous | A2.2 | match | Match each sentence with its meaning. | I live in Riga. = This is my permanent home. ; I'm living with my aunt. = This is for a short time. ; I'm moving on Saturday. = This is a plan for the future.
 pc_temp,A2.2,cmp_pres,B1.1,learn,mcq,read,pc-B11-2a,built-in,present_continuous | B1.1 | mcq | Which sentence describes a change that is happening now? | The weather is getting colder.
 pc_temp,A2.2,cmp_pres,B1.1,use,gap,read,pc-B11-3a-r4,built-in,present_continuous | B1.1 | gap | These days more people ___ from home. (work) | 
-pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,pc-B11-5a-r7,built-in,"present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm staying in Riga this month."
+pc_temp,A2.2,cmp_pres,B1.1,check,mcq,read,pc-B11-5a-r7,built-in,"present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm staying in Riga."
 pc_temp,A2.2,cmp_pres,B1.1,use,write,read,pc-B11-6a-r2,built-in,present_continuous | B1.1 | write | What is changing in your life or your city these days? Write one sentence. | 
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:42,present_continuous | B1.1 | order | Put the words in order. | prices are rising faster than wages these days
 pc_temp,A2.2,cmp_pres,B1.1,check,order,read,,b1-tenses-1.csv:44,present_continuous | B1.1 | order | Put the words in order. | my sister is staying with us until the end of the month

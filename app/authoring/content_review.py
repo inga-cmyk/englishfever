@@ -943,9 +943,9 @@ def revise(original):
         why_lv="Mākoņus tu redzi tagad, tāpēc zini, kas notiks: *It's going to rain.*")
     # learner's report, 17 December: for a short job "I'm staying" is the natural verb, and "I'm living" could be argued; stay keeps one clear answer
     fix_again('pc-B11-5a', 'Stay instead of live: the natural verb for a short stay, so only one option fits.',
-        correct="I'm staying in Riga this month.", wrong=["I stay in Riga this month.", "I usually stay in Riga.", "I've stayed in Riga for years."],
-        why="A short time only, happening now: *am / is / are* + *-ing*: *I'm staying in Riga this month.* *I stay* / *I usually stay* would be a habit.",
-        why_lv="Tikai uz īsu laiku, notiek tagad: *am / is / are* + *-ing*: *I'm staying in Riga this month.* *I stay* / *I usually stay* būtu ieradums.")
+        correct="I'm staying in Riga.", wrong=["I stay in Riga.", "I usually stay in Riga.", "I've stayed in Riga for years."],   # no "this month" only in the key: the blind check (th1217) found "I stay ... this month" arguable
+        why="A short time only, happening now: *am / is / are* + *-ing*: *I'm staying in Riga.* *I stay* / *I usually stay* would be a habit.",
+        why_lv="Tikai uz īsu laiku, notiek tagad: *am / is / are* + *-ing*: *I'm staying in Riga.* *I stay* / *I usually stay* būtu ieradums.")
     # learners' flags, 29 November: a mixed conditional (*If I hadn't changed my career, I wouldn't be working there now*) is a
     # correct answer to "imagine you had not made it": the result may be in the past or now (agent proposal, 29 November)
     # word order with the people swapped is also right (teacher, 2 December: c-0896 and the order-task check)

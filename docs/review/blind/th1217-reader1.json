@@ -1,0 +1,7 @@
+[
+ {"id":"th1217-001","answer":"I'm staying in Riga this month.","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+ {"id":"th1217-002","answer":"Last night I was cooking dinner when the smoke alarm went off.","other_correct":"Last night I was cooking dinner when suddenly the smoke alarm went off. | Last night I was cooking dinner when the smoke alarm suddenly went off.","wrong_options_that_fit":"","instruction_problem":"Names the word 'when' and the start, so the frame is largely given away; the present-tense prompt plus 'about last night' is slightly awkward.","level_problem":"","sense_problem":""},
+ {"id":"th1217-003","answer":"Tom is older than Ben.","other_correct":"Ben is younger than Tom. | Tom is two years older than Ben. | Ben is two years younger than Tom.","wrong_options_that_fit":"","instruction_problem":"Open-ended: several comparatives are possible, so a single key would be too narrow.","level_problem":"","sense_problem":""},
+ {"id":"th1217-004","answer":"My flatmate is always leaving the front door unlocked!","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+ {"id":"th1217-005","answer":"will have to","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""}
+]

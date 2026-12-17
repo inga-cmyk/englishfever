@@ -794,15 +794,15 @@ return json_decode(<<<'EF_JSON_END'
 "bloom": 5,
 "kind": "mcq",
 "q": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
-"correct": "I'm staying in Riga this month.",
+"correct": "I'm staying in Riga.",
 "wrong": [
-"I stay in Riga this month.",
+"I stay in Riga.",
 "I usually stay in Riga.",
 "I've stayed in Riga for years."
 ],
-"why": "A short time only, happening now: *am / is / are* + *-ing*: *I'm staying in Riga this month.* *I stay* / *I usually stay* would be a habit.",
+"why": "A short time only, happening now: *am / is / are* + *-ing*: *I'm staying in Riga.* *I stay* / *I usually stay* would be a habit.",
 "wrong_why": {},
-"why_lv": "Tikai uz īsu laiku, notiek tagad: *am / is / are* + *-ing*: *I'm staying in Riga this month.* *I stay* / *I usually stay* būtu ieradums.",
+"why_lv": "Tikai uz īsu laiku, notiek tagad: *am / is / are* + *-ing*: *I'm staying in Riga.* *I stay* / *I usually stay* būtu ieradums.",
 "wrong_why_lv": {}
 },
 {

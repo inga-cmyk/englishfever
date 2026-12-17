@@ -1569,6 +1569,11 @@
 "round": "art-fix5",
 "task": "art-fix5-001"
 },
+"1b90e0adc73f4d76": {
+"gate_key": "present_continuous | B1.2 | mcq | Which sentence is correct? | My flatmate is always leaving the front door unlocked!",
+"round": "th1217",
+"task": "th1217-004"
+},
 "1ba0691030460dcc": {
 "gate_key": "present_continuous | B1.1 | gap | My neighbour ___ his house this month, so there is a lot of noise. (paint) | ",
 "round": "r21-4",
@@ -6279,6 +6284,11 @@
 "round": "r20-1",
 "task": "r20-1-049"
 },
+"6e51acfe1ef5c1d1": {
+"gate_key": "past_continuous | B1.1 | text | Write it about last night. Start with *Last night I*, and use *when*: I'm cooking dinner. Suddenly the smoke alarm goes off. | ",
+"round": "th1217",
+"task": "th1217-002"
+},
 "6e524eb73ff33b88": {
 "gate_key": "cond_third | B2.1 | order | Put the words in order. | if the team had been better prepared we would have won",
 "round": "r20-4",
@@ -8233,6 +8243,11 @@
 "gate_key": "present_simple | B1.1 | mcq | Which sentence is NOT correct? | Our manager don't like long meetings.",
 "round": "r21b-3",
 "task": "r21b-3-026"
+},
+"9274dfa6ab1d893d": {
+"gate_key": "present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm staying in Riga.",
+"round": "th1217b",
+"task": "th1217b-001"
 },
 "927554168cf774a3": {
 "gate_key": "adv_perfect | C1 | gap | It was the first time she ___ ___ on the left, so she was very nervous. | ",
@@ -11034,6 +11049,11 @@
 "round": "th1216",
 "task": "th1216-002"
 },
+"befd55e2619c3ff1": {
+"gate_key": "modal_verbs | B1.1 | mcq | Choose the correct option: The bus might be late tomorrow. If it is, we ___ take a taxi. | will have to",
+"round": "th1217",
+"task": "th1217-005"
+},
 "bf03537eedc4f247": {
 "gate_key": "present_perfect | A2.2 | order | Put the words in order. | i haven't called my mother yet",
 "round": "adv1210",
@@ -13558,6 +13578,11 @@
 "gate_key": "cmp_ppc | B1.1 | mcq | Which sentence is NOT correct? | I've been drinking four cups of coffee today.",
 "round": "cmpppc1210c",
 "task": "answers added"
+},
+"e86ad28aeffdde79": {
+"gate_key": "comparison | A2.1 | text | Write one sentence with than: Tom is twelve. Ben is ten. | ",
+"round": "th1217",
+"task": "th1217-003"
 },
 "e8886e9b73f0d646": {
 "gate_key": "adv_prep | C1 | mcq | Which sentence has a mistake? | The colleague with who I share an office is on holiday.",

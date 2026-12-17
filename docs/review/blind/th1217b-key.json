@@ -1,0 +1,42 @@
+{
+ "th1217b-001": {
+  "hash": "9274dfa6ab1d893d",
+  "gate_key": "present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm staying in Riga.",
+  "src": "built-in",
+  "point": "pc_temp",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm staying in Riga.",
+   "wrong": [
+    "I stay in Riga.",
+    "I usually stay in Riga.",
+    "I've stayed in Riga for years."
+   ]
+  },
+  "item": {
+   "id": "pc-B11-5a-r7",
+   "skill": "cmp_pres",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+   "correct": "I'm staying in Riga.",
+   "wrong": [
+    "I stay in Riga.",
+    "I usually stay in Riga.",
+    "I've stayed in Riga for years."
+   ],
+   "why": "A short time only, happening now: *am / is / are* + *-ing*: *I'm staying in Riga.* *I stay* / *I usually stay* would be a habit.",
+   "wrong_why": [],
+   "why_lv": "Tikai uz īsu laiku, notiek tagad: *am / is / are* + *-ing*: *I'm staying in Riga.* *I stay* / *I usually stay* būtu ieradums.",
+   "wrong_why_lv": [],
+   "moved_from": "present_continuous",
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pc_temp",
+   "src": "built-in"
+  }
+ }
+}

@@ -19950,5 +19950,9 @@
 "present_continuous | B1.2 | mcq | Which sentence is correct? | My flatmate is always leaving the front door unlocked!": [
 "pc_always",
 "read"
+],
+"present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm staying in Riga.": [
+"pc_temp",
+"read"
 ]
 }

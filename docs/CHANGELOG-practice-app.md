@@ -2,7 +2,11 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
-## Not live yet: three new topics (16 December, waits for Inga's OK)
+## Live: version 2026-12-17 07:10 (17 December, commit 7bdef1d, deployed by the agent on Inga's request)
+- Grammar rules: every topic tile the same size (fixed picture and name heights).
+- Three new topics (below). Uploaded 10 files (vendor unchanged); backup of the old files on the server in ~/bak1217/.
+
+### Three new topics (16 December)
 - **New topics** with cards (EN, LV), tile lines, New group and path steps: *There is, there are, there was, there were* (A2.1, A2.2; step a1_there), *Too … to, … enough to* (B1.1; step b1_too), *Should have, could have: criticism and regret* (B1.2; step bp_shh). 43 new prepared tasks `docs/task-drafts/there-too-1.csv` (generator `_src/there_too_1.py`); moved by MOVES (same ids): 25 should_have tasks from More modals, 4 there_is from Subject and verb, 4 too_to from Adverbs. Blind rounds th1216 and th1216b (also covered the 8 report-fix tasks of 16 December), so item_gates and the package tool pass again. After upload: Prepared questions → Add all → Approve all. *Research data:* old answers keep their topic; new answers of moved tasks count under the new topics.
 
 ## Live: version 2026-12-16 23:49 (16 December, commit 9633ffa, deployed by the agent on Inga's request)

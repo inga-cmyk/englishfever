@@ -1,0 +1,164 @@
+[
+{
+"id": "th1216b-001",
+"answer": "how many hotels are there in your town",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-002",
+"answer": "is there a supermarket next to my office",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-003",
+"answer": "In my town have many old churches.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-004",
+"answer": [
+"are",
+"there"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-005",
+"answer": [
+"were"
+],
+"other_correct": [
+[
+"was"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'was' is common informal spoken English (there was only three people); only 'were' is formal-correct. Decide whether to accept it.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-006",
+"answer": "there were a lot of tourists in the museum",
+"other_correct": [
+"in the museum there were a lot of tourists"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-007",
+"answer": "Lisa isn't old enough to go to the concert alone.",
+"other_correct": [
+"Lisa is not old enough to go to the concert alone."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-008",
+"answer": [
+"enough",
+"chairs"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Only two cards can make sense (chairs, enough), so it is solved by elimination; 'too' and 'very' are not believable errors.",
+"level_problem": "Too easy for B1.1 (A2-type task).",
+"sense_problem": ""
+},
+{
+"id": "th1216b-009",
+"answer": "she was too nervous to say anything at the meeting",
+"other_correct": [
+"at the meeting she was too nervous to say anything",
+"she was too nervous at the meeting to say anything"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-010",
+"answer": "this flat is too expensive for us to rent",
+"other_correct": [
+"this flat is too expensive to rent for us (less natural)"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-011",
+"answer": "you are old enough to vote in your country",
+"other_correct": [
+"in your country you are old enough to vote",
+"are you old enough to vote in your country",
+"in your country are you old enough to vote"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Cards have no capital or punctuation, so the question 'Are you old enough to vote in your country?' is also correct; instruction does not say statement.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-012",
+"answer": "It was too windy to play tennis.",
+"other_correct": [
+"It was too windy for us to play tennis.",
+"It was too windy for us to play tennis"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-013",
+"answer": [
+[
+"The bag is too heavy to carry.",
+"I can't carry it."
+],
+[
+"The bag is light enough to carry.",
+"I can carry it."
+],
+[
+"The bag isn't big enough for my laptop.",
+"My laptop doesn't fit in it."
+],
+[
+"The bag is too expensive for me.",
+"I can't buy it."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+}
+]

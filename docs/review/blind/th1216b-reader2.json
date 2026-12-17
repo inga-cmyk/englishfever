@@ -1,0 +1,176 @@
+[
+{
+"id": "th1216b-001",
+"answer": "how many hotels are there in your town",
+"other_correct": [
+"how many hotels in your town are there"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Second order is grammatical but less natural."
+},
+{
+"id": "th1216b-002",
+"answer": "is there a supermarket next to my office",
+"other_correct": [
+"there is a supermarket next to my office"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "No capital letter or punctuation, so statement and question both fit; instruction does not say which.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-003",
+"answer": "In my town have many old churches.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-004",
+"answer": [
+"are",
+"there"
+],
+"other_correct": "",
+"wrong_options_that_fit": "'is there' is heard in informal speech but wrong for plural students; 'it' cards are distractors only",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-005",
+"answer": [
+"were"
+],
+"other_correct": [
+[
+"was"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'there was only three people' is common informally; learner may type 'was'. (be) hint gives the verb away."
+},
+{
+"id": "th1216b-006",
+"answer": "there were a lot of tourists in the museum",
+"other_correct": [
+"in the museum there were a lot of tourists"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-007",
+"answer": "Lisa isn't old enough to go to the concert alone.",
+"other_correct": [
+"Lisa is not old enough to go to the concert alone.",
+"Lisa isn't old enough to go to the concert on her own.",
+"Lisa is not old enough to go to the concert on her own.",
+"Lisa isn't old enough to go to the concert by herself.",
+"Lisa is not old enough to go to the concert by herself."
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-008",
+"answer": [
+"enough",
+"chairs"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-009",
+"answer": "she was too nervous to say anything at the meeting",
+"other_correct": [
+"at the meeting she was too nervous to say anything",
+"was she too nervous to say anything at the meeting",
+"she was too nervous at the meeting to say anything"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Statement or question both possible with lower-case cards and no punctuation.",
+"level_problem": "",
+"sense_problem": "Last order is less natural."
+},
+{
+"id": "th1216b-010",
+"answer": "this flat is too expensive for us to rent",
+"other_correct": [
+"is this flat too expensive for us to rent",
+"this flat is too expensive to rent for us"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Statement or question both possible; no punctuation given.",
+"level_problem": "",
+"sense_problem": "Third is less natural."
+},
+{
+"id": "th1216b-011",
+"answer": "you are old enough to vote in your country",
+"other_correct": [
+"are you old enough to vote in your country",
+"in your country you are old enough to vote",
+"you are old enough in your country to vote",
+"in your country are you old enough to vote"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Statement or question both possible; no punctuation given.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216b-012",
+"answer": "It was too windy to play tennis.",
+"other_correct": [
+"It was too windy for us to play tennis.",
+"It was too windy for us to play tennis",
+"It was too windy to play tennis"
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Original sentence has 'We', so 'for us' version is equally correct."
+},
+{
+"id": "th1216b-013",
+"answer": [
+[
+"The bag is too heavy to carry.",
+"I can't carry it."
+],
+[
+"The bag is light enough to carry.",
+"I can carry it."
+],
+[
+"The bag isn't big enough for my laptop.",
+"My laptop doesn't fit in it."
+],
+[
+"The bag is too expensive for me.",
+"I can't buy it."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+}
+]

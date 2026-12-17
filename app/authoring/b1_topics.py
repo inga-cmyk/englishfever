@@ -546,14 +546,23 @@ SKILLS_NEW.extend([
     ("have_got", "Have or have got: questions and negatives", "questions", ["A2.1", "A2.2"]),   # teacher, 11 December
     ("each_every", "Each, every, all, whole", "nouns", ["A2.2", "B1.1", "B1.2"]),   # teacher, 12 December: its own topic (was in Subject and verb)
     ("prep_move", "Prepositions of movement: into, across, through, along, past", "prepositions", ["A2.1", "A2.2"]),   # teacher, 12 December: its own topic (was in Prepositions of time and place)
+    ("there_is", "There is, there are, there was, there were", "nouns", ["A2.1", "A2.2"]),   # teacher, 16 December: its own topic (4 tasks were in Subject and verb)
+    ("too_to", "Too … to, … enough to", "adjectives", ["B1.1", "B1.2"]),   # teacher, 16 December: its own topic (4 tasks were in Adverbs)
+    ("should_have", "Should have, could have: criticism and regret", "modals", ["B1.2"]),   # teacher, 16 December: its own topic (25 tasks were in More modals)
     ("cmp_ppc", "Present perfect simple or continuous", "active", ["B1.1", "B1.2", "B2.1"]),   # teacher, 10 December
     ("cmp_ps_pc", "Past simple or past continuous", "active", ["A2.2", "B1.1"]),
     ("cmp_pp_ps", "Present perfect or past simple", "active", ["A2.2", "B1.1"]),
     ("narrative", "Narrative tenses: past simple, past continuous, past perfect", "active", ["B1.1", "B1.2"]),
     ("narrative_b2", "Narrative tenses with past perfect continuous", "active", ["B2.1", "B2.2"]),
 ])
-ABBR_NEW.update({"each_every": "eev", "prep_move": "pmv", "have_past": "hvp", "have_got": "hvg", "cmp_pres": "cpr", "cmp_ppc": "cppc", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
+ABBR_NEW.update({"there_is": "thr", "too_to": "tto", "should_have": "shh", "each_every": "eev", "prep_move": "pmv", "have_past": "hvp", "have_got": "hvg", "cmp_pres": "cpr", "cmp_ppc": "cppc", "cmp_ps_pc": "cpc", "cmp_pp_ps": "cpp", "narrative": "nar", "narrative_b2": "nr2"})
 CARDS.update({
+    "there_is": {"form": ["*there is* + one thing; *there are* + two or more; past: *there was / there were*. Question: *Is there…? Are there…?*"],
+                 "use": ["*There's a café near the station. There are three hotels in the old town. Was there a lot of rain?*"], "signals": "*a, an, some, any, a lot of, two, many*", "example": "*There's a spider in the bath. There are two now.*"},
+    "too_to": {"form": ["*too* + adjective + *to* + verb; *not* + adjective + *enough* + *to* + verb; *enough* + noun + *to*; *for me / for us* before *to*."],
+               "use": ["*It's too cold to go out. She's old enough to vote. This bag is too heavy for me to carry.*"], "signals": "*too, enough, for me, for us*", "example": "*It's too early to get up.*"},
+    "should_have": {"form": ["*should have / shouldn't have / could have* + 3rd form."],
+                    "use": ["*You should have asked me. I shouldn't have stayed up so late. We could have gone by train.*"], "signals": "*but, why didn't you, I'm sorry*", "example": "*I should have saved the file.*"},
     "each_every": {"form": ["*each / every* + one person or thing + *has, is*; *all* + the group; *all day* = the *whole* day."],
                    "use": ["*Every student has a book. All the students have a book. It rained all day.*"], "signals": "*each, every, each of, all, whole*", "example": "*Each of my sisters lives in a different country.*"},
     "prep_move": {"form": ["*to, into, out of, across, through, along, past, up, down*; *arrive in / at*, *get to*, *go home*."],
@@ -576,6 +585,9 @@ CARDS.update({
                      "use": ["*It had been raining, so the ground was wet.*"], "signals": "*for, since, all day, how long*", "example": "*We'd been playing for half an hour when it started to rain.*"},
 })
 LV_CARDS.update({
+    "there_is": {"form": ["there is + viena lieta; there are + divas vai vairāk; pagātnē: there was / there were. Jautājums: Is there…? Are there…?"], "use": ["There's a café near the station. There are three hotels in the old town. Was there a lot of rain?"], "signals": "a, an, some, any, a lot of, two, many"},
+    "too_to": {"form": ["too + īpašības vārds + to + darbības vārds; not + īpašības vārds + enough + to + darbības vārds; enough + lietvārds + to; for me / for us pirms to."], "use": ["It's too cold to go out. She's old enough to vote. This bag is too heavy for me to carry."], "signals": "too, enough, for me, for us"},
+    "should_have": {"form": ["should have / shouldn't have / could have + 3. forma."], "use": ["You should have asked me. I shouldn't have stayed up so late. We could have gone by train."], "signals": "but, why didn't you, I'm sorry"},
     "each_every": {"form": ["each / every + viens cilvēks vai lieta + has, is; all + visa grupa; all day = the whole day (visu dienu)."], "use": ["Every student has a book. All the students have a book. It rained all day."], "signals": "each, every, each of, all, whole"},
     "prep_move": {"form": ["to, into, out of, across, through, along, past, up, down; arrive in / at, get to, go home."], "use": ["She walked into the room. We swam across the river. I went home."], "signals": "go, walk, run, drive, get, arrive"},
     "have_past": {"form": ["had; jautājumi un noliegumi ar did: Did you have…? I didn't have…"], "use": ["We had a dog. Did you have a dog? Yes, we did."], "signals": "did, didn't, yesterday, when I was a child"},

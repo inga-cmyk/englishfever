@@ -98,7 +98,7 @@ P('too_enough', 'Too, too much, too many, enough', 'A2.2', "Says 'more than is g
   n='much_many adj_basic', v='so_such_basic adv_degree', e="*too much expensive; enough big; too many traffic; very expensive* meaning too expensive", m='103', t='A2: Too, too much, enough', g='A2 too with adjectives; B1 with enough; so much, too much',
   topic='quantity adverbs', rx=r"\btoo\b|\benough\b")
 P('too_to', 'Too … to, … enough to', 'B1.1', "Adds what is impossible or possible: It's too cold to swim. She isn't old enough to drive. It's too heavy for me to carry.",
-  n='too_enough vp_adj_to', v='so_that', e="*too cold for swim; It's too heavy that I carry; enough old to drive; too cold to swimming*", m='103', t='A2: Too, too much, enough (from memory)', g='B1 too + to-infinitive; B2 enough + to-infinitive', topic='new')
+  n='too_enough vp_adj_to', v='so_that', e="*too cold for swim; It's too heavy that I carry; enough old to drive; too cold to swimming*", m='103', t='A2: Too, too much, enough (from memory)', g='B1 too + to-infinitive; B2 enough + to-infinitive', topic='too_to adverbs', s='Its own topic Too … to, … enough to (teacher, 16 December)')
 P('no_none', 'No, none, not any', 'B1.1', "Uses no before a noun, none alone or with of, and only one negative: There's no milk = There isn't any milk. None of them came.",
   n='count_unc indef_neg', v='count_unc', e="DOUBLE-NEG: *There isn't no milk; None people came; No of them; I don't have nothing*", m='86', t='B1: Any, no, none', g='A2 determiner no; B2 none of + pronoun',
   topic='quantity', rx=r"\bno\b|\bnone\b", s='On the quantity card only as a Watch out point')

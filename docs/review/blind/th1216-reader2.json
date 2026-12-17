@@ -1,0 +1,724 @@
+[
+{
+"id": "th1216-001",
+"answer": "I'm living in Riga this month.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-002",
+"answer": "It's going to rain.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'It will rain next May' and 'It rains a lot here' are correct English, only the context excludes them; 'It will rain' is a weak distractor (next May is silly)."
+},
+{
+"id": "th1216-003",
+"answer": [
+"is being"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-004",
+"answer": [
+"does",
+"cost"
+],
+"other_correct": [
+[
+"will",
+"cost"
+],
+[
+"would",
+"cost"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Unclear which gaps the '(cost)' hint covers; it gives away the verb. Does/cost are not clearly the only fit: 'will it cost' is equally correct.",
+"level_problem": "'How much does it cost' is A1, too easy for B1.1.",
+"sense_problem": ""
+},
+{
+"id": "th1216-005",
+"answer": "Sorry, I don't understand the question.",
+"other_correct": [
+[
+"Sorry, I do not understand the question."
+],
+[
+"I'm sorry, I don't understand the question."
+],
+[
+"Sorry, I don't understand the question."
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-006",
+"answer": "I no longer eat meat.",
+"other_correct": "",
+"wrong_options_that_fit": "'I no more eat meat' is archaic but arguably correct English; 'I don't any more eat meat' is odd but not impossible.",
+"instruction_problem": "",
+"level_problem": "'no longer' is closer to B1.",
+"sense_problem": ""
+},
+{
+"id": "th1216-007",
+"answer": [
+[
+"My cat",
+"is always sleeping on my keyboard."
+],
+[
+"Our manager",
+"is constantly changing the meeting times."
+],
+[
+"My cousins",
+"are forever borrowing my phone charger."
+],
+[
+"The neighbours' dogs",
+"are always barking at the postman."
+]
+],
+"other_correct": "Only by sense; 'My cousins are always barking at the postman' and 'The neighbours' dogs are forever borrowing my phone charger' are grammatical (jokes), so the plural pair is ambiguous in grammar.",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-008",
+"answer": "Is there a cash machine near the station?",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-009",
+"answer": "are",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-010",
+"answer": [
+"there",
+"is"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "No question mark or full stop shown; 'is there' could be read as a question inversion after 'In my street'.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-011",
+"answer": [
+"Is",
+"there"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-012",
+"answer": [
+"aren't"
+],
+"other_correct": [
+[
+"are not"
+],
+[
+"'re not"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Gap is one word but the hint '(not / be)' hides the contraction/full-form issue; both must be accepted.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-013",
+"answer": "Is there a gym in your hotel?",
+"other_correct": [
+[
+"Is there a gym in the hotel?"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-014",
+"answer": "There aren't many shops in my village.",
+"other_correct": [
+[
+"There are not many shops in my village."
+],
+[
+"There aren't any shops in my village."
+],
+[
+"There are no shops in my village."
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-015",
+"answer": "how many hotels are there in your town",
+"other_correct": [
+[
+"how many hotels in your town are there"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-016",
+"answer": "there is a big supermarket next to my office",
+"other_correct": [
+[
+"next to my office there is a big supermarket"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-017",
+"answer": [
+[
+"Is there a lift in the hotel?",
+"No, there isn't. Take the stairs."
+],
+[
+"Is the lift working today?",
+"No, it isn't. It's broken."
+],
+[
+"Are there any towels in the room?",
+"Yes, there are. They're in the bathroom."
+],
+[
+"Are the towels clean?",
+"Yes, they are. They're new."
+]
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-018",
+"answer": "In my town are many old churches.",
+"other_correct": "",
+"wrong_options_that_fit": "'In my town are many old churches' is correct literary English (locative inversion); the other three are right, so the answer is arguable.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Learners do not really write this; it is not a plain mistake but a stylistic inversion, so the 'mistake' is debatable."
+},
+{
+"id": "th1216-019",
+"answer": [
+"is"
+],
+"other_correct": [
+[
+"'s"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-020",
+"answer": [
+"are",
+"there"
+],
+"other_correct": [
+[
+"are",
+"studying"
+],
+[
+"are",
+"learning"
+],
+[
+"are",
+"sitting"
+],
+[
+"are",
+"taking"
+],
+[
+"are",
+"present"
+],
+[
+"are",
+"enrolled"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "Open gap with no cue: many verbs fit after 'are' (studying, learning, sitting...). Needs a hint or different frame.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-021",
+"answer": "was",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-022",
+"answer": "were",
+"other_correct": "",
+"wrong_options_that_fit": "'was' is common in informal speech but non-standard.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-023",
+"answer": [
+"were"
+],
+"other_correct": [
+[
+"was"
+],
+[
+"had been"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "'there ... there' repeated is clumsy; 'was' (informal) and 'had been' also possible.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-024",
+"answer": [
+"Were",
+"there"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-025",
+"answer": "There wasn't a lot of traffic this morning.",
+"other_correct": [
+[
+"There was not a lot of traffic this morning."
+],
+[
+"There wasn't much traffic this morning."
+],
+[
+"There was not much traffic this morning."
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-026",
+"answer": "There is a lot of noise in the street.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Option 'Is a lot of noise in the street.' is a random non-sentence."
+},
+{
+"id": "th1216-027",
+"answer": [
+"It"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "Choice 'there or it' narrows the task; 'This'/'That' would also fit if not restricted.",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-028",
+"answer": "there were a lot of tourists in the old town",
+"other_correct": [
+[
+"in the old town there were a lot of tourists"
+],
+[
+"there were a lot of old tourists in the town"
+],
+[
+"in the town there were a lot of old tourists"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-029",
+"answer": "too",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-030",
+"answer": "old enough",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-031",
+"answer": "This suitcase is too heavy for me to lift.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-032",
+"answer": "She isn't enough tall to reach the top shelf.",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-033",
+"answer": "too scary",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-034",
+"answer": "for",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-035",
+"answer": [
+"too",
+"to"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-036",
+"answer": [
+"enough"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-037",
+"answer": [
+"not old enough"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "All three words given: only reordering needed, very easy. 'She's not old enough' only.",
+"level_problem": "Too easy for B1.1.",
+"sense_problem": ""
+},
+{
+"id": "th1216-038",
+"answer": [
+"for"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-039",
+"answer": [
+"too",
+"crowded",
+"to"
+],
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-040",
+"answer": [
+"too",
+"old",
+"to"
+],
+"other_correct": [
+[
+"old",
+"enough",
+"to"
+]
+],
+"wrong_options_that_fit": "'enough' + 'old' + 'to' ('isn't old enough to learn') is grammatical but illogical after 'She's eighty, but'.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-041",
+"answer": [
+"fit",
+"enough",
+"to"
+],
+"other_correct": [
+[
+"too",
+"fit",
+"to"
+]
+],
+"wrong_options_that_fit": "'too fit to climb' is grammatical but illogical; 'enough' also could precede 'fit' only wrongly.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-042",
+"answer": [
+"enough",
+"space"
+],
+"other_correct": [
+[
+"space",
+"enough"
+]
+],
+"wrong_options_that_fit": "'space enough' is correct but old-fashioned.",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-043",
+"answer": "the water wasn't warm enough to swim in",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-044",
+"answer": "she was too nervous to say anything at the meeting",
+"other_correct": [
+[
+"at the meeting she was too nervous to say anything"
+],
+[
+"she was too nervous at the meeting to say anything"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-045",
+"answer": "this flat is too expensive for us to rent",
+"other_correct": [
+[
+"to rent this flat is too expensive for us"
+],
+[
+"this flat is too expensive to rent for us"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "'rent' as noun/verb and 'flat' as noun make the order ambiguous; 'this flat rent' is also possible as a compound."
+},
+{
+"id": "th1216-046",
+"answer": "are you old enough to vote in your country",
+"other_correct": [
+[
+"are you old enough in your country to vote"
+],
+[
+"in your country are you old enough to vote"
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-047",
+"answer": "The ladder isn't long enough to reach the roof.",
+"other_correct": [
+[
+"The ladder is not long enough to reach the roof."
+],
+[
+"The ladder isn't tall enough to reach the roof."
+],
+[
+"The ladder is not tall enough to reach the roof."
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-048",
+"answer": "I'm too young to rent a car.",
+"other_correct": [
+[
+"I am too young to rent a car."
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-049",
+"answer": "It was too windy to play tennis.",
+"other_correct": [
+[
+"It was too windy for us to play tennis."
+],
+[
+"It was too windy for tennis."
+]
+],
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": ""
+},
+{
+"id": "th1216-050",
+"answer": [
+[
+"The bag is too heavy to carry.",
+"I can't carry it."
+],
+[
+"The bag is light enough to carry.",
+"I can carry it."
+],
+[
+"The bag isn't big enough.",
+"I need a bigger one."
+],
+[
+"The bag is too big.",
+"I need a smaller one."
+]
+],
+"other_correct": "Also: 'too heavy to carry' -> 'I need a smaller one' and 'too big' -> 'I can't carry it' make sense.",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "",
+"sense_problem": "Ambiguous pairing: too heavy / too big can each match 'I can't carry it' or 'I need a smaller one'."
+},
+{
+"id": "th1216-051",
+"answer": "have",
+"other_correct": "",
+"wrong_options_that_fit": "",
+"instruction_problem": "",
+"level_problem": "'in case + present simple' is about B1, not B2.1.",
+"sense_problem": ""
+}
+]

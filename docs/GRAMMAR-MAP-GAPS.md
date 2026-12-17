@@ -4,20 +4,18 @@ Sagatavots 2026. gada 13. novembrī kopā ar `docs/GRAMMAR-MAP.md`. Punktu `id` 
 
 Saturs: 1. punkti bez satura · 2. līmeņu atšķirības starp lietotni un karti · 3. punkti ar mazāk nekā 10 uzdevumiem · 4. kontrasta pāri bez izvēles uzdevumiem · 5. Ingas lēmumi un materiāli.
 
-## 1. Atsauces sarakstu A1 līdz B2 punkti, kuriem lietotnē satura nav (75)
+## 1. Atsauces sarakstu A1 līdz B2 punkti, kuriem lietotnē satura nav (72)
 
-Nav ne kartītes, ne savas tēmas. 6 no tiem ir daži uzdevumi citās tēmās (`would_like` 1, `there_is` 4, `pp_first_time` 3, `fut_perf` 1, `too_to` 4, `quite_rather` 1); pārējiem nav neviena. Sleja *Vajadzīgs C1* rāda, vai uz šo punktu balstās kāds C1 punkts.
+Nav ne kartītes, ne savas tēmas. 4 no tiem ir daži uzdevumi citās tēmās (`would_like` 1, `pp_first_time` 3, `fut_perf` 1, `quite_rather` 1); pārējiem nav neviena. Sleja *Vajadzīgs C1* rāda, vai uz šo punktu balstās kāds C1 punkts.
 
 
-**A2.1** (11)
+**A2.1** (9)
 
 | id | Punkts | Rinda atsauces sarakstā | Vajadzīgs C1 |
 |---|---|---|---|
 | `be_pres` | Be: am / is / are | A1: Present simple of be |  |
 | `imperative` | The imperative: Open the door. Don't worry. Let's go. | A1: The imperative |  |
 | `would_like` | Would like: I'd like …, Would you like …? | A1: Would you like…? I'd like… |  |
-| `there_is` | There is / are, there was / were | A1: There is / are, there was / were | jā |
-| `there_it` | There or it | A1: There or it |  |
 | `demonstr` | This, that, these, those | A1: This, that, these, those; A1: This or it |  |
 | `poss_adj` | My, your, his, her, its, our, their; I, you, he, she | A1: Possessive adjectives and subject pronouns |  |
 | `obj_pron` | Object pronouns: me, him, her, us, them | A1: Object pronouns |  |
@@ -38,13 +36,12 @@ Nav ne kartītes, ne savas tēmas. 6 no tiem ir daži uzdevumi citās tēmās (`
 | `on_time` | On time / in time, at the end / in the end | A2: On time / in time, at the end / in the end |  |
 | `what_like` | What is she like? What does he look like? How is she? | no line in the lists |  |
 
-**B1.1** (8)
+**B1.1** (7)
 
 | id | Punkts | Rinda atsauces sarakstā | Vajadzīgs C1 |
 |---|---|---|---|
 | `vp_adj_to` | Adjective + to: It's easy to …, I'm glad to … | A2: Infinitives and gerunds (from memory) | jā |
 | `phr_sep` | Phrasal verbs and the object: turn it off, look after her | B1: Phrasal verbs 1-3 |  |
-| `too_to` | Too … to, … enough to | A2: Too, too much, enough (from memory) |  |
 | `another_other` | Another, other, others, the other | B1: Another, other, others |  |
 | `reflexive` | Myself, yourself, themselves; by myself, on my own | B1: Reflexive pronouns |  |
 | `for_since_from` | For, since, from … to | B1: For, since, from |  |
@@ -128,7 +125,7 @@ Izglītojamais, kurš pēc kartes ir gatavs šim punktam, saņemtu grūtākus te
 |---|---|---|---|---|---|
 | `iq_to` | Question word + to: I don't know what to do | B1.2 | B2.2 | ind_advanced | 11 |
 | `would_like` | Would like: I'd like …, Would you like …? | A2.1 | A2.2 | new | 1 |
-| `there_is` | There is / are, there was / were | A2.1 | A2.2 | new | 4 |
+| `there_it` | There or it | A2.1 | A2.2 | there_is | 1 |
 | `will_form` | Will / won't + verb: predictions and what I think will happen | A2.1 | A2.2–B1.2 | future | 9 |
 | `much_many` | Much, many, a lot of; How much? How many? | A2.1 | A2.2–B1.1 | quantity | 14 |
 | `a_an` | A / an with a singular noun; jobs | A2.1 | A2.2–B1.2 | articles | 22 |
@@ -187,9 +184,9 @@ Izglītojamais, kurš pēc kartes ir gatavs šim punktam, saņemtu grūtākus te
 
 ## 3. Punkti ar mazāk nekā 10 pārbaudes un lietošanas uzdevumiem
 
-**Precīzi, pa tēmas un līmeņa pāriem:** no 178 pāriem mazāk par 10 uzdevumiem, kas skaitās (*check* + *use*), ir Adjective order (a small old car) A2.1 (9), Present perfect or past simple B1.1 (8), Present perfect simple or continuous B1.1 (9), Present perfect simple or continuous B1.2 (8), Present perfect simple or continuous B2.1 (7), Present simple or present continuous A2.1 (7), Present simple or present continuous A2.2 (9), Mixed conditionals B2.1 (9), Second conditional (if + past, would) B2.1 (8), Third conditional (if + had done, would have done) B2.1 (4), Third conditional (if + had done, would have done) B2.2 (9), Contrast, purpose and reason (although, despite, so that) A2.2 (6), Each, every, all, whole A2.2 (5), Each, every, all, whole B1.1 (5), Have in the past: had, did you have…? A2.1 (7), Have in the past: had, did you have…? A2.2 (5), Indirect questions (Could you tell me where...) B2.1 (5), Narrative tenses: past simple, past continuous, past perfect B1.2 (9), Prepositions of movement: into, across, through, along, past A2.1 (7), Reported questions and requests B2.1 (9), Reported questions and requests B2.2 (8), Reported statements (tense changes) B2.1 (6).
+**Precīzi, pa tēmas un līmeņa pāriem:** no 183 pāriem mazāk par 10 uzdevumiem, kas skaitās (*check* + *use*), ir Adjective order (a small old car) A2.1 (9), Present perfect or past simple B1.1 (8), Present perfect simple or continuous B1.1 (9), Present perfect simple or continuous B1.2 (8), Present perfect simple or continuous B2.1 (7), Present simple or present continuous A2.1 (7), Present simple or present continuous A2.2 (9), Mixed conditionals B2.1 (9), Second conditional (if + past, would) B2.1 (8), Third conditional (if + had done, would have done) B2.1 (4), Third conditional (if + had done, would have done) B2.2 (9), Contrast, purpose and reason (although, despite, so that) A2.2 (6), Each, every, all, whole A2.2 (5), Each, every, all, whole B1.1 (5), Have in the past: had, did you have…? A2.1 (7), Have in the past: had, did you have…? A2.2 (5), Indirect questions (Could you tell me where...) B2.1 (5), Narrative tenses: past simple, past continuous, past perfect B1.2 (9), Prepositions of movement: into, across, through, along, past A2.1 (7), Reported questions and requests B2.1 (9), Reported questions and requests B2.2 (8), Reported statements (tense changes) B2.1 (6), Too … to, … enough to B1.2 (3).
 
-**Pa punktiem:** no 322 punktiem ar tēmu lietotnē 161 punktiem ir 1 līdz 9 uzdevumi, kas skaitās, un 6 punktiem nav neviena. Tas nenozīmē, ka tēmā uzdevumu trūkst: tēmas uzdevumi ir sakrājušies pie viena vai diviem punktiem, un pārējie punkti (parasti tie, kas uz kartītes ir tikai *Watch out* rindā) paliek gandrīz bez prakses.
+**Pa punktiem:** no 325 punktiem ar tēmu lietotnē 162 punktiem ir 1 līdz 9 uzdevumi, kas skaitās, un 6 punktiem nav neviena. Tas nenozīmē, ka tēmā uzdevumu trūkst: tēmas uzdevumi ir sakrājušies pie viena vai diviem punktiem, un pārējie punkti (parasti tie, kas uz kartītes ir tikai *Watch out* rindā) paliek gandrīz bez prakses.
 
 ### 3.1. Punkti ar tēmu lietotnē, kuriem nav neviena uzdevuma
 
@@ -206,6 +203,7 @@ Izglītojamais, kurš pēc kartes ir gatavs šim punktam, saņemtu grūtākus te
 
 | id | Punkts | Karte | check | use | learn | Tēma |
 |---|---|---|---|---|---|---|
+| `there_it` | There or it | A2.1 | 0 | 1 | 0 | there_is |
 | `will_form` | Will / won't + verb: predictions and what I think will happen | A2.1 | 4 | 5 | 0 | future |
 | `rep_say_tell` | Say or tell | A2.2 | 3 | 6 | 3 | rep_statements |
 | `used_to_ps` | Used to or past simple; usually for the present | B1.1 | 0 | 0 | 1 | used_to |
@@ -374,14 +372,14 @@ Kartē ir 424 kontrasta pāri (A2.1 līdz C1.2). Izvēles uzdevums šeit nozīm�
 
 ### 4.1. Pāri, kuros vienai pusei satura nav vispār
 
-Tādu ir 92: 74 līmeņos A2 līdz B2 un 18, kuros ir C1 punkts. A2 līdz B2 pāri:
+Tādu ir 88: 72 līmeņos A2 līdz B2 un 16, kuros ir C1 punkts. A2 līdz B2 pāri:
 
-- **A2.1:** `obj_pron` ↔ `poss_adj` · `be_pres` ↔ `have_got` · `there_is` ↔ `there_it` · `be_pres` ↔ `ps_negq` · `vp_like_ing` ↔ `would_like` · `poss_adj` ↔ `poss_s` · `be_pres` ↔ `q_yesno` · `be_pres` ↔ `ps_form`
-- **A2.2:** `requests` ↔ `would_like` · `vp_like_ing` ↔ `what_like` · `poss_adj` ↔ `poss_pron` · `most_of` ↔ `sup`
+- **A2.1:** `obj_pron` ↔ `poss_adj` · `vp_like_ing` ↔ `would_like` · `be_pres` ↔ `ps_negq` · `be_pres` ↔ `q_yesno` · `poss_adj` ↔ `poss_s` · `be_pres` ↔ `ps_form` · `be_pres` ↔ `have_got`
+- **A2.2:** `poss_adj` ↔ `poss_pron` · `requests` ↔ `would_like` · `most_of` ↔ `sup` · `vp_like_ing` ↔ `what_like`
 - **B1.1:** `too_to` ↔ `vp_adj_to` · `so_neither` ↔ `tag_basic` · `for_since_from` ↔ `pp_for_since` · `during_while` ↔ `for_since_from` · `obj_pron` ↔ `reflexive`
-- **B1.2:** `both_and` ↔ `so_neither` · `ought_to` ↔ `should` · `no_longer` ↔ `still_yet` · `adv_position` ↔ `word_order` · `its_time` ↔ `ought_to` · `link_adj` ↔ `senses_like` · `q_negative` ↔ `tag_basic` · `all_both` ↔ `both_and` · `all_both` ↔ `no_none` · `quite_rather` ↔ `so_such_basic` · `fut_cont` ↔ `will_form` · `pp_just` ↔ `still_yet` · `so_that` ↔ `too_to` · `adv_degree` ↔ `quite_rather` · `all_both` ↔ `each_every` · `adv_extreme` ↔ `quite_rather` · `would_like` ↔ `would_rather`
-- **B2.1:** `cmp_modify` ↔ `cmp_modify_b2` · `pas_report` ↔ `rep_backshift` · `reciprocal` ↔ `reflexive` · `like_as` ↔ `senses_like` · `get_b2` ↔ `vp_make_let` · `pas_two_obj` ↔ `two_obj` · `pas_inf_ing` ↔ `vp_ing` · `deduction_past` ↔ `should_have` · `deduction` ↔ `likely_bound` · `its_time` ↔ `its_time_past` · `caus_get` ↔ `get_b2` · `there_it` ↔ `there_it_prep` · `pas_cont` ↔ `pas_other` · `vp_obj_ing` ↔ `vp_obj_to` · `deduction` ↔ `deduction_past` · `pas_inf_ing` ↔ `vp_to` · `vp_make_let` ↔ `vp_see_do` · `deduction` ↔ `should_expect` · `pas_other` ↔ `pas_perf` · `deduction` ↔ `modals_cont` · `eding` ↔ `part_reduced` · `compound_nouns` ↔ `poss_s` · `fut_cont` ↔ `fut_perf` · `have_aux` ↔ `have_got` · `compound_adj_num` ↔ `poss_time` · `vp_meaning` ↔ `vp_need_help` · `likely_bound` ↔ `should_expect` · `part_reduced` ↔ `rel_subj` · `cmp_as` ↔ `like_as` · `must_have_to` ↔ `supposed_to` · `dep_verb` ↔ `noun_prep`
-- **B2.2:** `pas_inf_ing` ↔ `vp_complex` · `cleft` ↔ `rel_what` · `c_inv` ↔ `neg_inversion` · `part_adv` ↔ `part_reduced` · `distancing` ↔ `pas_report` · `ellipsis` ↔ `one_ones` · `aux_uses` ↔ `ellipsis` · `fut_perf` ↔ `fut_perf_cont` · `ellipsis` ↔ `vp_reduced`
+- **B1.2:** `adv_degree` ↔ `quite_rather` · `ought_to` ↔ `should` · `quite_rather` ↔ `so_such_basic` · `all_both` ↔ `no_none` · `pp_just` ↔ `still_yet` · `all_both` ↔ `both_and` · `its_time` ↔ `ought_to` · `adv_extreme` ↔ `quite_rather` · `both_and` ↔ `so_neither` · `would_like` ↔ `would_rather` · `fut_cont` ↔ `will_form` · `q_negative` ↔ `tag_basic` · `link_adj` ↔ `senses_like` · `no_longer` ↔ `still_yet` · `adv_position` ↔ `word_order` · `all_both` ↔ `each_every`
+- **B2.1:** `deduction` ↔ `likely_bound` · `cmp_as` ↔ `like_as` · `eding` ↔ `part_reduced` · `pas_inf_ing` ↔ `vp_ing` · `get_b2` ↔ `vp_make_let` · `deduction` ↔ `deduction_past` · `pas_cont` ↔ `pas_other` · `must_have_to` ↔ `supposed_to` · `fut_cont` ↔ `fut_perf` · `have_aux` ↔ `have_got` · `there_it` ↔ `there_it_prep` · `pas_report` ↔ `rep_backshift` · `compound_nouns` ↔ `poss_s` · `pas_two_obj` ↔ `two_obj` · `likely_bound` ↔ `should_expect` · `vp_make_let` ↔ `vp_see_do` · `reciprocal` ↔ `reflexive` · `deduction` ↔ `should_expect` · `part_reduced` ↔ `rel_subj` · `vp_obj_ing` ↔ `vp_obj_to` · `dep_verb` ↔ `noun_prep` · `its_time` ↔ `its_time_past` · `caus_get` ↔ `get_b2` · `vp_meaning` ↔ `vp_need_help` · `deduction_past` ↔ `should_have` · `pas_other` ↔ `pas_perf` · `cmp_modify` ↔ `cmp_modify_b2` · `pas_inf_ing` ↔ `vp_to` · `like_as` ↔ `senses_like` · `deduction` ↔ `modals_cont` · `compound_adj_num` ↔ `poss_time`
+- **B2.2:** `ellipsis` ↔ `one_ones` · `ellipsis` ↔ `vp_reduced` · `pas_inf_ing` ↔ `vp_complex` · `c_inv` ↔ `neg_inversion` · `distancing` ↔ `pas_report` · `fut_perf` ↔ `fut_perf_cont` · `aux_uses` ↔ `ellipsis` · `part_adv` ↔ `part_reduced` · `cleft` ↔ `rel_what`
 
 ### 4.2. Galvenie formu pāri: cik izvēles uzdevumu ir tagad
 
@@ -431,7 +429,7 @@ Saskaitīti izvēles uzdevumi (*mcq*) nosauktajās tēmās, kuros pareizā atbil
 
 ### 4.3. Pārējie pāri
 
-Kartē ir 332 pāri, kuros abām pusēm saturs ir. Tabulā 4.2 saskaitīti 39 formu pāri, kam ir skaidra pazīme vārdos; pārējiem tādas pazīmes nav, un tie nav saskaitīti. Drošākais rādītājs tiem ir 3. sadaļa: ja vienam pāra punktam ir zem 10 uzdevumiem, arī izvēles uzdevumu starp abiem gandrīz noteikti nav.
+Kartē ir 336 pāri, kuros abām pusēm saturs ir. Tabulā 4.2 saskaitīti 39 formu pāri, kam ir skaidra pazīme vārdos; pārējiem tādas pazīmes nav, un tie nav saskaitīti. Drošākais rādītājs tiem ir 3. sadaļa: ja vienam pāra punktam ir zem 10 uzdevumiem, arī izvēles uzdevumu starp abiem gandrīz noteikti nav.
 
 ## 5. Ingas lēmumi un materiāli
 

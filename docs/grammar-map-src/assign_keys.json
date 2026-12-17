@@ -19718,5 +19718,209 @@
 "present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. | ": [
 "stative",
 "read"
+],
+"there_is | A2.1 | mcq | Which sentence is correct? | Is there a cash machine near the station?": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | mcq | Choose the correct option: There ___ two bathrooms in our new flat. | are": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | gap | In my street ___ ___ a good Italian restaurant. | ": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | gap | ___ ___ any milk in the fridge? I want a coffee. | ": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | gap | Sorry, there ___ any free tables right now. (not / be) | ": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | text | Make a yes/no question: There is a gym in your hotel. | ": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | text | Make it negative: There are many shops in my village. | ": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | order | Put the words in order. | are there any good cafés near here": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | order | Put the words in order. | there is a big supermarket next to my office": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | match | Match each question with its answer. | Is there a lift in the hotel? = No, there isn't. Take the stairs. ; Is the lift working today? = No, it isn't. It's broken. ; Are there any towels in the room? = Yes, there are. They're in the bathroom. ; Are the towels clean? = Yes, they are. They're new.": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | mcq | Which sentence has a mistake? | In my town are many old churches.": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | gap | Look! There ___ a spider on your shoulder. (be) | ": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | gap | How many students ___ ___ in your English class now? | ": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | mcq | Choose the correct option: There ___ a lot of snow last winter. | was": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | mcq | Choose the correct option: There ___ some great bands at the festival last summer. | were": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | gap | When I arrived at the party, there ___ only three people there. (be) | ": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | gap | ___ ___ any problems with your hotel room last night? | ": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | text | Make it negative: There was a lot of traffic this morning. | ": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | mcq | Which sentence is correct? | There is a lot of noise in the street.": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | gap | Complete with *there* or *it*: There's a new café on my street. ___ is open until midnight. | ": [
+"there_it",
+"read"
+],
+"there_is | A2.2 | order | Put the words in order. | there were a lot of tourists in the old town": [
+"there_is",
+"read"
+],
+"too_to | B1.1 | mcq | Choose the correct option: The sea is ___ cold to swim in today, so let's go for a walk instead. | too": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | mcq | Choose the correct option: My son is only sixteen, so he isn't ___ to drive yet. | old enough": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | mcq | Which sentence is correct? | This suitcase is too heavy for me to lift.": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | mcq | Which sentence has a mistake? | She isn't enough tall to reach the top shelf.": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | mcq | Choose the correct option: The film was ___ for the children to watch, so we switched it off. | too scary": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | mcq | Choose the correct option: The restaurant was too expensive ___ us to eat there every week. | for": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | Complete with one word in each gap: I'm sorry, I'm ___ busy ___ talk now. Can I call you back in an hour? | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | Write the missing word: Our flat isn't big ___ for a family of five, so we're looking for a new one. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | Lisa is only twelve. She's ___ to go to the concert alone. (not / old / enough) | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | Write the missing word: It's too dark ___ me to read in here. Can you turn on the light? | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | The shop was ___ ___ ___ get into, so we waited outside. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | She's eighty, but she isn't ___ ___ ___ learn new things. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | Are you ___ ___ ___ climb that mountain? It takes eight hours. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | order | Put the words in order. | the water wasn't warm enough to swim in": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | order | Put the words in order. | she was too nervous to say anything at the meeting": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | order | Put the words in order. | this flat is too expensive for us to rent": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | order | Put the words in order. | are you old enough to vote in your country": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | text | Say it another way with *enough*: The ladder is too short to reach the roof. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | text | Say it another way with *too*: I'm not old enough to rent a car. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | text | Join the sentences with *too … to*: It was very windy. We couldn't play tennis. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | match | Match each sentence with what it means. | The bag is too heavy to carry. = I can't carry it. ; The bag is light enough to carry. = I can carry it. ; The bag isn't big enough. = I need a bigger one. ; The bag is too big. = I need a smaller one.": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | There wasn't ___ ___ for everyone in the car, so two of us took the bus. | ": [
+"too_to",
+"read"
+],
+"there_is | A2.1 | order | Put the words in order. | how many hotels are there in your town": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | order | Put the words in order. | there is a supermarket next to my office": [
+"there_is",
+"read"
+],
+"there_is | A2.1 | mcq | Which sentence has a mistake? | In my town have many old churches.": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | gap | When I arrived at the party, there ___ only three people in the room. (be) | ": [
+"there_is",
+"read"
+],
+"there_is | A2.2 | order | Put the words in order. | there were a lot of tourists in the museum": [
+"there_is",
+"read"
+],
+"too_to | B1.1 | text | Say it another way with *enough*: Lisa is too young to go to the concert alone. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | gap | There weren't ___ ___ for everyone, so some of us had to stand. | ": [
+"too_to",
+"read"
+],
+"too_to | B1.1 | match | Match each sentence with what it means. | The bag is too heavy to carry. = I can't carry it. ; The bag is light enough to carry. = I can carry it. ; The bag isn't big enough for my laptop. = My laptop doesn't fit in it. ; The bag is too expensive for me. = I can't buy it.": [
+"too_to",
+"read"
 ]
 }

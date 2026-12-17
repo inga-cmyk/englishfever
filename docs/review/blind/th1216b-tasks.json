@@ -1,0 +1,186 @@
+[
+ {
+  "id": "th1216b-001",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "are",
+   "there",
+   "hotels",
+   "in",
+   "how",
+   "town",
+   "your",
+   "many"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216b-002",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "is",
+   "there",
+   "office",
+   "a",
+   "supermarket",
+   "to",
+   "next",
+   "my"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216b-003",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "Our village has a small cinema.",
+   "There is a nice beach near our hotel.",
+   "In my town have many old churches.",
+   "There are two bakeries in my street."
+  ]
+ },
+ {
+  "id": "th1216b-004",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "How many students ___ ___ in your English class now?",
+  "word_cards": [
+   "is",
+   "are",
+   "it",
+   "there"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216b-005",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "When I arrived at the party, there ___ only three people in the room. (be)",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "th1216b-006",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "in",
+   "were",
+   "museum",
+   "a",
+   "the",
+   "lot",
+   "there",
+   "tourists",
+   "of"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216b-007",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Say it another way with *enough*: Lisa is too young to go to the concert alone.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216b-008",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "There weren't ___ ___ for everyone, so some of us had to stand.",
+  "word_cards": [
+   "too",
+   "very",
+   "chairs",
+   "enough"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "th1216b-009",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "the",
+   "say",
+   "too",
+   "to",
+   "at",
+   "she",
+   "anything",
+   "meeting",
+   "nervous",
+   "was"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216b-010",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "flat",
+   "rent",
+   "for",
+   "expensive",
+   "is",
+   "too",
+   "us",
+   "to",
+   "this"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216b-011",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "to",
+   "country",
+   "vote",
+   "enough",
+   "you",
+   "in",
+   "old",
+   "your",
+   "are"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "th1216b-012",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Join the sentences with *too … to*: It was very windy. We couldn't play tennis.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "th1216b-013",
+  "level": "B1.1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with what it means.",
+  "left": [
+   "The bag is too heavy to carry.",
+   "The bag is light enough to carry.",
+   "The bag isn't big enough for my laptop.",
+   "The bag is too expensive for me."
+  ],
+  "right": [
+   "I can carry it.",
+   "I can't buy it.",
+   "My laptop doesn't fit in it.",
+   "I can't carry it."
+  ]
+ }
+]

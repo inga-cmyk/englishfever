@@ -1,0 +1,1969 @@
+{
+ "th1216-001": {
+  "hash": "d0ecc71c588f20f0",
+  "gate_key": "present_continuous | B1.1 | mcq | Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits? | I'm living in Riga this month.",
+  "src": "built-in",
+  "point": "pc_temp",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm living in Riga this month.",
+   "wrong": [
+    "I live in Riga.",
+    "I lived in Riga.",
+    "I've lived in Riga for years."
+   ]
+  },
+  "item": {
+   "id": "pc-B11-5a-r6",
+   "skill": "cmp_pres",
+   "level": "B1.1",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+   "correct": "I'm living in Riga this month.",
+   "wrong": [
+    "I live in Riga.",
+    "I lived in Riga.",
+    "I've lived in Riga for years."
+   ],
+   "why": "Only for now, not your real home: *I'm living in Riga this month.* *I live in Riga* would mean Riga is your home.",
+   "wrong_why": [],
+   "why_lv": "Tikai pagaidām, ne tavas īstās mājas: *I'm living in Riga this month.* *I live in Riga* nozīmētu, ka Rīga ir tavas mājas.",
+   "wrong_why_lv": [],
+   "moved_from": "present_continuous",
+   "d": 3.8,
+   "scaffold": 0,
+   "err": [],
+   "role": "check",
+   "point": "pc_temp",
+   "src": "built-in"
+  }
+ },
+ "th1216-002": {
+  "hash": "bef461921f743b55",
+  "gate_key": "future | A2.2 | mcq | Look at those dark clouds! Which sentence fits? | It's going to rain.",
+  "src": "built-in",
+  "point": "will_going",
+  "key": {
+   "kind": "mcq",
+   "correct": "It's going to rain.",
+   "wrong": [
+    "It rains a lot here.",
+    "It rained last night.",
+    "It will rain next May."
+   ]
+  },
+  "item": {
+   "id": "fu-A22-5a-r4",
+   "skill": "future",
+   "level": "A2.2",
+   "bloom": 5,
+   "kind": "mcq",
+   "q": "Look at those dark clouds! Which sentence fits?",
+   "correct": "It's going to rain.",
+   "wrong": [
+    "It rains a lot here.",
+    "It rained last night.",
+    "It will rain next May."
+   ],
+   "why": "You can see the clouds now, so you know what will happen: *It's going to rain.*",
+   "wrong_why": [],
+   "why_lv": "Mākoņus tu redzi tagad, tāpēc zini, kas notiks: *It's going to rain.*",
+   "wrong_why_lv": [],
+   "d": 2.8,
+   "scaffold": 0,
+   "err": [
+    "FUTURE",
+    "TIME-CLAUSE"
+   ],
+   "role": "check",
+   "point": "will_going",
+   "src": "built-in"
+  }
+ },
+ "th1216-003": {
+  "hash": "e57e420271adf01e",
+  "gate_key": "present_continuous_passive | B1.2 | gap | I'm still waiting for an answer. At the moment my visa application ___ checked. | ",
+  "src": "b1-passives-1.csv:92",
+  "point": "pas_cont",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "is being"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1761",
+   "skill": "present_continuous_passive",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I'm still waiting for an answer. At the moment my visa application ___ checked.",
+   "why": "Present Continuous passive: *am / is / are being* + 3. form: the work is in progress now.",
+   "why_lv": "Ciešamā kārta, Present Continuous: *am / is / are being* + 3. forma: darbs norit tagad.",
+   "answers": [
+    [
+     "is being"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "is being",
+    "has been",
+    "was"
+   ],
+   "role": "check",
+   "point": "pas_cont",
+   "src": "b1-passives-1.csv:92"
+  }
+ },
+ "th1216-004": {
+  "hash": "50d72c8e29361864",
+  "gate_key": "present_simple | B1.1 | gap | I need a train ticket to Riga. How much ___ it ___? (cost) | ",
+  "src": "b1-tenses-1.csv:24",
+  "point": "ps_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "does",
+     "will",
+     "would"
+    ],
+    [
+     "cost"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-1868",
+   "skill": "present_simple",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I need a train ticket to Riga. How much ___ it ___? (cost)",
+   "why": "Habits, facts and timetables: Present Simple.",
+   "why_lv": "Ieradumi, fakti un saraksti: Present Simple.",
+   "answers": [
+    [
+     "does",
+     "will",
+     "would"
+    ],
+    [
+     "cost"
+    ]
+   ],
+   "hints": [],
+   "practice_only": true,
+   "role": "learn",
+   "point": "ps_form",
+   "src": "b1-tenses-1.csv:24"
+  }
+ },
+ "th1216-005": {
+  "hash": "6d8f79da4b3a3a00",
+  "gate_key": "present_simple | A2.2 | text | Correct the mistake: Sorry, I am not understanding the question. | ",
+  "src": "correct-mistake-1.csv:7",
+  "point": "stative",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Sorry, I don't understand the question.",
+     "Sorry, I do not understand the question.",
+     "Sorry, I can't understand the question.",
+     "Sorry, I didn't understand the question."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2740",
+   "skill": "cmp_pres",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: Sorry, I am not understanding the question.",
+   "why": "*understand* is a state verb: it stays simple, *I don't understand*.",
+   "why_lv": "*understand* ir stāvokļa darbības vārds: tas paliek vienkāršajā formā, *I don't understand.*",
+   "answer_notes": [
+    [
+     "Sorry, I can't understand the question.",
+     "Also correct: *can't understand* says you are not able to understand it. *understand* is a state verb, so never *am understanding*.",
+     null
+    ]
+   ],
+   "answers": [
+    [
+     "Sorry, I don't understand the question.",
+     "Sorry, I do not understand the question.",
+     "Sorry, I can't understand the question.",
+     "Sorry, I didn't understand the question."
+    ]
+   ],
+   "hints": [],
+   "err": [
+    "STATE-ING"
+   ],
+   "moved_from": "present_simple",
+   "role": "use",
+   "point": "stative",
+   "src": "correct-mistake-1.csv:7"
+  }
+ },
+ "th1216-006": {
+  "hash": "67189f30a8d2cb08",
+  "gate_key": "used_to | A2.2 | mcq | Which sentence is correct? | I no longer eat meat.",
+  "src": "gap-points-a2-1.csv:77",
+  "point": "no_longer",
+  "key": {
+   "kind": "mcq",
+   "correct": "I no longer eat meat.",
+   "wrong": [
+    "I don't eat meat no more.",
+    "I no more eat meat.",
+    "I don't any more eat meat."
+   ]
+  },
+  "item": {
+   "id": "c-3015",
+   "skill": "used_to",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "*no longer* goes before the verb: *I no longer eat meat.* *any more* goes at the end, after *don't*: *I don't eat meat any more.*",
+   "why_lv": "*no longer* liek pirms darbības vārda: *I no longer eat meat.* *any more* liek beigās, aiz *don't*: *I don't eat meat any more.*",
+   "correct": "I no longer eat meat.",
+   "wrong": [
+    "I don't eat meat no more.",
+    "I no more eat meat.",
+    "I don't any more eat meat."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "no_longer",
+   "src": "gap-points-a2-1.csv:77"
+  }
+ },
+ "th1216-007": {
+  "hash": "40e934eaa92f6d4c",
+  "gate_key": "present_continuous | B1.2 | match | Match each beginning with its ending. | My cat = is always sleeping on my keyboard. ; Our manager = is constantly changing the meeting times. ; My cousins = are forever borrowing my phone charger. ; The neighbours' dogs = are always barking at the postman.",
+  "src": "gap-points-b12-1.csv:26",
+  "point": "pc_always",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "My cat",
+     "is always sleeping on my keyboard."
+    ],
+    [
+     "Our manager",
+     "is constantly changing the meeting times."
+    ],
+    [
+     "My cousins",
+     "are forever borrowing my phone charger."
+    ],
+    [
+     "The neighbours' dogs",
+     "are always barking at the postman."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3240",
+   "skill": "present_continuous",
+   "level": "B1.2",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each beginning with its ending.",
+   "why": "*always / constantly / forever* + verb-ing complains about something that happens too often.",
+   "why_lv": "*always / constantly / forever* + darbības vārds ar *-ing* izsaka īgnumu par to, kas notiek pārāk bieži.",
+   "pairs": [
+    [
+     "My cat",
+     "is always sleeping on my keyboard."
+    ],
+    [
+     "Our manager",
+     "is constantly changing the meeting times."
+    ],
+    [
+     "My cousins",
+     "are forever borrowing my phone charger."
+    ],
+    [
+     "The neighbours' dogs",
+     "are always barking at the postman."
+    ]
+   ],
+   "role": "learn",
+   "point": "pc_always",
+   "src": "gap-points-b12-1.csv:26"
+  }
+ },
+ "th1216-008": {
+  "hash": "5fde4a357a7e2b5d",
+  "gate_key": "there_is | A2.1 | mcq | Which sentence is correct? | Is there a cash machine near the station?",
+  "src": "there-too-1.csv:2",
+  "point": "there_is",
+  "key": {
+   "kind": "mcq",
+   "correct": "Is there a cash machine near the station?",
+   "wrong": [
+    "Are there a cash machine near the station?",
+    "Is near the station a cash machine?",
+    "Has a cash machine near the station?"
+   ]
+  },
+  "item": {
+   "id": "c-3822",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "Question: *Is there* + one thing, *Are there* + two or more.",
+   "why_lv": "Jautājums: *Is there* + viena lieta, *Are there* + divas vai vairāk.",
+   "correct": "Is there a cash machine near the station?",
+   "wrong": [
+    "Are there a cash machine near the station?",
+    "Is near the station a cash machine?",
+    "Has a cash machine near the station?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:2"
+  }
+ },
+ "th1216-009": {
+  "hash": "b7266cc2b3cc2263",
+  "gate_key": "there_is | A2.1 | mcq | Choose the correct option: There ___ two bathrooms in our new flat. | are",
+  "src": "there-too-1.csv:3",
+  "point": "there_is",
+  "key": {
+   "kind": "mcq",
+   "correct": "are",
+   "wrong": [
+    "is",
+    "has"
+   ]
+  },
+  "item": {
+   "id": "c-3823",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: There ___ two bathrooms in our new flat.",
+   "why": "*two bathrooms*: two things, so *there are*.",
+   "why_lv": "*two bathrooms*: divas lietas, tātad *there are*.",
+   "correct": "are",
+   "wrong": [
+    "is",
+    "has"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:3"
+  }
+ },
+ "th1216-010": {
+  "hash": "79e4f759363d8f64",
+  "gate_key": "there_is | A2.1 | gap | In my street ___ ___ a good Italian restaurant. | ",
+  "src": "there-too-1.csv:4",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "there"
+    ],
+    [
+     "is"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3824",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "In my street ___ ___ a good Italian restaurant.",
+   "why": "To say that something is in a place, start with *There is / There are*, not *In my town is* or *have*.",
+   "why_lv": "Lai pateiktu, ka kaut kas kaut kur ir, sāc ar *There is / There are.* Tulkojot burtiski \"Manā pilsētā ir…\", gribas *In my town is* vai *have*.",
+   "answers": [
+    [
+     "there"
+    ],
+    [
+     "is"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "there",
+    "is",
+    "are",
+    "have"
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:4"
+  }
+ },
+ "th1216-011": {
+  "hash": "e11ad4d6a48ffbd0",
+  "gate_key": "there_is | A2.1 | gap | ___ ___ any milk in the fridge? I want a coffee. | ",
+  "src": "there-too-1.csv:5",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Is"
+    ],
+    [
+     "there"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3825",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ ___ any milk in the fridge? I want a coffee.",
+   "why": "*milk* is one mass, not two or more things: *Is there any milk?*",
+   "why_lv": "*milk* nav skaitāms (nav divas vai vairāk lietas): *Is there any milk?*",
+   "answers": [
+    [
+     "Is"
+    ],
+    [
+     "there"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "Is",
+    "there",
+    "Are",
+    "it"
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:5"
+  }
+ },
+ "th1216-012": {
+  "hash": "a1700fef1687ead5",
+  "gate_key": "there_is | A2.1 | gap | Sorry, there ___ any free tables right now. (not / be) | ",
+  "src": "there-too-1.csv:6",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "aren't",
+     "are not"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3826",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Sorry, there ___ any free tables right now. (not / be)",
+   "why": "*tables*: two or more, so *there aren't* (*are not*).",
+   "why_lv": "*tables*: vairākas lietas, tātad *there aren't* (*are not*).",
+   "answers": [
+    [
+     "aren't",
+     "are not"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:6"
+  }
+ },
+ "th1216-013": {
+  "hash": "38610d9fc43a8268",
+  "gate_key": "there_is | A2.1 | text | Make a yes/no question: There is a gym in your hotel. | ",
+  "src": "there-too-1.csv:7",
+  "point": "there_is",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Is there a gym in your hotel?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3827",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a yes/no question: There is a gym in your hotel.",
+   "why": "Question: *Is there* + one thing, *Are there* + two or more.",
+   "why_lv": "Jautājums: *Is there* + viena lieta, *Are there* + divas vai vairāk.",
+   "answers": [
+    [
+     "Is there a gym in your hotel?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:7"
+  }
+ },
+ "th1216-014": {
+  "hash": "5cbd8f7e710faac5",
+  "gate_key": "there_is | A2.1 | text | Make it negative: There are many shops in my village. | ",
+  "src": "there-too-1.csv:8",
+  "point": "there_is",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "There aren't many shops in my village.",
+     "There are not many shops in my village."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3828",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make it negative: There are many shops in my village.",
+   "why": "Negative: *there aren't* (*are not*) + two or more things.",
+   "why_lv": "Noliegums: *there aren't* (*are not*) + vairākas lietas.",
+   "answers": [
+    [
+     "There aren't many shops in my village.",
+     "There are not many shops in my village."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:8"
+  }
+ },
+ "th1216-015": {
+  "hash": "5263b8c24b6f8153",
+  "gate_key": "there_is | A2.1 | order | Put the words in order. | how many hotels are there in your town",
+  "src": "there-too-1.csv:9",
+  "point": "there_is",
+  "key": {
+   "kind": "order",
+   "sentence": "how many hotels are there in your town",
+   "also": []
+  },
+  "item": {
+   "id": "c-3829",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Question: *Is there* + one thing, *Are there* + two or more.",
+   "why_lv": "Jautājums: *Is there* + viena lieta, *Are there* + divas vai vairāk.",
+   "sentence": "how many hotels are there in your town",
+   "answers": [
+    [
+     "how many hotels are there in your town"
+    ]
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:9"
+  }
+ },
+ "th1216-016": {
+  "hash": "aa292cc24626ce2c",
+  "gate_key": "there_is | A2.1 | order | Put the words in order. | there is a big supermarket next to my office",
+  "src": "there-too-1.csv:10",
+  "point": "there_is",
+  "key": {
+   "kind": "order",
+   "sentence": "there is a big supermarket next to my office",
+   "also": [
+    "next to my office there is a big supermarket"
+   ]
+  },
+  "item": {
+   "id": "c-3830",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "To say that something is in a place, start with *There is / There are*, not *In my town is* or *have*.",
+   "why_lv": "Lai pateiktu, ka kaut kas kaut kur ir, sāc ar *There is / There are.* Tulkojot burtiski \"Manā pilsētā ir…\", gribas *In my town is* vai *have*.",
+   "sentence": "there is a big supermarket next to my office",
+   "answers": [
+    [
+     "there is a big supermarket next to my office",
+     "next to my office there is a big supermarket"
+    ]
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:10"
+  }
+ },
+ "th1216-017": {
+  "hash": "6b80b3032d1af51d",
+  "gate_key": "there_is | A2.1 | match | Match each question with its answer. | Is there a lift in the hotel? = No, there isn't. Take the stairs. ; Is the lift working today? = No, it isn't. It's broken. ; Are there any towels in the room? = Yes, there are. They're in the bathroom. ; Are the towels clean? = Yes, they are. They're new.",
+  "src": "there-too-1.csv:11",
+  "point": "there_is",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "Is there a lift in the hotel?",
+     "No, there isn't. Take the stairs."
+    ],
+    [
+     "Is the lift working today?",
+     "No, it isn't. It's broken."
+    ],
+    [
+     "Are there any towels in the room?",
+     "Yes, there are. They're in the bathroom."
+    ],
+    [
+     "Are the towels clean?",
+     "Yes, they are. They're new."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3831",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each question with its answer.",
+   "why": "*Is there…?* asks if something exists: *Yes, there is. / No, there isn't.* *Is the lift…?* asks about a thing we know: *Yes, it is. / No, it isn't.*",
+   "why_lv": "*Is there*…? jautā, vai kaut kas ir: *Yes, there is.* / No, *there isn't*. *Is the lift*…? jautā par zināmu lietu: *Yes, it is.* / No, *it isn't*.",
+   "pairs": [
+    [
+     "Is there a lift in the hotel?",
+     "No, there isn't. Take the stairs."
+    ],
+    [
+     "Is the lift working today?",
+     "No, it isn't. It's broken."
+    ],
+    [
+     "Are there any towels in the room?",
+     "Yes, there are. They're in the bathroom."
+    ],
+    [
+     "Are the towels clean?",
+     "Yes, they are. They're new."
+    ]
+   ],
+   "role": "learn",
+   "point": "there_is",
+   "src": "there-too-1.csv:11"
+  }
+ },
+ "th1216-018": {
+  "hash": "d908ffc1b58629d1",
+  "gate_key": "there_is | A2.1 | mcq | Which sentence has a mistake? | In my town are many old churches.",
+  "src": "there-too-1.csv:12",
+  "point": "there_is",
+  "key": {
+   "kind": "mcq",
+   "correct": "In my town are many old churches.",
+   "wrong": [
+    "There is a nice beach near our hotel.",
+    "There are two bakeries in my street.",
+    "Our village has a small cinema."
+   ]
+  },
+  "item": {
+   "id": "c-3832",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "To say that something is in a place, start with *There is / There are*, not *In my town is* or *have*.",
+   "why_lv": "Lai pateiktu, ka kaut kas kaut kur ir, sāc ar *There is / There are.* Tulkojot burtiski \"Manā pilsētā ir…\", gribas *In my town is* vai *have*.",
+   "correct": "In my town are many old churches.",
+   "wrong": [
+    "There is a nice beach near our hotel.",
+    "There are two bakeries in my street.",
+    "Our village has a small cinema."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:12"
+  }
+ },
+ "th1216-019": {
+  "hash": "a9420c1307b1e426",
+  "gate_key": "there_is | A2.1 | gap | Look! There ___ a spider on your shoulder. (be) | ",
+  "src": "there-too-1.csv:13",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "is",
+     "'s"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3833",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Look! There ___ a spider on your shoulder. (be)",
+   "why": "*a spider*: one thing, so *there is* (*there's*).",
+   "why_lv": "*a spider*: viena lieta, tātad *there is* (*there's*).",
+   "answers": [
+    [
+     "is",
+     "'s"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:13"
+  }
+ },
+ "th1216-020": {
+  "hash": "8a0b84ad0b768d8f",
+  "gate_key": "there_is | A2.1 | gap | How many students ___ ___ in your English class now? | ",
+  "src": "there-too-1.csv:14",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are"
+    ],
+    [
+     "there"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3834",
+   "skill": "there_is",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "How many students ___ ___ in your English class now?",
+   "why": "A question with *How many* + two or more: *How many … are there?*",
+   "why_lv": "Jautājums ar *How many* + vairākas lietas: *How many* … *are there*?",
+   "answers": [
+    [
+     "are"
+    ],
+    [
+     "there"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:14"
+  }
+ },
+ "th1216-021": {
+  "hash": "d0b0d482c892ea47",
+  "gate_key": "there_is | A2.2 | mcq | Choose the correct option: There ___ a lot of snow last winter. | was",
+  "src": "there-too-1.csv:15",
+  "point": "there_is",
+  "key": {
+   "kind": "mcq",
+   "correct": "was",
+   "wrong": [
+    "were",
+    "had",
+    "is"
+   ]
+  },
+  "item": {
+   "id": "c-3835",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: There ___ a lot of snow last winter.",
+   "why": "In the past: *there was* + one thing or a mass (*snow, traffic*), *there were* + two or more.",
+   "why_lv": "Pagātnē: *there was* + viena lieta vai neskaitāms (*snow, traffic*), *there were* + vairākas lietas.",
+   "correct": "was",
+   "wrong": [
+    "were",
+    "had",
+    "is"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:15"
+  }
+ },
+ "th1216-022": {
+  "hash": "aff7fae3dc814e40",
+  "gate_key": "there_is | A2.2 | mcq | Choose the correct option: There ___ some great bands at the festival last summer. | were",
+  "src": "there-too-1.csv:16",
+  "point": "there_is",
+  "key": {
+   "kind": "mcq",
+   "correct": "were",
+   "wrong": [
+    "was",
+    "had",
+    "are"
+   ]
+  },
+  "item": {
+   "id": "c-3836",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: There ___ some great bands at the festival last summer.",
+   "why": "In the past: *there was* + one thing or a mass (*snow, traffic*), *there were* + two or more.",
+   "why_lv": "Pagātnē: *there was* + viena lieta vai neskaitāms (*snow, traffic*), *there were* + vairākas lietas.",
+   "correct": "were",
+   "wrong": [
+    "was",
+    "had",
+    "are"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:16"
+  }
+ },
+ "th1216-023": {
+  "hash": "fdad8269a30dba24",
+  "gate_key": "there_is | A2.2 | gap | When I arrived at the party, there ___ only three people there. (be) | ",
+  "src": "there-too-1.csv:17",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "were"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3837",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "When I arrived at the party, there ___ only three people there. (be)",
+   "why": "In the past: *there was* + one thing or a mass (*snow, traffic*), *there were* + two or more.",
+   "why_lv": "Pagātnē: *there was* + viena lieta vai neskaitāms (*snow, traffic*), *there were* + vairākas lietas.",
+   "answers": [
+    [
+     "were"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:17"
+  }
+ },
+ "th1216-024": {
+  "hash": "e0e8d87ee731954a",
+  "gate_key": "there_is | A2.2 | gap | ___ ___ any problems with your hotel room last night? | ",
+  "src": "there-too-1.csv:18",
+  "point": "there_is",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Were"
+    ],
+    [
+     "there"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3838",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ ___ any problems with your hotel room last night?",
+   "why": "In the past: *there was* + one thing or a mass (*snow, traffic*), *there were* + two or more.",
+   "why_lv": "Pagātnē: *there was* + viena lieta vai neskaitāms (*snow, traffic*), *there were* + vairākas lietas.",
+   "answers": [
+    [
+     "Were"
+    ],
+    [
+     "there"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "Were",
+    "there",
+    "Was",
+    "it"
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:18"
+  }
+ },
+ "th1216-025": {
+  "hash": "8e9623daa628bad4",
+  "gate_key": "there_is | A2.2 | text | Make it negative: There was a lot of traffic this morning. | ",
+  "src": "there-too-1.csv:19",
+  "point": "there_is",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "There wasn't a lot of traffic this morning.",
+     "There was not a lot of traffic this morning.",
+     "There wasn't much traffic this morning.",
+     "There was not much traffic this morning.",
+     "This morning there wasn't a lot of traffic.",
+     "This morning there was not a lot of traffic.",
+     "This morning there wasn't much traffic.",
+     "This morning there was not much traffic."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3839",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make it negative: There was a lot of traffic this morning.",
+   "why": "Negative in the past: *there wasn't* (*was not*). *traffic* is a mass: *was*, not *were*.",
+   "why_lv": "Noliegums pagātnē: *there wasn't* (*was not*). *traffic* nav skaitāms: *was*, nevis *were*.",
+   "answers": [
+    [
+     "There wasn't a lot of traffic this morning.",
+     "There was not a lot of traffic this morning.",
+     "There wasn't much traffic this morning.",
+     "There was not much traffic this morning.",
+     "This morning there wasn't a lot of traffic.",
+     "This morning there was not a lot of traffic.",
+     "This morning there wasn't much traffic.",
+     "This morning there was not much traffic."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_is",
+   "src": "there-too-1.csv:19"
+  }
+ },
+ "th1216-026": {
+  "hash": "22c45545ff259ed2",
+  "gate_key": "there_is | A2.2 | mcq | Which sentence is correct? | There is a lot of noise in the street.",
+  "src": "there-too-1.csv:20",
+  "point": "there_is",
+  "key": {
+   "kind": "mcq",
+   "correct": "There is a lot of noise in the street.",
+   "wrong": [
+    "There are a lot of noise in the street.",
+    "Is a lot of noise in the street.",
+    "There have a lot of noise in the street."
+   ]
+  },
+  "item": {
+   "id": "c-3840",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "*noise* is a mass, not two or more things: *there is a lot of noise*.",
+   "why_lv": "*noise* nav skaitāms: *there is a lot of noise*.",
+   "correct": "There is a lot of noise in the street.",
+   "wrong": [
+    "There are a lot of noise in the street.",
+    "Is a lot of noise in the street.",
+    "There have a lot of noise in the street."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:20"
+  }
+ },
+ "th1216-027": {
+  "hash": "73720118ae4931b1",
+  "gate_key": "there_is | A2.2 | gap | Complete with *there* or *it*: There's a new café on my street. ___ is open until midnight. | ",
+  "src": "there-too-1.csv:21",
+  "point": "there_it",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "It"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3841",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *there* or *it*: There's a new café on my street. ___ is open until midnight.",
+   "why": "*There is* says that something exists. Then we talk about the same café with *it*.",
+   "why_lv": "*There is* pasaka, ka kaut kas ir. Par to pašu kafejnīcu tālāk runā ar *it*.",
+   "answers": [
+    [
+     "It"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "there_it",
+   "src": "there-too-1.csv:21"
+  }
+ },
+ "th1216-028": {
+  "hash": "96ba726687d84ffd",
+  "gate_key": "there_is | A2.2 | order | Put the words in order. | there were a lot of tourists in the old town",
+  "src": "there-too-1.csv:22",
+  "point": "there_is",
+  "key": {
+   "kind": "order",
+   "sentence": "there were a lot of tourists in the old town",
+   "also": [
+    "in the old town there were a lot of tourists"
+   ]
+  },
+  "item": {
+   "id": "c-3842",
+   "skill": "there_is",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "In the past: *there was* + one thing or a mass (*snow, traffic*), *there were* + two or more.",
+   "why_lv": "Pagātnē: *there was* + viena lieta vai neskaitāms (*snow, traffic*), *there were* + vairākas lietas.",
+   "sentence": "there were a lot of tourists in the old town",
+   "answers": [
+    [
+     "there were a lot of tourists in the old town",
+     "in the old town there were a lot of tourists"
+    ]
+   ],
+   "role": "check",
+   "point": "there_is",
+   "src": "there-too-1.csv:22"
+  }
+ },
+ "th1216-029": {
+  "hash": "f44a01d69c3ddff3",
+  "gate_key": "too_to | B1.1 | mcq | Choose the correct option: The sea is ___ cold to swim in today, so let's go for a walk instead. | too",
+  "src": "there-too-1.csv:23",
+  "point": "too_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "too",
+   "wrong": [
+    "enough",
+    "too much"
+   ]
+  },
+  "item": {
+   "id": "c-3843",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The sea is ___ cold to swim in today, so let's go for a walk instead.",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "correct": "too",
+   "wrong": [
+    "enough",
+    "too much"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:23"
+  }
+ },
+ "th1216-030": {
+  "hash": "ca986b29866534cd",
+  "gate_key": "too_to | B1.1 | mcq | Choose the correct option: My son is only sixteen, so he isn't ___ to drive yet. | old enough",
+  "src": "there-too-1.csv:24",
+  "point": "too_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "old enough",
+   "wrong": [
+    "enough old",
+    "so old"
+   ]
+  },
+  "item": {
+   "id": "c-3844",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: My son is only sixteen, so he isn't ___ to drive yet.",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*.",
+   "correct": "old enough",
+   "wrong": [
+    "enough old",
+    "so old"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:24"
+  }
+ },
+ "th1216-031": {
+  "hash": "a6eb37600c27c0d9",
+  "gate_key": "too_to | B1.1 | mcq | Which sentence is correct? | This suitcase is too heavy for me to lift.",
+  "src": "there-too-1.csv:25",
+  "point": "too_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "This suitcase is too heavy for me to lift.",
+   "wrong": [
+    "This suitcase is too heavy for me lift.",
+    "This suitcase is too heavy that I can lift it.",
+    "This suitcase is too much heavy for me to lift."
+   ]
+  },
+  "item": {
+   "id": "c-3845",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "A person goes before *to* with *for*: *too heavy for me to lift*.",
+   "why_lv": "Cilvēku pievieno ar *for*: *too heavy for me to lift*.",
+   "correct": "This suitcase is too heavy for me to lift.",
+   "wrong": [
+    "This suitcase is too heavy for me lift.",
+    "This suitcase is too heavy that I can lift it.",
+    "This suitcase is too much heavy for me to lift."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:25"
+  }
+ },
+ "th1216-032": {
+  "hash": "91b2963ba23e82d8",
+  "gate_key": "too_to | B1.1 | mcq | Which sentence has a mistake? | She isn't enough tall to reach the top shelf.",
+  "src": "there-too-1.csv:26",
+  "point": "too_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "She isn't enough tall to reach the top shelf.",
+   "wrong": [
+    "He's too young to watch this film alone.",
+    "We were too tired to cook dinner last night.",
+    "They're rich enough to buy a second house."
+   ]
+  },
+  "item": {
+   "id": "c-3846",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*.",
+   "correct": "She isn't enough tall to reach the top shelf.",
+   "wrong": [
+    "He's too young to watch this film alone.",
+    "We were too tired to cook dinner last night.",
+    "They're rich enough to buy a second house."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:26"
+  }
+ },
+ "th1216-033": {
+  "hash": "8b0db2e5e02d4902",
+  "gate_key": "too_to | B1.1 | mcq | Choose the correct option: The film was ___ for the children to watch, so we switched it off. | too scary",
+  "src": "there-too-1.csv:27",
+  "point": "too_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "too scary",
+   "wrong": [
+    "enough scary",
+    "too much scary"
+   ]
+  },
+  "item": {
+   "id": "c-3847",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The film was ___ for the children to watch, so we switched it off.",
+   "why": "*too* + adjective: *too scary*. Not *too much* before an adjective, and *enough* goes after it.",
+   "why_lv": "*too* + īpašības vārds: *too scary*. Pirms īpašības vārda nav *too much*, un *enough* ir aiz tā.",
+   "correct": "too scary",
+   "wrong": [
+    "enough scary",
+    "too much scary"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:27"
+  }
+ },
+ "th1216-034": {
+  "hash": "6deabeab05b896bf",
+  "gate_key": "too_to | B1.1 | mcq | Choose the correct option: The restaurant was too expensive ___ us to eat there every week. | for",
+  "src": "there-too-1.csv:28",
+  "point": "too_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "for",
+   "wrong": [
+    "to",
+    "that"
+   ]
+  },
+  "item": {
+   "id": "c-3848",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The restaurant was too expensive ___ us to eat there every week.",
+   "why": "A person goes before *to* with *for*: *too expensive for us to eat there*.",
+   "why_lv": "Cilvēku pievieno ar *for*: *too expensive for us to eat there*.",
+   "correct": "for",
+   "wrong": [
+    "to",
+    "that"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:28"
+  }
+ },
+ "th1216-035": {
+  "hash": "99b062f7b172e08c",
+  "gate_key": "too_to | B1.1 | gap | Complete with one word in each gap: I'm sorry, I'm ___ busy ___ talk now. Can I call you back in an hour? | ",
+  "src": "there-too-1.csv:29",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "too"
+    ],
+    [
+     "to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3849",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word in each gap: I'm sorry, I'm ___ busy ___ talk now. Can I call you back in an hour?",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "answers": [
+    [
+     "too"
+    ],
+    [
+     "to"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:29"
+  }
+ },
+ "th1216-036": {
+  "hash": "6845b6e164e65e1c",
+  "gate_key": "too_to | B1.1 | gap | Write the missing word: Our flat isn't big ___ for a family of five, so we're looking for a new one. | ",
+  "src": "there-too-1.csv:30",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "enough"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3850",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write the missing word: Our flat isn't big ___ for a family of five, so we're looking for a new one.",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*.",
+   "answers": [
+    [
+     "enough"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:30"
+  }
+ },
+ "th1216-037": {
+  "hash": "0e2f1902b1bc37d5",
+  "gate_key": "too_to | B1.1 | gap | Lisa is only twelve. She's ___ to go to the concert alone. (not / old / enough) | ",
+  "src": "there-too-1.csv:31",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "not old enough"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3851",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Lisa is only twelve. She's ___ to go to the concert alone. (not / old / enough)",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*.",
+   "answers": [
+    [
+     "not old enough"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:31"
+  }
+ },
+ "th1216-038": {
+  "hash": "34cefe5fbd2d22b3",
+  "gate_key": "too_to | B1.1 | gap | Write the missing word: It's too dark ___ me to read in here. Can you turn on the light? | ",
+  "src": "there-too-1.csv:32",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "for"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3852",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Write the missing word: It's too dark ___ me to read in here. Can you turn on the light?",
+   "why": "A person goes before *to* with *for*: *too dark for me to read*.",
+   "why_lv": "Cilvēku pievieno ar *for*: *too dark for me to read*.",
+   "answers": [
+    [
+     "for"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:32"
+  }
+ },
+ "th1216-039": {
+  "hash": "521d6c409d258324",
+  "gate_key": "too_to | B1.1 | gap | The shop was ___ ___ ___ get into, so we waited outside. | ",
+  "src": "there-too-1.csv:33",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "too"
+    ],
+    [
+     "crowded"
+    ],
+    [
+     "to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3853",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "The shop was ___ ___ ___ get into, so we waited outside.",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "answers": [
+    [
+     "too"
+    ],
+    [
+     "crowded"
+    ],
+    [
+     "to"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "too",
+    "crowded",
+    "to",
+    "enough",
+    "for"
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:33"
+  }
+ },
+ "th1216-040": {
+  "hash": "06c34c9aea79bc16",
+  "gate_key": "too_to | B1.1 | gap | She's eighty, but she isn't ___ ___ ___ learn new things. | ",
+  "src": "there-too-1.csv:34",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "too"
+    ],
+    [
+     "old"
+    ],
+    [
+     "to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3854",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "She's eighty, but she isn't ___ ___ ___ learn new things.",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "answers": [
+    [
+     "too"
+    ],
+    [
+     "old"
+    ],
+    [
+     "to"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "too",
+    "old",
+    "to",
+    "enough",
+    "for"
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:34"
+  }
+ },
+ "th1216-041": {
+  "hash": "8891dbb55cc70bc7",
+  "gate_key": "too_to | B1.1 | gap | Are you ___ ___ ___ climb that mountain? It takes eight hours. | ",
+  "src": "there-too-1.csv:35",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "fit"
+    ],
+    [
+     "enough"
+    ],
+    [
+     "to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3855",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Are you ___ ___ ___ climb that mountain? It takes eight hours.",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*.",
+   "answers": [
+    [
+     "fit"
+    ],
+    [
+     "enough"
+    ],
+    [
+     "to"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "fit",
+    "enough",
+    "to",
+    "too",
+    "for"
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:35"
+  }
+ },
+ "th1216-042": {
+  "hash": "3ff970e3b6356065",
+  "gate_key": "too_to | B1.1 | gap | There wasn't ___ ___ for everyone in the car, so two of us took the bus. | ",
+  "src": "there-too-1.csv:36",
+  "point": "too_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "enough"
+    ],
+    [
+     "space"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3856",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "There wasn't ___ ___ for everyone in the car, so two of us took the bus.",
+   "why": "*enough* comes before a thing: *enough space*, *enough money*.",
+   "why_lv": "*enough* ir pirms lietas: *enough space, enough money*.",
+   "answers": [
+    [
+     "enough"
+    ],
+    [
+     "space"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "enough",
+    "space",
+    "too",
+    "very"
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:36"
+  }
+ },
+ "th1216-043": {
+  "hash": "08441dacd8009e47",
+  "gate_key": "too_to | B1.1 | order | Put the words in order. | the water wasn't warm enough to swim in",
+  "src": "there-too-1.csv:37",
+  "point": "too_to",
+  "key": {
+   "kind": "order",
+   "sentence": "the water wasn't warm enough to swim in",
+   "also": []
+  },
+  "item": {
+   "id": "c-3857",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*.",
+   "sentence": "the water wasn't warm enough to swim in",
+   "answers": [
+    [
+     "the water wasn't warm enough to swim in"
+    ]
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:37"
+  }
+ },
+ "th1216-044": {
+  "hash": "4e698b4f28d8d953",
+  "gate_key": "too_to | B1.1 | order | Put the words in order. | she was too nervous to say anything at the meeting",
+  "src": "there-too-1.csv:38",
+  "point": "too_to",
+  "key": {
+   "kind": "order",
+   "sentence": "she was too nervous to say anything at the meeting",
+   "also": [
+    "at the meeting she was too nervous to say anything"
+   ]
+  },
+  "item": {
+   "id": "c-3858",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "sentence": "she was too nervous to say anything at the meeting",
+   "answers": [
+    [
+     "she was too nervous to say anything at the meeting",
+     "at the meeting she was too nervous to say anything"
+    ]
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:38"
+  }
+ },
+ "th1216-045": {
+  "hash": "c1fbf6f90109a885",
+  "gate_key": "too_to | B1.1 | order | Put the words in order. | this flat is too expensive for us to rent",
+  "src": "there-too-1.csv:39",
+  "point": "too_to",
+  "key": {
+   "kind": "order",
+   "sentence": "this flat is too expensive for us to rent",
+   "also": []
+  },
+  "item": {
+   "id": "c-3859",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "A person goes before *to* with *for*: *too expensive for us to rent*.",
+   "why_lv": "Cilvēku pievieno ar *for*: *too expensive for us to rent*.",
+   "sentence": "this flat is too expensive for us to rent",
+   "answers": [
+    [
+     "this flat is too expensive for us to rent"
+    ]
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:39"
+  }
+ },
+ "th1216-046": {
+  "hash": "549742d6e77ace76",
+  "gate_key": "too_to | B1.1 | order | Put the words in order. | are you old enough to vote in your country",
+  "src": "there-too-1.csv:40",
+  "point": "too_to",
+  "key": {
+   "kind": "order",
+   "sentence": "are you old enough to vote in your country",
+   "also": [
+    "in your country are you old enough to vote",
+    "you are old enough to vote in your country",
+    "in your country you are old enough to vote"
+   ]
+  },
+  "item": {
+   "id": "c-3860",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*enough* comes after the adjective: *old enough to*, not *enough old*. In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "*enough* ir aiz īpašības vārda: *old enough to*, nevis *enough old*. Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "are you old enough to vote in your country",
+   "answers": [
+    [
+     "are you old enough to vote in your country",
+     "in your country are you old enough to vote",
+     "you are old enough to vote in your country",
+     "in your country you are old enough to vote"
+    ]
+   ],
+   "role": "check",
+   "point": "too_to",
+   "src": "there-too-1.csv:40"
+  }
+ },
+ "th1216-047": {
+  "hash": "951ef8586fd9c86f",
+  "gate_key": "too_to | B1.1 | text | Say it another way with *enough*: The ladder is too short to reach the roof. | ",
+  "src": "there-too-1.csv:41",
+  "point": "too_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The ladder isn't long enough to reach the roof.",
+     "The ladder is not long enough to reach the roof.",
+     "The ladder isn't tall enough to reach the roof.",
+     "The ladder is not tall enough to reach the roof."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3861",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say it another way with *enough*: The ladder is too short to reach the roof.",
+   "why": "*too short* = *not long enough*: *enough* after the adjective.",
+   "why_lv": "*too short = not long enough*: *enough* aiz īpašības vārda.",
+   "answers": [
+    [
+     "The ladder isn't long enough to reach the roof.",
+     "The ladder is not long enough to reach the roof.",
+     "The ladder isn't tall enough to reach the roof.",
+     "The ladder is not tall enough to reach the roof."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:41"
+  }
+ },
+ "th1216-048": {
+  "hash": "dca457f83458f0d4",
+  "gate_key": "too_to | B1.1 | text | Say it another way with *too*: I'm not old enough to rent a car. | ",
+  "src": "there-too-1.csv:42",
+  "point": "too_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I'm too young to rent a car.",
+     "I am too young to rent a car."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3862",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say it another way with *too*: I'm not old enough to rent a car.",
+   "why": "*not old enough* = *too young*.",
+   "why_lv": "*not old enough = too young*.",
+   "answers": [
+    [
+     "I'm too young to rent a car.",
+     "I am too young to rent a car."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:42"
+  }
+ },
+ "th1216-049": {
+  "hash": "eff72c5ac5cc9485",
+  "gate_key": "too_to | B1.1 | text | Join the sentences with *too … to*: It was very windy. We couldn't play tennis. | ",
+  "src": "there-too-1.csv:43",
+  "point": "too_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "It was too windy to play tennis.",
+     "It was too windy for us to play tennis."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3863",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the sentences with *too … to*: It was very windy. We couldn't play tennis.",
+   "why": "*too* + adjective + *to* + verb: it is not possible.",
+   "why_lv": "*too* + īpašības vārds + *to swim, to drive*…: tas nav iespējams.",
+   "answers": [
+    [
+     "It was too windy to play tennis.",
+     "It was too windy for us to play tennis."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "too_to",
+   "src": "there-too-1.csv:43"
+  }
+ },
+ "th1216-050": {
+  "hash": "54bc550745d38d2b",
+  "gate_key": "too_to | B1.1 | match | Match each sentence with what it means. | The bag is too heavy to carry. = I can't carry it. ; The bag is light enough to carry. = I can carry it. ; The bag isn't big enough. = I need a bigger one. ; The bag is too big. = I need a smaller one.",
+  "src": "there-too-1.csv:44",
+  "point": "too_to",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "The bag is too heavy to carry.",
+     "I can't carry it."
+    ],
+    [
+     "The bag is light enough to carry.",
+     "I can carry it."
+    ],
+    [
+     "The bag isn't big enough.",
+     "I need a bigger one."
+    ],
+    [
+     "The bag is too big.",
+     "I need a smaller one."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3864",
+   "skill": "too_to",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each sentence with what it means.",
+   "why": "*too* = more than is good: it is a problem. *enough* = as much as we need.",
+   "why_lv": "*too* = vairāk nekā vajag: tā ir problēma. *enough* = tik, cik vajag.",
+   "pairs": [
+    [
+     "The bag is too heavy to carry.",
+     "I can't carry it."
+    ],
+    [
+     "The bag is light enough to carry.",
+     "I can carry it."
+    ],
+    [
+     "The bag isn't big enough.",
+     "I need a bigger one."
+    ],
+    [
+     "The bag is too big.",
+     "I need a smaller one."
+    ]
+   ],
+   "role": "learn",
+   "point": "too_to",
+   "src": "there-too-1.csv:44"
+  }
+ },
+ "th1216-051": {
+  "hash": "c9eba9e27d48f1bd",
+  "gate_key": "conj_b2 | B2.1 | mcq | Choose the correct option: I'll leave you my number in case you ___ any problems with the flat. | have",
+  "src": "typical-b2c1-1.csv:15",
+  "point": "in_case",
+  "key": {
+   "kind": "mcq",
+   "correct": "have",
+   "wrong": [
+    "will have",
+    "would have",
+    "had had"
+   ]
+  },
+  "item": {
+   "id": "c-4037",
+   "skill": "conj_b2",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: I'll leave you my number in case you ___ any problems with the flat.",
+   "why": "After *in case* the present (or *should*), not *will*.",
+   "why_lv": "Aiz *in case* tagadne (vai *should*), nevis *will*.",
+   "correct": "have",
+   "wrong": [
+    "will have",
+    "would have",
+    "had had"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "in_case",
+   "src": "typical-b2c1-1.csv:15"
+  }
+ }
+}

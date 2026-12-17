@@ -191,3 +191,5 @@ CARDS2.update(cards2_c1_art.CARDS)
 
 import cards2_m  # noqa: E402   (card watch audit additions, 12 December)
 cards2_m.merge(CARDS2)
+import cards2_o  # noqa: E402   (card review of 17 December: key line, pilot cards; replaces those cards whole)
+cards2_o.merge(CARDS2)

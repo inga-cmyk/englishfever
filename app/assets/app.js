@@ -2732,8 +2732,10 @@
   }
   function ruleCard2(v, lv, watch) {
     var parts = [];
-    var T = lv ? { form: 'Kā to veido', bad: 'Biežākās kļūdas', use: 'Kad to lieto', watch: 'Uzmanies' } : { form: 'How to make it', bad: 'Typical mistakes', use: 'When we use it', watch: 'Watch out' };
-    parts.push(h('h3', { class: 'rc-h' }, T.form));
+    var T = lv ? { form: 'Kā to veido', rule: 'Noteikums', bad: 'Biežākās kļūdas', use: 'Kad to lieto', watch: 'Uzmanies' } : { form: 'How to make it', rule: 'The rule', bad: 'Typical mistakes', use: 'When we use it', watch: 'Watch out' };
+    if (v.key) parts.push(h('p', { class: 'rc-key' }, richHl(v.key)));   // the one thing to remember, first (teacher, 17 December)
+    var ruleCols = v.choice && /^(form|forma|examples?|piemēri|piemērs|when|kad|meaning|nozīme)$/i.test(String(v.choice.cols[0]).trim());   // a table of rules, not of forms
+    parts.push(h('h3', { class: 'rc-h' }, v.head || (ruleCols ? T.rule : T.form)));
     if (v.table) {
       parts.push(h('div', { class: 'rc-scroll rc-wide' + (v.table.plain ? ' rc-keep' : '') }, h('table', { class: 'rc-table' + (v.table.plain ? ' rc-plain' : '') },
         h('thead', null, h('tr', null, h('th', null, ''), v.table.cols.map(function (c, i) { return h('th', { class: 'c' + i }, c); }))),
@@ -2748,12 +2750,14 @@
       if (v.table.short) parts.push(h('p', { class: 'rc-note' }, richHl(v.table.short)));
     }
     if (v.choice) {
-      parts.push(h('div', { class: 'rc-scroll rc-wide' }, h('table', { class: 'rc-table rc-choice' },
+      var plainLen = function (c) { return String(c).replace(/\[\[|\]\]|\*|\{\{|\}\}/g, '').split(/ ;; |\|\| /).reduce(function (m, x) { return Math.max(m, x.trim().length); }, 0); };
+      var keep = v.choice.stack !== 'rows' && v.choice.cols.length <= 2 && v.choice.rows.every(function (r) { return r.slice(1).every(function (c) { return plainLen(c) <= 40; }); });   // short cells: the side-by-side table also on a phone (teacher, 17 December)
+      parts.push(h('div', { class: 'rc-scroll rc-wide' + (keep ? ' rc-keep' : '') }, h('table', { class: 'rc-table rc-choice' },
         h('thead', null, h('tr', null, h('th', null, ''), v.choice.cols.map(function (c) { return h('th', { class: 'big' }, c); }))),
         h('tbody', null, v.choice.rows.map(function (r) {
           return h('tr', null, h('th', { scope: 'row' }, r[0]), r.slice(1).map(function (c) { return h('td', null, cellRich(c)); }));
         })))));
-      if (v.choice.stack === 'rows') {   // phone: one block per row, the form and its example together (teacher, 2 November); a row without a label goes on with the group above
+      if (keep) { /* no stacked copy */ } else if (v.choice.stack === 'rows') {   // phone: one block per row, the form and its example together (teacher, 2 November); a row without a label goes on with the group above
         var groups = [];
         v.choice.rows.forEach(function (r) {
           if (r[0] || !groups.length) groups.push({ label: r[0], rows: [] });
@@ -2771,15 +2775,6 @@
       })));
       if (v.choice.note) parts.push(h('p', { class: 'rc-note' }, richHl(v.choice.note)));
     }
-    if (v.mistakes && v.mistakes.length) {
-      parts.push(h('h3', { class: 'rc-h' }, T.bad));
-      parts.push(h('div', { class: 'rc-bad' }, v.mistakes.map(function (m) {
-        var marked = m[0].indexOf('[[') >= 0;   // the changed words are marked: no strike-through, only those words coloured
-        return h('div', { class: 'rc-pair' + (marked ? ' marked' : '') }, h('span', { class: 'no' }, h('span', { class: 'mk', 'aria-label': lv ? 'nepareizi' : 'wrong' }, '✗'), marked ? h('em', null, badHl(m[0])) : h('s', null, m[0])),
-          h('span', { class: 'yes' }, h('span', { class: 'mk', 'aria-label': lv ? 'pareizi' : 'right' }, '✓'), marked ? h('em', null, hl(m[1])) : m[1]),
-          m[2] ? h('span', { class: 'rc-why' }, richHl(m[2])) : null);   // why Latvian speakers make this mistake
-      })));
-    }
     if (v.uses && v.uses.length) {
       parts.push(h('h3', { class: 'rc-h' }, T.use));
       v.uses.forEach(function (u) {
@@ -2794,6 +2789,15 @@
             return h('li', null, h('em', null, hl(x)));
           }))));
       });
+    }
+    if (v.mistakes && v.mistakes.length) {
+      parts.push(h('h3', { class: 'rc-h' }, T.bad));
+      parts.push(h('div', { class: 'rc-bad' }, v.mistakes.map(function (m) {
+        var marked = m[0].indexOf('[[') >= 0;   // the changed words are marked: no strike-through, only those words coloured
+        return h('div', { class: 'rc-pair' + (marked ? ' marked' : '') }, h('span', { class: 'no' }, h('span', { class: 'mk', 'aria-label': lv ? 'nepareizi' : 'wrong' }, '✗'), marked ? h('em', null, badHl(m[0])) : h('s', null, m[0])),
+          h('span', { class: 'yes' }, h('span', { class: 'mk', 'aria-label': lv ? 'pareizi' : 'right' }, '✓'), marked ? h('em', null, hl(m[1])) : m[1]),
+          m[2] ? h('span', { class: 'rc-why' }, richHl(m[2])) : null);   // why Latvian speakers make this mistake
+      })));
     }
     if (watch && watch.length) parts.push(h('div', { class: 'watch' }, h('b', null, '⚠ ', T.watch), h('ol', null, watch.map(function (x) { return h('li', null, richHl(x)); }))));
     return h('div', { class: 'rulecard rc2' }, parts);

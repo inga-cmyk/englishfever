@@ -3059,13 +3059,11 @@
     "signals": "*than, as ... as, the ... -est, in, much, a bit, the same as*",
     "example": "*This bike is cheaper than that one, but it is not as fast as mine.*",
     "watch": [
-     "*than me* in everyday English: *She's taller [[than me]].*",
-     "*the* + comparative, *the* + comparative: *[[The sooner]], [[the better]].*",
-     "*fun* → *more fun*; *clever, quiet* take *-er* or *more*: *It was [[more fun]] than I thought.*",
-     "*the same as, different from*: *Your bag is [[the same as]] mine. My plan is [[different from]] yours.*",
-     "Adverbs: *-ly* words take *more / the most*: *[[more slowly]], [[the most carefully]]*; *fast, hard, early* take *-er*: *[[faster]]*; *well → [[better]]*, *badly → [[worse]]*."
+     "*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
+     "*fun* → *more fun*: *It was [[more fun]] than I thought.*"
     ],
     "v2": {
+     "key": "Two things: *-er* or *more* + *than*. One of all: *the -est* or *the most*.",
      "choice": {
       "cols": [
        "comparative",
@@ -3073,28 +3071,78 @@
       ],
       "rows": [
        [
-        "short adjectives",
-        "+ *-er* || *tall → [[taller]]*",
-        "*the* + *-est* || *[[the tallest]]*"
+        "short: tall",
+        "*[[taller]]*",
+        "*[[the tallest]]*"
        ],
        [
-        "-y",
-        "*-y* → *-ier* || *easy → [[easier]]*",
-        "*the* + *-iest* || *[[the easiest]]*"
+        "-y: easy",
+        "*[[easier]]*",
+        "*[[the easiest]]*"
        ],
        [
-        "longer adjectives",
-        "*more* + adjective || *[[more expensive]]*",
-        "*the most* + adjective || *[[the most expensive]]*"
+        "long: expensive",
+        "*[[more expensive]]*",
+        "*[[the most expensive]]*"
        ],
        [
-        "irregular",
-        "|| *good → [[better]]* ;; || *bad → [[worse]]* ;; || *far → [[further]]*",
-        "|| *[[the best]]* ;; || *[[the worst]]* ;; || *[[the furthest]]*"
+        "good / bad / far",
+        "*[[better]] / [[worse]] / [[further]]*",
+        "*[[the best]] / [[the worst]] / [[the furthest]]*"
        ]
       ],
       "note": "Spelling: *big → [[bigger]], nice → [[nicer]], hot → [[hotter]]*."
      },
+     "uses": [
+      {
+       "t": "Compare two: *than*; one of all: *the … in*",
+       "s": [
+        "than",
+        "in the class",
+        "in the world"
+       ],
+       "ex": [
+        "Riga is [[bigger than]] Jelgava.",
+        "She is [[the tallest]] student in the class."
+       ]
+      },
+      {
+       "t": "The same: *as … as*; less: *not as … as*",
+       "s": [
+        "as … as",
+        "not as … as"
+       ],
+       "ex": [
+        "My phone is [[as fast as]] yours.",
+        "This bag is [[not as heavy as]] that one."
+       ]
+      },
+      {
+       "t": "How big the difference is",
+       "s": [
+        "much",
+        "a lot",
+        "a bit"
+       ],
+       "ex": [
+        "This one is [[much cheaper]].",
+        "It's [[a bit colder]] today."
+       ]
+      },
+      {
+       "t": "How you do something: *-ly* words take *more*; *fast, hard* take *-er*",
+       "s": [
+        "more slowly",
+        "faster",
+        "better"
+       ],
+       "ex": [
+        "Please drive [[more slowly]].",
+        "He runs [[faster]] than me.",
+        "She sings [[better]] than her sister."
+       ]
+      }
+     ],
      "mistakes": [
       [
        "She is [[more tall]] than me.",
@@ -3115,81 +3163,11 @@
       [
        "Can you speak [[more slow]]?",
        "Can you speak [[more slowly]]?"
-      ],
-      [
-       "He runs [[more fast]] than me.",
-       "He runs [[faster]] than me."
       ]
      ],
-     "uses": [
-      {
-       "t": "Compare two things: comparative + *than*",
-       "ex": [
-        "Riga is [[bigger than]] Jelgava."
-       ]
-      },
-      {
-       "t": "One compared with all the others: *the* + superlative + *in*",
-       "s": [
-        "in the class",
-        "in the world"
-       ],
-       "ex": [
-        "She is [[the tallest]] student in the class."
-       ]
-      },
-      {
-       "t": "The same: *as … as*; less: *not as … as*",
-       "ex": [
-        "My phone is [[as fast as]] yours.",
-        "This bag is [[not as heavy as]] that one."
-       ]
-      },
-      {
-       "t": "How big the difference is",
-       "s": [
-        "much",
-        "a lot",
-        "a bit",
-        "slightly"
-       ],
-       "ex": [
-        "This one is [[much cheaper]].",
-        "It's [[a bit colder]] today."
-       ]
-      },
-      {
-       "t": "How you do something",
-       "s": [
-        "more slowly",
-        "faster",
-        "better",
-        "worse"
-       ],
-       "ex": [
-        "Please drive [[more slowly]].",
-        "She sings [[better]] than her sister.",
-        "I played [[worse]] than last week."
-       ]
-      },
-      {
-       "t": "The same or different",
-       "s": [
-        "the same as",
-        "different from"
-       ],
-       "ex": [
-        "My bag is [[the same as]] yours.",
-        "This town is [[different from]] my town."
-       ]
-      }
-     ],
      "watch": [
-      "*than me* in everyday English: *She's taller [[than me]].*",
-      "*the* + comparative, *the* + comparative: *[[The sooner]], [[the better]].*",
-      "*fun* → *more fun*; *clever, quiet* take *-er* or *more*: *It was [[more fun]] than I thought.*",
-      "*the same as, different from*: *Your bag is [[the same as]] mine. My plan is [[different from]] yours.*",
-      "Adverbs: *-ly* words take *more / the most*: *[[more slowly]], [[the most carefully]]*; *fast, hard, early* take *-er*: *[[faster]]*; *well → [[better]]*, *badly → [[worse]]*."
+      "*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
+      "*fun* → *more fun*: *It was [[more fun]] than I thought.*"
      ]
     }
    },
@@ -3209,13 +3187,11 @@
     ],
     "signals": "*than, as* ... *as, the* ... *-est, in, much, a bit, the same as* (nekā, *tikpat* ... kā, visā, *daudz, mazliet*, tāds *pats* kā)",
     "watch": [
-     "*than me* sarunvalodā: *She's taller [[than me]].*",
-     "*the* + pārākā pakāpe, *the* + pārākā pakāpe: *[[The sooner]], [[the better]].* (Jo ātrāk, jo labāk.)",
-     "*fun* → *more fun*; *clever, quiet* var ar *-er* vai *more*: *It was [[more fun]] than I thought.*",
-     "*the same as, different from*: *Your bag is [[the same as]] mine. My plan is [[different from]] yours.*",
-     "Apstākļa vārdi: ar *-ly* lieto *more / the most*: *[[more slowly]], [[the most carefully]]*; *fast, hard, early* ar *-er*: *[[faster]]*; *well → [[better]]*, *badly → [[worse]]*."
+     "*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
+     "*fun* → *more fun*: *It was [[more fun]] than I thought.*"
     ],
     "v2": {
+     "key": "Divas lietas: *-er* vai *more* + *than*. Viena no visām: *the -est* vai *the most*.",
      "choice": {
       "cols": [
        "pārākā pakāpe",
@@ -3223,28 +3199,78 @@
       ],
       "rows": [
        [
-        "īsi īpašības vārdi",
-        "+ *-er* || *tall → [[taller]]*",
-        "*the* + *-est* || *[[the tallest]]*"
+        "īss: tall",
+        "*[[taller]]*",
+        "*[[the tallest]]*"
        ],
        [
-        "-y",
-        "*-y* → *-ier* || *easy → [[easier]]*",
-        "*the* + *-iest* || *[[the easiest]]*"
+        "-y: easy",
+        "*[[easier]]*",
+        "*[[the easiest]]*"
        ],
        [
-        "gari īpašības vārdi",
-        "*more* + īpašības vārds || *[[more expensive]]*",
-        "*the most* + īpašības vārds || *[[the most expensive]]*"
+        "garš: expensive",
+        "*[[more expensive]]*",
+        "*[[the most expensive]]*"
        ],
        [
-        "nekārtni",
-        "|| *good → [[better]]* ;; || *bad → [[worse]]* ;; || *far → [[further]]*",
-        "|| *[[the best]]* ;; || *[[the worst]]* ;; || *[[the furthest]]*"
+        "good / bad / far",
+        "*[[better]] / [[worse]] / [[further]]*",
+        "*[[the best]] / [[the worst]] / [[the furthest]]*"
        ]
       ],
       "note": "Rakstība: *big → [[bigger]], nice → [[nicer]], hot → [[hotter]]*."
      },
+     "uses": [
+      {
+       "t": "Divas lietas: *than*; viena no visām: *the … in*",
+       "s": [
+        "than",
+        "in the class",
+        "in the world"
+       ],
+       "ex": [
+        "Riga is [[bigger than]] Jelgava.",
+        "She is [[the tallest]] student in the class."
+       ]
+      },
+      {
+       "t": "Vienāds: *as … as*; mazāk: *not as … as*",
+       "s": [
+        "as … as",
+        "not as … as"
+       ],
+       "ex": [
+        "My phone is [[as fast as]] yours.",
+        "This bag is [[not as heavy as]] that one."
+       ]
+      },
+      {
+       "t": "Cik liela ir atšķirība",
+       "s": [
+        "much",
+        "a lot",
+        "a bit"
+       ],
+       "ex": [
+        "This one is [[much cheaper]].",
+        "It's [[a bit colder]] today."
+       ]
+      },
+      {
+       "t": "Kā kaut ko dara: vārdi ar *-ly* ņem *more*; *fast, hard* ņem *-er*",
+       "s": [
+        "more slowly",
+        "faster",
+        "better"
+       ],
+       "ex": [
+        "Please drive [[more slowly]].",
+        "He runs [[faster]] than me.",
+        "She sings [[better]] than her sister."
+       ]
+      }
+     ],
      "mistakes": [
       [
        "She is [[more tall]] than me.",
@@ -3265,81 +3291,11 @@
       [
        "Can you speak [[more slow]]?",
        "Can you speak [[more slowly]]?"
-      ],
-      [
-       "He runs [[more fast]] than me.",
-       "He runs [[faster]] than me."
       ]
      ],
-     "uses": [
-      {
-       "t": "Salīdzina divas lietas: pārākā pakāpe + *than*",
-       "ex": [
-        "Riga is [[bigger than]] Jelgava."
-       ]
-      },
-      {
-       "t": "Viens salīdzinājumā ar visiem pārējiem: *the* + vispārākā pakāpe + *in*",
-       "s": [
-        "in the class",
-        "in the world"
-       ],
-       "ex": [
-        "She is [[the tallest]] student in the class."
-       ]
-      },
-      {
-       "t": "Vienāds: *as … as*; mazāk: *not as … as*",
-       "ex": [
-        "My phone is [[as fast as]] yours.",
-        "This bag is [[not as heavy as]] that one."
-       ]
-      },
-      {
-       "t": "Cik liela ir atšķirība",
-       "s": [
-        "much",
-        "a lot",
-        "a bit",
-        "slightly"
-       ],
-       "ex": [
-        "This one is [[much cheaper]].",
-        "It's [[a bit colder]] today."
-       ]
-      },
-      {
-       "t": "Kā kaut kas notiek: lēnāk, ātrāk, labāk",
-       "s": [
-        "more slowly",
-        "faster",
-        "better",
-        "worse"
-       ],
-       "ex": [
-        "Please drive [[more slowly]].",
-        "She sings [[better]] than her sister.",
-        "I played [[worse]] than last week."
-       ]
-      },
-      {
-       "t": "Tāds pats vai citāds",
-       "s": [
-        "the same as",
-        "different from"
-       ],
-       "ex": [
-        "My bag is [[the same as]] yours.",
-        "This town is [[different from]] my town."
-       ]
-      }
-     ],
      "watch": [
-      "*than me* sarunvalodā: *She's taller [[than me]].*",
-      "*the* + pārākā pakāpe, *the* + pārākā pakāpe: *[[The sooner]], [[the better]].* (Jo ātrāk, jo labāk.)",
-      "*fun* → *more fun*; *clever, quiet* var ar *-er* vai *more*: *It was [[more fun]] than I thought.*",
-      "*the same as, different from*: *Your bag is [[the same as]] mine. My plan is [[different from]] yours.*",
-      "Apstākļa vārdi: ar *-ly* lieto *more / the most*: *[[more slowly]], [[the most carefully]]*; *fast, hard, early* ar *-er*: *[[faster]]*; *well → [[better]]*, *badly → [[worse]]*."
+      "*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
+      "*fun* → *more fun*: *It was [[more fun]] than I thought.*"
      ]
     }
    },
@@ -10650,7 +10606,6 @@
     "v2": {
      "choice": {
       "cols": [
-       "where you go",
        "example"
       ],
       "rows": [
@@ -10738,7 +10693,6 @@
     "v2": {
      "choice": {
       "cols": [
-       "kurp kustas",
        "piemērs"
       ],
       "rows": [
@@ -11205,47 +11159,30 @@
     "signals": "*but, why didn't you, I'm sorry*",
     "example": "*I should have saved the file.*",
     "v2": {
+     "key": "*should have / could have* + 3rd form talk about the past: what was right or possible, but did not happen.",
      "choice": {
       "cols": [
-       "examples"
+       "Meaning",
+       "Example"
       ],
       "rows": [
        [
-        "should have: it didn't happen, and that was a mistake",
+        "should have + 3rd form",
+        "it didn't happen, and that was a mistake",
         "*You [[should have asked]] me.*"
        ],
        [
-        "shouldn't have: it happened, and that was a mistake",
+        "shouldn't have + 3rd form",
+        "it happened, and that was a mistake",
         "*I [[shouldn't have stayed]] up so late.*"
        ],
        [
-        "could have: it was possible, but it didn't happen",
-        "*We [[could have gone]] by train.* || *You [[could have called]] me! (Why didn't you?)*"
+        "could have + 3rd form",
+        "it was possible, but it didn't happen",
+        "*We [[could have gone]] by train. You [[could have called]] me!*"
        ]
       ]
      },
-     "mistakes": [
-      [
-       "You [[should told]] me.",
-       "You [[should have told]] me."
-      ],
-      [
-       "You should have [[tell]] me.",
-       "You should have [[told]] me."
-      ],
-      [
-       "You [[should had]] told me.",
-       "You [[should have]] told me."
-      ],
-      [
-       "You should [[of]] booked earlier.",
-       "You should [[have]] booked earlier."
-      ],
-      [
-       "You [[must have told]] me! (criticism)",
-       "You [[should have told]] me!"
-      ]
-     ],
      "uses": [
       {
        "t": "Questions",
@@ -11258,6 +11195,24 @@
         "What [[should we have done]]?"
        ]
       }
+     ],
+     "mistakes": [
+      [
+       "You [[should told]] me.",
+       "You [[should have told]] me."
+      ],
+      [
+       "You should have [[tell]] me.",
+       "You should have [[told]] me."
+      ],
+      [
+       "You should [[of]] booked earlier.",
+       "You should [[have]] booked earlier."
+      ],
+      [
+       "You [[must have told]] me! (criticism)",
+       "You [[should have told]] me!"
+      ]
      ],
      "watch": [
       "We say *should've*, but we write *should have*, never *should of*."
@@ -11276,49 +11231,30 @@
     ],
     "signals": "*but, why didn't you, I'm sorry*",
     "v2": {
+     "key": "*should have / could have* + 3. forma runā par pagātni: kas būtu bijis pareizi vai iespējams, bet nenotika.",
      "choice": {
       "cols": [
-       "piemēri"
+       "Nozīme",
+       "Piemērs"
       ],
       "rows": [
        [
-        "should have: tas nenotika, un tā bija kļūda",
+        "should have + 3. forma",
+        "tas nenotika, un tā bija kļūda",
         "*You [[should have asked]] me.*"
        ],
        [
-        "shouldn't have: tas notika, un tā bija kļūda",
+        "shouldn't have + 3. forma",
+        "tas notika, un tā bija kļūda",
         "*I [[shouldn't have stayed]] up so late.*"
        ],
        [
-        "could have: tas bija iespējams, bet nenotika",
-        "*We [[could have gone]] by train.* || *You [[could have called]] me! (Kāpēc nepiezvanīji?)*"
+        "could have + 3. forma",
+        "tas bija iespējams, bet nenotika",
+        "*We [[could have gone]] by train. You [[could have called]] me!*"
        ]
       ]
      },
-     "mistakes": [
-      [
-       "You [[should told]] me.",
-       "You [[should have told]] me.",
-       "Tulkojot burtiski \"vajadzēja pateikt\", gribas *should told*; pagātni rāda *have* + 3. forma."
-      ],
-      [
-       "You should have [[tell]] me.",
-       "You should have [[told]] me."
-      ],
-      [
-       "You [[should had]] told me.",
-       "You [[should have]] told me."
-      ],
-      [
-       "You should [[of]] booked earlier.",
-       "You should [[have]] booked earlier."
-      ],
-      [
-       "You [[must have told]] me! (pārmetums)",
-       "You [[should have told]] me!",
-       "*must have* ir secinājums (droši vien pateici), nevis pārmetums."
-      ]
-     ],
      "uses": [
       {
        "t": "Jautājumi",
@@ -11331,6 +11267,26 @@
         "What [[should we have done]]?"
        ]
       }
+     ],
+     "mistakes": [
+      [
+       "You [[should told]] me.",
+       "You [[should have told]] me.",
+       "Tulkojot burtiski \"vajadzēja pateikt\", gribas *should told*; pagātni rāda *have* + 3. forma."
+      ],
+      [
+       "You should have [[tell]] me.",
+       "You should have [[told]] me."
+      ],
+      [
+       "You should [[of]] booked earlier.",
+       "You should [[have]] booked earlier."
+      ],
+      [
+       "You [[must have told]] me! (pārmetums)",
+       "You [[should have told]] me!",
+       "*must have* ir secinājums (droši vien pateici), nevis pārmetums."
+      ]
      ],
      "watch": [
       "Runā saka *should've*, bet raksta *should have*, nekad *should of*."
@@ -13817,6 +13773,8 @@
     "signals": "*this morning, today, since, the moment, once, the first time, the third time, by May, is thought to, denied*",
     "example": "*It's only Tuesday, and I've already spent my weekly budget.*",
     "v2": {
+     "key": "A perfect form looks back from a moment: from now (*have done*), from a past moment (*had done*) or from a future moment (*will have done*). Something happened before that moment and matters at it.",
+     "head": "How to make it",
      "choice": {
       "stack": "rows",
       "cols": [
@@ -13825,83 +13783,95 @@
       ],
       "rows": [
        [
-        "The time is not over yet",
-        "*today, this week, this morning* (while it is still morning): present perfect",
-        "*It's only Tuesday, and I'[[ve]] already [[spent]] my weekly budget.*"
+        "Looking back from now",
+        "*have / has* + 3rd form",
+        "*It's only Tuesday, and I[['ve]] already [[spent]] my weekly budget.*"
        ],
        [
-        "The time is over",
-        "*this morning* said in the afternoon: past simple",
-        "*It's three o'clock. I [[skipped]] breakfast this morning, and now I could eat a horse.*"
+        "Looking back from a past moment",
+        "*had* + 3rd form",
+        "*It was the first time I [[had flown]] alone, so I was nervous.*"
        ],
        [
-        "since",
-        "*since* + past simple for when it started, present perfect in the main clause; if both still go on, present perfect in both",
-        "*Since I [[bought]] a smartwatch, I'[[ve become]] obsessed with steps.*"
+        "Looking back from a future moment",
+        "*will have* + 3rd form",
+        "*By Friday I[['ll have finished]] the report. Probably.*"
        ],
        [
-        "The first, second … time",
-        "*This is the first time* + present perfect; *It was the first time* + past perfect",
-        "*This is the first time I'[[ve made]] bread, so please be kind.*"
+        "After to and after -ing",
+        "*to have* + 3rd form; *having* + 3rd form",
+        "*She seems [[to have forgotten]] our meeting. He admitted [[having eaten]] my yoghurt.*"
        ]
       ]
      },
-     "mistakes": [
-      [
-       "It's the first time I [[eat]] sushi.",
-       "It's the first time I'[[ve eaten]] sushi."
-      ],
-      [
-       "You can leave the moment you [[finished]].",
-       "You can leave the moment you'[[ve finished]]."
-      ],
-      [
-       "I'[[ve been owning]] this bike since 2019.",
-       "I'[[ve owned]] this bike since 2019."
-      ]
-     ],
      "uses": [
       {
-       "ex": [
-        "Call me the moment you'[[ve landed]]."
+       "t": "Is the time still going on?",
+       "s": [
+        "today",
+        "this week",
+        "this morning"
        ],
+       "ex": [
+        "I[['ve had]] three coffees this morning. (it is still morning)",
+        "I [[had]] three coffees this morning. (said in the afternoon: past simple)"
+       ],
+       "tl": "upto"
+      },
+      {
+       "t": "The first, the second … time",
+       "s": [
+        "This is the first time",
+        "It was the first time"
+       ],
+       "ex": [
+        "This is the first time I[['ve made]] bread. (now: present perfect)",
+        "It was the first time I [[had seen]] snow. (then: past perfect)"
+       ]
+      },
+      {
+       "t": "A future moment after *the moment, once, as soon as*",
        "s": [
         "the moment",
         "once",
         "as soon as"
        ],
-       "t": "A future moment in a time clause"
+       "ex": [
+        "Call me the moment you[['ve landed]]. (= after you have landed)"
+       ]
       },
       {
-       "ex": [
-        "She seems [[to have forgotten]] our meeting.",
-        "He admitted [[having eaten]] my yoghurt."
-       ],
+       "t": "*since*: when it started + up to now",
        "s": [
-        "seems to",
-        "admitted",
-        "having"
+        "since"
        ],
-       "t": "The perfect after *to* and *-ing*"
-      },
-      {
        "ex": [
-        "By the time you read this, I'[[ll have left]] the office."
-       ],
-       "s": [
-        "by Friday",
-        "by the time",
-        "by next year"
-       ],
-       "t": "Up to a point in the future"
+        "Since I [[bought]] a smartwatch, I[['ve become]] obsessed with steps."
+       ]
       }
      ],
+     "mistakes": [
+      [
+       "It's the first time I [[eat]] sushi.",
+       "It's the first time I[['ve eaten]] sushi."
+      ],
+      [
+       "You can leave the moment you [[finished]].",
+       "You can leave the moment you[['ve finished]]."
+      ],
+      [
+       "He admitted [[to eat]] my yoghurt.",
+       "He admitted [[having eaten]] my yoghurt."
+      ]
+     ],
      "watch": [
-      "How many: simple (*I'[[ve sent]] six emails*); how long, the activity: continuous (*I'[[ve been sending]] emails all morning*)."
+      "How many: simple (*I[['ve sent]] six emails*); how long, the activity: continuous (*I[['ve been sending]] emails all morning*).",
+      "*own, know, be* stay simple: *I[['ve owned]] this bike since 2019*, not *I've been owning*."
      ]
     },
     "watch": [
-     "How many: simple (*I'[[ve sent]] six emails*); how long, the activity: continuous (*I'[[ve been sending]] emails all morning*)."
+     "How many: simple (*I[['ve sent]] six emails*); how long, the activity: continuous (*I[['ve been sending]] emails all morning*).",
+     "*own, know, be* stay simple: *I[['ve owned]] this bike since 2019*, not *I've been owning*."
     ]
    },
    "rule_lv": {
@@ -13917,6 +13887,8 @@
     ],
     "signals": "*this morning, today, since, the moment, once, the first time, the third time, by May, is thought to, denied*",
     "v2": {
+     "key": "Perfekts skatās atpakaļ no kāda brīža: no tagadnes (*have done*), no brīža pagātnē (*had done*) vai no brīža nākotnē (*will have done*). Kaut kas notika pirms šī brīža un ir svarīgs tajā.",
+     "head": "Kā to veido",
      "choice": {
       "stack": "rows",
       "cols": [
@@ -13925,84 +13897,96 @@
       ],
       "rows": [
        [
-        "Laiks vēl nav beidzies",
-        "*today, this week, this morning* (kamēr vēl ir rīts): Present Perfect",
-        "*It's only Tuesday, and I'[[ve]] already [[spent]] my weekly budget.*"
+        "Skatās atpakaļ no tagadnes",
+        "*have / has* + 3. forma",
+        "*It's only Tuesday, and I[['ve]] already [[spent]] my weekly budget.*"
        ],
        [
-        "Laiks ir beidzies",
-        "*this morning*, ja runājam pēcpusdienā: Past Simple",
-        "*It's three o'clock. I [[skipped]] breakfast this morning, and now I could eat a horse.*"
+        "Skatās atpakaļ no brīža pagātnē",
+        "*had* + 3. forma",
+        "*It was the first time I [[had flown]] alone, so I was nervous.*"
        ],
        [
-        "since",
-        "*since* + Past Simple: kad tas sākās; galvenajā teikumā Present Perfect; ja abas situācijas vēl turpinās, abās Present Perfect",
-        "*Since I [[bought]] a smartwatch, I'[[ve become]] obsessed with steps.*"
+        "Skatās atpakaļ no brīža nākotnē",
+        "*will have* + 3. forma",
+        "*By Friday I[['ll have finished]] the report. Probably.*"
        ],
        [
-        "Pirmā, otrā … reize",
-        "*This is the first time* + Present Perfect; *It was the first time* + Past Perfect",
-        "*This is the first time I'[[ve made]] bread, so please be kind.*"
+        "Aiz to un aiz -ing",
+        "*to have* + 3. forma; *having* + 3. forma",
+        "*She seems [[to have forgotten]] our meeting. He admitted [[having eaten]] my yoghurt.*"
        ]
       ]
      },
-     "mistakes": [
-      [
-       "It's the first time I [[eat]] sushi.",
-       "It's the first time I'[[ve eaten]] sushi.",
-       "Tulkojot burtiski \"pirmo reizi ēdu\", iznāk tagadne; angliski: *I've eaten*."
-      ],
-      [
-       "You can leave the moment you [[finished]].",
-       "You can leave the moment you'[[ve finished]]."
-      ],
-      [
-       "I'[[ve been owning]] this bike since 2019.",
-       "I'[[ve owned]] this bike since 2019."
-      ]
-     ],
      "uses": [
       {
-       "ex": [
-        "Call me the moment you'[[ve landed]]."
+       "t": "Vai laiks vēl turpinās?",
+       "s": [
+        "today",
+        "this week",
+        "this morning"
        ],
+       "ex": [
+        "I[['ve had]] three coffees this morning. (vēl ir rīts)",
+        "I [[had]] three coffees this morning. (saka pēcpusdienā: Past Simple)"
+       ],
+       "tl": "upto"
+      },
+      {
+       "t": "Pirmā, otrā … reize",
+       "s": [
+        "This is the first time",
+        "It was the first time"
+       ],
+       "ex": [
+        "This is the first time I[['ve made]] bread. (tagad: Present Perfect)",
+        "It was the first time I [[had seen]] snow. (toreiz: Past Perfect)"
+       ]
+      },
+      {
+       "t": "Brīdis nākotnē aiz *the moment, once, as soon as*",
        "s": [
         "the moment",
         "once",
         "as soon as"
        ],
-       "t": "Nākotnes brīdis laika palīgteikumā"
+       "ex": [
+        "Call me the moment you[['ve landed]]. (= kad būsi nolaidies)"
+       ]
       },
       {
-       "ex": [
-        "She seems [[to have forgotten]] our meeting.",
-        "He admitted [[having eaten]] my yoghurt."
-       ],
+       "t": "*since*: kad sākās + līdz šim",
        "s": [
-        "seems to",
-        "admitted",
-        "having"
+        "since"
        ],
-       "t": "*to have* + 3. forma un *having* + 3. forma"
-      },
-      {
        "ex": [
-        "By the time you read this, I'[[ll have left]] the office."
-       ],
-       "s": [
-        "by Friday",
-        "by the time",
-        "by next year"
-       ],
-       "t": "Līdz brīdim nākotnē: *will have* + 3. forma"
+        "Since I [[bought]] a smartwatch, I[['ve become]] obsessed with steps."
+       ]
       }
      ],
+     "mistakes": [
+      [
+       "It's the first time I [[eat]] sushi.",
+       "It's the first time I[['ve eaten]] sushi.",
+       "Latviski \"pirmo reizi ēdu\" ir tagadnē; angliski *I've eaten*."
+      ],
+      [
+       "You can leave the moment you [[finished]].",
+       "You can leave the moment you[['ve finished]]."
+      ],
+      [
+       "He admitted [[to eat]] my yoghurt.",
+       "He admitted [[having eaten]] my yoghurt."
+      ]
+     ],
      "watch": [
-      "Cik daudz: vienkāršā forma (*I'[[ve sent]] six emails*); cik ilgi, pati darbība: Continuous (*I'[[ve been sending]] emails all morning*)."
+      "Cik daudz: vienkāršā forma (*I[['ve sent]] six emails*); cik ilgi, pati darbība: ilgstošā forma (*I[['ve been sending]] emails all morning*).",
+      "*own, know, be* paliek vienkāršajā formā: *I[['ve owned]] this bike since 2019*, nevis *I've been owning*."
      ]
     },
     "watch": [
-     "Cik daudz: vienkāršā forma (*I'[[ve sent]] six emails*); cik ilgi, pati darbība: Continuous (*I'[[ve been sending]] emails all morning*)."
+     "Cik daudz: vienkāršā forma (*I[['ve sent]] six emails*); cik ilgi, pati darbība: ilgstošā forma (*I[['ve been sending]] emails all morning*).",
+     "*own, know, be* paliek vienkāršajā formā: *I[['ve owned]] this bike since 2019*, nevis *I've been owning*."
     ]
    },
    "card": "C1"

@@ -1,0 +1,161 @@
+"""Rule cards after the card review of 17 December 2026 (teacher; analysis/noteikumu-kartisu-parskats-2026-12-17.md):
+a "key" line first (the one thing to remember), only what the card teaches in the mistakes, at most two Watch out points
+that do not repeat the card. Pilot cards: adv_perfect, should_have, comparison; prep_move gets a two-column table
+(its examples were in the wrong column). Merged into CARDS2 last: these cards replace the earlier ones whole."""
+
+
+def U(t, s, ex, tl=None):
+    u = {"t": t, "s": s, "ex": ex}
+    if tl: u["tl"] = tl
+    return u
+
+
+CARDS = {
+    "adv_perfect": {
+        "en": {
+            "key": "A perfect form looks back from a moment: from now (*have done*), from a past moment (*had done*) or from a future moment (*will have done*). Something happened before that moment and matters at it.",
+            "head": "How to make it",
+            "choice": {"stack": "rows", "cols": ["Form", "Example"],
+                       "rows": [["Looking back from now", "*have / has* + 3rd form",
+                                 "*It's only Tuesday, and I[['ve]] already [[spent]] my weekly budget.*"],
+                                ["Looking back from a past moment", "*had* + 3rd form",
+                                 "*It was the first time I [[had flown]] alone, so I was nervous.*"],
+                                ["Looking back from a future moment", "*will have* + 3rd form",
+                                 "*By Friday I[['ll have finished]] the report. Probably.*"],
+                                ["After to and after -ing", "*to have* + 3rd form; *having* + 3rd form",
+                                 "*She seems [[to have forgotten]] our meeting. He admitted [[having eaten]] my yoghurt.*"]]},
+            "uses": [U("Is the time still going on?", ["today", "this week", "this morning"],
+                       ["I[['ve had]] three coffees this morning. (it is still morning)",
+                        "I [[had]] three coffees this morning. (said in the afternoon: past simple)"], "upto"),
+                     U("The first, the second … time", ["This is the first time", "It was the first time"],
+                       ["This is the first time I[['ve made]] bread. (now: present perfect)",
+                        "It was the first time I [[had seen]] snow. (then: past perfect)"]),
+                     U("A future moment after *the moment, once, as soon as*", ["the moment", "once", "as soon as"],
+                       ["Call me the moment you[['ve landed]]. (= after you have landed)"]),
+                     U("*since*: when it started + up to now", ["since"],
+                       ["Since I [[bought]] a smartwatch, I[['ve become]] obsessed with steps."])],
+            "mistakes": [["It's the first time I [[eat]] sushi.", "It's the first time I[['ve eaten]] sushi."],
+                         ["You can leave the moment you [[finished]].", "You can leave the moment you[['ve finished]]."],
+                         ["He admitted [[to eat]] my yoghurt.", "He admitted [[having eaten]] my yoghurt."]],
+            "watch": ["How many: simple (*I[['ve sent]] six emails*); how long, the activity: continuous (*I[['ve been sending]] emails all morning*).",
+                      "*own, know, be* stay simple: *I[['ve owned]] this bike since 2019*, not *I've been owning*."],
+        },
+        "lv": {
+            "key": "Perfekts skatās atpakaļ no kāda brīža: no tagadnes (*have done*), no brīža pagātnē (*had done*) vai no brīža nākotnē (*will have done*). Kaut kas notika pirms šī brīža un ir svarīgs tajā.",
+            "head": "Kā to veido",
+            "choice": {"stack": "rows", "cols": ["Forma", "Piemērs"],
+                       "rows": [["Skatās atpakaļ no tagadnes", "*have / has* + 3. forma",
+                                 "*It's only Tuesday, and I[['ve]] already [[spent]] my weekly budget.*"],
+                                ["Skatās atpakaļ no brīža pagātnē", "*had* + 3. forma",
+                                 "*It was the first time I [[had flown]] alone, so I was nervous.*"],
+                                ["Skatās atpakaļ no brīža nākotnē", "*will have* + 3. forma",
+                                 "*By Friday I[['ll have finished]] the report. Probably.*"],
+                                ["Aiz to un aiz -ing", "*to have* + 3. forma; *having* + 3. forma",
+                                 "*She seems [[to have forgotten]] our meeting. He admitted [[having eaten]] my yoghurt.*"]]},
+            "uses": [U("Vai laiks vēl turpinās?", ["today", "this week", "this morning"],
+                       ["I[['ve had]] three coffees this morning. (vēl ir rīts)",
+                        "I [[had]] three coffees this morning. (saka pēcpusdienā: Past Simple)"], "upto"),
+                     U("Pirmā, otrā … reize", ["This is the first time", "It was the first time"],
+                       ["This is the first time I[['ve made]] bread. (tagad: Present Perfect)",
+                        "It was the first time I [[had seen]] snow. (toreiz: Past Perfect)"]),
+                     U("Brīdis nākotnē aiz *the moment, once, as soon as*", ["the moment", "once", "as soon as"],
+                       ["Call me the moment you[['ve landed]]. (= kad būsi nolaidies)"]),
+                     U("*since*: kad sākās + līdz šim", ["since"],
+                       ["Since I [[bought]] a smartwatch, I[['ve become]] obsessed with steps."])],
+            "mistakes": [["It's the first time I [[eat]] sushi.", "It's the first time I[['ve eaten]] sushi.",
+                          "Latviski \"pirmo reizi ēdu\" ir tagadnē; angliski *I've eaten*."],
+                         ["You can leave the moment you [[finished]].", "You can leave the moment you[['ve finished]]."],
+                         ["He admitted [[to eat]] my yoghurt.", "He admitted [[having eaten]] my yoghurt."]],
+            "watch": ["Cik daudz: vienkāršā forma (*I[['ve sent]] six emails*); cik ilgi, pati darbība: ilgstošā forma (*I[['ve been sending]] emails all morning*).",
+                      "*own, know, be* paliek vienkāršajā formā: *I[['ve owned]] this bike since 2019*, nevis *I've been owning*."],
+        },
+    },
+    "should_have": {
+        "en": {
+            "key": "*should have / could have* + 3rd form talk about the past: what was right or possible, but did not happen.",
+            "choice": {"cols": ["Meaning", "Example"],
+                       "rows": [["should have + 3rd form", "it didn't happen, and that was a mistake", "*You [[should have asked]] me.*"],
+                                ["shouldn't have + 3rd form", "it happened, and that was a mistake", "*I [[shouldn't have stayed]] up so late.*"],
+                                ["could have + 3rd form", "it was possible, but it didn't happen", "*We [[could have gone]] by train. You [[could have called]] me!*"]]},
+            "uses": [U("Questions", ["Should I have…?", "What should I have…?"],
+                       ["[[Should I have called]] the hotel first?", "What [[should we have done]]?"])],
+            "mistakes": [["You [[should told]] me.", "You [[should have told]] me."],
+                         ["You should have [[tell]] me.", "You should have [[told]] me."],
+                         ["You should [[of]] booked earlier.", "You should [[have]] booked earlier."],
+                         ["You [[must have told]] me! (criticism)", "You [[should have told]] me!"]],
+            "watch": ["We say *should've*, but we write *should have*, never *should of*."],
+        },
+        "lv": {
+            "key": "*should have / could have* + 3. forma runā par pagātni: kas būtu bijis pareizi vai iespējams, bet nenotika.",
+            "choice": {"cols": ["Nozīme", "Piemērs"],
+                       "rows": [["should have + 3. forma", "tas nenotika, un tā bija kļūda", "*You [[should have asked]] me.*"],
+                                ["shouldn't have + 3. forma", "tas notika, un tā bija kļūda", "*I [[shouldn't have stayed]] up so late.*"],
+                                ["could have + 3. forma", "tas bija iespējams, bet nenotika", "*We [[could have gone]] by train. You [[could have called]] me!*"]]},
+            "uses": [U("Jautājumi", ["Should I have…?", "What should I have…?"],
+                       ["[[Should I have called]] the hotel first?", "What [[should we have done]]?"])],
+            "mistakes": [["You [[should told]] me.", "You [[should have told]] me.", "Tulkojot burtiski \"vajadzēja pateikt\", gribas *should told*; pagātni rāda *have* + 3. forma."],
+                         ["You should have [[tell]] me.", "You should have [[told]] me."],
+                         ["You should [[of]] booked earlier.", "You should [[have]] booked earlier."],
+                         ["You [[must have told]] me! (pārmetums)", "You [[should have told]] me!", "*must have* ir secinājums (droši vien pateici), nevis pārmetums."]],
+            "watch": ["Runā saka *should've*, bet raksta *should have*, nekad *should of*."],
+        },
+    },
+    "comparison": {
+        "en": {
+            "key": "Two things: *-er* or *more* + *than*. One of all: *the -est* or *the most*.",
+            "choice": {"cols": ["comparative", "superlative"],
+                       "rows": [["short: tall", "*[[taller]]*", "*[[the tallest]]*"],
+                                ["-y: easy", "*[[easier]]*", "*[[the easiest]]*"],
+                                ["long: expensive", "*[[more expensive]]*", "*[[the most expensive]]*"],
+                                ["good / bad / far", "*[[better]] / [[worse]] / [[further]]*", "*[[the best]] / [[the worst]] / [[the furthest]]*"]],
+                       "note": "Spelling: *big → [[bigger]], nice → [[nicer]], hot → [[hotter]]*."},
+            "uses": [U("Compare two: *than*; one of all: *the … in*", ["than", "in the class", "in the world"],
+                       ["Riga is [[bigger than]] Jelgava.", "She is [[the tallest]] student in the class."]),
+                     U("The same: *as … as*; less: *not as … as*", ["as … as", "not as … as"],
+                       ["My phone is [[as fast as]] yours.", "This bag is [[not as heavy as]] that one."]),
+                     U("How big the difference is", ["much", "a lot", "a bit"],
+                       ["This one is [[much cheaper]].", "It's [[a bit colder]] today."]),
+                     U("How you do something: *-ly* words take *more*; *fast, hard* take *-er*", ["more slowly", "faster", "better"],
+                       ["Please drive [[more slowly]].", "He runs [[faster]] than me.", "She sings [[better]] than her sister."])],
+            "mistakes": [["She is [[more tall]] than me.", "She is [[taller]] than me."],
+                         ["This one is [[more bigger]].", "This one is [[bigger]]."],
+                         ["He is older [[that]] me.", "He is older [[than]] me."],
+                         ["It's [[the most good]] café in town.", "It's [[the best]] café in town."],
+                         ["Can you speak [[more slow]]?", "Can you speak [[more slowly]]?"]],
+            "watch": ["*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
+                      "*fun* → *more fun*: *It was [[more fun]] than I thought.*"],
+        },
+        "lv": {
+            "key": "Divas lietas: *-er* vai *more* + *than*. Viena no visām: *the -est* vai *the most*.",
+            "choice": {"cols": ["pārākā pakāpe", "vispārākā pakāpe"],
+                       "rows": [["īss: tall", "*[[taller]]*", "*[[the tallest]]*"],
+                                ["-y: easy", "*[[easier]]*", "*[[the easiest]]*"],
+                                ["garš: expensive", "*[[more expensive]]*", "*[[the most expensive]]*"],
+                                ["good / bad / far", "*[[better]] / [[worse]] / [[further]]*", "*[[the best]] / [[the worst]] / [[the furthest]]*"]],
+                       "note": "Rakstība: *big → [[bigger]], nice → [[nicer]], hot → [[hotter]]*."},
+            "uses": [U("Divas lietas: *than*; viena no visām: *the … in*", ["than", "in the class", "in the world"],
+                       ["Riga is [[bigger than]] Jelgava.", "She is [[the tallest]] student in the class."]),
+                     U("Vienāds: *as … as*; mazāk: *not as … as*", ["as … as", "not as … as"],
+                       ["My phone is [[as fast as]] yours.", "This bag is [[not as heavy as]] that one."]),
+                     U("Cik liela ir atšķirība", ["much", "a lot", "a bit"],
+                       ["This one is [[much cheaper]].", "It's [[a bit colder]] today."]),
+                     U("Kā kaut ko dara: vārdi ar *-ly* ņem *more*; *fast, hard* ņem *-er*", ["more slowly", "faster", "better"],
+                       ["Please drive [[more slowly]].", "He runs [[faster]] than me.", "She sings [[better]] than her sister."])],
+            "mistakes": [["She is [[more tall]] than me.", "She is [[taller]] than me."],
+                         ["This one is [[more bigger]].", "This one is [[bigger]]."],
+                         ["He is older [[that]] me.", "He is older [[than]] me."],
+                         ["It's [[the most good]] café in town.", "It's [[the best]] café in town."],
+                         ["Can you speak [[more slow]]?", "Can you speak [[more slowly]]?"]],
+            "watch": ["*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
+                      "*fun* → *more fun*: *It was [[more fun]] than I thought.*"],
+        },
+    },
+}
+
+
+def merge(cards2):
+    cards2.update(CARDS)
+    for lang in ("en", "lv"):   # prep_move: the place word next to the preposition, the example in its own column
+        c = cards2["prep_move"][lang]["choice"]
+        if len(c["cols"]) == 2 and all(len(r) == 2 for r in c["rows"]):
+            c["cols"] = ["example"] if lang == "en" else ["piemērs"]

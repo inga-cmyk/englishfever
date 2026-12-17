@@ -32,7 +32,8 @@ tx(T, L, 3, "Make a yes/no question: There is a gym in your hotel.", "Is there a
 tx(T, L, 3, "Make it negative: There are many shops in my village.",
    "There aren't many shops in my village. | There are not many shops in my village.",
    "Negative: *there aren't* (*are not*) + two or more things.", "Noliegums: *there aren't* (*are not*) + vairākas lietas.")
-od(T, L, 2, "Put the words in order to make a question.", "how many hotels are there in your town", *Q1,
+od(T, L, 2, "Put the words in order to make a question.", "how many hotels are there in your town",
+   "A question with *How many* + two or more: *How many hotels are there…?*", "Jautājums ar *How many* + vairākas lietas: *How many hotels are there…?*",
    also=["how many hotels in your town are there"])   # blind th1216: second order accepted
 od(T, L, 2, "Put the words in order.", "there is a supermarket next to my office", *LVIR,
    also=["next to my office there is a supermarket", "is there a supermarket next to my office"])   # blind th1216: without big, office and supermarket swapped gave another sentence
@@ -83,7 +84,8 @@ mc(T, L, 2, "Choose the correct option: My son is only sixteen, so he isn't ___ 
 mc(T, L, 3, "Which sentence is correct?", "This suitcase is too heavy for me to lift.",
    ["This suitcase is too heavy for me lift.", "This suitcase is too heavy that I can lift it.", "This suitcase is too much heavy for me to lift."], *FOR)
 mc(T, L, 3, "Which sentence has a mistake?", "She isn't enough tall to reach the top shelf.",
-   ["He's too young to watch this film alone.", "We were too tired to cook dinner last night.", "They're rich enough to buy a second house."], *EN)
+   ["He's too young to watch this film alone.", "We were too tired to cook dinner last night.", "They're rich enough to buy a second house."],
+   "*enough* comes after the adjective: *tall enough to*, not *enough tall*.", "*enough* ir aiz īpašības vārda: *tall enough to*, nevis *enough tall*.")
 mc(T, L, 2, "Choose the correct option: The film was ___ for the children to watch, so we switched it off.", "too scary", ["enough scary", "too much scary"],
    "*too* + adjective: *too scary*. Not *too much* before an adjective, and *enough* goes after it.",
    "*too* + īpašības vārds: *too scary*. Pirms īpašības vārda nav *too much*, un *enough* ir aiz tā.")

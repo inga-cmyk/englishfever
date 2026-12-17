@@ -12175,7 +12175,7 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [
-      "*a lot of* + a word without *-s* (*traffic, snow, noise*): *[[there is]]* or *[[there was]]*."
+      "*a lot of* + something you can't count (*traffic, snow, noise*): *[[there is]] / [[there was]]*. With people or things you can count: *[[There were]] a lot of people.*"
      ],
      "key": "Something exists or is somewhere: *there is* + one, *there are* + more than one.",
      "rel": [
@@ -12188,7 +12188,7 @@ return json_decode(<<<'EF_JSON_END'
      ]
     },
     "watch": [
-     "*a lot of* + a word without *-s* (*traffic, snow, noise*): *[[there is]]* or *[[there was]]*."
+     "*a lot of* + something you can't count (*traffic, snow, noise*): *[[there is]] / [[there was]]*. With people or things you can count: *[[There were]] a lot of people.*"
     ]
    },
    "rule_lv": {
@@ -12274,7 +12274,7 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [
-      "*a lot of* + vārds bez *-s* (*traffic, snow, noise*): *[[there is]]* vai *[[there was]]*."
+      "*a lot of* + kaut kas neskaitāms (*traffic, snow, noise*): *[[there is]] / [[there was]]*. Ar cilvēkiem vai skaitāmām lietām: *[[There were]] a lot of people.*"
      ],
      "key": "Kaut kas ir vai atrodas kaut kur: *there is* + viens, *there are* + vairāki.",
      "rel": [
@@ -12287,7 +12287,7 @@ return json_decode(<<<'EF_JSON_END'
      ]
     },
     "watch": [
-     "*a lot of* + vārds bez *-s* (*traffic, snow, noise*): *[[there is]]* vai *[[there was]]*."
+     "*a lot of* + kaut kas neskaitāms (*traffic, snow, noise*): *[[there is]] / [[there was]]*. Ar cilvēkiem vai skaitāmām lietām: *[[There were]] a lot of people.*"
     ]
    },
    "card": "A2"
@@ -12370,7 +12370,7 @@ return json_decode(<<<'EF_JSON_END'
        "t": "*Too or very, quite*?",
        "s": [
         "too: a problem",
-        "very, quite: only a lot"
+        "very, quite: no problem"
        ],
        "ex": [
         "The room is [[very]] warm, but it's nice.",
@@ -12468,7 +12468,7 @@ return json_decode(<<<'EF_JSON_END'
        "t": "Too vai very, quite?",
        "s": [
         "too: problēma",
-        "very, quite: tikai ļoti"
+        "very, quite: nav problēmas"
        ],
        "ex": [
         "The room is [[very]] warm, but it's nice.",

@@ -2743,18 +2743,6 @@
       var pts = String(v.key).split(/;\s+|(?<=[.?!])\s+(?=[*A-ZĀČĒĢĪĶĻŅŠŪŽ])/).map(function (x) { x = x.replace(/[.;]\s*$/, '').trim(); return x.charAt(0).toUpperCase() + x.slice(1); }).filter(Boolean);
       parts.push(pts.length > 1 ? h('ul', { class: 'rc-main' }, pts.map(function (x) { return h('li', null, richHl(x)); })) : h('p', { class: 'rc-main' }, richHl(v.key)));
     }
-    if (v.rel && v.rel.length && state.meta) {   // related topics, easier and next, open their own card (teacher, 17 December)
-      var relGroup = function (k, label) {
-        var items = v.rel.filter(function (r) { return !k || r.k === k; }).map(function (r) { return skillById(r.id); }).filter(Boolean)
-          .map(function (sk, i) { return [sk, i]; }).sort(function (a, b) { var x = (a[0].levels || [''])[0] || '', y = (b[0].levels || [''])[0] || ''; return x < y ? -1 : x > y ? 1 : a[1] - b[1]; }).map(function (p) { return p[0]; });   // easiest first
-        if (!items.length) return null;
-        return h('span', { class: 'rc-rel-g' }, h('span', { class: 'rc-rel-l' }, label), items.map(function (sk) {
-          var lvl = (sk.levels && sk.levels[0] || '').slice(0, 2);
-          return h('a', { class: 'rc-rel-a', href: '#', onclick: function (e) { e.preventDefault(); openRuleLink(sk.id, lv); } }, sk.label.split(/[:(]/)[0].trim(), lvl ? h('span', { class: 'rc-rel-lvl' }, lvl) : null);
-        }));
-      };
-      parts.push(h('div', { class: 'rc-rel' }, relGroup(null, lv ? 'Saistītās tēmas:' : 'Related topics:')));
-    }
     var ruleCols = v.choice && /^(form|forma|examples?|piemēri|piemērs|when|kad|meaning|nozīme)$/i.test(String(v.choice.cols[0]).trim());   // a table of rules, not of forms
     parts.push(h('h3', { class: 'rc-h' }, v.head || (ruleCols ? T.rule : T.form)));
     if (v.table) {
@@ -2821,6 +2809,18 @@
       })));
     }
     if (watch && watch.length) parts.push(h('div', { class: 'watch' }, h('b', null, '⚠ ', T.watch), h('ol', null, watch.map(function (x) { return h('li', null, richHl(x)); }))));
+    if (v.rel && v.rel.length && state.meta) {   // related topics open their own card; at the end, above the practice button (teacher, 17 December)
+      var relGroup = function (k, label) {
+        var items = v.rel.filter(function (r) { return !k || r.k === k; }).map(function (r) { return skillById(r.id); }).filter(Boolean)
+          .map(function (sk, i) { return [sk, i]; }).sort(function (a, b) { var x = (a[0].levels || [''])[0] || '', y = (b[0].levels || [''])[0] || ''; return x < y ? -1 : x > y ? 1 : a[1] - b[1]; }).map(function (p) { return p[0]; });   // easiest first
+        if (!items.length) return null;
+        return h('span', { class: 'rc-rel-g' }, h('span', { class: 'rc-rel-l' }, label), items.map(function (sk) {
+          var lvl = (sk.levels && sk.levels[0] || '').slice(0, 2);
+          return h('a', { class: 'rc-rel-a', href: '#', onclick: function (e) { e.preventDefault(); openRuleLink(sk.id, lv); } }, sk.label.split(/[:(]/)[0].trim(), lvl ? h('span', { class: 'rc-rel-lvl' }, lvl) : null);
+        }));
+      };
+      parts.push(h('div', { class: 'rc-rel' }, relGroup(null, lv ? 'Saistītās tēmas:' : 'Related topics:')));
+    }
     return h('div', { class: 'rulecard rc2' }, parts);
   }
   function ruleCard(s, lv) {

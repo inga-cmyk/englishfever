@@ -2774,7 +2774,7 @@
             return h('div', { class: 'rc-row-b' }, r.slice(1).map(function (c, i) { return h('div', { class: i ? 'rc-row-eg' : 'rc-row-d' }, cellRich(c)); }));
           }));
         })));
-      } else parts.push(h('div', { class: 'rc-stack' }, v.choice.cols.map(function (c, i) {
+      } else parts.push(h('div', { class: 'rc-stack rc-ch' }, v.choice.cols.map(function (c, i) {
         return h('div', { class: 'rc-col' }, h('div', { class: 'rc-col-h big' }, c), v.choice.rows.map(function (r) {
           return h('div', { class: 'rc-col-r' }, h('span', { class: 'who' }, richHl(r[0])), h('span', null, cellRich(r[i + 1])));
         }));

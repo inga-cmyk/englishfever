@@ -1638,3 +1638,7 @@ input[type="text"], input[type="password"], input[type="search"], input[type="em
 .rc2 .rc-eg em.kw, .rc2 .rc-ex em.kw, .rc2 .rc-pair em.kw { background: none; padding: 0; font-style: italic; font-weight: inherit; }
 .rc2 .rc-col-h em.kw, .rc2 thead th em.kw, .rc2 .rc-use-t em.kw { color: inherit; }
 .rc2 em.kw { padding: 0 .2em; }
+/* the situation in a choice table stands out (teacher, 17 December): darker and semi-bold; on a phone the row label (Form, Use) is a small heading above, not an empty column */
+.rc-choice .rc-desc, .rc-ch .rc-desc { color: var(--text); font-weight: 600; }
+.rc-ch .rc-col-r { grid-template-columns: 1fr; gap: 4px; }
+.rc-ch .rc-col-r .who { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }

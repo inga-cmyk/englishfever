@@ -1199,26 +1199,27 @@
       })); }
       draw();
     }
-    if (!firstVisit) { var sc = studyCard(); if (sc) nodes.push(sc); }   // not on the first visit: a new learner meets the ring first
+    var sc = studyCard(); if (sc) nodes.push(sc);   // the first visit too (teacher, 17 December)
     if (adv.advent) nodes.push(adventPeek(adv.advent));
     show(h('div', { class: 'home home-new' }, nodes));
     if (state.goAdvent && adv.advent) { state.goAdvent = false; openAdvent(adv.advent); }
     if (!resume && !wl) welcomeBack(d);
   }
   /** The Keep Going card for the teacher's master's study (teacher, 17 December): a calendar "JAN 11", three centred lines,
-   *  Read more opens the study page in a new tab, × hides it for good. Shown until the course starts. Not a "help improve the app" note.
+   *  Read more opens the study page in a new tab, × hides it until tomorrow. Every learner, the first visit too, until the course starts. Not a "help improve the app" note.
    *  Class names: study-*, never ad-/adv-/banner/promo (ad blockers hide those). */
   var STUDY_URL = 'https://englishfever.com/en/testetaji/', STUDY_UNTIL = '2027-01-11';
   function studyCard() {
-    try { if (localStorage.getItem('ef_study_hidden')) return null; } catch (e) {}
     var t = new Date(), today = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
     if (today > STUDY_UNTIL) return null;
+    try { if (localStorage.getItem('ef_study_hidden') === today) return null; } catch (e) {}   // × hides it for today only: it shows every day (teacher, 17 December)
+    var lvOn = state.user.lang === 'lv';   // the learner's explanation language: Latvian text too (teacher, 17 December)
     var box = h('div', { class: 'study-card' },
       h('span', { class: 'study-cal', 'aria-hidden': 'true' }, h('span', { class: 'study-cal-m' }, 'JAN'), h('span', { class: 'study-cal-d' }, h('i', null, '11'))),
-      h('span', { class: 'study-txt' }, h('b', null, 'Keep Going for 8 weeks'), h('span', { class: 'study-l2' }, 'Free course, starts in January'),
-        h('a', { class: 'study-more', href: STUDY_URL, target: '_blank', rel: 'noopener', onclick: function () { track('study_open'); } }, 'Read more', icon('arrow'))));
-    box.appendChild(h('button', { type: 'button', class: 'study-x', 'aria-label': 'Hide', onclick: function () {
-      try { localStorage.setItem('ef_study_hidden', String(Date.now())); } catch (e) {}
+      h('span', { class: 'study-txt' }, h('b', null, lvOn ? 'Keep Going 8 nedēļas' : 'Keep Going for 8 weeks'), h('span', { class: 'study-l2' }, lvOn ? 'Bez maksas, sākas janvārī' : 'Free course, starts in January'),
+        h('a', { class: 'study-more', href: STUDY_URL, target: '_blank', rel: 'noopener', onclick: function () { track('study_open'); } }, lvOn ? 'Lasīt vairāk' : 'Read more', icon('arrow'))));
+    box.appendChild(h('button', { type: 'button', class: 'study-x', 'aria-label': lvOn ? 'Paslēpt' : 'Hide', onclick: function () {
+      try { localStorage.setItem('ef_study_hidden', today); } catch (e) {}
       track('study_hide'); var w = box.parentNode; if (w) w.remove();
     } }, '×'));
     return h('div', { class: 'study-slot' }, box);

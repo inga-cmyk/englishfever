@@ -2,6 +2,16 @@
 
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
+## Live: version 2026-12-17 10:13 (17 December, commit 5a9e2ab, deployed by the agent on Inga's request)
+
+Adaptivity fixes after the study on real learner data (report: "Vai lietotne pielāgojas skolēnam: pārskats"):
+- Feedback no longer says "Next one is a bit harder / easier" (Inga: not until task difficulties are proven).
+- Learned is kept once reached, lost only under 60% of the last 12; a topic with fewer than 10 tasks is learned when all are right.
+- My level shows less than the level test only with mostly wrong answers at (or clearly below) the test level; old C1 tests count as B2 (they sent learners to the first A2 step).
+- The path level moves with the last 40 answers: 85%+ at the level (20+ answers) one level up, under 50% (10+ answers) one down.
+- Fix-it-now row: the practice ends properly when a topic ran out of tasks before the chosen length.
+Server backup of the old files: ~/bak1217c/.
+
 ## Live: version 2026-12-17 07:40 (17 December, commit a97208f, deployed by the agent on Inga's request)
 - **Live: version 2026-12-17 09:28**, deployed by the agent on Inga's request ("liec iekšā"), 17 Dec 2026: rule cards reworked (green key box as bullet points, key words marked, related topics at the end, notes moved into tables, button "Start practice / Pildīt uzdevumus"). Server backup ~/bak1217b/.
 - **Grammar rules tab:** open book icon in the phone tab bar (ui.js icon "bookopen").

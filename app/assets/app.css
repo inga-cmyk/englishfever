@@ -1642,3 +1642,7 @@ input[type="text"], input[type="password"], input[type="search"], input[type="em
 .rc-choice .rc-desc, .rc-ch .rc-desc { color: var(--text); font-weight: 600; }
 .rc-ch .rc-col-r { grid-template-columns: 1fr; gap: 4px; }
 .rc-ch .rc-col-r .who { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.rc-ch .rc-seg { display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 12px; align-items: start; }
+.rc-ch .rc-seg .rc-eg { margin-top: 0; }
+.rc-ch .rc-seg.more { margin-top: 12px; }
+.rc-ch .rc-seg > .rc-eg:only-child { grid-column: 2; }

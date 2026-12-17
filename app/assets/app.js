@@ -2671,7 +2671,7 @@
     var out = document.createDocumentFragment();
     String(t || '').split('*').forEach(function (part, i) {
       if (!part) return;
-      if (i % 2) { var em = document.createElement('em'); if (isKw(part)) em.className = 'kw'; em.appendChild(hl(part)); out.appendChild(em); } else out.appendChild(hl(part));
+      if (i % 2) { var em = document.createElement('em'); var kw = isKw(part); if (kw) em.className = 'kw'; em.appendChild(hl(kw ? part.replace(/-/g, '\u2011') : part)); out.appendChild(em); } else out.appendChild(hl(part));
     });
     return out;
   }

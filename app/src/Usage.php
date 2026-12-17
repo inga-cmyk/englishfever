@@ -37,6 +37,8 @@ final class Usage
         'path_done_note' => 'Saw "Step N done! Next" on Home after a path step',
         'home_go' => 'Pressed the big button on Home (what it started: resume / second_chance / path / surprise)',
         'advent_peek' => 'Opened the Advent calendar from the bar on Home',
+        'study_open' => 'Opened the Keep Going study page from the card on Home',
+        'study_hide' => 'Hid the Keep Going study card on Home',
     ];
     private const DAY_CAP = 2000;   // per learner per day: a page that loops cannot fill the table
 

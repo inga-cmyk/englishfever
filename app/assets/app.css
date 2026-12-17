@@ -1655,3 +1655,33 @@ input[type="text"], input[type="password"], input[type="search"], input[type="em
 ul.rc-main { margin-left: 0; margin-right: 0; padding: 12px 14px 12px 34px; list-style: disc; }
 ul.rc-main li { margin: 2px 0; }
 ul.rc-main li::marker { color: var(--good); }
+
+/* the Keep Going study card on Home (teacher, 17 December): between the ring and the Advent bar, as wide as the bar;
+   2px edges like the fields; on hover a gold-raspberry light runs once round the edge, like the ring but quick */
+@property --study-a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.study-slot { flex: .55; display: flex; align-items: center; justify-content: center; padding: 8px 0 20px; }
+.study-card { position: relative; display: flex; align-items: center; gap: 14px; width: 100%; max-width: 480px; box-sizing: border-box;
+  padding: 14px 44px 14px 16px; background: var(--card); color: var(--text); border: 2px solid #948C7C; border-radius: 14px; }
+.study-card::before { content: ''; position: absolute; inset: -2px; border-radius: 14px; padding: 3px; pointer-events: none; opacity: 0;
+  background: conic-gradient(from var(--study-a), transparent 0 55%, #DEC17A 70%, #C42350 86%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+.study-card:hover::before, .study-card:focus-within::before { animation: study-run 1.1s ease-out 1; }
+@keyframes study-run { 0% { --study-a: 0deg; opacity: 1; } 85% { opacity: 1; } 100% { --study-a: 360deg; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .study-card:hover::before, .study-card:focus-within::before { animation: none; } }
+.study-cal { flex: none; width: 52px; border-radius: 9px; overflow: hidden; background: #F7F4EE; border: 2px solid #DC5A72; text-align: center; }
+.study-cal-m { display: block; background: #DC5A72; color: #fff; font-weight: 800; font-size: .72rem; letter-spacing: .06em; padding: 3px 0; }
+.study-cal-d { display: block; padding: 5px 0 6px; }
+.study-cal-d i { font-style: normal; display: inline-block; font-weight: 900; font-size: 1.15rem; color: #1E2030; border: 2.5px solid #DC5A72; border-radius: 50%; padding: 1px 6px; }
+.study-txt { flex: 1; text-align: center; }
+.study-txt b { display: block; font-size: 1.12rem; line-height: 1.3; color: var(--text); }
+.study-l2 { display: block; font-size: .98rem; color: var(--text-soft); margin-top: 3px; line-height: 1.35; }
+.study-more, .study-more:hover, .study-more:visited { display: inline-flex; align-items: center; gap: 4px; margin-top: 6px; font-weight: 700; color: #C42350; text-decoration: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .study-more, :root:not([data-theme="light"]) .study-more:hover { color: #E0577F; } }
+:root[data-theme="dark"] .study-more, :root[data-theme="dark"] .study-more:hover { color: #E0577F; }
+.study-more::after { content: ''; position: absolute; inset: 0; border-radius: 14px; }   /* the whole card opens the page */
+.study-more svg { width: 18px; height: 18px; }
+.study-x { position: absolute; z-index: 1; top: 6px; right: 6px; width: 36px; height: 36px; border: 0; background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; border-radius: 50%; }
+.study-x:hover, .study-x:focus-visible { color: var(--text); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .study-card { border-color: #968F85; } }
+:root[data-theme="dark"] .study-card { border-color: #968F85; }

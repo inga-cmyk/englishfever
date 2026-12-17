@@ -350,8 +350,89 @@ MODAL_ROWS = {
             "|| *You [[should have]] called.*",
             "|| *We [[had to]] wait an hour.* ;; || *I [[didn't have to]] pay.*"]],
 }
-REL = {   # topic: [(topic id, "easier" | "next")]
-    "modal_verbs": [("present_simple", "easier"), ("more_modals", "next"), ("should_have", "next")],
+REL = {   # topic: related topics (teacher, 17 Dec: just "related topics", shown easiest first)
+    "present_simple": "present_continuous cmp_pres aux_verbs agreement adv_present",
+    "present_continuous": "present_simple cmp_pres future adv_present",
+    "past_simple": "have_past past_continuous cmp_pp_ps used_to adv_past",
+    "past_continuous": "past_simple cmp_ps_pc narrative adv_past",
+    "present_perfect": "past_simple cmp_pp_ps cmp_ppc adv_perfect",
+    "present_perfect_continuous": "present_perfect cmp_ppc adv_perfect",
+    "past_perfect": "past_simple narrative cond_third adv_past",
+    "future": "present_continuous cond_first future_passive adv_will",
+    "present_simple_passive": "present_simple past_simple_passive active_passive passive_modals",
+    "past_simple_passive": "past_simple present_simple_passive active_passive present_perfect_passive",
+    "present_continuous_passive": "present_continuous present_simple_passive active_passive",
+    "present_perfect_passive": "present_perfect past_simple_passive active_passive",
+    "future_passive": "future present_simple_passive passive_modals",
+    "modal_verbs": "present_simple more_modals should_have",
+    "comparison": "adverbs so_such too_to",
+    "cond_zero": "present_simple cond_first time_clauses",
+    "cond_first": "cond_zero future cond_second time_clauses",
+    "cond_second": "cond_first cond_third unreal_time",
+    "cond_third": "cond_second past_perfect should_have cond_mixed",
+    "cond_mixed": "cond_second cond_third cond_advanced",
+    "cond_advanced": "cond_second cond_mixed unreal_time adv_subj",
+    "rep_statements": "past_simple past_perfect rep_questions rep_verbs",
+    "rep_questions": "rep_statements ind_polite subject_object_q rep_verbs",
+    "rep_verbs": "verb_patterns rep_statements rep_questions",
+    "ind_polite": "aux_verbs subject_object_q rep_questions ind_advanced",
+    "ind_advanced": "ind_polite rep_questions",
+    "used_to": "past_simple present_simple verb_patterns",
+    "articles": "irregular_plurals quantity articles_b1 adv_art_one",
+    "quantity": "irregular_plurals articles indefinite_pronouns each_every",
+    "relative_clauses": "conj_basic adv_part",
+    "time_clauses": "conj_basic future cond_first",
+    "question_tags": "aux_verbs subject_object_q",
+    "subject_object_q": "aux_verbs question_tags ind_polite",
+    "verb_patterns": "dep_prepositions used_to rep_verbs",
+    "more_modals": "modal_verbs passive_modals should_have adv_can",
+    "passive_modals": "modal_verbs present_simple_passive causative",
+    "causative": "present_simple_passive passive_modals",
+    "two_objects": "present_simple_passive",
+    "adj_ed_ing": "adj_order adverbs",
+    "adj_order": "adj_ed_ing comparison",
+    "adverbs": "adj_order comparison so_such adv_order",
+    "so_such": "comparison too_to adverbs",
+    "indefinite_pronouns": "quantity each_every",
+    "dep_prepositions": "prep_time_place verb_patterns adv_prep",
+    "agreement": "present_simple irregular_plurals adv_agree",
+    "irregular_plurals": "articles quantity agreement",
+    "prep_time_place": "prep_move dep_prepositions adv_art_time",
+    "aux_verbs": "present_simple have_got question_tags subject_object_q",
+    "cmp_pres": "present_simple present_continuous adv_present",
+    "have_past": "past_simple have_got",
+    "have_got": "present_simple aux_verbs have_past",
+    "each_every": "quantity indefinite_pronouns agreement",
+    "prep_move": "prep_time_place dep_prepositions",
+    "there_is": "articles quantity",
+    "too_to": "comparison so_such verb_patterns",
+    "should_have": "modal_verbs more_modals cond_third",
+    "cmp_ppc": "present_perfect present_perfect_continuous adv_perfect",
+    "cmp_ps_pc": "past_simple past_continuous narrative",
+    "cmp_pp_ps": "past_simple present_perfect cmp_ppc",
+    "narrative": "cmp_ps_pc past_perfect narrative_b2",
+    "narrative_b2": "narrative adv_past",
+    "articles_b1": "articles adv_art_gen adv_art_time",
+    "conj_basic": "conj_linkers time_clauses",
+    "conj_linkers": "conj_basic conj_clauses",
+    "conj_clauses": "conj_linkers conj_b2",
+    "conj_b2": "conj_clauses",
+    "unreal_time": "cond_second cond_advanced adv_subj",
+    "adv_present": "present_simple present_continuous cmp_pres",
+    "adv_past": "past_continuous past_perfect narrative_b2",
+    "adv_perfect": "present_perfect cmp_ppc past_perfect",
+    "adv_will": "future modal_verbs adv_can",
+    "adv_can": "modal_verbs more_modals adv_will",
+    "adv_subj": "cond_second unreal_time cond_advanced",
+    "adv_agree": "agreement each_every",
+    "adv_prep": "dep_prepositions prep_time_place relative_clauses",
+    "adv_part": "relative_clauses active_passive",
+    "adv_order": "adverbs cond_advanced",
+    "active_passive": "present_simple_passive past_simple_passive passive_modals",
+    "adv_art_one": "articles adv_art_gen",
+    "adv_art_gen": "articles articles_b1 adv_art_names",
+    "adv_art_names": "articles adv_art_gen adv_art_time",
+    "adv_art_time": "prep_time_place articles_b1 adv_art_names",
 }
 
 
@@ -363,4 +444,51 @@ def merge_pilot2(cards2):
         c["uses"] = [u for u in c["uses"] if "could* and *had to" not in u["t"] and "could* un *had to" not in u["t"]]   # the past is in the table now
     for sid, rel in REL.items():
         for lang in ("en", "lv"):
-            if cards2.get(sid, {}).get(lang): cards2[sid][lang]["rel"] = [{"id": i, "k": k} for i, k in rel]
+            if cards2.get(sid, {}).get(lang): cards2[sid][lang]["rel"] = [{"id": i} for i in rel.split()]
+
+
+# Notes under a table read as unimportant (teacher, 17 Dec): move them into the table where they
+# keep the card's own topic. Each entry: (EN row, LV row) appended to the choice table.
+NOTE_ROWS = {
+    "quantity": (["almost none", "|| *[[Few]] people came.*", "|| *There's [[little]] milk left.*"],
+                 ["gandrīz nemaz", "|| *[[Few]] people came.*", "|| *There's [[little]] milk left.*"]),
+    "verb_patterns": (["After a preposition", "always *-ing* || *good at [[cooking]]* ;; || *before [[leaving]]*", "", ""],
+                      ["Aiz prievārda", "vienmēr *-ing* || *good at [[cooking]]* ;; || *before [[leaving]]*", "", ""]),
+    "subject_object_q": (["With *be*, *can*…", "that word comes first || *What [[are]] you doing?* ;; || *Who [[can]] you see?*", "|| *Who [[is]] coming?* ;; || *Who [[can]] help me?*"],
+                         ["Ar *be*, *can*…", "šis vārds ir pirmais || *What [[are]] you doing?* ;; || *Who [[can]] you see?*", "|| *Who [[is]] coming?* ;; || *Who [[can]] help me?*"]),
+    "comparison": (["spelling: big, nice", "*[[bigger]], [[nicer]]*", "*[[the biggest]], [[the nicest]]*"],
+                   ["rakstība: big, nice", "*[[bigger]], [[nicer]]*", "*[[the biggest]], [[the nicest]]*"]),
+    "future": (["Negative", "|| *I [[won't]] tell anyone.*", "|| *She [[isn't going to]] come.*", "|| *We [[aren't meeting]] today.*"],
+               ["Noliegums", "|| *I [[won't]] tell anyone.*", "|| *She [[isn't going to]] come.*", "|| *We [[aren't meeting]] today.*"]),
+    "used_to": (["It becomes normal", "", "*get used to* || *I [[got used to]] the noise.*"],
+                ["Kļūst ierasts", "", "*get used to* = pierast || *I [[got used to]] the noise.*"]),
+    "question_tags": (["a name → a pronoun", "|| *Anna is late, isn't [[she]]?*", "|| *Tom can't swim, can [[he]]?*"],
+                      ["vārds → vietniekvārds", "|| *Anna is late, isn't [[she]]?*", "|| *Tom can't swim, can [[he]]?*"]),
+    "two_objects": (["thing = *it / them*", "not used", "the thing comes first || *Give [[it to me]], please.*"],
+                    ["lieta = *it / them*", "nelieto", "lieta ir pirmā || *Give [[it to me]], please.*"]),
+    "cond_second": (["*be*: were", "*were* for every person || *If I [[were]] you,*", "|| *I'd take the job.*"],
+                    ["*be*: were", "*were* visām personām || *If I [[were]] you,*", "|| *I'd take the job.*"]),
+    "cond_third": (["Less sure", "|| *If we [[had played]] better,*", "*could have / might have* || *we [[might have won]].*"],
+                   ["Mazāk droši", "|| *If we [[had played]] better,*", "*could have / might have* || *we [[might have won]].*"]),
+    "relative_clauses": (["left out", "*who / which / that* as the object", "*the film [[we saw]]*"],
+                         ["izlaists", "*who / which / that* kā papildinātājs", "*the film [[we saw]]*"]),
+    "rep_statements": (["*say / tell*", "|| *\"I'm tired.\"*", "*say* (+ *that*) || *He [[said]] that he was tired.* ;; *tell* + a person || *He [[told me]] that he was tired.*"],
+                       ["*say / tell*", "|| *\"I'm tired.\"*", "*say* (+ *that*) || *He [[said]] that he was tired.* ;; *tell* + cilvēks || *He [[told me]] that he was tired.*"]),
+    "ind_polite": (["*I wonder…*", "", "a full stop, not *?* || *I wonder where [[the station is]].*"],
+                   ["*I wonder…*", "", "punkts, nevis *?* || *I wonder where [[the station is]].*"]),
+}
+NOTE_DROP = ("adj_ed_ing", "dep_prepositions")   # the note only repeated the green key line
+NOTE_USE = {"more_modals": ({"t": "*can* has no future or perfect form: *be able to*", "ex": ["I'll [[be able to]] help.", "I haven't [[been able to]] call."]},
+                            {"t": "*can* nav nākotnes un perfekta formas: *be able to*", "ex": ["I'll [[be able to]] help.", "I haven't [[been able to]] call."]})}
+
+
+def merge_notes(cards2):
+    for sid, rows in NOTE_ROWS.items():
+        for lang, row in zip(("en", "lv"), rows):
+            ch = cards2[sid][lang]["choice"]
+            ch["rows"].append(row); ch.pop("note", None)
+    for sid in NOTE_DROP:
+        for lang in ("en", "lv"): cards2[sid][lang]["choice"].pop("note", None)
+    for sid, uses in NOTE_USE.items():
+        for lang, u in zip(("en", "lv"), uses):
+            c = cards2[sid][lang]; c["choice"].pop("note", None); c.setdefault("uses", []).insert(1, u)

@@ -2745,7 +2745,8 @@
     }
     if (v.rel && v.rel.length && state.meta) {   // related topics, easier and next, open their own card (teacher, 17 December)
       var relGroup = function (k, label) {
-        var items = v.rel.filter(function (r) { return !k || r.k === k; }).map(function (r) { return skillById(r.id); }).filter(Boolean);
+        var items = v.rel.filter(function (r) { return !k || r.k === k; }).map(function (r) { return skillById(r.id); }).filter(Boolean)
+          .map(function (sk, i) { return [sk, i]; }).sort(function (a, b) { var x = (a[0].levels || [''])[0] || '', y = (b[0].levels || [''])[0] || ''; return x < y ? -1 : x > y ? 1 : a[1] - b[1]; }).map(function (p) { return p[0]; });   // easiest first
         if (!items.length) return null;
         return h('span', { class: 'rc-rel-g' }, h('span', { class: 'rc-rel-l' }, label), items.map(function (sk) {
           var lvl = (sk.levels && sk.levels[0] || '').slice(0, 2);
@@ -2789,7 +2790,7 @@
           }));
         })));
       } else parts.push(h('div', { class: 'rc-stack rc-ch' }, v.choice.cols.map(function (c, i) {
-        return h('div', { class: 'rc-col' }, h('div', { class: 'rc-col-h big' }, c), v.choice.rows.map(function (r) {
+        return h('div', { class: 'rc-col' }, h('div', { class: 'rc-col-h big' }, c), v.choice.rows.filter(function (r) { return String(r[i + 1] || '').trim(); }).map(function (r) {   // an empty cell is no row on a phone
           return h('div', { class: 'rc-col-r' }, h('span', { class: 'who' }, richHl(r[0])), h('span', null, cellRich(r[i + 1])));
         }));
       })));

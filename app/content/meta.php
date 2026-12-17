@@ -168,7 +168,24 @@ return json_decode(<<<'EF_JSON_END'
       "Spelling with *he / she / it*: *He [[watches]] TV. She [[goes]] home. He [[studies]] law. She [[plays]] tennis. He [[has]] a car.*",
       "State verbs (*[[know]], [[like]], [[want]], [[need]], [[believe]]*) stay simple: *I [[know]] the answer.*"
      ],
-     "key": "Habits, facts and timetables: present simple. With *he / she / it* the verb takes *-s*; questions and negatives use *do / does*."
+     "key": "Habits, facts and timetables: present simple. With *he / she / it* the verb takes *-s*; questions and negatives use *do / does*.",
+     "rel": [
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "cmp_pres"
+      },
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "agreement"
+      },
+      {
+       "id": "adv_present"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -263,7 +280,24 @@ return json_decode(<<<'EF_JSON_END'
       "Rakstība ar *he / she / it*: *He [[watches]] TV. She [[goes]] home. He [[studies]] law. She [[plays]] tennis. He [[has]] a car.*",
       "Stāvokļa darbības vārdi (*[[know]], [[like]], [[want]], [[need]], [[believe]]*) paliek Present Simple: *I [[know]] the answer.*"
      ],
-     "key": "Ieradumi, fakti un saraksti: Present Simple. Ar *he / she / it* darbības vārdam ir *-s*; jautājumos un noliegumos ir *do / does*."
+     "key": "Ieradumi, fakti un saraksti: Present Simple. Ar *he / she / it* darbības vārdam ir *-s*; jautājumos un noliegumos ir *do / does*.",
+     "rel": [
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "cmp_pres"
+      },
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "agreement"
+      },
+      {
+       "id": "adv_present"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -409,7 +443,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*think* = have an opinion: simple; *think* = consider: continuous: *I [[think]] it's a good idea. I'm [[thinking]] about it.*"
      ],
-     "key": "*am / is / are* + *-ing*: something happening now or around now, for a short time."
+     "key": "*am / is / are* + *-ing*: something happening now or around now, for a short time.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "cmp_pres"
+      },
+      {
+       "id": "future"
+      },
+      {
+       "id": "adv_present"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -543,7 +591,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*think* = būt viedoklim: Present Simple; *think* = apdomāt: Continuous: *I [[think]] it's a good idea. I'm [[thinking]] about it.*"
      ],
-     "key": "*am / is / are* + *-ing*: kas notiek tagad vai ap šo laiku, uz īsu brīdi."
+     "key": "*am / is / are* + *-ing*: kas notiek tagad vai ap šo laiku, uz īsu brīdi.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "cmp_pres"
+      },
+      {
+       "id": "future"
+      },
+      {
+       "id": "adv_present"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -647,7 +709,24 @@ return json_decode(<<<'EF_JSON_END'
       "*[[ago]]* goes after the time: *I met him two days [[ago]].*",
       "Up to now, with *[[since]] / [[for]]*: present perfect: *I've [[lived]] here [[since]] 2019.*"
      ],
-     "key": "A finished action at a finished time (*yesterday, last week, in 2019*). Questions and negatives: *did* + base verb."
+     "key": "A finished action at a finished time (*yesterday, last week, in 2019*). Questions and negatives: *did* + base verb.",
+     "rel": [
+      {
+       "id": "have_past"
+      },
+      {
+       "id": "past_continuous"
+      },
+      {
+       "id": "cmp_pp_ps"
+      },
+      {
+       "id": "used_to"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -739,7 +818,24 @@ return json_decode(<<<'EF_JSON_END'
       "*[[ago]]* ir aiz laika: *I met him two days [[ago]].* Latviski \"pirms divām dienām\", tāpēc gribas likt to priekšā.",
       "Līdz šim brīdim ar *[[since]] / [[for]]*: Present Perfect: *I've [[lived]] here [[since]] 2019.*"
      ],
-     "key": "Pabeigta darbība pabeigtā laikā (*yesterday, last week, in 2019*). Jautājumos un noliegumos: *did* + pamatforma."
+     "key": "Pabeigta darbība pabeigtā laikā (*yesterday, last week, in 2019*). Jautājumos un noliegumos: *did* + pamatforma.",
+     "rel": [
+      {
+       "id": "have_past"
+      },
+      {
+       "id": "past_continuous"
+      },
+      {
+       "id": "cmp_pp_ps"
+      },
+      {
+       "id": "used_to"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -859,7 +955,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Finished repeated actions: past simple: *I [[went]] there three times.*"
      ],
-     "key": "*was / were* + *-ing*: in the middle of an action at a moment in the past."
+     "key": "*was / were* + *-ing*: in the middle of an action at a moment in the past.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "cmp_ps_pc"
+      },
+      {
+       "id": "narrative"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -967,7 +1077,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Pabeigtas atkārtotas darbības: Past Simple: *I [[went]] there three times.*"
      ],
-     "key": "*was / were* + *-ing*: darbības vidū kādā brīdī pagātnē."
+     "key": "*was / were* + *-ing*: darbības vidū kādā brīdī pagātnē.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "cmp_ps_pc"
+      },
+      {
+       "id": "narrative"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -1097,7 +1221,21 @@ return json_decode(<<<'EF_JSON_END'
       "*[[been]]* = was there and came back, *[[gone]]* = is still there: *She's [[been]] to Paris. She's [[gone]] to Paris.*",
       "*[[for]]* + a period, *[[since]]* + a starting point: *[[for]] five years, [[since]] 2020*."
      ],
-     "key": "*have / has* + 3rd form: the past matters now. Not with a finished time like *yesterday*."
+     "key": "*have / has* + 3rd form: the past matters now. Not with a finished time like *yesterday*.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "cmp_pp_ps"
+      },
+      {
+       "id": "cmp_ppc"
+      },
+      {
+       "id": "adv_perfect"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -1216,7 +1354,21 @@ return json_decode(<<<'EF_JSON_END'
       "*[[been]]* = bija tur un atgriezās, *[[gone]]* = joprojām ir tur: *She's [[been]] to Paris. She's [[gone]] to Paris.*",
       "*[[for]]* + laika posms, *[[since]]* + sākuma brīdis: *[[for]] five years, [[since]] 2020*. Latviski \"jau piecus gadus\", tāpēc gribas *[[since]]*."
      ],
-     "key": "*have / has* + 3. forma: pagātne, kas ir svarīga tagad. Ne ar pabeigtu laiku, piemēram, *yesterday*."
+     "key": "*have / has* + 3. forma: pagātne, kas ir svarīga tagad. Ne ar pabeigtu laiku, piemēram, *yesterday*.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "cmp_pp_ps"
+      },
+      {
+       "id": "cmp_ppc"
+      },
+      {
+       "id": "adv_perfect"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -1320,7 +1472,18 @@ return json_decode(<<<'EF_JSON_END'
       "State verbs stay simple (*know, like, believe, have* = own): *I'[[ve had]] this car for ten years.*",
       "*for* + a period, *since* + a starting point: *[[for]] two hours, [[since]] nine o'clock*."
      ],
-     "key": "*have / has been* + *-ing*: an activity that started in the past and is still going on, or has just stopped."
+     "key": "*have / has been* + *-ing*: an activity that started in the past and is still going on, or has just stopped.",
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "cmp_ppc"
+      },
+      {
+       "id": "adv_perfect"
+      }
+     ]
     },
     "watch": [
      "State verbs stay simple (*know, like, believe, have* = own): *I'[[ve had]] this car for ten years.*",
@@ -1419,7 +1582,18 @@ return json_decode(<<<'EF_JSON_END'
       "Stāvokļa darbības vārdi paliek Simple (*know, like, believe, have* = piederēt): *I'[[ve had]] this car for ten years.*",
       "*for* + laika posms, *since* + sākuma brīdis: *[[for]] two hours, [[since]] nine o'clock*."
      ],
-     "key": "*have / has been* + *-ing*: darbība, kas sākās pagātnē un turpinās joprojām vai tikko beidzās."
+     "key": "*have / has been* + *-ing*: darbība, kas sākās pagātnē un turpinās joprojām vai tikko beidzās.",
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "cmp_ppc"
+      },
+      {
+       "id": "adv_perfect"
+      }
+     ]
     },
     "watch": [
      "Stāvokļa darbības vārdi paliek Simple (*know, like, believe, have* = piederēt): *I'[[ve had]] this car for ten years.*",
@@ -1509,7 +1683,21 @@ return json_decode(<<<'EF_JSON_END'
       "*'d* can be *had* or *would*: *She'[[d]] left.* (had) *She'[[d]] like a coffee.* (would)",
       "*By the time* + past simple, past perfect in the other part: *By the time we [[arrived]], the shop [[had closed]].*"
      ],
-     "key": "*had* + 3rd form: the earlier of two past actions."
+     "key": "*had* + 3rd form: the earlier of two past actions.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "narrative"
+      },
+      {
+       "id": "cond_third"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     },
     "watch": [
      "*'d* can be *had* or *would*: *She'[[d]] left.* (had) *She'[[d]] like a coffee.* (would)",
@@ -1589,7 +1777,21 @@ return json_decode(<<<'EF_JSON_END'
       "*'d* var būt *had* vai *would*: *She'[[d]] left.* (had) *She'[[d]] like a coffee.* (would)",
       "*By the time* + Past Simple, otrā daļā Past Perfect: *By the time we [[arrived]], the shop [[had closed]].*"
      ],
-     "key": "*had* + 3. forma: agrākā no divām darbībām pagātnē."
+     "key": "*had* + 3. forma: agrākā no divām darbībām pagātnē.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "narrative"
+      },
+      {
+       "id": "cond_third"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     },
     "watch": [
      "*'d* var būt *had* vai *would*: *She'[[d]] left.* (had) *She'[[d]] like a coffee.* (would)",
@@ -1645,9 +1847,14 @@ return json_decode(<<<'EF_JSON_END'
         "a decision now || *The phone's ringing. I'[[ll get]] it.* ;; offers, promises || *I'[[ll help]] you with that.* ;; an opinion about the future || *I think it'[[ll rain]].*",
         "a plan || *We'[[re going to]] buy a car.* ;; what we can see now || *Look at the clouds! It'[[s going to]] rain.*",
         "an arrangement (a time, a place, other people) || *I'[[m meeting]] Anna at six.*"
+       ],
+       [
+        "Negative",
+        "|| *I [[won't]] tell anyone.*",
+        "|| *She [[isn't going to]] come.*",
+        "|| *We [[aren't meeting]] today.*"
        ]
-      ],
-      "note": "Negative: *I [[won't]] tell anyone. She [[isn't going to]] come. We [[aren't]] meet[[ing]] today.*"
+      ]
      },
      "mistakes": [
       [
@@ -1731,7 +1938,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*I don't think I'll…* is more natural than *I think I won't…*: *I [[don't think]] I'll come.*"
      ],
-     "key": "Decided before: *going to*. Decided now, offers, promises: *will*. An arrangement with a time and place: present continuous."
+     "key": "Decided before: *going to*. Decided now, offers, promises: *will*. An arrangement with a time and place: present continuous.",
+     "rel": [
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "cond_first"
+      },
+      {
+       "id": "future_passive"
+      },
+      {
+       "id": "adv_will"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -1770,9 +1991,14 @@ return json_decode(<<<'EF_JSON_END'
         "lēmums tagad || *The phone's ringing. I'[[ll get]] it.* ;; piedāvājumi, solījumi || *I'[[ll help]] you with that.* ;; viedoklis par nākotni || *I think it'[[ll rain]].*",
         "plāns || *We'[[re going to]] buy a car.* ;; to jau var redzēt || *Look at the clouds! It'[[s going to]] rain.*",
         "norunāts (laiks, vieta, citi cilvēki) || *I'[[m meeting]] Anna at six.*"
+       ],
+       [
+        "Noliegums",
+        "|| *I [[won't]] tell anyone.*",
+        "|| *She [[isn't going to]] come.*",
+        "|| *We [[aren't meeting]] today.*"
        ]
-      ],
-      "note": "Noliegums: *I [[won't]] tell anyone. She [[isn't going to]] come. We [[aren't]] meet[[ing]] today.*"
+      ]
      },
      "mistakes": [
       [
@@ -1857,7 +2083,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*I don't think I'll…* ir dabiskāk nekā *I think I won't…*: *I [[don't think]] I'll come.*"
      ],
-     "key": "Izlemts iepriekš: *going to*. Izlemts tagad, piedāvājumi, solījumi: *will*. Norunāts ar laiku un vietu: Present Continuous."
+     "key": "Izlemts iepriekš: *going to*. Izlemts tagad, piedāvājumi, solījumi: *will*. Norunāts ar laiku un vietu: Present Continuous.",
+     "rel": [
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "cond_first"
+      },
+      {
+       "id": "future_passive"
+      },
+      {
+       "id": "adv_will"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -1965,7 +2205,21 @@ return json_decode(<<<'EF_JSON_END'
       "Verbs without an object have no passive: *Accidents [[happen]] every day.*",
       "*be* agrees with the subject, the 3rd form stays the same: *The window [[is]] cleaned. The windows [[are]] cleaned.*"
      ],
-     "key": "*am / is / are* + 3rd form: what happens matters more than who does it."
+     "key": "*am / is / are* + 3rd form: what happens matters more than who does it.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "past_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -2062,7 +2316,21 @@ return json_decode(<<<'EF_JSON_END'
       "Darbības vārdiem bez papildinātāja ciešamās kārtas nav: *Accidents [[happen]] every day.*",
       "*be* saskan ar teikuma priekšmetu, 3. forma nemainās: *The window [[is]] cleaned. The windows [[are]] cleaned.*"
      ],
-     "key": "*am / is / are* + 3. forma: svarīgāk ir tas, kas notiek, nevis kas to dara."
+     "key": "*am / is / are* + 3. forma: svarīgāk ir tas, kas notiek, nevis kas to dara.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "past_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -2161,7 +2429,21 @@ return json_decode(<<<'EF_JSON_END'
       "Active or passive? Ask who does the action: *Somebody stole my bike.* = *My bike [[was stolen]].*",
       "*be born* is always passive, also in questions: *Where [[were]] you [[born]]?*"
      ],
-     "key": "*was / were* + 3rd form: what happened matters more than who did it."
+     "key": "*was / were* + 3rd form: what happened matters more than who did it.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      },
+      {
+       "id": "present_perfect_passive"
+      }
+     ]
     },
     "watch": [
      "Active or passive? Ask who does the action: *Somebody stole my bike.* = *My bike [[was stolen]].*",
@@ -2253,7 +2535,21 @@ return json_decode(<<<'EF_JSON_END'
       "Darāmā vai ciešamā kārta? Pajautā, kurš darbību dara: *Somebody stole my bike.* = *My bike [[was stolen]].*",
       "*be born* vienmēr ir ciešamajā kārtā, arī jautājumā: *Where [[were]] you [[born]]?*"
      ],
-     "key": "*was / were* + 3. forma: svarīgāk ir tas, kas notika, nevis kas to izdarīja."
+     "key": "*was / were* + 3. forma: svarīgāk ir tas, kas notika, nevis kas to izdarīja.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      },
+      {
+       "id": "present_perfect_passive"
+      }
+     ]
     },
     "watch": [
      "Darāmā vai ciešamā kārta? Pajautā, kurš darbību dara: *Somebody stole my bike.* = *My bike [[was stolen]].*",
@@ -2348,7 +2644,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Already finished: *has been* + 3rd form: *The road [[has been repaired]].*"
      ],
-     "key": "*am / is / are being* + 3rd form: something is being done right now."
+     "key": "*am / is / are being* + 3rd form: something is being done right now.",
+     "rel": [
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      }
+     ]
     },
     "watch": [
      "Already finished: *has been* + 3rd form: *The road [[has been repaired]].*"
@@ -2433,7 +2740,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Jau pabeigts: *has been* + 3. forma: *The road [[has been repaired]].*"
      ],
-     "key": "*am / is / are being* + 3. forma: ar kaut ko tieši tagad kaut kas tiek darīts."
+     "key": "*am / is / are being* + 3. forma: ar kaut ko tieši tagad kaut kas tiek darīts.",
+     "rel": [
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      }
+     ]
     },
     "watch": [
      "Jau pabeigts: *has been* + 3. forma: *The road [[has been repaired]].*"
@@ -2524,7 +2842,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*been*, not *being*: *The car [[has been]] fixed.*"
      ],
-     "key": "*has / have been* + 3rd form: something has been done, and the result matters now."
+     "key": "*has / have been* + 3rd form: something has been done, and the result matters now.",
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "past_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      }
+     ]
     },
     "watch": [
      "*been*, not *being*: *The car [[has been]] fixed.*"
@@ -2604,7 +2933,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*been*, nevis *being*: *The car [[has been]] fixed.*"
      ],
-     "key": "*has / have been* + 3. forma: kaut kas ir izdarīts, un rezultāts ir svarīgs tagad."
+     "key": "*has / have been* + 3. forma: kaut kas ir izdarīts, un rezultāts ir svarīgs tagad.",
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "past_simple_passive"
+      },
+      {
+       "id": "active_passive"
+      }
+     ]
     },
     "watch": [
      "*been*, nevis *being*: *The car [[has been]] fixed.*"
@@ -2696,7 +3036,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "After *will*, *be* never changes: *They [[will be]] invited.*"
      ],
-     "key": "*will be* + 3rd form: something will be done in the future."
+     "key": "*will be* + 3rd form: something will be done in the future.",
+     "rel": [
+      {
+       "id": "future"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     },
     "watch": [
      "After *will*, *be* never changes: *They [[will be]] invited.*"
@@ -2777,7 +3128,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Aiz *will* forma *be* nemainās: *They [[will be]] invited.*"
      ],
-     "key": "*will be* + 3. forma: kaut kas tiks izdarīts nākotnē."
+     "key": "*will be* + 3. forma: kaut kas tiks izdarīts nākotnē.",
+     "rel": [
+      {
+       "id": "future"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     },
     "watch": [
      "Aiz *will* forma *be* nemainās: *They [[will be]] invited.*"
@@ -2903,16 +3265,13 @@ return json_decode(<<<'EF_JSON_END'
      "key": "*can, should, must* + base verb: no *to*, no *-s*. *mustn't* = not allowed; *don't have to* = not necessary.",
      "rel": [
       {
-       "id": "present_simple",
-       "k": "easier"
+       "id": "present_simple"
       },
       {
-       "id": "more_modals",
-       "k": "next"
+       "id": "more_modals"
       },
       {
-       "id": "should_have",
-       "k": "next"
+       "id": "should_have"
       }
      ]
     }
@@ -3025,16 +3384,13 @@ return json_decode(<<<'EF_JSON_END'
      "key": "*can, should, must* + pamatforma: bez *to*, bez *-s*. *mustn't* = aizliegts; *don't have to* = nav vajadzīgs.",
      "rel": [
       {
-       "id": "present_simple",
-       "k": "easier"
+       "id": "present_simple"
       },
       {
-       "id": "more_modals",
-       "k": "next"
+       "id": "more_modals"
       },
       {
-       "id": "should_have",
-       "k": "next"
+       "id": "should_have"
       }
      ]
     }
@@ -3098,9 +3454,13 @@ return json_decode(<<<'EF_JSON_END'
         "good / bad / far",
         "*[[better]] / [[worse]] / [[further]]*",
         "*[[the best]] / [[the worst]] / [[the furthest]]*"
+       ],
+       [
+        "spelling: big, nice",
+        "*[[bigger]], [[nicer]]*",
+        "*[[the biggest]], [[the nicest]]*"
        ]
-      ],
-      "note": "Spelling: *big → [[bigger]], nice → [[nicer]], hot → [[hotter]]*."
+      ]
      },
      "uses": [
       {
@@ -3177,6 +3537,17 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
       "*fun* → *more fun*: *It was [[more fun]] than I thought.*"
+     ],
+     "rel": [
+      {
+       "id": "adverbs"
+      },
+      {
+       "id": "so_such"
+      },
+      {
+       "id": "too_to"
+      }
      ]
     }
    },
@@ -3226,9 +3597,13 @@ return json_decode(<<<'EF_JSON_END'
         "good / bad / far",
         "*[[better]] / [[worse]] / [[further]]*",
         "*[[the best]] / [[the worst]] / [[the furthest]]*"
+       ],
+       [
+        "rakstība: big, nice",
+        "*[[bigger]], [[nicer]]*",
+        "*[[the biggest]], [[the nicest]]*"
        ]
-      ],
-      "note": "Rakstība: *big → [[bigger]], nice → [[nicer]], hot → [[hotter]]*."
+      ]
      },
      "uses": [
       {
@@ -3305,6 +3680,17 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*the same as*, *different from*: *My bag is [[the same as]] yours. This town is [[different from]] mine.*",
       "*fun* → *more fun*: *It was [[more fun]] than I thought.*"
+     ],
+     "rel": [
+      {
+       "id": "adverbs"
+      },
+      {
+       "id": "so_such"
+      },
+      {
+       "id": "too_to"
+      }
      ]
     }
    },
@@ -3398,7 +3784,18 @@ return json_decode(<<<'EF_JSON_END'
       "*if* or *when*: here they mean almost the same: *[[If]] / [[When]] I'm tired, I go to bed early.*",
       "Zero conditional = always true; first conditional = one situation in the future: *If it rains tomorrow, we'[[ll stay]] at home.*"
      ],
-     "key": "*If* + present, present: it is always so, every time."
+     "key": "*If* + present, present: it is always so, every time.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "cond_first"
+      },
+      {
+       "id": "time_clauses"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -3481,7 +3878,18 @@ return json_decode(<<<'EF_JSON_END'
       "*if* vai *when*: šeit nozīme ir gandrīz tā pati: *[[If]] / [[When]] I'm tired, I go to bed early.*",
       "Zero conditional = vienmēr patiess; first conditional = viena situācija nākotnē: *If it rains tomorrow, we'[[ll stay]] at home.*"
      ],
-     "key": "*If* + tagadne, tagadne: tā ir vienmēr, katru reizi."
+     "key": "*If* + tagadne, tagadne: tā ir vienmēr, katru reizi.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "cond_first"
+      },
+      {
+       "id": "time_clauses"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -3587,7 +3995,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "No *will* after *when, as soon as, before, until* either: *I'll call you when I [[get]] home.*"
      ],
-     "key": "*If* + present simple, *will* + verb: a real possibility in the future. No *will* after *if*."
+     "key": "*If* + present simple, *will* + verb: a real possibility in the future. No *will* after *if*.",
+     "rel": [
+      {
+       "id": "cond_zero"
+      },
+      {
+       "id": "future"
+      },
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "time_clauses"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -3682,7 +4104,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Arī aiz *when, as soon as, before, until* nav *will*: *I'll call you when I [[get]] home.*"
      ],
-     "key": "*If* + Present Simple, *will* + darbības vārds: reāla iespēja nākotnē. Aiz *if* nav *will*."
+     "key": "*If* + Present Simple, *will* + darbības vārds: reāla iespēja nākotnē. Aiz *if* nav *will*.",
+     "rel": [
+      {
+       "id": "cond_zero"
+      },
+      {
+       "id": "future"
+      },
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "time_clauses"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -3726,9 +4162,13 @@ return json_decode(<<<'EF_JSON_END'
         "Other results",
         "|| *If I [[had]] more time,*",
         "*could, might* || *I [[could]] learn Spanish.*"
+       ],
+       [
+        "*be*: were",
+        "*were* for every person || *If I [[were]] you,*",
+        "|| *I'd take the job.*"
        ]
-      ],
-      "note": "In careful English, *were* for every person: *If I [[were]] you, I'd take the job.*"
+      ]
      },
      "mistakes": [
       [
@@ -3771,7 +4211,18 @@ return json_decode(<<<'EF_JSON_END'
       "Real and possible: first conditional; unreal or unlikely: second: *If it [[rains]], I'll stay at home. If I [[had]] wings, I'd fly.*",
       "Asking: *What [[would]] you [[do]] if you lost your phone?*"
      ],
-     "key": "*If* + past simple, *would* + verb: unreal now, or unlikely in the future."
+     "key": "*If* + past simple, *would* + verb: unreal now, or unlikely in the future.",
+     "rel": [
+      {
+       "id": "cond_first"
+      },
+      {
+       "id": "cond_third"
+      },
+      {
+       "id": "unreal_time"
+      }
+     ]
     },
     "watch": [
      "Real and possible: first conditional; unreal or unlikely: second: *If it [[rains]], I'll stay at home. If I [[had]] wings, I'd fly.*",
@@ -3807,9 +4258,13 @@ return json_decode(<<<'EF_JSON_END'
         "Citi rezultāti",
         "|| *If I [[had]] more time,*",
         "*could, might* || *I [[could]] learn Spanish.*"
+       ],
+       [
+        "*be*: were",
+        "*were* visām personām || *If I [[were]] you,*",
+        "|| *I'd take the job.*"
        ]
-      ],
-      "note": "Rūpīgā valodā *were* visām personām: *If I [[were]] you, I'd take the job.*"
+      ]
      },
      "mistakes": [
       [
@@ -3853,7 +4308,18 @@ return json_decode(<<<'EF_JSON_END'
       "Reāls un iespējams: first conditional; nereāls vai maz ticams: second: *If it [[rains]], I'll stay at home. If I [[had]] wings, I'd fly.*",
       "Jautājums: *What [[would]] you [[do]] if you lost your phone?*"
      ],
-     "key": "*If* + Past Simple, *would* + darbības vārds: nereāls tagad vai maz ticams nākotnē."
+     "key": "*If* + Past Simple, *would* + darbības vārds: nereāls tagad vai maz ticams nākotnē.",
+     "rel": [
+      {
+       "id": "cond_first"
+      },
+      {
+       "id": "cond_third"
+      },
+      {
+       "id": "unreal_time"
+      }
+     ]
     },
     "watch": [
      "Reāls un iespējams: first conditional; nereāls vai maz ticams: second: *If it [[rains]], I'll stay at home. If I [[had]] wings, I'd fly.*",
@@ -3900,9 +4366,13 @@ return json_decode(<<<'EF_JSON_END'
         "Negative",
         "|| *If she [[hadn't missed]] the bus,*",
         "|| *she [[wouldn't have been]] late.*"
+       ],
+       [
+        "Less sure",
+        "|| *If we [[had played]] better,*",
+        "*could have / might have* || *we [[might have won]].*"
        ]
-      ],
-      "note": "*could have / might have* when the result is less sure: *We [[might have won]].*"
+      ]
      },
      "mistakes": [
       [
@@ -3936,7 +4406,21 @@ return json_decode(<<<'EF_JSON_END'
       "*'d* = *had* in the *if*-part, *would* in the result: *If I'[[d]] known, I'[[d]] have come.*",
       "Now: second conditional; the past: third: *If I [[had]] time, I'd help. If I'[[d had]] time, I'd have helped.*"
      ],
-     "key": "*If* + *had* + 3rd form, *would have* + 3rd form: the past did not happen that way."
+     "key": "*If* + *had* + 3rd form, *would have* + 3rd form: the past did not happen that way.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "should_have"
+      },
+      {
+       "id": "cond_mixed"
+      }
+     ]
     },
     "watch": [
      "*'d* = *had* in the *if*-part, *would* in the result: *If I'[[d]] known, I'[[d]] have come.*",
@@ -3971,9 +4455,13 @@ return json_decode(<<<'EF_JSON_END'
         "Noliegums",
         "|| *If she [[hadn't missed]] the bus,*",
         "|| *she [[wouldn't have been]] late.*"
+       ],
+       [
+        "Mazāk droši",
+        "|| *If we [[had played]] better,*",
+        "*could have / might have* || *we [[might have won]].*"
        ]
-      ],
-      "note": "*could have / might have*, ja rezultāts nav drošs: *We [[might have won]].*"
+      ]
      },
      "mistakes": [
       [
@@ -4008,7 +4496,21 @@ return json_decode(<<<'EF_JSON_END'
       "*'d* = *had* *if* daļā, *would* rezultātā: *If I'[[d]] known, I'[[d]] have come.*",
       "Tagad: second conditional; pagātnē: third: *If I [[had]] time, I'd help. If I'[[d had]] time, I'd have helped.*"
      ],
-     "key": "*If* + *had* + 3. forma, *would have* + 3. forma: pagātnē tā nenotika."
+     "key": "*If* + *had* + 3. forma, *would have* + 3. forma: pagātnē tā nenotika.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "should_have"
+      },
+      {
+       "id": "cond_mixed"
+      }
+     ]
     },
     "watch": [
      "*'d* = *had* *if* daļā, *would* rezultātā: *If I'[[d]] known, I'[[d]] have come.*",
@@ -4101,7 +4603,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Look at the time words: *now, today* go with *would* + base form; *yesterday, last year* go with *had* + 3rd form: *If I [[had saved]] last year, I [[would have]] a car now.*"
      ],
-     "key": "Mixed times: a past *if*-part with a result now, or a present *if*-part with a result in the past."
+     "key": "Mixed times: a past *if*-part with a result now, or a present *if*-part with a result in the past.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "cond_third"
+      },
+      {
+       "id": "cond_advanced"
+      }
+     ]
     },
     "watch": [
      "Look at the time words: *now, today* go with *would* + base form; *yesterday, last year* go with *had* + 3rd form: *If I [[had saved]] last year, I [[would have]] a car now.*"
@@ -4173,7 +4686,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Skaties laika vārdus: *now, today* iet kopā ar *would* + pamatformu; *yesterday, last year* ar *had* + 3. formu: *If I [[had saved]] last year, I [[would have]] a car now.*"
      ],
-     "key": "Jaukti laiki: nosacījums pagātnē un rezultāts tagad, vai nosacījums tagad un rezultāts pagātnē."
+     "key": "Jaukti laiki: nosacījums pagātnē un rezultāts tagad, vai nosacījums tagad un rezultāts pagātnē.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "cond_third"
+      },
+      {
+       "id": "cond_advanced"
+      }
+     ]
     },
     "watch": [
      "Skaties laika vārdus: *now, today* iet kopā ar *would* + pamatformu; *yesterday, last year* ar *had* + 3. formu: *If I [[had saved]] last year, I [[would have]] a car now.*"
@@ -4274,7 +4798,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "In the negative, *not* comes after the subject: *[[Had she not]] missed the train, she would be here.*"
      ],
-     "key": "Other ways to say *if*: *Had I known*, *but for*, *unless*, *as long as*. For regrets: *wish / if only* + past."
+     "key": "Other ways to say *if*: *Had I known*, *but for*, *unless*, *as long as*. For regrets: *wish / if only* + past.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "cond_mixed"
+      },
+      {
+       "id": "unreal_time"
+      },
+      {
+       "id": "adv_subj"
+      }
+     ]
     },
     "watch": [
      "In the negative, *not* comes after the subject: *[[Had she not]] missed the train, she would be here.*"
@@ -4364,7 +4902,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Noliegumā *not* ir aiz teikuma priekšmeta: *[[Had she not]] missed the train, she would be here.*"
      ],
-     "key": "Citi veidi, kā pateikt *if*: *Had I known*, *but for*, *unless*, *as long as*. Nožēlai: *wish / if only* + pagātne."
+     "key": "Citi veidi, kā pateikt *if*: *Had I known*, *but for*, *unless*, *as long as*. Nožēlai: *wish / if only* + pagātne.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "cond_mixed"
+      },
+      {
+       "id": "unreal_time"
+      },
+      {
+       "id": "adv_subj"
+      }
+     ]
     },
     "watch": [
      "Noliegumā *not* ir aiz teikuma priekšmeta: *[[Had she not]] missed the train, she would be here.*"
@@ -4410,9 +4962,13 @@ return json_decode(<<<'EF_JSON_END'
         "Words",
         "|| *now, today, tomorrow, here*",
         "|| *[[then]], [[that day]], [[the next day]], [[there]]*"
+       ],
+       [
+        "*say / tell*",
+        "|| *\"I'm tired.\"*",
+        "*say* (+ *that*) || *He [[said]] that he was tired.* ;; *tell* + a person || *He [[told me]] that he was tired.*"
        ]
-      ],
-      "note": "*say* (+ *that*): *He said that…*; *tell* + a person: *He told me that…*"
+      ]
      },
      "mistakes": [
       [
@@ -4445,7 +5001,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*that* can be left out: *She said ([[that]]) she was tired.*"
      ],
-     "key": "Reported speech: the tense usually goes one step back (*is → was, will → would*)."
+     "key": "Reported speech: the tense usually goes one step back (*is → was, will → would*).",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "rep_questions"
+      },
+      {
+       "id": "rep_verbs"
+      }
+     ]
     },
     "watch": [
      "*that* can be left out: *She said ([[that]]) she was tired.*"
@@ -4479,9 +5049,13 @@ return json_decode(<<<'EF_JSON_END'
         "Vārdi",
         "|| *now, today, tomorrow, here*",
         "|| *[[then]], [[that day]], [[the next day]], [[there]]*"
+       ],
+       [
+        "*say / tell*",
+        "|| *\"I'm tired.\"*",
+        "*say* (+ *that*) || *He [[said]] that he was tired.* ;; *tell* + cilvēks || *He [[told me]] that he was tired.*"
        ]
-      ],
-      "note": "*say* (+ *that*): *He said that…*; *tell* + cilvēks: *He told me that…*"
+      ]
      },
      "mistakes": [
       [
@@ -4516,7 +5090,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*that* var izlaist: *She said ([[that]]) she was tired.*"
      ],
-     "key": "Netiešā runā laiks parasti pāriet vienu soli atpakaļ (*is → was, will → would*)."
+     "key": "Netiešā runā laiks parasti pāriet vienu soli atpakaļ (*is → was, will → would*).",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "rep_questions"
+      },
+      {
+       "id": "rep_verbs"
+      }
+     ]
     },
     "watch": [
      "*that* var izlaist: *She said ([[that]]) she was tired.*"
@@ -4604,7 +5192,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*ask* + person, no *to*: *She asked [[me]] where I lived.*"
      ],
-     "key": "Reported questions: statement word order, no question mark; *if / whether* for yes / no questions."
+     "key": "Reported questions: statement word order, no question mark; *if / whether* for yes / no questions.",
+     "rel": [
+      {
+       "id": "rep_statements"
+      },
+      {
+       "id": "ind_polite"
+      },
+      {
+       "id": "subject_object_q"
+      },
+      {
+       "id": "rep_verbs"
+      }
+     ]
     },
     "watch": [
      "*ask* + person, no *to*: *She asked [[me]] where I lived.*"
@@ -4682,7 +5284,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*ask* + cilvēks, bez *to*: *She asked [[me]] where I lived.* Latviski \"jautāja man\", tāpēc gribas *asked to me*."
      ],
-     "key": "Netiešie jautājumi: apgalvojuma vārdu secība, bez jautājuma zīmes; jā / nē jautājumiem *if / whether*."
+     "key": "Netiešie jautājumi: apgalvojuma vārdu secība, bez jautājuma zīmes; jā / nē jautājumiem *if / whether*.",
+     "rel": [
+      {
+       "id": "rep_statements"
+      },
+      {
+       "id": "ind_polite"
+      },
+      {
+       "id": "subject_object_q"
+      },
+      {
+       "id": "rep_verbs"
+      }
+     ]
     },
     "watch": [
      "*ask* + cilvēks, bez *to*: *She asked [[me]] where I lived.* Latviski \"jautāja man\", tāpēc gribas *asked to me*."
@@ -4786,7 +5402,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Some verbs take two patterns with the same meaning: *He admitted [[taking]] the money.* = *He admitted [[that he had taken]] the money.*"
      ],
-     "key": "A reporting verb says what the person meant; each verb has its own pattern (*to*, *-ing*, *that*)."
+     "key": "A reporting verb says what the person meant; each verb has its own pattern (*to*, *-ing*, *that*).",
+     "rel": [
+      {
+       "id": "verb_patterns"
+      },
+      {
+       "id": "rep_statements"
+      },
+      {
+       "id": "rep_questions"
+      }
+     ]
     },
     "watch": [
      "Some verbs take two patterns with the same meaning: *He admitted [[taking]] the money.* = *He admitted [[that he had taken]] the money.*"
@@ -4866,7 +5493,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Dažiem darbības vārdiem ir divas uzbūves ar vienu nozīmi: *He admitted [[taking]] the money.* = *He admitted [[that he had taken]] the money.*"
      ],
-     "key": "Šis darbības vārds pasaka, ko cilvēks domāja; katram ir sava konstrukcija (*to*, *-ing*, *that*)."
+     "key": "Šis darbības vārds pasaka, ko cilvēks domāja; katram ir sava konstrukcija (*to*, *-ing*, *that*).",
+     "rel": [
+      {
+       "id": "verb_patterns"
+      },
+      {
+       "id": "rep_statements"
+      },
+      {
+       "id": "rep_questions"
+      }
+     ]
     },
     "watch": [
      "Dažiem darbības vārdiem ir divas uzbūves ar vienu nozīmi: *He admitted [[taking]] the money.* = *He admitted [[that he had taken]] the money.*"
@@ -4919,9 +5557,13 @@ return json_decode(<<<'EF_JSON_END'
         "yes / no question",
         "|| *Is she at home?*",
         "*if / whether* || *Do you know [[if she is]] at home?*"
+       ],
+       [
+        "*I wonder…*",
+        "",
+        "a full stop, not *?* || *I wonder where [[the station is]].*"
        ]
-      ],
-      "note": "A question mark after *Could you tell me…? / Do you know…?*; a full stop after *I wonder… / I'd like to know…*"
+      ]
      },
      "mistakes": [
       [
@@ -4954,7 +5596,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*I wonder* + statement order and a full stop: *I wonder where [[she lives]].*"
      ],
-     "key": "After *Could you tell me…? / Do you know…?*: statement word order (*where the station is*)."
+     "key": "After *Could you tell me…? / Do you know…?*: statement word order (*where the station is*).",
+     "rel": [
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "subject_object_q"
+      },
+      {
+       "id": "rep_questions"
+      },
+      {
+       "id": "ind_advanced"
+      }
+     ]
     },
     "watch": [
      "*I wonder* + statement order and a full stop: *I wonder where [[she lives]].*"
@@ -4995,9 +5651,13 @@ return json_decode(<<<'EF_JSON_END'
         "jā / nē jautājums",
         "|| *Is she at home?*",
         "*if / whether* || *Do you know [[if she is]] at home?*"
+       ],
+       [
+        "*I wonder…*",
+        "",
+        "punkts, nevis *?* || *I wonder where [[the station is]].*"
        ]
-      ],
-      "note": "Jautājuma zīme aiz *Could you tell me…? / Do you know…?*; punkts aiz *I wonder… / I'd like to know…*"
+      ]
      },
      "mistakes": [
       [
@@ -5031,7 +5691,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*I wonder* + apgalvojuma secība un punkts: *I wonder where [[she lives]].*"
      ],
-     "key": "Aiz *Could you tell me…? / Do you know…?*: apgalvojuma vārdu secība (*where the station is*)."
+     "key": "Aiz *Could you tell me…? / Do you know…?*: apgalvojuma vārdu secība (*where the station is*).",
+     "rel": [
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "subject_object_q"
+      },
+      {
+       "id": "rep_questions"
+      },
+      {
+       "id": "ind_advanced"
+      }
+     ]
     },
     "watch": [
      "*I wonder* + apgalvojuma secība un punkts: *I wonder where [[she lives]].*"
@@ -5132,7 +5806,15 @@ return json_decode(<<<'EF_JSON_END'
       "After a preposition use *whether*, not *if*: *It depends on [[whether]] the budget is approved.*",
       "*if* can be a condition (only in that case); *whether* means yes or no, in either case: *Call me [[if]] you need a lift.* = only if you need one; *Tell me [[whether]] you need a lift.* = tell me either way."
      ],
-     "key": "A question inside a sentence: statement word order, or question word + *to* + verb (*what to do*)."
+     "key": "A question inside a sentence: statement word order, or question word + *to* + verb (*what to do*).",
+     "rel": [
+      {
+       "id": "ind_polite"
+      },
+      {
+       "id": "rep_questions"
+      }
+     ]
     },
     "watch": [
      "After a preposition use *whether*, not *if*: *It depends on [[whether]] the budget is approved.*",
@@ -5209,7 +5891,15 @@ return json_decode(<<<'EF_JSON_END'
       "Aiz prievārda lieto *whether*, nevis *if*: *It depends on [[whether]] the budget is approved.*",
       "*if* var būt nosacījums (\"ja\", tikai tad); *whether* nozīmē \"vai\", atbildi gaida jebkurā gadījumā: *Call me [[if]] you need a lift.* = zvani tikai tad, ja vajag; *Tell me [[whether]] you need a lift.* = pasaki jebkurā gadījumā."
      ],
-     "key": "Jautājums teikuma iekšā: apgalvojuma vārdu secība vai jautājamais vārds + *to* + darbības vārds (*what to do*)."
+     "key": "Jautājums teikuma iekšā: apgalvojuma vārdu secība vai jautājamais vārds + *to* + darbības vārds (*what to do*).",
+     "rel": [
+      {
+       "id": "ind_polite"
+      },
+      {
+       "id": "rep_questions"
+      }
+     ]
     },
     "watch": [
      "Aiz prievārda lieto *whether*, nevis *if*: *It depends on [[whether]] the budget is approved.*",
@@ -5265,9 +5955,13 @@ return json_decode(<<<'EF_JSON_END'
         "Question",
         "|| *[[Did]] you [[use to]] play tennis?*",
         "|| *[[Are]] you [[used to]] it?*"
+       ],
+       [
+        "It becomes normal",
+        "",
+        "*get used to* || *I [[got used to]] the noise.*"
        ]
-      ],
-      "note": "*get used to* = it becomes normal: *I [[got used to]] the noise after a week.*"
+      ]
      },
      "mistakes": [
       [
@@ -5342,7 +6036,18 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [],
-     "key": "*used to* + verb: true in the past, not now. *be used to* + *-ing*: it is normal for me."
+     "key": "*used to* + verb: true in the past, not now. *be used to* + *-ing*: it is normal for me.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "verb_patterns"
+      }
+     ]
     },
     "watch": []
    },
@@ -5380,9 +6085,13 @@ return json_decode(<<<'EF_JSON_END'
         "Jautājums",
         "|| *[[Did]] you [[use to]] play tennis?*",
         "|| *[[Are]] you [[used to]] it?*"
+       ],
+       [
+        "Kļūst ierasts",
+        "",
+        "*get used to* = pierast || *I [[got used to]] the noise.*"
        ]
-      ],
-      "note": "*get used to* = pierast: *I [[got used to]] the noise after a week.*"
+      ]
      },
      "mistakes": [
       [
@@ -5458,7 +6167,18 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [],
-     "key": "*used to* + darbības vārds: bija agrāk, tagad vairs nav. *be used to* + *-ing*: man tas ir ierasts."
+     "key": "*used to* + darbības vārds: bija agrāk, tagad vairs nav. *be used to* + *-ing*: man tas ir ierasts.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "verb_patterns"
+      }
+     ]
     },
     "watch": []
    },
@@ -5556,7 +6276,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*[[the]]* with superlatives, *same* and *first*: *[[the]] best film, [[the]] same table, [[the]] first time*."
      ],
-     "key": "*a / an*: one of many, or the first time. *the*: we both know which one."
+     "key": "*a / an*: one of many, or the first time. *the*: we both know which one.",
+     "rel": [
+      {
+       "id": "irregular_plurals"
+      },
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "articles_b1"
+      },
+      {
+       "id": "adv_art_one"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -5642,7 +6376,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*[[the]]* ar vispārāko pakāpi, *same* un *first*: *[[the]] best film, [[the]] same table, [[the]] first time*."
      ],
-     "key": "*a / an*: viens no daudziem vai pirmo reizi. *the*: abi zinām, kurš tieši."
+     "key": "*a / an*: viens no daudziem vai pirmo reizi. *the*: abi zinām, kurš tieši.",
+     "rel": [
+      {
+       "id": "irregular_plurals"
+      },
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "articles_b1"
+      },
+      {
+       "id": "adv_art_one"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -5701,9 +6449,13 @@ return json_decode(<<<'EF_JSON_END'
         "a small amount",
         "|| *I have [[a few]] books.*",
         "|| *There's [[a little]] milk.*"
+       ],
+       [
+        "almost none",
+        "|| *[[Few]] people came.*",
+        "|| *There's [[little]] milk left.*"
        ]
-      ],
-      "note": "*[[few]] / [[little]]* without *a* = almost none: *[[Few]] people came.*"
+      ]
      },
      "mistakes": [
       [
@@ -5777,7 +6529,21 @@ return json_decode(<<<'EF_JSON_END'
       "Only one negative: *There isn't [[any]] milk* or *There's [[no]] milk*, not *There isn't no milk*.",
       "*[[much]]* in positive sentences sounds formal: *We have [[a lot of]] time.*"
      ],
-     "key": "Plural: *many, a few*; uncountable: *much, a little*. *some* in positive sentences, *any* in questions and negatives."
+     "key": "Plural: *many, a few*; uncountable: *much, a little*. *some* in positive sentences, *any* in questions and negatives.",
+     "rel": [
+      {
+       "id": "irregular_plurals"
+      },
+      {
+       "id": "articles"
+      },
+      {
+       "id": "indefinite_pronouns"
+      },
+      {
+       "id": "each_every"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -5824,9 +6590,13 @@ return json_decode(<<<'EF_JSON_END'
         "mazliet",
         "|| *I have [[a few]] books.*",
         "|| *There's [[a little]] milk.*"
+       ],
+       [
+        "gandrīz nemaz",
+        "|| *[[Few]] people came.*",
+        "|| *There's [[little]] milk left.*"
        ]
-      ],
-      "note": "*[[few]] / [[little]]* bez *a* = gandrīz nemaz: *[[Few]] people came.*"
+      ]
      },
      "mistakes": [
       [
@@ -5901,7 +6671,21 @@ return json_decode(<<<'EF_JSON_END'
       "Tikai viens noliegums: *There isn't [[any]] milk* vai *There's [[no]] milk*, nevis *There isn't no milk*. Latviski saka \"nav nekāda piena\", tāpēc gribas divus noliegumus.",
       "*[[much]]* apstiprinājumā izklausās oficiāli: *We have [[a lot of]] time.*"
      ],
-     "key": "Daudzskaitlis: *many, a few*; nesaskaitāms: *much, a little*. *some* apgalvojumos, *any* jautājumos un noliegumos."
+     "key": "Daudzskaitlis: *many, a few*; nesaskaitāms: *much, a little*. *some* apgalvojumos, *any* jautājumos un noliegumos.",
+     "rel": [
+      {
+       "id": "irregular_plurals"
+      },
+      {
+       "id": "articles"
+      },
+      {
+       "id": "indefinite_pronouns"
+      },
+      {
+       "id": "each_every"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -5960,9 +6744,13 @@ return json_decode(<<<'EF_JSON_END'
         "*whose*",
         "belongs to",
         "*the man [[whose]] car was stolen*"
+       ],
+       [
+        "left out",
+        "*who / which / that* as the object",
+        "*the film [[we saw]]*"
        ]
-      ],
-      "note": "*who / which / that* can be left out when it is the object: *the film [[we saw]]*."
+      ]
      },
      "mistakes": [
       [
@@ -6008,7 +6796,15 @@ return json_decode(<<<'EF_JSON_END'
       "A preposition can go at the end: *That's the house [[I live in]].*",
       "*which* can refer to the whole sentence: *He didn't call, [[which]] was strange.*"
      ],
-     "key": "*who* for people, *which* for things, *that* for both, *where* for places, *whose* = it belongs to."
+     "key": "*who* for people, *which* for things, *that* for both, *where* for places, *whose* = it belongs to.",
+     "rel": [
+      {
+       "id": "conj_basic"
+      },
+      {
+       "id": "adv_part"
+      }
+     ]
     },
     "watch": [
      "A preposition can go at the end: *That's the house [[I live in]].*",
@@ -6059,9 +6855,13 @@ return json_decode(<<<'EF_JSON_END'
         "*whose*",
         "kam pieder",
         "*the man [[whose]] car was stolen*"
+       ],
+       [
+        "izlaists",
+        "*who / which / that* kā papildinātājs",
+        "*the film [[we saw]]*"
        ]
-      ],
-      "note": "*who / which / that* var izlaist, ja tas ir papildinātājs: *the film [[we saw]]*."
+      ]
      },
      "mistakes": [
       [
@@ -6108,7 +6908,15 @@ return json_decode(<<<'EF_JSON_END'
       "Prievārds var būt beigās: *That's the house [[I live in]].*",
       "*which* var attiekties uz visu teikumu: *He didn't call, [[which]] was strange.*"
      ],
-     "key": "*who* cilvēkiem, *which* lietām, *that* abiem, *where* vietām, *whose* = kam pieder."
+     "key": "*who* cilvēkiem, *which* lietām, *that* abiem, *where* vietām, *whose* = kam pieder.",
+     "rel": [
+      {
+       "id": "conj_basic"
+      },
+      {
+       "id": "adv_part"
+      }
+     ]
     },
     "watch": [
      "Prievārds var būt beigās: *That's the house [[I live in]].*",
@@ -6205,7 +7013,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*As soon as* = immediately when: *I'll text you [[as soon as]] I land.* *Until* is not *since*: *Wait here [[until]] I come back.*"
      ],
-     "key": "After *when, as soon as, before, after, until* about the future: present simple, not *will*."
+     "key": "After *when, as soon as, before, after, until* about the future: present simple, not *will*.",
+     "rel": [
+      {
+       "id": "conj_basic"
+      },
+      {
+       "id": "future"
+      },
+      {
+       "id": "cond_first"
+      }
+     ]
     },
     "watch": [
      "*As soon as* = immediately when: *I'll text you [[as soon as]] I land.* *Until* is not *since*: *Wait here [[until]] I come back.*"
@@ -6292,7 +7111,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*As soon as* = tūlīt, kad: *I'll text you [[as soon as]] I land.* *Until* nav *since*: *Wait here [[until]] I come back.*"
      ],
-     "key": "Aiz *when, as soon as, before, after, until*, runājot par nākotni: Present Simple, nevis *will*."
+     "key": "Aiz *when, as soon as, before, after, until*, runājot par nākotni: Present Simple, nevis *will*.",
+     "rel": [
+      {
+       "id": "conj_basic"
+      },
+      {
+       "id": "future"
+      },
+      {
+       "id": "cond_first"
+      }
+     ]
     },
     "watch": [
      "*As soon as* = tūlīt, kad: *I'll text you [[as soon as]] I land.* *Until* nav *since*: *Wait here [[until]] I come back.*"
@@ -6347,9 +7177,13 @@ return json_decode(<<<'EF_JSON_END'
         "have, can, will",
         "|| *You've finished, [[haven't you]]?* ;; || *They can swim, [[can't they]]?*",
         "|| *You won't tell anyone, [[will you]]?*"
+       ],
+       [
+        "a name → a pronoun",
+        "|| *Anna is late, isn't [[she]]?*",
+        "|| *Tom can't swim, can [[he]]?*"
        ]
-      ],
-      "note": "The tag repeats the auxiliary and uses a pronoun: *Anna is late, isn't [[she]]?*"
+      ]
      },
      "mistakes": [
       [
@@ -6412,7 +7246,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Answer about the fact: *A: You [[don't]] smoke, [[do]] you? B: [[No]], I [[don't]].* (= I don't smoke.)"
      ],
-     "key": "Positive sentence → negative tag; negative sentence → positive tag. The tag repeats the auxiliary."
+     "key": "Positive sentence → negative tag; negative sentence → positive tag. The tag repeats the auxiliary.",
+     "rel": [
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "subject_object_q"
+      }
+     ]
     },
     "watch": [
      "Answer about the fact: *A: You [[don't]] smoke, [[do]] you? B: [[No]], I [[don't]].* (= I don't smoke.)"
@@ -6452,9 +7294,13 @@ return json_decode(<<<'EF_JSON_END'
         "have, can, will",
         "|| *You've finished, [[haven't you]]?* ;; || *They can swim, [[can't they]]?*",
         "|| *You won't tell anyone, [[will you]]?*"
+       ],
+       [
+        "vārds → vietniekvārds",
+        "|| *Anna is late, isn't [[she]]?*",
+        "|| *Tom can't swim, can [[he]]?*"
        ]
-      ],
-      "note": "Jautājumā atkārto palīgdarbības vārdu un lieto vietniekvārdu: *Anna is late, isn't [[she]]?*"
+      ]
      },
      "mistakes": [
       [
@@ -6518,7 +7364,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Atbild par faktu: *A: You [[don't]] smoke, [[do]] you? B: [[No]], I [[don't]].* (= Nesmēķēju.) Latviski var teikt \"jā, nesmēķēju\", bet angliski *No, I don't*."
      ],
-     "key": "Apgalvojums → noliegts jautājumiņš; noliegums → apstiprinošs. Jautājumiņš atkārto palīgdarbības vārdu."
+     "key": "Apgalvojums → noliegts jautājumiņš; noliegums → apstiprinošs. Jautājumiņš atkārto palīgdarbības vārdu.",
+     "rel": [
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "subject_object_q"
+      }
+     ]
     },
     "watch": [
      "Atbild par faktu: *A: You [[don't]] smoke, [[do]] you? B: [[No]], I [[don't]].* (= Nesmēķēju.) Latviski var teikt \"jā, nesmēķēju\", bet angliski *No, I don't*."
@@ -6568,9 +7422,13 @@ return json_decode(<<<'EF_JSON_END'
         "The answer",
         "the person the action happens to || *I called Tom.*",
         "the person who does the action || *Tom called me.*"
+       ],
+       [
+        "With *be*, *can*…",
+        "that word comes first || *What [[are]] you doing?* ;; || *Who [[can]] you see?*",
+        "|| *Who [[is]] coming?* ;; || *Who [[can]] help me?*"
        ]
-      ],
-      "note": "With *be*, a modal verb or another auxiliary, that word comes first: *What [[are]] you doing? Who [[can]] you see?*"
+      ]
      },
      "mistakes": [
       [
@@ -6616,7 +7474,18 @@ return json_decode(<<<'EF_JSON_END'
       "A preposition often goes at the end: *Who are you talking [[to]]? What are you looking [[at]]?*",
       "*Who* takes a singular verb, even if the answer is two people: *A: Who [[lives]] here? B: Tom and Anna.*"
      ],
-     "key": "Asking who did it (the subject): no *do / does / did*. Asking about the object: with *do / does / did*."
+     "key": "Asking who did it (the subject): no *do / does / did*. Asking about the object: with *do / does / did*.",
+     "rel": [
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "question_tags"
+      },
+      {
+       "id": "ind_polite"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -6651,9 +7520,13 @@ return json_decode(<<<'EF_JSON_END'
         "Atbilde",
         "tas, ar ko darbība notiek || *I called Tom.*",
         "tas, kurš darbību dara || *Tom called me.*"
+       ],
+       [
+        "Ar *be*, *can*…",
+        "šis vārds ir pirmais || *What [[are]] you doing?* ;; || *Who [[can]] you see?*",
+        "|| *Who [[is]] coming?* ;; || *Who [[can]] help me?*"
        ]
-      ],
-      "note": "Ar *be*, modālo darbības vārdu vai citu palīgdarbības vārdu tas ir pirmais: *What [[are]] you doing? Who [[can]] you see?*"
+      ]
      },
      "mistakes": [
       [
@@ -6700,7 +7573,18 @@ return json_decode(<<<'EF_JSON_END'
       "Prievārds bieži ir beigās: *Who are you talking [[to]]? What are you looking [[at]]?* Latviski prievārds ir sākumā: \"Ar ko tu runā?\"",
       "*Who* lieto ar vienskaitli, arī ja atbilde ir divi cilvēki: *A: Who [[lives]] here? B: Tom and Anna.*"
      ],
-     "key": "Jautājot, kurš to izdarīja (teikuma priekšmets): bez *do / does / did*. Jautājot par papildinātāju: ar *do / does / did*."
+     "key": "Jautājot, kurš to izdarīja (teikuma priekšmets): bez *do / does / did*. Jautājot par papildinātāju: ar *do / does / did*.",
+     "rel": [
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "question_tags"
+      },
+      {
+       "id": "ind_polite"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -6746,9 +7630,14 @@ return json_decode(<<<'EF_JSON_END'
         "*enjoy, finish, mind, avoid, suggest, keep, practise* || *I enjoy [[reading]].*",
         "*want, need, decide, hope, plan, learn, agree, promise, manage, refuse* || *He decided [[to stay]].*",
         "*like, love, hate, prefer, start, begin, continue* (almost the same meaning; but *would like* + *to* only: *I'd like [[to go]]*) || *I like [[swimming]].* ;; || *I like [[to swim]].*"
+       ],
+       [
+        "After a preposition",
+        "always *-ing* || *good at [[cooking]]* ;; || *before [[leaving]]*",
+        "",
+        ""
        ]
-      ],
-      "note": "After a preposition: always *-ing*: *good at [[cooking]], before [[leaving]], thank you for [[helping]]*."
+      ]
      },
      "mistakes": [
       [
@@ -6836,7 +7725,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Modal verbs + base verb, without *to*: *I can [[swim]].*"
      ],
-     "key": "Some verbs take *-ing* (*enjoy reading*), some take *to* (*decide to stay*). After a preposition: always *-ing*."
+     "key": "Some verbs take *-ing* (*enjoy reading*), some take *to* (*decide to stay*). After a preposition: always *-ing*.",
+     "rel": [
+      {
+       "id": "dep_prepositions"
+      },
+      {
+       "id": "used_to"
+      },
+      {
+       "id": "rep_verbs"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -6869,9 +7769,14 @@ return json_decode(<<<'EF_JSON_END'
         "*enjoy, finish, mind, avoid, suggest, keep, practise* || *I enjoy [[reading]].*",
         "*want, need, decide, hope, plan, learn, agree, promise, manage, refuse* || *He decided [[to stay]].*",
         "*like, love, hate, prefer, start, begin, continue* (gandrīz tā pati nozīme; bet *would like* + tikai *to*: *I'd like [[to go]]*) || *I like [[swimming]].* ;; || *I like [[to swim]].*"
+       ],
+       [
+        "Aiz prievārda",
+        "vienmēr *-ing* || *good at [[cooking]]* ;; || *before [[leaving]]*",
+        "",
+        ""
        ]
-      ],
-      "note": "Aiz prievārda vienmēr *-ing*: *good at [[cooking]], before [[leaving]], thank you for [[helping]]*."
+      ]
      },
      "mistakes": [
       [
@@ -6960,7 +7865,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Modālie darbības vārdi + pamatforma bez *to*: *I can [[swim]].*"
      ],
-     "key": "Dažiem darbības vārdiem seko *-ing* (*enjoy reading*), citiem *to* (*decide to stay*). Aiz prievārda vienmēr *-ing*."
+     "key": "Dažiem darbības vārdiem seko *-ing* (*enjoy reading*), citiem *to* (*decide to stay*). Aiz prievārda vienmēr *-ing*.",
+     "rel": [
+      {
+       "id": "dep_prepositions"
+      },
+      {
+       "id": "used_to"
+      },
+      {
+       "id": "rep_verbs"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -7005,8 +7921,7 @@ return json_decode(<<<'EF_JSON_END'
         "sure it is true || *She [[must]] be tired.*",
         "sure it is not true || *That [[can't]] be Tom. He's in Paris.*"
        ]
-      ],
-      "note": "*can* has no future or perfect form: *I'll [[be able to]] help. I haven't [[been able to]] call.*"
+      ]
      },
      "mistakes": [
       [
@@ -7032,6 +7947,13 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "I [[could]] swim when I was five.",
         "The door was locked, but I [[was able to]] open it."
+       ]
+      },
+      {
+       "t": "*can* has no future or perfect form: *be able to*",
+       "ex": [
+        "I'll [[be able to]] help.",
+        "I haven't [[been able to]] call."
        ]
       },
       {
@@ -7069,7 +7991,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "We say *should've*, but we write *should [[have]]*, never *should of*."
      ],
-     "key": "How sure? *must* = sure it is true; *might / may / could* = possible; *can't* = sure it is not true."
+     "key": "How sure? *must* = sure it is true; *might / may / could* = possible; *can't* = sure it is not true.",
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "passive_modals"
+      },
+      {
+       "id": "should_have"
+      },
+      {
+       "id": "adv_can"
+      }
+     ]
     },
     "watch": [
      "We say *should've*, but we write *should [[have]]*, never *should of*."
@@ -7105,8 +8041,7 @@ return json_decode(<<<'EF_JSON_END'
         "droši, ka tā ir || *She [[must]] be tired.*",
         "droši, ka tā nav || *That [[can't]] be Tom. He's in Paris.*"
        ]
-      ],
-      "note": "*can* nav nākotnes un perfekta formas: *I'll [[be able to]] help. I haven't [[been able to]] call.*"
+      ]
      },
      "mistakes": [
       [
@@ -7133,6 +8068,13 @@ return json_decode(<<<'EF_JSON_END'
        "ex": [
         "I [[could]] swim when I was five.",
         "The door was locked, but I [[was able to]] open it."
+       ]
+      },
+      {
+       "t": "*can* nav nākotnes un perfekta formas: *be able to*",
+       "ex": [
+        "I'll [[be able to]] help.",
+        "I haven't [[been able to]] call."
        ]
       },
       {
@@ -7170,7 +8112,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Runā saka *should've*, bet raksta *should [[have]]*, nekad *should of*."
      ],
-     "key": "Cik droši? *must* = droši ir; *might / may / could* = iespējams; *can't* = droši nav."
+     "key": "Cik droši? *must* = droši ir; *might / may / could* = iespējams; *can't* = droši nav.",
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "passive_modals"
+      },
+      {
+       "id": "should_have"
+      },
+      {
+       "id": "adv_can"
+      }
+     ]
     },
     "watch": [
      "Runā saka *should've*, bet raksta *should [[have]]*, nekad *should of*."
@@ -7270,7 +8226,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "The modal never changes, and there is no *to* after it: *It [[must be]] done today.*"
      ],
-     "key": "Modal + *be* + 3rd form: *must be done, can be bought*."
+     "key": "Modal + *be* + 3rd form: *must be done, can be bought*.",
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "causative"
+      }
+     ]
     },
     "watch": [
      "The modal never changes, and there is no *to* after it: *It [[must be]] done today.*"
@@ -7360,7 +8327,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Modālais darbības vārds nemainās, un aiz tā nav *to*: *It [[must be]] done today.*"
      ],
-     "key": "Modālais darbības vārds + *be* + 3. forma: *must be done, can be bought*."
+     "key": "Modālais darbības vārds + *be* + 3. forma: *must be done, can be bought*.",
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "causative"
+      }
+     ]
     },
     "watch": [
      "Modālais darbības vārds nemainās, un aiz tā nav *to*: *It [[must be]] done today.*"
@@ -7457,7 +8435,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "The object comes before the 3rd form: *I had [[my car]] [[washed]]*, not *I had washed my car* (that means I washed it)."
      ],
-     "key": "*have / get* + thing + 3rd form: someone else does it for us."
+     "key": "*have / get* + thing + 3rd form: someone else does it for us.",
+     "rel": [
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     },
     "watch": [
      "The object comes before the 3rd form: *I had [[my car]] [[washed]]*, not *I had washed my car* (that means I washed it)."
@@ -7544,7 +8530,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Papildinātājs ir pirms 3. formas: *I had [[my car]] [[washed]]*, nevis *I had washed my car* (tas nozīmē, ka mazgāju pats)."
      ],
-     "key": "*have / get* + lieta + 3. forma: to mūsu vietā izdara kāds cits."
+     "key": "*have / get* + lieta + 3. forma: to mūsu vietā izdara kāds cits.",
+     "rel": [
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     },
     "watch": [
      "Papildinātājs ir pirms 3. formas: *I had [[my car]] [[washed]]*, nevis *I had washed my car* (tas nozīmē, ka mazgāju pats)."
@@ -7593,9 +8587,13 @@ return json_decode(<<<'EF_JSON_END'
         "with for",
         "*buy, make, cook, find, get* || *I bought [[you]] a coffee.*",
         "|| *I bought a coffee [[for you]].*"
+       ],
+       [
+        "thing = *it / them*",
+        "not used",
+        "the thing comes first || *Give [[it to me]], please.*"
        ]
-      ],
-      "note": "When the thing is *it* or *them*, the thing comes first: *Give [[it to me]], please.*"
+      ]
      },
      "mistakes": [
       [
@@ -7635,7 +8633,12 @@ return json_decode(<<<'EF_JSON_END'
       "*for* = to help someone, or instead of them: *I'll carry the bag [[for]] you.*",
       "*lend* = give for a time, *borrow* = take for a time: *Can you [[lend]] me a pen? Can I [[borrow]] your pen?*"
      ],
-     "key": "Person first (*give me the book*), or thing first + *to / for* (*give the book to me*). With *it / them*: thing first."
+     "key": "Person first (*give me the book*), or thing first + *to / for* (*give the book to me*). With *it / them*: thing first.",
+     "rel": [
+      {
+       "id": "present_simple_passive"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -7670,9 +8673,13 @@ return json_decode(<<<'EF_JSON_END'
         "ar for",
         "*buy, make, cook, find, get* || *I bought [[you]] a coffee.*",
         "|| *I bought a coffee [[for you]].*"
+       ],
+       [
+        "lieta = *it / them*",
+        "nelieto",
+        "lieta ir pirmā || *Give [[it to me]], please.*"
        ]
-      ],
-      "note": "Ja lieta ir *it* vai *them*, lieta ir pirmā: *Give [[it to me]], please.*"
+      ]
      },
      "mistakes": [
       [
@@ -7713,7 +8720,12 @@ return json_decode(<<<'EF_JSON_END'
       "*for* = lai palīdzētu kādam vai kāda vietā: *I'll carry the bag [[for]] you.*",
       "*lend* = aizdot, *borrow* = aizņemties: *Can you [[lend]] me a pen? Can I [[borrow]] your pen?*"
      ],
-     "key": "Vispirms cilvēks (*give me the book*) vai vispirms lieta + *to / for* (*give the book to me*). Ar *it / them*: vispirms lieta."
+     "key": "Vispirms cilvēks (*give me the book*) vai vispirms lieta + *to / for* (*give the book to me*). Ar *it / them*: vispirms lieta.",
+     "rel": [
+      {
+       "id": "present_simple_passive"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -7756,8 +8768,7 @@ return json_decode(<<<'EF_JSON_END'
         "|| *interest[[ing]], excit[[ing]], tir[[ing]], surpris[[ing]], annoy[[ing]], confus[[ing]]*",
         "|| *interest[[ed]], excit[[ed]], tir[[ed]], surpris[[ed]], annoy[[ed]], confus[[ed]]*"
        ]
-      ],
-      "note": "Ask yourself: does it cause the feeling (*-ing*) or have the feeling (*-ed*)?"
+      ]
      },
      "mistakes": [
       [
@@ -7802,7 +8813,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*annoyed with* a person, *annoyed about* a thing: *I'm [[annoyed with]] him. I'm [[annoyed about]] the delay.*"
      ],
-     "key": "*-ing*: it causes the feeling (*a boring film*). *-ed*: I have the feeling (*I'm bored*)."
+     "key": "*-ing*: it causes the feeling (*a boring film*). *-ed*: I have the feeling (*I'm bored*).",
+     "rel": [
+      {
+       "id": "adj_order"
+      },
+      {
+       "id": "adverbs"
+      }
+     ]
     },
     "watch": [
      "*annoyed with* a person, *annoyed about* a thing: *I'm [[annoyed with]] him. I'm [[annoyed about]] the delay.*"
@@ -7837,8 +8856,7 @@ return json_decode(<<<'EF_JSON_END'
         "|| *interest[[ing]], excit[[ing]], tir[[ing]], surpris[[ing]], annoy[[ing]], confus[[ing]]*",
         "|| *interest[[ed]], excit[[ed]], tir[[ed]], surpris[[ed]], annoy[[ed]], confus[[ed]]*"
        ]
-      ],
-      "note": "Pajautā sev: vai tas sajūtu izraisa (*-ing*) vai to izjūt (*-ed*)?"
+      ]
      },
      "mistakes": [
       [
@@ -7884,7 +8902,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*annoyed with* (cilvēks), *annoyed about* (lieta): *I'm [[annoyed with]] him. I'm [[annoyed about]] the delay.*"
      ],
-     "key": "*-ing*: tas izraisa sajūtu (*a boring film*). *-ed*: man ir šī sajūta (*I'm bored*)."
+     "key": "*-ing*: tas izraisa sajūtu (*a boring film*). *-ed*: man ir šī sajūta (*I'm bored*).",
+     "rel": [
+      {
+       "id": "adj_order"
+      },
+      {
+       "id": "adverbs"
+      }
+     ]
     },
     "watch": [
      "*annoyed with* (cilvēks), *annoyed about* (lieta): *I'm [[annoyed with]] him. I'm [[annoyed about]] the delay.*"
@@ -7980,7 +9006,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Usually not more than three adjectives before a noun; more sounds unnatural: *a [[nice]] [[new]] [[wooden]] table*."
      ],
-     "key": "Opinion before facts; facts in this order: size, age, shape, colour, origin, material."
+     "key": "Opinion before facts; facts in this order: size, age, shape, colour, origin, material.",
+     "rel": [
+      {
+       "id": "adj_ed_ing"
+      },
+      {
+       "id": "comparison"
+      }
+     ]
     },
     "watch": [
      "Usually not more than three adjectives before a noun; more sounds unnatural: *a [[nice]] [[new]] [[wooden]] table*."
@@ -8065,7 +9099,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Parasti ne vairāk kā trīs īpašības vārdi pirms lietvārda: *a [[nice]] [[new]] [[wooden]] table*."
      ],
-     "key": "Viedoklis pirms faktiem; faktu secība: izmērs, vecums, forma, krāsa, izcelsme, materiāls."
+     "key": "Viedoklis pirms faktiem; faktu secība: izmērs, vecums, forma, krāsa, izcelsme, materiāls.",
+     "rel": [
+      {
+       "id": "adj_ed_ing"
+      },
+      {
+       "id": "comparison"
+      }
+     ]
     },
     "watch": [
      "Parasti ne vairāk kā trīs īpašības vārdi pirms lietvārda: *a [[nice]] [[new]] [[wooden]] table*."
@@ -8200,7 +9242,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*[[fast]], [[hard]], [[late]]* are adjectives and adverbs, without *-ly*: *He drives [[fast]]. She works [[hard]]. The train arrived [[late]].*"
      ],
-     "key": "An adjective tells about a noun (*a quick answer*); an adverb tells about a verb (*answer quickly*). Most adverbs: adjective + *-ly*."
+     "key": "An adjective tells about a noun (*a quick answer*); an adverb tells about a verb (*answer quickly*). Most adverbs: adjective + *-ly*.",
+     "rel": [
+      {
+       "id": "adj_order"
+      },
+      {
+       "id": "comparison"
+      },
+      {
+       "id": "so_such"
+      },
+      {
+       "id": "adv_order"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -8322,7 +9378,21 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*[[fast]], [[hard]], [[late]]* ir gan īpašības, gan apstākļa vārdi, bez *-ly*: *He drives [[fast]]. She works [[hard]]. The train arrived [[late]].*"
      ],
-     "key": "Īpašības vārds stāsta par lietvārdu (*a quick answer*); apstākļa vārds par darbību (*answer quickly*). Parasti: īpašības vārds + *-ly*."
+     "key": "Īpašības vārds stāsta par lietvārdu (*a quick answer*); apstākļa vārds par darbību (*answer quickly*). Parasti: īpašības vārds + *-ly*.",
+     "rel": [
+      {
+       "id": "adj_order"
+      },
+      {
+       "id": "comparison"
+      },
+      {
+       "id": "so_such"
+      },
+      {
+       "id": "adv_order"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -8414,7 +9484,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*such* + plural or uncountable noun has no *a / an*: *[[such]] bad weather*."
      ],
-     "key": "*so* + adjective (*so long*); *such* + (*a*) + adjective + noun (*such a long film*)."
+     "key": "*so* + adjective (*so long*); *such* + (*a*) + adjective + noun (*such a long film*).",
+     "rel": [
+      {
+       "id": "comparison"
+      },
+      {
+       "id": "too_to"
+      },
+      {
+       "id": "adverbs"
+      }
+     ]
     },
     "watch": [
      "*such* + plural or uncountable noun has no *a / an*: *[[such]] bad weather*."
@@ -8499,7 +9580,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*such* + daudzskaitlis vai neskaitāms lietvārds ir bez *a / an*: *[[such]] bad weather*."
      ],
-     "key": "*so* + īpašības vārds (*so long*); *such* + (*a*) + īpašības vārds + lietvārds (*such a long film*)."
+     "key": "*so* + īpašības vārds (*so long*); *such* + (*a*) + īpašības vārds + lietvārds (*such a long film*).",
+     "rel": [
+      {
+       "id": "comparison"
+      },
+      {
+       "id": "too_to"
+      },
+      {
+       "id": "adverbs"
+      }
+     ]
     },
     "watch": [
      "*such* + daudzskaitlis vai neskaitāms lietvārds ir bez *a / an*: *[[such]] bad weather*."
@@ -8621,7 +9713,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*every one* (two words) = each one of a group: *[[Every one]] of the tests was hard.*"
      ],
-     "key": "*some-* in positive sentences, *any-* in questions and negatives, *no-* when the sentence is already negative."
+     "key": "*some-* in positive sentences, *any-* in questions and negatives, *no-* when the sentence is already negative.",
+     "rel": [
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "each_every"
+      }
+     ]
     },
     "watch": [
      "*every one* (two words) = each one of a group: *[[Every one]] of the tests was hard.*"
@@ -8734,7 +9834,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*every one* (divi vārdi) = katrs no grupas: *[[Every one]] of the tests was hard.*"
      ],
-     "key": "*some-* apgalvojumos, *any-* jautājumos un noliegumos, *no-*, ja teikums jau ir noliegts."
+     "key": "*some-* apgalvojumos, *any-* jautājumos un noliegumos, *no-*, ja teikums jau ir noliegts.",
+     "rel": [
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "each_every"
+      }
+     ]
     },
     "watch": [
      "*every one* (divi vārdi) = katrs no grupas: *[[Every one]] of the tests was hard.*"
@@ -8781,8 +9889,7 @@ return json_decode(<<<'EF_JSON_END'
         "|| *[[good at]] maths* ;; || *[[afraid of]] dogs* ;; || *[[interested in]] art* ;; || *[[different from]] mine*",
         "|| *[[call]] me* ;; || *[[discuss]] the plan* ;; || *[[answer]] the question* ;; || *[[enter]] the room*"
        ]
-      ],
-      "note": "There is no rule for which preposition goes with a word: learn them in pairs."
+      ]
      },
      "mistakes": [
       [
@@ -8822,7 +9929,18 @@ return json_decode(<<<'EF_JSON_END'
       "*arrive in* a city, *arrive at* a place, never *arrive to*: *We arrived [[in]] Riga.*",
       "*think about* = have in your mind, *think of* = have an idea: *I'm [[thinking about]] you. Can you [[think of]] a name?*"
      ],
-     "key": "Many verbs and adjectives have their own preposition: learn them in pairs (*listen to, good at*)."
+     "key": "Many verbs and adjectives have their own preposition: learn them in pairs (*listen to, good at*).",
+     "rel": [
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "verb_patterns"
+      },
+      {
+       "id": "adv_prep"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -8854,8 +9972,7 @@ return json_decode(<<<'EF_JSON_END'
         "|| *[[good at]] maths* ;; || *[[afraid of]] dogs* ;; || *[[interested in]] art* ;; || *[[different from]] mine*",
         "|| *[[call]] me* ;; || *[[discuss]] the plan* ;; || *[[answer]] the question* ;; || *[[enter]] the room*"
        ]
-      ],
-      "note": "Nav likuma, kurš prievārds iet ar kuru vārdu: tos mācās pa pāriem."
+      ]
      },
      "mistakes": [
       [
@@ -8899,7 +10016,18 @@ return json_decode(<<<'EF_JSON_END'
       "*arrive in* pilsētā, *arrive at* vietā, nekad *arrive to*: *We arrived [[in]] Riga.*",
       "*think about* = domāt par, *think of* = izdomāt: *I'm [[thinking about]] you. Can you [[think of]] a name?*"
      ],
-     "key": "Daudziem darbības un īpašības vārdiem ir savs prievārds: mācies tos pāros (*listen to, good at*)."
+     "key": "Daudziem darbības un īpašības vārdiem ir savs prievārds: mācies tos pāros (*listen to, good at*).",
+     "rel": [
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "verb_patterns"
+      },
+      {
+       "id": "adv_prep"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -9026,7 +10154,18 @@ return json_decode(<<<'EF_JSON_END'
       "*news* is singular: *The news [[is]] good.*",
       "*there is* + one, *there are* + more than one: *There [[are]] two cafés here.*"
      ],
-     "key": "One (*he / she / it*): verb + *-s*, *is, has, does*. More than one: no *-s*, *are, have, do*."
+     "key": "One (*he / she / it*): verb + *-s*, *is, has, does*. More than one: no *-s*, *are, have, do*.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "irregular_plurals"
+      },
+      {
+       "id": "adv_agree"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -9142,7 +10281,18 @@ return json_decode(<<<'EF_JSON_END'
       "*news* ir vienskaitlī: *The news [[is]] good.* Latviski \"ziņas ir\" ir daudzskaitlī, tāpēc gribas *are*.",
       "*there is* + viens, *there are* + vairāki: *There [[are]] two cafés here.*"
      ],
-     "key": "Viens (*he / she / it*): darbības vārds + *-s*, *is, has, does*. Vairāki: bez *-s*, *are, have, do*."
+     "key": "Viens (*he / she / it*): darbības vārds + *-s*, *is, has, does*. Vairāki: bez *-s*, *are, have, do*.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "irregular_plurals"
+      },
+      {
+       "id": "adv_agree"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -9259,7 +10409,18 @@ return json_decode(<<<'EF_JSON_END'
       "Vowel + *-y* just adds *-s*: *We stayed three [[days]]. Two [[boys]] came.*",
       "*information, furniture, news* have no plural: *We need new [[furniture]]. The news [[is]] good.*"
      ],
-     "key": "Most nouns: + *-s*. Some change the word: *child → children, person → people, foot → feet*."
+     "key": "Most nouns: + *-s*. Some change the word: *child → children, person → people, foot → feet*.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "agreement"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -9366,7 +10527,18 @@ return json_decode(<<<'EF_JSON_END'
       "Patskanis + *-y*: tikai *-s*: *We stayed three [[days]]. Two [[boys]] came.*",
       "*information, furniture, news* nav daudzskaitļa: *We need new [[furniture]]. The news [[is]] good.* Latviski \"mēbeles, ziņas\" ir daudzskaitlī."
      ],
-     "key": "Lielākā daļa lietvārdu: + *-s*. Daži mainās: *child → children, person → people, foot → feet*."
+     "key": "Lielākā daļa lietvārdu: + *-s*. Daži mainās: *child → children, person → people, foot → feet*.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "agreement"
+      }
+     ]
     }
    },
    "card": "A2",
@@ -9463,7 +10635,18 @@ return json_decode(<<<'EF_JSON_END'
       "*[[in]] the morning*, but *[[on]]* + a day: *I work [[in]] the morning. I'm free [[on]] Monday morning.*",
       "*by* + transport with no *a / the / my*: *[[by]] car, [[by]] bus*, but *[[in]] my car, [[on]] the bus*. Walking: *[[on]] foot*, not *by foot*."
      ],
-     "key": "Time: *at* a clock time, *on* a day, *in* a month or a year. Place: *at* a point, *on* a surface, *in* inside."
+     "key": "Time: *at* a clock time, *on* a day, *in* a month or a year. Place: *at* a point, *on* a surface, *in* inside.",
+     "rel": [
+      {
+       "id": "prep_move"
+      },
+      {
+       "id": "dep_prepositions"
+      },
+      {
+       "id": "adv_art_time"
+      }
+     ]
     }
    },
    "rule_lv": {
@@ -9545,7 +10728,18 @@ return json_decode(<<<'EF_JSON_END'
       "*[[in]] the morning*, bet ar dienu *[[on]]*: *I work [[in]] the morning. I'm free [[on]] Monday morning.* Latviski \"pirmdienas rītā\", tāpēc gribas *[[in]]*.",
       "*by* + transportlīdzeklis bez *a / the / my*: *[[by]] car, [[by]] bus*, bet *[[in]] my car, [[on]] the bus*. Kājām: *[[on]] foot*, nevis *by foot*."
      ],
-     "key": "Laiks: *at* pulksteņa laiks, *on* diena, *in* mēnesis vai gads. Vieta: *at* punkts, *on* virsma, *in* iekšā."
+     "key": "Laiks: *at* pulksteņa laiks, *on* diena, *in* mēnesis vai gads. Vieta: *at* punkts, *on* virsma, *in* iekšā.",
+     "rel": [
+      {
+       "id": "prep_move"
+      },
+      {
+       "id": "dep_prepositions"
+      },
+      {
+       "id": "adv_art_time"
+      }
+     ]
     }
    },
    "card": "A2"
@@ -9661,7 +10855,21 @@ return json_decode(<<<'EF_JSON_END'
       "*be* in the past simple, no *did*: *[[Were]] you at home?*",
       "The auxiliary takes the *-s* or the past, the main verb stays in the base form: *[[Does]] she work? [[Did]] you go?*"
      ],
-     "key": "What comes after the subject? *-ing*, an adjective or a place → *be*; a normal verb → *do / does / did*; a 3rd form → *have / has*."
+     "key": "What comes after the subject? *-ing*, an adjective or a place → *be*; a normal verb → *do / does / did*; a 3rd form → *have / has*.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "have_got"
+      },
+      {
+       "id": "question_tags"
+      },
+      {
+       "id": "subject_object_q"
+      }
+     ]
     },
     "watch": [
      "*be* in the past simple, no *did*: *[[Were]] you at home?*",
@@ -9771,7 +10979,21 @@ return json_decode(<<<'EF_JSON_END'
       "*be* Past Simple, bez *did*: *[[Were]] you at home?*",
       "Palīgdarbības vārdam ir *-s* vai pagātne, pamatdarbības vārds paliek pamatformā: *[[Does]] she work? [[Did]] you go?*"
      ],
-     "key": "Kas seko teikuma priekšmetam? *-ing*, īpašības vārds vai vieta → *be*; parasts darbības vārds → *do / does / did*; 3. forma → *have / has*."
+     "key": "Kas seko teikuma priekšmetam? *-ing*, īpašības vārds vai vieta → *be*; parasts darbības vārds → *do / does / did*; 3. forma → *have / has*.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "have_got"
+      },
+      {
+       "id": "question_tags"
+      },
+      {
+       "id": "subject_object_q"
+      }
+     ]
     },
     "watch": [
      "*be* Past Simple, bez *did*: *[[Were]] you at home?*",
@@ -9873,7 +11095,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Not with *-ing*, even about now: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
      ],
-     "key": "Now, for a short time: present continuous. Usually, always, permanent: present simple."
+     "key": "Now, for a short time: present continuous. Usually, always, permanent: present simple.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "adv_present"
+      }
+     ]
     },
     "watch": [
      "Not with *-ing*, even about now: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
@@ -9962,7 +11195,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Bez *-ing*, arī runājot par tagadni: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
      ],
-     "key": "Tagad, uz īsu laiku: Present Continuous. Parasti, vienmēr, pastāvīgi: Present Simple."
+     "key": "Tagad, uz īsu laiku: Present Continuous. Parasti, vienmēr, pastāvīgi: Present Simple.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "adv_present"
+      }
+     ]
     },
     "watch": [
      "Bez *-ing*, arī runājot par tagadni: *know, want, like, need, understand*. *I [[want]] a coffee now.*"
@@ -10058,7 +11302,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "After *did* and *didn't*: *have*, not *had*."
      ],
-     "key": "In the past: *had*. Questions and negatives: *did* + *have*."
+     "key": "In the past: *had*. Questions and negatives: *did* + *have*.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "have_got"
+      }
+     ]
     },
     "watch": [
      "After *did* and *didn't*: *have*, not *had*."
@@ -10143,7 +11395,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Aiz *did* un *didn't*: *have*, nevis *had*."
      ],
-     "key": "Pagātnē: *had*. Jautājumos un noliegumos: *did* + *have*."
+     "key": "Pagātnē: *had*. Jautājumos un noliegumos: *did* + *have*.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "have_got"
+      }
+     ]
     },
     "watch": [
      "Aiz *did* un *didn't*: *have*, nevis *had*."
@@ -10256,7 +11516,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "The short answer follows the question: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
      ],
-     "key": "Two ways, one meaning: *Do you have…?* or *Have you got…?* Do not mix them."
+     "key": "Two ways, one meaning: *Do you have…?* or *Have you got…?* Do not mix them.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "have_past"
+      }
+     ]
     },
     "watch": [
      "The short answer follows the question: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
@@ -10358,7 +11629,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Īsā atbilde seko jautājumam: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
      ],
-     "key": "Divi veidi, viena nozīme: *Do you have…?* vai *Have you got…?* Nejauc tos kopā."
+     "key": "Divi veidi, viena nozīme: *Do you have…?* vai *Have you got…?* Nejauc tos kopā.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "aux_verbs"
+      },
+      {
+       "id": "have_past"
+      }
+     ]
     },
     "watch": [
      "Īsā atbilde seko jautājumam: *[[Do]] you…? Yes, I [[do]].* *[[Have]] you [[got]]…? Yes, I [[have]].*"
@@ -10470,7 +11752,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "After *each* and *every*: one person or thing, so *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
      ],
-     "key": "*each / every* + one thing + singular verb. *all* = the group together. *all day* = one whole day; *every day* = again and again."
+     "key": "*each / every* + one thing + singular verb. *all* = the group together. *all day* = one whole day; *every day* = again and again.",
+     "rel": [
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "indefinite_pronouns"
+      },
+      {
+       "id": "agreement"
+      }
+     ]
     },
     "watch": [
      "After *each* and *every*: one person or thing, so *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
@@ -10570,7 +11863,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Aiz *each* un *every* ir viens: *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
      ],
-     "key": "*each / every* + viena lieta + vienskaitlis. *all* = visa grupa kopā. *all day* = visa diena; *every day* = katru dienu."
+     "key": "*each / every* + viena lieta + vienskaitlis. *all* = visa grupa kopā. *all day* = visa diena; *every day* = katru dienu.",
+     "rel": [
+      {
+       "id": "quantity"
+      },
+      {
+       "id": "indefinite_pronouns"
+      },
+      {
+       "id": "agreement"
+      }
+     ]
     },
     "watch": [
      "Aiz *each* un *every* ir viens: *has*, *is*, *lives*: *[[Every]] guest [[gets]] a key.*"
@@ -10669,7 +11973,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*in* = where something is; *into* = moving from outside to inside: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
      ],
-     "key": "Movement: *into* (inside), *across* (to the other side), *through* (in and out again), *along*, *past*."
+     "key": "Movement: *into* (inside), *across* (to the other side), *through* (in and out again), *along*, *past*.",
+     "rel": [
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "dep_prepositions"
+      }
+     ]
     },
     "watch": [
      "*in* = where something is; *into* = moving from outside to inside: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
@@ -10757,7 +12069,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*in* = kur kaut kas ir; *into* = kustība no ārpuses iekšā: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
      ],
-     "key": "Kustība: *into* (iekšā), *across* (uz otru pusi), *through* (cauri), *along* (gar), *past* (garām)."
+     "key": "Kustība: *into* (iekšā), *across* (uz otru pusi), *through* (cauri), *along* (gar), *past* (garām).",
+     "rel": [
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "dep_prepositions"
+      }
+     ]
     },
     "watch": [
      "*in* = kur kaut kas ir; *into* = kustība no ārpuses iekšā: *He's [[in]] the kitchen. He ran [[into]] the kitchen.*"
@@ -10857,7 +12177,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*a lot of* + a word without *-s* (*traffic, snow, noise*): *[[there is]]* or *[[there was]]*."
      ],
-     "key": "Something exists or is somewhere: *there is* + one, *there are* + more than one."
+     "key": "Something exists or is somewhere: *there is* + one, *there are* + more than one.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "quantity"
+      }
+     ]
     },
     "watch": [
      "*a lot of* + a word without *-s* (*traffic, snow, noise*): *[[there is]]* or *[[there was]]*."
@@ -10948,7 +12276,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*a lot of* + vārds bez *-s* (*traffic, snow, noise*): *[[there is]]* vai *[[there was]]*."
      ],
-     "key": "Kaut kas ir vai atrodas kaut kur: *there is* + viens, *there are* + vairāki."
+     "key": "Kaut kas ir vai atrodas kaut kur: *there is* + viens, *there are* + vairāki.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "quantity"
+      }
+     ]
     },
     "watch": [
      "*a lot of* + vārds bez *-s* (*traffic, snow, noise*): *[[there is]]* vai *[[there was]]*."
@@ -11045,7 +12381,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*enough* comes after an adjective (*warm [[enough]]*) and before a thing (*[[enough]] money*)."
      ],
-     "key": "*too* + adjective + *to*: it is not possible. Adjective + *enough* + *to*: it is possible."
+     "key": "*too* + adjective + *to*: it is not possible. Adjective + *enough* + *to*: it is possible.",
+     "rel": [
+      {
+       "id": "comparison"
+      },
+      {
+       "id": "so_such"
+      },
+      {
+       "id": "verb_patterns"
+      }
+     ]
     },
     "watch": [
      "*enough* comes after an adjective (*warm [[enough]]*) and before a thing (*[[enough]] money*)."
@@ -11132,7 +12479,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*enough* ir aiz īpašības vārda (*warm [[enough]]*) un pirms lietas (*[[enough]] money*)."
      ],
-     "key": "*too* + īpašības vārds + *to*: nav iespējams. Īpašības vārds + *enough* + *to*: ir iespējams."
+     "key": "*too* + īpašības vārds + *to*: nav iespējams. Īpašības vārds + *enough* + *to*: ir iespējams.",
+     "rel": [
+      {
+       "id": "comparison"
+      },
+      {
+       "id": "so_such"
+      },
+      {
+       "id": "verb_patterns"
+      }
+     ]
     },
     "watch": [
      "*enough* ir aiz īpašības vārda (*warm [[enough]]*) un pirms lietas (*[[enough]] money*)."
@@ -11214,6 +12572,17 @@ return json_decode(<<<'EF_JSON_END'
      ],
      "watch": [
       "We say *should've*, but we write *should have*, never *should of*."
+     ],
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "more_modals"
+      },
+      {
+       "id": "cond_third"
+      }
      ]
     },
     "watch": [
@@ -11288,6 +12657,17 @@ return json_decode(<<<'EF_JSON_END'
      ],
      "watch": [
       "Runā saka *should've*, bet raksta *should have*, nekad *should of*."
+     ],
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "more_modals"
+      },
+      {
+       "id": "cond_third"
+      }
      ]
     },
     "watch": [
@@ -11386,7 +12766,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Not with *-ing*: *know, have (= own), like, want, believe*. *I'[[ve had]] this car since 2020.*"
      ],
-     "key": "How long, the activity: *have been* + *-ing*. How much, how many, the result: *have* + 3rd form."
+     "key": "How long, the activity: *have been* + *-ing*. How much, how many, the result: *have* + 3rd form.",
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "present_perfect_continuous"
+      },
+      {
+       "id": "adv_perfect"
+      }
+     ]
     },
     "watch": [
      "Not with *-ing*: *know, have (= own), like, want, believe*. *I'[[ve had]] this car since 2020.*"
@@ -11472,7 +12863,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Bez *-ing*: *know, have (= piederēt), like, want, believe*. *I'[[ve had]] this car since 2020.*"
      ],
-     "key": "Cik ilgi, pati darbība: *have been* + *-ing*. Cik daudz, rezultāts: *have* + 3. forma."
+     "key": "Cik ilgi, pati darbība: *have been* + *-ing*. Cik daudz, rezultāts: *have* + 3. forma.",
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "present_perfect_continuous"
+      },
+      {
+       "id": "adv_perfect"
+      }
+     ]
     },
     "watch": [
      "Bez *-ing*: *know, have (= piederēt), like, want, believe*. *I'[[ve had]] this car since 2020.*"
@@ -11565,7 +12967,18 @@ return json_decode(<<<'EF_JSON_END'
       "A complete or repeated action in the past: past simple: *We [[walked]] home after the party. Kate [[watched]] TV a lot when she [[was]] ill.*",
       "*know, want, like* are not continuous: *We [[knew]] each other well.*"
      ],
-     "key": "In the middle of an action: past continuous. A complete action, or the short one that interrupts: past simple."
+     "key": "In the middle of an action: past continuous. A complete action, or the short one that interrupts: past simple.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "past_continuous"
+      },
+      {
+       "id": "narrative"
+      }
+     ]
     },
     "watch": [
      "A complete or repeated action in the past: past simple: *We [[walked]] home after the party. Kate [[watched]] TV a lot when she [[was]] ill.*",
@@ -11648,7 +13061,18 @@ return json_decode(<<<'EF_JSON_END'
       "Pabeigta vai atkārtota darbība pagātnē: Past Simple: *We [[walked]] home after the party. Kate [[watched]] TV a lot when she [[was]] ill.* Latviski abos gadījumos \"gājām, skatījās\", tāpēc ir grūti izvēlēties.",
       "*know, want, like* nelieto Continuous formā: *We [[knew]] each other well.*"
      ],
-     "key": "Darbības vidū: Past Continuous. Pabeigta darbība vai īsā darbība, kas pārtrauc: Past Simple."
+     "key": "Darbības vidū: Past Continuous. Pabeigta darbība vai īsā darbība, kas pārtrauc: Past Simple.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "past_continuous"
+      },
+      {
+       "id": "narrative"
+      }
+     ]
     },
     "watch": [
      "Pabeigta vai atkārtota darbība pagātnē: Past Simple: *We [[walked]] home after the party. Kate [[watched]] TV a lot when she [[was]] ill.* Latviski abos gadījumos \"gājām, skatījās\", tāpēc ir grūti izvēlēties.",
@@ -11745,7 +13169,18 @@ return json_decode(<<<'EF_JSON_END'
       "Not new or recent: past simple: *Mozart [[wrote]] more than 600 pieces of music.*",
       "Your life up to now: present perfect; a finished part of your life: past simple: *I'[[ve never ridden]] a horse. I [[never rode]] a bike when I was a child.*"
      ],
-     "key": "Connected to now, time not finished: present perfect. A finished time (*yesterday, ago, When…?*): past simple."
+     "key": "Connected to now, time not finished: present perfect. A finished time (*yesterday, ago, When…?*): past simple.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "cmp_ppc"
+      }
+     ]
     },
     "watch": [
      "Not new or recent: past simple: *Mozart [[wrote]] more than 600 pieces of music.*",
@@ -11832,7 +13267,18 @@ return json_decode(<<<'EF_JSON_END'
       "Nav jaunums un nav nesen: Past Simple: *Mozart [[wrote]] more than 600 pieces of music.*",
       "Dzīve līdz šim: Present Perfect; pabeigta dzīves daļa: Past Simple: *I'[[ve never ridden]] a horse. I [[never rode]] a bike when I was a child.*"
      ],
-     "key": "Saistīts ar tagadni, laiks nav beidzies: Present Perfect. Pabeigts laiks (*yesterday, ago, When…?*): Past Simple."
+     "key": "Saistīts ar tagadni, laiks nav beidzies: Present Perfect. Pabeigts laiks (*yesterday, ago, When…?*): Past Simple.",
+     "rel": [
+      {
+       "id": "past_simple"
+      },
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "cmp_ppc"
+      }
+     ]
     },
     "watch": [
      "Nav jaunums un nav nesen: Past Simple: *Mozart [[wrote]] more than 600 pieces of music.*",
@@ -11927,7 +13373,18 @@ return json_decode(<<<'EF_JSON_END'
       "Actions told in the order they happened need only the past simple: *She [[opened]] the door and [[went]] in.*",
       "*have seen* (before now) and *had seen* (before then): *I'[[ve seen]] her before. I'[[d seen]] her before, but I [[couldn't remember]] where.*"
      ],
-     "key": "In a story: past continuous for the background, past simple for the events, past perfect for what happened before."
+     "key": "In a story: past continuous for the background, past simple for the events, past perfect for what happened before.",
+     "rel": [
+      {
+       "id": "cmp_ps_pc"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "narrative_b2"
+      }
+     ]
     },
     "watch": [
      "Actions told in the order they happened need only the past simple: *She [[opened]] the door and [[went]] in.*",
@@ -12011,7 +13468,18 @@ return json_decode(<<<'EF_JSON_END'
       "Darbībām, kas stāstītas tādā secībā, kā notika, pietiek ar Past Simple: *She [[opened]] the door and [[went]] in.*",
       "*have seen* (pirms tagad) un *had seen* (pirms tā brīža pagātnē): *I'[[ve seen]] her before. I'[[d seen]] her before, but I [[couldn't remember]] where.*"
      ],
-     "key": "Stāstā: Past Continuous fonam, Past Simple notikumiem, Past Perfect tam, kas notika pirms tam."
+     "key": "Stāstā: Past Continuous fonam, Past Simple notikumiem, Past Perfect tam, kas notika pirms tam.",
+     "rel": [
+      {
+       "id": "cmp_ps_pc"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "narrative_b2"
+      }
+     ]
     },
     "watch": [
      "Darbībām, kas stāstītas tādā secībā, kā notika, pietiek ar Past Simple: *She [[opened]] the door and [[went]] in.*",
@@ -12103,7 +13571,15 @@ return json_decode(<<<'EF_JSON_END'
       "*know, have* (= own), *like* are not continuous: *We'[[d known]] each other for years.*",
       "*for* says how long it went on: *We'[[d been playing]] tennis [[for]] half an hour when it [[started]] to rain.*"
      ],
-     "key": "Add *had been* + *-ing* for an activity that went on up to a past moment, often with a result you can see."
+     "key": "Add *had been* + *-ing* for an activity that went on up to a past moment, often with a result you can see.",
+     "rel": [
+      {
+       "id": "narrative"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     },
     "watch": [
      "*know, have* (= own), *like* are not continuous: *We'[[d known]] each other for years.*",
@@ -12184,7 +13660,15 @@ return json_decode(<<<'EF_JSON_END'
       "*know, have* (= piederēt), *like* nelieto Continuous formā: *We'[[d known]] each other for years.*",
       "*for* saka, cik ilgi tas ilga: *We'[[d been playing]] tennis [[for]] half an hour when it [[started]] to rain.*"
      ],
-     "key": "Pievieno *had been* + *-ing* darbībai, kas ilga līdz brīdim pagātnē, bieži ar redzamu rezultātu."
+     "key": "Pievieno *had been* + *-ing* darbībai, kas ilga līdz brīdim pagātnē, bieži ar redzamu rezultātu.",
+     "rel": [
+      {
+       "id": "narrative"
+      },
+      {
+       "id": "adv_past"
+      }
+     ]
     },
     "watch": [
      "*know, have* (= piederēt), *like* nelieto Continuous formā: *We'[[d known]] each other for years.*",
@@ -12262,7 +13746,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*[[the]]* with musical instruments and with *[[the]] cinema, [[the]] theatre*: *She plays [[the]] piano. We went to [[the]] cinema.*"
      ],
-     "key": "No article for things in general, meals, languages, most countries and places used for their purpose (*go to school*). *the* for a particular one."
+     "key": "No article for things in general, meals, languages, most countries and places used for their purpose (*go to school*). *the* for a particular one.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "adv_art_gen"
+      },
+      {
+       "id": "adv_art_time"
+      }
+     ]
     },
     "watch": [
      "*[[the]]* with musical instruments and with *[[the]] cinema, [[the]] theatre*: *She plays [[the]] piano. We went to [[the]] cinema.*"
@@ -12328,7 +13823,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*[[the]]* ar mūzikas instrumentiem un ar *[[the]] cinema, [[the]] theatre*: *She plays [[the]] piano. We went to [[the]] cinema.*"
      ],
-     "key": "Bez artikula: lietas vispārīgi, maltītes, valodas, lielākā daļa valstu un vietas pēc to nozīmes (*go to school*). *the*: konkrēta lieta."
+     "key": "Bez artikula: lietas vispārīgi, maltītes, valodas, lielākā daļa valstu un vietas pēc to nozīmes (*go to school*). *the*: konkrēta lieta.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "adv_art_gen"
+      },
+      {
+       "id": "adv_art_time"
+      }
+     ]
     },
     "watch": [
      "*[[the]]* ar mūzikas instrumentiem un ar *[[the]] cinema, [[the]] theatre*: *She plays [[the]] piano. We went to [[the]] cinema.*"
@@ -12427,7 +13933,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*Because* at the start: a comma after that part: *[[Because]] it was late, we left.*"
      ],
-     "key": "*and* = one more idea, *but* = contrast, *or* = choice, *so* = result, *because* = reason."
+     "key": "*and* = one more idea, *but* = contrast, *or* = choice, *so* = result, *because* = reason.",
+     "rel": [
+      {
+       "id": "conj_linkers"
+      },
+      {
+       "id": "time_clauses"
+      }
+     ]
     },
     "watch": [
      "*Because* at the start: a comma after that part: *[[Because]] it was late, we left.*"
@@ -12516,7 +14030,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*Because* teikuma sākumā: aiz šīs daļas liek komatu: *[[Because]] it was late, we left.* Tulkojot burtiski \"jo\", komatu liek arī pirms *because*, bet angliski tur komata nav."
      ],
-     "key": "*and* = vēl viena doma, *but* = pretstats, *or* = izvēle, *so* = sekas, *because* = iemesls."
+     "key": "*and* = vēl viena doma, *but* = pretstats, *or* = izvēle, *so* = sekas, *because* = iemesls.",
+     "rel": [
+      {
+       "id": "conj_linkers"
+      },
+      {
+       "id": "time_clauses"
+      }
+     ]
     },
     "watch": [
      "*Because* teikuma sākumā: aiz šīs daļas liek komatu: *[[Because]] it was late, we left.* Tulkojot burtiski \"jo\", komatu liek arī pirms *because*, bet angliski tur komata nav."
@@ -12605,7 +14127,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*However* has a comma after it; *although* does not: *[[However,]] the staff were lovely. [[Although]] it was old, …*"
      ],
-     "key": "*However* starts a new sentence; *although* + subject + verb; *because of* + noun."
+     "key": "*However* starts a new sentence; *although* + subject + verb; *because of* + noun.",
+     "rel": [
+      {
+       "id": "conj_basic"
+      },
+      {
+       "id": "conj_clauses"
+      }
+     ]
     },
     "watch": [
      "*However* has a comma after it; *although* does not: *[[However,]] the staff were lovely. [[Although]] it was old, …*"
@@ -12685,7 +14215,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Aiz *However* liek komatu, aiz *although* ne: *[[However,]] the staff were lovely. [[Although]] it was old, …*"
      ],
-     "key": "*However* sāk jaunu teikumu; *although* + teik. priekšmets + darbības vārds; *because of* + lietvārds."
+     "key": "*However* sāk jaunu teikumu; *although* + teik. priekšmets + darbības vārds; *because of* + lietvārds.",
+     "rel": [
+      {
+       "id": "conj_basic"
+      },
+      {
+       "id": "conj_clauses"
+      }
+     ]
     },
     "watch": [
      "Aiz *However* liek komatu, aiz *although* ne: *[[However,]] the staff were lovely. [[Although]] it was old, …*"
@@ -12806,7 +14344,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*despite* without *of*, *in spite of* with *of*: *[[despite]] the rain = [[in spite of]] the rain*."
      ],
-     "key": "Contrast: *although* + subject + verb, *despite* + noun. Purpose: *to* + verb, *so that* + subject + verb. Reason: *because* + subject + verb, *because of* + noun."
+     "key": "Contrast: *although* + subject + verb, *despite* + noun. Purpose: *to* + verb, *so that* + subject + verb. Reason: *because* + subject + verb, *because of* + noun.",
+     "rel": [
+      {
+       "id": "conj_linkers"
+      },
+      {
+       "id": "conj_b2"
+      }
+     ]
     },
     "watch": [
      "*despite* without *of*, *in spite of* with *of*: *[[despite]] the rain = [[in spite of]] the rain*."
@@ -12913,7 +14459,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*despite* bez *of*, *in spite of* ar *of*: *[[despite]] the rain = [[in spite of]] the rain*."
      ],
-     "key": "Pretstats: *although* + teik. priekšmets + darbības vārds, *despite* + lietvārds. Mērķis: *to* + darbības vārds, *so that* + teikums. Iemesls: *because* + teikums, *because of* + lietvārds."
+     "key": "Pretstats: *although* + teik. priekšmets + darbības vārds, *despite* + lietvārds. Mērķis: *to* + darbības vārds, *so that* + teikums. Iemesls: *because* + teikums, *because of* + lietvārds.",
+     "rel": [
+      {
+       "id": "conj_linkers"
+      },
+      {
+       "id": "conj_b2"
+      }
+     ]
     },
     "watch": [
      "*despite* bez *of*, *in spite of* ar *of*: *[[despite]] the rain = [[in spite of]] the rain*."
@@ -13029,7 +14583,12 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*whereas* compares two facts; it does not mean *although*: *[[Although]] it was late, we stayed.*"
      ],
-     "key": "*whereas* compares two facts; *in case* = to be safe; *therefore / as a result* give the result; *owing to / due to* + noun give the reason."
+     "key": "*whereas* compares two facts; *in case* = to be safe; *therefore / as a result* give the result; *owing to / due to* + noun give the reason.",
+     "rel": [
+      {
+       "id": "conj_clauses"
+      }
+     ]
     },
     "watch": [
      "*whereas* compares two facts; it does not mean *although*: *[[Although]] it was late, we stayed.*"
@@ -13136,7 +14695,12 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*whereas* salīdzina divus faktus, tas nenozīmē *although*: *[[Although]] it was late, we stayed.*"
      ],
-     "key": "*whereas* salīdzina divus faktus; *in case* = drošības pēc; *therefore / as a result* pasaka sekas; *owing to / due to* + lietvārds pasaka iemeslu."
+     "key": "*whereas* salīdzina divus faktus; *in case* = drošības pēc; *therefore / as a result* pasaka sekas; *owing to / due to* + lietvārds pasaka iemeslu.",
+     "rel": [
+      {
+       "id": "conj_clauses"
+      }
+     ]
     },
     "watch": [
      "*whereas* salīdzina divus faktus, tas nenozīmē *although*: *[[Although]] it was late, we stayed.*"
@@ -13225,7 +14789,18 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [],
-     "key": "*It's time / I'd rather* + another person + past form: the meaning is now, not the past."
+     "key": "*It's time / I'd rather* + another person + past form: the meaning is now, not the past.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "cond_advanced"
+      },
+      {
+       "id": "adv_subj"
+      }
+     ]
     },
     "watch": []
    },
@@ -13302,7 +14877,18 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [],
-     "key": "*It's time / I'd rather* + cits cilvēks + pagātnes forma: nozīme ir tagad, nevis pagātnē."
+     "key": "*It's time / I'd rather* + cits cilvēks + pagātnes forma: nozīme ir tagad, nevis pagātnē.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "cond_advanced"
+      },
+      {
+       "id": "adv_subj"
+      }
+     ]
     },
     "watch": []
    },
@@ -13426,7 +15012,18 @@ return json_decode(<<<'EF_JSON_END'
       "In the negative, the continuous is usual: *I'[[m not saying]] it's your fault.* (= that is not what I mean)",
       "*usually* + continuous: something in progress at that time: *At seven I'[[m usually feeding]] the cat.*"
      ],
-     "key": "Simple for states and for the act of saying (*I promise*); continuous for what is going on, temporary or changing."
+     "key": "Simple for states and for the act of saying (*I promise*); continuous for what is going on, temporary or changing.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "cmp_pres"
+      }
+     ]
     },
     "watch": [
      "In the negative, the continuous is usual: *I'[[m not saying]] it's your fault.* (= that is not what I mean)",
@@ -13543,7 +15140,18 @@ return json_decode(<<<'EF_JSON_END'
       "Noliegumā parasti lieto Continuous formu: *I'[[m not saying]] it's your fault.* (= es to nedomāju)",
       "*usually* + Continuous forma: darbība tajā laikā parasti jau notiek: *At seven I'[[m usually feeding]] the cat.*"
      ],
-     "key": "Simple stāvokļiem un pašam teikšanas brīdim (*I promise*); Continuous tam, kas notiek, ir īslaicīgs vai mainās."
+     "key": "Simple stāvokļiem un pašam teikšanas brīdim (*I promise*); Continuous tam, kas notiek, ir īslaicīgs vai mainās.",
+     "rel": [
+      {
+       "id": "present_simple"
+      },
+      {
+       "id": "present_continuous"
+      },
+      {
+       "id": "cmp_pres"
+      }
+     ]
     },
     "watch": [
      "Noliegumā parasti lieto Continuous formu: *I'[[m not saying]] it's your fault.* (= es to nedomāju)",
@@ -13655,7 +15263,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*I wish* + past perfect: a regret about the past: *I wish I [[had taken]] a photo of the menu.*"
      ],
-     "key": "Past simple for the events, past continuous for the situation around them, past perfect for what came earlier."
+     "key": "Past simple for the events, past continuous for the situation around them, past perfect for what came earlier.",
+     "rel": [
+      {
+       "id": "past_continuous"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "narrative_b2"
+      }
+     ]
     },
     "watch": [
      "*I wish* + past perfect: a regret about the past: *I wish I [[had taken]] a photo of the menu.*"
@@ -13756,7 +15375,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*I wish* + Past Perfect: nožēla par pagātni: *I wish I [[had taken]] a photo of the menu.*"
      ],
-     "key": "Past Simple notikumiem, Past Continuous situācijai ap tiem, Past Perfect tam, kas bija agrāk."
+     "key": "Past Simple notikumiem, Past Continuous situācijai ap tiem, Past Perfect tam, kas bija agrāk.",
+     "rel": [
+      {
+       "id": "past_continuous"
+      },
+      {
+       "id": "past_perfect"
+      },
+      {
+       "id": "narrative_b2"
+      }
+     ]
     },
     "watch": [
      "*I wish* + Past Perfect: nožēla par pagātni: *I wish I [[had taken]] a photo of the menu.*"
@@ -13879,6 +15509,17 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "How many: simple (*I[['ve sent]] six emails*); how long, the activity: continuous (*I[['ve been sending]] emails all morning*).",
       "*own, know, be* stay simple: *I[['ve owned]] this bike since 2019*, not *I've been owning*."
+     ],
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "cmp_ppc"
+      },
+      {
+       "id": "past_perfect"
+      }
      ]
     },
     "watch": [
@@ -13994,6 +15635,17 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Cik daudz: vienkāršā forma (*I[['ve sent]] six emails*); cik ilgi, pati darbība: ilgstošā forma (*I[['ve been sending]] emails all morning*).",
       "*own, know, be* paliek vienkāršajā formā: *I[['ve owned]] this bike since 2019*, nevis *I've been owning*."
+     ],
+     "rel": [
+      {
+       "id": "present_perfect"
+      },
+      {
+       "id": "cmp_ppc"
+      },
+      {
+       "id": "past_perfect"
+      }
      ]
     },
     "watch": [
@@ -14095,7 +15747,18 @@ return json_decode(<<<'EF_JSON_END'
       "After *if*, *will / would* can mean *if you are willing* (polite): *If you'[[ll]] just sign here, you can take the keys.*",
       "*I'd say* makes an opinion softer: *I'[[d say]] she's about forty.*"
      ],
-     "key": "*will / would* for typical behaviour and for refusing; *will have* + 3rd form for a confident guess; *should have* for what we expect has happened."
+     "key": "*will / would* for typical behaviour and for refusing; *will have* + 3rd form for a confident guess; *should have* for what we expect has happened.",
+     "rel": [
+      {
+       "id": "future"
+      },
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "adv_can"
+      }
+     ]
     },
     "watch": [
      "After *if*, *will / would* can mean *if you are willing* (polite): *If you'[[ll]] just sign here, you can take the keys.*",
@@ -14186,7 +15849,18 @@ return json_decode(<<<'EF_JSON_END'
       "Aiz *if* forma *will / would* var nozīmēt \"ja esat ar mieru\" (pieklājīgi): *If you'[[ll]] just sign here, you can take the keys.*",
       "*I'd say* padara viedokli maigāku: *I'[[d say]] she's about forty.*"
      ],
-     "key": "*will / would* raksturīgai uzvedībai un atteikumam; *will have* + 3. forma drošam minējumam; *should have* tam, kam vajadzētu būt notikušam."
+     "key": "*will / would* raksturīgai uzvedībai un atteikumam; *will have* + 3. forma drošam minējumam; *should have* tam, kam vajadzētu būt notikušam.",
+     "rel": [
+      {
+       "id": "future"
+      },
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "adv_can"
+      }
+     ]
     },
     "watch": [
      "Aiz *if* forma *will / would* var nozīmēt \"ja esat ar mieru\" (pieklājīgi): *If you'[[ll]] just sign here, you can take the keys.*",
@@ -14295,7 +15969,18 @@ return json_decode(<<<'EF_JSON_END'
       "*can* for what is sometimes true: *Flying with a baby [[can be]] exhausting.*",
       "*could* is fine for one occasion with *see, hear* and *hardly*: *I [[could]] hardly hear the speaker.*"
      ],
-     "key": "One success in the past: *was able to / managed to*, not *could*. *may / might* for what is possible."
+     "key": "One success in the past: *was able to / managed to*, not *could*. *may / might* for what is possible.",
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "more_modals"
+      },
+      {
+       "id": "adv_will"
+      }
+     ]
     },
     "watch": [
      "*can* for what is sometimes true: *Flying with a baby [[can be]] exhausting.*",
@@ -14395,7 +16080,18 @@ return json_decode(<<<'EF_JSON_END'
       "*can* tam, kas mēdz būt: *Flying with a baby [[can be]] exhausting.*",
       "Vienai reizei *could* der ar *see, hear* un *hardly*: *I [[could]] hardly hear the speaker.*"
      ],
-     "key": "Viens izdevies gadījums pagātnē: *was able to / managed to*, nevis *could*. *may / might* tam, kas iespējams."
+     "key": "Viens izdevies gadījums pagātnē: *was able to / managed to*, nevis *could*. *may / might* tam, kas iespējams.",
+     "rel": [
+      {
+       "id": "modal_verbs"
+      },
+      {
+       "id": "more_modals"
+      },
+      {
+       "id": "adv_will"
+      }
+     ]
     },
     "watch": [
      "*can* tam, kas mēdz būt: *Flying with a baby [[can be]] exhausting.*",
@@ -14507,7 +16203,18 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [],
-     "key": "After *insist, demand, recommend, it is vital that*: the base form for every person (*that he be told*). For unreal situations: *were*."
+     "key": "After *insist, demand, recommend, it is vital that*: the base form for every person (*that he be told*). For unreal situations: *were*.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "unreal_time"
+      },
+      {
+       "id": "cond_advanced"
+      }
+     ]
     },
     "watch": []
    },
@@ -14607,7 +16314,18 @@ return json_decode(<<<'EF_JSON_END'
       }
      ],
      "watch": [],
-     "key": "Aiz *insist, demand, recommend, it is vital that*: pamatforma visām personām (*that he be told*). Nereālām situācijām: *were*."
+     "key": "Aiz *insist, demand, recommend, it is vital that*: pamatforma visām personām (*that he be told*). Nereālām situācijām: *were*.",
+     "rel": [
+      {
+       "id": "cond_second"
+      },
+      {
+       "id": "unreal_time"
+      },
+      {
+       "id": "cond_advanced"
+      }
+     ]
     },
     "watch": []
    },
@@ -14705,7 +16423,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "An *-ing* phrase or a whole clause as the subject takes a singular verb: *{{Answering emails at midnight}} [[is]] a bad habit.*"
      ],
-     "key": "The main noun of the subject decides the verb, not the noun next to the verb."
+     "key": "The main noun of the subject decides the verb, not the noun next to the verb.",
+     "rel": [
+      {
+       "id": "agreement"
+      },
+      {
+       "id": "each_every"
+      }
+     ]
     },
     "watch": [
      "An *-ing* phrase or a whole clause as the subject takes a singular verb: *{{Answering emails at midnight}} [[is]] a bad habit.*"
@@ -14795,7 +16521,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Ja teikuma priekšmets ir darbības vārds ar *-ing* vai vesels palīgteikums, darbības vārds ir vienskaitlī: *{{Answering emails at midnight}} [[is]] a bad habit.*"
      ],
-     "key": "Darbības vārdu nosaka galvenais teikuma priekšmeta lietvārds, nevis tas, kas stāv blakus darbības vārdam."
+     "key": "Darbības vārdu nosaka galvenais teikuma priekšmeta lietvārds, nevis tas, kas stāv blakus darbības vārdam.",
+     "rel": [
+      {
+       "id": "agreement"
+      },
+      {
+       "id": "each_every"
+      }
+     ]
     },
     "watch": [
      "Ja teikuma priekšmets ir darbības vārds ar *-ing* vai vesels palīgteikums, darbības vārds ir vienskaitlī: *{{Answering emails at midnight}} [[is]] a bad habit.*"
@@ -14896,7 +16630,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "In questions, the preposition usually goes to the end: *Who did you go [[with]]?* (formal: *[[With whom]] did you go?*)"
      ],
-     "key": "Formal: preposition first (*in which*). Everyday: preposition at the end (*the friend I went with*)."
+     "key": "Formal: preposition first (*in which*). Everyday: preposition at the end (*the friend I went with*).",
+     "rel": [
+      {
+       "id": "dep_prepositions"
+      },
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "relative_clauses"
+      }
+     ]
     },
     "watch": [
      "In questions, the preposition usually goes to the end: *Who did you go [[with]]?* (formal: *[[With whom]] did you go?*)"
@@ -14987,7 +16732,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Jautājumos prievārds parasti ir beigās: *Who did you go [[with]]?* (oficiāli: *[[With whom]] did you go?*)"
      ],
-     "key": "Formāli: prievārds sākumā (*in which*). Ikdienā: prievārds beigās (*the friend I went with*)."
+     "key": "Formāli: prievārds sākumā (*in which*). Ikdienā: prievārds beigās (*the friend I went with*).",
+     "rel": [
+      {
+       "id": "dep_prepositions"
+      },
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "relative_clauses"
+      }
+     ]
     },
     "watch": [
      "Jautājumos prievārds parasti ir beigās: *Who did you go [[with]]?* (oficiāli: *[[With whom]] did you go?*)"
@@ -15113,7 +16869,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Comment phrases need no shared subject: *[[Judging by]] his face, the meeting went badly.*"
      ],
-     "key": "A participle clause makes a sentence shorter; its subject is the same as in the main clause (*Having missed the bus, we walked*)."
+     "key": "A participle clause makes a sentence shorter; its subject is the same as in the main clause (*Having missed the bus, we walked*).",
+     "rel": [
+      {
+       "id": "relative_clauses"
+      },
+      {
+       "id": "active_passive"
+      }
+     ]
     },
     "watch": [
      "Comment phrases need no shared subject: *[[Judging by]] his face, the meeting went badly.*"
@@ -15230,7 +16994,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Komentāra izteicieniem kopīgs teikuma priekšmets nav vajadzīgs: *[[Judging by]] his face, the meeting went badly.*"
      ],
-     "key": "Divdabja teiciens saīsina teikumu; tā darītājs ir tas pats, kas galvenajā teikumā (*Having missed the bus, we walked*)."
+     "key": "Divdabja teiciens saīsina teikumu; tā darītājs ir tas pats, kas galvenajā teikumā (*Having missed the bus, we walked*).",
+     "rel": [
+      {
+       "id": "relative_clauses"
+      },
+      {
+       "id": "active_passive"
+      }
+     ]
     },
     "watch": [
      "Komentāra izteicieniem kopīgs teikuma priekšmets nav vajadzīgs: *[[Judging by]] his face, the meeting went badly.*"
@@ -15329,7 +17101,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "After *Here / There* or a word of place (*down, out, in*) + a noun, the verb comes first: *There [[goes]] my weekend!* · *Down [[came]] the rain.* (but *There it [[goes]]!*)"
      ],
-     "key": "A negative or limiting word first (*Never, Seldom, Only after*) turns the order round: auxiliary + subject."
+     "key": "A negative or limiting word first (*Never, Seldom, Only after*) turns the order round: auxiliary + subject.",
+     "rel": [
+      {
+       "id": "adverbs"
+      },
+      {
+       "id": "cond_advanced"
+      }
+     ]
     },
     "watch": [
      "After *Here / There* or a word of place (*down, out, in*) + a noun, the verb comes first: *There [[goes]] my weekend!* · *Down [[came]] the rain.* (but *There it [[goes]]!*)"
@@ -15419,7 +17199,15 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Pēc *Here / There* vai vietas vārda (*down, out, in*) ar lietvārdu darbības vārds stāv pirmais: *There [[goes]] my weekend!* · *Down [[came]] the rain.* (bet *There it [[goes]]!*)"
      ],
-     "key": "Ja sākumā ir noliedzošs vai ierobežojošs vārds (*Never, Seldom, Only after*), secība mainās: palīgdarbības vārds + teik. priekšmets."
+     "key": "Ja sākumā ir noliedzošs vai ierobežojošs vārds (*Never, Seldom, Only after*), secība mainās: palīgdarbības vārds + teik. priekšmets.",
+     "rel": [
+      {
+       "id": "adverbs"
+      },
+      {
+       "id": "cond_advanced"
+      }
+     ]
     },
     "watch": [
      "Pēc *Here / There* vai vietas vārda (*down, out, in*) ar lietvārdu darbības vārds stāv pirmais: *There [[goes]] my weekend!* · *Down [[came]] the rain.* (bet *There it [[goes]]!*)"
@@ -15532,7 +17320,18 @@ return json_decode(<<<'EF_JSON_END'
       "Ask who does the action. The subject does it: active (*Tom [[fixed]] the tap*). Something is done to the subject: passive (*The tap [[was fixed]]*).",
       "*by someone* and *by people* say nothing new: leave them out: *My bike [[was stolen]].*"
      ],
-     "key": "Active: the subject does it. Passive (*be* + 3rd form): something is done to the subject."
+     "key": "Active: the subject does it. Passive (*be* + 3rd form): something is done to the subject.",
+     "rel": [
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "past_simple_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     },
     "watch": [
      "Ask who does the action. The subject does it: active (*Tom [[fixed]] the tap*). Something is done to the subject: passive (*The tap [[was fixed]]*).",
@@ -15637,7 +17436,18 @@ return json_decode(<<<'EF_JSON_END'
       "Pajautā, kurš darbību dara. Ja to dara teikuma priekšmets: darāmā kārta (*Tom [[fixed]] the tap*). Ja to dara ar teikuma priekšmetu: ciešamā kārta (*The tap [[was fixed]]*).",
       "*by someone* un *by people* neko jaunu nepasaka: tos izlaiž: *My bike [[was stolen]].*"
      ],
-     "key": "Darāmā kārta: teikuma priekšmets dara. Ciešamā kārta (*be* + 3. forma): ar teikuma priekšmetu kaut ko izdara."
+     "key": "Darāmā kārta: teikuma priekšmets dara. Ciešamā kārta (*be* + 3. forma): ar teikuma priekšmetu kaut ko izdara.",
+     "rel": [
+      {
+       "id": "present_simple_passive"
+      },
+      {
+       "id": "past_simple_passive"
+      },
+      {
+       "id": "passive_modals"
+      }
+     ]
     },
     "watch": [
      "Pajautā, kurš darbību dara. Ja to dara teikuma priekšmets: darāmā kārta (*Tom [[fixed]] the tap*). Ja to dara ar teikuma priekšmetu: ciešamā kārta (*The tap [[was fixed]]*).",
@@ -15749,7 +17559,15 @@ return json_decode(<<<'EF_JSON_END'
       "*an historic day* is old-fashioned: today the *h* is said, so *[[a]] historic day*.",
       "In an amount, *a* is normal; *one* only to compare: *It costs 4 euros [[a]] kilo.* · *[[One]] kilo is enough, not two.*"
      ],
-     "key": "*a / an* goes by the sound, not the letter (*a university, an hour*). *one* only to stress the number."
+     "key": "*a / an* goes by the sound, not the letter (*a university, an hour*). *one* only to stress the number.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "adv_art_gen"
+      }
+     ]
     },
     "watch": [
      "*an historic day* is old-fashioned: today the *h* is said, so *[[a]] historic day*.",
@@ -15852,7 +17670,15 @@ return json_decode(<<<'EF_JSON_END'
       "*an historic day* ir vecmodīgi: mūsdienās *h* izrunā, tāpēc *[[a]] historic day*.",
       "Daudzumos parasti lieto *a*; *one* tikai salīdzinot: *It costs 4 euros [[a]] kilo.* · *[[One]] kilo is enough, not two.*"
      ],
-     "key": "*a / an* izvēlas pēc skaņas, nevis burta (*a university, an hour*). *one* tikai, lai uzsvērtu skaitu."
+     "key": "*a / an* izvēlas pēc skaņas, nevis burta (*a university, an hour*). *one* tikai, lai uzsvērtu skaitu.",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "adv_art_gen"
+      }
+     ]
     },
     "watch": [
      "*an historic day* ir vecmodīgi: mūsdienās *h* izrunā, tāpēc *[[a]] historic day*.",
@@ -15966,7 +17792,18 @@ return json_decode(<<<'EF_JSON_END'
       "*the* + adjective for a group of people, with a plural verb: *[[the]] rich, [[the]] unemployed*",
       "*space* (= the universe) has no article: *a trip into [[space]]*; *the space* = a particular place: *[[the]] space under the stairs*"
      ],
-     "key": "No article for things in general (*Money*); *the* for the only one or one we know; *a / an* for one kind or one portion (*a coffee*)."
+     "key": "No article for things in general (*Money*); *the* for the only one or one we know; *a / an* for one kind or one portion (*a coffee*).",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "articles_b1"
+      },
+      {
+       "id": "adv_art_names"
+      }
+     ]
     },
     "watch": [
      "*the* + adjective for a group of people, with a plural verb: *[[the]] rich, [[the]] unemployed*",
@@ -16071,7 +17908,18 @@ return json_decode(<<<'EF_JSON_END'
       "*the* + īpašības vārds cilvēku grupai, darbības vārds daudzskaitlī: *[[the]] rich, [[the]] unemployed*",
       "*space* (= kosmoss) bez artikula: *a trip into [[space]]*; *the space* = konkrēta vieta: *[[the]] space under the stairs*"
      ],
-     "key": "Bez artikula lietām vispārīgi (*Money*); *the* vienīgajai vai zināmai lietai; *a / an* vienam veidam vai vienai porcijai (*a coffee*)."
+     "key": "Bez artikula lietām vispārīgi (*Money*); *the* vienīgajai vai zināmai lietai; *a / an* vienam veidam vai vienai porcijai (*a coffee*).",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "articles_b1"
+      },
+      {
+       "id": "adv_art_names"
+      }
+     ]
     },
     "watch": [
      "*the* + īpašības vārds cilvēku grupai, darbības vārds daudzskaitlī: *[[the]] rich, [[the]] unemployed*",
@@ -16172,7 +18020,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "A title before a name has no article: *[[Doctor]] Patel, [[President]] Clark*; but *[[the]] doctor, [[the]] president*"
      ],
-     "key": "Names usually have no article; *the* and *a* add a meaning: *the Parkers* (the family), *a Ms Grant* (someone we don't know)."
+     "key": "Names usually have no article; *the* and *a* add a meaning: *the Parkers* (the family), *a Ms Grant* (someone we don't know).",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "adv_art_gen"
+      },
+      {
+       "id": "adv_art_time"
+      }
+     ]
     },
     "watch": [
      "A title before a name has no article: *[[Doctor]] Patel, [[President]] Clark*; but *[[the]] doctor, [[the]] president*"
@@ -16263,7 +18122,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "Titulam pirms vārda artikula nav: *[[Doctor]] Patel, [[President]] Clark*; bet *[[the]] doctor, [[the]] president*"
      ],
-     "key": "Vārdiem parasti nav artikula; *the* un *a* pievieno nozīmi: *the Parkers* (ģimene), *a Ms Grant* (kāds, ko nepazīstam)."
+     "key": "Vārdiem parasti nav artikula; *the* un *a* pievieno nozīmi: *the Parkers* (ģimene), *a Ms Grant* (kāds, ko nepazīstam).",
+     "rel": [
+      {
+       "id": "articles"
+      },
+      {
+       "id": "adv_art_gen"
+      },
+      {
+       "id": "adv_art_time"
+      }
+     ]
     },
     "watch": [
      "Titulam pirms vārda artikula nav: *[[Doctor]] Patel, [[President]] Clark*; bet *[[the]] doctor, [[the]] president*"
@@ -16374,7 +18244,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*in [[the]] New Year* = early next year; *at [[New Year]]* = around 31 December and 1 January"
      ],
-     "key": "Days, months, *by bus*: no article. *the* when we say which one (*the summer of 2018*); *a* for one of many (*a Friday*)."
+     "key": "Days, months, *by bus*: no article. *the* when we say which one (*the summer of 2018*); *a* for one of many (*a Friday*).",
+     "rel": [
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "articles_b1"
+      },
+      {
+       "id": "adv_art_names"
+      }
+     ]
     },
     "watch": [
      "*in [[the]] New Year* = early next year; *at [[New Year]]* = around 31 December and 1 January"
@@ -16475,7 +18356,18 @@ return json_decode(<<<'EF_JSON_END'
      "watch": [
       "*in [[the]] New Year* = nākamā gada sākumā; *at [[New Year]]* = ap 31. decembri un 1. janvāri"
      ],
-     "key": "Dienas, mēneši, *by bus*: bez artikula. *the*, ja pasakām, kurš tieši (*the summer of 2018*); *a* vienam no daudziem (*a Friday*)."
+     "key": "Dienas, mēneši, *by bus*: bez artikula. *the*, ja pasakām, kurš tieši (*the summer of 2018*); *a* vienam no daudziem (*a Friday*).",
+     "rel": [
+      {
+       "id": "prep_time_place"
+      },
+      {
+       "id": "articles_b1"
+      },
+      {
+       "id": "adv_art_names"
+      }
+     ]
     },
     "watch": [
      "*in [[the]] New Year* = nākamā gada sākumā; *at [[New Year]]* = ap 31. decembri un 1. janvāri"

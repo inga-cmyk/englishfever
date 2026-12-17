@@ -1,5 +1,7 @@
 # Practice app: what each package contains
 
+- **Live: version 2026-12-17 10:55**, deployed by the agent on Inga's request (17 December): learner reports of 17 December. pc-B11-5a-r7 (*I'm staying in Riga.*), six prepared files with *replaces* for the old versions still live (c-0876, c-1556, c-0884, c-3212, c-0341), c-4954 match → mcq *always + -ing*, c-0876 → mcq *will have to*. Blind check th1217/th1217b. Teacher: Tasks → Check prepared questions → Add all → Approve, then Mark fixed.
+
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
 ## Live: version 2026-12-17 10:13 (17 December, commit 5a9e2ab, deployed by the agent on Inga's request)

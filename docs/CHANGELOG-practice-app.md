@@ -3,6 +3,7 @@
 The version in the app footer ("Version 2026-10-21 18:40") is the time the zip was made. Compare it with the entries below to see what is live. Upload when a batch is worth it; nothing here is urgent unless marked.
 
 ## Live: version 2026-12-17 07:40 (17 December, commit a97208f, deployed by the agent on Inga's request)
+- **Live: version 2026-12-17 09:28**, deployed by the agent on Inga's request ("liec iekšā"), 17 Dec 2026: rule cards reworked (green key box as bullet points, key words marked, related topics at the end, notes moved into tables, button "Start practice / Pildīt uzdevumus"). Server backup ~/bak1217b/.
 - **Grammar rules tab:** open book icon in the phone tab bar (ui.js icon "bookopen").
 
 ## Live: version 2026-12-17 07:10 (17 December, commit 7bdef1d, deployed by the agent on Inga's request)

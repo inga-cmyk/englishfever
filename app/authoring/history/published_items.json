@@ -20128,5 +20128,41 @@
 "wrong_why": {},
 "why_lv": "Zero conditional abi darbības vārdi ir Present Simple. *Will* nelieto.",
 "wrong_why_lv": {}
+},
+{
+"id": "pc-B11-5a-r6",
+"skill": "present_continuous",
+"level": "B1.1",
+"bloom": 5,
+"kind": "mcq",
+"q": "Your home is in Liepāja, but this month you have a short job in Riga. Which sentence fits?",
+"correct": "I'm living in Riga this month.",
+"wrong": [
+"I live in Riga.",
+"I lived in Riga.",
+"I've lived in Riga for years."
+],
+"why": "Only for now, not your real home: *I'm living in Riga this month.* *I live in Riga* would mean Riga is your home.",
+"wrong_why": {},
+"why_lv": "Tikai pagaidām, ne tavas īstās mājas: *I'm living in Riga this month.* *I live in Riga* nozīmētu, ka Rīga ir tavas mājas.",
+"wrong_why_lv": {}
+},
+{
+"id": "fu-A22-5a-r4",
+"skill": "future",
+"level": "A2.2",
+"bloom": 5,
+"kind": "mcq",
+"q": "Look at those dark clouds! Which sentence fits?",
+"correct": "It's going to rain.",
+"wrong": [
+"It rains a lot here.",
+"It rained last night.",
+"It will rain next May."
+],
+"why": "You can see the clouds now, so you know what will happen: *It's going to rain.*",
+"wrong_why": {},
+"why_lv": "Mākoņus tu redzi tagad, tāpēc zini, kas notiks: *It's going to rain.*",
+"wrong_why_lv": {}
 }
 ]

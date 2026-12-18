@@ -1,0 +1,608 @@
+[
+ {
+  "id": "thinmore3-001",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We need ___ eggs for the cake.",
+  "options": [
+   "a little",
+   "a few of",
+   "a few"
+  ]
+ },
+ {
+  "id": "thinmore3-002",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Can I have ___ sugar in my coffee, please?",
+  "options": [
+   "a few",
+   "a little",
+   "few"
+  ]
+ },
+ {
+  "id": "thinmore3-003",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a few* or *a little*: I have ___ friends in Riga.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-004",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Write *a few* or *a little*: There's ___ cheese in the fridge.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-005",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Are there ___ shops near your house?",
+  "options": [
+   "much",
+   "a",
+   "any"
+  ]
+ },
+ {
+  "id": "thinmore3-006",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Write *some* or *any*: We haven't got ___ coffee. Can you buy ___ ?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-007",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "There isn't some water in the bottle.",
+   "There isn't any milk in the fridge.",
+   "There is some juice in the glass.",
+   "Is there any tea in the pot?"
+  ]
+ },
+ {
+  "id": "thinmore3-008",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Make it negative: There are some apples in the bag.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-009",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I want ___ a new phone.",
+  "options": [
+   "to buy",
+   "buy",
+   "buying"
+  ]
+ },
+ {
+  "id": "thinmore3-010",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: My sister enjoys ___ in the morning.",
+  "options": [
+   "run",
+   "running",
+   "to running"
+  ]
+ },
+ {
+  "id": "thinmore3-011",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "We want ___ (visit) Paris next summer.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-012",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "My son hates ___ (do) his homework.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-013",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "Anna loves reading in bed.",
+   "Anna likes dancing at parties.",
+   "Anna enjoys to cook for her friends.",
+   "Anna wants to buy a new bike."
+  ]
+ },
+ {
+  "id": "thinmore3-014",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: I want learning English.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-015",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "love",
+   "my",
+   "walking",
+   "parents",
+   "the",
+   "forest",
+   "in"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore3-016",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Say it another way in one sentence with *enjoy*: Reading is my favourite free-time activity.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-017",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: While I ___ for the bus, it started to rain.",
+  "options": [
+   "was waiting",
+   "waited",
+   "am waiting"
+  ]
+ },
+ {
+  "id": "thinmore3-018",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: When the film ended, we ___ up and went home.",
+  "options": [
+   "had got",
+   "got",
+   "were getting"
+  ]
+ },
+ {
+  "id": "thinmore3-019",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Sara ___ (cut) her finger while she ___ (make) a salad.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-020",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "The lights suddenly ___ (go) out while we ___ (have) dinner.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-021",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ (open) the door, ___ (turn) on the light and ___ (see) a big spider.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-022",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "When I was arriving at the office, I made a coffee.",
+   "When she finished work, she called me.",
+   "When I got home, I took a shower.",
+   "When the bus came, we got on."
+  ]
+ },
+ {
+  "id": "thinmore3-023",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Join the sentences with *while*: Tom was cycling to work. He saw an accident.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-024",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "on",
+   "when",
+   "the",
+   "phone",
+   "doorbell",
+   "was",
+   "talking",
+   "she",
+   "the",
+   "rang"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore3-025",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ___ coffee, but now I drink it every morning.",
+  "options": [
+   "didn't used to like",
+   "wasn't use to like",
+   "didn't use to like"
+  ]
+ },
+ {
+  "id": "thinmore3-026",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: This café ___ a bookshop. They changed it last year.",
+  "options": [
+   "use to be",
+   "used to be",
+   "was used to be"
+  ]
+ },
+ {
+  "id": "thinmore3-027",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with *used to* and the verb: When I was a child, I ___ (play) in the street every day.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-028",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with *use to* or *used to*: Did you ___ (have) long hair at school?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-029",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with *What*: He used to do a lot of sport.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-030",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Rewrite with *used to*: My grandfather was a fisherman, but he isn't now.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-031",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We used to visit my grandma every Sunday.",
+   "We used to have a small boat when I was young.",
+   "We didn't use to travel abroad when I was young.",
+   "We use to go camping every summer when I was young."
+  ]
+ },
+ {
+  "id": "thinmore3-032",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "be",
+   "there",
+   "in",
+   "used",
+   "a",
+   "town",
+   "to",
+   "cinema",
+   "our"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore3-033",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: My car is at the garage, so I ___ the bus to work this week.",
+  "options": [
+   "'m taking",
+   "was taking",
+   "take"
+  ]
+ },
+ {
+  "id": "thinmore3-034",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: It ___ dark. Let's go home.",
+  "options": [
+   "get",
+   "'s getting",
+   "gets"
+  ]
+ },
+ {
+  "id": "thinmore3-035",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ (read) a really good book at the moment. I'll lend it to you when I finish.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-036",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Anna can't come to the phone. She ___ (put) the baby to bed.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-037",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Why ___ you ___ (wear) sunglasses? It's raining!",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-038",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with *Who*: Lisa is talking to someone on the phone.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-039",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "My brother is working from home this month.",
+   "My brother is live with us this month.",
+   "My brother is looking for a new job.",
+   "My brother is learning to drive these days."
+  ]
+ },
+ {
+  "id": "thinmore3-040",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "We ___ (leave) for the airport at five tomorrow morning, so we're going to bed early.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-041",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The flat is small. ___, it has a lovely view.",
+  "options": [
+   "Although",
+   "Because",
+   "However"
+  ]
+ },
+ {
+  "id": "thinmore3-042",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ the film was long, it wasn't boring.",
+  "options": [
+   "However",
+   "Although",
+   "Because of"
+  ]
+ },
+ {
+  "id": "thinmore3-043",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word: ___ I studied a lot, I didn't pass the test.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-044",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The school was closed ___ the storm.",
+  "options": [
+   "because of",
+   "because",
+   "because the"
+  ]
+ },
+ {
+  "id": "thinmore3-045",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I was late ___ my alarm didn't ring.",
+  "options": [
+   "because of",
+   "however",
+   "because"
+  ]
+ },
+ {
+  "id": "thinmore3-046",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete with *because* or *because of*: We stayed inside ___ the heat.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-047",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: The train was late because of it was snowing.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-048",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "beach",
+   "because",
+   "didn't",
+   "we",
+   "of",
+   "to",
+   "go",
+   "the",
+   "wind",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore3-049",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Your brother works in a bank, ___?",
+  "options": [
+   "don't he",
+   "doesn't he",
+   "isn't he"
+  ]
+ },
+ {
+  "id": "thinmore3-050",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: You didn't call me yesterday, ___?",
+  "options": [
+   "do you",
+   "didn't you",
+   "did you"
+  ]
+ },
+ {
+  "id": "thinmore3-051",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We're late again, ___?",
+  "options": [
+   "isn't it",
+   "don't we",
+   "aren't we"
+  ]
+ },
+ {
+  "id": "thinmore3-052",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the short question at the end: Your parents can speak English, ___ they?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-053",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the short question at the end: It wasn't very expensive, ___ it?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-054",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the short question at the end: Maria lives near you, ___ she?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-055",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Add a short question at the end to check you are right: They went to the concert.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-056",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Add a short question at the end to check you are right: You aren't hungry.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-057",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ the cake? It's delicious!",
+  "options": [
+   "Who did made",
+   "Who make",
+   "Who made"
+  ]
+ },
+ {
+  "id": "thinmore3-058",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: What ___ at the shop? Show me!",
+  "options": [
+   "did you bought",
+   "you bought",
+   "did you buy"
+  ]
+ },
+ {
+  "id": "thinmore3-059",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Anna met Peter at the party. Which question asks about Peter?",
+  "options": [
+   "Who met Anna at the party?",
+   "Who did Anna meet at the party?",
+   "Who did meet Anna at the party?"
+  ]
+ },
+ {
+  "id": "thinmore3-060",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the question with one word: Who ___ (win) the match yesterday? Our team won!",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-061",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the question with one word: Who ___ you see at the station? I saw Mark.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore3-062",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Ask about the person who did it, with *Who*: Lisa sent me these flowers.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-063",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Ask about the thing, with *What*: Tom ate my sandwich.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore3-064",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which question is NOT correct?",
+  "options": [
+   "Who lives in that house?",
+   "Who did broke the window?",
+   "Who wrote this letter?",
+   "Who told you the news?"
+  ]
+ }
+]

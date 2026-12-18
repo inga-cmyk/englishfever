@@ -1,0 +1,2225 @@
+{
+ "thinmore3-001": {
+  "hash": "cd1427d2b0c81873",
+  "gate_key": "quantity | A2.1 | mcq | Choose the correct option: We need ___ eggs for the cake. | a few",
+  "src": "zz-blind-thin-more-3.csv:2",
+  "point": "a_few",
+  "key": {
+   "kind": "mcq",
+   "correct": "a few",
+   "wrong": [
+    "a little",
+    "a few of"
+   ]
+  },
+  "item": {
+   "id": "c-4049",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We need ___ eggs for the cake.",
+   "why": "*a few* + things you can count (*a few eggs*); *a little* + things you cannot count (*a little sugar*).",
+   "why_lv": "*a few* + lietas, ko var saskaitīt (*a few eggs*); *a little* + lietas, ko nevar saskaitīt (*a little sugar*).",
+   "correct": "a few",
+   "wrong": [
+    "a little",
+    "a few of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_few",
+   "src": "zz-blind-thin-more-3.csv:2"
+  }
+ },
+ "thinmore3-002": {
+  "hash": "f06767bdf91fc3b0",
+  "gate_key": "quantity | A2.1 | mcq | Choose the correct option: Can I have ___ sugar in my coffee, please? | a little",
+  "src": "zz-blind-thin-more-3.csv:3",
+  "point": "a_few",
+  "key": {
+   "kind": "mcq",
+   "correct": "a little",
+   "wrong": [
+    "a few",
+    "few"
+   ]
+  },
+  "item": {
+   "id": "c-4050",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Can I have ___ sugar in my coffee, please?",
+   "why": "*a few* + things you can count (*a few eggs*); *a little* + things you cannot count (*a little sugar*).",
+   "why_lv": "*a few* + lietas, ko var saskaitīt (*a few eggs*); *a little* + lietas, ko nevar saskaitīt (*a little sugar*).",
+   "correct": "a little",
+   "wrong": [
+    "a few",
+    "few"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_few",
+   "src": "zz-blind-thin-more-3.csv:3"
+  }
+ },
+ "thinmore3-003": {
+  "hash": "5d5dd157c1db5fff",
+  "gate_key": "quantity | A2.1 | gap | Write *a few* or *a little*: I have ___ friends in Riga. | ",
+  "src": "zz-blind-thin-more-3.csv:4",
+  "point": "a_few",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a few"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4051",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Write *a few* or *a little*: I have ___ friends in Riga.",
+   "why": "*a few* + things you can count (*a few eggs*); *a little* + things you cannot count (*a little sugar*).",
+   "why_lv": "*a few* + lietas, ko var saskaitīt (*a few eggs*); *a little* + lietas, ko nevar saskaitīt (*a little sugar*).",
+   "answers": [
+    [
+     "a few"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_few",
+   "src": "zz-blind-thin-more-3.csv:4"
+  }
+ },
+ "thinmore3-004": {
+  "hash": "d3974e02daf9f34b",
+  "gate_key": "quantity | A2.1 | gap | Write *a few* or *a little*: There's ___ cheese in the fridge. | ",
+  "src": "zz-blind-thin-more-3.csv:5",
+  "point": "a_few",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a little"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4052",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Write *a few* or *a little*: There's ___ cheese in the fridge.",
+   "why": "*a few* + things you can count (*a few eggs*); *a little* + things you cannot count (*a little sugar*).",
+   "why_lv": "*a few* + lietas, ko var saskaitīt (*a few eggs*); *a little* + lietas, ko nevar saskaitīt (*a little sugar*).",
+   "answers": [
+    [
+     "a little"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_few",
+   "src": "zz-blind-thin-more-3.csv:5"
+  }
+ },
+ "thinmore3-005": {
+  "hash": "25936e3981c8be26",
+  "gate_key": "quantity | A2.1 | mcq | Choose the correct option: Are there ___ shops near your house? | any",
+  "src": "zz-blind-thin-more-3.csv:6",
+  "point": "count_unc",
+  "key": {
+   "kind": "mcq",
+   "correct": "any",
+   "wrong": [
+    "much",
+    "a"
+   ]
+  },
+  "item": {
+   "id": "c-4053",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Are there ___ shops near your house?",
+   "why": "*some* in positive sentences; *any* in questions and negatives.",
+   "why_lv": "*some* apstiprinājuma teikumos; *any* jautājumos un noliegumos.",
+   "correct": "any",
+   "wrong": [
+    "much",
+    "a"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "count_unc",
+   "src": "zz-blind-thin-more-3.csv:6"
+  }
+ },
+ "thinmore3-006": {
+  "hash": "c228f7582fdeca1b",
+  "gate_key": "quantity | A2.1 | gap | Write *some* or *any*: We haven't got ___ coffee. Can you buy ___ ? | ",
+  "src": "zz-blind-thin-more-3.csv:7",
+  "point": "count_unc",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "any"
+    ],
+    [
+     "some",
+     "any"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4054",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Write *some* or *any*: We haven't got ___ coffee. Can you buy ___ ?",
+   "why": "*some* in positive sentences; *any* in questions and negatives.",
+   "why_lv": "*some* apstiprinājuma teikumos; *any* jautājumos un noliegumos.",
+   "answers": [
+    [
+     "any"
+    ],
+    [
+     "some",
+     "any"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "count_unc",
+   "src": "zz-blind-thin-more-3.csv:7"
+  }
+ },
+ "thinmore3-007": {
+  "hash": "fd45d0398e6c4a79",
+  "gate_key": "quantity | A2.1 | mcq | Which sentence has a mistake? | There isn't some water in the bottle.",
+  "src": "zz-blind-thin-more-3.csv:8",
+  "point": "count_unc",
+  "key": {
+   "kind": "mcq",
+   "correct": "There isn't some water in the bottle.",
+   "wrong": [
+    "There isn't any milk in the fridge.",
+    "There is some juice in the glass.",
+    "Is there any tea in the pot?"
+   ]
+  },
+  "item": {
+   "id": "c-4055",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*some* in positive sentences; *any* in questions and negatives.",
+   "why_lv": "*some* apstiprinājuma teikumos; *any* jautājumos un noliegumos.",
+   "correct": "There isn't some water in the bottle.",
+   "wrong": [
+    "There isn't any milk in the fridge.",
+    "There is some juice in the glass.",
+    "Is there any tea in the pot?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "count_unc",
+   "src": "zz-blind-thin-more-3.csv:8"
+  }
+ },
+ "thinmore3-008": {
+  "hash": "fe0c7bdc28a16e67",
+  "gate_key": "quantity | A2.1 | text | Make it negative: There are some apples in the bag. | ",
+  "src": "zz-blind-thin-more-3.csv:9",
+  "point": "count_unc",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "There aren't any apples in the bag.",
+     "There are not any apples in the bag.",
+     "There are no apples in the bag."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4056",
+   "skill": "quantity",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make it negative: There are some apples in the bag.",
+   "why": "*some* in positive sentences; *any* in questions and negatives.",
+   "why_lv": "*some* apstiprinājuma teikumos; *any* jautājumos un noliegumos.",
+   "answers": [
+    [
+     "There aren't any apples in the bag.",
+     "There are not any apples in the bag.",
+     "There are no apples in the bag."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "count_unc",
+   "src": "zz-blind-thin-more-3.csv:9"
+  }
+ },
+ "thinmore3-009": {
+  "hash": "50a1462874c57fcf",
+  "gate_key": "verb_patterns | A2.1 | mcq | Choose the correct option: I want ___ a new phone. | to buy",
+  "src": "zz-blind-thin-more-3.csv:10",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "mcq",
+   "correct": "to buy",
+   "wrong": [
+    "buy",
+    "buying"
+   ]
+  },
+  "item": {
+   "id": "c-4057",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I want ___ a new phone.",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "correct": "to buy",
+   "wrong": [
+    "buy",
+    "buying"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:10"
+  }
+ },
+ "thinmore3-010": {
+  "hash": "457fce3c9949b0bd",
+  "gate_key": "verb_patterns | A2.1 | mcq | Choose the correct option: My sister enjoys ___ in the morning. | running",
+  "src": "zz-blind-thin-more-3.csv:11",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "mcq",
+   "correct": "running",
+   "wrong": [
+    "run",
+    "to running"
+   ]
+  },
+  "item": {
+   "id": "c-4058",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: My sister enjoys ___ in the morning.",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "correct": "running",
+   "wrong": [
+    "run",
+    "to running"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:11"
+  }
+ },
+ "thinmore3-011": {
+  "hash": "49d1dca2db340e6b",
+  "gate_key": "verb_patterns | A2.1 | gap | We want ___ (visit) Paris next summer. | ",
+  "src": "zz-blind-thin-more-3.csv:12",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "to visit"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4059",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "We want ___ (visit) Paris next summer.",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "answers": [
+    [
+     "to visit"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:12"
+  }
+ },
+ "thinmore3-012": {
+  "hash": "7a9ddd02dd989d9d",
+  "gate_key": "verb_patterns | A2.1 | gap | My son hates ___ (do) his homework. | ",
+  "src": "zz-blind-thin-more-3.csv:13",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "doing",
+     "to do"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4060",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "My son hates ___ (do) his homework.",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "answers": [
+    [
+     "doing",
+     "to do"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:13"
+  }
+ },
+ "thinmore3-013": {
+  "hash": "43bd08520cf2bec4",
+  "gate_key": "verb_patterns | A2.1 | mcq | Which sentence has a mistake? | Anna enjoys to cook for her friends.",
+  "src": "zz-blind-thin-more-3.csv:14",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "mcq",
+   "correct": "Anna enjoys to cook for her friends.",
+   "wrong": [
+    "Anna likes dancing at parties.",
+    "Anna wants to buy a new bike.",
+    "Anna loves reading in bed."
+   ]
+  },
+  "item": {
+   "id": "c-4061",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "correct": "Anna enjoys to cook for her friends.",
+   "wrong": [
+    "Anna likes dancing at parties.",
+    "Anna wants to buy a new bike.",
+    "Anna loves reading in bed."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:14"
+  }
+ },
+ "thinmore3-014": {
+  "hash": "dd011420294a3d18",
+  "gate_key": "verb_patterns | A2.1 | text | Correct the mistake: I want learning English. | ",
+  "src": "zz-blind-thin-more-3.csv:15",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I want to learn English."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4062",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: I want learning English.",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "answers": [
+    [
+     "I want to learn English."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:15"
+  }
+ },
+ "thinmore3-015": {
+  "hash": "2d40fe55ff81acc5",
+  "gate_key": "verb_patterns | A2.1 | order | Put the words in order. | my parents love walking in the forest",
+  "src": "zz-blind-thin-more-3.csv:16",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "order",
+   "sentence": "my parents love walking in the forest",
+   "also": []
+  },
+  "item": {
+   "id": "c-4063",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "sentence": "my parents love walking in the forest",
+   "answers": [
+    [
+     "my parents love walking in the forest"
+    ]
+   ],
+   "role": "check",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:16"
+  }
+ },
+ "thinmore3-016": {
+  "hash": "16205354f979d08a",
+  "gate_key": "verb_patterns | A2.1 | text | Say it another way in one sentence with *enjoy*: Reading is my favourite free-time activity. | ",
+  "src": "zz-blind-thin-more-3.csv:17",
+  "point": "vp_like_ing",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I enjoy reading.",
+     "I really enjoy reading.",
+     "I enjoy reading in my free time."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4064",
+   "skill": "verb_patterns",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say it another way in one sentence with *enjoy*: Reading is my favourite free-time activity.",
+   "why": "*want* + *to* + verb (*want to go*); *like, love, hate, enjoy* + verb + *-ing* (*like swimming*).",
+   "why_lv": "*want + to* + darbības vārds (*want to go*); *like, love, hate, enjoy* + darbības vārds + *-ing* (*like swimming*).",
+   "answers": [
+    [
+     "I enjoy reading.",
+     "I really enjoy reading.",
+     "I enjoy reading in my free time."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "vp_like_ing",
+   "src": "zz-blind-thin-more-3.csv:17"
+  }
+ },
+ "thinmore3-017": {
+  "hash": "fcbd3b7bce520659",
+  "gate_key": "cmp_ps_pc | B1.1 | mcq | Choose the correct option: While I ___ for the bus, it started to rain. | was waiting",
+  "src": "zz-blind-thin-more-3.csv:18",
+  "point": "pastc_when",
+  "key": {
+   "kind": "mcq",
+   "correct": "was waiting",
+   "wrong": [
+    "waited",
+    "am waiting"
+   ]
+  },
+  "item": {
+   "id": "c-4065",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: While I ___ for the bus, it started to rain.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action that happened in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība, kas notika tās vidū: Past Simple.",
+   "correct": "was waiting",
+   "wrong": [
+    "waited",
+    "am waiting"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:18"
+  }
+ },
+ "thinmore3-018": {
+  "hash": "dd429757b0758401",
+  "gate_key": "cmp_ps_pc | B1.1 | mcq | Choose the correct option: When the film ended, we ___ up and went home. | got",
+  "src": "zz-blind-thin-more-3.csv:19",
+  "point": "pastc_when",
+  "key": {
+   "kind": "mcq",
+   "correct": "got",
+   "wrong": [
+    "were getting",
+    "had got"
+   ]
+  },
+  "item": {
+   "id": "c-4066",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: When the film ended, we ___ up and went home.",
+   "why": "One finished action after another, or a whole finished action: the past simple.",
+   "why_lv": "Pabeigtas darbības cita pēc citas vai visa pabeigta darbība: Past Simple.",
+   "correct": "got",
+   "wrong": [
+    "were getting",
+    "had got"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:19"
+  }
+ },
+ "thinmore3-019": {
+  "hash": "3d5d785f18a36dec",
+  "gate_key": "cmp_ps_pc | B1.1 | gap | Sara ___ (cut) her finger while she ___ (make) a salad. | ",
+  "src": "zz-blind-thin-more-3.csv:20",
+  "point": "pastc_when",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "cut"
+    ],
+    [
+     "was making"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4067",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Sara ___ (cut) her finger while she ___ (make) a salad.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action that happened in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība, kas notika tās vidū: Past Simple.",
+   "answers": [
+    [
+     "cut"
+    ],
+    [
+     "was making"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:20"
+  }
+ },
+ "thinmore3-020": {
+  "hash": "007cefc93e3490fd",
+  "gate_key": "cmp_ps_pc | B1.1 | gap | The lights suddenly ___ (go) out while we ___ (have) dinner. | ",
+  "src": "zz-blind-thin-more-3.csv:21",
+  "point": "pastc_when",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "went"
+    ],
+    [
+     "were having"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4068",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "The lights suddenly ___ (go) out while we ___ (have) dinner.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action that happened in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība, kas notika tās vidū: Past Simple.",
+   "answers": [
+    [
+     "went"
+    ],
+    [
+     "were having"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:21"
+  }
+ },
+ "thinmore3-021": {
+  "hash": "9f86b24f449d5a5f",
+  "gate_key": "cmp_ps_pc | B1.1 | gap | I ___ (open) the door, ___ (turn) on the light and ___ (see) a big spider. | ",
+  "src": "zz-blind-thin-more-3.csv:22",
+  "point": "pastc_when",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "opened"
+    ],
+    [
+     "turned"
+    ],
+    [
+     "saw"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4069",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ (open) the door, ___ (turn) on the light and ___ (see) a big spider.",
+   "why": "One finished action after another, or a whole finished action: the past simple.",
+   "why_lv": "Pabeigtas darbības cita pēc citas vai visa pabeigta darbība: Past Simple.",
+   "answers": [
+    [
+     "opened"
+    ],
+    [
+     "turned"
+    ],
+    [
+     "saw"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:22"
+  }
+ },
+ "thinmore3-022": {
+  "hash": "1630504df22f85b4",
+  "gate_key": "cmp_ps_pc | B1.1 | mcq | Which sentence is NOT correct? | When I was arriving at the office, I made a coffee.",
+  "src": "zz-blind-thin-more-3.csv:23",
+  "point": "pastc_when",
+  "key": {
+   "kind": "mcq",
+   "correct": "When I was arriving at the office, I made a coffee.",
+   "wrong": [
+    "When I got home, I took a shower.",
+    "When she finished work, she called me.",
+    "When the bus came, we got on."
+   ]
+  },
+  "item": {
+   "id": "c-4070",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "One finished action after another, or a whole finished action: the past simple.",
+   "why_lv": "Pabeigtas darbības cita pēc citas vai visa pabeigta darbība: Past Simple.",
+   "correct": "When I was arriving at the office, I made a coffee.",
+   "wrong": [
+    "When I got home, I took a shower.",
+    "When she finished work, she called me.",
+    "When the bus came, we got on."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:23"
+  }
+ },
+ "thinmore3-023": {
+  "hash": "5f57ff21eaab0a8b",
+  "gate_key": "cmp_ps_pc | B1.1 | text | Join the sentences with *while*: Tom was cycling to work. He saw an accident. | ",
+  "src": "zz-blind-thin-more-3.csv:24",
+  "point": "pastc_when",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Tom saw an accident while he was cycling to work.",
+     "While Tom was cycling to work, he saw an accident.",
+     "While he was cycling to work, Tom saw an accident.",
+     "While Tom was cycling to work he saw an accident.",
+     "Tom saw an accident while cycling to work.",
+     "he saw an accident while Tom was cycling to work.",
+     "While he was cycling to work, tom saw an accident.",
+     "While cycling to work, tom saw an accident."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4071",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the sentences with *while*: Tom was cycling to work. He saw an accident.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action that happened in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība, kas notika tās vidū: Past Simple.",
+   "answers": [
+    [
+     "Tom saw an accident while he was cycling to work.",
+     "While Tom was cycling to work, he saw an accident.",
+     "While he was cycling to work, Tom saw an accident.",
+     "While Tom was cycling to work he saw an accident.",
+     "Tom saw an accident while cycling to work.",
+     "he saw an accident while Tom was cycling to work.",
+     "While he was cycling to work, tom saw an accident.",
+     "While cycling to work, tom saw an accident."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:24"
+  }
+ },
+ "thinmore3-024": {
+  "hash": "cdd7a0e44604954f",
+  "gate_key": "cmp_ps_pc | B1.1 | order | Put the words in order. | she was talking on the phone when the doorbell rang",
+  "src": "zz-blind-thin-more-3.csv:25",
+  "point": "pastc_when",
+  "key": {
+   "kind": "order",
+   "sentence": "she was talking on the phone when the doorbell rang",
+   "also": [
+    "when the doorbell rang she was talking on the phone"
+   ]
+  },
+  "item": {
+   "id": "c-4072",
+   "skill": "cmp_ps_pc",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action that happened in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība, kas notika tās vidū: Past Simple.",
+   "sentence": "she was talking on the phone when the doorbell rang",
+   "answers": [
+    [
+     "she was talking on the phone when the doorbell rang",
+     "when the doorbell rang she was talking on the phone"
+    ]
+   ],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-thin-more-3.csv:25"
+  }
+ },
+ "thinmore3-025": {
+  "hash": "b2407aab44cf28e9",
+  "gate_key": "used_to | B1.1 | mcq | Choose the correct option: I ___ coffee, but now I drink it every morning. | didn't use to like",
+  "src": "zz-blind-thin-more-3.csv:26",
+  "point": "used_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "didn't use to like",
+   "wrong": [
+    "didn't used to like",
+    "wasn't use to like"
+   ]
+  },
+  "item": {
+   "id": "c-4073",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ coffee, but now I drink it every morning.",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "correct": "didn't use to like",
+   "wrong": [
+    "didn't used to like",
+    "wasn't use to like"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:26"
+  }
+ },
+ "thinmore3-026": {
+  "hash": "3c67f0d5619f042b",
+  "gate_key": "used_to | B1.1 | mcq | Choose the correct option: This café ___ a bookshop. They changed it last year. | used to be",
+  "src": "zz-blind-thin-more-3.csv:27",
+  "point": "used_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "used to be",
+   "wrong": [
+    "use to be",
+    "was used to be"
+   ]
+  },
+  "item": {
+   "id": "c-4074",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: This café ___ a bookshop. They changed it last year.",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "correct": "used to be",
+   "wrong": [
+    "use to be",
+    "was used to be"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:27"
+  }
+ },
+ "thinmore3-027": {
+  "hash": "897faf7c94d165d2",
+  "gate_key": "used_to | B1.1 | gap | Complete with *used to* and the verb: When I was a child, I ___ (play) in the street every day. | ",
+  "src": "zz-blind-thin-more-3.csv:28",
+  "point": "used_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "used to play"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4075",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *used to* and the verb: When I was a child, I ___ (play) in the street every day.",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "answers": [
+    [
+     "used to play"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:28"
+  }
+ },
+ "thinmore3-028": {
+  "hash": "4e57f10fa6a4325b",
+  "gate_key": "used_to | B1.1 | gap | Complete with *use to* or *used to*: Did you ___ (have) long hair at school? | ",
+  "src": "zz-blind-thin-more-3.csv:29",
+  "point": "used_to",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "use to have"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4076",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *use to* or *used to*: Did you ___ (have) long hair at school?",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "answers": [
+    [
+     "use to have"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:29"
+  }
+ },
+ "thinmore3-029": {
+  "hash": "e27aeff18b3f7e12",
+  "gate_key": "used_to | B1.1 | text | Make a question with *What*: He used to do a lot of sport. | ",
+  "src": "zz-blind-thin-more-3.csv:30",
+  "point": "used_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "What did he use to do?",
+     "What did he use to do a lot of?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4077",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *What*: He used to do a lot of sport.",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "answers": [
+    [
+     "What did he use to do?",
+     "What did he use to do a lot of?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:30"
+  }
+ },
+ "thinmore3-030": {
+  "hash": "158808105402d938",
+  "gate_key": "used_to | B1.1 | text | Rewrite with *used to*: My grandfather was a fisherman, but he isn't now. | ",
+  "src": "zz-blind-thin-more-3.csv:31",
+  "point": "used_to",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "My grandfather used to be a fisherman.",
+     "My grandfather used to be a fisherman, but he isn't now.",
+     "My grandfather used to be a fisherman, but he isn't any more.",
+     "My grandfather used to be a fisherman, but not now."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4078",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with *used to*: My grandfather was a fisherman, but he isn't now.",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "answers": [
+    [
+     "My grandfather used to be a fisherman.",
+     "My grandfather used to be a fisherman, but he isn't now.",
+     "My grandfather used to be a fisherman, but he isn't any more.",
+     "My grandfather used to be a fisherman, but not now."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:31"
+  }
+ },
+ "thinmore3-031": {
+  "hash": "ece8af7de335f954",
+  "gate_key": "used_to | B1.1 | mcq | Which sentence is NOT correct? | We use to go camping every summer when I was young.",
+  "src": "zz-blind-thin-more-3.csv:32",
+  "point": "used_to",
+  "key": {
+   "kind": "mcq",
+   "correct": "We use to go camping every summer when I was young.",
+   "wrong": [
+    "We used to have a small boat when I was young.",
+    "We didn't use to travel abroad when I was young.",
+    "We used to visit my grandma every Sunday."
+   ]
+  },
+  "item": {
+   "id": "c-4079",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "correct": "We use to go camping every summer when I was young.",
+   "wrong": [
+    "We used to have a small boat when I was young.",
+    "We didn't use to travel abroad when I was young.",
+    "We used to visit my grandma every Sunday."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:32"
+  }
+ },
+ "thinmore3-032": {
+  "hash": "f023e950bd55aeec",
+  "gate_key": "used_to | B1.1 | order | Put the words in order. | there used to be a cinema in our town",
+  "src": "zz-blind-thin-more-3.csv:33",
+  "point": "used_to",
+  "key": {
+   "kind": "order",
+   "sentence": "there used to be a cinema in our town",
+   "also": [
+    "in our town there used to be a cinema"
+   ]
+  },
+  "item": {
+   "id": "c-4080",
+   "skill": "used_to",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "A past habit or state that is not true now: *used to* + verb. Questions and negatives: *did / didn't* + *use to*.",
+   "why_lv": "Pagātnes ieradums vai stāvoklis, kas tagad vairs nav: *used to* + darbības vārds. Jautājumi un noliegumi: *did / didn't + use to*.",
+   "sentence": "there used to be a cinema in our town",
+   "answers": [
+    [
+     "there used to be a cinema in our town",
+     "in our town there used to be a cinema"
+    ]
+   ],
+   "role": "check",
+   "point": "used_to",
+   "src": "zz-blind-thin-more-3.csv:33"
+  }
+ },
+ "thinmore3-033": {
+  "hash": "8ef602d79ce112a7",
+  "gate_key": "present_continuous | B1.1 | mcq | Choose the correct option: My car is at the garage, so I ___ the bus to work this week. | 'm taking",
+  "src": "zz-blind-thin-more-3.csv:34",
+  "point": "pc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "'m taking",
+   "wrong": [
+    "take",
+    "was taking"
+   ]
+  },
+  "item": {
+   "id": "c-4081",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: My car is at the garage, so I ___ the bus to work this week.",
+   "why": "A temporary situation (*this month, at the moment*): the present continuous, even if it is not happening this second.",
+   "why_lv": "Pagaidu situācija (*this month, at the moment*): Present Continuous, pat ja tas nenotiek tieši šajā sekundē.",
+   "correct": "'m taking",
+   "wrong": [
+    "take",
+    "was taking"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pc_form",
+   "src": "zz-blind-thin-more-3.csv:34"
+  }
+ },
+ "thinmore3-034": {
+  "hash": "beaa8b30e37f628f",
+  "gate_key": "present_continuous | B1.1 | mcq | Choose the correct option: It ___ dark. Let's go home. | 's getting",
+  "src": "zz-blind-thin-more-3.csv:35",
+  "point": "pc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "'s getting",
+   "wrong": [
+    "gets",
+    "get"
+   ]
+  },
+  "item": {
+   "id": "c-4082",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: It ___ dark. Let's go home.",
+   "why": "A change that is happening now: *It's getting dark.*",
+   "why_lv": "Pārmaiņa, kas notiek tagad: *It's getting dark.*",
+   "correct": "'s getting",
+   "wrong": [
+    "gets",
+    "get"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pc_form",
+   "src": "zz-blind-thin-more-3.csv:35"
+  }
+ },
+ "thinmore3-035": {
+  "hash": "5afe2875a7781ecb",
+  "gate_key": "present_continuous | B1.1 | gap | I ___ (read) a really good book at the moment. I'll lend it to you when I finish. | ",
+  "src": "zz-blind-thin-more-3.csv:36",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "am reading",
+     "'m reading"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4083",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ (read) a really good book at the moment. I'll lend it to you when I finish.",
+   "why": "A temporary situation (*this month, at the moment*): the present continuous, even if it is not happening this second.",
+   "why_lv": "Pagaidu situācija (*this month, at the moment*): Present Continuous, pat ja tas nenotiek tieši šajā sekundē.",
+   "answers": [
+    [
+     "am reading",
+     "'m reading"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-thin-more-3.csv:36"
+  }
+ },
+ "thinmore3-036": {
+  "hash": "5da524d98b4fadf0",
+  "gate_key": "present_continuous | B1.1 | gap | Anna can't come to the phone. She ___ (put) the baby to bed. | ",
+  "src": "zz-blind-thin-more-3.csv:37",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "is putting",
+     "'s putting"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4084",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Anna can't come to the phone. She ___ (put) the baby to bed.",
+   "why": "Happening now or around now (this week, these days): *am / is / are* + *-ing*.",
+   "why_lv": "Notiek tagad vai šajā laikā (šonedēļ, pēdējā laikā): *am / is / are + -ing*.",
+   "answers": [
+    [
+     "is putting",
+     "'s putting"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-thin-more-3.csv:37"
+  }
+ },
+ "thinmore3-037": {
+  "hash": "f36fa7e9b498e340",
+  "gate_key": "present_continuous | B1.1 | gap | Why ___ you ___ (wear) sunglasses? It's raining! | ",
+  "src": "zz-blind-thin-more-3.csv:38",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are"
+    ],
+    [
+     "wearing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4085",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Why ___ you ___ (wear) sunglasses? It's raining!",
+   "why": "Happening now or around now (this week, these days): *am / is / are* + *-ing*.",
+   "why_lv": "Notiek tagad vai šajā laikā (šonedēļ, pēdējā laikā): *am / is / are + -ing*.",
+   "answers": [
+    [
+     "are"
+    ],
+    [
+     "wearing"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-thin-more-3.csv:38"
+  }
+ },
+ "thinmore3-038": {
+  "hash": "4162a33645b2d9ec",
+  "gate_key": "present_continuous | B1.1 | text | Make a question with *Who*: Lisa is talking to someone on the phone. | ",
+  "src": "zz-blind-thin-more-3.csv:39",
+  "point": "pc_form",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Who is Lisa talking to on the phone?",
+     "Who is Lisa talking to?",
+     "Who's Lisa talking to on the phone?",
+     "Who's Lisa talking to?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4086",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *Who*: Lisa is talking to someone on the phone.",
+   "why": "A question about now with *Who*: *Who is Lisa talking to?*",
+   "why_lv": "Jautājums par tagad ar *Who*: *Who is Lisa talking to?*",
+   "answers": [
+    [
+     "Who is Lisa talking to on the phone?",
+     "Who is Lisa talking to?",
+     "Who's Lisa talking to on the phone?",
+     "Who's Lisa talking to?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-thin-more-3.csv:39"
+  }
+ },
+ "thinmore3-039": {
+  "hash": "c827bb2de518b035",
+  "gate_key": "present_continuous | B1.1 | mcq | Which sentence is NOT correct? | My brother is live with us this month.",
+  "src": "zz-blind-thin-more-3.csv:40",
+  "point": "pc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "My brother is live with us this month.",
+   "wrong": [
+    "My brother is working from home this month.",
+    "My brother is looking for a new job.",
+    "My brother is learning to drive these days."
+   ]
+  },
+  "item": {
+   "id": "c-4087",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "A temporary situation (*this month, at the moment*): the present continuous, even if it is not happening this second.",
+   "why_lv": "Pagaidu situācija (*this month, at the moment*): Present Continuous, pat ja tas nenotiek tieši šajā sekundē.",
+   "correct": "My brother is live with us this month.",
+   "wrong": [
+    "My brother is working from home this month.",
+    "My brother is looking for a new job.",
+    "My brother is learning to drive these days."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pc_form",
+   "src": "zz-blind-thin-more-3.csv:40"
+  }
+ },
+ "thinmore3-040": {
+  "hash": "c474cca165a293c8",
+  "gate_key": "present_continuous | B1.1 | gap | We ___ (leave) for the airport at five tomorrow morning, so we're going to bed early. | ",
+  "src": "zz-blind-thin-more-3.csv:41",
+  "point": "fut_arr",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are leaving",
+     "'re leaving",
+     "are going to leave",
+     "'re going to leave"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4088",
+   "skill": "present_continuous",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We ___ (leave) for the airport at five tomorrow morning, so we're going to bed early.",
+   "why": "A plan already fixed with another person or with a time: *I'm meeting…, We're leaving…*",
+   "why_lv": "Plāns, kas jau norunāts ar kādu vai ar laiku: *I'm meeting*…, *We're leaving*…",
+   "answers": [
+    [
+     "are leaving",
+     "'re leaving",
+     "are going to leave",
+     "'re going to leave"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "zz-blind-thin-more-3.csv:41"
+  }
+ },
+ "thinmore3-041": {
+  "hash": "bf0e33735f406691",
+  "gate_key": "conj_linkers | A2.2 | mcq | Choose the correct option: The flat is small. ___, it has a lovely view. | However",
+  "src": "zz-blind-thin-more-3.csv:42",
+  "point": "link_however",
+  "key": {
+   "kind": "mcq",
+   "correct": "However",
+   "wrong": [
+    "Although",
+    "Because"
+   ]
+  },
+  "item": {
+   "id": "c-4089",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The flat is small. ___, it has a lovely view.",
+   "why": "*However* starts a new sentence (*However, …*). *Although* joins two parts in one sentence.",
+   "why_lv": "*However* sāk jaunu teikumu (*However*, …). *Although* savieno divas daļas vienā teikumā.",
+   "correct": "However",
+   "wrong": [
+    "Although",
+    "Because"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-3.csv:42"
+  }
+ },
+ "thinmore3-042": {
+  "hash": "9c0ee17baccef646",
+  "gate_key": "conj_linkers | A2.2 | mcq | Choose the correct option: ___ the film was long, it wasn't boring. | Although",
+  "src": "zz-blind-thin-more-3.csv:43",
+  "point": "link_however",
+  "key": {
+   "kind": "mcq",
+   "correct": "Although",
+   "wrong": [
+    "However",
+    "Because of"
+   ]
+  },
+  "item": {
+   "id": "c-4090",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ the film was long, it wasn't boring.",
+   "why": "*However* starts a new sentence (*However, …*). *Although* joins two parts in one sentence.",
+   "why_lv": "*However* sāk jaunu teikumu (*However*, …). *Although* savieno divas daļas vienā teikumā.",
+   "correct": "Although",
+   "wrong": [
+    "However",
+    "Because of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-3.csv:43"
+  }
+ },
+ "thinmore3-043": {
+  "hash": "3b2650936837305d",
+  "gate_key": "conj_linkers | A2.2 | gap | Complete with one word: ___ I studied a lot, I didn't pass the test. | ",
+  "src": "zz-blind-thin-more-3.csv:44",
+  "point": "link_however",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Although",
+     "Though",
+     "While"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4091",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete with one word: ___ I studied a lot, I didn't pass the test.",
+   "why": "*However* starts a new sentence (*However, …*). *Although* joins two parts in one sentence.",
+   "why_lv": "*However* sāk jaunu teikumu (*However*, …). *Although* savieno divas daļas vienā teikumā.",
+   "answers": [
+    [
+     "Although",
+     "Though",
+     "While"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-3.csv:44"
+  }
+ },
+ "thinmore3-044": {
+  "hash": "596191095e6f238f",
+  "gate_key": "conj_linkers | A2.2 | mcq | Choose the correct option: The school was closed ___ the storm. | because of",
+  "src": "zz-blind-thin-more-3.csv:45",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because of",
+   "wrong": [
+    "because",
+    "because the"
+   ]
+  },
+  "item": {
+   "id": "c-4092",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The school was closed ___ the storm.",
+   "why": "*because* + a full sentence (*because it was snowing*); *because of* + a noun (*because of the snow*).",
+   "why_lv": "*because* + pilns teikums (*because it was snowing*); *because of* + lietvārds (*because of the snow*).",
+   "correct": "because of",
+   "wrong": [
+    "because",
+    "because the"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "zz-blind-thin-more-3.csv:45"
+  }
+ },
+ "thinmore3-045": {
+  "hash": "5d750db9fcb71c89",
+  "gate_key": "conj_linkers | A2.2 | mcq | Choose the correct option: I was late ___ my alarm didn't ring. | because",
+  "src": "zz-blind-thin-more-3.csv:46",
+  "point": "because_of",
+  "key": {
+   "kind": "mcq",
+   "correct": "because",
+   "wrong": [
+    "because of",
+    "however"
+   ]
+  },
+  "item": {
+   "id": "c-4093",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I was late ___ my alarm didn't ring.",
+   "why": "*because* + a full sentence (*because it was snowing*); *because of* + a noun (*because of the snow*).",
+   "why_lv": "*because* + pilns teikums (*because it was snowing*); *because of* + lietvārds (*because of the snow*).",
+   "correct": "because",
+   "wrong": [
+    "because of",
+    "however"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "because_of",
+   "src": "zz-blind-thin-more-3.csv:46"
+  }
+ },
+ "thinmore3-046": {
+  "hash": "6566ebb448a3ea6e",
+  "gate_key": "conj_linkers | A2.2 | gap | Complete with *because* or *because of*: We stayed inside ___ the heat. | ",
+  "src": "zz-blind-thin-more-3.csv:47",
+  "point": "because_of",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "because of"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4094",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete with *because* or *because of*: We stayed inside ___ the heat.",
+   "why": "*because* + a full sentence (*because it was snowing*); *because of* + a noun (*because of the snow*).",
+   "why_lv": "*because* + pilns teikums (*because it was snowing*); *because of* + lietvārds (*because of the snow*).",
+   "answers": [
+    [
+     "because of"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "because_of",
+   "src": "zz-blind-thin-more-3.csv:47"
+  }
+ },
+ "thinmore3-047": {
+  "hash": "0026a816f27ccef5",
+  "gate_key": "conj_linkers | A2.2 | text | Correct the mistake: The train was late because of it was snowing. | ",
+  "src": "zz-blind-thin-more-3.csv:48",
+  "point": "because_of",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The train was late because it was snowing.",
+     "The train was late because of the snow.",
+     "Because it was snowing, the train was late.",
+     "Because of the snow, the train was late."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4095",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: The train was late because of it was snowing.",
+   "why": "*because* + a full sentence (*because it was snowing*); *because of* + a noun (*because of the snow*).",
+   "why_lv": "*because* + pilns teikums (*because it was snowing*); *because of* + lietvārds (*because of the snow*).",
+   "answers": [
+    [
+     "The train was late because it was snowing.",
+     "The train was late because of the snow.",
+     "Because it was snowing, the train was late.",
+     "Because of the snow, the train was late."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "because_of",
+   "src": "zz-blind-thin-more-3.csv:48"
+  }
+ },
+ "thinmore3-048": {
+  "hash": "f6fbefec4f5fb991",
+  "gate_key": "conj_linkers | A2.2 | order | Put the words in order. | we didn't go to the beach because of the wind",
+  "src": "zz-blind-thin-more-3.csv:49",
+  "point": "because_of",
+  "key": {
+   "kind": "order",
+   "sentence": "we didn't go to the beach because of the wind",
+   "also": [
+    "because of the wind we didn't go to the beach"
+   ]
+  },
+  "item": {
+   "id": "c-4096",
+   "skill": "conj_linkers",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*because* + a full sentence (*because it was snowing*); *because of* + a noun (*because of the snow*).",
+   "why_lv": "*because* + pilns teikums (*because it was snowing*); *because of* + lietvārds (*because of the snow*).",
+   "sentence": "we didn't go to the beach because of the wind",
+   "answers": [
+    [
+     "we didn't go to the beach because of the wind",
+     "because of the wind we didn't go to the beach"
+    ]
+   ],
+   "role": "check",
+   "point": "because_of",
+   "src": "zz-blind-thin-more-3.csv:49"
+  }
+ },
+ "thinmore3-049": {
+  "hash": "9635953b3e49b5ee",
+  "gate_key": "question_tags | A2.2 | mcq | Choose the correct option: Your brother works in a bank, ___? | doesn't he",
+  "src": "zz-blind-thin-more-3.csv:50",
+  "point": "tag_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "doesn't he",
+   "wrong": [
+    "isn't he",
+    "don't he"
+   ]
+  },
+  "item": {
+   "id": "c-4097",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Your brother works in a bank, ___?",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "correct": "doesn't he",
+   "wrong": [
+    "isn't he",
+    "don't he"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:50"
+  }
+ },
+ "thinmore3-050": {
+  "hash": "50d3d156c6c67ed4",
+  "gate_key": "question_tags | A2.2 | mcq | Choose the correct option: You didn't call me yesterday, ___? | did you",
+  "src": "zz-blind-thin-more-3.csv:51",
+  "point": "tag_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "did you",
+   "wrong": [
+    "didn't you",
+    "do you"
+   ]
+  },
+  "item": {
+   "id": "c-4098",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: You didn't call me yesterday, ___?",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "correct": "did you",
+   "wrong": [
+    "didn't you",
+    "do you"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:51"
+  }
+ },
+ "thinmore3-051": {
+  "hash": "5cc4260b8e743ef1",
+  "gate_key": "question_tags | A2.2 | mcq | Choose the correct option: We're late again, ___? | aren't we",
+  "src": "zz-blind-thin-more-3.csv:52",
+  "point": "tag_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "aren't we",
+   "wrong": [
+    "isn't it",
+    "don't we"
+   ]
+  },
+  "item": {
+   "id": "c-4099",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: We're late again, ___?",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "correct": "aren't we",
+   "wrong": [
+    "isn't it",
+    "don't we"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:52"
+  }
+ },
+ "thinmore3-052": {
+  "hash": "feb50ee2eef0405f",
+  "gate_key": "question_tags | A2.2 | gap | Complete the short question at the end: Your parents can speak English, ___ they? | ",
+  "src": "zz-blind-thin-more-3.csv:53",
+  "point": "tag_basic",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "can't",
+     "cannot"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4100",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete the short question at the end: Your parents can speak English, ___ they?",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "answers": [
+    [
+     "can't",
+     "cannot"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:53"
+  }
+ },
+ "thinmore3-053": {
+  "hash": "7520dddbb451efff",
+  "gate_key": "question_tags | A2.2 | gap | Complete the short question at the end: It wasn't very expensive, ___ it? | ",
+  "src": "zz-blind-thin-more-3.csv:54",
+  "point": "tag_basic",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "was"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4101",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete the short question at the end: It wasn't very expensive, ___ it?",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "answers": [
+    [
+     "was"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:54"
+  }
+ },
+ "thinmore3-054": {
+  "hash": "e81082f0547e59cc",
+  "gate_key": "question_tags | A2.2 | gap | Complete the short question at the end: Maria lives near you, ___ she? | ",
+  "src": "zz-blind-thin-more-3.csv:55",
+  "point": "tag_basic",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "doesn't"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4102",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete the short question at the end: Maria lives near you, ___ she?",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "answers": [
+    [
+     "doesn't"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:55"
+  }
+ },
+ "thinmore3-055": {
+  "hash": "bb4d81ad5508c175",
+  "gate_key": "question_tags | A2.2 | text | Add a short question at the end to check you are right: They went to the concert. | ",
+  "src": "zz-blind-thin-more-3.csv:56",
+  "point": "tag_basic",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "They went to the concert, didn't they?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4103",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Add a short question at the end to check you are right: They went to the concert.",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "answers": [
+    [
+     "They went to the concert, didn't they?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:56"
+  }
+ },
+ "thinmore3-056": {
+  "hash": "b581c1031f008854",
+  "gate_key": "question_tags | A2.2 | text | Add a short question at the end to check you are right: You aren't hungry. | ",
+  "src": "zz-blind-thin-more-3.csv:57",
+  "point": "tag_basic",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "You aren't hungry, are you?",
+     "You're not hungry, are you?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4104",
+   "skill": "question_tags",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Add a short question at the end to check you are right: You aren't hungry.",
+   "why": "A positive sentence takes a negative tag (*You're tired, aren't you?*); a negative sentence takes a positive tag (*She isn't here, is she?*). Use the same helping verb.",
+   "why_lv": "Apstiprinājuma *teikumam* ir nolieguma piebilde (*You're tired, aren't you*?); nolieguma *teikumam* apstiprinājuma (*She isn't here, is she*?). Tas pats palīgdarbības vārds.",
+   "answers": [
+    [
+     "You aren't hungry, are you?",
+     "You're not hungry, are you?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "tag_basic",
+   "src": "zz-blind-thin-more-3.csv:57"
+  }
+ },
+ "thinmore3-057": {
+  "hash": "ba21fa0a0e875b58",
+  "gate_key": "subject_object_q | A2.2 | mcq | Choose the correct option: ___ the cake? It's delicious! | Who made",
+  "src": "zz-blind-thin-more-3.csv:58",
+  "point": "q_subject",
+  "key": {
+   "kind": "mcq",
+   "correct": "Who made",
+   "wrong": [
+    "Who did made",
+    "Who make"
+   ]
+  },
+  "item": {
+   "id": "c-4105",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ the cake? It's delicious!",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "correct": "Who made",
+   "wrong": [
+    "Who did made",
+    "Who make"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:58"
+  }
+ },
+ "thinmore3-058": {
+  "hash": "cbfbf24308908a0d",
+  "gate_key": "subject_object_q | A2.2 | mcq | Choose the correct option: What ___ at the shop? Show me! | did you buy",
+  "src": "zz-blind-thin-more-3.csv:59",
+  "point": "q_subject",
+  "key": {
+   "kind": "mcq",
+   "correct": "did you buy",
+   "wrong": [
+    "you bought",
+    "did you bought"
+   ]
+  },
+  "item": {
+   "id": "c-4106",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: What ___ at the shop? Show me!",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "correct": "did you buy",
+   "wrong": [
+    "you bought",
+    "did you bought"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:59"
+  }
+ },
+ "thinmore3-059": {
+  "hash": "2b39d02e450bf919",
+  "gate_key": "subject_object_q | A2.2 | mcq | Anna met Peter at the party. Which question asks about Peter? | Who did Anna meet at the party?",
+  "src": "zz-blind-thin-more-3.csv:60",
+  "point": "q_subject",
+  "key": {
+   "kind": "mcq",
+   "correct": "Who did Anna meet at the party?",
+   "wrong": [
+    "Who met Anna at the party?",
+    "Who did meet Anna at the party?"
+   ]
+  },
+  "item": {
+   "id": "c-4107",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Anna met Peter at the party. Which question asks about Peter?",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "correct": "Who did Anna meet at the party?",
+   "wrong": [
+    "Who met Anna at the party?",
+    "Who did meet Anna at the party?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:60"
+  }
+ },
+ "thinmore3-060": {
+  "hash": "06ee98e869bf1654",
+  "gate_key": "subject_object_q | A2.2 | gap | Complete the question with one word: Who ___ (win) the match yesterday? Our team won! | ",
+  "src": "zz-blind-thin-more-3.csv:61",
+  "point": "q_subject",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "won"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4108",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete the question with one word: Who ___ (win) the match yesterday? Our team won!",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "answers": [
+    [
+     "won"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:61"
+  }
+ },
+ "thinmore3-061": {
+  "hash": "cfc351b563e63c3e",
+  "gate_key": "subject_object_q | A2.2 | gap | Complete the question with one word: Who ___ you see at the station? I saw Mark. | ",
+  "src": "zz-blind-thin-more-3.csv:62",
+  "point": "q_subject",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "did"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4109",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete the question with one word: Who ___ you see at the station? I saw Mark.",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "answers": [
+    [
+     "did"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:62"
+  }
+ },
+ "thinmore3-062": {
+  "hash": "7f01b2bc8bdb3de5",
+  "gate_key": "subject_object_q | A2.2 | text | Ask about the person who did it, with *Who*: Lisa sent me these flowers. | ",
+  "src": "zz-blind-thin-more-3.csv:63",
+  "point": "q_subject",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Who sent you these flowers?",
+     "Who sent you the flowers?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4110",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Ask about the person who did it, with *Who*: Lisa sent me these flowers.",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "answers": [
+    [
+     "Who sent you these flowers?",
+     "Who sent you the flowers?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:63"
+  }
+ },
+ "thinmore3-063": {
+  "hash": "ff7eca4e3103d554",
+  "gate_key": "subject_object_q | A2.2 | text | Ask about the thing, with *What*: Tom ate my sandwich. | ",
+  "src": "zz-blind-thin-more-3.csv:64",
+  "point": "q_subject",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "What did Tom eat?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4111",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Ask about the thing, with *What*: Tom ate my sandwich.",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "answers": [
+    [
+     "What did Tom eat?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:64"
+  }
+ },
+ "thinmore3-064": {
+  "hash": "323f8986f8465d08",
+  "gate_key": "subject_object_q | A2.2 | mcq | Which question is NOT correct? | Who did broke the window?",
+  "src": "zz-blind-thin-more-3.csv:65",
+  "point": "q_subject",
+  "key": {
+   "kind": "mcq",
+   "correct": "Who did broke the window?",
+   "wrong": [
+    "Who lives in that house?",
+    "Who told you the news?",
+    "Who wrote this letter?"
+   ]
+  },
+  "item": {
+   "id": "c-4112",
+   "skill": "subject_object_q",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which question is NOT correct?",
+   "why": "Asking WHO or WHAT did the action: no *do / does / did* (*Who called you?*). Asking about the other person or thing: with *do / does / did* (*Who did you call?*).",
+   "why_lv": "Jautājot, KURŠ vai KAS darīja: bez *do / does / did* (*Who called you*?). Jautājot par otru personu vai lietu: ar *do / does / did* (*Who did you call*?).",
+   "correct": "Who did broke the window?",
+   "wrong": [
+    "Who lives in that house?",
+    "Who told you the news?",
+    "Who wrote this letter?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "q_subject",
+   "src": "zz-blind-thin-more-3.csv:65"
+  }
+ }
+}

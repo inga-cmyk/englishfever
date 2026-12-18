@@ -1,0 +1,578 @@
+[
+ {
+  "id": "thinmore3-001",
+  "answer": "a few",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-002",
+  "answer": "a little",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-003",
+  "answer": "a few",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Gives both options in the instruction; choice is then easy (A2.1 ok).",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-004",
+  "answer": "a little",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-005",
+  "answer": "any",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-006",
+  "answer": "any / some",
+  "other_correct": "any / any; some / any (less natural, 'any' = any at all)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-007",
+  "answer": "There isn't some water in the bottle.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-008",
+  "answer": "There aren't any apples in the bag.",
+  "other_correct": "There are no apples in the bag.; There aren't many apples in the bag. (changes meaning)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-009",
+  "answer": "to buy",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-010",
+  "answer": "running",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-011",
+  "answer": "to visit",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-012",
+  "answer": "doing",
+  "other_correct": "to do",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-013",
+  "answer": "Anna enjoys to cook for her friends.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-014",
+  "answer": "I want to learn English.",
+  "other_correct": "I want to study English.; I want to speak English. (verb choice open)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-015",
+  "answer": "My parents love walking in the forest.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-016",
+  "answer": "I enjoy reading in my free time.",
+  "other_correct": "I enjoy reading.; Reading is something I enjoy in my free time.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Instruction names 'enjoy'; fine but gives the verb.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-017",
+  "answer": "was waiting",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-018",
+  "answer": "got",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-019",
+  "answer": "cut / was making",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-020",
+  "answer": "went / were having",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-021",
+  "answer": "opened / turned / saw",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Simple past sequence is A2, easy for B1.1",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-022",
+  "answer": "When I was arriving at the office, I made a coffee.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-023",
+  "answer": "While Tom was cycling to work, he saw an accident.",
+  "other_correct": "Tom saw an accident while he was cycling to work.; While cycling to work, Tom saw an accident.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-024",
+  "answer": "She was talking on the phone when the doorbell rang.",
+  "other_correct": "When the doorbell rang, she was talking on the phone.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-025",
+  "answer": "didn't use to like",
+  "other_correct": "didn't used to like (informal, widely used, marked wrong in standard grammar)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-026",
+  "answer": "used to be",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-027",
+  "answer": "used to play",
+  "other_correct": "would play (but task asks for used to)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-028",
+  "answer": "use to have",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-029",
+  "answer": "What did he use to do?",
+  "other_correct": "What did he used to do? (nonstandard)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-030",
+  "answer": "My grandfather used to be a fisherman.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-031",
+  "answer": "We use to go camping every summer when I was young.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-032",
+  "answer": "There used to be a cinema in our town.",
+  "other_correct": "In our town there used to be a cinema.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-033",
+  "answer": "'m taking",
+  "other_correct": "am taking",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-034",
+  "answer": "'s getting",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-035",
+  "answer": "am reading",
+  "other_correct": "'m reading",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-036",
+  "answer": "is putting",
+  "other_correct": "'s putting",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-037",
+  "answer": "are wearing",
+  "other_correct": "'re wearing",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-038",
+  "answer": "Who is Lisa talking to on the phone?",
+  "other_correct": "Who's Lisa talking to on the phone?; Who is Lisa talking to?; To whom is Lisa talking on the phone? (formal)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-039",
+  "answer": "My brother is live with us this month.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-040",
+  "answer": "are leaving",
+  "other_correct": "'re leaving; leave; are going to leave",
+  "wrong_options_that_fit": "'leave' / 'are going to leave' fit too (timetable / plan)",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-041",
+  "answer": "However",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-042",
+  "answer": "Although",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-043",
+  "answer": "Although",
+  "other_correct": "Though; Even though",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-044",
+  "answer": "because of",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-045",
+  "answer": "because",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-046",
+  "answer": "because of",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-047",
+  "answer": "The train was late because it was snowing.",
+  "other_correct": "The train was late because of the snow.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-048",
+  "answer": "We didn't go to the beach because of the wind.",
+  "other_correct": "Because of the wind we didn't go to the beach.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-049",
+  "answer": "doesn't he",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-050",
+  "answer": "did you",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-051",
+  "answer": "aren't we",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-052",
+  "answer": "can't",
+  "other_correct": "cannot",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-053",
+  "answer": "was",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-054",
+  "answer": "doesn't",
+  "other_correct": "does not",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-055",
+  "answer": "They went to the concert, didn't they?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-056",
+  "answer": "You aren't hungry, are you?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Tag questions at A2.2 are on the high side",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-057",
+  "answer": "Who made",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-058",
+  "answer": "did you buy",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-059",
+  "answer": "Who did Anna meet at the party?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-060",
+  "answer": "won",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-061",
+  "answer": "did",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-062",
+  "answer": "Who sent you these flowers?",
+  "other_correct": "Who sent me these flowers? (if learner keeps 'me')",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-063",
+  "answer": "What did Tom eat?",
+  "other_correct": "What did Tom eat of mine?",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore3-064",
+  "answer": "Who did broke the window?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

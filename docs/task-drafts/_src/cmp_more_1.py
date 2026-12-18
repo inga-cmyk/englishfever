@@ -220,8 +220,7 @@ tx(T, L, 3, "Correct the mistake in this email: Dear Ms Lee, I have been sending
    "*three emails*: a number, so the simple form: *I have sent*.", "*three emails*: skaits, tātad Simple forma: *I have sent*.")
 P("pp_ppc")
 
-od(T, L, 2, "Put the words in order.", "how long have you been learning to drive",
-   "*How long* + an activity that is still going on: *have you been learning*.", "*How long* + darbība, kas joprojām turpinās: *have you been learning*.")
+# (how long have you been learning to drive: already in cmp-ppc-1.csv, so not here)
 P("pp_ppc")
 
 save("cmp-more-1.csv")

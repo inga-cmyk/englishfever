@@ -1,0 +1,2014 @@
+{
+ "drillmore1-001": {
+  "hash": "7cf508cba888b45b",
+  "gate_key": "future | B1.1 | mcq | Choose the correct option: A: Can you help me move on Saturday? B: Sorry, I can't. ___ my parents in Liepāja. I've already bought the train ticket. | I'm visiting",
+  "src": "zz-blind-drill-more-1.csv:2",
+  "point": "fut_arr",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm visiting",
+   "wrong": [
+    "I visit",
+    "I'll visit"
+   ]
+  },
+  "item": {
+   "id": "c-2817",
+   "skill": "future",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: A: Can you help me move on Saturday? B: Sorry, I can't. ___ my parents in Liepāja. I've already bought the train ticket.",
+   "why": "A plan already fixed with another person (a booking, a time, a ticket): the present continuous: *I'm meeting…*",
+   "why_lv": "Plāns, kas jau norunāts ar kādu (rezervācija, laiks, biļete): Present Continuous: *I'm meeting*…",
+   "correct": "I'm visiting",
+   "wrong": [
+    "I visit",
+    "I'll visit"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "fut_arr",
+   "src": "zz-blind-drill-more-1.csv:2"
+  }
+ },
+ "drillmore1-002": {
+  "hash": "a67e2d7b782331c4",
+  "gate_key": "future | B1.1 | mcq | Choose the correct option: A: Shall we go for a walk after work? B: I'd love to, but ___ the dentist at half past five. | I'm seeing",
+  "src": "zz-blind-drill-more-1.csv:3",
+  "point": "fut_arr",
+  "key": {
+   "kind": "mcq",
+   "correct": "I'm seeing",
+   "wrong": [
+    "I see",
+    "I'll see"
+   ]
+  },
+  "item": {
+   "id": "c-2818",
+   "skill": "future",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: A: Shall we go for a walk after work? B: I'd love to, but ___ the dentist at half past five.",
+   "why": "A plan already fixed with another person (a booking, a time, a ticket): the present continuous: *I'm meeting…*",
+   "why_lv": "Plāns, kas jau norunāts ar kādu (rezervācija, laiks, biļete): Present Continuous: *I'm meeting*…",
+   "correct": "I'm seeing",
+   "wrong": [
+    "I see",
+    "I'll see"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "fut_arr",
+   "src": "zz-blind-drill-more-1.csv:3"
+  }
+ },
+ "drillmore1-003": {
+  "hash": "c15a0a8634b71dfa",
+  "gate_key": "future | B1.1 | gap | We can't come to your party on Friday. We ___ (fly) to Spain that morning. The flight is at seven. | ",
+  "src": "zz-blind-drill-more-1.csv:4",
+  "point": "fut_arr",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are flying",
+     "'re flying"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2819",
+   "skill": "future",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We can't come to your party on Friday. We ___ (fly) to Spain that morning. The flight is at seven.",
+   "why": "A plan already fixed with another person (a booking, a time, a ticket): the present continuous: *I'm meeting…*",
+   "why_lv": "Plāns, kas jau norunāts ar kādu (rezervācija, laiks, biļete): Present Continuous: *I'm meeting*…",
+   "answers": [
+    [
+     "are flying",
+     "'re flying"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "zz-blind-drill-more-1.csv:4"
+  }
+ },
+ "drillmore1-004": {
+  "hash": "e7d35a29648b5b7b",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Choose the correct option: My dad loves boats, but he ___ on a plane. He's afraid of flying. | has never flown",
+  "src": "zz-blind-drill-more-1.csv:5",
+  "point": "v3",
+  "key": {
+   "kind": "mcq",
+   "correct": "has never flown",
+   "wrong": [
+    "has never flew",
+    "has never flied"
+   ]
+  },
+  "item": {
+   "id": "c-2820",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: My dad loves boats, but he ___ on a plane. He's afraid of flying.",
+   "why": "*never* about his life up to now: *has never* + the 3rd form. *fly – flew – flown*.",
+   "why_lv": "*never* par viņa dzīvi līdz šim: *has never* + 3. forma. *fly – flew – flown*.",
+   "correct": "has never flown",
+   "wrong": [
+    "has never flew",
+    "has never flied"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "v3",
+   "src": "zz-blind-drill-more-1.csv:5"
+  }
+ },
+ "drillmore1-005": {
+  "hash": "a947209ed006c974",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Choose the correct option: I ___ snow! In my country it's always warm. | have never seen",
+  "src": "zz-blind-drill-more-1.csv:6",
+  "point": "v3",
+  "key": {
+   "kind": "mcq",
+   "correct": "have never seen",
+   "wrong": [
+    "have never saw",
+    "have never seed"
+   ]
+  },
+  "item": {
+   "id": "c-2821",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ snow! In my country it's always warm.",
+   "why": "*never* about my life up to now: *have never* + the 3rd form. *see – saw – seen*.",
+   "why_lv": "*never* par manu dzīvi līdz šim: *have never* + 3. forma. *see – saw – seen*.",
+   "correct": "have never seen",
+   "wrong": [
+    "have never saw",
+    "have never seed"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "v3",
+   "src": "zz-blind-drill-more-1.csv:6"
+  }
+ },
+ "drillmore1-006": {
+  "hash": "ab6530f5abd54b8f",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | Anna ___ (never / eat) sushi. She wants to try it tonight. | ",
+  "src": "zz-blind-drill-more-1.csv:7",
+  "point": "v3",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "has never eaten",
+     "'s never eaten"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2822",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Anna ___ (never / eat) sushi. She wants to try it tonight.",
+   "why": "*never* about her life up to now: *has never* + the 3rd form. *eat – ate – eaten*.",
+   "why_lv": "*never* par viņas dzīvi līdz šim: *has never* + 3. forma. *eat – ate – eaten*.",
+   "answers": [
+    [
+     "has never eaten",
+     "'s never eaten"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "v3",
+   "src": "zz-blind-drill-more-1.csv:7"
+  }
+ },
+ "drillmore1-007": {
+  "hash": "850944385c2c3581",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | I ___ (never / write) a poem, but I'd like to try one day. | ",
+  "src": "zz-blind-drill-more-1.csv:8",
+  "point": "v3",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have never written",
+     "'ve never written"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2823",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ (never / write) a poem, but I'd like to try one day.",
+   "why": "*never* about my life up to now: *have never* + the 3rd form. *write – wrote – written*.",
+   "why_lv": "*never* par manu dzīvi līdz šim: *have never* + 3. forma. *write – wrote – written*.",
+   "answers": [
+    [
+     "have never written",
+     "'ve never written"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "v3",
+   "src": "zz-blind-drill-more-1.csv:8"
+  }
+ },
+ "drillmore1-008": {
+  "hash": "3091ccebe357bf6d",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | My aunt ___ (teach) at our school from 2010 to 2016. Now she is retired. | ",
+  "src": "zz-blind-drill-more-1.csv:9",
+  "point": "pp_ps_now",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "taught"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2824",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "My aunt ___ (teach) at our school from 2010 to 2016. Now she is retired.",
+   "why": "*from … to …* and it is over now: the past simple.",
+   "why_lv": "*from* … to … un tagad tas ir beidzies: Past Simple.",
+   "answers": [
+    [
+     "taught"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_ps_now",
+   "src": "zz-blind-drill-more-1.csv:9"
+  }
+ },
+ "drillmore1-009": {
+  "hash": "f6f8b3af290ef143",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Choose the correct option: We ___ in a flat in the city centre for five years. Then we moved to a house in the country. | lived",
+  "src": "zz-blind-drill-more-1.csv:10",
+  "point": "pp_ps_now",
+  "key": {
+   "kind": "mcq",
+   "correct": "lived",
+   "wrong": [
+    "have lived",
+    "have been living"
+   ]
+  },
+  "item": {
+   "id": "c-2825",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: We ___ in a flat in the city centre for five years. Then we moved to a house in the country.",
+   "why": "*Then we moved*: those five years are over, so the past simple: *lived*.",
+   "why_lv": "*Then we moved*: tie pieci gadi ir beigušies, tātad Past Simple: *lived*.",
+   "correct": "lived",
+   "wrong": [
+    "have lived",
+    "have been living"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps_now",
+   "src": "zz-blind-drill-more-1.csv:10"
+  }
+ },
+ "drillmore1-010": {
+  "hash": "78958958e1511d50",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | We ___ (have) our dog since 2020. He's part of the family. | ",
+  "src": "zz-blind-drill-more-1.csv:11",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have had",
+     "'ve had"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2826",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We ___ (have) our dog since 2020. He's part of the family.",
+   "why": "Still true now, with *since* or *for*: the present perfect: *have known, have had*.",
+   "why_lv": "Joprojām ir spēkā, ar *since* vai *for*: Present Perfect: *have known, have had*.",
+   "answers": [
+    [
+     "have had",
+     "'ve had"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_for_since",
+   "src": "zz-blind-drill-more-1.csv:11"
+  }
+ },
+ "drillmore1-011": {
+  "hash": "edd609305a99e2e3",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Choose the correct option: Tom and I ___ each other for twenty years, and we still meet every week. | have known",
+  "src": "zz-blind-drill-more-1.csv:12",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "mcq",
+   "correct": "have known",
+   "wrong": [
+    "know",
+    "knew"
+   ]
+  },
+  "item": {
+   "id": "c-2827",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Tom and I ___ each other for twenty years, and we still meet every week.",
+   "why": "Still true now, with *since* or *for*: the present perfect: *have known, have had*.",
+   "why_lv": "Joprojām ir spēkā, ar *since* vai *for*: Present Perfect: *have known, have had*.",
+   "correct": "have known",
+   "wrong": [
+    "know",
+    "knew"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_for_since",
+   "src": "zz-blind-drill-more-1.csv:12"
+  }
+ },
+ "drillmore1-012": {
+  "hash": "a088e89c4c2be12c",
+  "gate_key": "cmp_pp_ps | B1.1 | text | Correct the mistake: I know my neighbour since we were children. | ",
+  "src": "zz-blind-drill-more-1.csv:13",
+  "point": "pp_for_since",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I have known my neighbour since we were children.",
+     "I've known my neighbour since we were children."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2828",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: I know my neighbour since we were children.",
+   "why": "Still true now, with *since* or *for*: the present perfect: *have known, have had*.",
+   "why_lv": "Joprojām ir spēkā, ar *since* vai *for*: Present Perfect: *have known, have had*.",
+   "answers": [
+    [
+     "I have known my neighbour since we were children.",
+     "I've known my neighbour since we were children."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_for_since",
+   "src": "zz-blind-drill-more-1.csv:13"
+  }
+ },
+ "drillmore1-013": {
+  "hash": "da3b5161220849ed",
+  "gate_key": "modal_verbs | B1.1 | text | Correct the mistake: My sister will can drive next year. | ",
+  "src": "zz-blind-drill-more-1.csv:14",
+  "point": "be_able",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "My sister will be able to drive next year.",
+     "My sister'll be able to drive next year.",
+     "Next year my sister will be able to drive.",
+     "Next year my sister'll be able to drive."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2829",
+   "skill": "modal_verbs",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: My sister will can drive next year.",
+   "why": "*can* has no future form. After *will*: *will be able to* + verb.",
+   "why_lv": "*can* nav nākotnes formas. Pēc *will*: *will be able* to + darbības vārds.",
+   "answers": [
+    [
+     "My sister will be able to drive next year.",
+     "My sister'll be able to drive next year.",
+     "Next year my sister will be able to drive.",
+     "Next year my sister'll be able to drive."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "be_able",
+   "src": "zz-blind-drill-more-1.csv:14"
+  }
+ },
+ "drillmore1-014": {
+  "hash": "4fd64a87a8b34dcf",
+  "gate_key": "modal_verbs | B1.1 | gap | The doctor says I ___ (can) play football again in two weeks. | ",
+  "src": "zz-blind-drill-more-1.csv:15",
+  "point": "be_able",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "will be able to",
+     "'ll be able to"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2830",
+   "skill": "modal_verbs",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "The doctor says I ___ (can) play football again in two weeks.",
+   "why": "*can* has no future form. After *will*: *will be able to* + verb.",
+   "why_lv": "*can* nav nākotnes formas. Pēc *will*: *will be able* to + darbības vārds.",
+   "answers": [
+    [
+     "will be able to",
+     "'ll be able to"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "be_able",
+   "src": "zz-blind-drill-more-1.csv:15"
+  }
+ },
+ "drillmore1-015": {
+  "hash": "c310c31a6d350464",
+  "gate_key": "modal_verbs | B1.1 | mcq | Which sentence is correct? | When you finish the course, you'll be able to read English books.",
+  "src": "zz-blind-drill-more-1.csv:16",
+  "point": "be_able",
+  "key": {
+   "kind": "mcq",
+   "correct": "When you finish the course, you'll be able to read English books.",
+   "wrong": [
+    "When you finish the course, you'll can read English books.",
+    "When you finish the course, you'll could read English books."
+   ]
+  },
+  "item": {
+   "id": "c-2831",
+   "skill": "modal_verbs",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "*can* has no future form. After *will*: *will be able to* + verb.",
+   "why_lv": "*can* nav nākotnes formas. Pēc *will*: *will be able* to + darbības vārds.",
+   "correct": "When you finish the course, you'll be able to read English books.",
+   "wrong": [
+    "When you finish the course, you'll can read English books.",
+    "When you finish the course, you'll could read English books."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "be_able",
+   "src": "zz-blind-drill-more-1.csv:16"
+  }
+ },
+ "drillmore1-016": {
+  "hash": "6e9a2409e5a2e845",
+  "gate_key": "narrative_b2 | B2.1 | mcq | Choose the correct option: When I came home, the kitchen smelled of smoke, but nobody was there. My son ___ pancakes. | had been making",
+  "src": "zz-blind-drill-more-1.csv:17",
+  "point": "pastpc",
+  "key": {
+   "kind": "mcq",
+   "correct": "had been making",
+   "wrong": [
+    "was making",
+    "has been making"
+   ]
+  },
+  "item": {
+   "id": "c-2832",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: When I came home, the kitchen smelled of smoke, but nobody was there. My son ___ pancakes.",
+   "why": "We see the result (wet, tired, dirty) at a moment in the past. The activity before it: *had been* + *-ing*.",
+   "why_lv": "Rezultātu (slapjš, noguris, netīrs) redzam brīdī pagātnē. Darbība pirms tam: *had been + -ing*.",
+   "correct": "had been making",
+   "wrong": [
+    "was making",
+    "has been making"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastpc",
+   "src": "zz-blind-drill-more-1.csv:17"
+  }
+ },
+ "drillmore1-017": {
+  "hash": "0b4a58e9d8d8166d",
+  "gate_key": "narrative_b2 | B2.1 | mcq | Choose the correct option: The children's faces were red when they came in. They ___ in the snow for hours. | had been playing",
+  "src": "zz-blind-drill-more-1.csv:18",
+  "point": "pastpc",
+  "key": {
+   "kind": "mcq",
+   "correct": "had been playing",
+   "wrong": [
+    "were playing",
+    "have been playing"
+   ]
+  },
+  "item": {
+   "id": "c-2833",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The children's faces were red when they came in. They ___ in the snow for hours.",
+   "why": "We see the result (wet, tired, dirty) at a moment in the past. The activity before it: *had been* + *-ing*.",
+   "why_lv": "Rezultātu (slapjš, noguris, netīrs) redzam brīdī pagātnē. Darbība pirms tam: *had been + -ing*.",
+   "correct": "had been playing",
+   "wrong": [
+    "were playing",
+    "have been playing"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastpc",
+   "src": "zz-blind-drill-more-1.csv:18"
+  }
+ },
+ "drillmore1-018": {
+  "hash": "8e17115fad66dc3e",
+  "gate_key": "narrative_b2 | B2.1 | gap | Her eyes were red when I saw her. She ___ (cry). | ",
+  "src": "zz-blind-drill-more-1.csv:19",
+  "point": "pastpc",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had been crying",
+     "'d been crying",
+     "had cried",
+     "'d cried"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2834",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Her eyes were red when I saw her. She ___ (cry).",
+   "why": "We see the result (wet, tired, dirty) at a moment in the past. The activity before it: *had been* + *-ing*.",
+   "why_lv": "Rezultātu (slapjš, noguris, netīrs) redzam brīdī pagātnē. Darbība pirms tam: *had been + -ing*.",
+   "answers": [
+    [
+     "had been crying",
+     "'d been crying",
+     "had cried",
+     "'d cried"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastpc",
+   "src": "zz-blind-drill-more-1.csv:19"
+  }
+ },
+ "drillmore1-019": {
+  "hash": "ab0f7479a34316fb",
+  "gate_key": "narrative_b2 | B2.1 | gap | By the time the taxi came, we ___ (stand) in the rain for half an hour. | ",
+  "src": "zz-blind-drill-more-1.csv:20",
+  "point": "pastpc",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had been standing",
+     "'d been standing",
+     "had stood",
+     "'d stood"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2835",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "By the time the taxi came, we ___ (stand) in the rain for half an hour.",
+   "why": "*By the time … for half an hour*: an activity that went on up to a moment in the past: *had been standing*.",
+   "why_lv": "*By the time* … *for half an hour*: darbība, kas turpinājās līdz kādam brīdim pagātnē: *had been standing*.",
+   "answers": [
+    [
+     "had been standing",
+     "'d been standing",
+     "had stood",
+     "'d stood"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastpc",
+   "src": "zz-blind-drill-more-1.csv:20"
+  }
+ },
+ "drillmore1-020": {
+  "hash": "1b0022c10c368879",
+  "gate_key": "narrative_b2 | B2.1 | text | Correct the mistake: When the manager arrived, the customer was waiting for forty minutes and was very angry. | ",
+  "src": "zz-blind-drill-more-1.csv:21",
+  "point": "pastpc",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "When the manager arrived, the customer had been waiting for forty minutes and was very angry.",
+     "When the manager arrived, the customer had been waiting for forty minutes and he was very angry.",
+     "When the manager arrived, the customer had been waiting for forty minutes and she was very angry.",
+     "When the manager arrived, the customer'd been waiting for forty minutes and was very angry.",
+     "the customer had been waiting for forty minutes and was very angry when the manager arrived.",
+     "the customer had been waiting for forty minutes and he was very angry when the manager arrived.",
+     "the customer had been waiting for forty minutes and she was very angry when the manager arrived.",
+     "the customer'd been waiting for forty minutes and was very angry when the manager arrived."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2836",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: When the manager arrived, the customer was waiting for forty minutes and was very angry.",
+   "why": "*for forty minutes* up to the moment the manager arrived: *had been waiting*, not *was waiting*.",
+   "why_lv": "*for forty minutes* līdz brīdim, kad ieradās vadītājs: *had been waiting*, nevis *was waiting*.",
+   "answers": [
+    [
+     "When the manager arrived, the customer had been waiting for forty minutes and was very angry.",
+     "When the manager arrived, the customer had been waiting for forty minutes and he was very angry.",
+     "When the manager arrived, the customer had been waiting for forty minutes and she was very angry.",
+     "When the manager arrived, the customer'd been waiting for forty minutes and was very angry.",
+     "the customer had been waiting for forty minutes and was very angry when the manager arrived.",
+     "the customer had been waiting for forty minutes and he was very angry when the manager arrived.",
+     "the customer had been waiting for forty minutes and she was very angry when the manager arrived.",
+     "the customer'd been waiting for forty minutes and was very angry when the manager arrived."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastpc",
+   "src": "zz-blind-drill-more-1.csv:21"
+  }
+ },
+ "drillmore1-021": {
+  "hash": "b883049a0103040c",
+  "gate_key": "narrative_b2 | B2.1 | mcq | Choose the correct option: By lunchtime, Ben ___ three cups of coffee, so he felt a bit nervous. | had drunk",
+  "src": "zz-blind-drill-more-1.csv:22",
+  "point": "pastpc_vs",
+  "key": {
+   "kind": "mcq",
+   "correct": "had drunk",
+   "wrong": [
+    "had been drinking",
+    "was drinking"
+   ]
+  },
+  "item": {
+   "id": "c-2837",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: By lunchtime, Ben ___ three cups of coffee, so he felt a bit nervous.",
+   "why": "*had been* + *-ing*: an activity before that moment, maybe not finished. *had* + 3rd form: done and finished, often with a number.",
+   "why_lv": "*had been + -ing*: darbība pirms tā brīža, varbūt nepabeigta. *had* + 3. forma: izdarīts un pabeigts, bieži ar skaitu.",
+   "correct": "had drunk",
+   "wrong": [
+    "had been drinking",
+    "was drinking"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastpc_vs",
+   "src": "zz-blind-drill-more-1.csv:22"
+  }
+ },
+ "drillmore1-022": {
+  "hash": "b4d68d8ef942d29e",
+  "gate_key": "narrative_b2 | B2.1 | gap | When we got to the cinema, the film ___ (already / start), so we missed the beginning. | ",
+  "src": "zz-blind-drill-more-1.csv:23",
+  "point": "pastpc_vs",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had already started",
+     "'d already started"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2838",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "When we got to the cinema, the film ___ (already / start), so we missed the beginning.",
+   "why": "*already … so we missed the beginning*: finished before we came: *had already started*.",
+   "why_lv": "*already* … *so we missed the beginning*: notika pirms mēs atnācām: *had already started*.",
+   "answers": [
+    [
+     "had already started",
+     "'d already started"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastpc_vs",
+   "src": "zz-blind-drill-more-1.csv:23"
+  }
+ },
+ "drillmore1-023": {
+  "hash": "2d02ff703e29720c",
+  "gate_key": "narrative_b2 | B2.1 | order | Put the words in order. | she had been studying all night so she was very tired",
+  "src": "zz-blind-drill-more-1.csv:24",
+  "point": "pastpc_vs",
+  "key": {
+   "kind": "order",
+   "sentence": "she had been studying all night so she was very tired",
+   "also": []
+  },
+  "item": {
+   "id": "c-2839",
+   "skill": "narrative_b2",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*had been studying*: the activity before the moment in the past (she was tired).",
+   "why_lv": "*had been studying*: darbība pirms tā brīža pagātnē (viņa bija *nogurusi*).",
+   "sentence": "she had been studying all night so she was very tired",
+   "answers": [
+    [
+     "she had been studying all night so she was very tired"
+    ]
+   ],
+   "role": "check",
+   "point": "pastpc_vs",
+   "src": "zz-blind-drill-more-1.csv:24"
+  }
+ },
+ "drillmore1-024": {
+  "hash": "5c30ab917ab6d34b",
+  "gate_key": "agreement | A2.1 | gap | Complete with the correct form of the verb: My father ___ (work) in a bank. | ",
+  "src": "zz-blind-drill-more-1.csv:25",
+  "point": "agr_basic",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "works"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2840",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete with the correct form of the verb: My father ___ (work) in a bank.",
+   "why": "One person (*my mother, Tom, he, she*): the verb ends in *-s*: *works, lives, goes*.",
+   "why_lv": "Viena persona (*my mother, Tom, he, she*): darbības vārdam galotne *-s*: *works, lives, goes*.",
+   "answers": [
+    [
+     "works"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:25"
+  }
+ },
+ "drillmore1-025": {
+  "hash": "a5cb1d45e52719ad",
+  "gate_key": "agreement | A2.1 | gap | Complete with the correct form of the verb: Lisa and her husband ___ (have) two cats. | ",
+  "src": "zz-blind-drill-more-1.csv:26",
+  "point": "agr_basic",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2841",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete with the correct form of the verb: Lisa and her husband ___ (have) two cats.",
+   "why": "Two or more people (*Tom and Anna, my friends, they*): the verb without *-s*: *work, live, go*.",
+   "why_lv": "Divas vai vairāk personas (*Tom and Anna, my friends, they*): darbības vārds bez *-s*: *work, live, go*.",
+   "answers": [
+    [
+     "have"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:26"
+  }
+ },
+ "drillmore1-026": {
+  "hash": "193d211f01856934",
+  "gate_key": "agreement | A2.1 | gap | Complete with the correct form of the verb: My cousins ___ (play) basketball on Saturdays. | ",
+  "src": "zz-blind-drill-more-1.csv:27",
+  "point": "agr_basic",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "play"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2842",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete with the correct form of the verb: My cousins ___ (play) basketball on Saturdays.",
+   "why": "Two or more people (*Tom and Anna, my friends, they*): the verb without *-s*: *work, live, go*.",
+   "why_lv": "Divas vai vairāk personas (*Tom and Anna, my friends, they*): darbības vārds bez *-s*: *work, live, go*.",
+   "answers": [
+    [
+     "play"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:27"
+  }
+ },
+ "drillmore1-027": {
+  "hash": "84af285b987a98e3",
+  "gate_key": "agreement | A2.1 | gap | Complete with the correct form of the verb: Our teacher ___ (go) to work by bike. | ",
+  "src": "zz-blind-drill-more-1.csv:28",
+  "point": "agr_basic",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "goes"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2843",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete with the correct form of the verb: Our teacher ___ (go) to work by bike.",
+   "why": "One person (*my mother, Tom, he, she*): the verb ends in *-s*: *works, lives, goes*.",
+   "why_lv": "Viena persona (*my mother, Tom, he, she*): darbības vārdam galotne *-s*: *works, lives, goes*.",
+   "answers": [
+    [
+     "goes"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:28"
+  }
+ },
+ "drillmore1-028": {
+  "hash": "e1e4eaa9fda49b08",
+  "gate_key": "agreement | A2.1 | mcq | Choose the correct option: My grandparents ___ in a small village. | live",
+  "src": "zz-blind-drill-more-1.csv:29",
+  "point": "agr_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "live",
+   "wrong": [
+    "lives",
+    "living"
+   ]
+  },
+  "item": {
+   "id": "c-2844",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: My grandparents ___ in a small village.",
+   "why": "Two or more people (*Tom and Anna, my friends, they*): the verb without *-s*: *work, live, go*.",
+   "why_lv": "Divas vai vairāk personas (*Tom and Anna, my friends, they*): darbības vārds bez *-s*: *work, live, go*.",
+   "correct": "live",
+   "wrong": [
+    "lives",
+    "living"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:29"
+  }
+ },
+ "drillmore1-029": {
+  "hash": "fb637b8acc9c3e72",
+  "gate_key": "agreement | A2.1 | mcq | Choose the correct option: My sister ___ to school by bus. | goes",
+  "src": "zz-blind-drill-more-1.csv:30",
+  "point": "agr_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "goes",
+   "wrong": [
+    "go",
+    "going"
+   ]
+  },
+  "item": {
+   "id": "c-2845",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: My sister ___ to school by bus.",
+   "why": "One person (*my mother, Tom, he, she*): the verb ends in *-s*: *works, lives, goes*.",
+   "why_lv": "Viena persona (*my mother, Tom, he, she*): darbības vārdam galotne *-s*: *works, lives, goes*.",
+   "correct": "goes",
+   "wrong": [
+    "go",
+    "going"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:30"
+  }
+ },
+ "drillmore1-030": {
+  "hash": "991a5cb2fcd2ab70",
+  "gate_key": "agreement | A2.1 | mcq | Which sentence is NOT correct? | My parents watches the news every evening.",
+  "src": "zz-blind-drill-more-1.csv:31",
+  "point": "agr_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "My parents watches the news every evening.",
+   "wrong": [
+    "My parents drink coffee every morning.",
+    "My parents work in Riga.",
+    "My parents speak English."
+   ]
+  },
+  "item": {
+   "id": "c-2846",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "Two or more people (*Tom and Anna, my friends, they*): the verb without *-s*: *work, live, go*.",
+   "why_lv": "Divas vai vairāk personas (*Tom and Anna, my friends, they*): darbības vārds bez *-s*: *work, live, go*.",
+   "correct": "My parents watches the news every evening.",
+   "wrong": [
+    "My parents drink coffee every morning.",
+    "My parents work in Riga.",
+    "My parents speak English."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:31"
+  }
+ },
+ "drillmore1-031": {
+  "hash": "9148c8eaef35bb64",
+  "gate_key": "agreement | A2.1 | mcq | Which sentence is NOT correct? | My brother play the guitar.",
+  "src": "zz-blind-drill-more-1.csv:32",
+  "point": "agr_basic",
+  "key": {
+   "kind": "mcq",
+   "correct": "My brother play the guitar.",
+   "wrong": [
+    "My brother likes music.",
+    "My brother works in a shop.",
+    "My brother lives in Riga."
+   ]
+  },
+  "item": {
+   "id": "c-2847",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "One person (*my mother, Tom, he, she*): the verb ends in *-s*: *works, lives, goes*.",
+   "why_lv": "Viena persona (*my mother, Tom, he, she*): darbības vārdam galotne *-s*: *works, lives, goes*.",
+   "correct": "My brother play the guitar.",
+   "wrong": [
+    "My brother likes music.",
+    "My brother works in a shop.",
+    "My brother lives in Riga."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:32"
+  }
+ },
+ "drillmore1-032": {
+  "hash": "8b9c8c3c88f0a144",
+  "gate_key": "agreement | A2.1 | text | Rewrite with My parents: My mother cooks dinner every day. | ",
+  "src": "zz-blind-drill-more-1.csv:33",
+  "point": "agr_basic",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "My parents cook dinner every day.",
+     "Every day my parents cook dinner."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2848",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with My parents: My mother cooks dinner every day.",
+   "why": "Two or more people (*Tom and Anna, my friends, they*): the verb without *-s*: *work, live, go*.",
+   "why_lv": "Divas vai vairāk personas (*Tom and Anna, my friends, they*): darbības vārds bez *-s*: *work, live, go*.",
+   "answers": [
+    [
+     "My parents cook dinner every day.",
+     "Every day my parents cook dinner."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "agr_basic",
+   "src": "zz-blind-drill-more-1.csv:33"
+  }
+ },
+ "drillmore1-033": {
+  "hash": "0cdc623cc8f6dcea",
+  "gate_key": "agreement | A2.1 | mcq | Choose the correct option: Everybody in my family ___ pizza. | likes",
+  "src": "zz-blind-drill-more-1.csv:34",
+  "point": "indef_sing",
+  "key": {
+   "kind": "mcq",
+   "correct": "likes",
+   "wrong": [
+    "like",
+    "liking"
+   ]
+  },
+  "item": {
+   "id": "c-2849",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Everybody in my family ___ pizza.",
+   "why": "*Everybody, nobody, somebody* = one group, so the verb ends in *-s*: *Everybody likes…*",
+   "why_lv": "*Everybody, nobody, somebody* = viena grupa, tātad darbības vārdam galotne *-s*: *Everybody likes*…",
+   "correct": "likes",
+   "wrong": [
+    "like",
+    "liking"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "indef_sing",
+   "src": "zz-blind-drill-more-1.csv:34"
+  }
+ },
+ "drillmore1-034": {
+  "hash": "f1fb4f7fef276be0",
+  "gate_key": "agreement | A2.1 | gap | Complete with the correct form of the verb: Nobody in our office ___ (smoke). | ",
+  "src": "zz-blind-drill-more-1.csv:35",
+  "point": "indef_sing",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "smokes"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2850",
+   "skill": "agreement",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Complete with the correct form of the verb: Nobody in our office ___ (smoke).",
+   "why": "*Everybody, nobody, somebody* = one group, so the verb ends in *-s*: *Everybody likes…*",
+   "why_lv": "*Everybody, nobody, somebody* = viena grupa, tātad darbības vārdam galotne *-s*: *Everybody likes*…",
+   "answers": [
+    [
+     "smokes"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "indef_sing",
+   "src": "zz-blind-drill-more-1.csv:35"
+  }
+ },
+ "drillmore1-035": {
+  "hash": "34289c61236c5911",
+  "gate_key": "present_continuous | A2.2 | mcq | Choose the correct option: Shh! The baby ___. | is sleeping",
+  "src": "zz-blind-drill-more-1.csv:36",
+  "point": "pc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "is sleeping",
+   "wrong": [
+    "sleeping",
+    "is sleep"
+   ]
+  },
+  "item": {
+   "id": "c-2851",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Shh! The baby ___.",
+   "why": "It is happening now: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tas notiek tagad: *am / is / are* + darbības vārds + *-ing*.",
+   "correct": "is sleeping",
+   "wrong": [
+    "sleeping",
+    "is sleep"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pc_form",
+   "src": "zz-blind-drill-more-1.csv:36"
+  }
+ },
+ "drillmore1-036": {
+  "hash": "47c96cbbdc3cc01f",
+  "gate_key": "present_continuous | A2.2 | mcq | Which sentence is NOT correct? | We are wait for the bus.",
+  "src": "zz-blind-drill-more-1.csv:37",
+  "point": "pc_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "We are wait for the bus.",
+   "wrong": [
+    "We are waiting for a taxi.",
+    "We are standing at the bus stop.",
+    "We are looking at the timetable."
+   ]
+  },
+  "item": {
+   "id": "c-2852",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "It is happening now: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tas notiek tagad: *am / is / are* + darbības vārds + *-ing*.",
+   "correct": "We are wait for the bus.",
+   "wrong": [
+    "We are waiting for a taxi.",
+    "We are standing at the bus stop.",
+    "We are looking at the timetable."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pc_form",
+   "src": "zz-blind-drill-more-1.csv:37"
+  }
+ },
+ "drillmore1-037": {
+  "hash": "1cda2593f9aad917",
+  "gate_key": "present_continuous | A2.2 | gap | Can you call back later? We ___ (have) dinner. | ",
+  "src": "zz-blind-drill-more-1.csv:38",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are having",
+     "'re having"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2853",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Can you call back later? We ___ (have) dinner.",
+   "why": "It is happening now: *am / is / are* + verb + *-ing*.",
+   "why_lv": "Tas notiek tagad: *am / is / are* + darbības vārds + *-ing*.",
+   "answers": [
+    [
+     "are having",
+     "'re having"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-drill-more-1.csv:38"
+  }
+ },
+ "drillmore1-038": {
+  "hash": "dba86d7c1f8c939a",
+  "gate_key": "present_continuous | A2.2 | gap | ___ Peter ___ (work) today? His car isn't here. | ",
+  "src": "zz-blind-drill-more-1.csv:39",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Is"
+    ],
+    [
+     "working"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2854",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ Peter ___ (work) today? His car isn't here.",
+   "why": "A question about now: *Am / Is / Are* + person + verb + *-ing*?",
+   "why_lv": "Jautājums par tagad: *Am / Is / Are* + persona + darbības vārds + *-ing*?",
+   "answers": [
+    [
+     "Is"
+    ],
+    [
+     "working"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-drill-more-1.csv:39"
+  }
+ },
+ "drillmore1-039": {
+  "hash": "32db4c69d9acfd1d",
+  "gate_key": "present_continuous | A2.2 | gap | Turn off the TV, please. Nobody ___ (watch) it. | ",
+  "src": "zz-blind-drill-more-1.csv:40",
+  "point": "pc_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "is watching",
+     "'s watching"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2855",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Turn off the TV, please. Nobody ___ (watch) it.",
+   "why": "*Nobody* + *is* + verb + *-ing*: nobody is doing it now.",
+   "why_lv": "*Nobody + is* + darbības vārds + *-ing*: neviens to tagad nedara.",
+   "answers": [
+    [
+     "is watching",
+     "'s watching"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-drill-more-1.csv:40"
+  }
+ },
+ "drillmore1-040": {
+  "hash": "c60228b6df235ea3",
+  "gate_key": "present_continuous | A2.2 | text | Make a question with Where: They are going. | ",
+  "src": "zz-blind-drill-more-1.csv:41",
+  "point": "pc_form",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Where are they going?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2856",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with Where: They are going.",
+   "why": "A question about now: *Am / Is / Are* + person + verb + *-ing*?",
+   "why_lv": "Jautājums par tagad: *Am / Is / Are* + persona + darbības vārds + *-ing*?",
+   "answers": [
+    [
+     "Where are they going?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pc_form",
+   "src": "zz-blind-drill-more-1.csv:41"
+  }
+ },
+ "drillmore1-041": {
+  "hash": "dc0592d9d05e5490",
+  "gate_key": "present_continuous | A2.2 | order | Make a question: put the words in order. | why are you laughing",
+  "src": "zz-blind-drill-more-1.csv:42",
+  "point": "pc_form",
+  "key": {
+   "kind": "order",
+   "sentence": "why are you laughing",
+   "also": []
+  },
+  "item": {
+   "id": "c-2857",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Make a question: put the words in order.",
+   "why": "A question about now: *Am / Is / Are* + person + verb + *-ing*?",
+   "why_lv": "Jautājums par tagad: *Am / Is / Are* + persona + darbības vārds + *-ing*?",
+   "sentence": "why are you laughing",
+   "answers": [
+    [
+     "why are you laughing"
+    ]
+   ],
+   "role": "check",
+   "point": "pc_form",
+   "src": "zz-blind-drill-more-1.csv:42"
+  }
+ },
+ "drillmore1-042": {
+  "hash": "0d1d025dae3b607a",
+  "gate_key": "present_continuous | A2.2 | gap | I ___ (see) the doctor at ten tomorrow. I've got an appointment. | ",
+  "src": "zz-blind-drill-more-1.csv:43",
+  "point": "fut_arr",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "am seeing",
+     "'m seeing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2858",
+   "skill": "present_continuous",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ (see) the doctor at ten tomorrow. I've got an appointment.",
+   "why": "A plan with a fixed time (*at ten tomorrow*, an appointment): the present continuous: *I'm seeing the doctor.*",
+   "why_lv": "Plāns ar noteiktu laiku (*at ten tomorrow*, pieraksts): Present Continuous: *I'm seeing the doctor.*",
+   "answers": [
+    [
+     "am seeing",
+     "'m seeing"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "fut_arr",
+   "src": "zz-blind-drill-more-1.csv:43"
+  }
+ },
+ "drillmore1-043": {
+  "hash": "6eac0d95095fd58e",
+  "gate_key": "cmp_ps_pc | A2.2 | mcq | Choose the correct option: At eight o'clock last night I ___ a film. | was watching",
+  "src": "zz-blind-drill-more-1.csv:44",
+  "point": "pastc_when",
+  "key": {
+   "kind": "mcq",
+   "correct": "was watching",
+   "wrong": [
+    "watching",
+    "was watch"
+   ]
+  },
+  "item": {
+   "id": "c-2859",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: At eight o'clock last night I ___ a film.",
+   "why": "At a time in the past, in the middle of an action: *was / were* + *-ing*.",
+   "why_lv": "Kādā brīdī pagātnē, darbības vidū: *was / were + -ing*.",
+   "correct": "was watching",
+   "wrong": [
+    "watching",
+    "was watch"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:44"
+  }
+ },
+ "drillmore1-044": {
+  "hash": "32d689dfbad84ed0",
+  "gate_key": "cmp_ps_pc | A2.2 | mcq | Choose the correct option: The film started at seven and finished at nine. At eight, we ___ it. | were watching",
+  "src": "zz-blind-drill-more-1.csv:45",
+  "point": "pastc_when",
+  "key": {
+   "kind": "mcq",
+   "correct": "were watching",
+   "wrong": [
+    "watched",
+    "are watching"
+   ]
+  },
+  "item": {
+   "id": "c-2860",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: The film started at seven and finished at nine. At eight, we ___ it.",
+   "why": "At a time in the past, in the middle of an action: *was / were* + *-ing*.",
+   "why_lv": "Kādā brīdī pagātnē, darbības vidū: *was / were + -ing*.",
+   "correct": "were watching",
+   "wrong": [
+    "watched",
+    "are watching"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:45"
+  }
+ },
+ "drillmore1-045": {
+  "hash": "0d1345a3489c80f5",
+  "gate_key": "cmp_ps_pc | A2.2 | gap | The phone ___ (ring) while I ___ (take) a shower. | ",
+  "src": "zz-blind-drill-more-1.csv:46",
+  "point": "pastc_when",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "rang"
+    ],
+    [
+     "was taking"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2861",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "The phone ___ (ring) while I ___ (take) a shower.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība tās vidū: Past Simple.",
+   "answers": [
+    [
+     "rang"
+    ],
+    [
+     "was taking"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:46"
+  }
+ },
+ "drillmore1-046": {
+  "hash": "7be2fc2b5293dd90",
+  "gate_key": "cmp_ps_pc | A2.2 | gap | I ___ (see) an old friend when I ___ (walk) through the park. | ",
+  "src": "zz-blind-drill-more-1.csv:47",
+  "point": "pastc_when",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "saw"
+    ],
+    [
+     "was walking"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2862",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ (see) an old friend when I ___ (walk) through the park.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība tās vidū: Past Simple.",
+   "answers": [
+    [
+     "saw"
+    ],
+    [
+     "was walking"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:47"
+  }
+ },
+ "drillmore1-047": {
+  "hash": "1e5595b0b88370f2",
+  "gate_key": "cmp_ps_pc | A2.2 | gap | What ___ you ___ (do) at ten o'clock yesterday morning? | ",
+  "src": "zz-blind-drill-more-1.csv:48",
+  "point": "pastc_when",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "were"
+    ],
+    [
+     "doing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2863",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "What ___ you ___ (do) at ten o'clock yesterday morning?",
+   "why": "At a time in the past, in the middle of an action: *was / were* + *-ing*.",
+   "why_lv": "Kādā brīdī pagātnē, darbības vidū: *was / were + -ing*.",
+   "answers": [
+    [
+     "were"
+    ],
+    [
+     "doing"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:48"
+  }
+ },
+ "drillmore1-048": {
+  "hash": "a70f8788a67c45a0",
+  "gate_key": "cmp_ps_pc | A2.2 | mcq | Which sentence is NOT correct? | I was cutting my finger while I made dinner.",
+  "src": "zz-blind-drill-more-1.csv:49",
+  "point": "pastc_when",
+  "key": {
+   "kind": "mcq",
+   "correct": "I was cutting my finger while I made dinner.",
+   "wrong": [
+    "I burnt my hand while I was cooking.",
+    "I broke a glass while I was washing up.",
+    "I dropped my phone while I was running."
+   ]
+  },
+  "item": {
+   "id": "c-2864",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība tās vidū: Past Simple.",
+   "correct": "I was cutting my finger while I made dinner.",
+   "wrong": [
+    "I burnt my hand while I was cooking.",
+    "I broke a glass while I was washing up.",
+    "I dropped my phone while I was running."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:49"
+  }
+ },
+ "drillmore1-049": {
+  "hash": "f63a52da52762d7f",
+  "gate_key": "cmp_ps_pc | A2.2 | text | Join the sentences with when: I was having breakfast. The postman came. | ",
+  "src": "zz-blind-drill-more-1.csv:50",
+  "point": "pastc_when",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I was having breakfast when the postman came.",
+     "When the postman came, I was having breakfast.",
+     "When the postman came I was having breakfast."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2865",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the sentences with when: I was having breakfast. The postman came.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība tās vidū: Past Simple.",
+   "answers": [
+    [
+     "I was having breakfast when the postman came.",
+     "When the postman came, I was having breakfast.",
+     "When the postman came I was having breakfast."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:50"
+  }
+ },
+ "drillmore1-050": {
+  "hash": "63f84d8b7b06e762",
+  "gate_key": "cmp_ps_pc | A2.2 | order | Put the words in order. | we were driving home when it started to snow",
+  "src": "zz-blind-drill-more-1.csv:51",
+  "point": "pastc_when",
+  "key": {
+   "kind": "order",
+   "sentence": "we were driving home when it started to snow",
+   "also": [
+    "when it started to snow we were driving home"
+   ]
+  },
+  "item": {
+   "id": "c-2866",
+   "skill": "cmp_ps_pc",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "The longer action in progress: *was / were* + *-ing*. The short action in the middle of it: the past simple.",
+   "why_lv": "Garākā darbība, kas notika: *was / were + -ing*. Īsā darbība tās vidū: Past Simple.",
+   "sentence": "we were driving home when it started to snow",
+   "answers": [
+    [
+     "we were driving home when it started to snow",
+     "when it started to snow we were driving home"
+    ]
+   ],
+   "role": "check",
+   "point": "pastc_when",
+   "src": "zz-blind-drill-more-1.csv:51"
+  }
+ },
+ "drillmore1-051": {
+  "hash": "29bb613d94c94c40",
+  "gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ my grandma last Sunday. | visited",
+  "src": "zz-blind-drill-more-1.csv:52",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "visited",
+   "wrong": [
+    "have visited",
+    "visit"
+   ]
+  },
+  "item": {
+   "id": "c-2867",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ my grandma last Sunday.",
+   "why": "A finished time (*yesterday, last week, ago, in 2020*) or *When…?*: the past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, ago, in 2020*) vai *When*…?: Past Simple.",
+   "correct": "visited",
+   "wrong": [
+    "have visited",
+    "visit"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:52"
+  }
+ },
+ "drillmore1-052": {
+  "hash": "6756f973a7d757dc",
+  "gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the correct option: ___ you ever ___ to London? | Have / been",
+  "src": "zz-blind-drill-more-1.csv:53",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "Have / been",
+   "wrong": [
+    "Did / be",
+    "Were / been"
+   ]
+  },
+  "item": {
+   "id": "c-2868",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ you ever ___ to London?",
+   "why": "*ever, never* = in your life up to now: *have / has* + the 3rd form.",
+   "why_lv": "*ever, never* = dzīvē līdz šim: *have / has* + 3. forma.",
+   "correct": "Have / been",
+   "wrong": [
+    "Did / be",
+    "Were / been"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:53"
+  }
+ },
+ "drillmore1-053": {
+  "hash": "8038de81d2102977",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | We ___ (buy) a new car two weeks ago. | ",
+  "src": "zz-blind-drill-more-1.csv:54",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "bought"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2869",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We ___ (buy) a new car two weeks ago.",
+   "why": "A finished time (*yesterday, last week, ago, in 2020*) or *When…?*: the past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, ago, in 2020*) vai *When*…?: Past Simple.",
+   "answers": [
+    [
+     "bought"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:54"
+  }
+ },
+ "drillmore1-054": {
+  "hash": "1169bc98009fc132",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | ___ you ever ___ (try) Latvian grey peas? | ",
+  "src": "zz-blind-drill-more-1.csv:55",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Have"
+    ],
+    [
+     "tried"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2870",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ you ever ___ (try) Latvian grey peas?",
+   "why": "*ever, never* = in your life up to now: *have / has* + the 3rd form.",
+   "why_lv": "*ever, never* = dzīvē līdz šim: *have / has* + 3. forma.",
+   "answers": [
+    [
+     "Have"
+    ],
+    [
+     "tried"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:55"
+  }
+ },
+ "drillmore1-055": {
+  "hash": "a3e5d912ba48372c",
+  "gate_key": "cmp_pp_ps | A2.2 | gap | When ___ you ___ (start) learning English? | ",
+  "src": "zz-blind-drill-more-1.csv:56",
+  "point": "pp_ps",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "did"
+    ],
+    [
+     "start"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2871",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "When ___ you ___ (start) learning English?",
+   "why": "A finished time (*yesterday, last week, ago, in 2020*) or *When…?*: the past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, ago, in 2020*) vai *When*…?: Past Simple.",
+   "answers": [
+    [
+     "did"
+    ],
+    [
+     "start"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:56"
+  }
+ },
+ "drillmore1-056": {
+  "hash": "fcc43e0a94205995",
+  "gate_key": "cmp_pp_ps | A2.2 | mcq | A: Have you ever been to Paris? Choose the best answer for B. | Yes, I went there in 2022.",
+  "src": "zz-blind-drill-more-1.csv:57",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "Yes, I went there in 2022.",
+   "wrong": [
+    "Yes, I have been there in 2022.",
+    "Yes, I have gone there in 2022."
+   ]
+  },
+  "item": {
+   "id": "c-2872",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "A: Have you ever been to Paris? Choose the best answer for B.",
+   "why": "*in 2022* is a finished time, so the past simple: *I went there in 2022*.",
+   "why_lv": "*in 2022* ir pabeigts laiks, tātad Past Simple: *I went there in 2022.*",
+   "correct": "Yes, I went there in 2022.",
+   "wrong": [
+    "Yes, I have been there in 2022.",
+    "Yes, I have gone there in 2022."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:57"
+  }
+ },
+ "drillmore1-057": {
+  "hash": "8306d291ed01951d",
+  "gate_key": "cmp_pp_ps | A2.2 | mcq | Choose the correct option: Oh no! I ___ my keys. Now I can't open the door. | have lost",
+  "src": "zz-blind-drill-more-1.csv:58",
+  "point": "pp_ps",
+  "key": {
+   "kind": "mcq",
+   "correct": "have lost",
+   "wrong": [
+    "have lose",
+    "am losing"
+   ]
+  },
+  "item": {
+   "id": "c-2873",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Oh no! I ___ my keys. Now I can't open the door.",
+   "why": "The result is important now (I can't open the door): *I have lost my keys.*",
+   "why_lv": "Rezultāts ir svarīgs tagad (nevaru atvērt durvis): *I have lost my keys.*",
+   "correct": "have lost",
+   "wrong": [
+    "have lose",
+    "am losing"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:58"
+  }
+ },
+ "drillmore1-058": {
+  "hash": "45b73559d183ee8a",
+  "gate_key": "cmp_pp_ps | A2.2 | text | Correct the mistake: I have seen this film last year. | ",
+  "src": "zz-blind-drill-more-1.csv:59",
+  "point": "pp_ps",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I saw this film last year.",
+     "Last year I saw this film."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2874",
+   "skill": "cmp_pp_ps",
+   "level": "A2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: I have seen this film last year.",
+   "why": "A finished time (*yesterday, last week, ago, in 2020*) or *When…?*: the past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, ago, in 2020*) vai *When*…?: Past Simple.",
+   "answers": [
+    [
+     "I saw this film last year.",
+     "Last year I saw this film."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pp_ps",
+   "src": "zz-blind-drill-more-1.csv:59"
+  }
+ }
+}

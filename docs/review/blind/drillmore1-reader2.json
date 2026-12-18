@@ -1,0 +1,524 @@
+[
+ {
+  "id": "drillmore1-001",
+  "answer": "I'm visiting",
+  "other_correct": "",
+  "wrong_options_that_fit": "I'll visit (weak: ticket already bought)",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-002",
+  "answer": "I'm seeing",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-003",
+  "answer": "are flying / 're flying",
+  "other_correct": "are going to fly; will be flying",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-004",
+  "answer": "has never flown",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-005",
+  "answer": "have never seen",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-006",
+  "answer": "has never eaten",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-007",
+  "answer": "have never written",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-008",
+  "answer": "taught",
+  "other_correct": "was teaching (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-009",
+  "answer": "lived",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-010",
+  "answer": "have had",
+  "other_correct": "'ve had",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-011",
+  "answer": "have known",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-012",
+  "answer": "I have known my neighbour since we were children.",
+  "other_correct": "I've known; I have been knowing is wrong",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-013",
+  "answer": "My sister will be able to drive next year.",
+  "other_correct": "My sister is going to be able to drive next year.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Instruction does not say how to fix; 'can drive next year' also a fix",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-014",
+  "answer": "will be able to",
+  "other_correct": "can",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Instruction (can) is ambiguous: 'can' alone is also correct, so the answer is not unique",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-015",
+  "answer": "When you finish the course, you'll be able to read English books.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-016",
+  "answer": "had been making",
+  "other_correct": "",
+  "wrong_options_that_fit": "was making (weak: nobody was there)",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-017",
+  "answer": "had been playing",
+  "other_correct": "were playing (weak with 'for hours')",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-018",
+  "answer": "had been crying",
+  "other_correct": "had cried; was crying",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Answers 'was crying' and 'had cried' also fit the context",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-019",
+  "answer": "had been standing",
+  "other_correct": "had stood; were standing (weak)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-020",
+  "answer": "When the manager arrived, the customer had been waiting for forty minutes and was very angry.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-021",
+  "answer": "had drunk",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-022",
+  "answer": "had already started",
+  "other_correct": "'d already started",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-023",
+  "answer": "She had been studying all night so she was very tired.",
+  "other_correct": "She was very tired so she had been studying all night (grammatical but illogical)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Cards allow a second, illogical order; 'so' is ambiguous",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-024",
+  "answer": "works",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-025",
+  "answer": "have",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-026",
+  "answer": "play",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-027",
+  "answer": "goes",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-028",
+  "answer": "live",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-029",
+  "answer": "goes",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-030",
+  "answer": "My parents watches the news every evening.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-031",
+  "answer": "My brother play the guitar.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-032",
+  "answer": "My parents cook dinner every day.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-033",
+  "answer": "likes",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-034",
+  "answer": "smokes",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-035",
+  "answer": "is sleeping",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-036",
+  "answer": "We are wait for the bus.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-037",
+  "answer": "are having / 're having",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-038",
+  "answer": "Is / working",
+  "other_correct": "Does / work",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-039",
+  "answer": "is watching",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-040",
+  "answer": "Where are they going?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-041",
+  "answer": "Why are you laughing?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-042",
+  "answer": "am seeing / 'm seeing",
+  "other_correct": "am going to see",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-043",
+  "answer": "was watching",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-044",
+  "answer": "were watching",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-045",
+  "answer": "rang / was taking",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-046",
+  "answer": "saw / was walking",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-047",
+  "answer": "were / doing",
+  "other_correct": "did / do",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'did ... do' also correct, so the answer is not unique",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-048",
+  "answer": "I was cutting my finger while I made dinner.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-049",
+  "answer": "I was having breakfast when the postman came.",
+  "other_correct": "When I was having breakfast, the postman came.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-050",
+  "answer": "It started to snow when we were driving home.",
+  "other_correct": "We were driving home when it started to snow.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-051",
+  "answer": "visited",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-052",
+  "answer": "Have / been",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-053",
+  "answer": "bought",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-054",
+  "answer": "Have / tried",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-055",
+  "answer": "did / start",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-056",
+  "answer": "Yes, I went there in 2022.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-057",
+  "answer": "have lost",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "drillmore1-058",
+  "answer": "I saw this film last year.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

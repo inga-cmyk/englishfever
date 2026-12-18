@@ -20214,5 +20214,261 @@
 "aux_verbs | A2.1 | mcq | Choose the correct option: A: How do you do? B: ___ | How do you do? Nice to meet you.": [
 "q_wh",
 "read"
+],
+"future | B1.1 | mcq | Choose the correct option: A: Can you help me move on Saturday? B: Sorry, I can't. ___ my parents in Liepāja. I've already bought the train ticket. | I'm visiting": [
+"fut_arr",
+"read"
+],
+"future | B1.1 | mcq | Choose the correct option: A: Shall we go for a walk after work? B: I'd love to, but ___ the dentist at half past five. | I'm seeing": [
+"fut_arr",
+"read"
+],
+"future | B1.1 | gap | We can't come to your party on Friday. We ___ (fly) to Spain that morning. The flight is at seven. | ": [
+"fut_arr",
+"read"
+],
+"cmp_pp_ps | B1.1 | mcq | Choose the correct option: My dad loves boats, but he ___ on a plane. He's afraid of flying. | has never flown": [
+"v3",
+"read"
+],
+"cmp_pp_ps | B1.1 | mcq | Choose the correct option: I ___ snow! In my country it's always warm. | have never seen": [
+"v3",
+"read"
+],
+"cmp_pp_ps | B1.1 | gap | Anna ___ (never / eat) sushi. She wants to try it tonight. | ": [
+"v3",
+"read"
+],
+"cmp_pp_ps | B1.1 | gap | I ___ (never / write) a poem, but I'd like to try one day. | ": [
+"v3",
+"read"
+],
+"cmp_pp_ps | B1.1 | gap | My aunt ___ (teach) at our school from 2010 to 2016. Now she is retired. | ": [
+"pp_ps_now",
+"read"
+],
+"cmp_pp_ps | B1.1 | mcq | Choose the correct option: We ___ in a flat in the city centre for five years. Then we moved to a house in the country. | lived": [
+"pp_ps_now",
+"read"
+],
+"cmp_pp_ps | B1.1 | gap | We ___ (have) our dog since 2020. He's part of the family. | ": [
+"pp_for_since",
+"read"
+],
+"cmp_pp_ps | B1.1 | mcq | Choose the correct option: Tom and I ___ each other for twenty years, and we still meet every week. | have known": [
+"pp_for_since",
+"read"
+],
+"cmp_pp_ps | B1.1 | text | Correct the mistake: I know my neighbour since we were children. | ": [
+"pp_for_since",
+"read"
+],
+"modal_verbs | B1.1 | text | Correct the mistake: My sister will can drive next year. | ": [
+"be_able",
+"read"
+],
+"modal_verbs | B1.1 | gap | The doctor says I ___ (can) play football again in two weeks. | ": [
+"be_able",
+"read"
+],
+"modal_verbs | B1.1 | mcq | Which sentence is correct? | When you finish the course, you'll be able to read English books.": [
+"be_able",
+"read"
+],
+"narrative_b2 | B2.1 | mcq | Choose the correct option: When I came home, the kitchen smelled of smoke, but nobody was there. My son ___ pancakes. | had been making": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.1 | mcq | Choose the correct option: The children's faces were red when they came in. They ___ in the snow for hours. | had been playing": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.1 | gap | Her eyes were red when I saw her. She ___ (cry). | ": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.1 | gap | By the time the taxi came, we ___ (stand) in the rain for half an hour. | ": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.1 | text | Correct the mistake: When the manager arrived, the customer was waiting for forty minutes and was very angry. | ": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.1 | mcq | Choose the correct option: By lunchtime, Ben ___ three cups of coffee, so he felt a bit nervous. | had drunk": [
+"pastpc_vs",
+"read"
+],
+"narrative_b2 | B2.1 | gap | When we got to the cinema, the film ___ (already / start), so we missed the beginning. | ": [
+"pastpc_vs",
+"read"
+],
+"narrative_b2 | B2.1 | order | Put the words in order. | she had been studying all night so she was very tired": [
+"pastpc_vs",
+"read"
+],
+"agreement | A2.1 | gap | Complete with the correct form of the verb: My father ___ (work) in a bank. | ": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | gap | Complete with the correct form of the verb: Lisa and her husband ___ (have) two cats. | ": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | gap | Complete with the correct form of the verb: My cousins ___ (play) basketball on Saturdays. | ": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | gap | Complete with the correct form of the verb: Our teacher ___ (go) to work by bike. | ": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | mcq | Choose the correct option: My grandparents ___ in a small village. | live": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | mcq | Choose the correct option: My sister ___ to school by bus. | goes": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | mcq | Which sentence is NOT correct? | My parents watches the news every evening.": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | mcq | Which sentence is NOT correct? | My brother play the guitar.": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | text | Rewrite with My parents: My mother cooks dinner every day. | ": [
+"agr_basic",
+"read"
+],
+"agreement | A2.1 | mcq | Choose the correct option: Everybody in my family ___ pizza. | likes": [
+"indef_sing",
+"read"
+],
+"agreement | A2.1 | gap | Complete with the correct form of the verb: Nobody in our office ___ (smoke). | ": [
+"indef_sing",
+"read"
+],
+"present_continuous | A2.2 | mcq | Choose the correct option: Shh! The baby ___. | is sleeping": [
+"pc_form",
+"read"
+],
+"present_continuous | A2.2 | mcq | Which sentence is NOT correct? | We are wait for the bus.": [
+"pc_form",
+"read"
+],
+"present_continuous | A2.2 | gap | Can you call back later? We ___ (have) dinner. | ": [
+"pc_form",
+"read"
+],
+"present_continuous | A2.2 | gap | ___ Peter ___ (work) today? His car isn't here. | ": [
+"pc_form",
+"read"
+],
+"present_continuous | A2.2 | gap | Turn off the TV, please. Nobody ___ (watch) it. | ": [
+"pc_form",
+"read"
+],
+"present_continuous | A2.2 | text | Make a question with Where: They are going. | ": [
+"pc_form",
+"read"
+],
+"present_continuous | A2.2 | order | Make a question: put the words in order. | why are you laughing": [
+"pc_form",
+"read"
+],
+"present_continuous | A2.2 | gap | I ___ (see) the doctor at ten tomorrow. I've got an appointment. | ": [
+"fut_arr",
+"read"
+],
+"cmp_ps_pc | A2.2 | mcq | Choose the correct option: At eight o'clock last night I ___ a film. | was watching": [
+"pastc_when",
+"read"
+],
+"cmp_ps_pc | A2.2 | mcq | Choose the correct option: The film started at seven and finished at nine. At eight, we ___ it. | were watching": [
+"pastc_when",
+"read"
+],
+"cmp_ps_pc | A2.2 | gap | The phone ___ (ring) while I ___ (take) a shower. | ": [
+"pastc_when",
+"read"
+],
+"cmp_ps_pc | A2.2 | gap | I ___ (see) an old friend when I ___ (walk) through the park. | ": [
+"pastc_when",
+"read"
+],
+"cmp_ps_pc | A2.2 | gap | What ___ you ___ (do) at ten o'clock yesterday morning? | ": [
+"pastc_when",
+"read"
+],
+"cmp_ps_pc | A2.2 | mcq | Which sentence is NOT correct? | I was cutting my finger while I made dinner.": [
+"pastc_when",
+"read"
+],
+"cmp_ps_pc | A2.2 | text | Join the sentences with when: I was having breakfast. The postman came. | ": [
+"pastc_when",
+"read"
+],
+"cmp_ps_pc | A2.2 | order | Put the words in order. | we were driving home when it started to snow": [
+"pastc_when",
+"read"
+],
+"cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ my grandma last Sunday. | visited": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | mcq | Choose the correct option: ___ you ever ___ to London? | Have / been": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | gap | We ___ (buy) a new car two weeks ago. | ": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | gap | ___ you ever ___ (try) Latvian grey peas? | ": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | gap | When ___ you ___ (start) learning English? | ": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | mcq | A: Have you ever been to Paris? Choose the best answer for B. | Yes, I went there in 2022.": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | mcq | Choose the correct option: Oh no! I ___ my keys. Now I can't open the door. | have lost": [
+"pp_ps",
+"read"
+],
+"cmp_pp_ps | A2.2 | text | Correct the mistake: I have seen this film last year. | ": [
+"pp_ps",
+"read"
+],
+"modal_verbs | B1.1 | mcq | Choose the correct option: The doctor says I ___ play football again in two weeks. | 'll be able to": [
+"be_able",
+"read"
+],
+"narrative_b2 | B2.1 | mcq | Choose the correct option: When I came home, the kitchen smelled of smoke, but nobody was there. My son ___ pancakes and then gone out with his friends. | had been making": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.1 | gap | When I saw Kate, she was smiling, but her eyes were red. She ___ (cry). | ": [
+"pastpc",
+"read"
+],
+"agreement | A2.1 | gap | Complete with the correct form of the verb: Nobody in our office ___ (smoke) these days. | ": [
+"indef_sing",
+"read"
+],
+"present_continuous | A2.2 | gap | ___ Peter ___ (work) right now? His car isn't here. | ": [
+"pc_form",
+"read"
+],
+"cmp_ps_pc | A2.2 | mcq | Choose the correct option: I called you at ten yesterday, but you didn't answer. What ___? | were you doing": [
+"pastc_when",
+"read"
 ]
 }

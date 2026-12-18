@@ -94,6 +94,15 @@ agr_basic,A2.1,agreement,A2.1,use,gap,read,,a2-mistakes-1.csv:50,agreement | A2.
 agr_basic,A2.1,agreement,A2.1,use,gap,read,,a2-mistakes-1.csv:54,agreement | A2.1 | gap | Complete with the correct form of *be* or *do*: My brother and I ___ twins. | 
 agr_basic,A2.1,agreement,A2.1,use,text,read,,a2-mistakes-1.csv:57,agreement | A2.1 | text | Rewrite with My friends: My friend lives in Riga. | 
 agr_basic,A2.1,agreement,A2.1,check,order,read,,a2-mistakes-1.csv:58,agreement | A2.1 | order | Put the words in order. | my parents live in a small village
+agr_basic,A2.1,agreement,A2.1,use,gap,read,,drill-more-1.csv:25,agreement | A2.1 | gap | Complete with the correct form of the verb: My father ___ (work) in a bank. | 
+agr_basic,A2.1,agreement,A2.1,use,gap,read,,drill-more-1.csv:26,agreement | A2.1 | gap | Complete with the correct form of the verb: Lisa and her husband ___ (have) two cats. | 
+agr_basic,A2.1,agreement,A2.1,use,gap,read,,drill-more-1.csv:27,agreement | A2.1 | gap | Complete with the correct form of the verb: My cousins ___ (play) basketball on Saturdays. | 
+agr_basic,A2.1,agreement,A2.1,use,gap,read,,drill-more-1.csv:28,agreement | A2.1 | gap | Complete with the correct form of the verb: Our teacher ___ (go) to work by bike. | 
+agr_basic,A2.1,agreement,A2.1,check,mcq,read,,drill-more-1.csv:29,agreement | A2.1 | mcq | Choose the correct option: My grandparents ___ in a small village. | live
+agr_basic,A2.1,agreement,A2.1,check,mcq,read,,drill-more-1.csv:30,agreement | A2.1 | mcq | Choose the correct option: My sister ___ to school by bus. | goes
+agr_basic,A2.1,agreement,A2.1,check,mcq,read,,drill-more-1.csv:31,agreement | A2.1 | mcq | Which sentence is NOT correct? | My parents watches the news every evening.
+agr_basic,A2.1,agreement,A2.1,check,mcq,read,,drill-more-1.csv:32,agreement | A2.1 | mcq | Which sentence is NOT correct? | My brother play the guitar.
+agr_basic,A2.1,agreement,A2.1,use,text,read,,drill-more-1.csv:33,agreement | A2.1 | text | Rewrite with My parents: My mother cooks dinner every day. | 
 agr_basic,A2.1,agreement,A2.1,check,mcq,read,,more-1.csv:2,agreement | A2.1 | mcq | Choose the correct option: My brother ___ in Oslo. | lives
 agr_basic,A2.1,agreement,A2.1,check,mcq,read,,more-1.csv:3,agreement | A2.1 | mcq | Choose the correct option: My parents ___ a small shop. | have
 agr_basic,A2.1,agreement,A2.1,use,gap,read,,more-1.csv:8,agreement | A2.1 | gap | My grandmother ___ TV every evening. (watch) | 
@@ -377,6 +386,13 @@ pc_form,A2.1,present_continuous,A2.2,learn,match,read,,a2-extras-1.csv:34,"prese
 pc_form,A2.1,present_continuous,A2.2,use,text,read,,a2-extras-1.csv:37,present_continuous | A2.2 | text | Make a question with What: He is cooking. | 
 pc_form,A2.1,present_continuous,A2.2,check,mcq,read,,a2-relabelled-1.csv:2,present_continuous | A2.2 | mcq | Please be quiet. I ___ to concentrate. | am trying
 pc_form,A2.1,present_continuous,A2.2,use,text,read,,a2-relabelled-1.csv:3,present_continuous | A2.2 | text | Make a question with Why: He is shouting. | 
+pc_form,A2.1,present_continuous,A2.2,check,mcq,read,,drill-more-1.csv:36,present_continuous | A2.2 | mcq | Choose the correct option: Shh! The baby ___. | is sleeping
+pc_form,A2.1,present_continuous,A2.2,check,mcq,read,,drill-more-1.csv:37,present_continuous | A2.2 | mcq | Which sentence is NOT correct? | We are wait for the bus.
+pc_form,A2.1,present_continuous,A2.2,use,gap,read,,drill-more-1.csv:38,present_continuous | A2.2 | gap | Can you call back later? We ___ (have) dinner. | 
+pc_form,A2.1,present_continuous,A2.2,use,gap,read,,drill-more-1.csv:39,present_continuous | A2.2 | gap | ___ Peter ___ (work) right now? His car isn't here. | 
+pc_form,A2.1,present_continuous,A2.2,use,gap,read,,drill-more-1.csv:40,"present_continuous | A2.2 | gap | Turn off the TV, please. Nobody ___ (watch) it. | "
+pc_form,A2.1,present_continuous,A2.2,use,text,read,,drill-more-1.csv:41,present_continuous | A2.2 | text | Make a question with Where: They are going. | 
+pc_form,A2.1,present_continuous,A2.2,check,order,read,,drill-more-1.csv:42,present_continuous | A2.2 | order | Make a question: put the words in order. | why are you laughing
 pc_form,A2.1,present_continuous,B1.1,check,mcq,read,pc-B11-1a,built-in,present_continuous | B1.1 | mcq | Please be quiet. I ___ to concentrate. | am trying
 pc_form,A2.1,present_continuous,B1.1,use,text,read,pc-B11-3b,built-in,present_continuous | B1.1 | text | Make a question with Why: He is shouting. | 
 pc_form,A2.1,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:41,present_continuous | B1.1 | order | Put the words in order. | i'm sorry but the manager is talking to a client at the moment
@@ -1188,6 +1204,7 @@ fut_arr,A2.2,future,A2.2,use,gap,read,,a2-big-1.csv:119,future | A2.2 | gap | We
 fut_arr,A2.2,future,A2.2,use,gap,read,,a2-extras-1.csv:83,future | A2.2 | gap | We ___ our grandparents on Saturday. We have bought the tickets. (visit) | 
 fut_arr,A2.2,future,A2.2,learn,mcq,read,,a2-extras-1.csv:85,future | A2.2 | mcq | Which sentence is an arrangement with a time? | I'm meeting Jack at six.
 fut_arr,A2.2,future,A2.2,use,text,read,,correct-mistake-1.csv:24,"future | A2.2 | text | Correct the mistake: I meet a client at nine tomorrow, so I can't take the kids to school. | "
+fut_arr,A2.2,present_continuous,A2.2,use,gap,read,,drill-more-1.csv:43,present_continuous | A2.2 | gap | I ___ (see) the doctor at ten tomorrow. I've got an appointment. | 
 fut_arr,A2.2,future,B1.1,learn,mcq,read,fu-B11-2a-r4,built-in,future | B1.1 | mcq | Which sentence is an arrangement (fixed time and place in your diary)? | I'm seeing the dentist at 3 pm on Friday.
 fut_arr,A2.2,future,B1.1,check,mcq,read,fu-B11-5a-r5,built-in,"future | B1.1 | mcq | 'Are you free this evening?' 'Sorry, ___ Anna at 6. We booked a table yesterday.' | I'm meeting"
 fut_arr,A2.2,present_continuous,B1.1,check,order,read,,b1-tenses-1.csv:50,present_continuous | B1.1 | order | Put the words in order. | we are flying to rome on friday so i'm packing tonight
@@ -1198,6 +1215,9 @@ fut_arr,A2.2,present_continuous,B1.1,check,mcq,read,,b1-tenses-1.csv:70,"present
 fut_arr,A2.2,present_continuous,B1.1,learn,mcq,read,,b1-tenses-1.csv:77,present_continuous | B1.1 | mcq | Which sentence is a fixed arrangement? | I'm seeing my dentist at four tomorrow.
 fut_arr,A2.2,future,B1.1,check,order,read,,b1-tenses-2.csv:106,future | B1.1 | order | Put the words in order. | we're meeting at the station at six so don't be late
 fut_arr,A2.2,future,B1.1,check,gap,read,,b1-tenses-2.csv:117,future | B1.1 | gap | We ___ in Rome next week; the tickets are booked. | 
+fut_arr,A2.2,future,B1.1,check,mcq,read,,drill-more-1.csv:2,"future | B1.1 | mcq | Choose the correct option: A: Can you help me move on Saturday? B: Sorry, I can't. ___ my parents in Liepāja. I've already bought the train ticket. | I'm visiting"
+fut_arr,A2.2,future,B1.1,check,mcq,read,,drill-more-1.csv:3,"future | B1.1 | mcq | Choose the correct option: A: Shall we go for a walk after work? B: I'd love to, but ___ the dentist at half past five. | I'm seeing"
+fut_arr,A2.2,future,B1.1,use,gap,read,,drill-more-1.csv:4,future | B1.1 | gap | We can't come to your party on Friday. We ___ (fly) to Spain that morning. The flight is at seven. | 
 fut_arr,A2.2,future,B1.2,check,mcq,read,,b1-tenses-2.csv:134,"future | B1.2 | mcq | Choose the correct option: We ___ some friends for dinner this Saturday. We've arranged it, so I need to go shopping. | are having"
 fut_time_clause,A2.2,future,A2.2,use,gap,read,,a2-relabelled-1.csv:11,future | A2.2 | gap | I'll call you when I ___ home. (get) | 
 fut_time_clause,A2.2,time_clauses,A2.2,check,mcq,read,,conjunctions-1.csv:35,conj_linkers | A2.2 | mcq | Choose the correct option: I'll call you as soon as I ___ home. | get
@@ -1291,6 +1311,8 @@ indef_neg,A2.2,indefinite_pronouns,B1.1,use,text,read,,b1-new-5.csv:169,indefini
 indef_neg,A2.2,indefinite_pronouns,B1.1,use,text,read,,b1-new-5.csv:170,indefinite_pronouns | B1.1 | text | Correct the mistake: I don't know nobody in this city. | 
 indef_neg,A2.2,indefinite_pronouns,B1.1,learn,match,read,,b1-new-5.csv:174,indefinite_pronouns | B1.1 | match | Match each beginning with its ending. | I didn't see = anyone there. ; There was = nobody there. ; Is there = anything to eat? ; She said = nothing to us.
 indef_sing,A2.2,agreement,A2.1,check,mcq,read,,a2-mistakes-1.csv:33,agreement | A2.1 | mcq | Choose the correct option: Everybody ___ the answer. | knows
+indef_sing,A2.2,agreement,A2.1,check,mcq,read,,drill-more-1.csv:34,agreement | A2.1 | mcq | Choose the correct option: Everybody in my family ___ pizza. | likes
+indef_sing,A2.2,agreement,A2.1,use,gap,read,,drill-more-1.csv:35,agreement | A2.1 | gap | Complete with the correct form of the verb: Nobody in our office ___ (smoke) these days. | 
 indef_sing,A2.2,agreement,A2.1,check,mcq,read,,more-1.csv:4,agreement | A2.1 | mcq | Choose the correct option: Everybody in my class ___ English. | speaks
 indef_sing,A2.2,agreement,A2.2,check,mcq,read,,a2-mistakes-1.csv:35,agreement | A2.2 | mcq | Choose the correct option: Nobody ___ my name here. | knows
 indef_sing,A2.2,agreement,A2.2,check,gap,read,,a2-mistakes-1.csv:43,agreement | A2.2 | gap | Everyone in my family ___ coffee. | 
@@ -1670,6 +1692,14 @@ pastc_when,A2.2,cmp_ps_pc,A2.2,use,gap,read,,compare-past-1.csv:10,cmp_ps_pc | A
 pastc_when,A2.2,cmp_ps_pc,A2.2,check,order,read,,compare-past-1.csv:15,cmp_ps_pc | A2.2 | order | Put the words in order. | she was reading when i arrived
 pastc_when,A2.2,past_continuous,A2.2,check,gap,read,,contrast-1.csv:5,past_continuous | A2.2 | gap | I ___ my leg while I ___. | 
 pastc_when,A2.2,past_continuous,A2.2,use,text,read,,contrast-1.csv:6,past_continuous | A2.2 | text | Join with when: She was reading. The lights went out. | 
+pastc_when,A2.2,cmp_ps_pc,A2.2,check,mcq,read,,drill-more-1.csv:44,cmp_ps_pc | A2.2 | mcq | Choose the correct option: At eight o'clock last night I ___ a film. | was watching
+pastc_when,A2.2,cmp_ps_pc,A2.2,check,mcq,read,,drill-more-1.csv:45,"cmp_ps_pc | A2.2 | mcq | Choose the correct option: The film started at seven and finished at nine. At eight, we ___ it. | were watching"
+pastc_when,A2.2,cmp_ps_pc,A2.2,use,gap,read,,drill-more-1.csv:46,cmp_ps_pc | A2.2 | gap | The phone ___ (ring) while I ___ (take) a shower. | 
+pastc_when,A2.2,cmp_ps_pc,A2.2,use,gap,read,,drill-more-1.csv:47,cmp_ps_pc | A2.2 | gap | I ___ (see) an old friend when I ___ (walk) through the park. | 
+pastc_when,A2.2,cmp_ps_pc,A2.2,check,mcq,read,,drill-more-1.csv:48,"cmp_ps_pc | A2.2 | mcq | Choose the correct option: I called you at ten yesterday, but you didn't answer. What ___? | were you doing"
+pastc_when,A2.2,cmp_ps_pc,A2.2,check,mcq,read,,drill-more-1.csv:49,cmp_ps_pc | A2.2 | mcq | Which sentence is NOT correct? | I was cutting my finger while I made dinner.
+pastc_when,A2.2,cmp_ps_pc,A2.2,use,text,read,,drill-more-1.csv:50,cmp_ps_pc | A2.2 | text | Join the sentences with when: I was having breakfast. The postman came. | 
+pastc_when,A2.2,cmp_ps_pc,A2.2,check,order,read,,drill-more-1.csv:51,cmp_ps_pc | A2.2 | order | Put the words in order. | we were driving home when it started to snow
 pastc_when,A2.2,cmp_ps_pc,A2.2,check,order,read,,twins-2.csv:37,cmp_ps_pc | A2.2 | order | Put the words in order. | it was snowing when we arrived
 pastc_when,A2.2,cmp_ps_pc,A2.2,use,gap,read,,twins-2.csv:39,cmp_ps_pc | A2.2 | gap | Complete the sentence: I ___ my ankle while I ___ tennis yesterday. (hurt / play) | 
 pastc_when,A2.2,past_continuous,B1.1,check,mcq,read,pac-B11-1a-r4,built-in,past_continuous | B1.1 | mcq | Choose the correct option: I ___ along the street when I saw an old friend. | was walking
@@ -1798,6 +1828,9 @@ pp_for_since,A2.2,present_perfect,B1.1,check,mcq,read,,b1-tenses-2.csv:30,presen
 pp_for_since,A2.2,present_perfect,B1.1,check,mcq,read,,b1-upgrades-1.csv:19,"present_perfect | B1.1 | mcq | Choose the correct option: I ___ in this flat for six years, and I still love the view from the balcony. | have lived"
 pp_for_since,A2.2,cmp_pp_ps,B1.1,learn,gap,read,,compare-past-1.csv:24,cmp_pp_ps | B1.1 | gap | I ___ here since 2010. I still work here. (work) | 
 pp_for_since,A2.2,cmp_pp_ps,B1.1,use,gap,read,,compare-past-1.csv:28,"cmp_pp_ps | B1.1 | gap | I ___ Anna since primary school, and we are still friends. (know) | "
+pp_for_since,A2.2,cmp_pp_ps,B1.1,use,gap,read,,drill-more-1.csv:11,cmp_pp_ps | B1.1 | gap | We ___ (have) our dog since 2020. He's part of the family. | 
+pp_for_since,A2.2,cmp_pp_ps,B1.1,check,mcq,read,,drill-more-1.csv:12,"cmp_pp_ps | B1.1 | mcq | Choose the correct option: Tom and I ___ each other for twenty years, and we still meet every week. | have known"
+pp_for_since,A2.2,cmp_pp_ps,B1.1,use,text,read,,drill-more-1.csv:13,cmp_pp_ps | B1.1 | text | Correct the mistake: I know my neighbour since we were children. | 
 pp_for_since,A2.2,cmp_pp_ps,B1.1,learn,gap,read,,learn-drag-4.csv:7,"cmp_pp_ps | B1.1 | gap | We ___ ___ this car since 2018, and it still runs perfectly. | "
 pp_for_since,A2.2,cmp_pp_ps,B1.1,learn,gap,read,,learn-drag-4.csv:9,cmp_pp_ps | B1.1 | gap | I ___ here since 2010. I still work here. | 
 pp_for_since,A2.2,aux_verbs,B1.1,check,mcq,read,,twins-2.csv:32,aux_verbs | B1.1 | mcq | Choose the correct option: How long ___ you owned this laptop? | have
@@ -1855,6 +1888,14 @@ pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,compare-past-1.csv:29,"cmp_pp_ps | A2.2 
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:12,present_perfect | A2.2 | mcq | Which sentence is correct? | I saw that film last week.
 pp_ps,A2.2,present_perfect,A2.2,check,mcq,read,,contrast-1.csv:13,present_perfect | A2.2 | mcq | Which sentence does not say when? | I've lost my keys again.
 pp_ps,A2.2,present_perfect,A2.2,use,text,read,,contrast-1.csv:15,present_perfect | A2.2 | text | Correct the mistake: I have finished the report yesterday. | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,drill-more-1.csv:52,cmp_pp_ps | A2.2 | mcq | Choose the correct option: I ___ my grandma last Sunday. | visited
+pp_ps,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,drill-more-1.csv:53,cmp_pp_ps | A2.2 | mcq | Choose the correct option: ___ you ever ___ to London? | Have / been
+pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,drill-more-1.csv:54,cmp_pp_ps | A2.2 | gap | We ___ (buy) a new car two weeks ago. | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,drill-more-1.csv:55,cmp_pp_ps | A2.2 | gap | ___ you ever ___ (try) Latvian grey peas? | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,use,gap,read,,drill-more-1.csv:56,cmp_pp_ps | A2.2 | gap | When ___ you ___ (start) learning English? | 
+pp_ps,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,drill-more-1.csv:57,"cmp_pp_ps | A2.2 | mcq | A: Have you ever been to Paris? Choose the best answer for B. | Yes, I went there in 2022."
+pp_ps,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,drill-more-1.csv:58,cmp_pp_ps | A2.2 | mcq | Choose the correct option: Oh no! I ___ my keys. Now I can't open the door. | have lost
+pp_ps,A2.2,cmp_pp_ps,A2.2,use,text,read,,drill-more-1.csv:59,cmp_pp_ps | A2.2 | text | Correct the mistake: I have seen this film last year. | 
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,pp-B11-4a-r2,built-in,present_perfect | B1.1 | mcq | Which sentence is NOT correct? | We have visited Rome in 2019.
 pp_ps,A2.2,present_perfect,B1.1,check,mcq,read,,b1-tenses-2.csv:31,present_perfect | B1.1 | mcq | Choose the correct option: They moved to Rome three years ___ . | ago
 pp_ps,A2.2,cmp_pp_ps,B1.1,use,gap,read,,cmp-more-1.csv:29,"cmp_pp_ps | B1.1 | gap | We ___ (move) here in 2019, and we ___ (live) here since then. | "
@@ -2197,6 +2238,10 @@ v3,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,compare-past-1.csv:17,cmp_pp_ps | A2.2 | 
 v3,A2.2,cmp_pp_ps,A2.2,check,mcq,read,,twins-2.csv:47,cmp_pp_ps | A2.2 | mcq | Choose the correct option: Sara isn't here. She ___ to a meeting. | has gone
 v3,A2.2,past_simple_passive,B1.1,check,mcq,read,pasp-B11-4a-r2,built-in,past_simple_passive | B1.1 | mcq | Which sentence is NOT correct? | She was gave a prize at school.
 v3,A2.2,cmp_pp_ps,B1.1,check,mcq,read,,compare-past-1.csv:19,cmp_pp_ps | B1.1 | mcq | Choose the correct option: I ___ a horse. Never in my life. | have never ridden
+v3,A2.2,cmp_pp_ps,B1.1,check,mcq,read,,drill-more-1.csv:5,"cmp_pp_ps | B1.1 | mcq | Choose the correct option: My dad loves boats, but he ___ on a plane. He's afraid of flying. | has never flown"
+v3,A2.2,cmp_pp_ps,B1.1,check,mcq,read,,drill-more-1.csv:6,cmp_pp_ps | B1.1 | mcq | Choose the correct option: I ___ snow! In my country it's always warm. | have never seen
+v3,A2.2,cmp_pp_ps,B1.1,use,gap,read,,drill-more-1.csv:7,cmp_pp_ps | B1.1 | gap | Anna ___ (never / eat) sushi. She wants to try it tonight. | 
+v3,A2.2,cmp_pp_ps,B1.1,use,gap,read,,drill-more-1.csv:8,"cmp_pp_ps | B1.1 | gap | I ___ (never / write) a poem, but I'd like to try one day. | "
 v3,A2.2,cmp_pp_ps,B1.1,check,mcq,read,,twins-2.csv:43,cmp_pp_ps | B1.1 | mcq | Choose the correct option: I ___ a marathon. Never in my life. | have never run
 v3,A2.2,present_simple_passive,B1.2,check,mcq,read,psp-B12-4a,built-in,present_simple_passive | B1.2 | mcq | Which sentence is NOT correct? | The email is send every week.
 v3,A2.2,past_simple_passive,B1.2,check,mcq,read,pasp-B12-4a-r2,built-in,past_simple_passive | B1.2 | mcq | Which sentence is NOT correct? | The invoice was send on Monday.
@@ -2367,6 +2412,9 @@ be_able,B1.1,more_modals,B1.1,check,gap,read,,b1-new-4.csv:11,more_modals | B1.1
 be_able,B1.1,more_modals,B1.1,check,gap,read,,b1-new-4.csv:12,more_modals | B1.1 | gap | She will ___ to help us next week. | 
 be_able,B1.1,more_modals,B1.1,check,mcq,read,,b1-new-4.csv:26,more_modals | B1.1 | mcq | Choose the correct option: Next week I ___ help you. | will be able to
 be_able,B1.1,more_modals,B1.1,check,mcq,read,,b1-new-4.csv:27,more_modals | B1.1 | mcq | Which sentence is correct? | I haven't been able to sleep.
+be_able,B1.1,modal_verbs,B1.1,use,text,read,,drill-more-1.csv:14,modal_verbs | B1.1 | text | Correct the mistake: My sister will can drive next year. | 
+be_able,B1.1,modal_verbs,B1.1,check,mcq,read,,drill-more-1.csv:15,modal_verbs | B1.1 | mcq | Choose the correct option: The doctor says I ___ play football again in two weeks. | 'll be able to
+be_able,B1.1,modal_verbs,B1.1,check,mcq,read,,drill-more-1.csv:16,"modal_verbs | B1.1 | mcq | Which sentence is correct? | When you finish the course, you'll be able to read English books."
 be_able,B1.1,modal_verbs,B1.1,use,text,read,,more-1.csv:145,modal_verbs | B1.1 | text | Correct the mistake: I will can help you tomorrow. | 
 be_able,B1.1,modal_verbs,B1.1,use,text,read,,twins-1.csv:5,modal_verbs | B1.1 | text | Correct the sentence. Keep *will*: We will can visit you next summer. | 
 be_able,B1.1,more_modals,B1.2,check,order,read,,b1-new-4.csv:8,more_modals | B1.2 | order | Put the words in order. | i haven't been able to reach her all day
@@ -2958,6 +3006,8 @@ pp_ps_now,B1.1,cmp_pp_ps,B1.1,use,gap,read,,compare-past-1.csv:26,"cmp_pp_ps | B
 B: How ___ you ___ that? (do) | "
 pp_ps_now,B1.1,cmp_pp_ps,B1.1,use,gap,read,,compare-past-1.csv:30,cmp_pp_ps | B1.1 | gap | It ___ this week. Everything is very dry. (not / rain) | 
 pp_ps_now,B1.1,present_perfect,B1.1,learn,match,read,,contrast-1.csv:16,present_perfect | B1.1 | match | Match each sentence with its meaning. | I have lived here for ten years. = I still live here. ; I lived here for ten years. = I don't live here now. ; I have never lived in a big city. = Not at any time in my life.
+pp_ps_now,B1.1,cmp_pp_ps,B1.1,use,gap,read,,drill-more-1.csv:9,cmp_pp_ps | B1.1 | gap | My aunt ___ (teach) at our school from 2010 to 2016. Now she is retired. | 
+pp_ps_now,B1.1,cmp_pp_ps,B1.1,check,mcq,read,,drill-more-1.csv:10,cmp_pp_ps | B1.1 | mcq | Choose the correct option: We ___ in a flat in the city centre for five years. Then we moved to a house in the country. | lived
 pp_ps_now,B1.1,cmp_pp_ps,B1.1,learn,gap,read,,learn-drag-4.csv:8,cmp_pp_ps | B1.1 | gap | I ___ there from 2010 to 2014. Now I work in Riga. | 
 pp_ps_now,B1.1,cmp_pp_ps,B1.1,use,gap,read,,twins-2.csv:44,cmp_pp_ps | B1.1 | gap | I ___ that office from 2018 to 2021. Now I work elsewhere. (manage) | 
 ppc_form,B1.1,present_perfect_continuous,B1.1,check,mcq,read,ppc-B11-1a-r5,built-in,present_perfect_continuous | B1.1 | mcq | Choose the correct option: I'm tired and I'm still at my desk. I ___ all day. | have been working
@@ -4274,6 +4324,11 @@ pastpc,B2.1,narrative_b2,B2.1,use,gap,read,,compare-past-1.csv:51,narrative_b2 |
 pastpc,B2.1,narrative_b2,B2.1,use,gap,read,,compare-past-1.csv:53,narrative_b2 | B2.1 | gap | James was out of breath when he came in. He ___. (run) | 
 pastpc,B2.1,narrative_b2,B2.1,use,gap,read,,compare-past-1.csv:58,"narrative_b2 | B2.1 | gap | When I first met her, she ___ in Madrid very long, but she already knew the city well. (not / live) | "
 pastpc,B2.1,narrative_b2,B2.1,check,order,read,,compare-past-1.csv:60,narrative_b2 | B2.1 | order | Put the words in order. | we had been driving for hours when the car broke down
+pastpc,B2.1,narrative_b2,B2.1,check,mcq,read,,drill-more-1.csv:17,"narrative_b2 | B2.1 | mcq | Choose the correct option: When I came home, the kitchen smelled of smoke, but nobody was there. My son ___ pancakes and then gone out with his friends. | had been making"
+pastpc,B2.1,narrative_b2,B2.1,check,mcq,read,,drill-more-1.csv:18,narrative_b2 | B2.1 | mcq | Choose the correct option: The children's faces were red when they came in. They ___ in the snow for hours. | had been playing
+pastpc,B2.1,narrative_b2,B2.1,use,gap,read,,drill-more-1.csv:19,"narrative_b2 | B2.1 | gap | When I saw Kate, she was smiling, but her eyes were red. She ___ (cry). | "
+pastpc,B2.1,narrative_b2,B2.1,use,gap,read,,drill-more-1.csv:20,"narrative_b2 | B2.1 | gap | By the time the taxi came, we ___ (stand) in the rain for half an hour. | "
+pastpc,B2.1,narrative_b2,B2.1,use,text,read,,drill-more-1.csv:21,"narrative_b2 | B2.1 | text | Correct the mistake: When the manager arrived, the customer was waiting for forty minutes and was very angry. | "
 pastpc,B2.1,narrative_b2,B2.1,check,order,read,,twins-2.csv:40,narrative_b2 | B2.1 | order | Put the words in order. | we had been hiking for hours when the storm began
 pastpc,B2.1,narrative_b2,B2.1,check,mcq,read,,twins-2.csv:41,narrative_b2 | B2.1 | mcq | Choose the correct option: The floor was wet. Water ___ from a pipe all night. | had been leaking
 pastpc,B2.1,narrative_b2,B2.1,use,gap,read,,typical-b2c1-1.csv:12,"narrative_b2 | B2.1 | gap | When I finally got through, I ___ on hold for forty minutes. (wait) | "
@@ -4287,6 +4342,9 @@ pastpc,B2.1,narrative_b2,B2.2,check,order,read,,twins-2.csv:48,narrative_b2 | B2
 pastpc,B2.1,narrative_b2,B2.2,use,text,rule (new or changed task),,twins-2.csv:49,narrative_b2 | B2.2 | text | Correct the sentence. Keep *had*: The house had been belonging to my grandparents for decades before we bought it. | 
 pastpc,B2.1,narrative_b2,B2.2,use,gap,read,,typical-b2c1-1.csv:22,"narrative_b2 | B2.2 | gap | She was smiling when I saw her, but her eyes were red because she ___ . (cry) | "
 pastpc_vs,B2.1,narrative_b2,B2.1,use,gap,read,,compare-past-1.csv:52,narrative_b2 | B2.1 | gap | The shop was busy yesterday. By eleven o'clock Mark ___ forty customers. (serve) | 
+pastpc_vs,B2.1,narrative_b2,B2.1,check,mcq,read,,drill-more-1.csv:22,"narrative_b2 | B2.1 | mcq | Choose the correct option: By lunchtime, Ben ___ three cups of coffee, so he felt a bit nervous. | had drunk"
+pastpc_vs,B2.1,narrative_b2,B2.1,use,gap,read,,drill-more-1.csv:23,"narrative_b2 | B2.1 | gap | When we got to the cinema, the film ___ (already / start), so we missed the beginning. | "
+pastpc_vs,B2.1,narrative_b2,B2.1,check,order,read,,drill-more-1.csv:24,narrative_b2 | B2.1 | order | Put the words in order. | she had been studying all night so she was very tired
 pastpc_vs,B2.1,narrative_b2,B2.1,use,gap,read,,twins-2.csv:42,"narrative_b2 | B2.1 | gap | By the time the bell rang, Eva ___ all ten questions, so she left early. (answer) | "
 pastpc_vs,B2.1,narrative_b2,B2.2,use,gap,read,,compare-past-1.csv:56,"narrative_b2 | B2.2 | gap | When I looked outside, it ___ any more, but the roads were still wet. (not / snow) | "
 purpose_b2,B2.1,conj_clauses,B1.1,check,order,read,,conjunctions-1.csv:84,conj_clauses | B1.1 | order | Put the words in order. | we left early in order to avoid the traffic

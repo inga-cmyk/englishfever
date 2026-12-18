@@ -157,8 +157,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 36,
-    "use": 19,
+    "check": 39,
+    "use": 23,
     "learn": 4
    },
    "task_levels": [
@@ -876,8 +876,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 37,
-    "use": 23,
+    "check": 42,
+    "use": 26,
     "learn": 3
    },
    "task_levels": [
@@ -980,8 +980,8 @@
    ],
    "card": "no",
    "tasks": {
-    "check": 15,
-    "use": 7,
+    "check": 17,
+    "use": 9,
     "learn": 1
    },
    "task_levels": [
@@ -1162,8 +1162,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 15,
-    "use": 10,
+    "check": 16,
+    "use": 12,
     "learn": 4
    },
    "task_levels": [
@@ -1199,8 +1199,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 15,
-    "use": 16,
+    "check": 19,
+    "use": 20,
     "learn": 4
    },
    "task_levels": [
@@ -1234,8 +1234,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 8,
-    "use": 5,
+    "check": 9,
+    "use": 6,
     "learn": 2
    },
    "task_levels": [
@@ -1597,8 +1597,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 10,
-    "use": 8,
+    "check": 12,
+    "use": 11,
     "learn": 0
    },
    "task_levels": [
@@ -1634,8 +1634,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 0,
-    "use": 3,
+    "check": 2,
+    "use": 4,
     "learn": 0
    },
    "task_levels": [
@@ -1845,8 +1845,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 8,
-    "use": 8,
+    "check": 10,
+    "use": 10,
     "learn": 4
    },
    "task_levels": [
@@ -2471,8 +2471,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 6,
-    "use": 6,
+    "check": 8,
+    "use": 7,
     "learn": 0
    },
    "task_levels": [
@@ -5880,8 +5880,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 10,
-    "use": 10,
+    "check": 14,
+    "use": 15,
     "learn": 1
    },
    "task_levels": [
@@ -6383,8 +6383,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 12,
-    "use": 3,
+    "check": 13,
+    "use": 4,
     "learn": 0
    },
    "task_levels": [

@@ -259,7 +259,6 @@ Izglītojamais, kurš pēc kartes ir gatavs šim punktam, saņemtu grūtākus te
 | `about_to` | Be about to, be due to, be to | B2.1 | 1 | 1 | 1 | future |
 | `c3_modal` | Third conditional with could have, might have | B2.1 | 2 | 0 | 3 | cond_third |
 | `rv_that` | Reporting verbs + that: admit, explain, complain, claim, warn somebody that | B2.1 | 2 | 0 | 1 | rep_verbs |
-| `pastpc_vs` | Had been doing, was doing or had done? | B2.1 | 0 | 3 | 0 | narrative_b2 |
 | `neednt_have` | Didn't need to or needn't have | B2.1 | 3 | 0 | 2 | more_modals |
 | `rel_which_all` | , which = the whole idea before it | B2.1 | 1 | 2 | 0 | relative_clauses |
 | `rel_prep` | Prepositions in relative clauses: the man I was talking to / to whom | B2.1 | 2 | 1 | 0 | relative_clauses |
@@ -268,6 +267,7 @@ Izglītojamais, kurš pēc kartes ir gatavs šim punktam, saņemtu grūtākus te
 | `rv_obj_to` | Reporting verbs + person + to: advise, warn, remind, invite, encourage, persuade | B2.1 | 2 | 3 | 2 | rep_verbs |
 | `in_case` | In case | B2.1 | 3 | 2 | 0 | conj_b2 |
 | `contrast_b2` | Whereas, while, nevertheless, yet, even so | B2.1 | 5 | 0 | 1 | conj_b2 |
+| `pastpc_vs` | Had been doing, was doing or had done? | B2.1 | 2 | 4 | 0 | narrative_b2 |
 | `caus_get` | Get something done; something bad that happened: had my bag stolen | B2.1 | 4 | 3 | 0 | causative |
 | `its_time_past` | It's (high / about) time + subject + past | B2.1 | 4 | 3 | 0 | unreal_time |
 | `wish_past` | I wish / if only + had done: regret about the past | B2.1 | 5 | 3 | 0 | cond_advanced |
@@ -373,12 +373,12 @@ Kartē ir 424 kontrasta pāri (A2.1 līdz C1.2). Izvēles uzdevums šeit nozīm�
 
 Tādu ir 88: 72 līmeņos A2 līdz B2 un 16, kuros ir C1 punkts. A2 līdz B2 pāri:
 
-- **A2.1:** `be_pres` ↔ `ps_negq` · `obj_pron` ↔ `poss_adj` · `vp_like_ing` ↔ `would_like` · `poss_adj` ↔ `poss_s` · `be_pres` ↔ `have_got` · `be_pres` ↔ `q_yesno` · `be_pres` ↔ `ps_form`
-- **A2.2:** `requests` ↔ `would_like` · `vp_like_ing` ↔ `what_like` · `poss_adj` ↔ `poss_pron` · `most_of` ↔ `sup`
-- **B1.1:** `obj_pron` ↔ `reflexive` · `during_while` ↔ `for_since_from` · `too_to` ↔ `vp_adj_to` · `for_since_from` ↔ `pp_for_since` · `so_neither` ↔ `tag_basic`
-- **B1.2:** `adv_extreme` ↔ `quite_rather` · `pp_just` ↔ `still_yet` · `all_both` ↔ `both_and` · `all_both` ↔ `each_every` · `link_adj` ↔ `senses_like` · `would_like` ↔ `would_rather` · `all_both` ↔ `no_none` · `adv_position` ↔ `word_order` · `quite_rather` ↔ `so_such_basic` · `adv_degree` ↔ `quite_rather` · `ought_to` ↔ `should` · `q_negative` ↔ `tag_basic` · `both_and` ↔ `so_neither` · `fut_cont` ↔ `will_form` · `its_time` ↔ `ought_to` · `no_longer` ↔ `still_yet`
-- **B2.1:** `its_time` ↔ `its_time_past` · `have_aux` ↔ `have_got` · `part_reduced` ↔ `rel_subj` · `vp_obj_ing` ↔ `vp_obj_to` · `compound_adj_num` ↔ `poss_time` · `vp_meaning` ↔ `vp_need_help` · `compound_nouns` ↔ `poss_s` · `deduction` ↔ `deduction_past` · `vp_make_let` ↔ `vp_see_do` · `caus_get` ↔ `get_b2` · `pas_inf_ing` ↔ `vp_to` · `deduction` ↔ `likely_bound` · `pas_report` ↔ `rep_backshift` · `must_have_to` ↔ `supposed_to` · `dep_verb` ↔ `noun_prep` · `pas_inf_ing` ↔ `vp_ing` · `cmp_as` ↔ `like_as` · `there_it` ↔ `there_it_prep` · `deduction` ↔ `modals_cont` · `like_as` ↔ `senses_like` · `reciprocal` ↔ `reflexive` · `fut_cont` ↔ `fut_perf` · `pas_other` ↔ `pas_perf` · `pas_cont` ↔ `pas_other` · `get_b2` ↔ `vp_make_let` · `deduction` ↔ `should_expect` · `deduction_past` ↔ `should_have` · `cmp_modify` ↔ `cmp_modify_b2` · `pas_two_obj` ↔ `two_obj` · `eding` ↔ `part_reduced` · `likely_bound` ↔ `should_expect`
-- **B2.2:** `ellipsis` ↔ `one_ones` · `ellipsis` ↔ `vp_reduced` · `pas_inf_ing` ↔ `vp_complex` · `cleft` ↔ `rel_what` · `aux_uses` ↔ `ellipsis` · `part_adv` ↔ `part_reduced` · `distancing` ↔ `pas_report` · `fut_perf` ↔ `fut_perf_cont` · `c_inv` ↔ `neg_inversion`
+- **A2.1:** `be_pres` ↔ `ps_form` · `be_pres` ↔ `have_got` · `obj_pron` ↔ `poss_adj` · `be_pres` ↔ `ps_negq` · `vp_like_ing` ↔ `would_like` · `be_pres` ↔ `q_yesno` · `poss_adj` ↔ `poss_s`
+- **A2.2:** `requests` ↔ `would_like` · `most_of` ↔ `sup` · `poss_adj` ↔ `poss_pron` · `vp_like_ing` ↔ `what_like`
+- **B1.1:** `obj_pron` ↔ `reflexive` · `during_while` ↔ `for_since_from` · `for_since_from` ↔ `pp_for_since` · `too_to` ↔ `vp_adj_to` · `so_neither` ↔ `tag_basic`
+- **B1.2:** `all_both` ↔ `no_none` · `link_adj` ↔ `senses_like` · `adv_extreme` ↔ `quite_rather` · `adv_position` ↔ `word_order` · `its_time` ↔ `ought_to` · `q_negative` ↔ `tag_basic` · `pp_just` ↔ `still_yet` · `would_like` ↔ `would_rather` · `no_longer` ↔ `still_yet` · `quite_rather` ↔ `so_such_basic` · `ought_to` ↔ `should` · `all_both` ↔ `each_every` · `fut_cont` ↔ `will_form` · `all_both` ↔ `both_and` · `adv_degree` ↔ `quite_rather` · `both_and` ↔ `so_neither`
+- **B2.1:** `deduction` ↔ `deduction_past` · `dep_verb` ↔ `noun_prep` · `there_it` ↔ `there_it_prep` · `pas_cont` ↔ `pas_other` · `pas_inf_ing` ↔ `vp_ing` · `vp_meaning` ↔ `vp_need_help` · `cmp_as` ↔ `like_as` · `likely_bound` ↔ `should_expect` · `part_reduced` ↔ `rel_subj` · `caus_get` ↔ `get_b2` · `like_as` ↔ `senses_like` · `vp_make_let` ↔ `vp_see_do` · `deduction` ↔ `modals_cont` · `pas_inf_ing` ↔ `vp_to` · `pas_other` ↔ `pas_perf` · `must_have_to` ↔ `supposed_to` · `its_time` ↔ `its_time_past` · `deduction` ↔ `likely_bound` · `pas_two_obj` ↔ `two_obj` · `get_b2` ↔ `vp_make_let` · `fut_cont` ↔ `fut_perf` · `compound_nouns` ↔ `poss_s` · `have_aux` ↔ `have_got` · `eding` ↔ `part_reduced` · `cmp_modify` ↔ `cmp_modify_b2` · `deduction_past` ↔ `should_have` · `pas_report` ↔ `rep_backshift` · `reciprocal` ↔ `reflexive` · `compound_adj_num` ↔ `poss_time` · `vp_obj_ing` ↔ `vp_obj_to` · `deduction` ↔ `should_expect`
+- **B2.2:** `part_adv` ↔ `part_reduced` · `ellipsis` ↔ `one_ones` · `c_inv` ↔ `neg_inversion` · `cleft` ↔ `rel_what` · `aux_uses` ↔ `ellipsis` · `pas_inf_ing` ↔ `vp_complex` · `distancing` ↔ `pas_report` · `ellipsis` ↔ `vp_reduced` · `fut_perf` ↔ `fut_perf_cont`
 
 ### 4.2. Galvenie formu pāri: cik izvēles uzdevumu ir tagad
 
@@ -386,16 +386,16 @@ Saskaitīti izvēles uzdevumi (*mcq*) nosauktajās tēmās, kuros pareizā atbil
 
 | Formu pāris | Tēmas, kurās skaitīts | Izvēles uzdevumi | Vērtējums |
 |---|---|---|---|
-| present simple / present continuous | present_simple, present_continuous | 17 | ir |
-| present perfect / past simple | present_perfect, cmp_pp_ps, past_simple | 32 | ir |
-| past continuous / past simple | past_continuous, cmp_ps_pc, narrative | 22 | ir |
+| present simple / present continuous | present_simple, present_continuous | 19 | ir |
+| present perfect / past simple | present_perfect, cmp_pp_ps, past_simple | 36 | ir |
+| past continuous / past simple | past_continuous, cmp_ps_pc, narrative | 24 | ir |
 | past perfect / past simple | past_perfect, narrative | 8 | ir |
 | present perfect simple / continuous | present_perfect_continuous, present_perfect | 9 | ir |
 | for / since | present_perfect, present_perfect_continuous | 5 | ir |
 | will / going to | future | 11 | ir |
 | going to / present continuous (arrangement) | future | 6 | ir |
 | mustn't / don't have to | modal_verbs | 5 | ir |
-| could / was able to, managed to | more_modals, modal_verbs | 8 | ir |
+| could / was able to, managed to | more_modals, modal_verbs | 10 | ir |
 | must be / can't be, might be | more_modals | 0 | nav |
 | first / second conditional (will / would) | cond_first, cond_second | 16 | ir |
 | second / third conditional (would / would have) | cond_second, cond_third, cond_mixed | 27 | ir |

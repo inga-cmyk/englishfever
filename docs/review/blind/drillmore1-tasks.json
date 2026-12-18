@@ -1,0 +1,538 @@
+[
+ {
+  "id": "drillmore1-001",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: A: Can you help me move on Saturday? B: Sorry, I can't. ___ my parents in Liepāja. I've already bought the train ticket.",
+  "options": [
+   "I visit",
+   "I'll visit",
+   "I'm visiting"
+  ]
+ },
+ {
+  "id": "drillmore1-002",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: A: Shall we go for a walk after work? B: I'd love to, but ___ the dentist at half past five.",
+  "options": [
+   "I see",
+   "I'm seeing",
+   "I'll see"
+  ]
+ },
+ {
+  "id": "drillmore1-003",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "We can't come to your party on Friday. We ___ (fly) to Spain that morning. The flight is at seven.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-004",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: My dad loves boats, but he ___ on a plane. He's afraid of flying.",
+  "options": [
+   "has never flew",
+   "has never flied",
+   "has never flown"
+  ]
+ },
+ {
+  "id": "drillmore1-005",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ___ snow! In my country it's always warm.",
+  "options": [
+   "have never seen",
+   "have never seed",
+   "have never saw"
+  ]
+ },
+ {
+  "id": "drillmore1-006",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Anna ___ (never / eat) sushi. She wants to try it tonight.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-007",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ (never / write) a poem, but I'd like to try one day.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-008",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "My aunt ___ (teach) at our school from 2010 to 2016. Now she is retired.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-009",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: We ___ in a flat in the city centre for five years. Then we moved to a house in the country.",
+  "options": [
+   "lived",
+   "have lived",
+   "have been living"
+  ]
+ },
+ {
+  "id": "drillmore1-010",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "We ___ (have) our dog since 2020. He's part of the family.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-011",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Tom and I ___ each other for twenty years, and we still meet every week.",
+  "options": [
+   "know",
+   "have known",
+   "knew"
+  ]
+ },
+ {
+  "id": "drillmore1-012",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: I know my neighbour since we were children.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1-013",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: My sister will can drive next year.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1-014",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "The doctor says I ___ (can) play football again in two weeks.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-015",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is correct?",
+  "options": [
+   "When you finish the course, you'll could read English books.",
+   "When you finish the course, you'll be able to read English books.",
+   "When you finish the course, you'll can read English books."
+  ]
+ },
+ {
+  "id": "drillmore1-016",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: When I came home, the kitchen smelled of smoke, but nobody was there. My son ___ pancakes.",
+  "options": [
+   "has been making",
+   "had been making",
+   "was making"
+  ]
+ },
+ {
+  "id": "drillmore1-017",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The children's faces were red when they came in. They ___ in the snow for hours.",
+  "options": [
+   "have been playing",
+   "had been playing",
+   "were playing"
+  ]
+ },
+ {
+  "id": "drillmore1-018",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Her eyes were red when I saw her. She ___ (cry).",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-019",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "By the time the taxi came, we ___ (stand) in the rain for half an hour.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-020",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: When the manager arrived, the customer was waiting for forty minutes and was very angry.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1-021",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: By lunchtime, Ben ___ three cups of coffee, so he felt a bit nervous.",
+  "options": [
+   "had drunk",
+   "had been drinking",
+   "was drinking"
+  ]
+ },
+ {
+  "id": "drillmore1-022",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "When we got to the cinema, the film ___ (already / start), so we missed the beginning.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-023",
+  "level": "B2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "tired",
+   "had",
+   "very",
+   "studying",
+   "so",
+   "been",
+   "all",
+   "was",
+   "she",
+   "she",
+   "night"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "drillmore1-024",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with the correct form of the verb: My father ___ (work) in a bank.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-025",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with the correct form of the verb: Lisa and her husband ___ (have) two cats.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-026",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with the correct form of the verb: My cousins ___ (play) basketball on Saturdays.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-027",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with the correct form of the verb: Our teacher ___ (go) to work by bike.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-028",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: My grandparents ___ in a small village.",
+  "options": [
+   "lives",
+   "living",
+   "live"
+  ]
+ },
+ {
+  "id": "drillmore1-029",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: My sister ___ to school by bus.",
+  "options": [
+   "go",
+   "going",
+   "goes"
+  ]
+ },
+ {
+  "id": "drillmore1-030",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "My parents drink coffee every morning.",
+   "My parents work in Riga.",
+   "My parents speak English.",
+   "My parents watches the news every evening."
+  ]
+ },
+ {
+  "id": "drillmore1-031",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "My brother works in a shop.",
+   "My brother likes music.",
+   "My brother lives in Riga.",
+   "My brother play the guitar."
+  ]
+ },
+ {
+  "id": "drillmore1-032",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Rewrite with My parents: My mother cooks dinner every day.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1-033",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Everybody in my family ___ pizza.",
+  "options": [
+   "likes",
+   "liking",
+   "like"
+  ]
+ },
+ {
+  "id": "drillmore1-034",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with the correct form of the verb: Nobody in our office ___ (smoke).",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-035",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Shh! The baby ___.",
+  "options": [
+   "is sleep",
+   "is sleeping",
+   "sleeping"
+  ]
+ },
+ {
+  "id": "drillmore1-036",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "We are looking at the timetable.",
+   "We are standing at the bus stop.",
+   "We are waiting for a taxi.",
+   "We are wait for the bus."
+  ]
+ },
+ {
+  "id": "drillmore1-037",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Can you call back later? We ___ (have) dinner.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-038",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "___ Peter ___ (work) today? His car isn't here.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-039",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Turn off the TV, please. Nobody ___ (watch) it.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-040",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Make a question with Where: They are going.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1-041",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Make a question: put the words in order.",
+  "word_cards": [
+   "are",
+   "why",
+   "laughing",
+   "you"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "drillmore1-042",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "I ___ (see) the doctor at ten tomorrow. I've got an appointment.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-043",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: At eight o'clock last night I ___ a film.",
+  "options": [
+   "was watching",
+   "watching",
+   "was watch"
+  ]
+ },
+ {
+  "id": "drillmore1-044",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The film started at seven and finished at nine. At eight, we ___ it.",
+  "options": [
+   "watched",
+   "were watching",
+   "are watching"
+  ]
+ },
+ {
+  "id": "drillmore1-045",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "The phone ___ (ring) while I ___ (take) a shower.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-046",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "I ___ (see) an old friend when I ___ (walk) through the park.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-047",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "What ___ you ___ (do) at ten o'clock yesterday morning?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-048",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I burnt my hand while I was cooking.",
+   "I dropped my phone while I was running.",
+   "I broke a glass while I was washing up.",
+   "I was cutting my finger while I made dinner."
+  ]
+ },
+ {
+  "id": "drillmore1-049",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Join the sentences with when: I was having breakfast. The postman came.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1-050",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "when",
+   "we",
+   "driving",
+   "to",
+   "home",
+   "started",
+   "it",
+   "were",
+   "snow"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "drillmore1-051",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ___ my grandma last Sunday.",
+  "options": [
+   "visited",
+   "have visited",
+   "visit"
+  ]
+ },
+ {
+  "id": "drillmore1-052",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ you ever ___ to London?",
+  "options": [
+   "Have / been",
+   "Were / been",
+   "Did / be"
+  ]
+ },
+ {
+  "id": "drillmore1-053",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "We ___ (buy) a new car two weeks ago.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-054",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "___ you ever ___ (try) Latvian grey peas?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-055",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "When ___ you ___ (start) learning English?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1-056",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "A: Have you ever been to Paris? Choose the best answer for B.",
+  "options": [
+   "Yes, I have been there in 2022.",
+   "Yes, I went there in 2022.",
+   "Yes, I have gone there in 2022."
+  ]
+ },
+ {
+  "id": "drillmore1-057",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Oh no! I ___ my keys. Now I can't open the door.",
+  "options": [
+   "have lost",
+   "am losing",
+   "have lose"
+  ]
+ },
+ {
+  "id": "drillmore1-058",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: I have seen this film last year.",
+  "note": "the learner types a whole sentence"
+ }
+]

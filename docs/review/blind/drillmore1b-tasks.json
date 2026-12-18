@@ -1,0 +1,193 @@
+[
+ {
+  "id": "drillmore1b-001",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: A: Can you help me move on Saturday? B: Sorry, I can't. ___ my parents in Liepāja. I've already bought the train ticket.",
+  "options": [
+   "I visit",
+   "I'll visit",
+   "I'm visiting"
+  ]
+ },
+ {
+  "id": "drillmore1b-002",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "We can't come to your party on Friday. We ___ (fly) to Spain that morning. The flight is at seven.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-003",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Anna ___ (never / eat) sushi. She wants to try it tonight.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-004",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "I ___ (never / write) a poem, but I'd like to try one day.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-005",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "My aunt ___ (teach) at our school from 2010 to 2016. Now she is retired.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-006",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: I know my neighbour since we were children.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1b-007",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: My sister will can drive next year.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1b-008",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The doctor says I ___ play football again in two weeks.",
+  "options": [
+   "'ll can",
+   "'ll be able to",
+   "'ll could"
+  ]
+ },
+ {
+  "id": "drillmore1b-009",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: When I came home, the kitchen smelled of smoke, but nobody was there. My son ___ pancakes and then gone out with his friends.",
+  "options": [
+   "was making",
+   "has been making",
+   "had been making"
+  ]
+ },
+ {
+  "id": "drillmore1b-010",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "When I saw Kate, she was smiling, but her eyes were red. She ___ (cry).",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-011",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "By the time the taxi came, we ___ (stand) in the rain for half an hour.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-012",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: By lunchtime, Ben ___ three cups of coffee, so he felt a bit nervous.",
+  "options": [
+   "had drunk",
+   "was drinking",
+   "had been drinking"
+  ]
+ },
+ {
+  "id": "drillmore1b-013",
+  "level": "B2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "been",
+   "so",
+   "she",
+   "had",
+   "very",
+   "studying",
+   "was",
+   "night",
+   "she",
+   "all",
+   "tired"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "drillmore1b-014",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with the correct form of the verb: Nobody in our office ___ (smoke) these days.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-015",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Can you call back later? We ___ (have) dinner.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-016",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "___ Peter ___ (work) right now? His car isn't here.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-017",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "Turn off the TV, please. Nobody ___ (watch) it.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-018",
+  "level": "A2.2",
+  "kind": "gap",
+  "instruction_and_task": "I ___ (see) the doctor at ten tomorrow. I've got an appointment.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "drillmore1b-019",
+  "level": "A2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I called you at ten yesterday, but you didn't answer. What ___?",
+  "options": [
+   "were you doing",
+   "you were doing",
+   "was you doing"
+  ]
+ },
+ {
+  "id": "drillmore1b-020",
+  "level": "A2.2",
+  "kind": "text",
+  "instruction_and_task": "Join the sentences with when: I was having breakfast. The postman came.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "drillmore1b-021",
+  "level": "A2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "to",
+   "were",
+   "snow",
+   "driving",
+   "when",
+   "started",
+   "home",
+   "we",
+   "it"
+  ],
+  "note": "the learner puts all the cards in order"
+ }
+]

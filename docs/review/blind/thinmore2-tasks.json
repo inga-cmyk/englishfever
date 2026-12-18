@@ -1,0 +1,614 @@
+[
+ {
+  "id": "thinmore2-001",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The shop was closed, so we didn't buy a present. If it had been open, we ___ one.",
+  "options": [
+   "would buy",
+   "had bought",
+   "would have bought"
+  ]
+ },
+ {
+  "id": "thinmore2-002",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I didn't know you were in hospital. If I ___, I would have visited you.",
+  "options": [
+   "would have known",
+   "had known",
+   "knew"
+  ]
+ },
+ {
+  "id": "thinmore2-003",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "If she had checked the time, she wouldn't have been late.",
+   "If she would have taken a taxi, she wouldn't have been late.",
+   "If she had left earlier, she wouldn't have been late.",
+   "If the bus had come on time, she wouldn't have been late."
+  ]
+ },
+ {
+  "id": "thinmore2-004",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "We didn't take an umbrella, so we got wet. If we ___ (take) one, we ___ (not / get) wet.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-005",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Tom failed the test last week. He ___ (not / fail) if he ___ (read) the questions more carefully.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-006",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Write one sentence with if: The alarm didn't ring, so I overslept.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-007",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: If you had asked me, I ___ you. I had a free afternoon.",
+  "options": [
+   "could have helped",
+   "could have help",
+   "could helped"
+  ]
+ },
+ {
+  "id": "thinmore2-008",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "If the weather had been better, we ___ (might / go) to the beach.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-009",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I don't speak Spanish. If I ___ Spanish, I would apply for the job in Madrid.",
+  "options": [
+   "spoke",
+   "would speak",
+   "speak"
+  ]
+ },
+ {
+  "id": "thinmore2-010",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "If I had a bike, I would cycle to work.",
+   "If I worked from home, I wouldn't need a car.",
+   "If I had more time, I would cook every day.",
+   "If I would live closer, I would walk to work."
+  ]
+ },
+ {
+  "id": "thinmore2-011",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Our flat is very small. If we ___ (have) a bigger flat, we ___ (invite) more friends.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-012",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "I sleep badly, so I drink a lot of coffee. I ___ (not / drink) so much coffee if I ___ (sleep) better.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-013",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Write one sentence with if: My phone is old, so I can't use the new app.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-014",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Your friend has a bad toothache. You say: If I ___ you, I'd see a dentist today.",
+  "options": [
+   "would be",
+   "were",
+   "am"
+  ]
+ },
+ {
+  "id": "thinmore2-015",
+  "level": "B2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "you",
+   "the",
+   "if",
+   "contract",
+   "were",
+   "sign",
+   "wouldn't",
+   "I",
+   "I"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore2-016",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I missed the last train, so I'm still at the station. If I had caught it, I ___ at home now.",
+  "options": [
+   "would be",
+   "had been",
+   "would have been"
+  ]
+ },
+ {
+  "id": "thinmore2-017",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: She didn't go to university, so she isn't a nurse now. If she ___ to university, she would be a nurse.",
+  "options": [
+   "had gone",
+   "would go",
+   "went"
+  ]
+ },
+ {
+  "id": "thinmore2-018",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "If I had learned to drive, I would have a car now.",
+   "If I had found a job, I would have a car now.",
+   "If I had passed my driving test, I would drive to work now.",
+   "If I would have saved money, I would have a car now."
+  ]
+ },
+ {
+  "id": "thinmore2-019",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "I lost my glasses yesterday. If I ___ (not / lose) them, I ___ (can) read this menu now.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-020",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "We went to bed very late, and now we are tired. We ___ (not / be) so tired now if we ___ (go) to bed earlier.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-021",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Write one sentence with if: I ate too much at lunch, so I feel sick now.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-022",
+  "level": "B2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "eating",
+   "if",
+   "had",
+   "we",
+   "table",
+   "a",
+   "would",
+   "be",
+   "now",
+   "booked",
+   "we"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore2-023",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "'If I had taken the job in Oslo, I would live there now.' What does it mean?",
+  "options": [
+   "I may still take the job and move to Oslo.",
+   "I took the job, and now I live in Oslo.",
+   "I didn't take the job, and I don't live in Oslo."
+  ]
+ },
+ {
+  "id": "thinmore2-024",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "'I can't come to the meeting.' Which sentence reports it?",
+  "options": [
+   "Anna said she couldn't come to the meeting.",
+   "Anna said me she couldn't come to the meeting.",
+   "Anna said she can't came to the meeting."
+  ]
+ },
+ {
+  "id": "thinmore2-025",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "'We're moving to Tallinn.' Which sentence reports it?",
+  "options": [
+   "They said us they were moving to Tallinn.",
+   "They told us they were moving to Tallinn.",
+   "They told us they are moved to Tallinn."
+  ]
+ },
+ {
+  "id": "thinmore2-026",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "'I'll call you later.' → Mark promised he ___ (call) me later.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-027",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "'I've lost my passport.' → Eva told the police she ___ (lose) her passport.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-028",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "'The train is delayed.' → The announcer said the train ___ (be) delayed.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-029",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Report it. Start with *My neighbour said*: 'I don't like loud music.'",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-030",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "The manager told the team that sales were up.",
+   "The manager told me that I could leave at four.",
+   "The manager said that the meeting was cancelled.",
+   "The manager said us that the office would close early."
+  ]
+ },
+ {
+  "id": "thinmore2-031",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with *said* or *told*: Lisa ___ me that she was tired.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-032",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "'Where do you work?' Which sentence reports it?",
+  "options": [
+   "He asked me where do I work.",
+   "He asked me where I worked.",
+   "He asked me where did I work."
+  ]
+ },
+ {
+  "id": "thinmore2-033",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "'Are you hungry?' Which sentence reports it?",
+  "options": [
+   "My mum asked if I was hungry.",
+   "My mum asked was I hungry.",
+   "My mum asked that I was hungry."
+  ]
+ },
+ {
+  "id": "thinmore2-034",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Report the question. Start with *The doctor asked me*: 'How long have you had this pain?'",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-035",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Report it: 'Did you enjoy the film?' → Kate asked me ___ I had enjoyed the film.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-036",
+  "level": "B2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "going",
+   "where",
+   "asked",
+   "I",
+   "officer",
+   "the",
+   "was",
+   "me"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore2-037",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "'Please don't park here.' Which sentence reports it?",
+  "options": [
+   "The guard asked us to not parking there.",
+   "The guard asked us don't park there.",
+   "The guard asked us not to park there."
+  ]
+ },
+ {
+  "id": "thinmore2-038",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Report it: 'Turn off your phones, please.' → The teacher asked us ___ off our phones.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-039",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Report the order. Start with *The coach told the players*: 'Don't stop running!'",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-040",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Excuse me, could you tell me where ___?",
+  "options": [
+   "the lift is",
+   "is the lift",
+   "does the lift is"
+  ]
+ },
+ {
+  "id": "thinmore2-041",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "Do you know if the bank is open today?",
+   "Do you know when does the bank open?",
+   "Do you know how far the bank is?",
+   "Do you know where the bank is?"
+  ]
+ },
+ {
+  "id": "thinmore2-042",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I wonder ___ to the party.",
+  "options": [
+   "if Tom is coming",
+   "does Tom come",
+   "is Tom coming"
+  ]
+ },
+ {
+  "id": "thinmore2-043",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Could you tell me how much this jacket ___ (cost)?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-044",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Do you know what time the last bus ___ (leave)?",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-045",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Ask politely. Start with *Could you tell me*: Where did you buy that lamp?",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-046",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Ask politely. Start with *Do you know*: Is the museum open on Mondays?",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-047",
+  "level": "B2.1",
+  "kind": "order",
+  "instruction_and_task": "Make a question: put the words in order.",
+  "word_cards": [
+   "is",
+   "know",
+   "pharmacy",
+   "nearest",
+   "where",
+   "you",
+   "do",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore2-048",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ the bad weather, the match went ahead.",
+  "options": [
+   "Although",
+   "Despite",
+   "Despite of"
+  ]
+ },
+ {
+  "id": "thinmore2-049",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: ___ he was tired, he kept working.",
+  "options": [
+   "In spite of",
+   "Despite",
+   "Although"
+  ]
+ },
+ {
+  "id": "thinmore2-050",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "Despite it was expensive, we bought the tickets.",
+   "In spite of the price, we bought the tickets.",
+   "Despite the price, we bought the tickets.",
+   "Although the hotel was full, we found a room."
+  ]
+ },
+ {
+  "id": "thinmore2-051",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word: She passed the exam in ___ of being ill.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-052",
+  "level": "B2.1",
+  "kind": "text",
+  "instruction_and_task": "Join the sentences. Start with *Despite*: The hotel was cheap. It was very clean.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore2-053",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I wrote the date in my diary ___ forget it.",
+  "options": [
+   "so as to not",
+   "so as not to",
+   "for not to"
+  ]
+ },
+ {
+  "id": "thinmore2-054",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word: We left early so ___ we could get good seats.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-055",
+  "level": "B2.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word: He took notes in ___ to remember the details.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-056",
+  "level": "B2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: By the time the plumber arrived, water ___ through the ceiling for two hours.",
+  "options": [
+   "had been coming",
+   "was coming",
+   "has been coming"
+  ]
+ },
+ {
+  "id": "thinmore2-057",
+  "level": "B2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The streets were wet. It ___ all morning, but now the sun was shining.",
+  "options": [
+   "has been raining",
+   "was raining",
+   "had been raining"
+  ]
+ },
+ {
+  "id": "thinmore2-058",
+  "level": "B2.2",
+  "kind": "gap",
+  "instruction_and_task": "We ___ (drive) for six hours when we finally saw the sea.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-059",
+  "level": "B2.2",
+  "kind": "gap",
+  "instruction_and_task": "When Jack retired, he ___ (teach) at the same school since 1990.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-060",
+  "level": "B2.2",
+  "kind": "gap",
+  "instruction_and_task": "I was exhausted because I ___ (not / sleep) well for weeks.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore2-061",
+  "level": "B2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "when",
+   "had",
+   "the",
+   "for",
+   "arrived",
+   "been",
+   "arguing",
+   "hour",
+   "they",
+   "an",
+   "police"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore2-062",
+  "level": "B2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: When I met Olga, she ___ three novels, and she was working on the fourth.",
+  "options": [
+   "had been writing",
+   "had written",
+   "was writing"
+  ]
+ },
+ {
+  "id": "thinmore2-063",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: When the guests arrived, we had been cooking the whole dinner and it was ready.",
+  "note": "the learner types a whole sentence"
+ }
+]

@@ -20470,5 +20470,273 @@
 "cmp_ps_pc | A2.2 | mcq | Choose the correct option: I called you at ten yesterday, but you didn't answer. What ___? | were you doing": [
 "pastc_when",
 "read"
+],
+"cond_third | B2.1 | mcq | Choose the correct option: The shop was closed, so we didn't buy a present. If it had been open, we ___ one. | would have bought": [
+"c3",
+"read"
+],
+"cond_third | B2.1 | mcq | Choose the correct option: I didn't know you were in hospital. If I ___, I would have visited you. | had known": [
+"c3",
+"read"
+],
+"cond_third | B2.1 | mcq | Which sentence is NOT correct? | If she would have taken a taxi, she wouldn't have been late.": [
+"c3",
+"read"
+],
+"cond_third | B2.1 | gap | We didn't take an umbrella, so we got wet. If we ___ (take) one, we ___ (not / get) wet. | ": [
+"c3",
+"read"
+],
+"cond_third | B2.1 | gap | Tom ___ (not / fail) the test if he ___ (read) the questions more carefully. | ": [
+"c3",
+"read"
+],
+"cond_third | B2.1 | text | Write one sentence with if: The alarm didn't ring, so I overslept. | ": [
+"c3",
+"read"
+],
+"cond_third | B2.1 | mcq | Choose the correct option: If you had asked me, I ___ you. I had a free afternoon. | could have helped": [
+"c3_modal",
+"read"
+],
+"cond_third | B2.1 | gap | If the weather had been better, we ___ (might / go) to the beach. | ": [
+"c3_modal",
+"read"
+],
+"cond_second | B2.1 | mcq | Choose the correct option: I don't speak Spanish. If I ___ Spanish, I would apply for the job in Madrid. | spoke": [
+"c2",
+"read"
+],
+"cond_second | B2.1 | mcq | Which sentence is NOT correct? | If I would live closer, I would walk to work.": [
+"c2",
+"read"
+],
+"cond_second | B2.1 | gap | Our flat is very small. If we ___ (have) a bigger flat, we ___ (invite) more friends. | ": [
+"c2",
+"read"
+],
+"cond_second | B2.1 | gap | I ___ (not / drink) so much coffee if I ___ (sleep) better. | ": [
+"c2",
+"read"
+],
+"cond_second | B2.1 | text | Write one sentence with if: My phone is old, so I can't use the new app. | ": [
+"c2",
+"read"
+],
+"cond_second | B2.1 | mcq | Choose the correct option: Your friend has a bad toothache. You say: If I ___ you, I'd see a dentist today. | were": [
+"c2_were",
+"read"
+],
+"cond_second | B2.1 | order | Put the words in order. | if I were you I wouldn't sign the contract": [
+"c2_were",
+"read"
+],
+"cond_mixed | B2.1 | mcq | Choose the correct option: I missed the last train, so I'm still at the station. If I had caught it, I ___ at home now. | would be": [
+"c_mixed",
+"read"
+],
+"cond_mixed | B2.1 | mcq | Choose the correct option: She didn't go to university, so she isn't a nurse now. If she ___ to university, she would be a nurse. | had gone": [
+"c_mixed",
+"read"
+],
+"cond_mixed | B2.1 | mcq | Which sentence is NOT correct? | If I would have saved money, I would have a car now.": [
+"c_mixed",
+"read"
+],
+"cond_mixed | B2.1 | gap | I lost my glasses yesterday. If I ___ (not / lose) them, I ___ (can) read this menu now. | ": [
+"c_mixed",
+"read"
+],
+"cond_mixed | B2.1 | gap | We ___ (not / be) so tired now if we ___ (go) to bed earlier last night. | ": [
+"c_mixed",
+"read"
+],
+"cond_mixed | B2.1 | text | Write one sentence with if: I ate too much at lunch, so I feel sick now. | ": [
+"c_mixed",
+"read"
+],
+"cond_mixed | B2.1 | order | Put the words in order. | if we had booked a table we would be eating now": [
+"c_mixed",
+"read"
+],
+"rep_statements | B2.1 | mcq | 'I can't come to the meeting.' Which sentence reports it? | Anna said she couldn't come to the meeting.": [
+"rep_backshift",
+"read"
+],
+"rep_statements | B2.1 | mcq | 'We're moving to Tallinn.' Which sentence reports it? | They told us they were moving to Tallinn.": [
+"rep_backshift",
+"read"
+],
+"rep_statements | B2.1 | gap | 'I'll call you later.' → Mark promised he ___ (call) me later. | ": [
+"rep_backshift",
+"read"
+],
+"rep_statements | B2.1 | gap | 'I've lost my passport.' → Eva told the police she ___ (lose) her passport. | ": [
+"rep_backshift",
+"read"
+],
+"rep_statements | B2.1 | gap | 'The train is delayed.' → The announcer said the train ___ (be) delayed. | ": [
+"rep_backshift",
+"read"
+],
+"rep_statements | B2.1 | text | Report it. Start with *My neighbour said*: 'I don't like loud music.' | ": [
+"rep_backshift",
+"read"
+],
+"rep_statements | B2.1 | mcq | Which sentence is NOT correct? | The manager said us that the office would close early.": [
+"rep_say_tell",
+"read"
+],
+"rep_statements | B2.1 | gap | Complete with *said* or *told*: Lisa ___ me that she was tired. | ": [
+"rep_say_tell",
+"read"
+],
+"rep_questions | B2.1 | mcq | 'Where do you work?' Which sentence reports it? | He asked me where I worked.": [
+"rep_q_wh",
+"read"
+],
+"rep_questions | B2.1 | mcq | 'Are you hungry?' Which sentence reports it? | My mum asked if I was hungry.": [
+"rep_q_wh",
+"read"
+],
+"rep_questions | B2.1 | text | Report the question. Start with *The doctor asked me*: 'How long have you had this pain?' | ": [
+"rep_q_wh",
+"read"
+],
+"rep_questions | B2.1 | gap | Report it: 'Did you enjoy the film?' → Kate asked me ___ I had enjoyed the film. | ": [
+"rep_q_wh",
+"read"
+],
+"rep_questions | B2.1 | order | Put the words in order. | the officer asked me where I was going": [
+"rep_q_wh",
+"read"
+],
+"rep_questions | B2.1 | mcq | 'Please don't park here.' Which sentence reports it? | The guard asked us not to park there.": [
+"rep_orders",
+"read"
+],
+"rep_questions | B2.1 | gap | Report it: 'Turn off your phones, please.' → The teacher asked us ___ off our phones. | ": [
+"rep_orders",
+"read"
+],
+"rep_questions | B2.1 | text | Report the order. Start with *The coach told the players*: 'Don't stop running!' | ": [
+"rep_orders",
+"read"
+],
+"ind_polite | B2.1 | mcq | Choose the correct option: Excuse me, could you tell me where ___? | the lift is": [
+"iq_wh",
+"read"
+],
+"ind_polite | B2.1 | mcq | Which sentence is NOT correct? | Do you know when does the bank open?": [
+"iq_wh",
+"read"
+],
+"ind_polite | B2.1 | mcq | Choose the correct option: I wonder ___ to the party. | if Tom is coming": [
+"iq_wh",
+"read"
+],
+"ind_polite | B2.1 | gap | Could you tell me how much this jacket ___ (cost)? | ": [
+"iq_wh",
+"read"
+],
+"ind_polite | B2.1 | gap | Do you know what time the last bus ___ (leave)? | ": [
+"iq_wh",
+"read"
+],
+"ind_polite | B2.1 | text | Ask politely. Start with *Could you tell me*: Where did you buy that lamp? | ": [
+"iq_wh",
+"read"
+],
+"ind_polite | B2.1 | text | Ask politely. Start with *Do you know*: Is the museum open on Mondays? | ": [
+"iq_wh",
+"read"
+],
+"ind_polite | B2.1 | order | Make a question: put the words in order. | do you know where the nearest pharmacy is": [
+"iq_wh",
+"read"
+],
+"conj_clauses | B2.1 | mcq | Choose the correct option: ___ the bad weather, the match went ahead. | Despite": [
+"contrast_b1",
+"read"
+],
+"conj_clauses | B2.1 | mcq | Choose the correct option: ___ he was tired, he kept working. | Although": [
+"contrast_b1",
+"read"
+],
+"conj_clauses | B2.1 | mcq | Which sentence is NOT correct? | Despite it was expensive, we bought the tickets.": [
+"contrast_b1",
+"read"
+],
+"conj_clauses | B2.1 | gap | Complete with one word: She passed the exam in ___ of being ill. | ": [
+"contrast_b1",
+"read"
+],
+"conj_clauses | B2.1 | text | Join the sentences. Start with *Despite*: The hotel was cheap. It was very clean. | ": [
+"contrast_b1",
+"read"
+],
+"conj_clauses | B2.1 | mcq | Choose the correct option: I wrote the date in my diary ___ forget it. | so as not to": [
+"purpose_b2",
+"read"
+],
+"conj_clauses | B2.1 | gap | Complete with one word: We left early so ___ we could get good seats. | ": [
+"purpose_b2",
+"read"
+],
+"conj_clauses | B2.1 | gap | Complete with one word: He took notes in ___ to remember the details. | ": [
+"purpose_b2",
+"read"
+],
+"narrative_b2 | B2.2 | mcq | Choose the correct option: By the time the plumber arrived, water ___ through the ceiling for two hours. | had been coming": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.2 | mcq | Choose the correct option: The streets were wet. It ___ all morning, but now the sun was shining. | had been raining": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.2 | gap | We ___ (drive) for six hours when we finally saw the sea. | ": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.2 | gap | When Jack retired, he ___ (teach) at the same school since 1990. | ": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.2 | gap | I was exhausted because I ___ (not / sleep) well for weeks. | ": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.2 | order | Put the words in order. | they had been arguing for an hour when the police arrived": [
+"pastpc",
+"read"
+],
+"narrative_b2 | B2.2 | mcq | Choose the correct option: When I met Olga, she ___ three novels, and she was working on the fourth. | had written": [
+"pastpc_vs",
+"read"
+],
+"narrative_b2 | B2.2 | text | Correct the mistake: When the guests arrived, we had been cooking the whole dinner and it was ready. | ": [
+"pastpc_vs",
+"read"
+],
+"cond_third | B2.1 | gap | Tom failed the test last week. He ___ (not / fail) if he ___ (read) the questions more carefully. | ": [
+"c3",
+"read"
+],
+"cond_second | B2.1 | gap | I sleep badly, so I drink a lot of coffee. I ___ (not / drink) so much coffee if I ___ (sleep) better. | ": [
+"c2",
+"read"
+],
+"cond_mixed | B2.1 | gap | We went to bed very late, and now we are tired. We ___ (not / be) so tired now if we ___ (go) to bed earlier. | ": [
+"c_mixed",
+"read"
+],
+"cond_mixed | B2.1 | mcq | 'If I had taken the job in Oslo, I would live there now.' What does it mean? | I didn't take the job, and I don't live in Oslo.": [
+"c_mixed",
+"read"
+],
+"narrative_b2 | B2.2 | mcq | Choose the correct option: When we went out at noon, the streets were wet. It ___ since early morning. | had been raining": [
+"pastpc",
+"read"
 ]
 }

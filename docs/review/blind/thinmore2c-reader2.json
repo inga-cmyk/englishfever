@@ -1,0 +1,11 @@
+[
+  {
+    "id": "thinmore2c-001",
+    "answer": "had been raining",
+    "other_correct": "",
+    "wrong_options_that_fit": "has been raining: acceptable only if the speaker is describing the situation from the present (e.g. the rain is still going on now). In this past narrative, anchored at noon, it is a tense mismatch. was raining: not acceptable, because the duration phrase since early morning needs a perfect tense.",
+    "instruction_problem": "",
+    "level_problem": "",
+    "sense_problem": "The reference point is ambiguous. The first sentence is in the past (we went out at noon, the streets were wet), which points to the past perfect continuous. Because the streets are described as wet, a reader could take the rain as still continuing now, which would make has been raining plausible."
+  }
+]

@@ -1,0 +1,35 @@
+{
+ "thinmore2d-001": {
+  "hash": "e4d984adbe97a898",
+  "gate_key": "narrative_b2 | B2.2 | mcq | Choose the correct option: When we went out at noon, the streets were wet. It ___ since early morning. | had been raining",
+  "src": "thin-more-2.csv:58",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "had been raining",
+   "wrong": [
+    "was raining",
+    "rained"
+   ]
+  },
+  "item": {
+   "id": "c-4042",
+   "skill": "narrative_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: When we went out at noon, the streets were wet. It ___ since early morning.",
+   "why": "An activity that went on up to a moment in the past (often with *for / since*): *had been* + *-ing*.",
+   "why_lv": "Darbība, kas turpinājās līdz kādam brīdim pagātnē (bieži ar *for / since*): *had been + -ing*.",
+   "correct": "had been raining",
+   "wrong": [
+    "was raining",
+    "rained"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "thin-more-2.csv:58"
+  }
+ }
+}

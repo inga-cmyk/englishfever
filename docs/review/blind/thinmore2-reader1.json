@@ -1,0 +1,569 @@
+[
+ {
+  "id": "thinmore2-001",
+  "answer": "would have bought",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-002",
+  "answer": "had known",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-003",
+  "answer": "If she would have taken a taxi, she wouldn't have been late.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-004",
+  "answer": "had taken / wouldn't have got",
+  "other_correct": "would not have got; wouldn't have gotten; would not have gotten; 'd not have got; might/could not have got",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-005",
+  "answer": "wouldn't have failed / had read",
+  "other_correct": "would not have failed; might not have failed; couldn't have failed",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-006",
+  "answer": "If the alarm had rung, I wouldn't have overslept.",
+  "other_correct": "I wouldn't have overslept if the alarm had rung; could/might not have overslept; If the alarm had gone off, ...",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-007",
+  "answer": "could have helped",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-008",
+  "answer": "might have gone",
+  "other_correct": "may have gone is not correct here",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-009",
+  "answer": "spoke",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-010",
+  "answer": "If I would live closer, I would walk to work.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-011",
+  "answer": "had / would invite",
+  "other_correct": "'d invite; could invite; might invite; would be able to invite is two words",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-012",
+  "answer": "wouldn't drink / slept",
+  "other_correct": "would not drink; 'd not drink; might not drink; could not drink",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-013",
+  "answer": "If my phone were newer, I could use the new app.",
+  "other_correct": "If my phone was newer...; If my phone weren't so old, I could use the new app; I would be able to use...",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-014",
+  "answer": "were",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "A2/B1 'If I were you' advice; easy for B2.1",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-015",
+  "answer": "If I were you, I wouldn't sign the contract.",
+  "other_correct": "I wouldn't sign the contract if I were you.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-016",
+  "answer": "would be",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-017",
+  "answer": "had gone",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-018",
+  "answer": "If I would have saved money, I would have a car now.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-019",
+  "answer": "hadn't lost / could read",
+  "other_correct": "had not lost; would be able to read is not one word",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-020",
+  "answer": "wouldn't be / had gone",
+  "other_correct": "would not be; 'd not be",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-021",
+  "answer": "If I hadn't eaten so much at lunch, I wouldn't feel sick now.",
+  "other_correct": "If I hadn't eaten too much at lunch, I wouldn't be feeling sick now; I wouldn't feel sick now if I hadn't eaten too much at lunch",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-022",
+  "answer": "If we had booked a table, we would be eating now.",
+  "other_correct": "We would be eating now if we had booked a table.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-023",
+  "answer": "I didn't take the job, and I don't live in Oslo.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-024",
+  "answer": "Anna said she couldn't come to the meeting.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-025",
+  "answer": "They told us they were moving to Tallinn.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-026",
+  "answer": "would call",
+  "other_correct": "'d call; was going to call; would be calling",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-027",
+  "answer": "had lost",
+  "other_correct": "'d lost; had not lost is wrong",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-028",
+  "answer": "was",
+  "other_correct": "had been (less usual); is (still true, Murphy)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-029",
+  "answer": "My neighbour said (that) she didn't like loud music.",
+  "other_correct": "he didn't like; she/he doesn't like (present, still true); did not like; with or without that",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Pronoun he/she open; neighbour's gender unknown, accepted answers must include both",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-030",
+  "answer": "The manager said us that the office would close early.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-031",
+  "answer": "told",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Naming said or told gives a two-way choice; fine but the task is then recognition only",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-032",
+  "answer": "He asked me where I worked.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-033",
+  "answer": "My mum asked if I was hungry.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-034",
+  "answer": "The doctor asked me how long I had had this pain.",
+  "other_correct": "how long I'd had that pain; this/that; had had the pain",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-035",
+  "answer": "if",
+  "other_correct": "whether",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-036",
+  "answer": "The officer asked me where I was going.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-037",
+  "answer": "The guard asked us not to park there.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-038",
+  "answer": "to turn",
+  "other_correct": "to switch",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-039",
+  "answer": "The coach told the players not to stop running.",
+  "other_correct": "not to stop running (informal: to not stop running); never to stop running; The coach told the players that they shouldn't stop running (different structure)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-040",
+  "answer": "the lift is",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-041",
+  "answer": "Do you know when does the bank open?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-042",
+  "answer": "if Tom is coming",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-043",
+  "answer": "costs",
+  "other_correct": "will cost",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-044",
+  "answer": "leaves",
+  "other_correct": "will leave; is leaving",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-045",
+  "answer": "Could you tell me where you bought that lamp?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-046",
+  "answer": "Do you know if the museum is open on Mondays?",
+  "other_correct": "whether instead of if; is the museum open is wrong",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-047",
+  "answer": "Do you know where the nearest pharmacy is?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-048",
+  "answer": "Despite",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-049",
+  "answer": "Although",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-050",
+  "answer": "Despite it was expensive, we bought the tickets.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-051",
+  "answer": "spite",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-052",
+  "answer": "Despite being cheap, the hotel was very clean.",
+  "other_correct": "Despite the hotel being cheap, it was very clean; Despite the hotel's cheapness...; Despite the low price, the hotel was very clean; Despite the hotel being cheap, it was very clean",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Despite + noun/-ing is not shown; fine, but several wording variants possible",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-053",
+  "answer": "so as not to",
+  "other_correct": "in order not to would also fit if offered; not offered",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-054",
+  "answer": "that",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-055",
+  "answer": "order",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-056",
+  "answer": "had been coming",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-057",
+  "answer": "had been raining",
+  "other_correct": "was raining",
+  "wrong_options_that_fit": "was raining",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'was raining all morning' is acceptable English; 'The streets were wet' context fits both past forms"
+ },
+ {
+  "id": "thinmore2-058",
+  "answer": "had been driving",
+  "other_correct": "had driven",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-059",
+  "answer": "had been teaching",
+  "other_correct": "had taught",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-060",
+  "answer": "hadn't been sleeping",
+  "other_correct": "had not been sleeping; hadn't slept; had not slept",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-061",
+  "answer": "They had been arguing for an hour when the police arrived.",
+  "other_correct": "When the police arrived, they had been arguing for an hour.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-062",
+  "answer": "had written",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore2-063",
+  "answer": "When the guests arrived, we had cooked the whole dinner and it was ready.",
+  "other_correct": "we had finished cooking the whole dinner; we had cooked the whole dinner; we cooked the whole dinner (less exact)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Not clear which part to change or how far; several corrections possible (had cooked / had finished cooking / was cooking if ready is dropped)",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

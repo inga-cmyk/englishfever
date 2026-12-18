@@ -1,0 +1,11 @@
+[
+  {
+    "id": "thinmore2c-001",
+    "answer": "has been raining",
+    "other_correct": "had been raining",
+    "wrong_options_that_fit": "had been raining",
+    "instruction_problem": "The instruction asks for the correct option, but two options are grammatical here. The time anchor (noon) is past, so 'had been raining' works as a past perfect continuous in a narrative. 'has been raining' is the intended answer only if the sentence is read as a present-relevant state at the moment of speaking.",
+    "level_problem": "",
+    "sense_problem": "The sentence does not fix the reference point. 'When we went out at noon' sets a past anchor, which licenses 'had been raining'. Without an explicit 'now' or a present-tense cue in the second sentence, the key is not uniquely determined. 'was raining' is not acceptable: 'since early morning' requires a perfect form."
+  }
+]

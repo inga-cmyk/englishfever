@@ -1597,8 +1597,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 12,
-    "use": 11,
+    "check": 15,
+    "use": 14,
     "learn": 0
    },
    "task_levels": [
@@ -1634,8 +1634,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 2,
-    "use": 4,
+    "check": 3,
+    "use": 5,
     "learn": 0
    },
    "task_levels": [
@@ -3568,8 +3568,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 27,
-    "use": 13,
+    "check": 29,
+    "use": 16,
     "learn": 11
    },
    "task_levels": [
@@ -3601,7 +3601,7 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 7,
+    "check": 9,
     "use": 5,
     "learn": 4
    },
@@ -3671,8 +3671,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 35,
-    "use": 19,
+    "check": 38,
+    "use": 22,
     "learn": 24
    },
    "task_levels": [
@@ -3702,8 +3702,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 2,
-    "use": 0,
+    "check": 3,
+    "use": 1,
     "learn": 3
    },
    "task_levels": [
@@ -3767,9 +3767,9 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 6,
-    "use": 7,
-    "learn": 3
+    "check": 10,
+    "use": 10,
+    "learn": 4
    },
    "task_levels": [
     "B2.1",
@@ -4112,8 +4112,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 3,
-    "use": 6,
+    "check": 4,
+    "use": 7,
     "learn": 3
    },
    "task_levels": [
@@ -4154,8 +4154,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 20,
-    "use": 11,
+    "check": 22,
+    "use": 15,
     "learn": 8
    },
    "task_levels": [
@@ -4280,8 +4280,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 6,
-    "use": 7,
+    "check": 7,
+    "use": 9,
     "learn": 6
    },
    "task_levels": [
@@ -4312,8 +4312,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 27,
-    "use": 9,
+    "check": 30,
+    "use": 11,
     "learn": 18
    },
    "task_levels": [
@@ -4860,8 +4860,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 25,
-    "use": 17,
+    "check": 29,
+    "use": 21,
     "learn": 59
    },
    "task_levels": [
@@ -8035,8 +8035,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 15,
-    "use": 6,
+    "check": 18,
+    "use": 8,
     "learn": 7
    },
    "task_levels": [
@@ -8301,8 +8301,8 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 7,
-    "use": 5,
+    "check": 8,
+    "use": 7,
     "learn": 1
    },
    "task_levels": [

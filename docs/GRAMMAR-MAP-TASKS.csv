@@ -2054,6 +2054,8 @@ rep_say_tell,A2.2,rep_statements,B1.2,use,gap,read,,said-told-1.csv:6,rep_statem
 rep_say_tell,A2.2,rep_statements,B1.2,use,gap,read,,said-told-1.csv:7,rep_statements | B1.2 | gap | Complete with *said* or *told*: Nobody ___ me that the meeting had been moved. | 
 rep_say_tell,A2.2,rep_statements,B2.1,learn,mcq,read,rs-B21-4a-r2,built-in,rep_statements | B2.1 | mcq | Which sentence is NOT correct? | She told that she would be late.
 rep_say_tell,A2.2,rep_statements,B2.1,learn,gap,read,,learn-drag-3.csv:11,rep_statements | B2.1 | gap | He ___ ___ that the shop was closed. | 
+rep_say_tell,A2.2,rep_statements,B2.1,check,mcq,read,,thin-more-2.csv:31,rep_statements | B2.1 | mcq | Which sentence is NOT correct? | The manager said us that the office would close early.
+rep_say_tell,A2.2,rep_statements,B2.1,use,gap,read,,thin-more-2.csv:32,rep_statements | B2.1 | gap | Complete with *said* or *told*: Lisa ___ me that she was tired. | 
 rep_say_tell,A2.2,rep_statements,B2.1,learn,mcq,read,,twins-3.csv:11,rep_statements | B2.1 | mcq | Which sentence is NOT correct? | He told that the shop was closed.
 requests,A2.2,modal_verbs,A2.2,check,mcq,read,,gap-points-a2-1.csv:102,"modal_verbs | A2.2 | mcq | Choose the correct option: Could you ___ the window, please? | open"
 requests,A2.2,modal_verbs,A2.2,check,mcq,read,,gap-points-a2-1.csv:103,"modal_verbs | A2.2 | mcq | Which sentence is correct? | Would you check my email, please?"
@@ -2526,6 +2528,11 @@ c2,B1.1,cond_second,B2.1,check,mcq,read,cs-B21-5a-r2,built-in,cond_second | B2.1
 c2,B1.1,cond_second,B2.1,learn,gap,read,,learn-drag-4.csv:13,"cond_second | B2.1 | gap | If the company ___ more flexible hours, people ___ happier. | "
 c2,B1.1,cond_second,B2.1,learn,order,rule,,learn-drag-4.csv:14,cond_second | B2.1 | order | Put the words in order. | if I knew the answer I would tell you
 c2,B1.1,cond_second,B2.1,learn,order,rule,,learn-drag-4.csv:15,cond_second | B2.1 | order | Put the words in order. | if I had a garden I would grow vegetables
+c2,B1.1,cond_second,B2.1,check,mcq,read,,thin-more-2.csv:10,"cond_second | B2.1 | mcq | Choose the correct option: I don't speak Spanish. If I ___ Spanish, I would apply for the job in Madrid. | spoke"
+c2,B1.1,cond_second,B2.1,check,mcq,read,,thin-more-2.csv:11,"cond_second | B2.1 | mcq | Which sentence is NOT correct? | If I would live closer, I would walk to work."
+c2,B1.1,cond_second,B2.1,use,gap,read,,thin-more-2.csv:12,"cond_second | B2.1 | gap | Our flat is very small. If we ___ (have) a bigger flat, we ___ (invite) more friends. | "
+c2,B1.1,cond_second,B2.1,use,gap,read,,thin-more-2.csv:13,"cond_second | B2.1 | gap | I sleep badly, so I drink a lot of coffee. I ___ (not / drink) so much coffee if I ___ (sleep) better. | "
+c2,B1.1,cond_second,B2.1,use,text,read,,thin-more-2.csv:14,"cond_second | B2.1 | text | Write one sentence with if: My phone is old, so I can't use the new app. | "
 c2,B1.1,cond_second,B2.1,use,gap,read,,twins-1.csv:44,"cond_second | B2.1 | gap | The city has no money for cycle lanes, so it won't build any. If it ___ more cycle lanes, more people ___ by bike. (build / travel) | "
 c2,B1.1,cond_second,B2.1,check,mcq,read,,twins-1.csv:45,"cond_second | B2.1 | mcq | Which sentence has a mistake? | If I would have a car, I would drive to work."
 c2,B1.1,cond_second,B2.1,check,mcq,read,,twins-1.csv:46,"cond_second | B2.1 | mcq | Which sentence is correct? | If I had a car, I wouldn't take the bus."
@@ -2548,6 +2555,8 @@ c2_were,B1.1,cond_second,B1.2,learn,match,read,,b1-cond-rep-1.csv:101,"cond_seco
 c2_were,B1.1,cond_second,B2.1,learn,mcq,read,cs-B21-1a,built-in,"cond_second | B2.1 | mcq | Which is correct? 'If I ___ you, I'd think twice about that offer.' | were"
 c2_were,B1.1,cond_second,B2.1,use,write,read,cs-B21-6a-r2,built-in,"cond_second | B2.1 | write | A colleague works 12 hours a day. Give them advice in one sentence, from your own point of view. | "
 c2_were,B1.1,cond_second,B2.1,learn,order,rule,,learn-drag-4.csv:12,cond_second | B2.1 | order | Put the words in order. | if I were you I'd think twice about that offer
+c2_were,B1.1,cond_second,B2.1,check,mcq,read,,thin-more-2.csv:15,"cond_second | B2.1 | mcq | Choose the correct option: Your friend has a bad toothache. You say: If I ___ you, I'd see a dentist today. | were"
+c2_were,B1.1,cond_second,B2.1,check,order,read,,thin-more-2.csv:16,cond_second | B2.1 | order | Put the words in order. | if I were you I wouldn't sign the contract
 c2_were,B1.1,cond_second,B2.1,check,mcq,read,,twins-1.csv:43,"cond_second | B2.1 | mcq | Which is correct? 'If I ___ in your position, I'd ask for a pay rise.' | were"
 cmp_less,B1.1,comparison,B1.1,use,gap,read,,comparison-1.csv:35,"comparison | B1.1 | gap | Complete the comparison with one word: This printer is ___ expensive than the other one, so I think we should buy it. | "
 cmp_less,B1.1,comparison,B1.1,use,text,rule (new or changed task),,comparison-1.csv:36,comparison | B1.1 | text | Rewrite with *less*. Start with *That flat*: This flat is more expensive than that flat. | 
@@ -2574,6 +2583,11 @@ contrast_b1,B1.1,conj_clauses,B2.1,learn,gap,read,,learn-drag-4.csv:27,"conj_cla
 contrast_b1,B1.1,conj_clauses,B2.1,learn,order,read,,learn-drag-4.csv:28,conj_clauses | B2.1 | order | Put the words in order. | despite the strike the conference went ahead
 contrast_b1,B1.1,conj_clauses,B2.1,learn,order,read,,learn-drag-4.csv:30,conj_clauses | B2.1 | order | Put the words in order. | we went out despite the fact that it was raining
 contrast_b1,B1.1,ind_polite,B2.1,learn,order,read,,learn-drag-4.csv:31,ind_polite | B2.1 | order | Put the words in order to make a question. | would you mind telling me how long the repair will take
+contrast_b1,B1.1,conj_clauses,B2.1,check,mcq,read,,thin-more-2.csv:49,"conj_clauses | B2.1 | mcq | Choose the correct option: ___ the bad weather, the match went ahead. | Despite"
+contrast_b1,B1.1,conj_clauses,B2.1,check,mcq,read,,thin-more-2.csv:50,"conj_clauses | B2.1 | mcq | Choose the correct option: ___ he was tired, he kept working. | Although"
+contrast_b1,B1.1,conj_clauses,B2.1,check,mcq,read,,thin-more-2.csv:51,"conj_clauses | B2.1 | mcq | Which sentence is NOT correct? | Despite it was expensive, we bought the tickets."
+contrast_b1,B1.1,conj_clauses,B2.1,use,gap,read,,thin-more-2.csv:52,conj_clauses | B2.1 | gap | Complete with one word: She passed the exam in ___ of being ill. | 
+contrast_b1,B1.1,conj_clauses,B2.1,use,text,read,,thin-more-2.csv:53,conj_clauses | B2.1 | text | Join the sentences. Start with *Despite*: The hotel was cheap. It was very clean. | 
 contrast_b1,B1.1,conj_clauses,B2.1,check,mcq,read,,twins-1.csv:31,conj_clauses | B2.1 | mcq | Which sentence is correct? | She took the job despite the fact that the pay was low.
 contrast_b1,B1.1,conj_clauses,B2.1,use,text,read,,twins-1.csv:34,conj_clauses | B2.1 | text | Correct the mistake: She got the job despite of having no experience. | 
 contrast_b1,B1.1,conj_clauses,B2.1,use,gap,read,,twins-1.csv:35,"conj_clauses | B2.1 | gap | Complete with one word: In ___ of the cold, they went swimming. | "
@@ -3114,6 +3128,12 @@ rep_backshift,B1.1,rep_statements,B2.1,check,mcq,read,rs-B21-5a-r2,built-in,rep_
 rep_backshift,B1.1,rep_statements,B2.1,use,write,read,rs-B21-6a,built-in,rep_statements | B2.1 | write | Report a warning from your doctor: 'You must drink more water.' Start with My doctor said. | 
 rep_backshift,B1.1,rep_statements,B2.1,learn,gap,read,,learn-drag-3.csv:12,rep_statements | B2.1 | gap | My sister said she ___ call me as soon as she ___. | 
 rep_backshift,B1.1,rep_statements,B2.1,learn,order,read,,learn-drag-3.csv:13,rep_statements | B2.1 | order | Put the words in order. | the agent said I might need a visa
+rep_backshift,B1.1,rep_statements,B2.1,check,mcq,read,,thin-more-2.csv:25,rep_statements | B2.1 | mcq | 'I can't come to the meeting.' Which sentence reports it? | Anna said she couldn't come to the meeting.
+rep_backshift,B1.1,rep_statements,B2.1,check,mcq,read,,thin-more-2.csv:26,rep_statements | B2.1 | mcq | 'We're moving to Tallinn.' Which sentence reports it? | They told us they were moving to Tallinn.
+rep_backshift,B1.1,rep_statements,B2.1,use,gap,read,,thin-more-2.csv:27,rep_statements | B2.1 | gap | 'I'll call you later.' → Mark promised he ___ (call) me later. | 
+rep_backshift,B1.1,rep_statements,B2.1,use,gap,read,,thin-more-2.csv:28,rep_statements | B2.1 | gap | 'I've lost my passport.' → Eva told the police she ___ (lose) her passport. | 
+rep_backshift,B1.1,rep_statements,B2.1,use,gap,read,,thin-more-2.csv:29,rep_statements | B2.1 | gap | 'The train is delayed.' → The announcer said the train ___ (be) delayed. | 
+rep_backshift,B1.1,rep_statements,B2.1,use,text,read,,thin-more-2.csv:30,rep_statements | B2.1 | text | Report it. Start with *My neighbour said*: 'I don't like loud music.' | 
 rep_backshift,B1.1,rep_statements,B2.1,use,text,read,,twins-3.csv:10,rep_statements | B2.1 | text | Report this. Start with *The coach told us*: 'You must warm up before every match.' | 
 rep_backshift,B1.1,rep_statements,B2.1,check,mcq,read,,twins-3.csv:12,rep_statements | B2.1 | mcq | Which sentence is correct? | My sister said she would call me as soon as she landed.
 rep_backshift,B1.1,rep_statements,B2.1,learn,mcq,read,,twins-3.csv:13,rep_statements | B2.1 | mcq | Which sentence is correct? | The agent said I might need a visa.
@@ -3385,6 +3405,12 @@ c3,B1.2,cond_third,B2.1,learn,gap,read,,learn-drag-4.csv:16,cond_third | B2.1 | 
 c3,B1.2,cond_third,B2.1,learn,order,rule,,learn-drag-4.csv:17,cond_third | B2.1 | order | Put the words in order. | if I had seen the sign I wouldn't have parked there
 c3,B1.2,cond_third,B2.1,learn,order,rule,,learn-drag-4.csv:18,cond_third | B2.1 | order | Put the words in order. | if the team had been better prepared we would have won
 c3,B1.2,cond_third,B2.1,learn,order,rule,,learn-drag-4.csv:20,cond_third | B2.1 | order | Put the words in order. | if I had remembered her birthday I would have called her
+c3,B1.2,cond_third,B2.1,check,mcq,read,,thin-more-2.csv:2,"cond_third | B2.1 | mcq | Choose the correct option: The shop was closed, so we didn't buy a present. If it had been open, we ___ one. | would have bought"
+c3,B1.2,cond_third,B2.1,check,mcq,read,,thin-more-2.csv:3,"cond_third | B2.1 | mcq | Choose the correct option: I didn't know you were in hospital. If I ___, I would have visited you. | had known"
+c3,B1.2,cond_third,B2.1,check,mcq,read,,thin-more-2.csv:4,"cond_third | B2.1 | mcq | Which sentence is NOT correct? | If she would have taken a taxi, she wouldn't have been late."
+c3,B1.2,cond_third,B2.1,use,gap,read,,thin-more-2.csv:5,"cond_third | B2.1 | gap | We didn't take an umbrella, so we got wet. If we ___ (take) one, we ___ (not / get) wet. | "
+c3,B1.2,cond_third,B2.1,use,gap,read,,thin-more-2.csv:6,cond_third | B2.1 | gap | Tom failed the test last week. He ___ (not / fail) if he ___ (read) the questions more carefully. | 
+c3,B1.2,cond_third,B2.1,use,text,read,,thin-more-2.csv:7,"cond_third | B2.1 | text | Write one sentence with if: The alarm didn't ring, so I overslept. | "
 c3,B1.2,cond_third,B2.1,learn,mcq,read,,twins-2.csv:23,cond_third | B2.1 | mcq | Choose the correct option: She would have understood the lesson if she ___ the notes. | had read
 c3,B1.2,cond_third,B2.1,check,mcq,read,,twins-2.csv:24,"cond_third | B2.1 | mcq | Which sentence has a mistake? | If I would have saved a copy, I wouldn't have lost my work."
 c3,B1.2,cond_third,B2.1,learn,text,read,,twins-2.csv:26,"cond_third | B2.1 | text | Rewrite with *if* and *would*: I didn't remember her birthday, so I didn't call her. | "
@@ -3616,6 +3642,14 @@ iq_wh,B1.2,ind_polite,B2.1,learn,order,rule,,learn-drag-4.csv:32,ind_polite | B2
 iq_wh,B1.2,ind_polite,B2.1,learn,gap,read,,learn-drag-4.csv:33,ind_polite | B2.1 | gap | I'd like to know where you ___ last night. | 
 iq_wh,B1.2,ind_polite,B2.1,learn,order,rule,,learn-drag-4.csv:34,ind_polite | B2.1 | order | Put the words in order. | do you know when the shop closes
 iq_wh,B1.2,ind_polite,B2.1,learn,order,rule,,learn-drag-4.csv:35,ind_polite | B2.1 | order | Put the words in order. | do you know what time it opens
+iq_wh,B1.2,ind_polite,B2.1,check,mcq,read,,thin-more-2.csv:41,"ind_polite | B2.1 | mcq | Choose the correct option: Excuse me, could you tell me where ___? | the lift is"
+iq_wh,B1.2,ind_polite,B2.1,check,mcq,read,,thin-more-2.csv:42,ind_polite | B2.1 | mcq | Which sentence is NOT correct? | Do you know when does the bank open?
+iq_wh,B1.2,ind_polite,B2.1,check,mcq,read,,thin-more-2.csv:43,ind_polite | B2.1 | mcq | Choose the correct option: I wonder ___ to the party. | if Tom is coming
+iq_wh,B1.2,ind_polite,B2.1,use,gap,read,,thin-more-2.csv:44,ind_polite | B2.1 | gap | Could you tell me how much this jacket ___ (cost)? | 
+iq_wh,B1.2,ind_polite,B2.1,use,gap,read,,thin-more-2.csv:45,ind_polite | B2.1 | gap | Do you know what time the last bus ___ (leave)? | 
+iq_wh,B1.2,ind_polite,B2.1,use,text,read,,thin-more-2.csv:46,ind_polite | B2.1 | text | Ask politely. Start with *Could you tell me*: Where did you buy that lamp? | 
+iq_wh,B1.2,ind_polite,B2.1,use,text,read,,thin-more-2.csv:47,ind_polite | B2.1 | text | Ask politely. Start with *Do you know*: Is the museum open on Mondays? | 
+iq_wh,B1.2,ind_polite,B2.1,check,order,read,,thin-more-2.csv:48,ind_polite | B2.1 | order | Make a question: put the words in order. | do you know where the nearest pharmacy is
 iq_wh,B1.2,ind_polite,B2.1,learn,mcq,read,,twins-1.csv:68,ind_polite | B2.1 | mcq | Which sentence is correct and polite? | Would you mind telling me where the nearest pharmacy is?
 iq_wh,B1.2,ind_polite,B2.1,learn,text,read,,twins-1.csv:69,"ind_polite | B2.1 | text | Ask politely, starting with *Could you tell me*: Why is the flight delayed? | "
 iq_wh,B1.2,ind_polite,B2.1,learn,mcq,read,,twins-1.csv:70,ind_polite | B2.1 | mcq | Which sentence is NOT correct? | Do you know what time does it open?
@@ -3881,6 +3915,9 @@ rep_orders,B1.2,rep_questions,B2.1,use,write,read,rq-B21-6a,built-in,rep_questio
 rep_orders,B1.2,rep_statements,B2.1,learn,order,read,,learn-drag-3.csv:10,rep_statements | B2.1 | order | Put the words in order. | the coach told us to warm up before every match
 rep_orders,B1.2,rep_questions,B2.1,learn,gap,read,,learn-drag-4.csv:37,rep_questions | B2.1 | gap | The nurse told me ___ ___ touch it. | 
 rep_orders,B1.2,rep_questions,B2.1,learn,order,read,,learn-drag-4.csv:38,rep_questions | B2.1 | order | Put the words in order. | Lena asked me to send her the invoice
+rep_orders,B1.2,rep_questions,B2.1,check,mcq,read,,thin-more-2.csv:38,rep_questions | B2.1 | mcq | 'Please don't park here.' Which sentence reports it? | The guard asked us not to park there.
+rep_orders,B1.2,rep_questions,B2.1,use,gap,read,,thin-more-2.csv:39,"rep_questions | B2.1 | gap | Report it: 'Turn off your phones, please.' → The teacher asked us ___ off our phones. | "
+rep_orders,B1.2,rep_questions,B2.1,use,text,read,,thin-more-2.csv:40,rep_questions | B2.1 | text | Report the order. Start with *The coach told the players*: 'Don't stop running!' | 
 rep_orders,B1.2,rep_questions,B2.1,learn,mcq,read,,twins-2.csv:28,rep_questions | B2.1 | mcq | Which sentence reports this: 'Don't leave your bag here!' | He told me not to leave my bag there.
 rep_orders,B1.2,rep_questions,B2.1,use,text,read,,twins-2.csv:30,rep_questions | B2.1 | text | Report this request. Start with *Omar asked me*: 'Could you check the figures?' | 
 rep_orders,B1.2,rep_questions,B2.2,use,gap,read,,typical-b2c1-1.csv:18,rep_questions | B2.2 | gap | The doctor told me ___ anything heavy for a week. (not / lift) | 
@@ -3946,6 +3983,11 @@ He asked me how long ___ ___ ___ there. | "
 rep_q_wh,B1.2,rep_questions,B2.1,check,mcq,read,,rq-order-1.csv:24,"rep_questions | B2.1 | mcq | 'How long have you worked here?'
 Choose the correct option: She asked how long ___ there. | I had worked"
 rep_q_wh,B1.2,rep_questions,B2.1,check,order,read,,rq-order-1.csv:25,rep_questions | B2.1 | order | Put the words in order. | she asked how long the shop had been open
+rep_q_wh,B1.2,rep_questions,B2.1,check,mcq,read,,thin-more-2.csv:33,rep_questions | B2.1 | mcq | 'Where do you work?' Which sentence reports it? | He asked me where I worked.
+rep_q_wh,B1.2,rep_questions,B2.1,check,mcq,read,,thin-more-2.csv:34,rep_questions | B2.1 | mcq | 'Are you hungry?' Which sentence reports it? | My mum asked if I was hungry.
+rep_q_wh,B1.2,rep_questions,B2.1,use,text,read,,thin-more-2.csv:35,rep_questions | B2.1 | text | Report the question. Start with *The doctor asked me*: 'How long have you had this pain?' | 
+rep_q_wh,B1.2,rep_questions,B2.1,use,gap,read,,thin-more-2.csv:36,rep_questions | B2.1 | gap | Report it: 'Did you enjoy the film?' → Kate asked me ___ I had enjoyed the film. | 
+rep_q_wh,B1.2,rep_questions,B2.1,check,order,read,,thin-more-2.csv:37,rep_questions | B2.1 | order | Put the words in order. | the officer asked me where I was going
 rep_q_wh,B1.2,rep_questions,B2.1,check,mcq,read,,twins-2.csv:29,rep_questions | B2.1 | mcq | Which sentence is NOT correct? | She asked me where did I buy the flowers.
 rep_q_wh,B1.2,rep_questions,B2.1,learn,gap,read,,typical-b2c1-1.csv:9,rep_questions | B2.1 | gap | The receptionist asked me where I ___ from. (be) | 
 rep_q_wh,B1.2,rep_questions,B2.1,learn,gap,read,,typical-b2c1-1.csv:10,rep_questions | B2.1 | gap | She asked me how long I ___ English. (study) | 
@@ -4230,6 +4272,8 @@ c3_modal,B2.1,cond_third,B1.2,check,mcq,read,ct-B12-5a-r3,built-in,"cond_third |
 c3_modal,B2.1,cond_third,B2.1,learn,mcq,read,ct-B21-2a-r3,built-in,"cond_third | B2.1 | mcq | 'If he hadn't been so rude, we might have signed the deal.' What does 'might have' show? | The deal was possible, not certain."
 c3_modal,B2.1,cond_third,B2.1,check,mcq,read,ct-B21-5a-r3,built-in,"cond_third | B2.1 | mcq | Which sentence is correct? | If you had told us earlier, we could have adjusted the schedule."
 c3_modal,B2.1,cond_third,B2.1,learn,gap,read,,learn-drag-4.csv:19,"cond_third | B2.1 | gap | If you had told us earlier, we ___ ___ adjusted the schedule. | "
+c3_modal,B2.1,cond_third,B2.1,check,mcq,read,,thin-more-2.csv:8,"cond_third | B2.1 | mcq | Choose the correct option: If you had asked me, I ___ you. I had a free afternoon. | could have helped"
+c3_modal,B2.1,cond_third,B2.1,use,gap,read,,thin-more-2.csv:9,"cond_third | B2.1 | gap | If the weather had been better, we ___ (might / go) to the beach. | "
 c3_modal,B2.1,cond_third,B2.1,learn,mcq,read,,twins-2.csv:25,"cond_third | B2.1 | mcq | Choose the correct option: We missed the bus yesterday. If we had left earlier, we ___. | could have caught it"
 c_alt,B2.1,cond_advanced,B2.2,use,write,read,ca-C11-6a-r2,built-in,cond_advanced | B2.2 | write | Write a sentence with 'provided that' or 'as long as' to give a condition for a favour. | 
 c_mixed,B2.1,cond_mixed,B2.1,learn,mcq,read,cm-B21-1a-r3,built-in,"cond_mixed | B2.1 | mcq | Which sentence imagines a different past with a result now? | If I had taken that job, I would be rich now."
@@ -4239,6 +4283,14 @@ c_mixed,B2.1,cond_mixed,B2.1,check,mcq,read,cm-B21-4a-r2,built-in,"cond_mixed | 
 c_mixed,B2.1,cond_mixed,B2.1,check,mcq,read,cm-B21-5a-r3,built-in,"cond_mixed | B2.1 | mcq | Which sentence is correct? | If I hadn't stayed up so late, I wouldn't be so tired now."
 c_mixed,B2.1,cond_mixed,B2.1,use,write,read,cm-B21-6a-r2,built-in,cond_mixed | B2.1 | write | How does a past decision still affect you today? Imagine you had decided differently. Write one sentence. | 
 c_mixed,B2.1,cond_mixed,B2.1,check,order,read,var-cm-b21-order-01-r2,built-in,cond_mixed | B2.1 | order | Put the words in order. | if I had studied medicine I would be a doctor now
+c_mixed,B2.1,cond_mixed,B2.1,check,mcq,read,,thin-more-2.csv:17,"cond_mixed | B2.1 | mcq | Choose the correct option: I missed the last train, so I'm still at the station. If I had caught it, I ___ at home now. | would be"
+c_mixed,B2.1,cond_mixed,B2.1,check,mcq,read,,thin-more-2.csv:18,"cond_mixed | B2.1 | mcq | Choose the correct option: She didn't go to university, so she isn't a nurse now. If she ___ to university, she would be a nurse. | had gone"
+c_mixed,B2.1,cond_mixed,B2.1,check,mcq,read,,thin-more-2.csv:19,"cond_mixed | B2.1 | mcq | Which sentence is NOT correct? | If I would have saved money, I would have a car now."
+c_mixed,B2.1,cond_mixed,B2.1,use,gap,read,,thin-more-2.csv:20,"cond_mixed | B2.1 | gap | I lost my glasses yesterday. If I ___ (not / lose) them, I ___ (can) read this menu now. | "
+c_mixed,B2.1,cond_mixed,B2.1,use,gap,read,,thin-more-2.csv:21,"cond_mixed | B2.1 | gap | We went to bed very late, and now we are tired. We ___ (not / be) so tired now if we ___ (go) to bed earlier. | "
+c_mixed,B2.1,cond_mixed,B2.1,use,text,read,,thin-more-2.csv:22,"cond_mixed | B2.1 | text | Write one sentence with if: I ate too much at lunch, so I feel sick now. | "
+c_mixed,B2.1,cond_mixed,B2.1,check,order,read,,thin-more-2.csv:23,cond_mixed | B2.1 | order | Put the words in order. | if we had booked a table we would be eating now
+c_mixed,B2.1,cond_mixed,B2.1,learn,mcq,read,,thin-more-2.csv:24,"cond_mixed | B2.1 | mcq | 'If I had taken the job in Oslo, I would live there now.' What does it mean? | I didn't take the job, and I don't live in Oslo."
 c_mixed,B2.1,cond_mixed,B2.1,check,order,read,,twins-2.csv:7,cond_mixed | B2.1 | order | Put the words in order. | if I had saved more money I would own a flat now
 c_mixed,B2.1,cond_mixed,B2.1,check,mcq,read,,twins-2.csv:8,"cond_mixed | B2.1 | mcq | Choose the correct option: I didn't charge my phone last night, so it's dead now. | If I had charged my phone, it would be working now."
 c_mixed,B2.1,cond_mixed,B2.1,check,mcq,read,,twins-2.csv:9,"cond_mixed | B2.1 | mcq | Which sentence is NOT correct? | If we would have caught the flight, we would be in Rome now."
@@ -4338,6 +4390,12 @@ pastpc,B2.1,narrative_b2,B2.2,check,gap,read,,compare-past-1.csv:54,"narrative_b
 pastpc,B2.1,narrative_b2,B2.2,use,gap,read,,compare-past-1.csv:57,"narrative_b2 | B2.2 | gap | By the time he retired, he ___ the same car for thirty years. (have) | "
 pastpc,B2.1,narrative_b2,B2.2,use,text,rule (new or changed task),,compare-past-1.csv:59,"narrative_b2 | B2.2 | text | Correct the mistake: When she sold the café, she had been owning it since 2010. | "
 pastpc,B2.1,narrative_b2,B2.2,check,order,read,,compare-past-1.csv:61,narrative_b2 | B2.2 | order | Put all the words in order. More than one answer is possible. | she had been working there for ten years when she left
+pastpc,B2.1,narrative_b2,B2.2,check,mcq,read,,thin-more-2.csv:57,"narrative_b2 | B2.2 | mcq | Choose the correct option: By the time the plumber arrived, water ___ through the ceiling for two hours. | had been coming"
+pastpc,B2.1,narrative_b2,B2.2,check,mcq,read,,thin-more-2.csv:58,"narrative_b2 | B2.2 | mcq | Choose the correct option: When we went out at noon, the streets were wet. It ___ since early morning. | had been raining"
+pastpc,B2.1,narrative_b2,B2.2,use,gap,read,,thin-more-2.csv:59,narrative_b2 | B2.2 | gap | We ___ (drive) for six hours when we finally saw the sea. | 
+pastpc,B2.1,narrative_b2,B2.2,use,gap,read,,thin-more-2.csv:60,"narrative_b2 | B2.2 | gap | When Jack retired, he ___ (teach) at the same school since 1990. | "
+pastpc,B2.1,narrative_b2,B2.2,use,gap,read,,thin-more-2.csv:61,narrative_b2 | B2.2 | gap | I was exhausted because I ___ (not / sleep) well for weeks. | 
+pastpc,B2.1,narrative_b2,B2.2,check,order,read,,thin-more-2.csv:62,narrative_b2 | B2.2 | order | Put the words in order. | they had been arguing for an hour when the police arrived
 pastpc,B2.1,narrative_b2,B2.2,check,order,read,,twins-2.csv:48,narrative_b2 | B2.2 | order | Put the words in order. | she had been learning French for years when she moved
 pastpc,B2.1,narrative_b2,B2.2,use,text,rule (new or changed task),,twins-2.csv:49,narrative_b2 | B2.2 | text | Correct the sentence. Keep *had*: The house had been belonging to my grandparents for decades before we bought it. | 
 pastpc,B2.1,narrative_b2,B2.2,use,gap,read,,typical-b2c1-1.csv:22,"narrative_b2 | B2.2 | gap | She was smiling when I saw her, but her eyes were red because she ___ . (cry) | "
@@ -4347,6 +4405,8 @@ pastpc_vs,B2.1,narrative_b2,B2.1,use,gap,read,,drill-more-1.csv:23,"narrative_b2
 pastpc_vs,B2.1,narrative_b2,B2.1,check,order,read,,drill-more-1.csv:24,narrative_b2 | B2.1 | order | Put the words in order. | she had been studying all night so she was very tired
 pastpc_vs,B2.1,narrative_b2,B2.1,use,gap,read,,twins-2.csv:42,"narrative_b2 | B2.1 | gap | By the time the bell rang, Eva ___ all ten questions, so she left early. (answer) | "
 pastpc_vs,B2.1,narrative_b2,B2.2,use,gap,read,,compare-past-1.csv:56,"narrative_b2 | B2.2 | gap | When I looked outside, it ___ any more, but the roads were still wet. (not / snow) | "
+pastpc_vs,B2.1,narrative_b2,B2.2,check,mcq,read,,thin-more-2.csv:63,"narrative_b2 | B2.2 | mcq | Choose the correct option: When I met Olga, she ___ three novels, and she was working on the fourth. | had written"
+pastpc_vs,B2.1,narrative_b2,B2.2,use,text,read,,thin-more-2.csv:64,"narrative_b2 | B2.2 | text | Correct the mistake: When the guests arrived, we had been cooking the whole dinner and it was ready. | "
 purpose_b2,B2.1,conj_clauses,B1.1,check,order,read,,conjunctions-1.csv:84,conj_clauses | B1.1 | order | Put the words in order. | we left early in order to avoid the traffic
 purpose_b2,B2.1,conj_clauses,B1.2,check,mcq,read,,conjunctions-1.csv:63,conj_clauses | B1.2 | mcq | Choose the correct option: He left home early in order ___ late. | not to be
 purpose_b2,B2.1,conj_clauses,B2.1,check,mcq,read,,conjunctions-1.csv:70,conj_clauses | B2.1 | mcq | Choose the correct option: They walked quietly so as ___ the baby. | not to wake
@@ -4355,6 +4415,9 @@ purpose_b2,B2.1,conj_b2,B2.1,check,mcq,read,,conjunctions-1.csv:90,conj_b2 | B2.
 purpose_b2,B2.1,conj_b2,B2.1,use,gap,read,,conjunctions-1.csv:102,conj_b2 | B2.1 | gap | Complete with one word: She spoke quietly so as ___ to wake the baby. | 
 purpose_b2,B2.1,conj_b2,B2.1,use,text,read,,conjunctions-1.csv:106,conj_b2 | B2.1 | text | Correct the mistake. Keep *for*: These boxes are for store old documents. | 
 purpose_b2,B2.1,conj_clauses,B2.1,learn,gap,read,,learn-drag-4.csv:29,conj_clauses | B2.1 | gap | They walked quietly so as ___ ___ wake the baby. | 
+purpose_b2,B2.1,conj_clauses,B2.1,check,mcq,read,,thin-more-2.csv:54,conj_clauses | B2.1 | mcq | Choose the correct option: I wrote the date in my diary ___ forget it. | so as not to
+purpose_b2,B2.1,conj_clauses,B2.1,use,gap,read,,thin-more-2.csv:55,conj_clauses | B2.1 | gap | Complete with one word: We left early so ___ we could get good seats. | 
+purpose_b2,B2.1,conj_clauses,B2.1,use,gap,read,,thin-more-2.csv:56,conj_clauses | B2.1 | gap | Complete with one word: He took notes in ___ to remember the details. | 
 purpose_b2,B2.1,conj_clauses,B2.1,check,mcq,read,,twins-1.csv:32,conj_clauses | B2.1 | mcq | Choose the correct option: I left early so as ___ late. | not to be
 purpose_b2,B2.1,conj_clauses,B2.1,use,gap,read,,twins-1.csv:33,conj_clauses | B2.1 | gap | Complete with one word: She spoke slowly in ___ to be understood. | 
 purpose_b2,B2.1,conj_clauses,B2.1,use,gap,read,,typical-b2c1-1.csv:14,conj_clauses | B2.1 | gap | I set two alarms in order ___ my early flight. (not / miss) | 

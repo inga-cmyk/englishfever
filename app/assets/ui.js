@@ -263,7 +263,6 @@
       '<circle cx="17.8" cy="15.6" r="1" fill="' + K + '"/><circle cx="22.2" cy="15.6" r="1" fill="' + K + '"/><path d="M18.4 17.6H21.6L20 19.6Z" fill="#F2A33A"/>' +
       '<path d="M13.6 21.2Q20 24 26.4 21.2V23.4Q20 26.2 13.6 23.4Z" fill="' + RED + '"/><rect x="22.6" y="22.8" width="2.4" height="5.4" rx=".8" fill="' + RED + '"/>',
     gnome: '<path d="M20 2.6C24.4 6 30.2 13.6 31.2 20.6H8.8C9.8 13.6 15.6 6 20 2.6Z" fill="' + RED + '"/><path d="M20 2.6C21.6 5 22.2 8 21.6 11" stroke="#A11F30" stroke-width=".9" fill="none" stroke-linecap="round"/>' +
-      '<path d="M20 10.6L21 12.8L23.4 13.1L21.6 14.7L22.1 17.1L20 15.9L17.9 17.1L18.4 14.7L16.6 13.1L19 12.8Z" fill="' + GOLD + '"/>' +
       '<path d="M9.4 22.4C8.8 30 14 36.4 20 37.4C26 36.4 31.2 30 30.6 22.4C28 24.6 25.4 25.6 23.2 25.6C22 27.4 18 27.4 16.8 25.6C14.6 25.6 12 24.6 9.4 22.4Z" fill="#FBFAF7"/>' +
       '<path d="M14 29.6Q16.4 31.4 18 30M26 29.6Q23.6 31.4 22 30M20 31V35" stroke="#E2DCCF" stroke-width=".8" fill="none" stroke-linecap="round"/>' +
       '<rect x="7.8" y="19.2" width="24.4" height="3.8" rx="1.9" fill="#FBFAF7"/><circle cx="20" cy="25" r="3.2" fill="#E8A57E"/><circle cx="19.1" cy="24.1" r=".8" fill="#fff" opacity=".6"/>',

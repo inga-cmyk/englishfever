@@ -13,6 +13,8 @@ final class Mistakes
 {
     public const DAYS = 45;       // older mistakes are let go
     private const SCAN_LIMIT = 3000;
+    /** An open mistake whose own sentence was right in this many different practices since the last mistake is fixed (18 December). */
+    public const RIGHT_SESSIONS = 3;
 
     /**
      * @param array<int,string> $plLevels level found by a placement session that has no saved report yet (session id => level)
@@ -43,6 +45,7 @@ final class Mistakes
                 $open[$id]['tries']++;
                 $open[$id]['day'] = $day;
                 $open[$id]['right_days'] = [];   // wrong again: the two later days start again
+                $open[$id]['right_ses'] = [];
                 foreach ($solid as $sid => $sv) {
                     if (self::similar($sv, $r)) { unset($solid[$sid]); $reopened++; }
                 }
@@ -51,7 +54,10 @@ final class Mistakes
             if (isset($open[$id])) {   // the same sentence right again: a repeat; it fixes the mistake only when right on two different later days
                 $open[$id]['retried'] = true;   // (teacher, 23 November, option A; the same day never counts)
                 if ($day !== $open[$id]['day']) $open[$id]['right_days'][$day] = true;
-                if (count($open[$id]['right_days'] ?? []) >= 2) {
+                // or right in three different practices since the last mistake (teacher, 18 December: "if the sentence has been done right
+                // n times, why does it keep coming back?"; a learner met one sentence 19 times)
+                $open[$id]['right_ses'][(int) $r['psession_id']] = true;
+                if (count($open[$id]['right_days'] ?? []) >= 2 || count($open[$id]['right_ses']) >= self::RIGHT_SESSIONS) {
                     $solid[$id] = ['item_id' => $id, 'skill' => $open[$id]['skill'], 'level' => $open[$id]['level'], 'bloom' => $open[$id]['bloom'], 'day' => $day, 'items' => [$id => 1]];
                     unset($open[$id]); $fixed++;
                 }
@@ -178,6 +184,15 @@ final class Mistakes
         $scan = $scan ?? self::scan($uid);
         $limit = date('Y-m-d', time() - 2 * 86400);
         $due = array_filter($scan['solid'], fn($v, $id) => ($v['checked_day'] ?? $v['day']) <= $limit && Content::item((string) $id), ARRAY_FILTER_USE_BOTH);
+        // a review asks a NEW sentence; a mistake whose point has no other task is not reviewed (before 18 December the review fell back
+        // on the same sentence, which never locks the mistake in, so it came back every two days: one learner met it 19 times)
+        $open = array_fill_keys(array_keys($scan['open']), true);
+        foreach ($due as $id => $v) {
+            $mt = Content::item((string) $id); $pt = Content::point($mt);
+            $ex = $open + ($v['items'] ?? []);
+            $t = $pt !== null ? self::twinOfPoint($uid, (string) $id, $ex, $pt) : self::twin($uid, (string) $id, $ex);
+            if (!$t) unset($due[$id]);
+        }
         uasort($due, fn($a, $b) => strcmp($a['day'], $b['day']));
         return array_map('strval', array_keys($due));
     }

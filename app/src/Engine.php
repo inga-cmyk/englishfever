@@ -686,6 +686,9 @@ final class Engine
     /** Topics that test the same thing in the level test (word order of a question inside a sentence): one question for all. */
     private const PL_FAMILY = ['rep_questions', 'ind_polite', 'ind_advanced'];
 
+    /** Right answers after which a sentence is left out while its topic has other tasks (teacher, 18 December). */
+    public const DRILLED = 3;
+
     private static function pickNext(array &$ses): ?array
     {
         $st = $ses['state'];
@@ -717,7 +720,16 @@ final class Engine
             // the most similar task of the same grammar point; no task of another point stands in for it (teacher, 16 November)
             $t = $pt !== null ? Mistakes::twinOfPoint((int) $ses['user_id'], $mid, $served + $open, $pt) : Mistakes::twin((int) $ses['user_id'], $mid, $served + $open);
             if ($t) return $t;
-            return $mt;
+            // no other sentence of the point is left: the sentence itself, but never twice in one practice and never as a review
+            // (18 December: a review that fell back on the same sentence brought it back every two days; the own sentence and its
+            // "twin" were the same sentence twice in a row)
+            if ($mt && !isset($served[$mid]) && empty($st['review'][$mid])) return $mt;
+            array_splice($ses['state']['queue'], $count, 1);
+            $own = [];
+            foreach ($ses['state']['own'] ?? [] as $i => $v) $own[$i > $count ? $i - 1 : $i] = $v;
+            $ses['state']['own'] = $own;
+            $ses['target_len'] = max($count, (int) $ses['target_len'] - 1);
+            return self::pickNext($ses);
         }
         // slip or gap: a task like the one just missed comes back soon, in a different sentence (and from other angles when it is missed again)
         if (!$placement && !empty($st['probes'])) {
@@ -885,9 +897,11 @@ final class Engine
         // how often (and how lately) the learner has met each task: new tasks come first, so the same sentences do not return again and again
         $times = [];
         $lastSeen = [];
-        foreach (Db::all('SELECT item_id, COUNT(1) AS c, MAX(created_at) AS t FROM attempts WHERE user_id = ? GROUP BY item_id', [$ses['user_id']]) as $r) {
+        $rightN = [];
+        foreach (Db::all('SELECT item_id, COUNT(1) AS c, MAX(created_at) AS t, SUM(correct) AS r FROM attempts WHERE user_id = ? GROUP BY item_id', [$ses['user_id']]) as $r) {
             $times[$r['item_id']] = (int) $r['c'];
             $lastSeen[$r['item_id']] = (int) $r['t'];
+            $rightN[$r['item_id']] = (int) $r['r'];
         }
 
         // tasks the learner got wrong, and tasks like them, come back now and then (never right after the mistake, never more than one in four)
@@ -902,6 +916,12 @@ final class Engine
                     if (!isset($recentIds[$mid])) $missed[$mid] = $m;
                 }
             }
+        }
+        // a sentence the learner has already answered right three times or more is not asked again while the topic has any other
+        // task (teacher, 18 December: path repeats of 10-15 right answers of one sentence)
+        if (!$placement) {
+            $fresh = array_values(array_filter($pool, fn($it) => isset($missed[$it['id']]) || ($rightN[$it['id']] ?? 0) < self::DRILLED));
+            if ($fresh) $pool = $fresh;
         }
         // a similar mix of question types in every session: choose / drag (word order, matching, word bank) / type a word / type the sentence / open writing
         $mixCount = ['choose' => 0, 'drag' => 0, 'word' => 0, 'sentence' => 0, 'write' => 0];

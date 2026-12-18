@@ -1667,9 +1667,12 @@ ul.rc-main li::marker { color: var(--good); }
   filter: drop-shadow(0 0 4px rgba(201,162,74,.55));
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
-.study-card:hover::before { animation: study-run 1.2s ease-out 1; }   /* only on hover (teacher, 17 December) */
+/* the light runs once every 10 seconds by itself (teacher, 18 December), and once more on hover */
+.study-card::before { animation: study-blink 10s ease-out 2s infinite; }
+.study-card:hover::before { animation: study-run 1.2s ease-out 1; }
 @keyframes study-run { 0% { --study-a: 0deg; opacity: 1; } 85% { opacity: 1; } 100% { --study-a: 360deg; opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .study-card:hover::before { animation: none; } }
+@keyframes study-blink { 0% { --study-a: 0deg; opacity: 1; } 10% { opacity: 1; } 12% { --study-a: 360deg; opacity: 0; } 100% { --study-a: 360deg; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .study-card::before, .study-card:hover::before { animation: none; } }
 .study-cal { flex: none; width: 52px; border-radius: 9px; overflow: hidden; background: #F7F4EE; border: 2px solid #DC5A72; text-align: center; }
 .study-cal-m { display: block; background: #DC5A72; color: #fff; font-weight: 800; font-size: .72rem; letter-spacing: .06em; padding: 3px 0; }
 .study-cal-d { display: block; padding: 5px 0 6px; }

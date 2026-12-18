@@ -19,6 +19,14 @@ a_an,A2.1,articles,B1.2,check,order,read,,b1-new-1.csv:46,articles | B1.2 | orde
 a_an,A2.1,articles,B1.2,check,order,read,,b1-new-1.csv:47,articles | B1.2 | order | Put the words in order. | she spent half an hour waiting for the bus
 a_an,A2.1,articles,B1.2,check,mcq,read,,b1-new-1.csv:71,articles | B1.2 | mcq | Choose the correct option: What ___ beautiful view! | a
 a_an,A2.1,articles,B1.2,check,mcq,read,,b1-new-1.csv:72,articles | B1.2 | mcq | Which sentence is correct? | She spent half an hour waiting for the bus.
+a_an,A2.1,articles,B1.2,check,mcq,read,,thin-more-4.csv:26,articles | B1.2 | mcq | Choose the correct option: What ___ strange idea! | a
+a_an,A2.1,articles,B1.2,check,mcq,read,,thin-more-4.csv:27,articles | B1.2 | mcq | Choose the correct option: The meeting lasted half ___ hour. | an
+a_an,A2.1,articles,B1.2,use,gap,read,,thin-more-4.csv:28,"articles | B1.2 | gap | Complete with *a*, *an* or *the*: It was such ___ interesting film that I watched it twice. | "
+a_an,A2.1,articles,B1.2,use,gap,read,,thin-more-4.csv:29,"articles | B1.2 | gap | Complete with *a*, *an* or *the*: What ___ lovely garden you have! | "
+a_an,A2.1,articles,B1.2,check,mcq,read,,thin-more-4.csv:30,articles | B1.2 | mcq | Which sentence has a mistake? | What an useful app!
+a_an,A2.1,articles,B1.2,use,text,read,,thin-more-4.csv:31,articles | B1.2 | text | Correct the mistake: We waited for a half an hour. | 
+a_an,A2.1,articles,B1.2,check,order,read,,thin-more-4.csv:32,articles | B1.2 | order | Put the words in order. | it was such a cold morning that we stayed inside
+a_an,A2.1,articles,B1.2,check,mcq,read,,thin-more-4.csv:33,articles | B1.2 | mcq | Choose the correct option: She's one of ___ funniest people I know. | the
 a_an,A2.1,articles,B1.2,check,order,read,,twins-2.csv:34,articles | B1.2 | order | Put the words in order. | she spent half an hour choosing a jacket
 a_an,A2.1,articles,B1.2,check,order,read,,twins-2.csv:35,articles | B1.2 | order | Put the words in order. | what a useful skill to have at work
 a_few,A2.1,quantity,A2.1,check,mcq,read,,gap-fill-a2-1.csv:44,quantity | A2.1 | mcq | Which sentence has a mistake? | I put a few salt in the soup.
@@ -48,6 +56,14 @@ a_the,A2.1,articles,B1.1,check,order,read,,b1-new-1.csv:43,articles | B1.1 | ord
 a_the,A2.1,articles,B1.1,check,gap,read,,b1-new-1.csv:51,"articles | B1.1 | gap | I'd like ___ glass of water, please. | "
 a_the,A2.1,articles,B1.1,check,gap,read,,b1-new-1.csv:52,articles | B1.1 | gap | We stayed at ___ hotel near the station. ___ hotel was clean. | 
 a_the,A2.1,articles,B1.1,learn,match,read,,b1-new-1.csv:77,articles | B1.1 | match | Match each rule with its example. | first mention = I bought a jacket. ; already mentioned = The jacket was cheap. ; general plural = Jackets are expensive. ; the best of all = It is the best jacket in the shop.
+a_the,A2.1,articles,B1.1,use,gap,read,,thin-more-4.csv:18,"articles | B1.1 | gap | Complete with *a*, *an* or *the*: I bought ___ new lamp yesterday. ___ lamp is from Sweden. | "
+a_the,A2.1,articles,B1.1,use,gap,read,,thin-more-4.csv:19,"articles | B1.1 | gap | Complete with *a*, *an* or *the*: Can you close ___ door, please? It's cold. | "
+a_the,A2.1,articles,B1.1,use,gap,read,,thin-more-4.csv:20,"articles | B1.1 | gap | Complete with *a*, *an* or *the*: My brother is ___ engineer. | "
+a_the,A2.1,articles,B1.1,check,mcq,read,,thin-more-4.csv:21,articles | B1.1 | mcq | Choose the correct option: We had ___ amazing holiday in Greece. | an
+a_the,A2.1,articles,B1.1,check,mcq,read,,thin-more-4.csv:22,articles | B1.1 | mcq | Choose the correct option: Who is ___ oldest person in your family? | the
+a_the,A2.1,articles,B1.1,check,mcq,read,,thin-more-4.csv:23,articles | B1.1 | mcq | Which sentence has a mistake? | Sun was very hot yesterday.
+a_the,A2.1,articles,B1.1,use,text,read,,thin-more-4.csv:24,articles | B1.1 | text | Correct the mistake: My father is a best cook in our family. | 
+a_the,A2.1,articles,B1.1,check,order,read,,thin-more-4.csv:25,articles | B1.1 | order | Put the words in order. | I bought a lamp and a rug but the lamp was broken
 a_the,A2.1,articles,B1.2,learn,match,read,,b1-new-1.csv:78,articles | B1.2 | match | Match each pattern with its example. | what + a / an = What a view! ; the + nationality = the Swiss ; half + a / an = half an hour ; the + adjective = the rich
 adj_adv,A2.1,adverbs,A2.2,check,gap,read,,b1-new-5.csv:53,adverbs | A2.2 | gap | She sings ___. | 
 adj_adv,A2.1,adverbs,A2.2,check,gap,read,,b1-new-5.csv:54,adverbs | A2.2 | gap | He drives very ___. | 
@@ -1365,6 +1381,14 @@ link_however,A2.2,conj_linkers,A2.2,check,mcq,read,,thin-more-3.csv:43,"conj_lin
 link_however,A2.2,conj_linkers,A2.2,use,gap,read,,thin-more-3.csv:44,"conj_linkers | A2.2 | gap | Complete with one word: ___ I studied a lot, I didn't pass the test. | "
 link_however,A2.2,conj_linkers,B1.1,use,gap,read,,conjunctions-1.csv:47,"conj_linkers | B1.1 | gap | Complete with one word: ___ she studied hard, she failed the exam. | "
 link_however,A2.2,conj_linkers,B1.1,learn,gap,read,,learn-drag-3.csv:31,"conj_linkers | B1.1 | gap | ___ it rained all day, we enjoyed our trip. | "
+link_however,A2.2,conj_linkers,B1.1,check,mcq,read,,thin-more-4.csv:42,"conj_linkers | B1.1 | mcq | Choose the correct option: The tickets were expensive. ___, we enjoyed the show. | However"
+link_however,A2.2,conj_linkers,B1.1,check,mcq,read,,thin-more-4.csv:43,"conj_linkers | B1.1 | mcq | Choose the correct option: ___ the bad reviews, the restaurant was full. | Despite"
+link_however,A2.2,conj_linkers,B1.1,use,gap,read,,thin-more-4.csv:44,conj_linkers | B1.1 | gap | Complete with one word: The road was closed because ___ an accident. | 
+link_however,A2.2,conj_linkers,B1.1,use,gap,read,,thin-more-4.csv:45,"conj_linkers | B1.1 | gap | Complete with one word: ___ he is only sixteen, he speaks four languages. | "
+link_however,A2.2,conj_linkers,B1.1,use,text,read,,thin-more-4.csv:46,conj_linkers | B1.1 | text | Join with *however*: The job is well paid. The hours are very long. | 
+link_however,A2.2,conj_linkers,B1.1,use,text,read,,thin-more-4.csv:47,conj_linkers | B1.1 | text | Rewrite with *because of*: We stayed at home because it was very cold. | 
+link_however,A2.2,conj_linkers,B1.1,check,mcq,read,,thin-more-4.csv:48,"conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | Although it was late, but we kept talking."
+link_however,A2.2,conj_linkers,B1.1,check,order,read,,thin-more-4.csv:49,conj_linkers | B1.1 | order | Put the words in order. | the flight was delayed because of the fog
 link_however,A2.2,conj_linkers,B1.1,use,gap,read,,twins-3.csv:31,"conj_linkers | B1.1 | gap | Complete with one word: ___ it rained all day, we enjoyed our trip. | "
 link_time,A2.2,time_clauses,A2.2,check,mcq,read,,conjunctions-1.csv:33,"conj_linkers | A2.2 | mcq | Choose the correct option: I had a shower. ___, I made breakfast. | Then"
 link_time,A2.2,time_clauses,A2.2,check,mcq,read,,conjunctions-1.csv:34,conj_linkers | A2.2 | mcq | Choose the correct option: I listen to podcasts ___ I'm cooking. | while
@@ -3030,6 +3054,12 @@ pastp_form,B1.1,narrative,B1.1,check,mcq,read,,compare-past-1.csv:34,"narrative 
 pastp_form,B1.1,narrative,B1.1,use,gap,read,,compare-past-1.csv:35,"narrative | B1.1 | gap | When Sarah arrived at the party, Paul wasn't there. He ___ home. (go) | "
 pastp_form,B1.1,narrative,B1.1,use,gap,read,,compare-past-1.csv:36,"narrative | B1.1 | gap | When we got home, we found that somebody ___ into the flat. (break) | "
 pastp_form,B1.1,narrative,B1.1,use,gap,read,,compare-past-1.csv:44,narrative | B1.1 | gap | The house was dirty. They ___ it for weeks. (not / clean) | 
+pastp_form,B1.1,narrative,B1.1,check,mcq,read,,thin-more-4.csv:2,"narrative | B1.1 | mcq | Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one. | had left"
+pastp_form,B1.1,narrative,B1.1,check,mcq,read,,thin-more-4.csv:3,narrative | B1.1 | mcq | Choose the correct option: I wasn't hungry at dinner because I ___ a big lunch. | had eaten
+pastp_form,B1.1,narrative,B1.1,use,gap,read,,thin-more-4.csv:4,"narrative | B1.1 | gap | When I opened my bag, I saw that I ___ (forget) my keys. | "
+pastp_form,B1.1,narrative,B1.1,use,gap,read,,thin-more-4.csv:5,narrative | B1.1 | gap | Anna was nervous on the plane. She ___ (never / fly) before. | 
+pastp_form,B1.1,narrative,B1.1,use,gap,read,,thin-more-4.csv:6,"narrative | B1.1 | gap | By the time the police arrived, the thief ___ (run) away. | "
+pastp_form,B1.1,narrative,B1.1,use,text,read,,thin-more-4.csv:7,narrative | B1.1 | text | Join the sentences with *because*: I couldn't pay. I had left my wallet at home. | 
 pastp_form,B1.1,past_perfect,B1.2,learn,mcq,read,ppf-B12-2a-r2,built-in,"past_perfect | B1.2 | mcq | In 'When I got to the station, the train had left', which happened first? | The train left."
 pastp_form,B1.1,past_perfect,B1.2,use,gap,read,ppf-B12-3a-r4,built-in,past_perfect | B1.2 | gap | She was upset because she ___ her phone. (lose) | 
 pastp_form,B1.1,past_perfect,B1.2,use,text,read,ppf-B12-3c-r3,built-in,"past_perfect | B1.2 | text | Join with *After*, and show which came first: I finished work. Then I went home. | "
@@ -3490,6 +3520,14 @@ c3,B1.2,cond_third,B2.2,learn,gap,read,,learn-drag-4.csv:22,"cond_third | B2.2 |
 c3,B1.2,cond_third,B2.2,learn,order,rule,,learn-drag-4.csv:23,cond_third | B2.2 | order | Put the words in order. | if I'd known about the traffic I would've left earlier
 c3,B1.2,cond_third,B2.2,learn,gap,read,,learn-drag-4.csv:24,"cond_third | B2.2 | gap | If I had ___ the impact of my decision, I would have ___ differently. | "
 c3,B1.2,cond_third,B2.2,learn,order,rule,,learn-drag-4.csv:25,cond_third | B2.2 | order | Put the words in order. | if we had known about the problem we would have called you
+c3,B1.2,cond_third,B2.2,check,mcq,read,,thin-more-4.csv:50,"cond_third | B2.2 | mcq | Choose the correct option: The meeting was a disaster. If we ___ better, we might have got the contract. | had prepared"
+c3,B1.2,cond_third,B2.2,check,mcq,read,,thin-more-4.csv:51,"cond_third | B2.2 | mcq | Which sentence is NOT correct? | If the hotel would have had a pool, we would have stayed longer."
+c3,B1.2,cond_third,B2.2,use,gap,read,,thin-more-4.csv:52,"cond_third | B2.2 | gap | The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back. | "
+c3,B1.2,cond_third,B2.2,use,gap,read,,thin-more-4.csv:53,cond_third | B2.2 | gap | I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me. | 
+c3,B1.2,cond_third,B2.2,use,text,read,,thin-more-4.csv:54,"cond_third | B2.2 | text | Start with *If we had*: We didn't book early, so we didn't get tickets. | "
+c3,B1.2,cond_third,B2.2,use,text,read,,thin-more-4.csv:55,"cond_third | B2.2 | text | Start with *If I hadn't*: I missed the bus, so I was late for the interview. | "
+c3,B1.2,cond_third,B2.2,check,order,read,,thin-more-4.csv:56,cond_third | B2.2 | order | Put the words in order. | we would have won if our best player hadn't been injured
+c3,B1.2,cond_third,B2.2,check,mcq,read,,thin-more-4.csv:57,"cond_third | B2.2 | mcq | Choose the correct option: If she hadn't taken that photo, nobody ___ about the problem. | would have known"
 c3,B1.2,cond_third,B2.2,check,mcq,read,,twins-1.csv:48,"cond_third | B2.2 | mcq | We got lost yesterday because we didn't check the map. Imagine the opposite: 'If we ___ the map, we ___ lost.' | had checked / wouldn't have got"
 c3,B1.2,cond_third,B2.2,use,gap,read,,twins-1.csv:49,"cond_third | B2.2 | gap | She stayed late and missed the last bus. If she ___ (not / stay) so late, she ___ (not / miss) the last bus. | "
 c3,B1.2,cond_third,B2.2,check,mcq,read,,twins-1.csv:50,"cond_third | B2.2 | mcq | Which sentence is NOT correct? | If they'd have asked me, I would've helped."
@@ -3539,6 +3577,14 @@ cmp_double,B1.2,comparison,B1.1,check,mcq,read,,twins-1.csv:23,"comparison | B1.
 cmp_double,B1.2,comparison,B1.2,check,mcq,read,,comparison-1.csv:41,"comparison | B1.2 | mcq | Choose the correct option: The more I practise, ___ I feel. | the more confident"
 cmp_double,B1.2,comparison,B1.2,use,gap,read,,comparison-1.csv:42,comparison | B1.2 | gap | It is getting ___ and ___ every day. (cold) | 
 cmp_double,B1.2,comparison,B1.2,check,order,read,,comparison-1.csv:50,comparison | B1.2 | order | Put the words in order. | the more you practise the better you get
+cmp_double,B1.2,comparison,B1.2,check,mcq,read,,thin-more-4.csv:34,"comparison | B1.2 | mcq | Choose the correct option: The older I get, ___ I worry. | the less"
+cmp_double,B1.2,comparison,B1.2,use,gap,read,,thin-more-4.csv:35,"comparison | B1.2 | gap | Complete the comparison: The ___ (early) you start, the sooner you finish. | "
+cmp_double,B1.2,comparison,B1.2,check,mcq,read,,thin-more-4.csv:36,comparison | B1.2 | mcq | Choose the correct option: My new phone is ___ my old one. | twice as fast as
+cmp_double,B1.2,comparison,B1.2,use,gap,read,,thin-more-4.csv:37,comparison | B1.2 | gap | Complete the comparison with one word: Tallinn isn't as big ___ Riga. | 
+cmp_double,B1.2,comparison,B1.2,check,mcq,read,,thin-more-4.csv:38,comparison | B1.2 | mcq | Choose the correct option: This is ___ book I have ever read. | the most interesting
+cmp_double,B1.2,comparison,B1.2,use,text,read,,thin-more-4.csv:39,comparison | B1.2 | text | Say the same with *not as … as*: My flat is smaller than yours. | 
+cmp_double,B1.2,comparison,B1.2,check,mcq,read,,thin-more-4.csv:40,comparison | B1.2 | mcq | Which sentence is NOT correct? | It's getting more and more cold.
+cmp_double,B1.2,comparison,B1.2,check,order,read,,thin-more-4.csv:41,comparison | B1.2 | order | Put the words in order. | the faster you drive the more fuel you use
 cmp_modify,B1.2,comparison,B1.1,check,mcq,read,,comparison-1.csv:28,"comparison | B1.1 | mcq | Choose the correct option: The new hotel is ___ comfortable than the old one, so we will stay there again. | much more"
 cmp_modify,B1.2,comparison,B1.1,learn,mcq,read,,comparison-1.csv:32,comparison | B1.1 | mcq | Which sentence says the difference is small? | This bag is slightly bigger than that one.
 cmp_modify,B1.2,comparison,B1.1,learn,gap,read,,comparison-1.csv:34,comparison | B1.1 | gap | Prices in the city centre are far ___ than in the suburbs. (high) | 
@@ -3758,6 +3804,11 @@ iq_yn,B1.2,ind_polite,B1.2,learn,order,read,,rq-order-1.csv:45,ind_polite | B1.2
 narr_mix,B1.2,narrative,B1.2,use,gap,read,,compare-past-1.csv:38,narrative | B1.2 | gap | I got up and ___ out of the window. The sun ___. (look / shine) | 
 narr_mix,B1.2,narrative,B1.2,use,gap,read,,compare-past-1.csv:42,narrative | B1.2 | gap | Kate wasn't at home when I phoned. She ___ at her mother's house at that moment. (be) | 
 narr_mix,B1.2,narrative,B1.2,use,gap,rule (new or changed task),,compare-past-1.csv:43,narrative | B1.2 | gap | Kate ___ home when I phoned. (just / get) | 
+narr_mix,B1.2,narrative,B1.2,use,gap,read,,thin-more-4.csv:10,"narrative | B1.2 | gap | It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella. | "
+narr_mix,B1.2,narrative,B1.2,use,gap,read,,thin-more-4.csv:11,"narrative | B1.2 | gap | When I ___ (arrive) at work, I ___ (realise) that I ___ (leave) my laptop on the bus. | "
+narr_mix,B1.2,narrative,B1.2,check,mcq,read,,thin-more-4.csv:12,narrative | B1.2 | mcq | Choose the correct option: The sun was shining and the birds ___ when I woke up. | were singing
+narr_mix,B1.2,narrative,B1.2,check,mcq,read,,thin-more-4.csv:13,narrative | B1.2 | mcq | Choose the correct option: I knew the way because I ___ there many times before. | had been
+narr_mix,B1.2,narrative,B1.2,use,text,read,,thin-more-4.csv:14,"narrative | B1.2 | text | Correct the mistake: When we arrived at the hotel, we found that they gave our room to someone else. | "
 narr_mix,B1.2,narrative,B1.2,use,gap,read,,twins-2.csv:3,narrative | B1.2 | gap | Use the verbs in brackets: I opened the curtains and ___ outside. It ___ heavily. (look / snow) | 
 narr_mix,B1.2,narrative,B1.2,learn,gap,read,,twins-2.csv:6,narrative | B1.2 | gap | Leo didn't answer my call. He ___ in a meeting at that moment. (be) | 
 neednt,B1.2,more_modals,B1.1,check,order,read,,b1-new-4.csv:4,more_modals | B1.1 | order | Put the words in order. | you needn't wait for me
@@ -3818,6 +3869,8 @@ pastp_by,B1.2,narrative,B1.1,check,mcq,read,,compare-past-1.csv:32,"narrative | 
 pastp_by,B1.2,narrative,B1.1,use,gap,read,,compare-past-1.csv:37,"narrative | B1.1 | gap | By the time we asked Karen to come to the cinema, she ___ the film. (already / see) | "
 pastp_by,B1.2,narrative,B1.1,use,gap,read,,compare-past-1.csv:40,"narrative | B1.1 | gap | Ana: 'Did you have lunch with your colleagues yesterday?'
 Tom: 'No, when I got to the café, they ___ eating.' (already / finish) | "
+pastp_by,B1.2,narrative,B1.1,check,mcq,read,,thin-more-4.csv:8,"narrative | B1.1 | mcq | Which sentence is NOT correct? | When I arrived at the party, most people have already gone home."
+pastp_by,B1.2,narrative,B1.1,check,order,read,,thin-more-4.csv:9,narrative | B1.1 | order | Put the words in order. | when I got home my parents had already gone to bed
 pastp_by,B1.2,past_perfect,B1.2,check,mcq,read,ppf-B12-1a-r3,built-in,"past_perfect | B1.2 | mcq | Choose the correct option: The bus left at 8.00. We got to the stop at 8.05. When we got there, the bus ___ already ___. | had ... left"
 pastp_by,B1.2,past_perfect,B1.2,use,gap,read,ppf-B12-3b,built-in,"past_perfect | B1.2 | gap | By the time I called, he ___ out. (already / go) | "
 pastp_by,B1.2,past_perfect,B1.2,check,mcq,read,ppf-B12-4a-r2,built-in,"past_perfect | B1.2 | mcq | Which sentence is NOT correct? | When I arrived, she already has left."
@@ -3840,6 +3893,9 @@ pastp_by,B1.2,past_perfect,B1.2,check,mcq,read,,b1-upgrades-1.csv:26,"past_perfe
 pastp_by,B1.2,past_perfect,B1.2,use,gap,read,,b1-upgrades-1.csv:27,"past_perfect | B1.2 | gap | When she arrived, her colleagues ___ the meeting room. (already / leave) | "
 pastp_by,B1.2,narrative,B1.2,use,gap,read,,compare-past-1.csv:39,narrative | B1.2 | gap | We weren't hungry. We ___ lunch. (just / have) | 
 pastp_by,B1.2,narrative,B1.2,check,order,read,,compare-past-1.csv:45,narrative | B1.2 | order | Put the words in order. | she had already left when i arrived
+pastp_by,B1.2,narrative,B1.2,check,mcq,read,,thin-more-4.csv:15,narrative | B1.2 | mcq | Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started. | had gone
+pastp_by,B1.2,narrative,B1.2,use,gap,read,,thin-more-4.csv:16,narrative | B1.2 | gap | We didn't need to buy bread. Dad ___ (already / buy) some. | 
+pastp_by,B1.2,narrative,B1.2,check,order,read,,thin-more-4.csv:17,narrative | B1.2 | order | Put the words in order. | she had just sat down when the phone rang
 pastp_by,B1.2,narrative,B1.2,use,gap,read,,twins-2.csv:4,narrative | B1.2 | gap | Tom didn't want a coffee. He ___ one. (just / drink) | 
 pastp_by,B1.2,narrative,B1.2,use,gap,read,,twins-2.csv:5,narrative | B1.2 | gap | Write one word in each gap: I missed the first minute of the lesson. It ___ just ___ when I joined. (start) | 
 pastp_order,B1.2,narrative,B1.1,use,gap,read,,compare-past-1.csv:41,"narrative | B1.1 | gap | A: Was Tom there when you arrived? B: Yes, but he ___ soon afterwards. (leave) | "
@@ -4098,6 +4154,14 @@ rep_q_yn,B1.2,rep_questions,B2.2,check,mcq,read,rq-B22-5a-r2,built-in,rep_questi
 rep_q_yn,B1.2,rep_questions,B2.2,learn,gap,read,rq-B22-6a-r3,built-in,rep_questions | B2.2 | gap | 'Is the data accurate?' → The editor asked me ___. | 
 rep_q_yn,B1.2,rep_questions,B2.2,learn,gap,read,,learn-drag-3.csv:16,rep_questions | B2.2 | gap | He asked whether or not ___ ___ coming. | 
 rep_q_yn,B1.2,rep_questions,B2.2,learn,gap,read,,learn-drag-3.csv:17,rep_questions | B2.2 | gap | Mr Ozols asked whether the invoices ___ ___ sent. | 
+rep_q_yn,B1.2,rep_questions,B2.2,check,mcq,read,,thin-more-4.csv:58,rep_questions | B2.2 | mcq | 'Have you ever worked abroad?' Which sentence reports the interviewer's question? | She asked whether I had ever worked abroad.
+rep_q_yn,B1.2,rep_questions,B2.2,check,mcq,read,,thin-more-4.csv:59,rep_questions | B2.2 | mcq | 'How do I turn this machine on?' Which sentence reports it? | He asked me how to turn the machine on.
+rep_q_yn,B1.2,rep_questions,B2.2,use,gap,read,,thin-more-4.csv:60,rep_questions | B2.2 | gap | Report it: 'Will the results be ready by Monday?' → The client asked ___ the results would be ready by Monday. | 
+rep_q_yn,B1.2,rep_questions,B2.2,use,gap,read,,thin-more-4.csv:61,rep_questions | B2.2 | gap | Report it: 'Why did you leave your last job?' → They asked me why I ___ (leave) my last job. | 
+rep_q_yn,B1.2,rep_questions,B2.2,use,text,read,,thin-more-4.csv:62,rep_questions | B2.2 | text | Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?' | 
+rep_q_yn,B1.2,rep_questions,B2.2,use,text,read,,thin-more-4.csv:63,rep_questions | B2.2 | text | Report the question. Start with *The manager asked us*: 'Have you finished the report?' | 
+rep_q_yn,B1.2,rep_questions,B2.2,check,mcq,read,,thin-more-4.csv:64,rep_questions | B2.2 | mcq | Which sentence is NOT correct? | The guide asked us did we want a break.
+rep_q_yn,B1.2,rep_questions,B2.2,check,order,read,,thin-more-4.csv:65,rep_questions | B2.2 | order | Put the words in order. | they asked me whether I could start on Monday
 rep_q_yn,B1.2,rep_questions,B2.2,check,mcq,read,,twins-3.csv:16,rep_questions | B2.2 | mcq | Which sentence is NOT correct? | He asked whether or not was I coming.
 rep_q_yn,B1.2,rep_questions,B2.2,check,mcq,read,,twins-3.csv:17,rep_questions | B2.2 | mcq | Which sentence is correct? | Mr Ozols asked whether the invoices had been sent.
 rep_stay,B1.2,rep_statements,B2.1,learn,mcq,read,rs-B21-2a-r5,built-in,rep_statements | B2.1 | mcq | The teacher's words: 'The Earth goes round the Sun.' Why can we report them as 'The teacher said the Earth goes round the Sun'? | Because it is still true.
@@ -4410,6 +4474,14 @@ iq_whether,B2.1,ind_advanced,B2.2,learn,order,rule,,learn-drag-3.csv:29,ind_adva
 iq_whether,B2.1,ind_advanced,B2.2,check,mcq,read,,twins-2.csv:17,ind_advanced | B2.2 | mcq | Choose the correct option: The question is ___. | whether the supplier can meet the deadline
 iq_whether,B2.1,ind_advanced,B2.2,check,mcq,read,,twins-3.csv:24,ind_advanced | B2.2 | mcq | Which sentence is NOT correct? | We can't decide whether booking the hotel.
 iq_whether,B2.1,ind_advanced,B2.2,use,gap,read,,typical-b2c1-1.csv:40,ind_advanced | B2.2 | gap | Our holiday plans depend on ___ my boss gives me the week off or not. | 
+its_time_past,B2.1,unreal_time,B2.2,check,mcq,read,,thin-more-4.csv:74,unreal_time | B2.2 | mcq | Choose the correct option: It's almost midnight. It's time we ___ home. | went
+its_time_past,B2.1,unreal_time,B2.2,use,gap,read,,thin-more-4.csv:75,unreal_time | B2.2 | gap | Your shoes are falling apart. It's high time you ___ (buy) a new pair. | 
+its_time_past,B2.1,unreal_time,B2.2,check,mcq,read,,thin-more-4.csv:76,unreal_time | B2.2 | mcq | Choose the correct option: I'd rather you ___ the window. It's freezing. | didn't open
+its_time_past,B2.1,unreal_time,B2.2,check,mcq,read,,thin-more-4.csv:77,unreal_time | B2.2 | mcq | Choose the correct option: I'd rather ___ by train than by bus. | travel
+its_time_past,B2.1,unreal_time,B2.2,use,gap,read,,thin-more-4.csv:78,"unreal_time | B2.2 | gap | I'd rather you ___ (not / smoke) in the car, please. | "
+its_time_past,B2.1,unreal_time,B2.2,use,text,read,,thin-more-4.csv:79,unreal_time | B2.2 | text | Start with *It's about time*: The council should fix the road outside our house. | 
+its_time_past,B2.1,unreal_time,B2.2,use,text,read,,thin-more-4.csv:80,unreal_time | B2.2 | text | Start with *I'd rather you*: Please don't call me after ten. | 
+its_time_past,B2.1,unreal_time,B2.2,check,mcq,read,,thin-more-4.csv:81,unreal_time | B2.2 | mcq | Which sentence has a mistake? | It's high time we start saving for a car.
 its_time_past,B2.1,unreal_time,B2.2,check,mcq,read,,twins-1.csv:58,unreal_time | B2.2 | mcq | Choose the correct option: It's high time we ___ a decision. | made
 its_time_past,B2.1,unreal_time,B2.2,use,gap,read,,typical-b2c1-1.csv:31,unreal_time | B2.2 | gap | It's high time the government ___ something about housing. (do) | 
 its_time_past,B2.1,unreal_time,B2.2,use,gap,read,,typical-b2c1-1.csv:41,unreal_time | B2.2 | gap | It's about time you ___ to the dentist. (go) | 
@@ -4624,6 +4696,14 @@ reason_result_b2,B2.2,conj_b2,B2.2,check,mcq,read,,conjunctions-1.csv:98,"conj_b
 reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,conjunctions-1.csv:101,conj_b2 | B2.2 | gap | Complete with one word: The concert was cancelled on account ___ low ticket sales. | 
 reason_result_b2,B2.2,conj_b2,B2.2,use,text,read,,conjunctions-1.csv:107,conj_b2 | B2.2 | text | Rewrite with *owing to*: The flight was late because the weather was bad. | 
 reason_result_b2,B2.2,conj_b2,B2.2,check,gap,read,,conjunctions-1.csv:108,"conj_b2 | B2.2 | gap | The company lost its biggest client. ___, it had to cut twenty jobs. | "
+reason_result_b2,B2.2,conj_b2,B2.2,check,mcq,read,,thin-more-4.csv:66,"conj_b2 | B2.2 | mcq | Choose the correct option: My sister loves big cities, ___ I prefer the countryside. | whereas"
+reason_result_b2,B2.2,conj_b2,B2.2,check,mcq,read,,thin-more-4.csv:67,"conj_b2 | B2.2 | mcq | Choose the correct option: The road was icy. ___, several cars slid off it. | As a result"
+reason_result_b2,B2.2,conj_b2,B2.2,check,mcq,read,,thin-more-4.csv:68,conj_b2 | B2.2 | mcq | Choose the correct option: Take some cash ___ the card machine isn't working. | in case
+reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,thin-more-4.csv:69,conj_b2 | B2.2 | gap | Complete with one word: The match was postponed ___ to heavy rain. | 
+reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,thin-more-4.csv:70,"conj_b2 | B2.2 | gap | Complete with one word: The plan was risky; ___, the board approved it. | "
+reason_result_b2,B2.2,conj_b2,B2.2,use,text,read,,thin-more-4.csv:71,conj_b2 | B2.2 | text | Rewrite with *in case*: I'll write down your number. I might forget it. | 
+reason_result_b2,B2.2,conj_b2,B2.2,use,text,read,,thin-more-4.csv:72,conj_b2 | B2.2 | text | Join with *therefore*: The software was out of date. The company replaced it. | 
+reason_result_b2,B2.2,conj_b2,B2.2,check,mcq,read,,thin-more-4.csv:73,conj_b2 | B2.2 | mcq | Which sentence is NOT correct? | The train was cancelled due to it was snowing.
 reason_result_b2,B2.2,conj_b2,B2.2,use,gap,read,,typical-b2c1-1.csv:25,"conj_b2 | B2.2 | gap | Sales fell sharply; ___ , the company cut its prices. | "
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:2,"adv_can | C1 | mcq | Which sentence has a mistake? | Despite the traffic, we could catch the last bus."
 x_able_limits,C1,adv_can,C1,check,mcq,read,,c1-can-1.csv:3,"adv_can | C1 | mcq | Choose the correct option: After driving round for three hours, we ___ find a parking space. | were able to"

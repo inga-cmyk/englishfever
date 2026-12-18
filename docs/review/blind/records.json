@@ -94,6 +94,11 @@
 "round": "thinmore2",
 "task": "thinmore2-017"
 },
+"01cfa75b7dd6386a": {
+"gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: I'd rather you ___ the window. It's freezing. | didn't open",
+"round": "thinmore4b",
+"task": "thinmore4b-030"
+},
 "01df8078e904067b": {
 "gate_key": "rep_statements | B1.1 | gap | 'We will help you.' They said they ___ help me. | ",
 "round": "r21-6",
@@ -449,6 +454,11 @@
 "round": "mistake1207b",
 "task": "mistake1207b-012"
 },
+"06a9efe85669b9d6": {
+"gate_key": "narrative | B1.2 | text | Correct the mistake: When we arrived at the hotel, we found that they gave our room to someone else. | ",
+"round": "thinmore4",
+"task": "thinmore4-013"
+},
 "06bca516505b37e8": {
 "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: I couldn't sleep ___ the noise from the street. | because of",
 "round": "two1208",
@@ -653,6 +663,11 @@
 "gate_key": "more_modals | B1.2 | mcq | Choose the correct option: Why didn't you tell me about the delay? You ___ me before I left home. | should have told",
 "round": "r11",
 "task": "r11-054"
+},
+"0a08a7ef2e3dfb28": {
+"gate_key": "articles | B1.2 | gap | Complete with *a*, *an* or *the*: It was such ___ interesting film that I watched it twice. | ",
+"round": "thinmore4",
+"task": "thinmore4-027"
 },
 "0a3c114f07d58fa6": {
 "gate_key": "aux_verbs | A2.1 | mcq | Choose the correct short answer: 'Have you got a bike?' | Yes, I have.",
@@ -914,6 +929,11 @@
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
 },
+"0e2cb540e0814c78": {
+"gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: ___ the bad reviews, the restaurant was full. | Despite",
+"round": "thinmore4",
+"task": "thinmore4-042"
+},
 "0e48e8fc98e719ec": {
 "gate_key": "verb_patterns | B1.1 | mcq | Which sentence is NOT correct? | She promised helping me with the move.",
 "round": "r21-1",
@@ -944,6 +964,11 @@
 "round": "c1-5",
 "task": "c1-5-003"
 },
+"0ee72b3dd7d9de33": {
+"gate_key": "cond_third | B2.2 | gap | The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back. | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "0eef97fded3b681b": {
 "gate_key": "adverbs | A2.2 | mcq | Choose the correct option: We enjoyed the cooking class ___. | very much",
 "round": "r13",
@@ -968,6 +993,11 @@
 "gate_key": "used_to | A2.2 | mcq | Choose the correct option: She doesn't work here ___. | any more",
 "round": "r9",
 "task": "r9-077"
+},
+"0f9746de1e16f84d": {
+"gate_key": "comparison | B1.2 | gap | Complete the comparison with one word: Tallinn isn't as big ___ Riga. | ",
+"round": "thinmore4",
+"task": "thinmore4-036"
 },
 "0f98b0f0c5e8dee8": {
 "gate_key": "adv_art_one | C1 | order | Put the words in order. | one evening an old friend of mine knocked on the door",
@@ -1248,6 +1278,11 @@
 "gate_key": "present_perfect_continuous | B1.2 | mcq | I ___ this book for two weeks, and I'm still reading it. | have been reading",
 "round": "r21-6",
 "task": "r21-6-008"
+},
+"14a21e261dd32b0b": {
+"gate_key": "comparison | B1.2 | mcq | Which sentence is NOT correct? | It's getting more and more cold.",
+"round": "thinmore4",
+"task": "thinmore4-039"
 },
 "14bcd720199d4a06": {
 "gate_key": "adv_agree | C1 | gap | Politics ___ never interested me much. (have) | ",
@@ -1739,6 +1774,11 @@
 "round": "r21b-3",
 "task": "r21b-3-011"
 },
+"1c080ecfbfeaab36": {
+"gate_key": "articles | B1.1 | order | Put the words in order. | I bought a lamp and a rug but the lamp was broken",
+"round": "thinmore4c",
+"task": "thinmore4c-006"
+},
 "1c0fa0ce608f9179": {
 "gate_key": "cond_first | A2.2 | text | Say the same with *if*: Don't be late, or we'll start without you. | ",
 "round": "mistake1207d",
@@ -1848,6 +1888,11 @@
 "gate_key": "past_simple_passive | B1.1 | mcq | Which sentence is correct? | A car was stolen last night.",
 "round": "r22",
 "task": "r22-008"
+},
+"1e4b41e4cb1b0f42": {
+"gate_key": "narrative | B1.1 | mcq | Choose the correct option: I wasn't hungry at dinner because I ___ a big lunch. | had eaten",
+"round": "thinmore4",
+"task": "thinmore4-002"
 },
 "1e4d2ec345e9f624": {
 "gate_key": "ind_polite | B1.2 | gap | I wonder ___ he will come. | ",
@@ -2214,6 +2259,11 @@
 "round": "r20b-2",
 "task": "r20b-2-046"
 },
+"24659b8d7bdcc270": {
+"gate_key": "cond_third | B2.2 | mcq | Which sentence is NOT correct? | If the hotel would have had a pool, we would have stayed longer.",
+"round": "thinmore4",
+"task": "thinmore4-050"
+},
 "246ff8c8dddee562": {
 "gate_key": "past_continuous | A2.2 | mcq | Which sentence is NOT correct? | He were running with his dog.",
 "round": "mistake1207",
@@ -2268,6 +2318,11 @@
 "gate_key": "conj_b2 | B2.1 | gap | Complete with one word: The museum was closed. For this ___, we went to the park. | ",
 "round": "r20-3",
 "task": "r20-3-020"
+},
+"250ab69106a64434": {
+"gate_key": "narrative | B1.1 | gap | Anna was nervous on the plane. She ___ (never / fly) before. | ",
+"round": "thinmore4b",
+"task": "thinmore4b-002"
 },
 "25170a641d9c4a07": {
 "gate_key": "time_clauses | B1.1 | mcq | Choose the correct option: The shop is open ___ ten tonight, so we still have time. | until",
@@ -2578,6 +2633,11 @@
 "gate_key": "rep_questions | B1.2 | order | Put the words in order. | she asked where her keys were",
 "round": "r5",
 "task": "r5-005"
+},
+"2aa0ce88d4b0a8c3": {
+"gate_key": "rep_questions | B2.2 | mcq | Which sentence is NOT correct? | The guide asked us did we want a break.",
+"round": "thinmore4",
+"task": "thinmore4-063"
 },
 "2aa13c98b8954b3d": {
 "gate_key": "adv_will | C1 | gap | The doorbell's ringing. That ___ ___ the courier: I'm expecting a parcel. | ",
@@ -3244,6 +3304,11 @@
 "round": "r13",
 "task": "r13-020"
 },
+"353b3d47dd61eefa": {
+"gate_key": "narrative | B1.1 | gap | By the time the police arrived, the thief ___ (run) away. | ",
+"round": "thinmore4",
+"task": "thinmore4-005"
+},
 "356f0f7c890acef8": {
 "gate_key": "adv_art_time | C1 | gap | Our flight was on ___ Tuesday after Easter, so the airport was quiet. | ",
 "round": "art234-final",
@@ -3429,6 +3494,11 @@
 "round": "r20-2",
 "task": "r20-2-054"
 },
+"387de05760532037": {
+"gate_key": "rep_questions | B2.2 | gap | Report it: 'Why did you leave your last job?' → They asked me why I ___ (leave) my last job. | ",
+"round": "thinmore4",
+"task": "thinmore4-060"
+},
 "387ed1885b36f837": {
 "gate_key": "indefinite_pronouns | A2.2 | gap | Complete with a word like *someone, anything, nowhere*: There are trees ___: in the streets, in the parks, by the river. | ",
 "round": "r13",
@@ -3533,6 +3603,11 @@
 "gate_key": "more_modals | B1.2 | order | Put the words in order. | you should have told me that the train was cancelled",
 "round": "r11",
 "task": "r11-058"
+},
+"39c68d4c2e3e40e8": {
+"gate_key": "conj_b2 | B2.2 | mcq | Which sentence is NOT correct? | The train was cancelled due to it was snowing.",
+"round": "thinmore4",
+"task": "thinmore4-072"
 },
 "39e327f250a243d5": {
 "gate_key": "future | A2.2 | text | Correct the mistake: It's late. I walk you to the bus stop. | ",
@@ -3648,6 +3723,11 @@
 "gate_key": "cond_advanced | B2.2 | text | Rewrite with unless: You will not get a refund if you don't have a receipt. | ",
 "round": "r20-1",
 "task": "r20-1-037"
+},
+"3bd0063f2914c108": {
+"gate_key": "unreal_time | B2.2 | text | Start with *I'd rather you*: Please don't call me after ten. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "3be76b0bf479b62f": {
 "gate_key": "past_simple | B1.1 | text | Correct the mistake. Keep *yesterday*: I have seen this film yesterday, so let's watch something else tonight. | ",
@@ -4624,6 +4704,11 @@
 "round": "r17",
 "task": "answers added"
 },
+"4cfbcab4971adeeb": {
+"gate_key": "conj_b2 | B2.2 | text | Rewrite with *in case*: I'll write down your number. I might forget it. | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "4d239f4d106adb22": {
 "gate_key": "rep_questions | B1.2 | mcq | Which sentence is NOT correct? | He asked me where did I live.",
 "round": "r21-1",
@@ -4854,6 +4939,11 @@
 "round": "r21b-4",
 "task": "r21b-4-043"
 },
+"50c17b1d2f5bd07f": {
+"gate_key": "cond_third | B2.2 | text | Start with *If we had*: We didn't book early, so we didn't get tickets. | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "50d29d21609ddbd6": {
 "gate_key": "adv_present | C1 | mcq | Which sentence has a mistake? | I'm wondering could you look at my CV before Friday.",
 "round": "c1-2",
@@ -5034,6 +5124,11 @@
 "round": "r21-5",
 "task": "r21-5-056"
 },
+"536fd266c52423f3": {
+"gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: It's almost midnight. It's time we ___ home. | went",
+"round": "thinmore4b",
+"task": "thinmore4b-029"
+},
 "5384b84a5ffb4ffd": {
 "gate_key": "conj_b2 | B2.1 | mcq | Choose the correct option: ___ my brother loves football, I can't stand it. | Whereas",
 "round": "r20-3",
@@ -5048,6 +5143,11 @@
 "gate_key": "have_got | A2.2 | gap | A: ___ your teacher have a car? B: No, she ___. She cycles to school. | ",
 "round": "hg1211c",
 "task": "hg1211c-015"
+},
+"53e3620f3b4a230e": {
+"gate_key": "rep_questions | B2.2 | text | Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?' | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "541a0daa9aa29ede": {
 "gate_key": "verb_patterns | A2.2 | mcq | Choose the correct option: We often go ___ fishing at the lake. | —",
@@ -5128,6 +5228,11 @@
 "gate_key": "cond_mixed | B2.2 | gap | If I ___ allergic to cats, I would have stayed at Anna's place last weekend. (not / be) | ",
 "round": "r20b-3",
 "task": "r20b-3-046"
+},
+"55d5efa1dcda7103": {
+"gate_key": "articles | B1.1 | gap | Complete with *a*, *an* or *the*: I bought ___ new lamp yesterday. ___ lamp is from Sweden. | ",
+"round": "thinmore4",
+"task": "thinmore4-017"
 },
 "560617880dd02fae": {
 "gate_key": "verb_patterns | A2.1 | text | Say it another way in one sentence with *love*: Cooking is my favourite hobby. | ",
@@ -5294,6 +5399,11 @@
 "round": "c1-10",
 "task": "c1-10-020"
 },
+"5837a3b3d15625b9": {
+"gate_key": "comparison | B1.2 | text | Say the same with *not as … as*: My flat is smaller than yours. | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "584f829c356ff1fa": {
 "gate_key": "verb_patterns | A2.2 | match | Match each beginning with its ending. | Brushing your teeth twice a day = keeps them healthy. ; Wearing a helmet on a bike = protects your head. ; Speaking English well = helps you find a good job. ; Booking a hotel early = makes it cheaper.",
 "round": "r9",
@@ -5328,6 +5438,11 @@
 "gate_key": "modal_verbs | B1.1 | text | Rewrite the sentence about last month. Start with *Last month*: I have to work every Saturday to cover for a sick colleague. | ",
 "round": "r12",
 "task": "answers added"
+},
+"58dff7b8693daf81": {
+"gate_key": "comparison | B1.2 | mcq | Choose the correct option: My new phone is ___ my old one. | twice as fast as",
+"round": "thinmore4",
+"task": "thinmore4-035"
 },
 "5947f7a8547a26ee": {
 "gate_key": "cond_third | B1.2 | mcq | Which sentence is NOT correct? | If I would have seen the message, I would have replied.",
@@ -5484,6 +5599,11 @@
 "round": "r21b-1",
 "task": "r21b-1-010"
 },
+"5c0c9ad4be16b8ff": {
+"gate_key": "rep_questions | B2.2 | text | Report the question. Start with *The manager asked us*: 'Have you finished the report?' | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "5c17f1dbf6d12c43": {
 "gate_key": "indefinite_pronouns | A2.2 | gap | My glasses are ___ in this room. Can you help me look? | ",
 "round": "r13",
@@ -5608,6 +5728,11 @@
 "gate_key": "verb_patterns | A2.1 | gap | Does your partner like ___ computer games? (play) | ",
 "round": "r13",
 "task": "r13-007"
+},
+"5dfdaaa62319b9cc": {
+"gate_key": "narrative | B1.2 | gap | It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "5e14537c7e3a8421": {
 "gate_key": "cond_mixed | B2.1 | mcq | 'If I hadn't moved to Riga, I wouldn't have this job now.' What does it mean? | I moved to Riga, so I have this job today.",
@@ -6094,6 +6219,11 @@
 "round": "r22",
 "task": "r22-052"
 },
+"6469e76a75d8cc3e": {
+"gate_key": "conj_b2 | B2.2 | mcq | Choose the correct option: The road was icy. ___, several cars slid off it. | As a result",
+"round": "thinmore4",
+"task": "thinmore4-066"
+},
 "64744748e0c347fb": {
 "gate_key": "adv_art_names | C1 | gap | Write *a*, *an* or *the*: ___ Johnsons next door have three dogs and no fence. | ",
 "round": "art234-final",
@@ -6198,6 +6328,11 @@
 "gate_key": "cond_third | B1.2 | mcq | 'If we had booked earlier, we would have got a cheaper flight.' What really happened? | We didn't book early.",
 "round": "r21b-1",
 "task": "r21b-1-029"
+},
+"6612d2fc71d77fe7": {
+"gate_key": "conj_linkers | B1.1 | text | Rewrite with *because of*: We stayed at home because it was very cold. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "661398c93967b8a8": {
 "gate_key": "adv_art_one | B1.2 | mcq | Choose the correct option: He drives ___ SUV that's far too big for the city centre. | an",
@@ -6304,6 +6439,11 @@
 "round": "r11",
 "task": "r11-083"
 },
+"6794813f90758455": {
+"gate_key": "narrative | B1.2 | gap | When I ___ (arrive) at work, I ___ (realise) that I ___ (leave) my laptop on the bus. | ",
+"round": "thinmore4",
+"task": "thinmore4-010"
+},
 "67a261a1a7faad8d": {
 "gate_key": "past_simple | A2.2 | mcq | Which question is NOT correct? | Did you went to the gym?",
 "round": "mistake1207",
@@ -6343,6 +6483,11 @@
 "gate_key": "ind_advanced | B2.2 | mcq | Choose the correct option: The question is ___. | whether the project is worth the cost",
 "round": "r20b-2",
 "task": "r20b-2-014"
+},
+"68219b36734ec06f": {
+"gate_key": "articles | B1.1 | mcq | Choose the correct option: We had ___ amazing holiday in Greece. | an",
+"round": "thinmore4",
+"task": "thinmore4-020"
 },
 "68344fb59db19aa4": {
 "gate_key": "articles | A2.1 | gap | My son collects ___. He has hundreds. (stamp) | ",
@@ -6398,6 +6543,11 @@
 "gate_key": "narrative | B1.1 | mcq | Choose the correct option: When I arrived, the film ___. I missed the beginning. | had already started",
 "round": "r21-4",
 "task": "r21-4-054"
+},
+"693ba9fca9fb8e3a": {
+"gate_key": "articles | B1.2 | text | Correct the mistake: We waited for a half an hour. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "6956773386c48819": {
 "gate_key": "articles | A2.1 | gap | I think ___ dogs are better pets than cats. | ",
@@ -6633,6 +6783,11 @@
 "gate_key": "too_to | B1.1 | gap | There weren't ___ ___ for everyone, so some of us had to stand. | ",
 "round": "th1216b",
 "task": "th1216b-008"
+},
+"6cdf3af35f9921e9": {
+"gate_key": "cond_third | B2.2 | mcq | Choose the correct option: If she hadn't taken that photo, nobody ___ about the problem. | would have known",
+"round": "thinmore4",
+"task": "thinmore4-056"
 },
 "6ce7956c35bb9eec": {
 "gate_key": "ind_advanced | B2.2 | order | Put the words in order. | whoever wins the quiz gets a free dinner",
@@ -6984,6 +7139,11 @@
 "round": "c1-7",
 "task": "c1-7-006"
 },
+"70c2aa3fe41bd231": {
+"gate_key": "articles | B1.2 | gap | Complete with *a*, *an* or *the*: What ___ lovely garden you have! | ",
+"round": "thinmore4",
+"task": "thinmore4-028"
+},
 "70c8ba6e900bf323": {
 "gate_key": "have_got | A2.2 | gap | My phone ___ much battery left. I need to charge it. (not / have) | ",
 "round": "hg1211",
@@ -7309,6 +7469,11 @@
 "round": "r17b",
 "task": "r17b-002"
 },
+"7628c796466ce82c": {
+"gate_key": "narrative | B1.1 | order | Put the words in order. | when I got home my parents had already gone to bed",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "7639e9cbd31a33cc": {
 "gate_key": "adv_art_one | B1.2 | gap | I asked for ___ sandwich, not two, and they still charged me for ___ extra one. | ",
 "round": "level-b1-1208",
@@ -7348,6 +7513,11 @@
 "gate_key": "there_is | A2.2 | order | Put the words in order. | there were a lot of tourists in the museum",
 "round": "th1216b",
 "task": "th1216b-006"
+},
+"76c0d82d46753f40": {
+"gate_key": "conj_b2 | B2.2 | mcq | Choose the correct option: My sister loves big cities, ___ I prefer the countryside. | whereas",
+"round": "thinmore4",
+"task": "thinmore4-065"
 },
 "76d0c82fdc5d2404": {
 "gate_key": "question_tags | B1.2 | mcq | Which sentence is NOT correct? | Your brother lives in Oslo, isn't he?",
@@ -7423,6 +7593,11 @@
 "gate_key": "adj_order | B1.2 | gap | Put all three words in the gap, in the right order: I found a ___ box. (little / wooden / beautiful) | ",
 "round": "adj3-instr",
 "task": "adj3-instr-004"
+},
+"7847b42062e1c7c3": {
+"gate_key": "comparison | B1.2 | mcq | Choose the correct option: This is ___ book I have ever read. | the most interesting",
+"round": "thinmore4",
+"task": "thinmore4-037"
 },
 "78480ac5c5a5e1d9": {
 "gate_key": "ind_polite | B1.2 | text | 'How much is this jacket?'\nFinish the sentence: Could you tell me how much … | ",
@@ -7508,6 +7683,11 @@
 "gate_key": "modal_verbs | A2.2 | mcq | Which sentence is correct? | Would you check my email, please?",
 "round": "r9",
 "task": "r9-102"
+},
+"7a518d44ff0dec6b": {
+"gate_key": "conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | Although it was late, but we kept talking.",
+"round": "thinmore4",
+"task": "thinmore4-047"
 },
 "7a637f97551c0100": {
 "gate_key": "articles | A2.1 | gap | My kids spend hours on ___ social media. | ",
@@ -7834,6 +8014,11 @@
 "round": "r17",
 "task": "r17-049"
 },
+"8084426b794b76d8": {
+"gate_key": "articles | B1.1 | text | Correct the mistake: My father is a best cook in our family. | ",
+"round": "thinmore4",
+"task": "thinmore4-023"
+},
 "80b99cfba86107e9": {
 "gate_key": "present_simple | A2.1 | text | Make it negative: They play tennis on Sundays. | ",
 "round": "r1",
@@ -7999,6 +8184,11 @@
 "round": "art234-final",
 "task": "art234-final-031"
 },
+"830d266160974716": {
+"gate_key": "conj_b2 | B2.2 | text | Join with *therefore*: The software was out of date. The company replaced it. | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "83113b1ea252e345": {
 "gate_key": "verb_patterns | A2.2 | order | Put the words in order. | cycling to work saves me money",
 "round": "r9",
@@ -8124,6 +8314,11 @@
 "round": "r21-2",
 "task": "r21-2-025"
 },
+"85316bee64abf7cc": {
+"gate_key": "conj_linkers | B1.1 | order | Put the words in order. | the flight was delayed because of the fog",
+"round": "thinmore4",
+"task": "thinmore4-048"
+},
 "855176d0cf134901": {
 "gate_key": "present_perfect | B1.1 | mcq | Choose the correct option: My parents have had the same family doctor ___ twenty years. | for",
 "round": "r21c",
@@ -8204,6 +8399,11 @@
 "round": "r20-3",
 "task": "r20-3-013"
 },
+"86c8e219adfed734": {
+"gate_key": "cond_third | B2.2 | mcq | Choose the correct option: The meeting was a disaster. If we ___ better, we might have got the contract. | had prepared",
+"round": "thinmore4",
+"task": "thinmore4-049"
+},
 "86d99de77cb98c8c": {
 "gate_key": "adv_art_gen | C1 | gap | Write *a*, *an* or *the*: Some say ___ internet has changed us more than ___ wheel did. | ",
 "round": "art234-final",
@@ -8243,6 +8443,11 @@
 "gate_key": "agreement | B1.2 | text | Say it another way with *every*: All the lessons at our language school last ninety minutes. | ",
 "round": "r11",
 "task": "answers added"
+},
+"8779bcbca3f6bf26": {
+"gate_key": "narrative | B1.1 | mcq | Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one. | had left",
+"round": "thinmore4b",
+"task": "thinmore4b-001"
 },
 "878b5293d5f1edda": {
 "gate_key": "present_simple | B1.1 | mcq | Which sentence is NOT correct? | Our manager don't like long meetings.",
@@ -8453,6 +8658,16 @@
 "gate_key": "cond_third | B2.2 | mcq | Imagine the past was different: 'If she ___ the warning, she ___ the accident.' | had heard / would have avoided",
 "round": "r20-1",
 "task": "r20-1-012"
+},
+"8a5762165ab1c605": {
+"gate_key": "rep_questions | B2.2 | mcq | 'How do I turn this machine on?' Which sentence reports it? | He asked me how to turn the machine on.",
+"round": "thinmore4",
+"task": "thinmore4-058"
+},
+"8a78194bce341c10": {
+"gate_key": "rep_questions | B2.2 | gap | Report it: 'Will the results be ready by Monday?' → The client asked ___ the results would be ready by Monday. | ",
+"round": "thinmore4",
+"task": "thinmore4-059"
 },
 "8ac92f9fcf45aff6": {
 "gate_key": "present_continuous | B1.1 | mcq | Which sentence is NOT correct? | She is wanting a new phone.",
@@ -8779,6 +8994,11 @@
 "round": "r20-1",
 "task": "r20-1-042"
 },
+"8fa6853bf4ada52d": {
+"gate_key": "narrative | B1.1 | text | Join the sentences with *because*: I couldn't pay. I had left my wallet at home. | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "8fa9a373c61503e0": {
 "gate_key": "rep_verbs | B2.2 | gap | She apologised ___ the meeting without a word. (leave) | ",
 "round": "r20b-1",
@@ -8798,6 +9018,11 @@
 "gate_key": "future | B1.2 | gap | Write *won't* or *wouldn't*: Can you help me with this suitcase? The zip ___ close. | ",
 "round": "r11",
 "task": "r11-134"
+},
+"900d26d152cbe51a": {
+"gate_key": "articles | B1.2 | mcq | Choose the correct option: What ___ strange idea! | a",
+"round": "thinmore4",
+"task": "thinmore4-025"
 },
 "903898a50e1b7e4f": {
 "gate_key": "rep_verbs | B2.2 | write | Say what Mia did, in one sentence, without her words in quotes. Mia said to the team: 'Thank you for everything you've done.' | ",
@@ -9039,6 +9264,11 @@
 "round": "c1-2b",
 "task": "c1-2b-002"
 },
+"937486c574405bc6": {
+"gate_key": "conj_b2 | B2.2 | gap | Complete with one word: The match was postponed ___ to heavy rain. | ",
+"round": "thinmore4",
+"task": "thinmore4-068"
+},
 "938a933c41bf38b9": {
 "gate_key": "dep_prepositions | A2.2 | mcq | Which sentence is NOT correct? | It depends from the weather.",
 "round": "mistake1207",
@@ -9158,6 +9388,11 @@
 "gate_key": "used_to | B1.2 | mcq | Choose the correct option: Last summer we ___ to Greece for two weeks and loved every minute. | went",
 "round": "r11",
 "task": "r11-031"
+},
+"95d6b7bec7f57481": {
+"gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: The tickets were expensive. ___, we enjoyed the show. | However",
+"round": "thinmore4",
+"task": "thinmore4-041"
 },
 "95de5ca650c10129": {
 "gate_key": "cond_first | B1.1 | mcq | Choose the correct option: You will miss the bus ___ you hurry. | unless",
@@ -9363,6 +9598,11 @@
 "gate_key": "verb_patterns | B1.1 | match | Match each beginning with its ending. | We left the beach early because it started = raining just after lunch. ; The baby on the plane woke up and began = to cry loudly. ; My grandmother is 85, but she still loves = working in her garden every day. ; When you're back, I'd love = to see the photos from your trip.",
 "round": "r10",
 "task": "r10-050"
+},
+"985f585f775d452a": {
+"gate_key": "articles | B1.2 | order | Put the words in order. | it was such a cold morning that we stayed inside",
+"round": "thinmore4",
+"task": "thinmore4-031"
 },
 "989c74f83832b7c5": {
 "gate_key": "cmp_pres | A2.1 | gap | A: What ___ you ___? B: A letter to my grandma. | ",
@@ -9849,6 +10089,11 @@
 "round": "r17",
 "task": "r17-034"
 },
+"9e8ee1cd0787b6ce": {
+"gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: I'd rather ___ by train than by bus. | travel",
+"round": "thinmore4",
+"task": "thinmore4-076"
+},
 "9e91477bd9208cfa": {
 "gate_key": "ind_polite | B2.1 | order | Put the words in order to make a question. | would you mind telling me how long the repair will take",
 "round": "r20b-2",
@@ -9994,6 +10239,11 @@
 "round": "r20-4",
 "task": "r20-4-043"
 },
+"a0d9133907bc2290": {
+"gate_key": "unreal_time | B2.2 | gap | I'd rather you ___ (not / smoke) in the car, please. | ",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "a0dbcf889f515780": {
 "gate_key": "cond_first | B1.1 | gap | We're moving to Riga in March. ___ there, we'll see each other more often. | ",
 "round": "r10",
@@ -10044,6 +10294,11 @@
 "round": "th1216",
 "task": "th1216-012"
 },
+"a175d7b4fdbc3bb4": {
+"gate_key": "articles | B1.1 | mcq | Which sentence has a mistake? | Sun was very hot yesterday.",
+"round": "thinmore4",
+"task": "thinmore4-022"
+},
 "a18360dd94bf911b": {
 "gate_key": "present_simple_passive | B1.1 | gap | How often ___ the machines ___ ? (check) | ",
 "round": "r21-5",
@@ -10063,6 +10318,11 @@
 "gate_key": "ind_polite | B1.1 | write | You want to join an evening Italian course at a language school, but the website doesn't say when it begins. Write one polite question to the school. | ",
 "round": "r21b-1",
 "task": "r21b-1-039"
+},
+"a1e4fd9a36c4a10f": {
+"gate_key": "narrative | B1.2 | gap | We didn't need to buy bread. Dad ___ (already / buy) some. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "a21c5b72d5492678": {
 "gate_key": "used_to | B1.2 | text | Correct the mistake: When I was a child, I would have a little garden of my own. | ",
@@ -10308,6 +10568,11 @@
 "gate_key": "agreement | B1.2 | gap | Almost ___ colleague in my team works from home on Fridays, so the office is very quiet. | ",
 "round": "r11",
 "task": "r11-099"
+},
+"a5be6a27d67d3e52": {
+"gate_key": "conj_b2 | B2.2 | gap | Complete with one word: The plan was risky; ___, the board approved it. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "a5c21fd9c0e9f968": {
 "gate_key": "conj_clauses | B2.1 | text | Correct the mistake: Despite of the delay, we arrived on time. | ",
@@ -10724,6 +10989,11 @@
 "round": "art234-final",
 "task": "art234-final-006"
 },
+"abd80e7866055626": {
+"gate_key": "conj_linkers | B1.1 | gap | Complete with one word: The road was closed because ___ an accident. | ",
+"round": "thinmore4",
+"task": "thinmore4-043"
+},
 "abd92d9deb54a8e3": {
 "gate_key": "articles | A2.1 | mcq | Which sentence is correct? | My husband plays golf at weekends.",
 "round": "r9",
@@ -10817,6 +11087,11 @@
 "ad44f351e6257485": {
 "gate_key": "adv_art_one | B1.2 | order | Put the words in order. | he was offered a one-year contract at an NGO",
 "round": "level-b1-1208",
+"task": "answers added"
+},
+"ad6a62c2d9e1eb87": {
+"gate_key": "conj_linkers | B1.1 | text | Join with *however*: The job is well paid. The hours are very long. | ",
+"round": "thinmore4d",
 "task": "answers added"
 },
 "ad7bcdde3064139c": {
@@ -10964,6 +11239,11 @@
 "round": "c1-5",
 "task": "c1-5-008"
 },
+"af1f3361b6ee2546": {
+"gate_key": "articles | B1.1 | gap | Complete with *a*, *an* or *the*: My brother is ___ engineer. | ",
+"round": "thinmore4",
+"task": "thinmore4-019"
+},
 "af27ea35c7c760de": {
 "gate_key": "present_simple | B1.1 | order | Put the words in order. | she rarely eats out because she prefers to cook at home",
 "round": "r21-4",
@@ -11053,6 +11333,11 @@
 "gate_key": "present_perfect | B1.1 | text | Make a question with How long: She has lived in Spain. | ",
 "round": "r21-2",
 "task": "r21-2-046"
+},
+"b06fc6a9d95e6924": {
+"gate_key": "cond_third | B2.2 | text | Start with *If I hadn't*: I missed the bus, so I was late for the interview. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "b070adba309bb86c": {
 "gate_key": "past_simple | B1.1 | mcq | Which sentence is NOT correct? | Why did you went home early?",
@@ -11223,6 +11508,11 @@
 "gate_key": "prep_time_place | A2.2 | text | Correct the mistake: What time did you get to home last night? | ",
 "round": "r13",
 "task": "answers added"
+},
+"b394354f234c03f3": {
+"gate_key": "comparison | B1.2 | mcq | Choose the correct option: The older I get, ___ I worry. | the less",
+"round": "thinmore4",
+"task": "thinmore4-033"
 },
 "b3b42bd1cacec822": {
 "gate_key": "present_perfect | B1.1 | mcq | Choose the correct option: She has worked here ___ 2019. | since",
@@ -11539,6 +11829,11 @@
 "round": "r21c",
 "task": "r21c-020"
 },
+"b7c8fbd89241c0f3": {
+"gate_key": "narrative | B1.2 | mcq | Choose the correct option: The sun was shining and the birds ___ when I woke up. | were singing",
+"round": "thinmore4b",
+"task": "thinmore4b-006"
+},
 "b7e1f9b984ed6e29": {
 "gate_key": "cond_mixed | B2.2 | mcq | A colleague says: 'If I had a better memory, I would have remembered your birthday.' What does the sentence say? | The colleague's memory is poor, and that is why they forgot your birthday.",
 "round": "r20c",
@@ -11768,6 +12063,11 @@
 "gate_key": "ind_polite | B1.2 | text | You missed yesterday's meeting with a client. Your colleague was there. Ask politely, starting with *Could you tell me* or *Do you know*: 'What did the client say about our offer?' | ",
 "round": "r21b-4",
 "task": "r21b-4-036"
+},
+"bae9ebe22fd21b80": {
+"gate_key": "articles | B1.2 | mcq | Choose the correct option: The meeting lasted half ___ hour. | an",
+"round": "thinmore4",
+"task": "thinmore4-026"
 },
 "bb4bae7159eaa205": {
 "gate_key": "adv_art_one | C1 | mcq | Choose the correct option: He drives ___ SUV that's far too big for the city centre. | an",
@@ -12063,6 +12363,11 @@
 "gate_key": "conj_b2 | B2.1 | gap | Complete with one word: She spoke quietly so as ___ to wake the baby. | ",
 "round": "r20-3",
 "task": "r20-3-023"
+},
+"c0043bd6e03c2037": {
+"gate_key": "cond_third | B2.2 | order | Put the words in order. | we would have won if our best player hadn't been injured",
+"round": "thinmore4",
+"task": "thinmore4-055"
 },
 "c02bb04b49d2cfcf": {
 "gate_key": "present_continuous | A2.1 | order | Put the words in order. | she usually swims but today she is running",
@@ -12624,10 +12929,20 @@
 "round": "r22",
 "task": "r22-068"
 },
+"ca0a0ff84b49ffbb": {
+"gate_key": "comparison | B1.2 | gap | Complete the comparison: The ___ (early) you start, the sooner you finish. | ",
+"round": "thinmore4c",
+"task": "thinmore4c-008"
+},
 "ca0d9ae98ced06d7": {
 "gate_key": "ind_polite | B1.2 | order | Put the words in order to make a question. | do you know if there is a café near the station",
 "round": "r5",
 "task": "r5-011"
+},
+"ca26b39296b2ec8d": {
+"gate_key": "cond_third | B2.2 | gap | I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "ca28662616d341f4": {
 "gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: It's high time the city ___ more cycle lanes. | built",
@@ -12738,6 +13053,11 @@
 "gate_key": "present_perfect | A2.2 | mcq | Which sentence is NOT correct? | I have been to Spain last year.",
 "round": "mistake1207",
 "task": "mistake1207-019"
+},
+"cbb28b2c25e2f3bf": {
+"gate_key": "unreal_time | B2.2 | text | Start with *It's about time*: The council should fix the road outside our house. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "cbb38199c55eeb8f": {
 "gate_key": "ind_polite | B1.1 | write | You want to join an evening Italian course at a language school, but the website shows no start date. Write one polite question to the school. | ",
@@ -13164,6 +13484,11 @@
 "round": "r11",
 "task": "r11-026"
 },
+"d16be7533647fa64": {
+"gate_key": "unreal_time | B2.2 | mcq | Which sentence has a mistake? | It's high time we start saving for a car.",
+"round": "thinmore4d",
+"task": "answers added"
+},
 "d198c57846f965a6": {
 "gate_key": "cond_advanced | B2.2 | gap | I wish I ___ that email yesterday. Now everyone knows. | ",
 "round": "r20-2",
@@ -13178,6 +13503,11 @@
 "gate_key": "unreal_time | B1.2 | mcq | Choose the correct option: He'd rather ___ alone than with a big group. | travel",
 "round": "r8",
 "task": "r8-033"
+},
+"d1c41e4ad06e1c0a": {
+"gate_key": "rep_questions | B2.2 | order | Put the words in order. | they asked me whether I could start on Monday",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "d1dacb584ba476ed": {
 "gate_key": "adv_subj | C1 | gap | The coach advised that the captain ___ ___ to journalists before the final. | ",
@@ -13659,6 +13989,11 @@
 "round": "r20b-2",
 "task": "r20b-2-028"
 },
+"d9c7f69c18e828d4": {
+"gate_key": "articles | B1.2 | mcq | Choose the correct option: She's one of ___ funniest people I know. | the",
+"round": "thinmore4",
+"task": "thinmore4-032"
+},
 "d9dfdc71b221dfea": {
 "gate_key": "cmp_ps_pc | B1.1 | gap | Kate ___ TV a lot when she was ill last year. (watch) | ",
 "round": "r21b-4",
@@ -13904,6 +14239,11 @@
 "round": "r22",
 "task": "r22-051"
 },
+"dd1239b06a9e8b99": {
+"gate_key": "articles | B1.2 | mcq | Which sentence has a mistake? | What an useful app!",
+"round": "thinmore4",
+"task": "thinmore4-029"
+},
 "dd429757b0758401": {
 "gate_key": "cmp_ps_pc | B1.1 | mcq | Choose the correct option: When the film ended, we ___ up and went home. | got",
 "round": "thinmore3",
@@ -14033,6 +14373,11 @@
 "gate_key": "present_continuous | B1.1 | gap | Anna ___ for a new flat because her rent is too high. | ",
 "round": "r21-4",
 "task": "r21-4-041"
+},
+"decaf7978feb7ade": {
+"gate_key": "conj_linkers | B1.1 | gap | Complete with one word: ___ he is only sixteen, he speaks four languages. | ",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "deded6dac85f2b49": {
 "gate_key": "unreal_time | B2.2 | gap | It's high time we ___ the tickets. The concert is next week. | ",
@@ -14779,6 +15124,11 @@
 "round": "r20-3",
 "task": "r20-3-047"
 },
+"e94133d99677f202": {
+"gate_key": "narrative | B1.2 | mcq | Choose the correct option: I knew the way because I ___ there many times before. | had been",
+"round": "thinmore4",
+"task": "thinmore4-012"
+},
 "e956d8e7abcd4158": {
 "gate_key": "adv_perfect | C1 | gap | It's only ten o'clock, and I ___ three cups of coffee this morning. (drink) | ",
 "round": "c1-4",
@@ -14818,6 +15168,11 @@
 "gate_key": "cond_mixed | B2.1 | order | Put the words in order. | if I had studied medicine I would be a doctor now",
 "round": "r20b-3",
 "task": "r20b-3-015"
+},
+"e9a27baef9cee9b5": {
+"gate_key": "articles | B1.1 | gap | Complete with *a*, *an* or *the*: Can you close ___ door, please? It's cold. | ",
+"round": "thinmore4",
+"task": "thinmore4-018"
 },
 "e9adc40609a85b09": {
 "gate_key": "adv_perfect | C1 | mcq | Which sentence has a mistake? | I've been having this phone since May.",
@@ -14929,6 +15284,11 @@
 "round": "r21-5",
 "task": "r21-5-049"
 },
+"ec1bc2c9d0b50c19": {
+"gate_key": "narrative | B1.2 | mcq | Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started. | had gone",
+"round": "thinmore4b",
+"task": "thinmore4b-007"
+},
 "ec2f01413d4040ca": {
 "gate_key": "adv_will | C1 | gap | Don't ring them now: they ___ lunch. (will / have) | ",
 "round": "c1-4",
@@ -15013,6 +15373,11 @@
 "gate_key": "cmp_pp_ps | B1.1 | gap | ___ you ___ (see) the new Bond film yet? I ___ (watch) it last Saturday. | ",
 "round": "cmpmore1b",
 "task": "cmpmore1b-029"
+},
+"ed596df2c33c79f5": {
+"gate_key": "comparison | B1.2 | order | Put the words in order. | the faster you drive the more fuel you use",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "ed61f080fa89e867": {
 "gate_key": "adv_subj | C1 | text | Report the lawyer's words with *demanded that*. Her words: 'My client must be told the whole truth.' | ",
@@ -15304,6 +15669,11 @@
 "round": "r20-6",
 "task": "r20-6-024"
 },
+"f284fe9e232c8738": {
+"gate_key": "unreal_time | B2.2 | gap | Your shoes are falling apart. It's high time you ___ (buy) a new pair. | ",
+"round": "thinmore4",
+"task": "thinmore4-074"
+},
 "f28527367b1214aa": {
 "gate_key": "cond_zero | B1.1 | mcq | Choose the correct option: I get a headache if I ___ too much coffee. | drink",
 "round": "r21b-1",
@@ -15338,6 +15708,11 @@
 "gate_key": "past_simple_passive | A2.2 | mcq | Which sentence is NOT correct? | The castle was build in 1200.",
 "round": "mistake1207",
 "task": "mistake1207-022"
+},
+"f30fd17d9780c69f": {
+"gate_key": "narrative | B1.1 | gap | When I opened my bag, I saw that I ___ (forget) my keys. | ",
+"round": "thinmore4",
+"task": "thinmore4-003"
 },
 "f350d89c0940e503": {
 "gate_key": "cmp_ppc | B2.1 | mcq | Choose the correct option: I ___ the whole series twice, so I know exactly how it ends. | 've watched",
@@ -15463,6 +15838,11 @@
 "gate_key": "ind_polite | B2.1 | mcq | Which sentence is correct? | I was wondering if you could tell me when my order will be delivered.",
 "round": "r20-2",
 "task": "r20-2-034"
+},
+"f57a8dd834135f0a": {
+"gate_key": "narrative | B1.2 | order | Put the words in order. | she had just sat down when the phone rang",
+"round": "thinmore4d",
+"task": "answers added"
 },
 "f5803b877bf26062": {
 "gate_key": "cond_zero | B1.1 | gap | Unless you ___ it regularly, the plant ___ . (water / die) | ",
@@ -15749,6 +16129,11 @@
 "round": "r17",
 "task": "r17-021"
 },
+"f9b5e790dd19a867": {
+"gate_key": "conj_b2 | B2.2 | mcq | Choose the correct option: Take some cash ___ the card machine isn't working. | in case",
+"round": "thinmore4",
+"task": "thinmore4-067"
+},
 "f9c00ba7098e0b59": {
 "gate_key": "verb_patterns | A2.2 | text | Make it negative: Flying makes me nervous. | ",
 "round": "r9",
@@ -15803,6 +16188,11 @@
 "gate_key": "conj_clauses | B1.2 | mcq | Which sentence is NOT correct? | Despite it was late, they kept working.",
 "round": "r21b-4",
 "task": "r21b-4-030"
+},
+"faafbab29c4a1511": {
+"gate_key": "rep_questions | B2.2 | mcq | 'Have you ever worked abroad?' Which sentence reports the interviewer's question? | She asked whether I had ever worked abroad.",
+"round": "thinmore4b",
+"task": "thinmore4b-022"
 },
 "fab339e1c89c3e80": {
 "gate_key": "conj_b2 | B2.2 | text | Rewrite with *owing to*: The flight was late because the weather was bad. | ",
@@ -15878,6 +16268,11 @@
 "gate_key": "time_clauses | B1.1 | mcq | Choose the correct option: ___ we were waiting for the train, it started to snow. | While",
 "round": "r1",
 "task": "r1-080"
+},
+"fbf88b5f55ee08cd": {
+"gate_key": "articles | B1.1 | mcq | Choose the correct option: Who is ___ oldest person in your family? | the",
+"round": "thinmore4",
+"task": "thinmore4-021"
 },
 "fc0c016ed85f9eb0": {
 "gate_key": "rep_questions | B1.2 | order | Put the words in order. | she asked me where my office was",
@@ -16048,6 +16443,11 @@
 "gate_key": "question_tags | A2.2 | gap | Complete the short question at the end: Your parents can speak English, ___ they? | ",
 "round": "thinmore3b",
 "task": "answers added"
+},
+"fec13a707ef98053": {
+"gate_key": "narrative | B1.1 | mcq | Which sentence is NOT correct? | When I arrived at the party, most people have already gone home.",
+"round": "thinmore4",
+"task": "thinmore4-007"
 },
 "fecfe57c8db1cde3": {
 "gate_key": "present_continuous_passive | B1.2 | mcq | The new bridge ___ at the moment. | is being built",

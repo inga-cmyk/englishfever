@@ -1,0 +1,2862 @@
+{
+ "thinmore4-001": {
+  "hash": "234a0d705a15e2ec",
+  "gate_key": "narrative | B1.1 | mcq | Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one. | had left",
+  "src": "zz-blind-thin-more-4.csv:2",
+  "point": "pastp_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "had left",
+   "wrong": [
+    "has left",
+    "was leaving"
+   ]
+  },
+  "item": {
+   "id": "c-4113",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "correct": "had left",
+   "wrong": [
+    "has left",
+    "was leaving"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastp_form",
+   "src": "zz-blind-thin-more-4.csv:2"
+  }
+ },
+ "thinmore4-002": {
+  "hash": "1e4b41e4cb1b0f42",
+  "gate_key": "narrative | B1.1 | mcq | Choose the correct option: I wasn't hungry at dinner because I ___ a big lunch. | had eaten",
+  "src": "zz-blind-thin-more-4.csv:3",
+  "point": "pastp_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "had eaten",
+   "wrong": [
+    "have eaten",
+    "was eating"
+   ]
+  },
+  "item": {
+   "id": "c-4114",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: I wasn't hungry at dinner because I ___ a big lunch.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "correct": "had eaten",
+   "wrong": [
+    "have eaten",
+    "was eating"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastp_form",
+   "src": "zz-blind-thin-more-4.csv:3"
+  }
+ },
+ "thinmore4-003": {
+  "hash": "f30fd17d9780c69f",
+  "gate_key": "narrative | B1.1 | gap | When I opened my bag, I saw that I ___ (forget) my keys. | ",
+  "src": "zz-blind-thin-more-4.csv:4",
+  "point": "pastp_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had forgotten",
+     "'d forgotten"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4115",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "When I opened my bag, I saw that I ___ (forget) my keys.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "had forgotten",
+     "'d forgotten"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_form",
+   "src": "zz-blind-thin-more-4.csv:4"
+  }
+ },
+ "thinmore4-004": {
+  "hash": "250ab69106a64434",
+  "gate_key": "narrative | B1.1 | gap | Anna was nervous on the plane. She ___ (never / fly) before. | ",
+  "src": "zz-blind-thin-more-4.csv:5",
+  "point": "pastp_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had never flown",
+     "'d never flown"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4116",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Anna was nervous on the plane. She ___ (never / fly) before.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "had never flown",
+     "'d never flown"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_form",
+   "src": "zz-blind-thin-more-4.csv:5"
+  }
+ },
+ "thinmore4-005": {
+  "hash": "353b3d47dd61eefa",
+  "gate_key": "narrative | B1.1 | gap | By the time the police arrived, the thief ___ (run) away. | ",
+  "src": "zz-blind-thin-more-4.csv:6",
+  "point": "pastp_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had run",
+     "'d run",
+     "had already run",
+     "'d already run"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4117",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "By the time the police arrived, the thief ___ (run) away.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "had run",
+     "'d run",
+     "had already run",
+     "'d already run"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_form",
+   "src": "zz-blind-thin-more-4.csv:6"
+  }
+ },
+ "thinmore4-006": {
+  "hash": "8fa6853bf4ada52d",
+  "gate_key": "narrative | B1.1 | text | Join the sentences with *because*: I couldn't pay. I had left my wallet at home. | ",
+  "src": "zz-blind-thin-more-4.csv:7",
+  "point": "pastp_form",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I couldn't pay because I had left my wallet at home.",
+     "I couldn't pay because I'd left my wallet at home.",
+     "Because I had left my wallet at home, I couldn't pay.",
+     "Because I'd left my wallet at home, I couldn't pay."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4118",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the sentences with *because*: I couldn't pay. I had left my wallet at home.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "I couldn't pay because I had left my wallet at home.",
+     "I couldn't pay because I'd left my wallet at home.",
+     "Because I had left my wallet at home, I couldn't pay.",
+     "Because I'd left my wallet at home, I couldn't pay."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_form",
+   "src": "zz-blind-thin-more-4.csv:7"
+  }
+ },
+ "thinmore4-007": {
+  "hash": "fec13a707ef98053",
+  "gate_key": "narrative | B1.1 | mcq | Which sentence is NOT correct? | When I arrived at the party, most people have already gone home.",
+  "src": "zz-blind-thin-more-4.csv:8",
+  "point": "pastp_by",
+  "key": {
+   "kind": "mcq",
+   "correct": "When I arrived at the party, most people have already gone home.",
+   "wrong": [
+    "When I arrived at the cinema, the film had already started.",
+    "When we got to the shop, it had already closed.",
+    "When she called me, I had just finished work."
+   ]
+  },
+  "item": {
+   "id": "c-4119",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "correct": "When I arrived at the party, most people have already gone home.",
+   "wrong": [
+    "When I arrived at the cinema, the film had already started.",
+    "When we got to the shop, it had already closed.",
+    "When she called me, I had just finished work."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "zz-blind-thin-more-4.csv:8"
+  }
+ },
+ "thinmore4-008": {
+  "hash": "7628c796466ce82c",
+  "gate_key": "narrative | B1.1 | order | Put the words in order. | when I got home my parents had already gone to bed",
+  "src": "zz-blind-thin-more-4.csv:9",
+  "point": "pastp_by",
+  "key": {
+   "kind": "order",
+   "sentence": "when I got home my parents had already gone to bed",
+   "also": [
+    "my parents had already gone to bed when I got home"
+   ]
+  },
+  "item": {
+   "id": "c-4120",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "sentence": "when I got home my parents had already gone to bed",
+   "answers": [
+    [
+     "when I got home my parents had already gone to bed",
+     "my parents had already gone to bed when I got home"
+    ]
+   ],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "zz-blind-thin-more-4.csv:9"
+  }
+ },
+ "thinmore4-009": {
+  "hash": "69284217d83546a1",
+  "gate_key": "narrative | B1.2 | gap | It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella. | ",
+  "src": "zz-blind-thin-more-4.csv:10",
+  "point": "narr_mix",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "was raining"
+    ],
+    [
+     "left"
+    ],
+    [
+     "went"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4121",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella.",
+   "why": "A story: the past simple for the main events; the past continuous for the background (what was going on); the past perfect for what happened before.",
+   "why_lv": "Stāstā: Past Simple galvenajiem notikumiem; Past Continuous fonam (kas notika apkārt); Past Perfect tam, kas notika pirms tam.",
+   "answers": [
+    [
+     "was raining"
+    ],
+    [
+     "left"
+    ],
+    [
+     "went"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "narr_mix",
+   "src": "zz-blind-thin-more-4.csv:10"
+  }
+ },
+ "thinmore4-010": {
+  "hash": "6794813f90758455",
+  "gate_key": "narrative | B1.2 | gap | When I ___ (arrive) at work, I ___ (realise) that I ___ (leave) my laptop on the bus. | ",
+  "src": "zz-blind-thin-more-4.csv:11",
+  "point": "narr_mix",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "arrived"
+    ],
+    [
+     "realised",
+     "realized"
+    ],
+    [
+     "had left",
+     "'d left"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4122",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "When I ___ (arrive) at work, I ___ (realise) that I ___ (leave) my laptop on the bus.",
+   "why": "A story: the past simple for the main events; the past continuous for the background (what was going on); the past perfect for what happened before.",
+   "why_lv": "Stāstā: Past Simple galvenajiem notikumiem; Past Continuous fonam (kas notika apkārt); Past Perfect tam, kas notika pirms tam.",
+   "answers": [
+    [
+     "arrived"
+    ],
+    [
+     "realised",
+     "realized"
+    ],
+    [
+     "had left",
+     "'d left"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "narr_mix",
+   "src": "zz-blind-thin-more-4.csv:11"
+  }
+ },
+ "thinmore4-011": {
+  "hash": "ba91582602ba0269",
+  "gate_key": "narrative | B1.2 | mcq | Choose the correct option: The sun was shining and the birds ___ when I woke up. | were singing",
+  "src": "zz-blind-thin-more-4.csv:12",
+  "point": "narr_mix",
+  "key": {
+   "kind": "mcq",
+   "correct": "were singing",
+   "wrong": [
+    "had sung",
+    "sang"
+   ]
+  },
+  "item": {
+   "id": "c-4123",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The sun was shining and the birds ___ when I woke up.",
+   "why": "*The sun was shining and the birds were singing*: the background of the story, so the past continuous.",
+   "why_lv": "*The sun was shining and the birds were singing*: stāsta fons, tātad Past Continuous.",
+   "correct": "were singing",
+   "wrong": [
+    "had sung",
+    "sang"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "narr_mix",
+   "src": "zz-blind-thin-more-4.csv:12"
+  }
+ },
+ "thinmore4-012": {
+  "hash": "e94133d99677f202",
+  "gate_key": "narrative | B1.2 | mcq | Choose the correct option: I knew the way because I ___ there many times before. | had been",
+  "src": "zz-blind-thin-more-4.csv:13",
+  "point": "narr_mix",
+  "key": {
+   "kind": "mcq",
+   "correct": "had been",
+   "wrong": [
+    "was",
+    "have been"
+   ]
+  },
+  "item": {
+   "id": "c-4124",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: I knew the way because I ___ there many times before.",
+   "why": "A story: the past simple for the main events; the past continuous for the background (what was going on); the past perfect for what happened before.",
+   "why_lv": "Stāstā: Past Simple galvenajiem notikumiem; Past Continuous fonam (kas notika apkārt); Past Perfect tam, kas notika pirms tam.",
+   "correct": "had been",
+   "wrong": [
+    "was",
+    "have been"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "narr_mix",
+   "src": "zz-blind-thin-more-4.csv:13"
+  }
+ },
+ "thinmore4-013": {
+  "hash": "06a9efe85669b9d6",
+  "gate_key": "narrative | B1.2 | text | Correct the mistake: When we arrived at the hotel, we found that they gave our room to someone else. | ",
+  "src": "zz-blind-thin-more-4.csv:14",
+  "point": "narr_mix",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "When we arrived at the hotel, we found that they had given our room to someone else.",
+     "When we arrived at the hotel, we found that they'd given our room to someone else.",
+     "When we arrived at the hotel, we found that our room had been given to someone else.",
+     "we found that they had given our room to someone else when we arrived at the hotel.",
+     "we found that they'd given our room to someone else when we arrived at the hotel.",
+     "we found that our room had been given to someone else when we arrived at the hotel."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4125",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: When we arrived at the hotel, we found that they gave our room to someone else.",
+   "why": "A story: the past simple for the main events; the past continuous for the background (what was going on); the past perfect for what happened before.",
+   "why_lv": "Stāstā: Past Simple galvenajiem notikumiem; Past Continuous fonam (kas notika apkārt); Past Perfect tam, kas notika pirms tam.",
+   "answers": [
+    [
+     "When we arrived at the hotel, we found that they had given our room to someone else.",
+     "When we arrived at the hotel, we found that they'd given our room to someone else.",
+     "When we arrived at the hotel, we found that our room had been given to someone else.",
+     "we found that they had given our room to someone else when we arrived at the hotel.",
+     "we found that they'd given our room to someone else when we arrived at the hotel.",
+     "we found that our room had been given to someone else when we arrived at the hotel."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "narr_mix",
+   "src": "zz-blind-thin-more-4.csv:14"
+  }
+ },
+ "thinmore4-014": {
+  "hash": "b16f4df73f562073",
+  "gate_key": "narrative | B1.2 | mcq | Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started. | had gone",
+  "src": "zz-blind-thin-more-4.csv:15",
+  "point": "pastp_by",
+  "key": {
+   "kind": "mcq",
+   "correct": "had gone",
+   "wrong": [
+    "has gone",
+    "was going"
+   ]
+  },
+  "item": {
+   "id": "c-4126",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "correct": "had gone",
+   "wrong": [
+    "has gone",
+    "was going"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "zz-blind-thin-more-4.csv:15"
+  }
+ },
+ "thinmore4-015": {
+  "hash": "d5e86e2f9ee40f59",
+  "gate_key": "narrative | B1.2 | gap | We didn't need to buy bread. Dad ___ (already / buy) some. | ",
+  "src": "zz-blind-thin-more-4.csv:16",
+  "point": "pastp_by",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had already bought",
+     "'d already bought"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4127",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We didn't need to buy bread. Dad ___ (already / buy) some.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "had already bought",
+     "'d already bought"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_by",
+   "src": "zz-blind-thin-more-4.csv:16"
+  }
+ },
+ "thinmore4-016": {
+  "hash": "2d1850918475c5f8",
+  "gate_key": "narrative | B1.2 | order | Put the words in order. | she had just sat down when the phone rang",
+  "src": "zz-blind-thin-more-4.csv:17",
+  "point": "pastp_by",
+  "key": {
+   "kind": "order",
+   "sentence": "she had just sat down when the phone rang",
+   "also": [
+    "when the phone rang she had just sat down"
+   ]
+  },
+  "item": {
+   "id": "c-4128",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "sentence": "she had just sat down when the phone rang",
+   "answers": [
+    [
+     "she had just sat down when the phone rang",
+     "when the phone rang she had just sat down"
+    ]
+   ],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "zz-blind-thin-more-4.csv:17"
+  }
+ },
+ "thinmore4-017": {
+  "hash": "55d5efa1dcda7103",
+  "gate_key": "articles | B1.1 | gap | Complete with *a*, *an* or *the*: I bought ___ new lamp yesterday. ___ lamp is from Sweden. | ",
+  "src": "zz-blind-thin-more-4.csv:18",
+  "point": "a_the",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ],
+    [
+     "The"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4129",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *a*, *an* or *the*: I bought ___ new lamp yesterday. ___ lamp is from Sweden.",
+   "why": "*a / an*: one of many, the first time we say it. *the*: we know which one (we said it before, or there is only one).",
+   "why_lv": "*a / an*: viens no daudziem, pirmo reizi minēts. *the*: zinām, kurš tieši (jau minēts vai ir tikai viens).",
+   "answers": [
+    [
+     "a"
+    ],
+    [
+     "The"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:18"
+  }
+ },
+ "thinmore4-018": {
+  "hash": "e9a27baef9cee9b5",
+  "gate_key": "articles | B1.1 | gap | Complete with *a*, *an* or *the*: Can you close ___ door, please? It's cold. | ",
+  "src": "zz-blind-thin-more-4.csv:19",
+  "point": "a_the",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "the"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4130",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *a*, *an* or *the*: Can you close ___ door, please? It's cold.",
+   "why": "*a / an*: one of many, the first time we say it. *the*: we know which one (we said it before, or there is only one).",
+   "why_lv": "*a / an*: viens no daudziem, pirmo reizi minēts. *the*: zinām, kurš tieši (jau minēts vai ir tikai viens).",
+   "answers": [
+    [
+     "the"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:19"
+  }
+ },
+ "thinmore4-019": {
+  "hash": "af1f3361b6ee2546",
+  "gate_key": "articles | B1.1 | gap | Complete with *a*, *an* or *the*: My brother is ___ engineer. | ",
+  "src": "zz-blind-thin-more-4.csv:20",
+  "point": "a_the",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4131",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *a*, *an* or *the*: My brother is ___ engineer.",
+   "why": "A job: *a / an*. Before a vowel sound: *an engineer*.",
+   "why_lv": "*Profesija*: *a / an*. Pirms patskaņa skaņas: *an engineer*.",
+   "answers": [
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:20"
+  }
+ },
+ "thinmore4-020": {
+  "hash": "68219b36734ec06f",
+  "gate_key": "articles | B1.1 | mcq | Choose the correct option: We had ___ amazing holiday in Greece. | an",
+  "src": "zz-blind-thin-more-4.csv:21",
+  "point": "a_the",
+  "key": {
+   "kind": "mcq",
+   "correct": "an",
+   "wrong": [
+    "a",
+    "the"
+   ]
+  },
+  "item": {
+   "id": "c-4132",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: We had ___ amazing holiday in Greece.",
+   "why": "*an* before a vowel sound: *an amazing holiday*.",
+   "why_lv": "*an* pirms patskaņa skaņas: *an amazing holiday*.",
+   "correct": "an",
+   "wrong": [
+    "a",
+    "the"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:21"
+  }
+ },
+ "thinmore4-021": {
+  "hash": "fbf88b5f55ee08cd",
+  "gate_key": "articles | B1.1 | mcq | Choose the correct option: Who is ___ oldest person in your family? | the",
+  "src": "zz-blind-thin-more-4.csv:22",
+  "point": "a_the",
+  "key": {
+   "kind": "mcq",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "an"
+   ]
+  },
+  "item": {
+   "id": "c-4133",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Who is ___ oldest person in your family?",
+   "why": "*the* + the most / *-est*: *the oldest person*.",
+   "why_lv": "*the + the most / -est*: *the oldest person*.",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "an"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:22"
+  }
+ },
+ "thinmore4-022": {
+  "hash": "a175d7b4fdbc3bb4",
+  "gate_key": "articles | B1.1 | mcq | Which sentence has a mistake? | Sun was very hot yesterday.",
+  "src": "zz-blind-thin-more-4.csv:23",
+  "point": "a_the",
+  "key": {
+   "kind": "mcq",
+   "correct": "Sun was very hot yesterday.",
+   "wrong": [
+    "The sky was very clear yesterday.",
+    "The sea was very cold yesterday.",
+    "The wind was very strong yesterday."
+   ]
+  },
+  "item": {
+   "id": "c-4134",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "There is only one sun, so *the sun*.",
+   "why_lv": "Ir tikai viena saule, tātad *the sun*.",
+   "correct": "Sun was very hot yesterday.",
+   "wrong": [
+    "The sky was very clear yesterday.",
+    "The sea was very cold yesterday.",
+    "The wind was very strong yesterday."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:23"
+  }
+ },
+ "thinmore4-023": {
+  "hash": "8084426b794b76d8",
+  "gate_key": "articles | B1.1 | text | Correct the mistake: My father is a best cook in our family. | ",
+  "src": "zz-blind-thin-more-4.csv:24",
+  "point": "a_the",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "My father is the best cook in our family."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4135",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: My father is a best cook in our family.",
+   "why": "*the* + *best*: *the best cook*.",
+   "why_lv": "*the + best*: *the best cook*.",
+   "answers": [
+    [
+     "My father is the best cook in our family."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:24"
+  }
+ },
+ "thinmore4-024": {
+  "hash": "3c8c879a7a584276",
+  "gate_key": "articles | B1.1 | order | Put the words in order. | there is a cat in the garden",
+  "src": "zz-blind-thin-more-4.csv:25",
+  "point": "a_the",
+  "key": {
+   "kind": "order",
+   "sentence": "there is a cat in the garden",
+   "also": []
+  },
+  "item": {
+   "id": "c-4136",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a / an*: one of many, the first time we say it. *the*: we know which one (we said it before, or there is only one).",
+   "why_lv": "*a / an*: viens no daudziem, pirmo reizi minēts. *the*: zinām, kurš tieši (jau minēts vai ir tikai viens).",
+   "sentence": "there is a cat in the garden",
+   "answers": [
+    [
+     "there is a cat in the garden"
+    ]
+   ],
+   "role": "check",
+   "point": "a_the",
+   "src": "zz-blind-thin-more-4.csv:25"
+  }
+ },
+ "thinmore4-025": {
+  "hash": "900d26d152cbe51a",
+  "gate_key": "articles | B1.2 | mcq | Choose the correct option: What ___ strange idea! | a",
+  "src": "zz-blind-thin-more-4.csv:26",
+  "point": "a_an",
+  "key": {
+   "kind": "mcq",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-4137",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: What ___ strange idea!",
+   "why": "Exclamations: *What a / an* + noun. Before an adjective + noun: *such a / an*. *an* before a vowel sound.",
+   "why_lv": "*Izsaucienos*: *What a / an* + lietvārds. Pirms īpašības vārda + lietvārda: *such a / an*. *an* pirms patskaņa skaņas.",
+   "correct": "a",
+   "wrong": [
+    "the",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:26"
+  }
+ },
+ "thinmore4-026": {
+  "hash": "bae9ebe22fd21b80",
+  "gate_key": "articles | B1.2 | mcq | Choose the correct option: The meeting lasted half ___ hour. | an",
+  "src": "zz-blind-thin-more-4.csv:27",
+  "point": "a_an",
+  "key": {
+   "kind": "mcq",
+   "correct": "an",
+   "wrong": [
+    "a",
+    "the"
+   ]
+  },
+  "item": {
+   "id": "c-4138",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The meeting lasted half ___ hour.",
+   "why": "Fixed phrase: *half an hour* (not *a half hour*).",
+   "why_lv": "Pastāvīgs *izteiciens*: *half an hour* (nevis *a half hour*).",
+   "correct": "an",
+   "wrong": [
+    "a",
+    "the"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:27"
+  }
+ },
+ "thinmore4-027": {
+  "hash": "0a08a7ef2e3dfb28",
+  "gate_key": "articles | B1.2 | gap | Complete with *a*, *an* or *the*: It was such ___ interesting film that I watched it twice. | ",
+  "src": "zz-blind-thin-more-4.csv:28",
+  "point": "a_an",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "an"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4139",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *a*, *an* or *the*: It was such ___ interesting film that I watched it twice.",
+   "why": "Exclamations: *What a / an* + noun. Before an adjective + noun: *such a / an*. *an* before a vowel sound.",
+   "why_lv": "*Izsaucienos*: *What a / an* + lietvārds. Pirms īpašības vārda + lietvārda: *such a / an*. *an* pirms patskaņa skaņas.",
+   "answers": [
+    [
+     "an"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:28"
+  }
+ },
+ "thinmore4-028": {
+  "hash": "70c2aa3fe41bd231",
+  "gate_key": "articles | B1.2 | gap | Complete with *a*, *an* or *the*: What ___ lovely garden you have! | ",
+  "src": "zz-blind-thin-more-4.csv:29",
+  "point": "a_an",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "a"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4140",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with *a*, *an* or *the*: What ___ lovely garden you have!",
+   "why": "Exclamations: *What a / an* + noun. Before an adjective + noun: *such a / an*. *an* before a vowel sound.",
+   "why_lv": "*Izsaucienos*: *What a / an* + lietvārds. Pirms īpašības vārda + lietvārda: *such a / an*. *an* pirms patskaņa skaņas.",
+   "answers": [
+    [
+     "a"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:29"
+  }
+ },
+ "thinmore4-029": {
+  "hash": "dd1239b06a9e8b99",
+  "gate_key": "articles | B1.2 | mcq | Which sentence has a mistake? | What an useful app!",
+  "src": "zz-blind-thin-more-4.csv:30",
+  "point": "a_an",
+  "key": {
+   "kind": "mcq",
+   "correct": "What an useful app!",
+   "wrong": [
+    "What an interesting idea!",
+    "What a great app!",
+    "What an easy game!"
+   ]
+  },
+  "item": {
+   "id": "c-4141",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*useful* starts with a *y* sound, so *a useful*.",
+   "why_lv": "*useful* sākas ar *y* skaņu, tātad *a useful*.",
+   "correct": "What an useful app!",
+   "wrong": [
+    "What an interesting idea!",
+    "What a great app!",
+    "What an easy game!"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:30"
+  }
+ },
+ "thinmore4-030": {
+  "hash": "1cbd7bd4c80c40cf",
+  "gate_key": "articles | B1.2 | text | Correct the mistake: We waited for a half hour. | ",
+  "src": "zz-blind-thin-more-4.csv:31",
+  "point": "a_an",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We waited for half an hour.",
+     "We waited half an hour."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4142",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: We waited for a half hour.",
+   "why": "Fixed phrase: *half an hour* (not *a half hour*).",
+   "why_lv": "Pastāvīgs *izteiciens*: *half an hour* (nevis *a half hour*).",
+   "answers": [
+    [
+     "We waited for half an hour.",
+     "We waited half an hour."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:31"
+  }
+ },
+ "thinmore4-031": {
+  "hash": "985f585f775d452a",
+  "gate_key": "articles | B1.2 | order | Put the words in order. | it was such a cold morning that we stayed inside",
+  "src": "zz-blind-thin-more-4.csv:32",
+  "point": "a_an",
+  "key": {
+   "kind": "order",
+   "sentence": "it was such a cold morning that we stayed inside",
+   "also": []
+  },
+  "item": {
+   "id": "c-4143",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Exclamations: *What a / an* + noun. Before an adjective + noun: *such a / an*. *an* before a vowel sound.",
+   "why_lv": "*Izsaucienos*: *What a / an* + lietvārds. Pirms īpašības vārda + lietvārda: *such a / an*. *an* pirms patskaņa skaņas.",
+   "sentence": "it was such a cold morning that we stayed inside",
+   "answers": [
+    [
+     "it was such a cold morning that we stayed inside"
+    ]
+   ],
+   "role": "check",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:32"
+  }
+ },
+ "thinmore4-032": {
+  "hash": "d9c7f69c18e828d4",
+  "gate_key": "articles | B1.2 | mcq | Choose the correct option: She's one of ___ funniest people I know. | the",
+  "src": "zz-blind-thin-more-4.csv:33",
+  "point": "a_an",
+  "key": {
+   "kind": "mcq",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ]
+  },
+  "item": {
+   "id": "c-4144",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: She's one of ___ funniest people I know.",
+   "why": "*one of the* + *-est*: *one of the funniest people*.",
+   "why_lv": "*one of the + -est*: *one of the funniest people*.",
+   "correct": "the",
+   "wrong": [
+    "a",
+    "—"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "a_an",
+   "src": "zz-blind-thin-more-4.csv:33"
+  }
+ },
+ "thinmore4-033": {
+  "hash": "b394354f234c03f3",
+  "gate_key": "comparison | B1.2 | mcq | Choose the correct option: The older I get, ___ I worry. | the less",
+  "src": "zz-blind-thin-more-4.csv:34",
+  "point": "cmp_double",
+  "key": {
+   "kind": "mcq",
+   "correct": "the less",
+   "wrong": [
+    "less",
+    "the fewer"
+   ]
+  },
+  "item": {
+   "id": "c-4145",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The older I get, ___ I worry.",
+   "why": "*the* + comparative …, *the* + comparative: *The more you sleep, the better you feel.*",
+   "why_lv": "*the* + pārākā pakāpe …, *the* + pārākā pakāpe: *The more you sleep, the better you feel.*",
+   "correct": "the less",
+   "wrong": [
+    "less",
+    "the fewer"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:34"
+  }
+ },
+ "thinmore4-034": {
+  "hash": "f84307e0ae377a06",
+  "gate_key": "comparison | B1.2 | gap | Complete the comparison with one word: The ___ you start, the sooner you finish. | ",
+  "src": "zz-blind-thin-more-4.csv:35",
+  "point": "cmp_double",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "sooner",
+     "earlier"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4146",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the comparison with one word: The ___ you start, the sooner you finish.",
+   "why": "*The earlier you start, the sooner you finish*: *the* + comparative, *the* + comparative.",
+   "why_lv": "*The earlier you start, the sooner you finish*: *the* + pārākā pakāpe, *the* + pārākā pakāpe.",
+   "answers": [
+    [
+     "sooner",
+     "earlier"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:35"
+  }
+ },
+ "thinmore4-035": {
+  "hash": "58dff7b8693daf81",
+  "gate_key": "comparison | B1.2 | mcq | Choose the correct option: My new phone is ___ my old one. | twice as fast as",
+  "src": "zz-blind-thin-more-4.csv:36",
+  "point": "cmp_double",
+  "key": {
+   "kind": "mcq",
+   "correct": "twice as fast as",
+   "wrong": [
+    "twice faster as",
+    "two times as fast than"
+   ]
+  },
+  "item": {
+   "id": "c-4147",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: My new phone is ___ my old one.",
+   "why": "*as* + adjective + *as* = the same; *not as … as* = less; *twice as … as* = double.",
+   "why_lv": "*as* + īpašības vārds + *as* = tāpat; *not as* … *as* = mazāk; *twice as* … *as* = divreiz.",
+   "correct": "twice as fast as",
+   "wrong": [
+    "twice faster as",
+    "two times as fast than"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:36"
+  }
+ },
+ "thinmore4-036": {
+  "hash": "0f9746de1e16f84d",
+  "gate_key": "comparison | B1.2 | gap | Complete the comparison with one word: Tallinn isn't as big ___ Riga. | ",
+  "src": "zz-blind-thin-more-4.csv:37",
+  "point": "cmp_double",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "as"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4148",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the comparison with one word: Tallinn isn't as big ___ Riga.",
+   "why": "*as* + adjective + *as* = the same; *not as … as* = less; *twice as … as* = double.",
+   "why_lv": "*as* + īpašības vārds + *as* = tāpat; *not as* … *as* = mazāk; *twice as* … *as* = divreiz.",
+   "answers": [
+    [
+     "as"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:37"
+  }
+ },
+ "thinmore4-037": {
+  "hash": "7847b42062e1c7c3",
+  "gate_key": "comparison | B1.2 | mcq | Choose the correct option: This is ___ book I have ever read. | the most interesting",
+  "src": "zz-blind-thin-more-4.csv:38",
+  "point": "cmp_double",
+  "key": {
+   "kind": "mcq",
+   "correct": "the most interesting",
+   "wrong": [
+    "the more interesting",
+    "most interesting"
+   ]
+  },
+  "item": {
+   "id": "c-4149",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: This is ___ book I have ever read.",
+   "why": "*the most* + adjective + *I have ever…*",
+   "why_lv": "*the most* + īpašības vārds + *I have ever*…",
+   "correct": "the most interesting",
+   "wrong": [
+    "the more interesting",
+    "most interesting"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:38"
+  }
+ },
+ "thinmore4-038": {
+  "hash": "5837a3b3d15625b9",
+  "gate_key": "comparison | B1.2 | text | Say the same with *not as … as*: My flat is smaller than yours. | ",
+  "src": "zz-blind-thin-more-4.csv:39",
+  "point": "cmp_double",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "My flat isn't as big as yours.",
+     "My flat is not as big as yours.",
+     "My flat isn't as large as yours.",
+     "My flat is not as large as yours."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4150",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *not as … as*: My flat is smaller than yours.",
+   "why": "*as* + adjective + *as* = the same; *not as … as* = less; *twice as … as* = double.",
+   "why_lv": "*as* + īpašības vārds + *as* = tāpat; *not as* … *as* = mazāk; *twice as* … *as* = divreiz.",
+   "answers": [
+    [
+     "My flat isn't as big as yours.",
+     "My flat is not as big as yours.",
+     "My flat isn't as large as yours.",
+     "My flat is not as large as yours."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:39"
+  }
+ },
+ "thinmore4-039": {
+  "hash": "14a21e261dd32b0b",
+  "gate_key": "comparison | B1.2 | mcq | Which sentence is NOT correct? | It's getting more and more cold.",
+  "src": "zz-blind-thin-more-4.csv:40",
+  "point": "cmp_double",
+  "key": {
+   "kind": "mcq",
+   "correct": "It's getting more and more cold.",
+   "wrong": [
+    "The days are getting shorter and shorter.",
+    "Our town is becoming busier and busier.",
+    "Flats are becoming more and more expensive."
+   ]
+  },
+  "item": {
+   "id": "c-4151",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "Short adjectives: *-er and -er* (*shorter and shorter*, not *more and more cold*); long adjectives: *more and more expensive*.",
+   "why_lv": "Īsi īpašības vārdi: *-er and -er* (*shorter and shorter*, nevis *more and more cold*); gari: *more and more expensive*.",
+   "correct": "It's getting more and more cold.",
+   "wrong": [
+    "The days are getting shorter and shorter.",
+    "Our town is becoming busier and busier.",
+    "Flats are becoming more and more expensive."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:40"
+  }
+ },
+ "thinmore4-040": {
+  "hash": "ed596df2c33c79f5",
+  "gate_key": "comparison | B1.2 | order | Put the words in order. | the faster you drive the more fuel you use",
+  "src": "zz-blind-thin-more-4.csv:41",
+  "point": "cmp_double",
+  "key": {
+   "kind": "order",
+   "sentence": "the faster you drive the more fuel you use",
+   "also": []
+  },
+  "item": {
+   "id": "c-4152",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*the* + comparative …, *the* + comparative: *The more you sleep, the better you feel.*",
+   "why_lv": "*the* + pārākā pakāpe …, *the* + pārākā pakāpe: *The more you sleep, the better you feel.*",
+   "sentence": "the faster you drive the more fuel you use",
+   "answers": [
+    [
+     "the faster you drive the more fuel you use"
+    ]
+   ],
+   "role": "check",
+   "point": "cmp_double",
+   "src": "zz-blind-thin-more-4.csv:41"
+  }
+ },
+ "thinmore4-041": {
+  "hash": "95d6b7bec7f57481",
+  "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: The tickets were expensive. ___, we enjoyed the show. | However",
+  "src": "zz-blind-thin-more-4.csv:42",
+  "point": "link_however",
+  "key": {
+   "kind": "mcq",
+   "correct": "However",
+   "wrong": [
+    "Although",
+    "Because of"
+   ]
+  },
+  "item": {
+   "id": "c-4153",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The tickets were expensive. ___, we enjoyed the show.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "correct": "However",
+   "wrong": [
+    "Although",
+    "Because of"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:42"
+  }
+ },
+ "thinmore4-042": {
+  "hash": "0e2cb540e0814c78",
+  "gate_key": "conj_linkers | B1.1 | mcq | Choose the correct option: ___ the bad reviews, the restaurant was full. | Despite",
+  "src": "zz-blind-thin-more-4.csv:43",
+  "point": "link_however",
+  "key": {
+   "kind": "mcq",
+   "correct": "Despite",
+   "wrong": [
+    "Although",
+    "However"
+   ]
+  },
+  "item": {
+   "id": "c-4154",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: ___ the bad reviews, the restaurant was full.",
+   "why": "A noun after it (*the bad reviews*): *Despite*, not *Although*.",
+   "why_lv": "Pēc tā ir lietvārds (*the bad reviews*): *Despite*, nevis *Although*.",
+   "correct": "Despite",
+   "wrong": [
+    "Although",
+    "However"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:43"
+  }
+ },
+ "thinmore4-043": {
+  "hash": "abd80e7866055626",
+  "gate_key": "conj_linkers | B1.1 | gap | Complete with one word: The road was closed because ___ an accident. | ",
+  "src": "zz-blind-thin-more-4.csv:44",
+  "point": "link_however",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "of"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4155",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word: The road was closed because ___ an accident.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "answers": [
+    [
+     "of"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:44"
+  }
+ },
+ "thinmore4-044": {
+  "hash": "decaf7978feb7ade",
+  "gate_key": "conj_linkers | B1.1 | gap | Complete with one word: ___ he is only sixteen, he speaks four languages. | ",
+  "src": "zz-blind-thin-more-4.csv:45",
+  "point": "link_however",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Although",
+     "Though",
+     "While"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4156",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word: ___ he is only sixteen, he speaks four languages.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "answers": [
+    [
+     "Although",
+     "Though",
+     "While"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:45"
+  }
+ },
+ "thinmore4-045": {
+  "hash": "ad6a62c2d9e1eb87",
+  "gate_key": "conj_linkers | B1.1 | text | Join with *however*: The job is well paid. The hours are very long. | ",
+  "src": "zz-blind-thin-more-4.csv:46",
+  "point": "link_however",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The job is well paid. However, the hours are very long.",
+     "The job is well paid; however, the hours are very long.",
+     "The job is well paid. The hours, however, are very long."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4157",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join with *however*: The job is well paid. The hours are very long.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "answers": [
+    [
+     "The job is well paid. However, the hours are very long.",
+     "The job is well paid; however, the hours are very long.",
+     "The job is well paid. The hours, however, are very long."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:46"
+  }
+ },
+ "thinmore4-046": {
+  "hash": "1c5d9c3421adabea",
+  "gate_key": "conj_linkers | B1.1 | text | Rewrite with *because of*: We stayed at home because it was very cold. | ",
+  "src": "zz-blind-thin-more-4.csv:47",
+  "point": "link_however",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We stayed at home because of the cold.",
+     "We stayed at home because of the cold weather.",
+     "Because of the cold, we stayed at home.",
+     "Because of the cold weather, we stayed at home.",
+     "we stayed at home because of the cold.",
+     "we stayed at home because of the cold weather."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4158",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with *because of*: We stayed at home because it was very cold.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "answers": [
+    [
+     "We stayed at home because of the cold.",
+     "We stayed at home because of the cold weather.",
+     "Because of the cold, we stayed at home.",
+     "Because of the cold weather, we stayed at home.",
+     "we stayed at home because of the cold.",
+     "we stayed at home because of the cold weather."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:47"
+  }
+ },
+ "thinmore4-047": {
+  "hash": "7a518d44ff0dec6b",
+  "gate_key": "conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | Although it was late, but we kept talking.",
+  "src": "zz-blind-thin-more-4.csv:48",
+  "point": "link_however",
+  "key": {
+   "kind": "mcq",
+   "correct": "Although it was late, but we kept talking.",
+   "wrong": [
+    "Although she was tired, she finished the report.",
+    "The film was long. However, nobody left early.",
+    "I was busy, but I helped him."
+   ]
+  },
+  "item": {
+   "id": "c-4159",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*although* and *but* do not go together in one sentence.",
+   "why_lv": "*although* un *but* vienā teikumā kopā neiet.",
+   "correct": "Although it was late, but we kept talking.",
+   "wrong": [
+    "Although she was tired, she finished the report.",
+    "The film was long. However, nobody left early.",
+    "I was busy, but I helped him."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:48"
+  }
+ },
+ "thinmore4-048": {
+  "hash": "85316bee64abf7cc",
+  "gate_key": "conj_linkers | B1.1 | order | Put the words in order. | the flight was delayed because of the fog",
+  "src": "zz-blind-thin-more-4.csv:49",
+  "point": "link_however",
+  "key": {
+   "kind": "order",
+   "sentence": "the flight was delayed because of the fog",
+   "also": [
+    "because of the fog the flight was delayed"
+   ]
+  },
+  "item": {
+   "id": "c-4160",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "sentence": "the flight was delayed because of the fog",
+   "answers": [
+    [
+     "the flight was delayed because of the fog",
+     "because of the fog the flight was delayed"
+    ]
+   ],
+   "role": "check",
+   "point": "link_however",
+   "src": "zz-blind-thin-more-4.csv:49"
+  }
+ },
+ "thinmore4-049": {
+  "hash": "86c8e219adfed734",
+  "gate_key": "cond_third | B2.2 | mcq | Choose the correct option: The meeting was a disaster. If we ___ better, we might have got the contract. | had prepared",
+  "src": "zz-blind-thin-more-4.csv:50",
+  "point": "c3",
+  "key": {
+   "kind": "mcq",
+   "correct": "had prepared",
+   "wrong": [
+    "would have prepared",
+    "prepared"
+   ]
+  },
+  "item": {
+   "id": "c-4161",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: The meeting was a disaster. If we ___ better, we might have got the contract.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "correct": "had prepared",
+   "wrong": [
+    "would have prepared",
+    "prepared"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:50"
+  }
+ },
+ "thinmore4-050": {
+  "hash": "24659b8d7bdcc270",
+  "gate_key": "cond_third | B2.2 | mcq | Which sentence is NOT correct? | If the hotel would have had a pool, we would have stayed longer.",
+  "src": "zz-blind-thin-more-4.csv:51",
+  "point": "c3",
+  "key": {
+   "kind": "mcq",
+   "correct": "If the hotel would have had a pool, we would have stayed longer.",
+   "wrong": [
+    "If the hotel had been quieter, we would have stayed longer.",
+    "If the weather had been warmer, we might have stayed longer.",
+    "If we had had more money, we could have stayed longer."
+   ]
+  },
+  "item": {
+   "id": "c-4162",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "correct": "If the hotel would have had a pool, we would have stayed longer.",
+   "wrong": [
+    "If the hotel had been quieter, we would have stayed longer.",
+    "If the weather had been warmer, we might have stayed longer.",
+    "If we had had more money, we could have stayed longer."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:51"
+  }
+ },
+ "thinmore4-051": {
+  "hash": "0ee72b3dd7d9de33",
+  "gate_key": "cond_third | B2.2 | gap | The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back. | ",
+  "src": "zz-blind-thin-more-4.csv:52",
+  "point": "c3",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had checked",
+     "'d checked"
+    ],
+    [
+     "wouldn't have had",
+     "would not have had"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4163",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "answers": [
+    [
+     "had checked",
+     "'d checked"
+    ],
+    [
+     "wouldn't have had",
+     "would not have had"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:52"
+  }
+ },
+ "thinmore4-052": {
+  "hash": "6b7ecb1abe2e826f",
+  "gate_key": "cond_third | B2.2 | gap | I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me. | ",
+  "src": "zz-blind-thin-more-4.csv:53",
+  "point": "c3",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "would have cooked",
+     "'d have cooked",
+     "could have cooked",
+     "might have cooked"
+    ],
+    [
+     "had told",
+     "'d told"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4164",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "answers": [
+    [
+     "would have cooked",
+     "'d have cooked",
+     "could have cooked",
+     "might have cooked"
+    ],
+    [
+     "had told",
+     "'d told"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:53"
+  }
+ },
+ "thinmore4-053": {
+  "hash": "b2fded35a91d0582",
+  "gate_key": "cond_third | B2.2 | text | Write one sentence with if: The tickets sold out because we didn't book early. | ",
+  "src": "zz-blind-thin-more-4.csv:54",
+  "point": "c3",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If we had booked early, the tickets wouldn't have sold out.",
+     "If we'd booked early, we would have got tickets.",
+     "If we had booked early, we would have got tickets.",
+     "If we had booked early, we would have got the tickets.",
+     "If we had booked early, we could have got tickets.",
+     "If we had booked earlier, we would have got tickets.",
+     "We would have got tickets if we had booked early.",
+     "If we had booked early, we wouldn't have missed the tickets.",
+     "the tickets wouldn't have sold out if we had booked early.",
+     "we would have got tickets if we'd booked early.",
+     "we would have got tickets if we had booked early.",
+     "we would have got the tickets if we had booked early.",
+     "we could have got tickets if we had booked early.",
+     "we would have got tickets if we had booked earlier.",
+     "we wouldn't have missed the tickets if we had booked early."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4165",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Write one sentence with if: The tickets sold out because we didn't book early.",
+   "why": "A different past: *If we had booked early, we would have got tickets.*",
+   "why_lv": "Citāda pagātne: *If we had booked early, we would have got tickets.*",
+   "answers": [
+    [
+     "If we had booked early, the tickets wouldn't have sold out.",
+     "If we'd booked early, we would have got tickets.",
+     "If we had booked early, we would have got tickets.",
+     "If we had booked early, we would have got the tickets.",
+     "If we had booked early, we could have got tickets.",
+     "If we had booked earlier, we would have got tickets.",
+     "We would have got tickets if we had booked early.",
+     "If we had booked early, we wouldn't have missed the tickets.",
+     "the tickets wouldn't have sold out if we had booked early.",
+     "we would have got tickets if we'd booked early.",
+     "we would have got tickets if we had booked early.",
+     "we would have got the tickets if we had booked early.",
+     "we could have got tickets if we had booked early.",
+     "we would have got tickets if we had booked earlier.",
+     "we wouldn't have missed the tickets if we had booked early."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:54"
+  }
+ },
+ "thinmore4-054": {
+  "hash": "1adfbd1b22a36d8d",
+  "gate_key": "cond_third | B2.2 | text | Start with *If I hadn't*: I missed the bus, so I was late for the interview. | ",
+  "src": "zz-blind-thin-more-4.csv:55",
+  "point": "c3",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If I hadn't missed the bus, I wouldn't have been late for the interview.",
+     "If I hadn't missed the bus, I would not have been late for the interview.",
+     "If I hadn't missed the bus, I wouldn't have been late.",
+     "I wouldn't have been late for the interview if I hadn't missed the bus.",
+     "I would not have been late for the interview if I hadn't missed the bus.",
+     "I wouldn't have been late if I hadn't missed the bus."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4166",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Start with *If I hadn't*: I missed the bus, so I was late for the interview.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "answers": [
+    [
+     "If I hadn't missed the bus, I wouldn't have been late for the interview.",
+     "If I hadn't missed the bus, I would not have been late for the interview.",
+     "If I hadn't missed the bus, I wouldn't have been late.",
+     "I wouldn't have been late for the interview if I hadn't missed the bus.",
+     "I would not have been late for the interview if I hadn't missed the bus.",
+     "I wouldn't have been late if I hadn't missed the bus."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:55"
+  }
+ },
+ "thinmore4-055": {
+  "hash": "c0043bd6e03c2037",
+  "gate_key": "cond_third | B2.2 | order | Put the words in order. | we would have won if our best player hadn't been injured",
+  "src": "zz-blind-thin-more-4.csv:56",
+  "point": "c3",
+  "key": {
+   "kind": "order",
+   "sentence": "we would have won if our best player hadn't been injured",
+   "also": [
+    "if our best player hadn't been injured we would have won"
+   ]
+  },
+  "item": {
+   "id": "c-4167",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "sentence": "we would have won if our best player hadn't been injured",
+   "answers": [
+    [
+     "we would have won if our best player hadn't been injured",
+     "if our best player hadn't been injured we would have won"
+    ]
+   ],
+   "role": "check",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:56"
+  }
+ },
+ "thinmore4-056": {
+  "hash": "6cdf3af35f9921e9",
+  "gate_key": "cond_third | B2.2 | mcq | Choose the correct option: If she hadn't taken that photo, nobody ___ about the problem. | would have known",
+  "src": "zz-blind-thin-more-4.csv:57",
+  "point": "c3",
+  "key": {
+   "kind": "mcq",
+   "correct": "would have known",
+   "wrong": [
+    "had known",
+    "would know about"
+   ]
+  },
+  "item": {
+   "id": "c-4168",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: If she hadn't taken that photo, nobody ___ about the problem.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "correct": "would have known",
+   "wrong": [
+    "had known",
+    "would know about"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "c3",
+   "src": "zz-blind-thin-more-4.csv:57"
+  }
+ },
+ "thinmore4-057": {
+  "hash": "d4e3b854e464c836",
+  "gate_key": "rep_questions | B2.2 | mcq | 'Have you ever worked abroad?' Which sentence reports the interviewer's question? | She asked whether I had ever worked abroad.",
+  "src": "zz-blind-thin-more-4.csv:58",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "mcq",
+   "correct": "She asked whether I had ever worked abroad.",
+   "wrong": [
+    "She asked whether had I ever worked abroad.",
+    "She asked whether I have ever worked abroad before."
+   ]
+  },
+  "item": {
+   "id": "c-4169",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "'Have you ever worked abroad?' Which sentence reports the interviewer's question?",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "correct": "She asked whether I had ever worked abroad.",
+   "wrong": [
+    "She asked whether had I ever worked abroad.",
+    "She asked whether I have ever worked abroad before."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:58"
+  }
+ },
+ "thinmore4-058": {
+  "hash": "8a5762165ab1c605",
+  "gate_key": "rep_questions | B2.2 | mcq | 'How do I turn this machine on?' Which sentence reports it? | He asked me how to turn the machine on.",
+  "src": "zz-blind-thin-more-4.csv:59",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "mcq",
+   "correct": "He asked me how to turn the machine on.",
+   "wrong": [
+    "He asked me how to turn on the machine on.",
+    "He asked me how do I turn the machine on."
+   ]
+  },
+  "item": {
+   "id": "c-4170",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "'How do I turn this machine on?' Which sentence reports it?",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "correct": "He asked me how to turn the machine on.",
+   "wrong": [
+    "He asked me how to turn on the machine on.",
+    "He asked me how do I turn the machine on."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:59"
+  }
+ },
+ "thinmore4-059": {
+  "hash": "8a78194bce341c10",
+  "gate_key": "rep_questions | B2.2 | gap | Report it: 'Will the results be ready by Monday?' → The client asked ___ the results would be ready by Monday. | ",
+  "src": "zz-blind-thin-more-4.csv:60",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "if",
+     "whether"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4171",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Report it: 'Will the results be ready by Monday?' → The client asked ___ the results would be ready by Monday.",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "answers": [
+    [
+     "if",
+     "whether"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:60"
+  }
+ },
+ "thinmore4-060": {
+  "hash": "387de05760532037",
+  "gate_key": "rep_questions | B2.2 | gap | Report it: 'Why did you leave your last job?' → They asked me why I ___ (leave) my last job. | ",
+  "src": "zz-blind-thin-more-4.csv:61",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had left",
+     "'d left",
+     "left"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4172",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Report it: 'Why did you leave your last job?' → They asked me why I ___ (leave) my last job.",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "answers": [
+    [
+     "had left",
+     "'d left",
+     "left"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:61"
+  }
+ },
+ "thinmore4-061": {
+  "hash": "9725a45868df60a4",
+  "gate_key": "rep_questions | B2.2 | text | Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?' | ",
+  "src": "zz-blind-thin-more-4.csv:62",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "She wanted to know where she could buy a ticket.",
+     "She wanted to know where to buy a ticket.",
+     "She wanted to know where she could buy tickets."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4173",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?'",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "answers": [
+    [
+     "She wanted to know where she could buy a ticket.",
+     "She wanted to know where to buy a ticket.",
+     "She wanted to know where she could buy tickets."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:62"
+  }
+ },
+ "thinmore4-062": {
+  "hash": "5c0c9ad4be16b8ff",
+  "gate_key": "rep_questions | B2.2 | text | Report the question. Start with *The manager asked us*: 'Have you finished the report?' | ",
+  "src": "zz-blind-thin-more-4.csv:63",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The manager asked us if we had finished the report.",
+     "The manager asked us whether we had finished the report.",
+     "The manager asked us if we'd finished the report.",
+     "The manager asked us whether we'd finished the report.",
+     "If we had finished the report, the manager asked us.",
+     "If we'd finished the report, the manager asked us."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4174",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Report the question. Start with *The manager asked us*: 'Have you finished the report?'",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "answers": [
+    [
+     "The manager asked us if we had finished the report.",
+     "The manager asked us whether we had finished the report.",
+     "The manager asked us if we'd finished the report.",
+     "The manager asked us whether we'd finished the report.",
+     "If we had finished the report, the manager asked us.",
+     "If we'd finished the report, the manager asked us."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:63"
+  }
+ },
+ "thinmore4-063": {
+  "hash": "2aa0ce88d4b0a8c3",
+  "gate_key": "rep_questions | B2.2 | mcq | Which sentence is NOT correct? | The guide asked us did we want a break.",
+  "src": "zz-blind-thin-more-4.csv:64",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "mcq",
+   "correct": "The guide asked us did we want a break.",
+   "wrong": [
+    "The guide asked us if we wanted a break.",
+    "The guide asked us whether we needed water.",
+    "The guide asked us where we were from."
+   ]
+  },
+  "item": {
+   "id": "c-4175",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "correct": "The guide asked us did we want a break.",
+   "wrong": [
+    "The guide asked us if we wanted a break.",
+    "The guide asked us whether we needed water.",
+    "The guide asked us where we were from."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:64"
+  }
+ },
+ "thinmore4-064": {
+  "hash": "d1c41e4ad06e1c0a",
+  "gate_key": "rep_questions | B2.2 | order | Put the words in order. | they asked me whether I could start on Monday",
+  "src": "zz-blind-thin-more-4.csv:65",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "order",
+   "sentence": "they asked me whether I could start on Monday",
+   "also": []
+  },
+  "item": {
+   "id": "c-4176",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "sentence": "they asked me whether I could start on Monday",
+   "answers": [
+    [
+     "they asked me whether I could start on Monday"
+    ]
+   ],
+   "role": "check",
+   "point": "rep_q_yn",
+   "src": "zz-blind-thin-more-4.csv:65"
+  }
+ },
+ "thinmore4-065": {
+  "hash": "76c0d82d46753f40",
+  "gate_key": "conj_b2 | B2.2 | mcq | Choose the correct option: My sister loves big cities, ___ I prefer the countryside. | whereas",
+  "src": "zz-blind-thin-more-4.csv:66",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "mcq",
+   "correct": "whereas",
+   "wrong": [
+    "therefore",
+    "in case"
+   ]
+  },
+  "item": {
+   "id": "c-4177",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: My sister loves big cities, ___ I prefer the countryside.",
+   "why": "*whereas / while*: two different facts side by side. *nevertheless*: something surprising after it.",
+   "why_lv": "*whereas / while*: divi atšķirīgi fakti blakus. *nevertheless*: kaut kas pārsteidzošs pēc tā.",
+   "correct": "whereas",
+   "wrong": [
+    "therefore",
+    "in case"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:66"
+  }
+ },
+ "thinmore4-066": {
+  "hash": "6469e76a75d8cc3e",
+  "gate_key": "conj_b2 | B2.2 | mcq | Choose the correct option: The road was icy. ___, several cars slid off it. | As a result",
+  "src": "zz-blind-thin-more-4.csv:67",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "mcq",
+   "correct": "As a result",
+   "wrong": [
+    "Whereas",
+    "In spite of this result"
+   ]
+  },
+  "item": {
+   "id": "c-4178",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: The road was icy. ___, several cars slid off it.",
+   "why": "A result: *therefore, as a result, consequently* (often after a full stop or semicolon). A reason + noun: *due to, owing to, on account of*.",
+   "why_lv": "Rezultāts: *therefore, as a result, consequently* (bieži pēc punkta vai semikola). Iemesls + lietvārds: *due to, owing to, on account of*.",
+   "correct": "As a result",
+   "wrong": [
+    "Whereas",
+    "In spite of this result"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:67"
+  }
+ },
+ "thinmore4-067": {
+  "hash": "f9b5e790dd19a867",
+  "gate_key": "conj_b2 | B2.2 | mcq | Choose the correct option: Take some cash ___ the card machine isn't working. | in case",
+  "src": "zz-blind-thin-more-4.csv:68",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "mcq",
+   "correct": "in case",
+   "wrong": [
+    "so that",
+    "whereas"
+   ]
+  },
+  "item": {
+   "id": "c-4179",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: Take some cash ___ the card machine isn't working.",
+   "why": "*in case* + present = to be ready if it happens.",
+   "why_lv": "*in case* + tagadne = lai būtu gatavs, ja tas notiks.",
+   "correct": "in case",
+   "wrong": [
+    "so that",
+    "whereas"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:68"
+  }
+ },
+ "thinmore4-068": {
+  "hash": "937486c574405bc6",
+  "gate_key": "conj_b2 | B2.2 | gap | Complete with one word: The match was postponed ___ to heavy rain. | ",
+  "src": "zz-blind-thin-more-4.csv:69",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "due",
+     "owing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4180",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Complete with one word: The match was postponed ___ to heavy rain.",
+   "why": "A result: *therefore, as a result, consequently* (often after a full stop or semicolon). A reason + noun: *due to, owing to, on account of*.",
+   "why_lv": "Rezultāts: *therefore, as a result, consequently* (bieži pēc punkta vai semikola). Iemesls + lietvārds: *due to, owing to, on account of*.",
+   "answers": [
+    [
+     "due",
+     "owing"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:69"
+  }
+ },
+ "thinmore4-069": {
+  "hash": "7cbfbbb7aedb101c",
+  "gate_key": "conj_b2 | B2.2 | gap | Complete with one word: The plan was risky; ___, the board approved it. | ",
+  "src": "zz-blind-thin-more-4.csv:70",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "nevertheless",
+     "nonetheless",
+     "however",
+     "still"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4181",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Complete with one word: The plan was risky; ___, the board approved it.",
+   "why": "*whereas / while*: two different facts side by side. *nevertheless*: something surprising after it.",
+   "why_lv": "*whereas / while*: divi atšķirīgi fakti blakus. *nevertheless*: kaut kas pārsteidzošs pēc tā.",
+   "answers": [
+    [
+     "nevertheless",
+     "nonetheless",
+     "however",
+     "still"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:70"
+  }
+ },
+ "thinmore4-070": {
+  "hash": "0f417d6fc2e33e3c",
+  "gate_key": "conj_b2 | B2.2 | text | Rewrite with *in case*: I'll write down your number. I might forget it. | ",
+  "src": "zz-blind-thin-more-4.csv:71",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I'll write down your number in case I forget it.",
+     "I'll write your number down in case I forget it.",
+     "I will write down your number in case I forget it.",
+     "In case I forget it, I'll write down your number."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4182",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with *in case*: I'll write down your number. I might forget it.",
+   "why": "*in case* + present = to be ready if it happens.",
+   "why_lv": "*in case* + tagadne = lai būtu gatavs, ja tas notiks.",
+   "answers": [
+    [
+     "I'll write down your number in case I forget it.",
+     "I'll write your number down in case I forget it.",
+     "I will write down your number in case I forget it.",
+     "In case I forget it, I'll write down your number."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:71"
+  }
+ },
+ "thinmore4-071": {
+  "hash": "8dcc19fac3338841",
+  "gate_key": "conj_b2 | B2.2 | text | Join with *therefore*: The software was out of date. The company replaced it. | ",
+  "src": "zz-blind-thin-more-4.csv:72",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The software was out of date; therefore, the company replaced it.",
+     "The software was out of date. Therefore, the company replaced it.",
+     "The software was out of date, and therefore the company replaced it.",
+     "The software was out of date; therefore the company replaced it.",
+     "The software was out of date. Therefore the company replaced it."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4183",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join with *therefore*: The software was out of date. The company replaced it.",
+   "why": "A result: *therefore, as a result, consequently* (often after a full stop or semicolon). A reason + noun: *due to, owing to, on account of*.",
+   "why_lv": "Rezultāts: *therefore, as a result, consequently* (bieži pēc punkta vai semikola). Iemesls + lietvārds: *due to, owing to, on account of*.",
+   "answers": [
+    [
+     "The software was out of date; therefore, the company replaced it.",
+     "The software was out of date. Therefore, the company replaced it.",
+     "The software was out of date, and therefore the company replaced it.",
+     "The software was out of date; therefore the company replaced it.",
+     "The software was out of date. Therefore the company replaced it."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:72"
+  }
+ },
+ "thinmore4-072": {
+  "hash": "39c68d4c2e3e40e8",
+  "gate_key": "conj_b2 | B2.2 | mcq | Which sentence is NOT correct? | The train was cancelled due to it was snowing.",
+  "src": "zz-blind-thin-more-4.csv:73",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "mcq",
+   "correct": "The train was cancelled due to it was snowing.",
+   "wrong": [
+    "The flight was delayed due to fog.",
+    "The school closed owing to the storm.",
+    "We stayed in because the weather was bad."
+   ]
+  },
+  "item": {
+   "id": "c-4184",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "A result: *therefore, as a result, consequently* (often after a full stop or semicolon). A reason + noun: *due to, owing to, on account of*.",
+   "why_lv": "Rezultāts: *therefore, as a result, consequently* (bieži pēc punkta vai semikola). Iemesls + lietvārds: *due to, owing to, on account of*.",
+   "correct": "The train was cancelled due to it was snowing.",
+   "wrong": [
+    "The flight was delayed due to fog.",
+    "The school closed owing to the storm.",
+    "We stayed in because the weather was bad."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "reason_result_b2",
+   "src": "zz-blind-thin-more-4.csv:73"
+  }
+ },
+ "thinmore4-073": {
+  "hash": "536fd266c52423f3",
+  "gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: It's almost midnight. It's time we ___ home. | went",
+  "src": "zz-blind-thin-more-4.csv:74",
+  "point": "its_time_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "went",
+   "wrong": [
+    "go",
+    "will go"
+   ]
+  },
+  "item": {
+   "id": "c-4185",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: It's almost midnight. It's time we ___ home.",
+   "why": "*It's (high / about) time* + person + past form = it should happen now: *It's time we left.*",
+   "why_lv": "*It's* (*high / about*) *time* + persona + pagātnes forma = tam vajadzētu notikt tagad: *It's time we left.*",
+   "correct": "went",
+   "wrong": [
+    "go",
+    "will go"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:74"
+  }
+ },
+ "thinmore4-074": {
+  "hash": "f284fe9e232c8738",
+  "gate_key": "unreal_time | B2.2 | gap | Your shoes are falling apart. It's high time you ___ (buy) a new pair. | ",
+  "src": "zz-blind-thin-more-4.csv:75",
+  "point": "its_time_past",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "bought"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4186",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Your shoes are falling apart. It's high time you ___ (buy) a new pair.",
+   "why": "*It's (high / about) time* + person + past form = it should happen now: *It's time we left.*",
+   "why_lv": "*It's* (*high / about*) *time* + persona + pagātnes forma = tam vajadzētu notikt tagad: *It's time we left.*",
+   "answers": [
+    [
+     "bought"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:75"
+  }
+ },
+ "thinmore4-075": {
+  "hash": "01cfa75b7dd6386a",
+  "gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: I'd rather you ___ the window. It's freezing. | didn't open",
+  "src": "zz-blind-thin-more-4.csv:76",
+  "point": "its_time_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "didn't open",
+   "wrong": [
+    "don't open",
+    "not to open"
+   ]
+  },
+  "item": {
+   "id": "c-4187",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: I'd rather you ___ the window. It's freezing.",
+   "why": "*I'd rather* + verb (my own choice); *I'd rather you* + past form (what I want another person to do).",
+   "why_lv": "*I'd rather* + darbības vārds (mana izvēle); *I'd rather you* + pagātnes forma (ko gribu, lai dara cits).",
+   "correct": "didn't open",
+   "wrong": [
+    "don't open",
+    "not to open"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:76"
+  }
+ },
+ "thinmore4-076": {
+  "hash": "9e8ee1cd0787b6ce",
+  "gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: I'd rather ___ by train than by bus. | travel",
+  "src": "zz-blind-thin-more-4.csv:77",
+  "point": "its_time_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "travel",
+   "wrong": [
+    "to travel",
+    "travelled"
+   ]
+  },
+  "item": {
+   "id": "c-4188",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: I'd rather ___ by train than by bus.",
+   "why": "*I'd rather* + verb (my own choice); *I'd rather you* + past form (what I want another person to do).",
+   "why_lv": "*I'd rather* + darbības vārds (mana izvēle); *I'd rather you* + pagātnes forma (ko gribu, lai dara cits).",
+   "correct": "travel",
+   "wrong": [
+    "to travel",
+    "travelled"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:77"
+  }
+ },
+ "thinmore4-077": {
+  "hash": "a0d9133907bc2290",
+  "gate_key": "unreal_time | B2.2 | gap | I'd rather you ___ (not / smoke) in the car, please. | ",
+  "src": "zz-blind-thin-more-4.csv:78",
+  "point": "its_time_past",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "didn't smoke",
+     "did not smoke"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4189",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I'd rather you ___ (not / smoke) in the car, please.",
+   "why": "*I'd rather* + verb (my own choice); *I'd rather you* + past form (what I want another person to do).",
+   "why_lv": "*I'd rather* + darbības vārds (mana izvēle); *I'd rather you* + pagātnes forma (ko gribu, lai dara cits).",
+   "answers": [
+    [
+     "didn't smoke",
+     "did not smoke"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:78"
+  }
+ },
+ "thinmore4-078": {
+  "hash": "8b7f2c026344d0dc",
+  "gate_key": "unreal_time | B2.2 | text | Start with *It's about time*: The council should fix the road outside our house. | ",
+  "src": "zz-blind-thin-more-4.csv:79",
+  "point": "its_time_past",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "It's about time the council fixed the road outside our house.",
+     "It is about time the council fixed the road outside our house.",
+     "It's about time the council fixed the road."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4190",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Start with *It's about time*: The council should fix the road outside our house.",
+   "why": "*It's (high / about) time* + person + past form = it should happen now: *It's time we left.*",
+   "why_lv": "*It's* (*high / about*) *time* + persona + pagātnes forma = tam vajadzētu notikt tagad: *It's time we left.*",
+   "answers": [
+    [
+     "It's about time the council fixed the road outside our house.",
+     "It is about time the council fixed the road outside our house.",
+     "It's about time the council fixed the road."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:79"
+  }
+ },
+ "thinmore4-079": {
+  "hash": "71cf4335267198b5",
+  "gate_key": "unreal_time | B2.2 | text | Start with *I'd rather you*: Please don't call me after ten. | ",
+  "src": "zz-blind-thin-more-4.csv:80",
+  "point": "its_time_past",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I'd rather you didn't call me after ten.",
+     "I would rather you didn't call me after ten.",
+     "I'd rather you did not call me after ten.",
+     "I'd rather you didn't call me after 10.",
+     "After ten, I'd rather you didn't call me.",
+     "After ten, I would rather you didn't call me.",
+     "After ten, I'd rather you did not call me.",
+     "After 10, I'd rather you didn't call me."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4191",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Start with *I'd rather you*: Please don't call me after ten.",
+   "why": "*I'd rather* + verb (my own choice); *I'd rather you* + past form (what I want another person to do).",
+   "why_lv": "*I'd rather* + darbības vārds (mana izvēle); *I'd rather you* + pagātnes forma (ko gribu, lai dara cits).",
+   "answers": [
+    [
+     "I'd rather you didn't call me after ten.",
+     "I would rather you didn't call me after ten.",
+     "I'd rather you did not call me after ten.",
+     "I'd rather you didn't call me after 10.",
+     "After ten, I'd rather you didn't call me.",
+     "After ten, I would rather you didn't call me.",
+     "After ten, I'd rather you did not call me.",
+     "After 10, I'd rather you didn't call me."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:80"
+  }
+ },
+ "thinmore4-080": {
+  "hash": "d16be7533647fa64",
+  "gate_key": "unreal_time | B2.2 | mcq | Which sentence has a mistake? | It's high time we start saving for a car.",
+  "src": "zz-blind-thin-more-4.csv:81",
+  "point": "its_time_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "It's high time we start saving for a car.",
+   "wrong": [
+    "It's high time we went home.",
+    "It's high time you got a job.",
+    "It's about time they repaired the lift."
+   ]
+  },
+  "item": {
+   "id": "c-4192",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*It's (high / about) time* + person + past form = it should happen now: *It's time we left.*",
+   "why_lv": "*It's* (*high / about*) *time* + persona + pagātnes forma = tam vajadzētu notikt tagad: *It's time we left.*",
+   "correct": "It's high time we start saving for a car.",
+   "wrong": [
+    "It's high time we went home.",
+    "It's high time you got a job.",
+    "It's about time they repaired the lift."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "its_time_past",
+   "src": "zz-blind-thin-more-4.csv:81"
+  }
+ }
+}

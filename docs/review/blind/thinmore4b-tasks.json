@@ -1,0 +1,324 @@
+[
+ {
+  "id": "thinmore4b-001",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one.",
+  "options": [
+   "has left",
+   "leaves",
+   "had left"
+  ]
+ },
+ {
+  "id": "thinmore4b-002",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Anna was nervous on the plane. She ___ (never / fly) before.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-003",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Join the sentences with *because*: I couldn't pay. I had left my wallet at home.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-004",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "already",
+   "to",
+   "parents",
+   "got",
+   "had",
+   "my",
+   "gone",
+   "I",
+   "home",
+   "when",
+   "bed"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore4b-005",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-006",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: The sun was shining and the birds ___ when I woke up.",
+  "options": [
+   "have sung",
+   "were singing",
+   "had sung"
+  ]
+ },
+ {
+  "id": "thinmore4b-007",
+  "level": "B1.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started.",
+  "options": [
+   "is going",
+   "had gone",
+   "has gone"
+  ]
+ },
+ {
+  "id": "thinmore4b-008",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "We didn't need to buy bread. Dad ___ (already / buy) some.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-009",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "sat",
+   "phone",
+   "she",
+   "rang",
+   "just",
+   "the",
+   "when",
+   "had",
+   "down"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore4b-010",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "there",
+   "is",
+   "the",
+   "a",
+   "in",
+   "cat",
+   "garden"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore4b-011",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake: We waited for a half an hour.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-012",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the comparison with one word: The ___ you start, the sooner you finish.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-013",
+  "level": "B1.2",
+  "kind": "text",
+  "instruction_and_task": "Say the same with *not as … as*: My flat is smaller than yours.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-014",
+  "level": "B1.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "you",
+   "you",
+   "drive",
+   "more",
+   "fuel",
+   "use",
+   "faster",
+   "the",
+   "the"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore4b-015",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word: ___ he is only sixteen, he speaks four languages.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-016",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Join with *however*: The job is well paid. The hours are very long.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-017",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Rewrite with *because of*: We stayed at home because it was very cold.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-018",
+  "level": "B2.2",
+  "kind": "gap",
+  "instruction_and_task": "The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-019",
+  "level": "B2.2",
+  "kind": "gap",
+  "instruction_and_task": "I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-020",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Start with *If we had*: We didn't book early, so we didn't get tickets.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-021",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Start with *If I hadn't*: I missed the bus, so I was late for the interview.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-022",
+  "level": "B2.2",
+  "kind": "mcq",
+  "instruction_and_task": "'Have you ever worked abroad?' Which sentence reports the interviewer's question?",
+  "options": [
+   "She asked whether had I ever worked abroad.",
+   "She asked whether I had ever worked abroad.",
+   "She asked whether I have ever worked abroad."
+  ]
+ },
+ {
+  "id": "thinmore4b-023",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?'",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-024",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Report the question. Start with *The manager asked us*: 'Have you finished the report?'",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-025",
+  "level": "B2.2",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "on",
+   "asked",
+   "me",
+   "I",
+   "whether",
+   "could",
+   "start",
+   "Monday",
+   "they"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore4b-026",
+  "level": "B2.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete with one word: The plan was risky; ___, the board approved it.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-027",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Rewrite with *in case*: I'll write down your number. I might forget it.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-028",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Join with *therefore*: The software was out of date. The company replaced it.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-029",
+  "level": "B2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: It's almost midnight. It's time we ___ home.",
+  "options": [
+   "will go",
+   "went",
+   "go"
+  ]
+ },
+ {
+  "id": "thinmore4b-030",
+  "level": "B2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I'd rather you ___ the window. It's freezing.",
+  "options": [
+   "don't open",
+   "didn't open",
+   "not to open"
+  ]
+ },
+ {
+  "id": "thinmore4b-031",
+  "level": "B2.2",
+  "kind": "gap",
+  "instruction_and_task": "I'd rather you ___ (not / smoke) in the car, please.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "thinmore4b-032",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Start with *It's about time*: The council should fix the road outside our house.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-033",
+  "level": "B2.2",
+  "kind": "text",
+  "instruction_and_task": "Start with *I'd rather you*: Please don't call me after ten.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "thinmore4b-034",
+  "level": "B2.2",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "It's high time we start saving for a car.",
+   "It's high time you got a job.",
+   "It's high time we went home.",
+   "It's about time they repaired the lift."
+  ]
+ }
+]

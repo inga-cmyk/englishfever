@@ -21002,5 +21002,341 @@
 "question_tags | A2.2 | text | Add a short question at the end to check you are right: You aren't hungry. | ": [
 "tag_basic",
 "read"
+],
+"narrative | B1.1 | mcq | Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one. | had left": [
+"pastp_form",
+"read"
+],
+"narrative | B1.1 | mcq | Choose the correct option: I wasn't hungry at dinner because I ___ a big lunch. | had eaten": [
+"pastp_form",
+"read"
+],
+"narrative | B1.1 | gap | When I opened my bag, I saw that I ___ (forget) my keys. | ": [
+"pastp_form",
+"read"
+],
+"narrative | B1.1 | gap | Anna was nervous on the plane. She ___ (never / fly) before. | ": [
+"pastp_form",
+"read"
+],
+"narrative | B1.1 | gap | By the time the police arrived, the thief ___ (run) away. | ": [
+"pastp_form",
+"read"
+],
+"narrative | B1.1 | text | Join the sentences with *because*: I couldn't pay. I had left my wallet at home. | ": [
+"pastp_form",
+"read"
+],
+"narrative | B1.1 | mcq | Which sentence is NOT correct? | When I arrived at the party, most people have already gone home.": [
+"pastp_by",
+"read"
+],
+"narrative | B1.1 | order | Put the words in order. | when I got home my parents had already gone to bed": [
+"pastp_by",
+"read"
+],
+"narrative | B1.2 | gap | It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella. | ": [
+"narr_mix",
+"read"
+],
+"narrative | B1.2 | gap | When I ___ (arrive) at work, I ___ (realise) that I ___ (leave) my laptop on the bus. | ": [
+"narr_mix",
+"read"
+],
+"narrative | B1.2 | mcq | Choose the correct option: The sun was shining and the birds ___ when I woke up. | were singing": [
+"narr_mix",
+"read"
+],
+"narrative | B1.2 | mcq | Choose the correct option: I knew the way because I ___ there many times before. | had been": [
+"narr_mix",
+"read"
+],
+"narrative | B1.2 | text | Correct the mistake: When we arrived at the hotel, we found that they gave our room to someone else. | ": [
+"narr_mix",
+"read"
+],
+"narrative | B1.2 | mcq | Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started. | had gone": [
+"pastp_by",
+"read"
+],
+"narrative | B1.2 | gap | We didn't need to buy bread. Dad ___ (already / buy) some. | ": [
+"pastp_by",
+"read"
+],
+"narrative | B1.2 | order | Put the words in order. | she had just sat down when the phone rang": [
+"pastp_by",
+"read"
+],
+"articles | B1.1 | gap | Complete with *a*, *an* or *the*: I bought ___ new lamp yesterday. ___ lamp is from Sweden. | ": [
+"a_the",
+"read"
+],
+"articles | B1.1 | gap | Complete with *a*, *an* or *the*: Can you close ___ door, please? It's cold. | ": [
+"a_the",
+"read"
+],
+"articles | B1.1 | gap | Complete with *a*, *an* or *the*: My brother is ___ engineer. | ": [
+"a_the",
+"read"
+],
+"articles | B1.1 | mcq | Choose the correct option: We had ___ amazing holiday in Greece. | an": [
+"a_the",
+"read"
+],
+"articles | B1.1 | mcq | Choose the correct option: Who is ___ oldest person in your family? | the": [
+"a_the",
+"read"
+],
+"articles | B1.1 | mcq | Which sentence has a mistake? | Sun was very hot yesterday.": [
+"a_the",
+"read"
+],
+"articles | B1.1 | text | Correct the mistake: My father is a best cook in our family. | ": [
+"a_the",
+"read"
+],
+"articles | B1.1 | order | Put the words in order. | there is a cat in the garden": [
+"a_the",
+"read"
+],
+"articles | B1.2 | mcq | Choose the correct option: What ___ strange idea! | a": [
+"a_an",
+"read"
+],
+"articles | B1.2 | mcq | Choose the correct option: The meeting lasted half ___ hour. | an": [
+"a_an",
+"read"
+],
+"articles | B1.2 | gap | Complete with *a*, *an* or *the*: It was such ___ interesting film that I watched it twice. | ": [
+"a_an",
+"read"
+],
+"articles | B1.2 | gap | Complete with *a*, *an* or *the*: What ___ lovely garden you have! | ": [
+"a_an",
+"read"
+],
+"articles | B1.2 | mcq | Which sentence has a mistake? | What an useful app!": [
+"a_an",
+"read"
+],
+"articles | B1.2 | text | Correct the mistake: We waited for a half hour. | ": [
+"a_an",
+"read"
+],
+"articles | B1.2 | order | Put the words in order. | it was such a cold morning that we stayed inside": [
+"a_an",
+"read"
+],
+"articles | B1.2 | mcq | Choose the correct option: She's one of ___ funniest people I know. | the": [
+"a_an",
+"read"
+],
+"comparison | B1.2 | mcq | Choose the correct option: The older I get, ___ I worry. | the less": [
+"cmp_double",
+"read"
+],
+"comparison | B1.2 | gap | Complete the comparison with one word: The ___ you start, the sooner you finish. | ": [
+"cmp_double",
+"read"
+],
+"comparison | B1.2 | mcq | Choose the correct option: My new phone is ___ my old one. | twice as fast as": [
+"cmp_double",
+"read"
+],
+"comparison | B1.2 | gap | Complete the comparison with one word: Tallinn isn't as big ___ Riga. | ": [
+"cmp_double",
+"read"
+],
+"comparison | B1.2 | mcq | Choose the correct option: This is ___ book I have ever read. | the most interesting": [
+"cmp_double",
+"read"
+],
+"comparison | B1.2 | text | Say the same with *not as … as*: My flat is smaller than yours. | ": [
+"cmp_double",
+"read"
+],
+"comparison | B1.2 | mcq | Which sentence is NOT correct? | It's getting more and more cold.": [
+"cmp_double",
+"read"
+],
+"comparison | B1.2 | order | Put the words in order. | the faster you drive the more fuel you use": [
+"cmp_double",
+"read"
+],
+"conj_linkers | B1.1 | mcq | Choose the correct option: The tickets were expensive. ___, we enjoyed the show. | However": [
+"link_however",
+"read"
+],
+"conj_linkers | B1.1 | mcq | Choose the correct option: ___ the bad reviews, the restaurant was full. | Despite": [
+"link_however",
+"read"
+],
+"conj_linkers | B1.1 | gap | Complete with one word: The road was closed because ___ an accident. | ": [
+"link_however",
+"read"
+],
+"conj_linkers | B1.1 | gap | Complete with one word: ___ he is only sixteen, he speaks four languages. | ": [
+"link_however",
+"read"
+],
+"conj_linkers | B1.1 | text | Join with *however*: The job is well paid. The hours are very long. | ": [
+"link_however",
+"read"
+],
+"conj_linkers | B1.1 | text | Rewrite with *because of*: We stayed at home because it was very cold. | ": [
+"link_however",
+"read"
+],
+"conj_linkers | B1.1 | mcq | Which sentence is NOT correct? | Although it was late, but we kept talking.": [
+"link_however",
+"read"
+],
+"conj_linkers | B1.1 | order | Put the words in order. | the flight was delayed because of the fog": [
+"link_however",
+"read"
+],
+"cond_third | B2.2 | mcq | Choose the correct option: The meeting was a disaster. If we ___ better, we might have got the contract. | had prepared": [
+"c3",
+"read"
+],
+"cond_third | B2.2 | mcq | Which sentence is NOT correct? | If the hotel would have had a pool, we would have stayed longer.": [
+"c3",
+"read"
+],
+"cond_third | B2.2 | gap | The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back. | ": [
+"c3",
+"read"
+],
+"cond_third | B2.2 | gap | I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me. | ": [
+"c3",
+"read"
+],
+"cond_third | B2.2 | text | Write one sentence with if: The tickets sold out because we didn't book early. | ": [
+"c3",
+"read"
+],
+"cond_third | B2.2 | text | Start with *If I hadn't*: I missed the bus, so I was late for the interview. | ": [
+"c3",
+"read"
+],
+"cond_third | B2.2 | order | Put the words in order. | we would have won if our best player hadn't been injured": [
+"c3",
+"read"
+],
+"cond_third | B2.2 | mcq | Choose the correct option: If she hadn't taken that photo, nobody ___ about the problem. | would have known": [
+"c3",
+"read"
+],
+"rep_questions | B2.2 | mcq | 'Have you ever worked abroad?' Which sentence reports the interviewer's question? | She asked whether I had ever worked abroad.": [
+"rep_q_yn",
+"read"
+],
+"rep_questions | B2.2 | mcq | 'How do I turn this machine on?' Which sentence reports it? | He asked me how to turn the machine on.": [
+"rep_q_yn",
+"read"
+],
+"rep_questions | B2.2 | gap | Report it: 'Will the results be ready by Monday?' → The client asked ___ the results would be ready by Monday. | ": [
+"rep_q_yn",
+"read"
+],
+"rep_questions | B2.2 | gap | Report it: 'Why did you leave your last job?' → They asked me why I ___ (leave) my last job. | ": [
+"rep_q_yn",
+"read"
+],
+"rep_questions | B2.2 | text | Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?' | ": [
+"rep_q_yn",
+"read"
+],
+"rep_questions | B2.2 | text | Report the question. Start with *The manager asked us*: 'Have you finished the report?' | ": [
+"rep_q_yn",
+"read"
+],
+"rep_questions | B2.2 | mcq | Which sentence is NOT correct? | The guide asked us did we want a break.": [
+"rep_q_yn",
+"read"
+],
+"rep_questions | B2.2 | order | Put the words in order. | they asked me whether I could start on Monday": [
+"rep_q_yn",
+"read"
+],
+"conj_b2 | B2.2 | mcq | Choose the correct option: My sister loves big cities, ___ I prefer the countryside. | whereas": [
+"reason_result_b2",
+"read"
+],
+"conj_b2 | B2.2 | mcq | Choose the correct option: The road was icy. ___, several cars slid off it. | As a result": [
+"reason_result_b2",
+"read"
+],
+"conj_b2 | B2.2 | mcq | Choose the correct option: Take some cash ___ the card machine isn't working. | in case": [
+"reason_result_b2",
+"read"
+],
+"conj_b2 | B2.2 | gap | Complete with one word: The match was postponed ___ to heavy rain. | ": [
+"reason_result_b2",
+"read"
+],
+"conj_b2 | B2.2 | gap | Complete with one word: The plan was risky; ___, the board approved it. | ": [
+"reason_result_b2",
+"read"
+],
+"conj_b2 | B2.2 | text | Rewrite with *in case*: I'll write down your number. I might forget it. | ": [
+"reason_result_b2",
+"read"
+],
+"conj_b2 | B2.2 | text | Join with *therefore*: The software was out of date. The company replaced it. | ": [
+"reason_result_b2",
+"read"
+],
+"conj_b2 | B2.2 | mcq | Which sentence is NOT correct? | The train was cancelled due to it was snowing.": [
+"reason_result_b2",
+"read"
+],
+"unreal_time | B2.2 | mcq | Choose the correct option: It's almost midnight. It's time we ___ home. | went": [
+"its_time_past",
+"read"
+],
+"unreal_time | B2.2 | gap | Your shoes are falling apart. It's high time you ___ (buy) a new pair. | ": [
+"its_time_past",
+"read"
+],
+"unreal_time | B2.2 | mcq | Choose the correct option: I'd rather you ___ the window. It's freezing. | didn't open": [
+"its_time_past",
+"read"
+],
+"unreal_time | B2.2 | mcq | Choose the correct option: I'd rather ___ by train than by bus. | travel": [
+"its_time_past",
+"read"
+],
+"unreal_time | B2.2 | gap | I'd rather you ___ (not / smoke) in the car, please. | ": [
+"its_time_past",
+"read"
+],
+"unreal_time | B2.2 | text | Start with *It's about time*: The council should fix the road outside our house. | ": [
+"its_time_past",
+"read"
+],
+"unreal_time | B2.2 | text | Start with *I'd rather you*: Please don't call me after ten. | ": [
+"its_time_past",
+"read"
+],
+"unreal_time | B2.2 | mcq | Which sentence has a mistake? | It's high time we start saving for a car.": [
+"its_time_past",
+"read"
+],
+"articles | B1.2 | text | Correct the mistake: We waited for a half an hour. | ": [
+"a_an",
+"read"
+],
+"cond_third | B2.2 | text | Start with *If we had*: We didn't book early, so we didn't get tickets. | ": [
+"c3",
+"read"
+],
+"articles | B1.1 | order | Put the words in order. | I bought a lamp and a rug but the lamp was broken": [
+"a_the",
+"read"
+],
+"comparison | B1.2 | gap | Complete the comparison: The ___ (early) you start, the sooner you finish. | ": [
+"cmp_double",
+"read"
 ]
 }

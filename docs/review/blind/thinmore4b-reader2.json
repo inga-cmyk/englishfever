@@ -1,0 +1,308 @@
+[
+ {
+  "id": "thinmore4b-001",
+  "answer": "had left",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-002",
+  "answer": "had never flown",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-003",
+  "answer": "I couldn't pay because I had left my wallet at home.",
+  "other_correct": "Because I had left my wallet at home, I couldn't pay. | I could not pay because I had left my wallet at home.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-004",
+  "answer": "When I got home my parents had already gone to bed.",
+  "other_correct": "My parents had already gone to bed when I got home. | I got home when my parents had already gone to bed. (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "No capital letter or full stop on the cards, so the start of the sentence is not marked; two orders are possible.",
+  "level_problem": "11 cards, a little long for the target but acceptable.",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-005",
+  "answer": "was raining / left / went",
+  "other_correct": "had been raining / left / went (less natural; changes meaning slightly) | was raining / was leaving / went",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-006",
+  "answer": "were singing",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-007",
+  "answer": "had gone",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-008",
+  "answer": "had already bought",
+  "other_correct": "had bought already | 'd already bought | has already bought (less natural after the past 'didn't need') | already bought (AmE)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-009",
+  "answer": "She had just sat down when the phone rang.",
+  "other_correct": "The phone rang when she had just sat down. | When the phone rang she had just sat down.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "No capital/full stop hint; several orders possible.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-010",
+  "answer": "There is a cat in the garden.",
+  "other_correct": "In the garden there is a cat.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Too easy: A1 grammar (there is), below B1.1.",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-011",
+  "answer": "We waited for half an hour.",
+  "other_correct": "We waited for a half hour. | We waited half an hour. | We waited for a half-hour.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Correct 'the mistake': the learner can fix it in more than one way (half an hour / a half hour).",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-012",
+  "answer": "sooner",
+  "other_correct": "earlier",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The word 'sooner' is repeated in the sentence, so it can simply be copied.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-013",
+  "answer": "My flat is not as big as yours.",
+  "other_correct": "My flat isn't as big as yours. | My flat is not as large as yours. | My flat is not as roomy as yours. | My flat isn't as large as yours.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "The adjective is not given; many adjectives (big/large/spacious) fit.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-014",
+  "answer": "The faster you drive, the more fuel you use.",
+  "other_correct": "The more fuel you use, the faster you drive. (grammatical, but the cause/result is reversed)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "The reversed order is grammatical but illogical."
+ },
+ {
+  "id": "thinmore4b-015",
+  "answer": "Although",
+  "other_correct": "Though",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-016",
+  "answer": "The job is well paid; however, the hours are very long.",
+  "other_correct": "The job is well paid. However, the hours are very long. | The job is well paid; however the hours are very long. | The hours are very long; however, the job is well paid. | The job is well paid, however, the hours... (comma splice, not standard)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-017",
+  "answer": "We stayed at home because of the very cold weather.",
+  "other_correct": "Because of the very cold weather, we stayed at home. | We stayed at home because of the cold. | We stayed at home because of the cold weather.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Not clear which noun to use for 'it was very cold'; several are fine.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-018",
+  "answer": "had checked / would not have had",
+  "other_correct": "had checked / wouldn't have had | had checked / would not have had to (with 'to' included)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'(not / have) to come back' \u2013 'have' forms are fine but learner must see 'to' is already in the sentence.",
+  "level_problem": "B2.2 task but third conditional is fairly basic (B1/B2.1); mild.",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-019",
+  "answer": "would have cooked / had told",
+  "other_correct": "would have cooked / 'd told | 'd have cooked / had told | would've cooked / had told | could have cooked / had told | might have cooked / had told",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-020",
+  "answer": "If we had booked early, we would have got tickets.",
+  "other_correct": "If we had booked early, we would have gotten tickets. | If we had booked early, we'd have got tickets. | If we had booked early, we could have got tickets.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Instruction 'start with If we had' leaves out the negative-to-positive switch; fine.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-021",
+  "answer": "If I hadn't missed the bus, I wouldn't have been late for the interview.",
+  "other_correct": "If I hadn't missed the bus, I would not have been late for the interview. | If I hadn't missed the bus, I'd have been on time for the interview.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-022",
+  "answer": "She asked whether I had ever worked abroad.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-023",
+  "answer": "She wanted to know where she could buy a ticket.",
+  "other_correct": "She wanted to know where I could buy a ticket.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Who 'I' refers to is unclear (she or someone else), so 'she' or 'I' both work.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-024",
+  "answer": "The manager asked us whether we had finished the report.",
+  "other_correct": "The manager asked us if we had finished the report. | The manager asked us whether we'd finished the report. | The manager asked us if we'd finished the report. | The manager asked us whether we finished the report (informal)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-025",
+  "answer": "They asked me whether I could start on Monday.",
+  "other_correct": "They asked me on Monday whether I could start. (different meaning, grammatical)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "No capital/full stop hint on the first word: 'Monday' and 'I' are capitalised, 'They' is lowercase; two orders possible.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-026",
+  "answer": "nevertheless",
+  "other_correct": "however | nonetheless | still | yet",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-027",
+  "answer": "I'll write down your number in case I forget it.",
+  "other_correct": "I will write down your number in case I forget it. | I'll write down your number in case I should forget it. | In case I forget it, I'll write down your number.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-028",
+  "answer": "The software was out of date; therefore, the company replaced it.",
+  "other_correct": "The software was out of date. Therefore, the company replaced it. | The software was out of date; therefore the company replaced it. | The software was out of date. The company therefore replaced it. | The software was out of date, and the company therefore replaced it.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-029",
+  "answer": "went",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-030",
+  "answer": "didn't open",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-031",
+  "answer": "didn't smoke",
+  "other_correct": "did not smoke | wouldn't smoke (less natural but used)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "Almost identical to 030 and 033: same structure tested three times.",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-032",
+  "answer": "It's about time the council fixed the road outside our house.",
+  "other_correct": "It is about time the council fixed the road outside our house. | It's about time that the council fixed the road outside our house. | It's about time the council should fix the road outside our house (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-033",
+  "answer": "I'd rather you didn't call me after ten.",
+  "other_correct": "I'd rather you did not call me after ten. | I would rather you didn't call me after ten. | I'd rather you wouldn't call me after ten. (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-034",
+  "answer": "It's high time we start saving for a car.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'It's high time we start' is occasionally heard in informal English, so the 'mistake' is a matter of style; only one option clearly breaks the past-subjunctive rule. Task also near-duplicates the rest of the about time/high time set."
+ }
+]

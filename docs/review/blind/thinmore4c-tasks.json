@@ -1,0 +1,30 @@
+[
+ {
+  "id": "thinmore4c-006",
+  "level": "B1.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "the",
+   "bought",
+   "lamp",
+   "a",
+   "was",
+   "lamp",
+   "rug",
+   "but",
+   "I",
+   "a",
+   "and",
+   "broken"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "thinmore4c-008",
+  "level": "B1.2",
+  "kind": "gap",
+  "instruction_and_task": "Complete the comparison: The ___ (early) you start, the sooner you finish.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ }
+]

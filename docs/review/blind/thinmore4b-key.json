@@ -1,0 +1,1492 @@
+{
+ "thinmore4b-001": {
+  "hash": "8779bcbca3f6bf26",
+  "gate_key": "narrative | B1.1 | mcq | Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one. | had left",
+  "src": "thin-more-4.csv:2",
+  "point": "pastp_form",
+  "key": {
+   "kind": "mcq",
+   "correct": "had left",
+   "wrong": [
+    "has left",
+    "leaves"
+   ]
+  },
+  "item": {
+   "id": "c-4113",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: When we got to the station, the train ___. We had to wait an hour for the next one.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "correct": "had left",
+   "wrong": [
+    "has left",
+    "leaves"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastp_form",
+   "src": "thin-more-4.csv:2"
+  }
+ },
+ "thinmore4b-002": {
+  "hash": "250ab69106a64434",
+  "gate_key": "narrative | B1.1 | gap | Anna was nervous on the plane. She ___ (never / fly) before. | ",
+  "src": "thin-more-4.csv:5",
+  "point": "pastp_form",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had never flown",
+     "'d never flown"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4116",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Anna was nervous on the plane. She ___ (never / fly) before.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "had never flown",
+     "'d never flown"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_form",
+   "src": "thin-more-4.csv:5"
+  }
+ },
+ "thinmore4b-003": {
+  "hash": "8fa6853bf4ada52d",
+  "gate_key": "narrative | B1.1 | text | Join the sentences with *because*: I couldn't pay. I had left my wallet at home. | ",
+  "src": "thin-more-4.csv:7",
+  "point": "pastp_form",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I couldn't pay because I had left my wallet at home.",
+     "I couldn't pay because I'd left my wallet at home.",
+     "Because I had left my wallet at home, I couldn't pay.",
+     "Because I'd left my wallet at home, I couldn't pay."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4118",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join the sentences with *because*: I couldn't pay. I had left my wallet at home.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "I couldn't pay because I had left my wallet at home.",
+     "I couldn't pay because I'd left my wallet at home.",
+     "Because I had left my wallet at home, I couldn't pay.",
+     "Because I'd left my wallet at home, I couldn't pay."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_form",
+   "src": "thin-more-4.csv:7"
+  }
+ },
+ "thinmore4b-004": {
+  "hash": "7628c796466ce82c",
+  "gate_key": "narrative | B1.1 | order | Put the words in order. | when I got home my parents had already gone to bed",
+  "src": "thin-more-4.csv:9",
+  "point": "pastp_by",
+  "key": {
+   "kind": "order",
+   "sentence": "when I got home my parents had already gone to bed",
+   "also": [
+    "my parents had already gone to bed when I got home"
+   ]
+  },
+  "item": {
+   "id": "c-4120",
+   "skill": "narrative",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "sentence": "when I got home my parents had already gone to bed",
+   "answers": [
+    [
+     "when I got home my parents had already gone to bed",
+     "my parents had already gone to bed when I got home"
+    ]
+   ],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "thin-more-4.csv:9"
+  }
+ },
+ "thinmore4b-005": {
+  "hash": "5dfdaaa62319b9cc",
+  "gate_key": "narrative | B1.2 | gap | It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella. | ",
+  "src": "thin-more-4.csv:10",
+  "point": "narr_mix",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "was raining"
+    ],
+    [
+     "left",
+     "was leaving"
+    ],
+    [
+     "went"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4121",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "It ___ (rain) when I ___ (leave) the house, so I ___ (go) back for my umbrella.",
+   "why": "A story: the past simple for the main events; the past continuous for the background (what was going on); the past perfect for what happened before.",
+   "why_lv": "Stāstā: Past Simple galvenajiem notikumiem; Past Continuous fonam (kas notika apkārt); Past Perfect tam, kas notika pirms tam.",
+   "answers": [
+    [
+     "was raining"
+    ],
+    [
+     "left",
+     "was leaving"
+    ],
+    [
+     "went"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "narr_mix",
+   "src": "thin-more-4.csv:10"
+  }
+ },
+ "thinmore4b-006": {
+  "hash": "b7c8fbd89241c0f3",
+  "gate_key": "narrative | B1.2 | mcq | Choose the correct option: The sun was shining and the birds ___ when I woke up. | were singing",
+  "src": "thin-more-4.csv:12",
+  "point": "narr_mix",
+  "key": {
+   "kind": "mcq",
+   "correct": "were singing",
+   "wrong": [
+    "had sung",
+    "have sung"
+   ]
+  },
+  "item": {
+   "id": "c-4123",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: The sun was shining and the birds ___ when I woke up.",
+   "why": "*The sun was shining and the birds were singing*: the background of the story, so the past continuous.",
+   "why_lv": "*The sun was shining and the birds were singing*: stāsta fons, tātad Past Continuous.",
+   "correct": "were singing",
+   "wrong": [
+    "had sung",
+    "have sung"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "narr_mix",
+   "src": "thin-more-4.csv:12"
+  }
+ },
+ "thinmore4b-007": {
+  "hash": "ec1bc2c9d0b50c19",
+  "gate_key": "narrative | B1.2 | mcq | Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started. | had gone",
+  "src": "thin-more-4.csv:15",
+  "point": "pastp_by",
+  "key": {
+   "kind": "mcq",
+   "correct": "had gone",
+   "wrong": [
+    "has gone",
+    "is going"
+   ]
+  },
+  "item": {
+   "id": "c-4126",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: Mark wasn't at the meeting. He ___ home ten minutes before it started.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "correct": "had gone",
+   "wrong": [
+    "has gone",
+    "is going"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "thin-more-4.csv:15"
+  }
+ },
+ "thinmore4b-008": {
+  "hash": "a1e4fd9a36c4a10f",
+  "gate_key": "narrative | B1.2 | gap | We didn't need to buy bread. Dad ___ (already / buy) some. | ",
+  "src": "thin-more-4.csv:16",
+  "point": "pastp_by",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had already bought",
+     "'d already bought",
+     "had bought already",
+     "'d bought already"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4127",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We didn't need to buy bread. Dad ___ (already / buy) some.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "answers": [
+    [
+     "had already bought",
+     "'d already bought",
+     "had bought already",
+     "'d bought already"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "pastp_by",
+   "src": "thin-more-4.csv:16"
+  }
+ },
+ "thinmore4b-009": {
+  "hash": "2d1850918475c5f8",
+  "gate_key": "narrative | B1.2 | order | Put the words in order. | she had just sat down when the phone rang",
+  "src": "thin-more-4.csv:17",
+  "point": "pastp_by",
+  "key": {
+   "kind": "order",
+   "sentence": "she had just sat down when the phone rang",
+   "also": [
+    "when the phone rang she had just sat down"
+   ]
+  },
+  "item": {
+   "id": "c-4128",
+   "skill": "narrative",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Something that happened BEFORE another past moment: *had* + 3rd form (*had left, had eaten*).",
+   "why_lv": "Kaut kas, kas notika PIRMS cita pagātnes brīža: *had* + 3. forma (*had left, had eaten*).",
+   "sentence": "she had just sat down when the phone rang",
+   "answers": [
+    [
+     "she had just sat down when the phone rang",
+     "when the phone rang she had just sat down"
+    ]
+   ],
+   "role": "check",
+   "point": "pastp_by",
+   "src": "thin-more-4.csv:17"
+  }
+ },
+ "thinmore4b-010": {
+  "hash": "9570b5a55430465e",
+  "gate_key": "articles | B1.1 | order | Put the words in order. | there is a cat in the garden",
+  "src": "thin-more-4.csv:25",
+  "point": "a_the",
+  "key": {
+   "kind": "order",
+   "sentence": "there is a cat in the garden",
+   "also": [
+    "in the garden there is a cat"
+   ]
+  },
+  "item": {
+   "id": "c-4136",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a / an*: one of many, the first time we say it. *the*: we know which one (we said it before, or there is only one).",
+   "why_lv": "*a / an*: viens no daudziem, pirmo reizi minēts. *the*: zinām, kurš tieši (jau minēts vai ir tikai viens).",
+   "sentence": "there is a cat in the garden",
+   "answers": [
+    [
+     "there is a cat in the garden",
+     "in the garden there is a cat"
+    ]
+   ],
+   "role": "check",
+   "point": "a_the",
+   "src": "thin-more-4.csv:25"
+  }
+ },
+ "thinmore4b-011": {
+  "hash": "672eda7df0a75c75",
+  "gate_key": "articles | B1.2 | text | Correct the mistake: We waited for a half an hour. | ",
+  "src": "thin-more-4.csv:31",
+  "point": "a_an",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We waited for half an hour.",
+     "We waited half an hour."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4142",
+   "skill": "articles",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: We waited for a half an hour.",
+   "why": "Fixed phrase: *half an hour* (not *a half hour*).",
+   "why_lv": "Pastāvīgs *izteiciens*: *half an hour* (nevis *a half hour*).",
+   "answers": [
+    [
+     "We waited for half an hour.",
+     "We waited half an hour."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "a_an",
+   "src": "thin-more-4.csv:31"
+  }
+ },
+ "thinmore4b-012": {
+  "hash": "f84307e0ae377a06",
+  "gate_key": "comparison | B1.2 | gap | Complete the comparison with one word: The ___ you start, the sooner you finish. | ",
+  "src": "thin-more-4.csv:35",
+  "point": "cmp_double",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "sooner",
+     "earlier"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4146",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the comparison with one word: The ___ you start, the sooner you finish.",
+   "why": "*The earlier you start, the sooner you finish*: *the* + comparative, *the* + comparative.",
+   "why_lv": "*The earlier you start, the sooner you finish*: *the* + pārākā pakāpe, *the* + pārākā pakāpe.",
+   "answers": [
+    [
+     "sooner",
+     "earlier"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "cmp_double",
+   "src": "thin-more-4.csv:35"
+  }
+ },
+ "thinmore4b-013": {
+  "hash": "5837a3b3d15625b9",
+  "gate_key": "comparison | B1.2 | text | Say the same with *not as … as*: My flat is smaller than yours. | ",
+  "src": "thin-more-4.csv:39",
+  "point": "cmp_double",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "My flat isn't as big as yours.",
+     "My flat is not as big as yours.",
+     "My flat isn't as large as yours.",
+     "My flat is not as large as yours."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4150",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Say the same with *not as … as*: My flat is smaller than yours.",
+   "why": "*as* + adjective + *as* = the same; *not as … as* = less; *twice as … as* = double.",
+   "why_lv": "*as* + īpašības vārds + *as* = tāpat; *not as* … *as* = mazāk; *twice as* … *as* = divreiz.",
+   "answers": [
+    [
+     "My flat isn't as big as yours.",
+     "My flat is not as big as yours.",
+     "My flat isn't as large as yours.",
+     "My flat is not as large as yours."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "cmp_double",
+   "src": "thin-more-4.csv:39"
+  }
+ },
+ "thinmore4b-014": {
+  "hash": "ed596df2c33c79f5",
+  "gate_key": "comparison | B1.2 | order | Put the words in order. | the faster you drive the more fuel you use",
+  "src": "thin-more-4.csv:41",
+  "point": "cmp_double",
+  "key": {
+   "kind": "order",
+   "sentence": "the faster you drive the more fuel you use",
+   "also": []
+  },
+  "item": {
+   "id": "c-4152",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*the* + comparative …, *the* + comparative: *The more you sleep, the better you feel.*",
+   "why_lv": "*the* + pārākā pakāpe …, *the* + pārākā pakāpe: *The more you sleep, the better you feel.*",
+   "sentence": "the faster you drive the more fuel you use",
+   "answers": [
+    [
+     "the faster you drive the more fuel you use"
+    ]
+   ],
+   "role": "check",
+   "point": "cmp_double",
+   "src": "thin-more-4.csv:41"
+  }
+ },
+ "thinmore4b-015": {
+  "hash": "decaf7978feb7ade",
+  "gate_key": "conj_linkers | B1.1 | gap | Complete with one word: ___ he is only sixteen, he speaks four languages. | ",
+  "src": "thin-more-4.csv:45",
+  "point": "link_however",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Although",
+     "Though",
+     "While"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4156",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete with one word: ___ he is only sixteen, he speaks four languages.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "answers": [
+    [
+     "Although",
+     "Though",
+     "While"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "thin-more-4.csv:45"
+  }
+ },
+ "thinmore4b-016": {
+  "hash": "ad6a62c2d9e1eb87",
+  "gate_key": "conj_linkers | B1.1 | text | Join with *however*: The job is well paid. The hours are very long. | ",
+  "src": "thin-more-4.csv:46",
+  "point": "link_however",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The job is well paid. However, the hours are very long.",
+     "The job is well paid; however, the hours are very long.",
+     "The job is well paid. The hours, however, are very long."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4157",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join with *however*: The job is well paid. The hours are very long.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "answers": [
+    [
+     "The job is well paid. However, the hours are very long.",
+     "The job is well paid; however, the hours are very long.",
+     "The job is well paid. The hours, however, are very long."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "thin-more-4.csv:46"
+  }
+ },
+ "thinmore4b-017": {
+  "hash": "6612d2fc71d77fe7",
+  "gate_key": "conj_linkers | B1.1 | text | Rewrite with *because of*: We stayed at home because it was very cold. | ",
+  "src": "thin-more-4.csv:47",
+  "point": "link_however",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We stayed at home because of the cold.",
+     "We stayed at home because of the cold weather.",
+     "Because of the cold, we stayed at home.",
+     "Because of the cold weather, we stayed at home.",
+     "We stayed at home because of the very cold weather.",
+     "Because of the very cold weather, we stayed at home.",
+     "we stayed at home because of the cold.",
+     "we stayed at home because of the cold weather.",
+     "we stayed at home because of the very cold weather."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4158",
+   "skill": "conj_linkers",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with *because of*: We stayed at home because it was very cold.",
+   "why": "*although* + a full sentence in one sentence; *However,* starts a new sentence; *because* + a full sentence; *because of* + a noun.",
+   "why_lv": "*although* + pilns teikums tajā pašā teikumā; *However*, sāk jaunu teikumu; *because* + pilns teikums; *because of* + lietvārds.",
+   "answers": [
+    [
+     "We stayed at home because of the cold.",
+     "We stayed at home because of the cold weather.",
+     "Because of the cold, we stayed at home.",
+     "Because of the cold weather, we stayed at home.",
+     "We stayed at home because of the very cold weather.",
+     "Because of the very cold weather, we stayed at home.",
+     "we stayed at home because of the cold.",
+     "we stayed at home because of the cold weather.",
+     "we stayed at home because of the very cold weather."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "link_however",
+   "src": "thin-more-4.csv:47"
+  }
+ },
+ "thinmore4b-018": {
+  "hash": "0ee72b3dd7d9de33",
+  "gate_key": "cond_third | B2.2 | gap | The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back. | ",
+  "src": "thin-more-4.csv:52",
+  "point": "c3",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "had checked",
+     "'d checked"
+    ],
+    [
+     "wouldn't have had",
+     "would not have had"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4163",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "The shop gave me the wrong size. If they ___ (check) the label, I ___ (not / have) to come back.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "answers": [
+    [
+     "had checked",
+     "'d checked"
+    ],
+    [
+     "wouldn't have had",
+     "would not have had"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "thin-more-4.csv:52"
+  }
+ },
+ "thinmore4b-019": {
+  "hash": "4d8d2bcaf5fcc82f",
+  "gate_key": "cond_third | B2.2 | gap | I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me. | ",
+  "src": "thin-more-4.csv:53",
+  "point": "c3",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "would have cooked",
+     "'d have cooked",
+     "could have cooked",
+     "might have cooked"
+    ],
+    [
+     "had told",
+     "'d told",
+     "had said",
+     "'d said"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4164",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I didn't know you were a vegetarian. I ___ (cook) something else if you ___ (tell) me.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "answers": [
+    [
+     "would have cooked",
+     "'d have cooked",
+     "could have cooked",
+     "might have cooked"
+    ],
+    [
+     "had told",
+     "'d told",
+     "had said",
+     "'d said"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "thin-more-4.csv:53"
+  }
+ },
+ "thinmore4b-020": {
+  "hash": "2465b9cac6d9fc66",
+  "gate_key": "cond_third | B2.2 | text | Start with *If we had*: We didn't book early, so we didn't get tickets. | ",
+  "src": "thin-more-4.csv:54",
+  "point": "c3",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If we had booked early, we would have got tickets.",
+     "If we had booked early, we would have got the tickets.",
+     "If we had booked early, we 'd have got tickets.",
+     "If we had booked early, we 'd have got the tickets.",
+     "If we had booked early, we could have got tickets.",
+     "If we had booked early, we could have got the tickets.",
+     "If we had booked early, we would have gotten tickets.",
+     "If we had booked early, we would have gotten the tickets.",
+     "If we had booked early, we could have gotten tickets.",
+     "If we had booked early, we could have gotten the tickets.",
+     "If we'd booked early, we would have got tickets.",
+     "If we'd booked early, we would have got the tickets.",
+     "If we'd booked early, we 'd have got tickets.",
+     "If we'd booked early, we 'd have got the tickets.",
+     "If we'd booked early, we could have got tickets.",
+     "If we'd booked early, we could have got the tickets.",
+     "If we'd booked early, we would have gotten tickets.",
+     "If we'd booked early, we would have gotten the tickets.",
+     "If we'd booked early, we could have gotten tickets.",
+     "If we'd booked early, we could have gotten the tickets.",
+     "If we had booked earlier, we would have got tickets.",
+     "If we had booked earlier, we would have got the tickets.",
+     "If we had booked earlier, we 'd have got tickets.",
+     "If we had booked earlier, we 'd have got the tickets.",
+     "If we had booked earlier, we could have got tickets.",
+     "If we had booked earlier, we could have got the tickets.",
+     "If we had booked earlier, we would have gotten tickets.",
+     "If we had booked earlier, we would have gotten the tickets.",
+     "If we had booked earlier, we could have gotten tickets.",
+     "If we had booked earlier, we could have gotten the tickets.",
+     "If we'd booked earlier, we would have got tickets.",
+     "If we'd booked earlier, we would have got the tickets.",
+     "If we'd booked earlier, we 'd have got tickets.",
+     "If we'd booked earlier, we 'd have got the tickets.",
+     "If we'd booked earlier, we could have got tickets.",
+     "If we'd booked earlier, we could have got the tickets.",
+     "If we'd booked earlier, we would have gotten tickets.",
+     "If we'd booked earlier, we would have gotten the tickets.",
+     "If we'd booked earlier, we could have gotten tickets.",
+     "If we'd booked earlier, we could have gotten the tickets.",
+     "We would have got tickets if we had booked early.",
+     "We would have got tickets if we'd booked early.",
+     "We would have got tickets if we had booked earlier.",
+     "We would have got tickets if we'd booked earlier.",
+     "We would have got the tickets if we had booked early.",
+     "We would have got the tickets if we'd booked early.",
+     "We would have got the tickets if we had booked earlier.",
+     "We would have got the tickets if we'd booked earlier.",
+     "We could have got tickets if we had booked early.",
+     "We could have got tickets if we'd booked early.",
+     "We could have got tickets if we had booked earlier.",
+     "We could have got tickets if we'd booked earlier.",
+     "We could have got the tickets if we had booked early.",
+     "We could have got the tickets if we'd booked early.",
+     "We could have got the tickets if we had booked earlier.",
+     "We could have got the tickets if we'd booked earlier.",
+     "we would have got tickets if we had booked early.",
+     "we would have got the tickets if we had booked early.",
+     "we 'd have got tickets if we had booked early.",
+     "we 'd have got the tickets if we had booked early.",
+     "we could have got tickets if we had booked early.",
+     "we could have got the tickets if we had booked early.",
+     "we would have gotten tickets if we had booked early.",
+     "we would have gotten the tickets if we had booked early.",
+     "we could have gotten tickets if we had booked early.",
+     "we could have gotten the tickets if we had booked early.",
+     "we would have got tickets if we'd booked early.",
+     "we would have got the tickets if we'd booked early.",
+     "we 'd have got tickets if we'd booked early.",
+     "we 'd have got the tickets if we'd booked early.",
+     "we could have got tickets if we'd booked early.",
+     "we could have got the tickets if we'd booked early.",
+     "we would have gotten tickets if we'd booked early.",
+     "we would have gotten the tickets if we'd booked early.",
+     "we could have gotten tickets if we'd booked early.",
+     "we could have gotten the tickets if we'd booked early.",
+     "we would have got tickets if we had booked earlier.",
+     "we would have got the tickets if we had booked earlier.",
+     "we 'd have got tickets if we had booked earlier.",
+     "we 'd have got the tickets if we had booked earlier.",
+     "we could have got tickets if we had booked earlier.",
+     "we could have got the tickets if we had booked earlier.",
+     "we would have gotten tickets if we had booked earlier.",
+     "we would have gotten the tickets if we had booked earlier.",
+     "we could have gotten tickets if we had booked earlier.",
+     "we could have gotten the tickets if we had booked earlier.",
+     "we would have got tickets if we'd booked earlier.",
+     "we would have got the tickets if we'd booked earlier.",
+     "we 'd have got tickets if we'd booked earlier.",
+     "we 'd have got the tickets if we'd booked earlier.",
+     "we could have got tickets if we'd booked earlier.",
+     "we could have got the tickets if we'd booked earlier.",
+     "we would have gotten tickets if we'd booked earlier.",
+     "we would have gotten the tickets if we'd booked earlier.",
+     "we could have gotten tickets if we'd booked earlier.",
+     "we could have gotten the tickets if we'd booked earlier."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4165",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Start with *If we had*: We didn't book early, so we didn't get tickets.",
+   "why": "A different past: *If we had booked early, we would have got tickets.*",
+   "why_lv": "Citāda pagātne: *If we had booked early, we would have got tickets.*",
+   "answers": [
+    [
+     "If we had booked early, we would have got tickets.",
+     "If we had booked early, we would have got the tickets.",
+     "If we had booked early, we 'd have got tickets.",
+     "If we had booked early, we 'd have got the tickets.",
+     "If we had booked early, we could have got tickets.",
+     "If we had booked early, we could have got the tickets.",
+     "If we had booked early, we would have gotten tickets.",
+     "If we had booked early, we would have gotten the tickets.",
+     "If we had booked early, we could have gotten tickets.",
+     "If we had booked early, we could have gotten the tickets.",
+     "If we'd booked early, we would have got tickets.",
+     "If we'd booked early, we would have got the tickets.",
+     "If we'd booked early, we 'd have got tickets.",
+     "If we'd booked early, we 'd have got the tickets.",
+     "If we'd booked early, we could have got tickets.",
+     "If we'd booked early, we could have got the tickets.",
+     "If we'd booked early, we would have gotten tickets.",
+     "If we'd booked early, we would have gotten the tickets.",
+     "If we'd booked early, we could have gotten tickets.",
+     "If we'd booked early, we could have gotten the tickets.",
+     "If we had booked earlier, we would have got tickets.",
+     "If we had booked earlier, we would have got the tickets.",
+     "If we had booked earlier, we 'd have got tickets.",
+     "If we had booked earlier, we 'd have got the tickets.",
+     "If we had booked earlier, we could have got tickets.",
+     "If we had booked earlier, we could have got the tickets.",
+     "If we had booked earlier, we would have gotten tickets.",
+     "If we had booked earlier, we would have gotten the tickets.",
+     "If we had booked earlier, we could have gotten tickets.",
+     "If we had booked earlier, we could have gotten the tickets.",
+     "If we'd booked earlier, we would have got tickets.",
+     "If we'd booked earlier, we would have got the tickets.",
+     "If we'd booked earlier, we 'd have got tickets.",
+     "If we'd booked earlier, we 'd have got the tickets.",
+     "If we'd booked earlier, we could have got tickets.",
+     "If we'd booked earlier, we could have got the tickets.",
+     "If we'd booked earlier, we would have gotten tickets.",
+     "If we'd booked earlier, we would have gotten the tickets.",
+     "If we'd booked earlier, we could have gotten tickets.",
+     "If we'd booked earlier, we could have gotten the tickets.",
+     "We would have got tickets if we had booked early.",
+     "We would have got tickets if we'd booked early.",
+     "We would have got tickets if we had booked earlier.",
+     "We would have got tickets if we'd booked earlier.",
+     "We would have got the tickets if we had booked early.",
+     "We would have got the tickets if we'd booked early.",
+     "We would have got the tickets if we had booked earlier.",
+     "We would have got the tickets if we'd booked earlier.",
+     "We could have got tickets if we had booked early.",
+     "We could have got tickets if we'd booked early.",
+     "We could have got tickets if we had booked earlier.",
+     "We could have got tickets if we'd booked earlier.",
+     "We could have got the tickets if we had booked early.",
+     "We could have got the tickets if we'd booked early.",
+     "We could have got the tickets if we had booked earlier.",
+     "We could have got the tickets if we'd booked earlier.",
+     "we would have got tickets if we had booked early.",
+     "we would have got the tickets if we had booked early.",
+     "we 'd have got tickets if we had booked early.",
+     "we 'd have got the tickets if we had booked early.",
+     "we could have got tickets if we had booked early.",
+     "we could have got the tickets if we had booked early.",
+     "we would have gotten tickets if we had booked early.",
+     "we would have gotten the tickets if we had booked early.",
+     "we could have gotten tickets if we had booked early.",
+     "we could have gotten the tickets if we had booked early.",
+     "we would have got tickets if we'd booked early.",
+     "we would have got the tickets if we'd booked early.",
+     "we 'd have got tickets if we'd booked early.",
+     "we 'd have got the tickets if we'd booked early.",
+     "we could have got tickets if we'd booked early.",
+     "we could have got the tickets if we'd booked early.",
+     "we would have gotten tickets if we'd booked early.",
+     "we would have gotten the tickets if we'd booked early.",
+     "we could have gotten tickets if we'd booked early.",
+     "we could have gotten the tickets if we'd booked early.",
+     "we would have got tickets if we had booked earlier.",
+     "we would have got the tickets if we had booked earlier.",
+     "we 'd have got tickets if we had booked earlier.",
+     "we 'd have got the tickets if we had booked earlier.",
+     "we could have got tickets if we had booked earlier.",
+     "we could have got the tickets if we had booked earlier.",
+     "we would have gotten tickets if we had booked earlier.",
+     "we would have gotten the tickets if we had booked earlier.",
+     "we could have gotten tickets if we had booked earlier.",
+     "we could have gotten the tickets if we had booked earlier.",
+     "we would have got tickets if we'd booked earlier.",
+     "we would have got the tickets if we'd booked earlier.",
+     "we 'd have got tickets if we'd booked earlier.",
+     "we 'd have got the tickets if we'd booked earlier.",
+     "we could have got tickets if we'd booked earlier.",
+     "we could have got the tickets if we'd booked earlier.",
+     "we would have gotten tickets if we'd booked earlier.",
+     "we would have gotten the tickets if we'd booked earlier.",
+     "we could have gotten tickets if we'd booked earlier.",
+     "we could have gotten the tickets if we'd booked earlier."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "thin-more-4.csv:54"
+  }
+ },
+ "thinmore4b-021": {
+  "hash": "7001a34e99a7e340",
+  "gate_key": "cond_third | B2.2 | text | Start with *If I hadn't*: I missed the bus, so I was late for the interview. | ",
+  "src": "thin-more-4.csv:55",
+  "point": "c3",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "If I hadn't missed the bus, I wouldn't have been late for the interview.",
+     "If I hadn't missed the bus, I would not have been late for the interview.",
+     "If I hadn't missed the bus, I wouldn't have been late.",
+     "If I hadn't missed the bus, I would have been on time for the interview.",
+     "If I hadn't missed the bus, I would have been on time.",
+     "I wouldn't have been late for the interview if I hadn't missed the bus.",
+     "I would not have been late for the interview if I hadn't missed the bus.",
+     "I wouldn't have been late if I hadn't missed the bus.",
+     "I would have been on time for the interview if I hadn't missed the bus.",
+     "I would have been on time if I hadn't missed the bus."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4166",
+   "skill": "cond_third",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Start with *If I hadn't*: I missed the bus, so I was late for the interview.",
+   "why": "A different past: *if* + *had* + 3rd form, *would / could / might have* + 3rd form. No *would* after *if*.",
+   "why_lv": "Citāda pagātne: *if + had* + 3. forma, *would / could / might have* + 3. forma. Pēc *if* nav *would*.",
+   "answers": [
+    [
+     "If I hadn't missed the bus, I wouldn't have been late for the interview.",
+     "If I hadn't missed the bus, I would not have been late for the interview.",
+     "If I hadn't missed the bus, I wouldn't have been late.",
+     "If I hadn't missed the bus, I would have been on time for the interview.",
+     "If I hadn't missed the bus, I would have been on time.",
+     "I wouldn't have been late for the interview if I hadn't missed the bus.",
+     "I would not have been late for the interview if I hadn't missed the bus.",
+     "I wouldn't have been late if I hadn't missed the bus.",
+     "I would have been on time for the interview if I hadn't missed the bus.",
+     "I would have been on time if I hadn't missed the bus."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "c3",
+   "src": "thin-more-4.csv:55"
+  }
+ },
+ "thinmore4b-022": {
+  "hash": "faafbab29c4a1511",
+  "gate_key": "rep_questions | B2.2 | mcq | 'Have you ever worked abroad?' Which sentence reports the interviewer's question? | She asked whether I had ever worked abroad.",
+  "src": "thin-more-4.csv:58",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "mcq",
+   "correct": "She asked whether I had ever worked abroad.",
+   "wrong": [
+    "She asked whether had I ever worked abroad.",
+    "She asked whether I have ever worked abroad."
+   ]
+  },
+  "item": {
+   "id": "c-4169",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "'Have you ever worked abroad?' Which sentence reports the interviewer's question?",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "correct": "She asked whether I had ever worked abroad.",
+   "wrong": [
+    "She asked whether had I ever worked abroad.",
+    "She asked whether I have ever worked abroad."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "rep_q_yn",
+   "src": "thin-more-4.csv:58"
+  }
+ },
+ "thinmore4b-023": {
+  "hash": "53e3620f3b4a230e",
+  "gate_key": "rep_questions | B2.2 | text | Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?' | ",
+  "src": "thin-more-4.csv:62",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "She wanted to know where she could buy a ticket.",
+     "She wanted to know where to buy a ticket.",
+     "She wanted to know where she could buy tickets.",
+     "She wanted to know where she can buy a ticket."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4173",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Report the question. Start with *She wanted to know*: 'Where can I buy a ticket?'",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "answers": [
+    [
+     "She wanted to know where she could buy a ticket.",
+     "She wanted to know where to buy a ticket.",
+     "She wanted to know where she could buy tickets.",
+     "She wanted to know where she can buy a ticket."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_q_yn",
+   "src": "thin-more-4.csv:62"
+  }
+ },
+ "thinmore4b-024": {
+  "hash": "5c0c9ad4be16b8ff",
+  "gate_key": "rep_questions | B2.2 | text | Report the question. Start with *The manager asked us*: 'Have you finished the report?' | ",
+  "src": "thin-more-4.csv:63",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The manager asked us if we had finished the report.",
+     "The manager asked us whether we had finished the report.",
+     "The manager asked us if we'd finished the report.",
+     "The manager asked us whether we'd finished the report.",
+     "If we had finished the report, the manager asked us.",
+     "If we'd finished the report, the manager asked us."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4174",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Report the question. Start with *The manager asked us*: 'Have you finished the report?'",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "answers": [
+    [
+     "The manager asked us if we had finished the report.",
+     "The manager asked us whether we had finished the report.",
+     "The manager asked us if we'd finished the report.",
+     "The manager asked us whether we'd finished the report.",
+     "If we had finished the report, the manager asked us.",
+     "If we'd finished the report, the manager asked us."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "rep_q_yn",
+   "src": "thin-more-4.csv:63"
+  }
+ },
+ "thinmore4b-025": {
+  "hash": "d1c41e4ad06e1c0a",
+  "gate_key": "rep_questions | B2.2 | order | Put the words in order. | they asked me whether I could start on Monday",
+  "src": "thin-more-4.csv:65",
+  "point": "rep_q_yn",
+  "key": {
+   "kind": "order",
+   "sentence": "they asked me whether I could start on Monday",
+   "also": []
+  },
+  "item": {
+   "id": "c-4176",
+   "skill": "rep_questions",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Reported questions: statement order, no *do / did*, the tense moves back; yes/no questions with *if / whether*. *what to do* = what I should do.",
+   "why_lv": "Atstāstīti jautājumi: apgalvojuma secība, bez *do / did*, laiks pāriet pagātnē; jā/nē jautājumi ar *if / whether*. *what to do* = ko man darīt.",
+   "sentence": "they asked me whether I could start on Monday",
+   "answers": [
+    [
+     "they asked me whether I could start on Monday"
+    ]
+   ],
+   "role": "check",
+   "point": "rep_q_yn",
+   "src": "thin-more-4.csv:65"
+  }
+ },
+ "thinmore4b-026": {
+  "hash": "a5be6a27d67d3e52",
+  "gate_key": "conj_b2 | B2.2 | gap | Complete with one word: The plan was risky; ___, the board approved it. | ",
+  "src": "thin-more-4.csv:70",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "nevertheless",
+     "nonetheless",
+     "however",
+     "still",
+     "yet"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4181",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "Complete with one word: The plan was risky; ___, the board approved it.",
+   "why": "*whereas / while*: two different facts side by side. *nevertheless*: something surprising after it.",
+   "why_lv": "*whereas / while*: divi atšķirīgi fakti blakus. *nevertheless*: kaut kas pārsteidzošs pēc tā.",
+   "answers": [
+    [
+     "nevertheless",
+     "nonetheless",
+     "however",
+     "still",
+     "yet"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "reason_result_b2",
+   "src": "thin-more-4.csv:70"
+  }
+ },
+ "thinmore4b-027": {
+  "hash": "0f417d6fc2e33e3c",
+  "gate_key": "conj_b2 | B2.2 | text | Rewrite with *in case*: I'll write down your number. I might forget it. | ",
+  "src": "thin-more-4.csv:71",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I'll write down your number in case I forget it.",
+     "I'll write your number down in case I forget it.",
+     "I will write down your number in case I forget it.",
+     "In case I forget it, I'll write down your number."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4182",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite with *in case*: I'll write down your number. I might forget it.",
+   "why": "*in case* + present = to be ready if it happens.",
+   "why_lv": "*in case* + tagadne = lai būtu gatavs, ja tas notiks.",
+   "answers": [
+    [
+     "I'll write down your number in case I forget it.",
+     "I'll write your number down in case I forget it.",
+     "I will write down your number in case I forget it.",
+     "In case I forget it, I'll write down your number."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "reason_result_b2",
+   "src": "thin-more-4.csv:71"
+  }
+ },
+ "thinmore4b-028": {
+  "hash": "830d266160974716",
+  "gate_key": "conj_b2 | B2.2 | text | Join with *therefore*: The software was out of date. The company replaced it. | ",
+  "src": "thin-more-4.csv:72",
+  "point": "reason_result_b2",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "The software was out of date; therefore, the company replaced it.",
+     "The software was out of date. Therefore, the company replaced it.",
+     "The software was out of date, and therefore the company replaced it.",
+     "The software was out of date; therefore the company replaced it.",
+     "The software was out of date. Therefore the company replaced it.",
+     "The software was out of date. The company therefore replaced it.",
+     "The software was out of date; the company therefore replaced it."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4183",
+   "skill": "conj_b2",
+   "level": "B2.2",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Join with *therefore*: The software was out of date. The company replaced it.",
+   "why": "A result: *therefore, as a result, consequently* (often after a full stop or semicolon). A reason + noun: *due to, owing to, on account of*.",
+   "why_lv": "Rezultāts: *therefore, as a result, consequently* (bieži pēc punkta vai semikola). Iemesls + lietvārds: *due to, owing to, on account of*.",
+   "answers": [
+    [
+     "The software was out of date; therefore, the company replaced it.",
+     "The software was out of date. Therefore, the company replaced it.",
+     "The software was out of date, and therefore the company replaced it.",
+     "The software was out of date; therefore the company replaced it.",
+     "The software was out of date. Therefore the company replaced it.",
+     "The software was out of date. The company therefore replaced it.",
+     "The software was out of date; the company therefore replaced it."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "reason_result_b2",
+   "src": "thin-more-4.csv:72"
+  }
+ },
+ "thinmore4b-029": {
+  "hash": "536fd266c52423f3",
+  "gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: It's almost midnight. It's time we ___ home. | went",
+  "src": "thin-more-4.csv:74",
+  "point": "its_time_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "went",
+   "wrong": [
+    "go",
+    "will go"
+   ]
+  },
+  "item": {
+   "id": "c-4185",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: It's almost midnight. It's time we ___ home.",
+   "why": "*It's (high / about) time* + person + past form = it should happen now: *It's time we left.*",
+   "why_lv": "*It's* (*high / about*) *time* + persona + pagātnes forma = tam vajadzētu notikt tagad: *It's time we left.*",
+   "correct": "went",
+   "wrong": [
+    "go",
+    "will go"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "its_time_past",
+   "src": "thin-more-4.csv:74"
+  }
+ },
+ "thinmore4b-030": {
+  "hash": "01cfa75b7dd6386a",
+  "gate_key": "unreal_time | B2.2 | mcq | Choose the correct option: I'd rather you ___ the window. It's freezing. | didn't open",
+  "src": "thin-more-4.csv:76",
+  "point": "its_time_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "didn't open",
+   "wrong": [
+    "don't open",
+    "not to open"
+   ]
+  },
+  "item": {
+   "id": "c-4187",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Choose the correct option: I'd rather you ___ the window. It's freezing.",
+   "why": "*I'd rather* + verb (my own choice); *I'd rather you* + past form (what I want another person to do).",
+   "why_lv": "*I'd rather* + darbības vārds (mana izvēle); *I'd rather you* + pagātnes forma (ko gribu, lai dara cits).",
+   "correct": "didn't open",
+   "wrong": [
+    "don't open",
+    "not to open"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "its_time_past",
+   "src": "thin-more-4.csv:76"
+  }
+ },
+ "thinmore4b-031": {
+  "hash": "a0d9133907bc2290",
+  "gate_key": "unreal_time | B2.2 | gap | I'd rather you ___ (not / smoke) in the car, please. | ",
+  "src": "thin-more-4.csv:78",
+  "point": "its_time_past",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "didn't smoke",
+     "did not smoke"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4189",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "gap",
+   "q": "I'd rather you ___ (not / smoke) in the car, please.",
+   "why": "*I'd rather* + verb (my own choice); *I'd rather you* + past form (what I want another person to do).",
+   "why_lv": "*I'd rather* + darbības vārds (mana izvēle); *I'd rather you* + pagātnes forma (ko gribu, lai dara cits).",
+   "answers": [
+    [
+     "didn't smoke",
+     "did not smoke"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "its_time_past",
+   "src": "thin-more-4.csv:78"
+  }
+ },
+ "thinmore4b-032": {
+  "hash": "cbb28b2c25e2f3bf",
+  "gate_key": "unreal_time | B2.2 | text | Start with *It's about time*: The council should fix the road outside our house. | ",
+  "src": "thin-more-4.csv:79",
+  "point": "its_time_past",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "It's about time the council fixed the road outside our house.",
+     "It's about time the council repaired the road outside our house.",
+     "It is about time the council repaired the road outside our house.",
+     "It is about time the council fixed the road outside our house.",
+     "It's about time the council fixed the road."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4190",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Start with *It's about time*: The council should fix the road outside our house.",
+   "why": "*It's (high / about) time* + person + past form = it should happen now: *It's time we left.*",
+   "why_lv": "*It's* (*high / about*) *time* + persona + pagātnes forma = tam vajadzētu notikt tagad: *It's time we left.*",
+   "answers": [
+    [
+     "It's about time the council fixed the road outside our house.",
+     "It's about time the council repaired the road outside our house.",
+     "It is about time the council repaired the road outside our house.",
+     "It is about time the council fixed the road outside our house.",
+     "It's about time the council fixed the road."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "its_time_past",
+   "src": "thin-more-4.csv:79"
+  }
+ },
+ "thinmore4b-033": {
+  "hash": "3bd0063f2914c108",
+  "gate_key": "unreal_time | B2.2 | text | Start with *I'd rather you*: Please don't call me after ten. | ",
+  "src": "thin-more-4.csv:80",
+  "point": "its_time_past",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I'd rather you didn't call me after ten.",
+     "I'd rather you didn't phone me after ten.",
+     "I'd rather you didn't ring me after ten.",
+     "I would rather you didn't call me after ten.",
+     "I'd rather you did not call me after ten.",
+     "I'd rather you didn't call me after 10.",
+     "After ten, I'd rather you didn't call me.",
+     "After ten, I'd rather you didn't phone me.",
+     "After ten, I'd rather you didn't ring me.",
+     "After ten, I would rather you didn't call me.",
+     "After ten, I'd rather you did not call me.",
+     "After 10, I'd rather you didn't call me."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4191",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "text",
+   "q": "Start with *I'd rather you*: Please don't call me after ten.",
+   "why": "*I'd rather* + verb (my own choice); *I'd rather you* + past form (what I want another person to do).",
+   "why_lv": "*I'd rather* + darbības vārds (mana izvēle); *I'd rather you* + pagātnes forma (ko gribu, lai dara cits).",
+   "answers": [
+    [
+     "I'd rather you didn't call me after ten.",
+     "I'd rather you didn't phone me after ten.",
+     "I'd rather you didn't ring me after ten.",
+     "I would rather you didn't call me after ten.",
+     "I'd rather you did not call me after ten.",
+     "I'd rather you didn't call me after 10.",
+     "After ten, I'd rather you didn't call me.",
+     "After ten, I'd rather you didn't phone me.",
+     "After ten, I'd rather you didn't ring me.",
+     "After ten, I would rather you didn't call me.",
+     "After ten, I'd rather you did not call me.",
+     "After 10, I'd rather you didn't call me."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "its_time_past",
+   "src": "thin-more-4.csv:80"
+  }
+ },
+ "thinmore4b-034": {
+  "hash": "d16be7533647fa64",
+  "gate_key": "unreal_time | B2.2 | mcq | Which sentence has a mistake? | It's high time we start saving for a car.",
+  "src": "thin-more-4.csv:81",
+  "point": "its_time_past",
+  "key": {
+   "kind": "mcq",
+   "correct": "It's high time we start saving for a car.",
+   "wrong": [
+    "It's high time we went home.",
+    "It's high time you got a job.",
+    "It's about time they repaired the lift."
+   ]
+  },
+  "item": {
+   "id": "c-4192",
+   "skill": "unreal_time",
+   "level": "B2.2",
+   "bloom": 4,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*It's (high / about) time* + person + past form = it should happen now: *It's time we left.*",
+   "why_lv": "*It's* (*high / about*) *time* + persona + pagātnes forma = tam vajadzētu notikt tagad: *It's time we left.*",
+   "correct": "It's high time we start saving for a car.",
+   "wrong": [
+    "It's high time we went home.",
+    "It's high time you got a job.",
+    "It's about time they repaired the lift."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "its_time_past",
+   "src": "thin-more-4.csv:81"
+  }
+ }
+}

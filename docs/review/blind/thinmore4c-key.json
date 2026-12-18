@@ -1,0 +1,68 @@
+{
+ "thinmore4c-006": {
+  "hash": "1c080ecfbfeaab36",
+  "gate_key": "articles | B1.1 | order | Put the words in order. | I bought a lamp and a rug but the lamp was broken",
+  "src": "thin-more-4.csv:25",
+  "point": "a_the",
+  "key": {
+   "kind": "order",
+   "sentence": "I bought a lamp and a rug but the lamp was broken",
+   "also": [
+    "I bought a rug and a lamp but the lamp was broken"
+   ]
+  },
+  "item": {
+   "id": "c-4136",
+   "skill": "articles",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*a / an*: one of many, the first time we say it. *the*: we know which one (we said it before, or there is only one).",
+   "why_lv": "*a / an*: viens no daudziem, pirmo reizi minēts. *the*: zinām, kurš tieši (jau minēts vai ir tikai viens).",
+   "sentence": "I bought a lamp and a rug but the lamp was broken",
+   "answers": [
+    [
+     "I bought a lamp and a rug but the lamp was broken",
+     "I bought a rug and a lamp but the lamp was broken"
+    ]
+   ],
+   "role": "check",
+   "point": "a_the",
+   "src": "thin-more-4.csv:25"
+  }
+ },
+ "thinmore4c-008": {
+  "hash": "ca0a0ff84b49ffbb",
+  "gate_key": "comparison | B1.2 | gap | Complete the comparison: The ___ (early) you start, the sooner you finish. | ",
+  "src": "thin-more-4.csv:35",
+  "point": "cmp_double",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "earlier"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-4146",
+   "skill": "comparison",
+   "level": "B1.2",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Complete the comparison: The ___ (early) you start, the sooner you finish.",
+   "why": "*The earlier you start, the sooner you finish*: *the* + comparative, *the* + comparative.",
+   "why_lv": "*The earlier you start, the sooner you finish*: *the* + pārākā pakāpe, *the* + pārākā pakāpe.",
+   "answers": [
+    [
+     "earlier"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "cmp_double",
+   "src": "thin-more-4.csv:35"
+  }
+ }
+}

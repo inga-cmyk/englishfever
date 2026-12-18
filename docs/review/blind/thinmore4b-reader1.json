@@ -1,0 +1,308 @@
+[
+ {
+  "id": "thinmore4b-001",
+  "answer": "had left",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-002",
+  "answer": "had never flown",
+  "other_correct": "had never flown",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-003",
+  "answer": "I couldn't pay because I had left my wallet at home.",
+  "other_correct": "Because I had left my wallet at home, I couldn't pay.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-004",
+  "answer": "When I got home my parents had already gone to bed.",
+  "other_correct": "My parents had already gone to bed when I got home.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-005",
+  "answer": "was raining / left / went",
+  "other_correct": "was raining / was leaving / went",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-006",
+  "answer": "were singing",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-007",
+  "answer": "had gone",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-008",
+  "answer": "had already bought",
+  "other_correct": "had bought already",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-009",
+  "answer": "She had just sat down when the phone rang.",
+  "other_correct": "The phone rang when she had just sat down.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-010",
+  "answer": "There is a cat in the garden.",
+  "other_correct": "In the garden there is a cat.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "Too easy for B1.1 (A1 there is).",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-011",
+  "answer": "We waited for half an hour.",
+  "other_correct": "We waited for a half hour. | We waited half an hour.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-012",
+  "answer": "sooner",
+  "other_correct": "earlier",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-013",
+  "answer": "My flat is not as big as yours.",
+  "other_correct": "My flat isn't as large as yours.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-014",
+  "answer": "The faster you drive, the more fuel you use.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-015",
+  "answer": "Although",
+  "other_correct": "Though | Even though",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-016",
+  "answer": "The job is well paid; however, the hours are very long.",
+  "other_correct": "The job is well paid. However, the hours are very long.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-017",
+  "answer": "We stayed at home because of the cold weather.",
+  "other_correct": "We stayed at home because of the cold.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-018",
+  "answer": "had checked / would not have had",
+  "other_correct": "had checked / wouldn't have had",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-019",
+  "answer": "would have cooked / had told",
+  "other_correct": "would have cooked / 'd told",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-020",
+  "answer": "If we had booked early, we would have got tickets.",
+  "other_correct": "If we had booked early, we'd have got tickets. | If we had booked early, we would have gotten tickets.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-021",
+  "answer": "If I hadn't missed the bus, I wouldn't have been late for the interview.",
+  "other_correct": "If I hadn't missed the bus, I would not have been late for the interview.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-022",
+  "answer": "She asked whether I had ever worked abroad.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-023",
+  "answer": "She wanted to know where she could buy a ticket.",
+  "other_correct": "She wanted to know where I could buy a ticket.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "Pronoun ambiguous (she/I); both fine."
+ },
+ {
+  "id": "thinmore4b-024",
+  "answer": "The manager asked us whether we had finished the report.",
+  "other_correct": "The manager asked us if we had finished the report.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-025",
+  "answer": "They asked me whether I could start on Monday.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-026",
+  "answer": "nevertheless",
+  "other_correct": "however | nonetheless | still | yet",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-027",
+  "answer": "I'll write down your number in case I forget it.",
+  "other_correct": "I'll write down your number in case I might forget it.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-028",
+  "answer": "The software was out of date; therefore, the company replaced it.",
+  "other_correct": "The software was out of date. Therefore, the company replaced it.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-029",
+  "answer": "went",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-030",
+  "answer": "didn't open",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-031",
+  "answer": "didn't smoke",
+  "other_correct": "did not smoke",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-032",
+  "answer": "It's about time the council fixed the road outside our house.",
+  "other_correct": "It's about time the council repaired the road outside our house.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-033",
+  "answer": "I'd rather you didn't call me after ten.",
+  "other_correct": "I'd rather you did not call me after ten.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "thinmore4b-034",
+  "answer": "It's high time we start saving for a car.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'It's high time we start' is heard informally; arguably acceptable."
+ }
+]

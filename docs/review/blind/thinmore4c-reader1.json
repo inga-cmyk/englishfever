@@ -1,0 +1,20 @@
+[
+  {
+    "id": "thinmore4c-006",
+    "answer": "I bought a lamp and a rug, but the lamp was broken.",
+    "other_correct": "I bought a rug and a lamp, but the lamp was broken. | The lamp was broken, but I bought a lamp and a rug. | The lamp was broken, but I bought a rug and a lamp.",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "Does not say whether capitals and the full stop are needed; the cards are all lower case except 'I', so the learner may start with a lower-case word. Otherwise clear.",
+    "level_problem": "",
+    "sense_problem": ""
+  },
+  {
+    "id": "thinmore4c-008",
+    "answer": "earlier",
+    "other_correct": "",
+    "wrong_options_that_fit": "",
+    "instruction_problem": "Mild: the second clause ('the sooner') shows the 'the + comparative, the + comparative' pattern, so the learner only has to copy the form. The answer is still not given away because 'early' must change to 'earlier'. 'Complete the comparison' may be vague for a learner who does not know the word 'comparison'.",
+    "level_problem": "",
+    "sense_problem": ""
+  }
+]

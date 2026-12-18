@@ -1,5 +1,6 @@
 # Practice app: what each package contains
 
+- Live: version 2026-12-18 16:26, deployed by the agent on Inga's request (18 Dec, "abus"): 80 tasks thin-more-4.csv (batch 3b: narrative, articles, comparison, linkers B1; third conditional, reported questions, contrast/result, unreal time B2.2) imported and approved. Server backup ~/bak1218h/.
 - Live: version 2026-12-18 12:26, deployed by the agent on Inga's request (18 Dec, "ieliec"): 64 tasks thin-more-3.csv (batch 3a, A2-B1 thin topics) imported and approved.
 - Live: version 2026-12-18 11:34, deployed by the agent on Inga's request (18 Dec, "ieliec"): 63 tasks thin-more-2.csv (B2.1 conditionals, reported speech, indirect questions, contrast/purpose, narrative B2.2) imported and approved.
 - Live: version 2026-12-18 09:09, deployed by the agent on Inga's request (18 Dec 09:12): Second Chance and path stop repeating a sentence already answered right (fixed after right in 3 practices; review only with a new sentence; no sentence twice in one Second Chance; sentences right 3+ times skipped while the topic has others) + 58 tasks drill-more-1.csv imported and approved.

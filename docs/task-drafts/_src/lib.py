@@ -21,6 +21,7 @@ LV_BY_FILE["correct-mistake-1.csv"] = set("Tulkojot tulkojot burtiski esmu rodas
 LV_BY_FILE["active-passive-1.csv"] = set("tulkojot burtiski vakariņas laupīšana paka logi tos tas bite zēns pati pats atkritumi jaunums aug te neko datori to mani mamma gatavo pareiza dziesma neraksta sen arhitekts reiss policija e-pasts pasts satiku brokastis nepasniedz pasniedz darbinieki maize netaisa taisa maiznieki veikals uzdod telefons salaboja telefonu jaunu nepasaka pirmo elektronisko sapulces nepievieno".split())   # active or passive, B1 (27 November)
 LV_BY_FILE["learn-drag-4.csv"] = set("visa apgalvojuma".split()) | LV_BY_FILE["twins-3.csv"]
 LV_BY_FILE["there-too-1.csv"] = set("lieta lietu lietas pasaka gribas Tulkojot tulkojot burtiski viena nav ir tas".split())   # there is / too … to, 16 December
+LV_BY_FILE["cmp-more-1.csv"] = set("darbu".split())   # more tasks for the choose-between-two-forms topics, 18 December
 HEAD = ["topic", "level", "type", "task", "correct answer", "wrong options / checks", "explanation shown to learner", "explanation in Latvian", "thinking level", "replaces", "error types", "practice only", "also topics", "answer notes"]
 NOTES = {}   # row index -> answer notes "answer :: EN :: LV || ..." written by a generator
 ERRS = {}   # row index -> error types (docs/ERROR-TYPES.md), written in the last column; never shown to learners

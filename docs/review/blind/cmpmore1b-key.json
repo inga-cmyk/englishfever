@@ -1,0 +1,2171 @@
+{
+ "cmpmore1b-001": {
+  "hash": "f072c6784bfc7b95",
+  "gate_key": "cmp_pres | A2.1 | mcq | Choose the correct option: Listen! Someone ___ at the door. | is knocking",
+  "src": "zz-blind-cmp-more-1.csv:2",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "is knocking",
+   "wrong": [
+    "knocking",
+    "knocks"
+   ]
+  },
+  "item": {
+   "id": "c-2474",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: Listen! Someone ___ at the door.",
+   "why": "*Look!*, *Listen!*, *now*: it is happening at this moment, so *am / is / are* + *-ing*.",
+   "why_lv": "*Look!, Listen!, now*: tas notiek šobrīd, tātad *am / is / are + -ing*.",
+   "correct": "is knocking",
+   "wrong": [
+    "knocking",
+    "knocks"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:2"
+  }
+ },
+ "cmpmore1b-002": {
+  "hash": "3cacd5f9b23d7baf",
+  "gate_key": "cmp_pres | A2.1 | mcq | Choose the correct option: My dad ___ coffee. He only drinks tea. | doesn't drink",
+  "src": "zz-blind-cmp-more-1.csv:3",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "doesn't drink",
+   "wrong": [
+    "isn't drinking",
+    "didn't drink"
+   ]
+  },
+  "item": {
+   "id": "c-2475",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: My dad ___ coffee. He only drinks tea.",
+   "why": "*He only drinks tea*: this is always true about him, so the present simple: *doesn't drink*.",
+   "why_lv": "*He only drinks tea*: tas par viņu ir vienmēr, tātad Present Simple: *doesn't drink*.",
+   "correct": "doesn't drink",
+   "wrong": [
+    "isn't drinking",
+    "didn't drink"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:3"
+  }
+ },
+ "cmpmore1b-003": {
+  "hash": "d49c4a32b7945d9a",
+  "gate_key": "cmp_pres | A2.1 | mcq | Which sentence is correct? | Sorry, I can't talk now. I'm driving.",
+  "src": "zz-blind-cmp-more-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "Sorry, I can't talk now. I'm driving.",
+   "wrong": [
+    "Sorry, I can't talk now. I driving.",
+    "Sorry, I can't talk now. I am drive."
+   ]
+  },
+  "item": {
+   "id": "c-2476",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "*Look!*, *Listen!*, *now*: it is happening at this moment, so *am / is / are* + *-ing*.",
+   "why_lv": "*Look!, Listen!, now*: tas notiek šobrīd, tātad *am / is / are + -ing*.",
+   "correct": "Sorry, I can't talk now. I'm driving.",
+   "wrong": [
+    "Sorry, I can't talk now. I driving.",
+    "Sorry, I can't talk now. I am drive."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:4"
+  }
+ },
+ "cmpmore1b-004": {
+  "hash": "cc6cfabea326ce76",
+  "gate_key": "cmp_pres | A2.1 | mcq | A: Where's Anna? Choose the best answer for B. | She's having a shower.",
+  "src": "zz-blind-cmp-more-1.csv:5",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "She's having a shower.",
+   "wrong": [
+    "She has a shower.",
+    "She has a shower every day."
+   ]
+  },
+  "item": {
+   "id": "c-2477",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "A: Where's Anna? Choose the best answer for B.",
+   "why": "The question is about this moment, so the answer is too: *She's having a shower* (now).",
+   "why_lv": "Jautājums ir par šo brīdi, tātad arī atbilde: *She's having a shower* (tagad).",
+   "correct": "She's having a shower.",
+   "wrong": [
+    "She has a shower.",
+    "She has a shower every day."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:5"
+  }
+ },
+ "cmpmore1b-005": {
+  "hash": "cb6f19c32026e4b5",
+  "gate_key": "cmp_pres | A2.1 | mcq | Which sentence has a mistake? | Look! She works in the garden.",
+  "src": "zz-blind-cmp-more-1.csv:6",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "Look! She works in the garden.",
+   "wrong": [
+    "She works in a bank.",
+    "She is working at home today.",
+    "She works every day."
+   ]
+  },
+  "item": {
+   "id": "c-2478",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence has a mistake?",
+   "why": "*Look!*, *Listen!*, *now*: it is happening at this moment, so *am / is / are* + *-ing*.",
+   "why_lv": "*Look!, Listen!, now*: tas notiek šobrīd, tātad *am / is / are + -ing*.",
+   "correct": "Look! She works in the garden.",
+   "wrong": [
+    "She works in a bank.",
+    "She is working at home today.",
+    "She works every day."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:6"
+  }
+ },
+ "cmpmore1b-006": {
+  "hash": "2ad1101e743686b3",
+  "gate_key": "cmp_pres | A2.1 | mcq | Choose the correct option: (A message from Maria) Hi! I ___ for you at the station. Where are you? | 'm waiting",
+  "src": "zz-blind-cmp-more-1.csv:7",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "'m waiting",
+   "wrong": [
+    "am wait",
+    "waiting"
+   ]
+  },
+  "item": {
+   "id": "c-2479",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: (A message from Maria) Hi! I ___ for you at the station. Where are you?",
+   "why": "*Look!*, *Listen!*, *now*: it is happening at this moment, so *am / is / are* + *-ing*.",
+   "why_lv": "*Look!, Listen!, now*: tas notiek šobrīd, tātad *am / is / are + -ing*.",
+   "correct": "'m waiting",
+   "wrong": [
+    "am wait",
+    "waiting"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:7"
+  }
+ },
+ "cmpmore1b-007": {
+  "hash": "6518529405e154e0",
+  "gate_key": "cmp_pres | A2.1 | gap | It's eight o'clock. Tom ___ (have) breakfast now. He always ___ (eat) at eight. | ",
+  "src": "zz-blind-cmp-more-1.csv:8",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "is having",
+     "'s having"
+    ],
+    [
+     "eats"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2480",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "It's eight o'clock. Tom ___ (have) breakfast now. He always ___ (eat) at eight.",
+   "why": "This moment: *am / is / are* + *-ing*. A habit or something always true: the present simple.",
+   "why_lv": "Šis brīdis: *am / is / are + -ing*. Ieradums vai kaut kas, kas ir vienmēr: Present Simple.",
+   "answers": [
+    [
+     "is having",
+     "'s having"
+    ],
+    [
+     "eats"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:8"
+  }
+ },
+ "cmpmore1b-008": {
+  "hash": "b9d124d33fd2eb86",
+  "gate_key": "cmp_pres | A2.1 | gap | We usually ___ (watch) TV in the evening. | ",
+  "src": "zz-blind-cmp-more-1.csv:9",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "watch"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2481",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We usually ___ (watch) TV in the evening.",
+   "why": "*always, usually, every day*: a habit, so the present simple (*he works*, *I work*).",
+   "why_lv": "*always, usually, every day*: ieradums, tātad Present Simple (*he works, I work*).",
+   "answers": [
+    [
+     "watch"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:9"
+  }
+ },
+ "cmpmore1b-009": {
+  "hash": "825f65ac58795d74",
+  "gate_key": "cmp_pres | A2.1 | gap | Please be quiet. I ___ (talk) on the phone. | ",
+  "src": "zz-blind-cmp-more-1.csv:10",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "am talking",
+     "'m talking"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2482",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Please be quiet. I ___ (talk) on the phone.",
+   "why": "*Look!*, *Listen!*, *now*: it is happening at this moment, so *am / is / are* + *-ing*.",
+   "why_lv": "*Look!, Listen!, now*: tas notiek šobrīd, tātad *am / is / are + -ing*.",
+   "answers": [
+    [
+     "am talking",
+     "'m talking"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:10"
+  }
+ },
+ "cmpmore1b-010": {
+  "hash": "624bda506bbbbf8e",
+  "gate_key": "cmp_pres | A2.1 | gap | ___ it ___ (rain) now? Do I need an umbrella? | ",
+  "src": "zz-blind-cmp-more-1.csv:11",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Is"
+    ],
+    [
+     "raining"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2483",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ it ___ (rain) now? Do I need an umbrella?",
+   "why": "*now*: a question about this moment: *Is it raining?*",
+   "why_lv": "*now*: jautājums par šo brīdi: *Is it raining?*",
+   "answers": [
+    [
+     "Is"
+    ],
+    [
+     "raining"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:11"
+  }
+ },
+ "cmpmore1b-011": {
+  "hash": "75892a8fb81e80c5",
+  "gate_key": "cmp_pres | A2.1 | gap | My sister ___ (not / eat) meat. She's a vegetarian. | ",
+  "src": "zz-blind-cmp-more-1.csv:12",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "doesn't eat",
+     "does not eat"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2484",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "My sister ___ (not / eat) meat. She's a vegetarian.",
+   "why": "*She's a vegetarian*: always true, so the present simple: *doesn't eat*.",
+   "why_lv": "*She's a vegetarian*: tas ir vienmēr, tātad Present Simple: *doesn't eat*.",
+   "answers": [
+    [
+     "doesn't eat",
+     "does not eat"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:12"
+  }
+ },
+ "cmpmore1b-012": {
+  "hash": "989c74f83832b7c5",
+  "gate_key": "cmp_pres | A2.1 | gap | A: What ___ you ___? B: A letter to my grandma. | ",
+  "src": "zz-blind-cmp-more-1.csv:13",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are"
+    ],
+    [
+     "writing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2485",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "A: What ___ you ___? B: A letter to my grandma.",
+   "why": "B is writing the letter at this moment: *What are you writing?*",
+   "why_lv": "*B* raksta vēstuli šobrīd: *What are you writing?*",
+   "answers": [
+    [
+     "are"
+    ],
+    [
+     "writing"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are",
+    "writing",
+    "is",
+    "write"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:13"
+  }
+ },
+ "cmpmore1b-013": {
+  "hash": "fbb437d112849143",
+  "gate_key": "cmp_pres | A2.1 | gap | How ___ you usually ___ to work? | ",
+  "src": "zz-blind-cmp-more-1.csv:14",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "do"
+    ],
+    [
+     "go"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2486",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "How ___ you usually ___ to work?",
+   "why": "*always, usually, every day*: a habit, so the present simple (*he works*, *I work*).",
+   "why_lv": "*always, usually, every day*: ieradums, tātad Present Simple (*he works, I work*).",
+   "answers": [
+    [
+     "do"
+    ],
+    [
+     "go"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "do",
+    "go",
+    "are",
+    "going"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:14"
+  }
+ },
+ "cmpmore1b-014": {
+  "hash": "6bb1121323425651",
+  "gate_key": "cmp_pres | A2.1 | gap | Look! The children ___ ___ in the snow. | ",
+  "src": "zz-blind-cmp-more-1.csv:15",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are"
+    ],
+    [
+     "playing"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2487",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Look! The children ___ ___ in the snow.",
+   "why": "*Look!*, *Listen!*, *now*: it is happening at this moment, so *am / is / are* + *-ing*.",
+   "why_lv": "*Look!, Listen!, now*: tas notiek šobrīd, tātad *am / is / are + -ing*.",
+   "answers": [
+    [
+     "are"
+    ],
+    [
+     "playing"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are",
+    "playing",
+    "do",
+    "play"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:15"
+  }
+ },
+ "cmpmore1b-015": {
+  "hash": "567d5c73d39234cc",
+  "gate_key": "cmp_pres | A2.1 | match | Match each sentence with its meaning. | Tom plays the guitar. = He can do it. It's his hobby. ; Tom is playing the guitar. = Listen! You can hear him. ; Anna drives to work. = That is how she gets there every day. ; Anna is driving to work. = She is in her car at this moment.",
+  "src": "zz-blind-cmp-more-1.csv:16",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "Tom plays the guitar.",
+     "He can do it. It's his hobby."
+    ],
+    [
+     "Tom is playing the guitar.",
+     "Listen! You can hear him."
+    ],
+    [
+     "Anna drives to work.",
+     "That is how she gets there every day."
+    ],
+    [
+     "Anna is driving to work.",
+     "She is in her car at this moment."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2488",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "why": "This moment: *am / is / are* + *-ing*. A habit or something always true: the present simple.",
+   "why_lv": "Šis brīdis: *am / is / are + -ing*. Ieradums vai kaut kas, kas ir vienmēr: Present Simple.",
+   "pairs": [
+    [
+     "Tom plays the guitar.",
+     "He can do it. It's his hobby."
+    ],
+    [
+     "Tom is playing the guitar.",
+     "Listen! You can hear him."
+    ],
+    [
+     "Anna drives to work.",
+     "That is how she gets there every day."
+    ],
+    [
+     "Anna is driving to work.",
+     "She is in her car at this moment."
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:16"
+  }
+ },
+ "cmpmore1b-016": {
+  "hash": "8c716f0ec6d3ef96",
+  "gate_key": "cmp_pres | A2.1 | match | Match each question with its answer. | What do you do? = I'm a teacher. ; What are you doing? = I'm making a cake. ; Where do you live? = In a small town near Riga. ; Where are you going? = To the shop. I need bread.",
+  "src": "zz-blind-cmp-more-1.csv:17",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "What do you do?",
+     "I'm a teacher."
+    ],
+    [
+     "What are you doing?",
+     "I'm making a cake."
+    ],
+    [
+     "Where do you live?",
+     "In a small town near Riga."
+    ],
+    [
+     "Where are you going?",
+     "To the shop. I need bread."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2489",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each question with its answer.",
+   "why": "*What do you do?* asks about your job. *What are you doing?* asks about this moment.",
+   "why_lv": "*What do you do?* jautā par darbu. *What are you doing?* jautā par šo brīdi.",
+   "pairs": [
+    [
+     "What do you do?",
+     "I'm a teacher."
+    ],
+    [
+     "What are you doing?",
+     "I'm making a cake."
+    ],
+    [
+     "Where do you live?",
+     "In a small town near Riga."
+    ],
+    [
+     "Where are you going?",
+     "To the shop. I need bread."
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:17"
+  }
+ },
+ "cmpmore1b-017": {
+  "hash": "9de9bcbd60b6c928",
+  "gate_key": "cmp_pres | A2.1 | text | Make a yes/no question: Your brother works at night. | ",
+  "src": "zz-blind-cmp-more-1.csv:18",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Does your brother work at night?",
+     "Does your brother work nights?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2490",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a yes/no question: Your brother works at night.",
+   "why": "A question in the present simple: *Does* + he / she + verb without *-s*: *Does your brother work…?*",
+   "why_lv": "Jautājums Present Simple: *Does + he / she* + darbības vārds bez *-s*: *Does your brother work*…?",
+   "answers": [
+    [
+     "Does your brother work at night?",
+     "Does your brother work nights?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:18"
+  }
+ },
+ "cmpmore1b-018": {
+  "hash": "32c0d5cb556820fb",
+  "gate_key": "cmp_pres | A2.1 | text | Correct the mistake: Look! The bus comes. | ",
+  "src": "zz-blind-cmp-more-1.csv:19",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Look! The bus is coming.",
+     "Look, the bus is coming."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2491",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: Look! The bus comes.",
+   "why": "*Look!*, *Listen!*, *now*: it is happening at this moment, so *am / is / are* + *-ing*.",
+   "why_lv": "*Look!, Listen!, now*: tas notiek šobrīd, tātad *am / is / are + -ing*.",
+   "answers": [
+    [
+     "Look! The bus is coming.",
+     "Look, the bus is coming."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:19"
+  }
+ },
+ "cmpmore1b-019": {
+  "hash": "5f8d353af85e33ca",
+  "gate_key": "cmp_pres | A2.1 | text | Correct the mistake: We are having lunch at one o'clock every day. | ",
+  "src": "zz-blind-cmp-more-1.csv:20",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "We have lunch at one o'clock every day.",
+     "Every day we have lunch at one o'clock."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2492",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: We are having lunch at one o'clock every day.",
+   "why": "*always, usually, every day*: a habit, so the present simple (*he works*, *I work*).",
+   "why_lv": "*always, usually, every day*: ieradums, tātad Present Simple (*he works, I work*).",
+   "answers": [
+    [
+     "We have lunch at one o'clock every day.",
+     "Every day we have lunch at one o'clock."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:20"
+  }
+ },
+ "cmpmore1b-020": {
+  "hash": "48eb3105fd2db322",
+  "gate_key": "cmp_pres | A2.1 | order | Put the words in order. | what are you reading at the moment",
+  "src": "zz-blind-cmp-more-1.csv:21",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "what are you reading at the moment",
+   "also": [
+    "at the moment what are you reading"
+   ]
+  },
+  "item": {
+   "id": "c-2493",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*at the moment* = now: *What are you reading?* In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "*at the moment* = tagad: *What are you reading?* Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "what are you reading at the moment",
+   "answers": [
+    [
+     "what are you reading at the moment",
+     "at the moment what are you reading"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:21"
+  }
+ },
+ "cmpmore1b-021": {
+  "hash": "229c3527f49ee66b",
+  "gate_key": "cmp_pres | A2.1 | order | Put the words in order. | my brother doesn't work on Saturdays",
+  "src": "zz-blind-cmp-more-1.csv:22",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "my brother doesn't work on Saturdays",
+   "also": [
+    "on Saturdays my brother doesn't work"
+   ]
+  },
+  "item": {
+   "id": "c-2494",
+   "skill": "cmp_pres",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "A habit, so the present simple. Negative: *doesn't* + verb.",
+   "why_lv": "Ieradums, tātad Present Simple. Noliegums: *doesn't* + darbības vārds.",
+   "sentence": "my brother doesn't work on Saturdays",
+   "answers": [
+    [
+     "my brother doesn't work on Saturdays",
+     "on Saturdays my brother doesn't work"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:22"
+  }
+ },
+ "cmpmore1b-022": {
+  "hash": "9aec2a24598e800f",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Choose the correct option: A: I've got a new job! B: Great! When ___ it? | did you get",
+  "src": "zz-blind-cmp-more-1.csv:23",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "did you get",
+   "wrong": [
+    "have you got",
+    "have you gotten"
+   ]
+  },
+  "item": {
+   "id": "c-2495",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: A: I've got a new job! B: Great! When ___ it?",
+   "why": "The news first in the present perfect (*I've got a new job!*), then the details (when, where) in the past simple.",
+   "why_lv": "Jaunums vispirms Present Perfect (*I've got a new job*!), tad detaļas (kad, kur) Past Simple.",
+   "correct": "did you get",
+   "wrong": [
+    "have you got",
+    "have you gotten"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:23"
+  }
+ },
+ "cmpmore1b-023": {
+  "hash": "29729f13cbf22f56",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | A: Have you ever been to Italy? Choose the best answer for B. | Yes, I went to Rome last summer.",
+  "src": "zz-blind-cmp-more-1.csv:24",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "Yes, I went to Rome last summer.",
+   "wrong": [
+    "Yes, I have been to Rome last summer.",
+    "Yes, I have gone to Rome last summer."
+   ]
+  },
+  "item": {
+   "id": "c-2496",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "A: Have you ever been to Italy? Choose the best answer for B.",
+   "why": "The news first in the present perfect (*I've got a new job!*), then the details (when, where) in the past simple.",
+   "why_lv": "Jaunums vispirms Present Perfect (*I've got a new job*!), tad detaļas (kad, kur) Past Simple.",
+   "correct": "Yes, I went to Rome last summer.",
+   "wrong": [
+    "Yes, I have been to Rome last summer.",
+    "Yes, I have gone to Rome last summer."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:24"
+  }
+ },
+ "cmpmore1b-024": {
+  "hash": "458ce92b2c262d5b",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Choose the correct option: (A message from a colleague) Hi! I ___ the report yesterday, so you can check it now. | finished",
+  "src": "zz-blind-cmp-more-1.csv:25",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "finished",
+   "wrong": [
+    "have finished",
+    "have been finishing"
+   ]
+  },
+  "item": {
+   "id": "c-2497",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: (A message from a colleague) Hi! I ___ the report yesterday, so you can check it now.",
+   "why": "A finished time (*yesterday, last week, in 2019, ago, When…?*): past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, in 2019, ago, When*…?): Past Simple.",
+   "correct": "finished",
+   "wrong": [
+    "have finished",
+    "have been finishing"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:25"
+  }
+ },
+ "cmpmore1b-025": {
+  "hash": "cea73368779736f3",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Which sentence is NOT correct? | I have lost my keys last night.",
+  "src": "zz-blind-cmp-more-1.csv:26",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "I have lost my keys last night.",
+   "wrong": [
+    "I lost my keys last night.",
+    "I have lost my keys, so I can't get in.",
+    "I lost my keys two days ago."
+   ]
+  },
+  "item": {
+   "id": "c-2498",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "*last night* is a finished time, so not the present perfect: *I lost my keys last night.*",
+   "why_lv": "*last night* ir pabeigts laiks, tātad nevis Present Perfect: *I lost my keys last night.*",
+   "correct": "I have lost my keys last night.",
+   "wrong": [
+    "I lost my keys last night.",
+    "I have lost my keys, so I can't get in.",
+    "I lost my keys two days ago."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:26"
+  }
+ },
+ "cmpmore1b-026": {
+  "hash": "fdf070df7170bba8",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Choose the correct option: This is the best cake I ___. | have ever eaten",
+  "src": "zz-blind-cmp-more-1.csv:27",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "have ever eaten",
+   "wrong": [
+    "ever eat",
+    "am ever eating"
+   ]
+  },
+  "item": {
+   "id": "c-2499",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: This is the best cake I ___.",
+   "why": "*the best … I have ever…*: all my life up to now, so the present perfect.",
+   "why_lv": "*the best* … *I have ever*…: visa dzīve līdz šim, tātad Present Perfect.",
+   "correct": "have ever eaten",
+   "wrong": [
+    "ever eat",
+    "am ever eating"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:27"
+  }
+ },
+ "cmpmore1b-027": {
+  "hash": "c7e02b09a54d9716",
+  "gate_key": "cmp_pp_ps | B1.1 | mcq | Which sentence is correct? | I haven't seen him since we left school.",
+  "src": "zz-blind-cmp-more-1.csv:28",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "I haven't seen him since we left school.",
+   "wrong": [
+    "I didn't see him since we left school.",
+    "I don't see him since we left school."
+   ]
+  },
+  "item": {
+   "id": "c-2500",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which sentence is correct?",
+   "why": "A time up to now (*ever, never, yet, since, for, so far*): present perfect.",
+   "why_lv": "Laiks līdz šim brīdim (*ever, never, yet, since, for, so far*): Present Perfect.",
+   "correct": "I haven't seen him since we left school.",
+   "wrong": [
+    "I didn't see him since we left school.",
+    "I don't see him since we left school."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:28"
+  }
+ },
+ "cmpmore1b-028": {
+  "hash": "f8d49839ae843361",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | We ___ (move) here in 2019, and we ___ (live) here since then. | ",
+  "src": "zz-blind-cmp-more-1.csv:29",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "moved"
+    ],
+    [
+     "have lived",
+     "'ve lived",
+     "have been living",
+     "'ve been living"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2501",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "We ___ (move) here in 2019, and we ___ (live) here since then.",
+   "why": "*in 2019*: a finished time, so *moved*. *since then*: up to now, so *have lived*.",
+   "why_lv": "*in 2019*: pabeigts laiks, tātad *moved*. *since then*: līdz šim brīdim, tātad *have lived*.",
+   "answers": [
+    [
+     "moved"
+    ],
+    [
+     "have lived",
+     "'ve lived",
+     "have been living",
+     "'ve been living"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:29"
+  }
+ },
+ "cmpmore1b-029": {
+  "hash": "ed47a50b58392b7c",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | ___ you ___ (see) the new Bond film yet? I ___ (watch) it last Saturday. | ",
+  "src": "zz-blind-cmp-more-1.csv:30",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "Have"
+    ],
+    [
+     "seen"
+    ],
+    [
+     "watched"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2502",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "___ you ___ (see) the new Bond film yet? I ___ (watch) it last Saturday.",
+   "why": "*yet*: up to now, so *Have you seen…?* *last Saturday*: a finished time, so *watched*.",
+   "why_lv": "*yet*: līdz šim brīdim, tātad *Have you seen*…? *last Saturday*: pabeigts laiks, tātad *watched*.",
+   "answers": [
+    [
+     "Have"
+    ],
+    [
+     "seen"
+    ],
+    [
+     "watched"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:30"
+  }
+ },
+ "cmpmore1b-030": {
+  "hash": "7e950fd93f8ffb15",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | My grandma ___ (never / use) a smartphone, but last week she ___ (send) me a text! | ",
+  "src": "zz-blind-cmp-more-1.csv:31",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "has never used",
+     "'s never used"
+    ],
+    [
+     "sent"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2503",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "My grandma ___ (never / use) a smartphone, but last week she ___ (send) me a text!",
+   "why": "*never* (in her life up to now): *has never used*. *last week*: a finished time, so *sent*.",
+   "why_lv": "*never* (visā dzīvē līdz šim): *has never used*. *last week*: pabeigts laiks, tātad *sent*.",
+   "answers": [
+    [
+     "has never used",
+     "'s never used"
+    ],
+    [
+     "sent"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:31"
+  }
+ },
+ "cmpmore1b-031": {
+  "hash": "f04fc565ad62ca6e",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | How long ___ you ___ (know) your best friend? Where ___ you ___ (meet)? | ",
+  "src": "zz-blind-cmp-more-1.csv:32",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have"
+    ],
+    [
+     "known"
+    ],
+    [
+     "did"
+    ],
+    [
+     "meet"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2504",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "How long ___ you ___ (know) your best friend? Where ___ you ___ (meet)?",
+   "why": "*How long*: up to now, so *have you known*. *Where did you meet?*: one moment in the past.",
+   "why_lv": "*How long*: līdz šim brīdim, tātad *have you known*. *Where did you meet*?: viens brīdis pagātnē.",
+   "answers": [
+    [
+     "have"
+    ],
+    [
+     "known"
+    ],
+    [
+     "did"
+    ],
+    [
+     "meet"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:32"
+  }
+ },
+ "cmpmore1b-032": {
+  "hash": "6d584f3d2323b673",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | I ___ ___ my phone. Can I use yours for a minute? | ",
+  "src": "zz-blind-cmp-more-1.csv:33",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have"
+    ],
+    [
+     "lost"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2505",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "I ___ ___ my phone. Can I use yours for a minute?",
+   "why": "The result is important now (I have no phone): *I have lost my phone.*",
+   "why_lv": "Rezultāts ir svarīgs tagad (man nav telefona): *I have lost my phone.*",
+   "answers": [
+    [
+     "have"
+    ],
+    [
+     "lost"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "have",
+    "lost",
+    "was",
+    "losing"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:33"
+  }
+ },
+ "cmpmore1b-033": {
+  "hash": "db96191373a64bbd",
+  "gate_key": "cmp_pp_ps | B1.1 | gap | When ___ she ___ working here? | ",
+  "src": "zz-blind-cmp-more-1.csv:34",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "did"
+    ],
+    [
+     "start"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2506",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "When ___ she ___ working here?",
+   "why": "A finished time (*yesterday, last week, in 2019, ago, When…?*): past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, in 2019, ago, When*…?): Past Simple.",
+   "answers": [
+    [
+     "did"
+    ],
+    [
+     "start"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "did",
+    "start",
+    "has",
+    "started"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:34"
+  }
+ },
+ "cmpmore1b-034": {
+  "hash": "c949f4f75e90e782",
+  "gate_key": "cmp_pp_ps | B1.1 | match | Match each sentence with its meaning. | I've lived in Riga for ten years. = I still live there. ; I lived in Riga for ten years. = Now I live somewhere else. ; Have you finished the report? = I want to know if it is ready now. ; Did you finish the report on time? = I am asking about last Friday's deadline.",
+  "src": "zz-blind-cmp-more-1.csv:35",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "I've lived in Riga for ten years.",
+     "I still live there."
+    ],
+    [
+     "I lived in Riga for ten years.",
+     "Now I live somewhere else."
+    ],
+    [
+     "Have you finished the report?",
+     "I want to know if it is ready now."
+    ],
+    [
+     "Did you finish the report on time?",
+     "I am asking about last Friday's deadline."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2507",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "why": "Present perfect: the time is not finished (*I still live there*, *ready now*). Past simple: the time is finished.",
+   "why_lv": "Present Perfect: laiks nav beidzies (*I still live there, ready now*). Past Simple: laiks ir beidzies.",
+   "pairs": [
+    [
+     "I've lived in Riga for ten years.",
+     "I still live there."
+    ],
+    [
+     "I lived in Riga for ten years.",
+     "Now I live somewhere else."
+    ],
+    [
+     "Have you finished the report?",
+     "I want to know if it is ready now."
+    ],
+    [
+     "Did you finish the report on time?",
+     "I am asking about last Friday's deadline."
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:35"
+  }
+ },
+ "cmpmore1b-035": {
+  "hash": "aedb0637f95d7924",
+  "gate_key": "cmp_pp_ps | B1.1 | match | Match each question with its answer. | Have you ever been to London? = Yes, twice. ; When did you go to London? = In 2019. ; How long have you lived here? = Since I was a child. ; How long did you live there? = Five years. Then we moved.",
+  "src": "zz-blind-cmp-more-1.csv:36",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "Have you ever been to London?",
+     "Yes, twice."
+    ],
+    [
+     "When did you go to London?",
+     "In 2019."
+    ],
+    [
+     "How long have you lived here?",
+     "Since I was a child."
+    ],
+    [
+     "How long did you live there?",
+     "Five years. Then we moved."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2508",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each question with its answer.",
+   "why": "*Have you ever…?*, *How long have you…?*: up to now. *When did you…?*, *How long did you…?*: a finished time.",
+   "why_lv": "*Have you ever*…?, *How long have you*…?: līdz šim brīdim. *When did you*…?, *How long did you*…?: pabeigts laiks.",
+   "pairs": [
+    [
+     "Have you ever been to London?",
+     "Yes, twice."
+    ],
+    [
+     "When did you go to London?",
+     "In 2019."
+    ],
+    [
+     "How long have you lived here?",
+     "Since I was a child."
+    ],
+    [
+     "How long did you live there?",
+     "Five years. Then we moved."
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:36"
+  }
+ },
+ "cmpmore1b-036": {
+  "hash": "85127651e013e5da",
+  "gate_key": "cmp_pp_ps | B1.1 | text | Correct the mistake in the verb: Sorry, I can't come to the party. I have broken my leg last week. | ",
+  "src": "zz-blind-cmp-more-1.csv:37",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Sorry, I can't come to the party. I broke my leg last week.",
+     "I broke my leg last week.",
+     "broke",
+     "Last week I broke my leg."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2509",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake in the verb: Sorry, I can't come to the party. I have broken my leg last week.",
+   "why": "A finished time (*yesterday, last week, in 2019, ago, When…?*): past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, in 2019, ago, When*…?): Past Simple.",
+   "answers": [
+    [
+     "Sorry, I can't come to the party. I broke my leg last week.",
+     "I broke my leg last week.",
+     "broke",
+     "Last week I broke my leg."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:37"
+  }
+ },
+ "cmpmore1b-037": {
+  "hash": "f684d0cab8f4e87e",
+  "gate_key": "cmp_pp_ps | B1.1 | text | Rewrite in one sentence with *since*: I started learning English in 2020. I'm still learning it. | ",
+  "src": "zz-blind-cmp-more-1.csv:38",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I have been learning English since 2020.",
+     "I've been learning English since 2020.",
+     "I have learned English since 2020.",
+     "I've learned English since 2020.",
+     "I have learnt English since 2020.",
+     "I've learnt English since 2020."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2510",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite in one sentence with *since*: I started learning English in 2020. I'm still learning it.",
+   "why": "*since* + the start, and it is still true: the present perfect (*have been learning*).",
+   "why_lv": "*since* + sākums, un tas joprojām notiek: Present Perfect (*have been learning*).",
+   "answers": [
+    [
+     "I have been learning English since 2020.",
+     "I've been learning English since 2020.",
+     "I have learned English since 2020.",
+     "I've learned English since 2020.",
+     "I have learnt English since 2020.",
+     "I've learnt English since 2020."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:38"
+  }
+ },
+ "cmpmore1b-038": {
+  "hash": "a88b7930acaf3bed",
+  "gate_key": "cmp_pp_ps | B1.1 | text | Make a question with *When*: She has moved to Spain. | ",
+  "src": "zz-blind-cmp-more-1.csv:39",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "When did she move to Spain?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2511",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *When*: She has moved to Spain.",
+   "why": "A finished time (*yesterday, last week, in 2019, ago, When…?*): past simple.",
+   "why_lv": "Pabeigts laiks (*yesterday, last week, in 2019, ago, When*…?): Past Simple.",
+   "answers": [
+    [
+     "When did she move to Spain?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:39"
+  }
+ },
+ "cmpmore1b-039": {
+  "hash": "23e00d81854ca113",
+  "gate_key": "cmp_pp_ps | B1.1 | order | Put the words in order. | have you ever lost your passport on holiday",
+  "src": "zz-blind-cmp-more-1.csv:40",
+  "point": null,
+  "key": {
+   "kind": "order",
+   "sentence": "have you ever lost your passport on holiday",
+   "also": [
+    "on holiday have you ever lost your passport"
+   ]
+  },
+  "item": {
+   "id": "c-2512",
+   "skill": "cmp_pp_ps",
+   "level": "B1.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "A time up to now (*ever, never, yet, since, for, so far*): present perfect. In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "Laiks līdz šim brīdim (*ever, never, yet, since, for, so far*): Present Perfect. Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "have you ever lost your passport on holiday",
+   "answers": [
+    [
+     "have you ever lost your passport on holiday",
+     "on holiday have you ever lost your passport"
+    ]
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:40"
+  }
+ },
+ "cmpmore1b-040": {
+  "hash": "9b3854fd0a4f72db",
+  "gate_key": "cmp_ppc | B2.1 | mcq | Choose the correct option: I ___ this book for weeks, but I'm only on page 50. | 've been reading",
+  "src": "zz-blind-cmp-more-1.csv:41",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "'ve been reading",
+   "wrong": [
+    "'ve read",
+    "read"
+   ]
+  },
+  "item": {
+   "id": "c-2513",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ this book for weeks, but I'm only on page 50.",
+   "why": "*for weeks* and not finished: the activity, so *I've been reading*.",
+   "why_lv": "*for weeks*, un nav pabeigts: darbība, tātad *I've been reading.*",
+   "correct": "'ve been reading",
+   "wrong": [
+    "'ve read",
+    "read"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:41"
+  }
+ },
+ "cmpmore1b-041": {
+  "hash": "8e09aeecfedae9cf",
+  "gate_key": "cmp_ppc | B2.1 | mcq | A: You two seem to get on really well. Choose the best answer for B: Yes, we ___ each other since university. | 've known",
+  "src": "zz-blind-cmp-more-1.csv:42",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "'ve known",
+   "wrong": [
+    "'ve been knowing",
+    "know"
+   ]
+  },
+  "item": {
+   "id": "c-2514",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "A: You two seem to get on really well. Choose the best answer for B: Yes, we ___ each other since university.",
+   "why": "State verbs (*know, have* = own, *own, believe*) do not take *-ing*: *I've known her for years.*",
+   "why_lv": "Stāvokļa darbības vārdi (*know, have* = piederēt, *own, believe*) nav ar *-ing*: *I've known her for years.*",
+   "correct": "'ve known",
+   "wrong": [
+    "'ve been knowing",
+    "know"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:42"
+  }
+ },
+ "cmpmore1b-042": {
+  "hash": "e4c347c1b7d80ee9",
+  "gate_key": "cmp_ppc | B2.1 | mcq | Which sentence is NOT correct? | She's been owning the shop since 2015.",
+  "src": "zz-blind-cmp-more-1.csv:43",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "She's been owning the shop since 2015.",
+   "wrong": [
+    "She's owned the shop since 2015.",
+    "She's been running the shop since 2015.",
+    "She's run the shop since 2015."
+   ]
+  },
+  "item": {
+   "id": "c-2515",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Which sentence is NOT correct?",
+   "why": "State verbs (*know, have* = own, *own, believe*) do not take *-ing*: *I've known her for years.*",
+   "why_lv": "Stāvokļa darbības vārdi (*know, have* = piederēt, *own, believe*) nav ar *-ing*: *I've known her for years.*",
+   "correct": "She's been owning the shop since 2015.",
+   "wrong": [
+    "She's owned the shop since 2015.",
+    "She's been running the shop since 2015.",
+    "She's run the shop since 2015."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:43"
+  }
+ },
+ "cmpmore1b-043": {
+  "hash": "f350d89c0940e503",
+  "gate_key": "cmp_ppc | B2.1 | mcq | Choose the correct option: I ___ the whole series twice, so I know exactly how it ends. | 've watched",
+  "src": "zz-blind-cmp-more-1.csv:44",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "'ve watched",
+   "wrong": [
+    "'ve been watching",
+    "watch"
+   ]
+  },
+  "item": {
+   "id": "c-2516",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Choose the correct option: I ___ the whole series twice, so I know exactly how it ends.",
+   "why": "How long, the activity itself (*all morning, for weeks*): *have been + -ing*. How many, the result (*three, so far*): *have* + 3rd form.",
+   "why_lv": "Cik ilgi, pati darbība (*all morning, for weeks*): *have been + -ing*. Cik daudz, rezultāts (*three, so far*): *have* + 3. forma.",
+   "correct": "'ve watched",
+   "wrong": [
+    "'ve been watching",
+    "watch"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:44"
+  }
+ },
+ "cmpmore1b-044": {
+  "hash": "d4a6fd1101d1eef1",
+  "gate_key": "cmp_ppc | B2.1 | gap | I ___ (try) to call the bank all morning, but nobody ___ (answer) yet. | ",
+  "src": "zz-blind-cmp-more-1.csv:45",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have been trying",
+     "'ve been trying",
+     "have tried",
+     "'ve tried"
+    ],
+    [
+     "has answered",
+     "'s answered"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2517",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "I ___ (try) to call the bank all morning, but nobody ___ (answer) yet.",
+   "why": "How long, the activity itself (*all morning, for weeks*): *have been + -ing*. How many, the result (*three, so far*): *have* + 3rd form.",
+   "why_lv": "Cik ilgi, pati darbība (*all morning, for weeks*): *have been + -ing*. Cik daudz, rezultāts (*three, so far*): *have* + 3. forma.",
+   "answers": [
+    [
+     "have been trying",
+     "'ve been trying",
+     "have tried",
+     "'ve tried"
+    ],
+    [
+     "has answered",
+     "'s answered"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:45"
+  }
+ },
+ "cmpmore1b-045": {
+  "hash": "cbda2e84202aaf27",
+  "gate_key": "cmp_ppc | B2.1 | gap | Our team ___ (work) on this project since January, and so far we ___ (complete) two of the four stages. | ",
+  "src": "zz-blind-cmp-more-1.csv:46",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "has been working",
+     "'s been working",
+     "has worked",
+     "'s worked",
+     "have been working",
+     "'ve been working"
+    ],
+    [
+     "have completed",
+     "'ve completed"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2518",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "Our team ___ (work) on this project since January, and so far we ___ (complete) two of the four stages.",
+   "why": "How long, the activity itself (*all morning, for weeks*): *have been + -ing*. How many, the result (*three, so far*): *have* + 3rd form.",
+   "why_lv": "Cik ilgi, pati darbība (*all morning, for weeks*): *have been + -ing*. Cik daudz, rezultāts (*three, so far*): *have* + 3. forma.",
+   "answers": [
+    [
+     "has been working",
+     "'s been working",
+     "has worked",
+     "'s worked",
+     "have been working",
+     "'ve been working"
+    ],
+    [
+     "have completed",
+     "'ve completed"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:46"
+  }
+ },
+ "cmpmore1b-046": {
+  "hash": "f41c779aa0378651",
+  "gate_key": "cmp_ppc | B2.1 | gap | How many times ___ you ___ (check) your phone this morning? | ",
+  "src": "zz-blind-cmp-more-1.csv:47",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "have"
+    ],
+    [
+     "checked"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2519",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "How many times ___ you ___ (check) your phone this morning?",
+   "why": "*How many times*: a number, so *have you checked*.",
+   "why_lv": "*How many times*: skaits, tātad *have you checked*.",
+   "answers": [
+    [
+     "have"
+    ],
+    [
+     "checked"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:47"
+  }
+ },
+ "cmpmore1b-047": {
+  "hash": "997d18d928f2212e",
+  "gate_key": "cmp_ppc | B2.1 | gap | Sorry, I ___ ___ your message yet. I'll do it tonight. | ",
+  "src": "zz-blind-cmp-more-1.csv:48",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "haven't"
+    ],
+    [
+     "read"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2520",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "Sorry, I ___ ___ your message yet. I'll do it tonight.",
+   "why": "*yet*, a finished action that has not happened: *I haven't read it yet.*",
+   "why_lv": "*yet*, pabeigta darbība, kas vēl nav notikusi: *I haven't read it yet.*",
+   "answers": [
+    [
+     "haven't"
+    ],
+    [
+     "read"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "haven't",
+    "read",
+    "been",
+    "reading"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:48"
+  }
+ },
+ "cmpmore1b-048": {
+  "hash": "f1cc882da0e0b389",
+  "gate_key": "cmp_ppc | B2.1 | gap | He's out of breath because he's ___ ___. | ",
+  "src": "zz-blind-cmp-more-1.csv:49",
+  "point": null,
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "been"
+    ],
+    [
+     "running"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2521",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "He's out of breath because he's ___ ___.",
+   "why": "You can see the effect of an activity now: *he's been running*.",
+   "why_lv": "Tagad redzamas darbības sekas: *he's been running*.",
+   "answers": [
+    [
+     "been"
+    ],
+    [
+     "running"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "been",
+    "running",
+    "run",
+    "ran"
+   ],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:49"
+  }
+ },
+ "cmpmore1b-049": {
+  "hash": "2484c9aab71f1ff4",
+  "gate_key": "cmp_ppc | B2.1 | match | Match each sentence with its meaning. | I've read your report. = I can give you my comments now. ; I've been reading your report. = I haven't got to the end yet. ; She's been living abroad for a few months. = It may not be permanent. ; She's lived abroad for most of her life. = It is a long, settled situation.",
+  "src": "zz-blind-cmp-more-1.csv:50",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "I've read your report.",
+     "I can give you my comments now."
+    ],
+    [
+     "I've been reading your report.",
+     "I haven't got to the end yet."
+    ],
+    [
+     "She's been living abroad for a few months.",
+     "It may not be permanent."
+    ],
+    [
+     "She's lived abroad for most of her life.",
+     "It is a long, settled situation."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2522",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each sentence with its meaning.",
+   "why": "Simple: the action is complete or the situation is permanent. Continuous: the activity is unfinished or temporary.",
+   "why_lv": "Simple: darbība ir pabeigta vai situācija ir pastāvīga. Continuous: darbība nav pabeigta vai ir īslaicīga.",
+   "pairs": [
+    [
+     "I've read your report.",
+     "I can give you my comments now."
+    ],
+    [
+     "I've been reading your report.",
+     "I haven't got to the end yet."
+    ],
+    [
+     "She's been living abroad for a few months.",
+     "It may not be permanent."
+    ],
+    [
+     "She's lived abroad for most of her life.",
+     "It is a long, settled situation."
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:50"
+  }
+ },
+ "cmpmore1b-050": {
+  "hash": "d42e80118416c234",
+  "gate_key": "cmp_ppc | B2.1 | match | Match each question with its answer. | How long have you been waiting? = About twenty minutes. ; How many interviews have you had? = Three so far. ; What have you been doing? = Just tidying up the kitchen. ; What have you done to your hair? = I've had it cut.",
+  "src": "zz-blind-cmp-more-1.csv:51",
+  "point": null,
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "How long have you been waiting?",
+     "About twenty minutes."
+    ],
+    [
+     "How many interviews have you had?",
+     "Three so far."
+    ],
+    [
+     "What have you been doing?",
+     "Just tidying up the kitchen."
+    ],
+    [
+     "What have you done to your hair?",
+     "I've had it cut."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2523",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each question with its answer.",
+   "why": "How long, the activity itself (*all morning, for weeks*): *have been + -ing*. How many, the result (*three, so far*): *have* + 3rd form.",
+   "why_lv": "Cik ilgi, pati darbība (*all morning, for weeks*): *have been + -ing*. Cik daudz, rezultāts (*three, so far*): *have* + 3. forma.",
+   "pairs": [
+    [
+     "How long have you been waiting?",
+     "About twenty minutes."
+    ],
+    [
+     "How many interviews have you had?",
+     "Three so far."
+    ],
+    [
+     "What have you been doing?",
+     "Just tidying up the kitchen."
+    ],
+    [
+     "What have you done to your hair?",
+     "I've had it cut."
+    ]
+   ],
+   "role": "learn",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:51"
+  }
+ },
+ "cmpmore1b-051": {
+  "hash": "46df062c715e80c2",
+  "gate_key": "cmp_ppc | B2.1 | text | Correct the mistake: I've been owning this car for ten years. | ",
+  "src": "zz-blind-cmp-more-1.csv:52",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "I've had this car for ten years.",
+     "I have had this car for ten years.",
+     "I've owned this car for ten years.",
+     "I have owned this car for ten years."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2524",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake: I've been owning this car for ten years.",
+   "why": "State verbs (*know, have* = own, *own, believe*) do not take *-ing*: *I've known her for years.*",
+   "why_lv": "Stāvokļa darbības vārdi (*know, have* = piederēt, *own, believe*) nav ar *-ing*: *I've known her for years.*",
+   "answers": [
+    [
+     "I've had this car for ten years.",
+     "I have had this car for ten years.",
+     "I've owned this car for ten years.",
+     "I have owned this car for ten years."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:52"
+  }
+ },
+ "cmpmore1b-052": {
+  "hash": "e6bd862031229196",
+  "gate_key": "cmp_ppc | B2.1 | text | Rewrite in one sentence with *for*: It started raining three hours ago. It's still raining. | ",
+  "src": "zz-blind-cmp-more-1.csv:53",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "It has been raining for three hours.",
+     "It's been raining for three hours.",
+     "It has rained for three hours.",
+     "It's rained for three hours."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2525",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Rewrite in one sentence with *for*: It started raining three hours ago. It's still raining.",
+   "why": "Started in the past and still going on, with *for*: *It has been raining for three hours.*",
+   "why_lv": "Sākās pagātnē un joprojām turpinās, ar *for*: *It has been raining for three hours.*",
+   "answers": [
+    [
+     "It has been raining for three hours.",
+     "It's been raining for three hours.",
+     "It has rained for three hours.",
+     "It's rained for three hours."
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:53"
+  }
+ },
+ "cmpmore1b-053": {
+  "hash": "1d3dd9674bcedc49",
+  "gate_key": "cmp_ppc | B2.1 | text | Correct the mistake in this email: Dear Ms Lee, I have been sending you three emails this week, but I have not received a reply. | ",
+  "src": "zz-blind-cmp-more-1.csv:54",
+  "point": null,
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "Dear Ms Lee, I have sent you three emails this week, but I have not received a reply.",
+     "Dear Ms Lee, I've sent you three emails this week, but I have not received a reply.",
+     "I have sent",
+     "I've sent",
+     "Dear Ms Lee, I sent you three emails this week, but I have not received a reply.",
+     "I sent"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-2526",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Correct the mistake in this email: Dear Ms Lee, I have been sending you three emails this week, but I have not received a reply.",
+   "why": "*three emails*: a number, so the simple form: *I have sent*.",
+   "why_lv": "*three emails*: skaits, tātad Simple forma: *I have sent.*",
+   "answers": [
+    [
+     "Dear Ms Lee, I have sent you three emails this week, but I have not received a reply.",
+     "Dear Ms Lee, I've sent you three emails this week, but I have not received a reply.",
+     "I have sent",
+     "I've sent",
+     "Dear Ms Lee, I sent you three emails this week, but I have not received a reply.",
+     "I sent"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": null,
+   "src": "zz-blind-cmp-more-1.csv:54"
+  }
+ },
+ "cmpmore1b-054": {
+  "hash": "25f7f3a67be1afbf",
+  "gate_key": "cmp_ppc | B2.1 | order | Put the words in order. | how long have you been learning to drive",
+  "src": "zz-blind-cmp-more-1.csv:55",
+  "point": "pp_ppc",
+  "key": {
+   "kind": "order",
+   "sentence": "how long have you been learning to drive",
+   "also": []
+  },
+  "item": {
+   "id": "c-2527",
+   "skill": "cmp_ppc",
+   "level": "B2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "*How long* + an activity that is still going on: *have you been learning*. In a question the helping verb (or *am / is / are*) goes before the subject.",
+   "why_lv": "*How long* + darbība, kas joprojām turpinās: *have you been learning*. Jautājumā palīgdarbības vārds (vai *am / is / are*) stāv pirms teikuma priekšmeta.",
+   "sentence": "how long have you been learning to drive",
+   "answers": [
+    [
+     "how long have you been learning to drive"
+    ]
+   ],
+   "role": "check",
+   "point": "pp_ppc",
+   "src": "zz-blind-cmp-more-1.csv:55"
+  }
+ }
+}

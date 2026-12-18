@@ -1,0 +1,488 @@
+[
+ {
+  "id": "cmpmore1-001",
+  "answer": "is knocking",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-002",
+  "answer": "doesn't drink",
+  "other_correct": "| does not drink",
+  "wrong_options_that_fit": "isn't drinking (weakly: not drinking it right now)",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'isn't drinking' is a near-fit; 'only drinks tea' is the only cue"
+ },
+ {
+  "id": "cmpmore1-003",
+  "answer": "Sorry, I can't talk now. I'm driving.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-004",
+  "answer": "She's having a shower.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-005",
+  "answer": "She is working in a bank every day.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'She is working in a bank every day' can be fine for a temporary job; mistake is arguable"
+ },
+ {
+  "id": "cmpmore1-006",
+  "answer": "'m waiting",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-007",
+  "answer": "is having / eats",
+  "other_correct": "'s having / eats | is having / has (weak)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-008",
+  "answer": "watch",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-009",
+  "answer": "am talking",
+  "other_correct": "'m talking",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-010",
+  "answer": "Is / raining",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-011",
+  "answer": "doesn't eat",
+  "other_correct": "does not eat",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-012",
+  "answer": "are / writing",
+  "other_correct": "do / write (a writer's habit; odd here)",
+  "wrong_options_that_fit": "do / write (weakly)",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-013",
+  "answer": "do / go",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-014",
+  "answer": "are / playing",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-015",
+  "answer": "Tom plays the guitar. = He can do it. It's his hobby. ; Tom is playing the guitar. = Listen! You can hear him. ; Anna drives to work. = That is how she gets there every day. ; Anna is driving to work. = She is in her car at this moment.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-016",
+  "answer": "What do you do? = I'm a teacher. ; What are you doing? = I'm making a cake. ; Where do you live? = In a small town near Riga. ; Where are you going? = To the shop. I need bread.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-017",
+  "answer": "Does your brother work at night?",
+  "other_correct": "Does your brother work nights?",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-018",
+  "answer": "Look! The bus is coming.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-019",
+  "answer": "We have lunch at one o'clock every day.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'We are having lunch at one o'clock every day' could be read as an arrangement; mistake is slightly arguable"
+ },
+ {
+  "id": "cmpmore1-020",
+  "answer": "What are you reading at the moment?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-021",
+  "answer": "My brother doesn't work on Saturdays.",
+  "other_correct": "On Saturdays my brother doesn't work.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "Two word orders are possible; capital letter ambiguity"
+ },
+ {
+  "id": "cmpmore1-022",
+  "answer": "did you get",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-023",
+  "answer": "Yes, I went to Rome last summer.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-024",
+  "answer": "finished",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-025",
+  "answer": "I have lost my keys last night.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-026",
+  "answer": "have ever eaten",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-027",
+  "answer": "I haven't seen him since we left school.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-028",
+  "answer": "moved / have lived",
+  "other_correct": "moved / 've lived | moved / have been living | moved / 've been living",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-029",
+  "answer": "Have / seen / watched",
+  "other_correct": "Did / see / watched (American) | Have / seen / am watching or 'm watching (Saturday read as future)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'on Saturday' could be past or future; 'watch' gap is open to 'watched' or 'am watching'",
+  "level_problem": "",
+  "sense_problem": "Time of Saturday is unclear, so the past and the future reading both fit"
+ },
+ {
+  "id": "cmpmore1-030",
+  "answer": "has never used / sent",
+  "other_correct": "'s never used / sent",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-031",
+  "answer": "have / known / did / meet",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-032",
+  "answer": "have / lost",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-033",
+  "answer": "did / start",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-034",
+  "answer": "I've lived in Riga for ten years. = I still live there. ; I lived in Riga for ten years. = Now I live somewhere else. ; Have you seen Tom this morning? = It is still morning. ; Did you see Tom this morning? = It is evening now.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'Did you see Tom this morning?' is also natural while it is still morning (esp. American); the pair is only a tendency"
+ },
+ {
+  "id": "cmpmore1-035",
+  "answer": "Have you ever been to London? = Yes, twice. ; When did you go to London? = In 2019. ; How long have you lived here? = Since I was a child. ; How long did you live there? = About five years.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'How long have you lived here? = About five years' also fits, so it is solved only by elimination"
+ },
+ {
+  "id": "cmpmore1-036",
+  "answer": "I broke my leg last week.",
+  "other_correct": "Sorry, I can't come to the party. I broke my leg last week.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-037",
+  "answer": "I have been learning English since 2020.",
+  "other_correct": "I've been learning English since 2020. | I have learned English since 2020. | I've learned English since 2020.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-038",
+  "answer": "When did she move to Spain?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-039",
+  "answer": "Have you ever lost your passport on holiday?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-040",
+  "answer": "Have you been working",
+  "other_correct": "Have you worked (less natural)",
+  "wrong_options_that_fit": "Have you worked (grammatical, less natural)",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-041",
+  "answer": "'ve known",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-042",
+  "answer": "She's been writing three books.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-043",
+  "answer": "'ve watched",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-044",
+  "answer": "have been trying / has answered",
+  "other_correct": "'ve been trying / has answered | have tried / has answered | 've been trying / has not answered (n/a)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-045",
+  "answer": "has been working / have completed",
+  "other_correct": "has worked / have completed | 's been working / 've completed",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": "'has worked' and 'has been working' both fit"
+ },
+ {
+  "id": "cmpmore1-046",
+  "answer": "have / checked",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-047",
+  "answer": "haven't / read",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-048",
+  "answer": "been / running",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-049",
+  "answer": "I've read your report. = I can give you my comments now. ; I've been reading your report. = I haven't got to the end yet. ; She's been living abroad for a few months. = It may not be permanent. ; She's lived abroad for most of her life. = It is a long, settled situation.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-050",
+  "answer": "How long have you been waiting? = About twenty minutes. ; How many interviews have you had? = Three so far. ; What have you been doing? = Just tidying up the kitchen. ; What have you done to your hair? = I've had it cut.",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-051",
+  "answer": "I've owned this car for ten years.",
+  "other_correct": "I have owned this car for ten years. | I've had this car for ten years. | I have had this car for ten years.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-052",
+  "answer": "It has been raining for three hours.",
+  "other_correct": "It's been raining for three hours. | It has rained for three hours (less natural)",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-053",
+  "answer": "I have sent you three emails this week, but I have not received a reply.",
+  "other_correct": "I sent you three emails this week, but I have not received a reply.",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "'Correct the mistake in this email' - the learner must retype the whole sentence; the mistake is only the verb, but the instruction does not say which part",
+  "level_problem": "",
+  "sense_problem": ""
+ },
+ {
+  "id": "cmpmore1-054",
+  "answer": "How long have you been learning to drive?",
+  "other_correct": "",
+  "wrong_options_that_fit": "",
+  "instruction_problem": "",
+  "level_problem": "",
+  "sense_problem": ""
+ }
+]

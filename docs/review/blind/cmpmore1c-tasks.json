@@ -1,0 +1,114 @@
+[
+ {
+  "id": "cmpmore1b-005",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence has a mistake?",
+  "options": [
+   "She works in a bank.",
+   "Look! She works in the garden.",
+   "She works every day.",
+   "She is working at home today."
+  ]
+ },
+ {
+  "id": "cmpmore1b-012",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: What ___ you ___? B: A letter to my grandma.",
+  "word_cards": [
+   "writing",
+   "are",
+   "is",
+   "write"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "cmpmore1b-017",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Make a yes/no question: Your brother works at night.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "cmpmore1b-029",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "___ you ___ (see) the new Bond film yet? I ___ (watch) it last Saturday.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpmore1b-030",
+  "level": "B1.1",
+  "kind": "gap",
+  "instruction_and_task": "My grandma ___ (never / use) a smartphone, but last week she ___ (send) me a text!",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "cmpmore1b-034",
+  "level": "B1.1",
+  "kind": "match",
+  "instruction_and_task": "Match each sentence with its meaning.",
+  "left": [
+   "I've lived in Riga for ten years.",
+   "I lived in Riga for ten years.",
+   "Have you finished the report?",
+   "Did you finish the report on time?"
+  ],
+  "right": [
+   "I am asking about last Friday's deadline.",
+   "I still live there.",
+   "I want to know if it is ready now.",
+   "Now I live somewhere else."
+  ]
+ },
+ {
+  "id": "cmpmore1b-035",
+  "level": "B1.1",
+  "kind": "match",
+  "instruction_and_task": "Match each question with its answer.",
+  "left": [
+   "Have you ever been to London?",
+   "When did you go to London?",
+   "How long have you lived here?",
+   "How long did you live there?"
+  ],
+  "right": [
+   "Yes, twice.",
+   "Five years. Then we moved.",
+   "In 2019.",
+   "Since I was a child."
+  ]
+ },
+ {
+  "id": "cmpmore1b-036",
+  "level": "B1.1",
+  "kind": "text",
+  "instruction_and_task": "Correct the mistake in the verb: Sorry, I can't come to the party. I have broken my leg last week.",
+  "note": "the learner types a whole sentence"
+ },
+ {
+  "id": "cmpmore1b-040",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: I ___ this book for weeks, but I'm only on page 50.",
+  "options": [
+   "read",
+   "'ve been reading",
+   "'ve read"
+  ]
+ },
+ {
+  "id": "cmpmore1b-042",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "She's been running the shop since 2015.",
+   "She's owned the shop since 2015.",
+   "She's run the shop since 2015.",
+   "She's been owning the shop since 2015."
+  ]
+ }
+]

@@ -87,6 +87,7 @@ try {
             if (array_key_exists('avatar', $in)) { $upd['avatar'] = Auth::validAvatar($in['avatar'] === null ? null : (string) $in['avatar']); Advent::checkAvatar((int) $u['id'], $upd['avatar']); }
             if (isset($in['show_on_board']) && $u['provider'] !== 'guest') $upd['show_on_board'] = $in['show_on_board'] ? 1 : 0;
             if (isset($in['lang'])) $upd['lang'] = $in['lang'] === 'lv' ? 'lv' : 'en';
+            if (array_key_exists('goal_days', $in)) $upd['goal_days'] = in_array((int) $in['goal_days'], [2, 3, 5, 7], true) ? (int) $in['goal_days'] : null;
             if (array_key_exists('mood', $in)) $upd['mood'] = Auth::validMood($in['mood'] === null ? null : (string) $in['mood']);
             if (isset($in['self_level']) && in_array($in['self_level'], ['A2', 'B1', 'B2', 'C1', 'unknown'], true)) { $upd['self_level'] = $in['self_level']; $upd['self_level_at'] = time(); }
             if ($upd) Db::update('users', $upd, 'id = ?', [$u['id']]);

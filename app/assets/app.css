@@ -1694,3 +1694,34 @@ ul.rc-main li::marker { color: var(--good); }
 .nset-note { margin: -4px 0 10px; }
 .nset-sub { display: block; font-weight: 400; font-size: .85em; color: var(--muted); margin-top: 2px; }
 .nset.done .nset-sub { color: var(--good); }
+
+/* Profile (18 December): big avatar on top, avatar/background/mood sliders in one card, practice goal, every choice saves at once */
+.pf-hero { display: flex; align-items: center; gap: 16px; margin: 4px 0 18px; }
+.pf-hero h1 { margin: 0; }
+.pf-av { flex: 0 0 auto; line-height: 0; }
+.pf-mood { color: var(--text-soft); font-weight: 600; margin-top: 2px; min-height: 1.2em; }
+.pf-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.pf-h h2 { margin: 0 0 6px; }
+.pf-saved { display: inline-flex; align-items: center; gap: 4px; font-size: .85rem; font-weight: 650; color: var(--good); opacity: 0; transition: opacity .25s ease; white-space: nowrap; }
+.pf-saved.on { opacity: 1; }
+.pf-saved.pf-err { color: var(--bad, #C0392B); white-space: normal; }
+.pf-saved svg { width: 16px; height: 16px; }
+.pf-row { margin-top: 14px; }
+.pf-row h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 6px; font-weight: 700; }
+.pf-note { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.pf-slider > *, .pf-moods > * { flex: 0 0 auto; max-width: none; }
+.pf-slider { gap: 6px; }
+.pf-look .avcolors { padding: 4px; }
+.pf-moods { gap: 8px; }
+.pf-moods .mood { white-space: nowrap; }
+.pf-goals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.pf-goal { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 6px; border: 1.5px solid var(--field-line, var(--line)); border-radius: 14px; background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.pf-goal b { font-size: 1rem; }
+.pf-goal span { font-size: .82rem; color: var(--muted); }
+.pf-goal:hover { border-color: var(--sel); }
+.pf-goal[aria-checked="true"] { border-color: var(--sel); background: var(--sel); color: #fff; }
+.pf-goal[aria-checked="true"] span { color: rgba(255,255,255,.85); }
+.pf-goal:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.tw-goal { margin: 0 0 6px; font-weight: 600; }
+.pf .grid { grid-template-columns: minmax(0, 1fr); }
+.pf .grid > * { min-width: 0; }

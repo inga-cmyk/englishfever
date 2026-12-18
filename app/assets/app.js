@@ -1278,6 +1278,8 @@
     wk.forEach(function (w) { mins += w.seconds; xp += w.xp || 0; if (w.answers > 0) days++; });
     mins = Math.round(mins / 60);
     var nodes = [h('h2', { style: 'margin:0 0 2px' }, 'This week')];
+    var goal = state.user && state.user.goal_days;   // chosen in Profile (teacher, 18 December)
+    if (goal) nodes.push(h('p', { class: 'tw-goal' }, (goal === 7 ? 'Goal: every day' : 'Goal: ' + goal + ' days a week') + ' · ' + Math.min(days, 7) + ' done' + (days >= goal ? ' ✓' : '')));
     if (days) {
       var top = Math.max.apply(null, wk.map(function (w) { return w.seconds; })) || 1, today = wk[wk.length - 1].day;
       nodes.push(h('p', { class: 'muted tw-sum' }, mins + ' min · ' + xp + ' XP'));
@@ -3656,27 +3658,32 @@
   }
 
   // ───────── profile ─────────
+  /** A small "Saved ✓" beside a heading: every choice in Profile saves at once, no Save buttons (teacher, 18 December). */
+  function savedTick() {
+    var el = h('span', { class: 'pf-saved', role: 'status', 'aria-live': 'polite' }), t = null;
+    el.ok = function () { el.replaceChildren(icon('check'), 'Saved'); el.classList.remove('pf-err'); el.classList.add('on'); clearTimeout(t); t = setTimeout(function () { el.classList.remove('on'); }, 1800); };
+    el.err = function (m) { el.replaceChildren(m); el.classList.add('on', 'pf-err'); clearTimeout(t); };
+    return el;
+  }
   function viewProfile() {
     var u = state.user, guest = u.guest;
-    var msg = h('div');
-    var nick = h('input', { type: 'text', id: 'pn', value: u.nickname, maxlength: '30', autocapitalize: 'off', spellcheck: 'false' });
-    var board = h('input', { type: 'checkbox', id: 'pb', checked: u.show_on_board });
-    var profile = h('form', { onsubmit: function (e) {
-      e.preventDefault(); msg.replaceChildren();
-      api('account/profile', { nickname: nick.value, show_on_board: board.checked }).then(function (r) { state.user = r.user; msg.replaceChildren(h('div', { class: 'ok', role: 'status' }, 'Saved.')); }).catch(function (er) { msg.replaceChildren(h('div', { class: 'err', role: 'alert' }, er.message)); });
-    } },
-      h('div', { class: 'field' }, h('label', { for: 'pn' }, guest ? 'Your name' : 'Display name'), nick),
-      (guest || !feat('leaderboard')) ? null : h('div', { class: 'field' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the leaderboard')),
-      msg, h('div', { class: 'row', style: 'justify-content:flex-end' }, h('button', { class: 'btn', type: 'submit' }, 'Save')));
+    var heroAv = h('div', { class: 'pf-av' }), heroMood = h('div', { class: 'pf-mood' });
+    function drawHero() {
+      heroAv.replaceChildren(UI.avatar(state.user.avatar, state.user.nickname, 84));
+      var m = !guest && feat('leaderboard') && state.user.mood && MOODS[state.user.mood];
+      heroMood.replaceChildren(m ? m[0] + ' ' + m[1] : '');
+    }
+    var heroName = h('h1', null, u.nickname);
+    drawHero();
 
     var cards = [];
     if (guest) cards.push(guestBanner());
-    cards.push(avatarCard());
-    if (!state.user.guest && feat('leaderboard')) cards.push(moodCard());   // only people on the leaderboard can be seen by others
+    cards.push(lookCard(drawHero));
+    cards.push(goalCard());
     cards.push(langCard());
     cards.push(soundCard());
     var pic = installCard(true); if (pic) cards.push(pic);
-    cards.push(h('div', { class: 'card' }, h('h2', null, 'Profile'), profile));
+    cards.push(nameCard(function () { heroName.textContent = state.user.nickname; }));
     if (!guest && !u.track_time) cards.push(h('div', { class: 'card pad-s' }, h('b', { style: 'color:var(--text)' }, 'Time tracking is off '), '(set on englishfever.com). Your answers are still saved.'));
     cards.push(h('a', { class: 'card pad-s hist-link', href: '#/history' }, h('b', null, 'My earlier practices'), h('span', { class: 'muted' }, 'Every question, your answer and the right answer ›')));
     cards.push(h('div', { class: 'card' }, h('h2', null, 'Your data'),
@@ -3689,7 +3696,83 @@
         h('a', { href: state.config.privacy_url, target: '_blank', rel: 'noopener', class: 'small' }, 'Privacy policy'),
         guest ? null : h('a', { href: '#', class: 'small study-link', onclick: function (e) { e.preventDefault(); studyModal(); } }, state.user.lang === 'lv' ? 'Pētījums' : 'Research'))));   // next to the privacy policy (teacher, 5 November)
     cards.push(h('button', { type: 'button', class: 'card signout', onclick: function () { signOut(guest); } }, icon('logout'), guest ? 'Quit' : 'Sign out'));   // the last row, asks first (teacher, 5 November)
-    show(h('div', { class: 'sess', style: 'max-width:620px' }, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, guest ? 'Guest' : 'Account'), h('h1', { style: 'margin:0' }, u.nickname))), h('div', { class: 'grid' }, cards)));
+    show(h('div', { class: 'sess pf', style: 'max-width:620px' },
+      h('div', { class: 'pf-hero' }, heroAv, h('div', null, h('div', { class: 'label' }, guest ? 'Guest' : 'Account'), heroName, heroMood)),
+      h('div', { class: 'grid' }, cards)));
+  }
+
+  /** Name (and the leaderboard switch): saved when the learner leaves the field or presses Enter. */
+  function nameCard(onName) {
+    var u = state.user, guest = u.guest, tick = savedTick();
+    var nick = h('input', { type: 'text', id: 'pn', value: u.nickname, maxlength: '30', autocapitalize: 'off', spellcheck: 'false', enterkeyhint: 'done' });
+    var board = h('input', { type: 'checkbox', id: 'pb', checked: u.show_on_board });
+    function save(data) {
+      api('account/profile', data).then(function (r) { state.user = r.user; nick.value = r.user.nickname; onName(); renderChrome('#/profile'); tick.ok(); }).catch(function (er) { tick.err(er.message); });
+    }
+    nick.addEventListener('change', function () { if (nick.value.trim() && nick.value.trim() !== state.user.nickname) save({ nickname: nick.value }); });
+    nick.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); nick.blur(); } });
+    board.addEventListener('change', function () { save({ show_on_board: board.checked }); });
+    return h('div', { class: 'card' }, h('div', { class: 'pf-h' }, h('h2', null, guest ? 'Your name' : 'Display name'), tick),
+      h('div', { class: 'field', style: (guest || !feat('leaderboard')) ? 'margin-bottom:0' : null }, h('label', { for: 'pn', class: 'sr' }, guest ? 'Your name' : 'Display name'), nick),
+      (guest || !feat('leaderboard')) ? null : h('div', { class: 'field', style: 'margin-bottom:0' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the leaderboard')));
+  }
+
+  /** How often the learner means to practise (teacher, 18 December): shown again in This week. */
+  var GOALS = [[2, '2 days', 'a week'], [3, '3 days', 'a week'], [5, '5 days', 'a week'], [7, 'Every', 'day']];
+  function goalCard() {
+    var tick = savedTick(), row = h('div', { class: 'pf-goals', role: 'radiogroup', 'aria-label': 'How often will you practise?' });
+    function draw() {
+      row.replaceChildren.apply(row, GOALS.map(function (g) {
+        var on = state.user.goal_days === g[0];
+        return h('button', { type: 'button', class: 'pf-goal', role: 'radio', 'aria-checked': String(on), onclick: function () {
+          var next = on ? null : g[0];
+          state.user.goal_days = next; draw(); track('goal', String(next || 'none'));
+          api('account/profile', { goal_days: next }).then(function (r) { state.user = r.user; tick.ok(); }).catch(function (e) { tick.err(e.message); });
+        } }, h('b', null, g[1]), h('span', null, g[2]));
+      }));
+    }
+    draw();
+    return h('div', { class: 'card' }, h('div', { class: 'pf-h' }, h('h2', null, 'How often will you practise?'), tick),
+      h('p', { class: 'muted small', style: 'margin:2px 0 12px' }, 'Short and often works best. You will see your goal in This week.'), row);
+  }
+
+  /** Avatar, background colour and mood in one card, each a slider like the Grammar rules rows (teacher, 18 December).
+   *  A tap saves at once; the big avatar at the top and the one in the top bar change with it. */
+  function lookCard(onChange) {
+    var u = state.user, cur = (u.avatar || '').split('-');
+    var pick = { pic: cur[0] || 'ember', color: cur[1] || 'raspberry' };
+    var tick = savedTick(), body = h('div'), timer = null;
+    function save() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        api('account/profile', { avatar: pick.pic + '-' + pick.color }).then(function (r) { state.user = r.user; renderChrome('#/profile'); onChange(); tick.ok(); }).catch(function (e) { tick.err(e.message); });
+      }, 350);
+    }
+    function choose(k, v) { pick[k] = v; state.user.avatar = pick.pic + '-' + pick.color; onChange(); draw(); save(); }
+    function slider(title, pics, locked) {
+      return h('section', { class: 'pf-row' }, h('h3', null, title),
+        h('div', { class: 'rslider pf-slider', role: 'radiogroup', 'aria-label': title }, pics.map(function (g) {
+          var shut = locked && locked.indexOf(g) < 0, on = g === pick.pic;
+          return h('button', { type: 'button', class: 'avopt' + (shut ? ' av-locked' : ''), role: 'radio', disabled: shut ? 'disabled' : null, 'aria-checked': String(on), 'aria-label': UI.AV_NAMES[g] + (shut ? ' (opens in the Advent calendar)' : ''), title: shut ? 'Opens in the Advent calendar' : UI.AV_NAMES[g], onclick: function () { choose('pic', g); } }, UI.avatar(g + '-' + pick.color, u.nickname, 56));
+        })));
+    }
+    function draw() {
+      var have = u.winter || [], rows = [];
+      if (have.length || state.advent) rows.push(slider('Winter · from the Advent calendar', UI.AV_WINTER, have));
+      rows.push(slider('Latvia', UI.AV_LATVIA), slider('People', UI.AV_PEOPLE), slider('Characters', UI.AV_FUN), slider('Halloween', UI.AV_HALLOWEEN), slider('Symbols', UI.AV_GLYPHS.concat(['initial'])));
+      rows.push(h('section', { class: 'pf-row' }, h('h3', null, 'Background'),
+        h('div', { class: 'avcolors', role: 'radiogroup', 'aria-label': 'Background colour' }, UI.AV_COLORS.map(function (c) {
+          return h('button', { type: 'button', class: 'avcolor', role: 'radio', 'aria-checked': String(c === pick.color), 'aria-label': UI.AV_NAMES[c], title: UI.AV_NAMES[c], style: 'background:' + UI.AV_COLOR_VALUES[c][0], onclick: function () { choose('color', c); } });
+        }))));
+      if (!u.guest && feat('leaderboard')) rows.push(moodRow(onChange, tick));   // only people on the leaderboard can be seen by others
+      // keep each slider where the learner scrolled it
+      var old = body.querySelectorAll('.rslider'), pos = [].map.call(old, function (x) { return x.scrollLeft; });
+      body.replaceChildren.apply(body, rows);
+      body.querySelectorAll('.rslider').forEach(function (x, i) { if (pos[i]) x.scrollLeft = pos[i]; });
+      if (!old.length) requestAnimationFrame(function () { body.querySelectorAll('.pf-slider [aria-checked="true"], .pf-moods .on').forEach(function (b) { var sl = b.parentNode; if (b.offsetLeft + b.offsetWidth > sl.clientWidth) sl.scrollLeft = b.offsetLeft - 8; }); });   // the chosen one in sight
+    }
+    draw();
+    return h('div', { class: 'card pf-look' }, h('div', { class: 'pf-h' }, h('h2', null, 'Your avatar'), tick), body);
   }
 
   /** A small speaker button in a practice session. Sounds are off until switched on (here or in Profile). */
@@ -3732,80 +3815,22 @@
   var MOODS = { fire: ['🔥', 'On fire'], unstoppable: ['🚀', 'Unstoppable'], thinking: ['🤔', 'Thinking hard'], confused: ['😵‍💫', 'Confused but trying'],
     coffee: ['☕', 'Powered by coffee'], turtle: ['🐢', 'Slow but sure'], loading: ['🧠', 'Brain loading…'], boss: ['😎', 'Grammar boss'],
     perfect: ['🙃', 'Present Perfectly confused'], onemore: ['📚', 'Just one more question'], sleep: ['💤', 'Should be sleeping'], unicorn: ['🦄', 'Irregular, like my verbs'] };
-  function moodCard() {
-    var grid = h('div', { class: 'moods' });
+  function moodRow(onChange, tick) {
+    var row = h('div', { class: 'rslider pf-moods', role: 'radiogroup', 'aria-label': 'Your mood' });
     function draw() {
-      grid.replaceChildren.apply(grid, Object.keys(MOODS).map(function (k) {
+      var sc = row.scrollLeft;
+      row.replaceChildren.apply(row, Object.keys(MOODS).map(function (k) {
         var on = state.user.mood === k;
-        return h('button', { type: 'button', class: 'mood' + (on ? ' on' : ''), 'aria-pressed': on ? 'true' : 'false', onclick: function () {
+        return h('button', { type: 'button', class: 'mood' + (on ? ' on' : ''), role: 'radio', 'aria-checked': on ? 'true' : 'false', onclick: function () {
           var next = on ? null : k;
-          track('mood', next || 'none'); api('account/profile', { mood: next }).then(function (r) { state.user = r.user; draw(); }).catch(function (e) { UI.toast(e.message); });
+          state.user.mood = next; draw(); onChange(); track('mood', next || 'none');
+          api('account/profile', { mood: next }).then(function (r) { state.user = r.user; tick.ok(); }).catch(function (e) { tick.err(e.message); });
         } }, h('span', { class: 'mood-em', 'aria-hidden': 'true' }, MOODS[k][0]), MOODS[k][1]);
       }));
+      row.scrollLeft = sc;
     }
-    var sum = h('summary', { class: 'mood-sum' });
-    var box = h('details', { class: 'card mood-drawer' }, sum, grid);
-    function drawSum() {
-      var m = state.user.mood && MOODS[state.user.mood];
-      sum.replaceChildren(h('h2', null, 'Your mood'), h('span', { class: 'mood-now' }, m ? m[0] + ' ' + m[1] : 'Not set'), icon('arrow'));
-    }
-    var draw0 = draw; draw = function () { draw0(); drawSum(); };
     draw();
-    grid.addEventListener('click', function (e) { if (e.target.closest('.mood')) setTimeout(function () { box.open = false; }, 250); });
-    return box;   // folded: one line with the chosen mood (teacher, 5 November)
-  }
-
-  function avatarCard() {
-    var u = state.user, cur = (u.avatar || '').split('-');
-    var pick = { pic: cur[0] || 'ember', color: cur[1] || 'raspberry' };
-    var open = false;
-    var head = h('div', { class: 'row between', style: 'flex-wrap:nowrap' });
-    var panel = h('div', { class: 'avpanel', hidden: true });
-    var headAv = h('button', { type: 'button', class: 'av-head', 'aria-label': 'Change your avatar', 'aria-expanded': 'false', 'aria-controls': 'avpanel', onclick: function () { setOpen(!open); } });
-    var toggle = h('button', { type: 'button', class: 'btn ghost small', 'aria-expanded': 'false', 'aria-controls': 'avpanel', onclick: function () { setOpen(!open); } });
-    panel.id = 'avpanel';
-    var msg = h('div');
-    function setOpen(v) {
-      open = v; panel.hidden = !v; toggle.setAttribute('aria-expanded', String(v)); toggle.textContent = 'Change'; toggle.hidden = v; headAv.setAttribute('aria-expanded', String(v));
-      if (v) { var c = u.avatar ? u.avatar.split('-') : []; pick.pic = c[0] || pick.pic; pick.color = c[1] || pick.color; drawPanel(); }
-    }
-    function group(title, pics) {
-      return h('div', { class: 'avgroup' }, h('div', { class: 'label' }, title),
-        h('div', { class: 'avgrid', role: 'radiogroup', 'aria-label': title }, pics.map(function (g) {
-          return h('button', { type: 'button', class: 'avopt', role: 'radio', 'aria-checked': String(g === pick.pic), 'aria-label': UI.AV_NAMES[g], title: UI.AV_NAMES[g], onclick: function () { pick.pic = g; drawPanel(); } }, UI.avatar(g + '-' + pick.color, u.nickname, 50));
-        })));
-    }
-    /** Winter avatars (teacher, 29 November): each one is unlocked by its door in the Advent calendar; the others show locked. */
-    function winterGroup() {
-      var have = u.winter || [];
-      if (!have.length && !state.advent) return null;
-      return h('div', { class: 'avgroup' }, h('div', { class: 'label' }, 'Winter · from the Advent calendar'),
-        h('div', { class: 'avgrid', role: 'radiogroup', 'aria-label': 'Winter' }, UI.AV_WINTER.map(function (g) {
-          var ok = have.indexOf(g) >= 0;
-          return h('button', { type: 'button', class: 'avopt' + (ok ? '' : ' av-locked'), role: 'radio', disabled: ok ? null : 'disabled', 'aria-checked': String(g === pick.pic), 'aria-label': UI.AV_NAMES[g] + (ok ? '' : ' (opens in the Advent calendar)'), title: ok ? UI.AV_NAMES[g] : 'Opens in the Advent calendar', onclick: function () { pick.pic = g; drawPanel(); } }, UI.avatar(g + '-' + pick.color, u.nickname, 50));
-        })));
-    }
-    function drawPanel() {
-      panel.replaceChildren(
-        winterGroup(), group('Latvia', UI.AV_LATVIA), group('People', UI.AV_PEOPLE), group('Characters', UI.AV_FUN), group('Halloween', UI.AV_HALLOWEEN), group('Symbols', UI.AV_GLYPHS.concat(['initial'])),   // Latvia first in November; Halloween stays for those who like it (teacher, 3 November)
-        h('div', { class: 'avgroup' }, h('div', { class: 'label' }, 'Background'),
-          h('div', { class: 'avcolors', role: 'radiogroup', 'aria-label': 'Background colour' }, UI.AV_COLORS.map(function (c) {
-            return h('button', { type: 'button', class: 'avcolor', role: 'radio', 'aria-checked': String(c === pick.color), 'aria-label': UI.AV_NAMES[c], title: UI.AV_NAMES[c], style: 'background:' + UI.AV_COLOR_VALUES[c][0], onclick: function () { pick.color = c; drawPanel(); } });
-          }))),
-        msg, h('div', { class: 'row', style: 'margin-top:14px;justify-content:flex-end' }, h('button', { type: 'button', class: 'btn', onclick: save }, 'Save')));   // Save on the right, under the thumb (teacher, 5 November)
-    }
-    function drawHead() {
-      headAv.replaceChildren(UI.avatar(u.avatar, u.nickname, 56));
-      head.replaceChildren(h('div', { class: 'row', style: 'gap:14px;flex-wrap:nowrap' }, headAv, h('h2', { style: 'margin:0' }, 'Your avatar')), toggle);
-    }
-    function save() {
-      msg.replaceChildren();
-      api('account/profile', { avatar: pick.pic + '-' + pick.color }).then(function (r) {
-        state.user = r.user; u = r.user; renderChrome('#/profile'); drawHead(); setOpen(false); UI.toast('Avatar saved');
-      }).catch(function (e) { msg.replaceChildren(h('div', { class: 'err', role: 'alert' }, e.message)); });
-    }
-    drawHead(); setOpen(false);
-    return h('div', { class: 'card' }, head, panel);
+    return h('section', { class: 'pf-row' }, h('h3', null, 'Mood', h('span', { class: 'muted pf-note' }, ' · others see it on the leaderboard')), row);
   }
 
   /** A cross in the top right corner of a popup: enough to close it (teacher, 5 November). */

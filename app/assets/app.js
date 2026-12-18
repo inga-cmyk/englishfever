@@ -3383,6 +3383,7 @@
       } else {
         var ch = chosenLevels();
         var pts = (state.meta.new_points || []).filter(function (p) { return (p.levels || []).some(function (l) { return ch.indexOf(fullOf(l)) >= 0; }); });
+        if (state.user.admin && R.newSets && R.newSets.length) out.push(newSetsRow(R.newSets));   // only the teacher who adds tasks (18 December)
         var newOnes = skills.filter(function (s) { return isNewTopic(s.id); }).sort(byNewest);
         out.push(row('New', newOnes.map(tile).concat(pts.map(function (p) {
           var all = state.meta.new_points || [];
@@ -3395,6 +3396,26 @@
       body.replaceChildren.apply(body, out.filter(Boolean));
       drawBar();
     }
+    function newSetsRow(sets) {   // "New sets to check" (teacher, 18 December): tap a set = try its tasks as a learner does
+      var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      return h('section', { class: 'rrow nset-row' }, h('h2', null, 'New sets to check'),
+        h('p', { class: 'small muted nset-note' }, 'Only you see this. Tap a set to try its tasks as a learner does. Your answers do not count.'),
+        h('div', { class: 'rslider' }, sets.map(function (x, i) {
+          var sk = skillById(x.skill), d = new Date(x.added * 1000), done = x.tried >= x.n;
+          var b = h('button', { type: 'button', class: 'ttile-btn nset' + (done ? ' done' : ''), 'aria-label': 'Try the new set: ' + (sk ? sk.label : x.skill) + ', ' + String(x.level).slice(0, 2) },
+            h('span', { class: 'ttile' },
+              h('span', { class: 'ttile-art pat' + ((i + 2) % 8) }, h('span', { class: 'ttile-lv' }, String(x.level).slice(0, 2)), h('span', { class: 'ttile-line' }, h('b', null, x.n === 1 ? '1 new task' : x.n + ' new tasks'))),
+              h('span', { class: 'ttile-nm' }, (sk ? sk.label : x.skill).replace(/\s*[(:].*$/, ''),
+                h('span', { class: 'nset-sub' }, (done ? '✓ ' : '') + d.getDate() + ' ' + MON[d.getMonth()] + ' · ' + (done ? 'checked' : x.tried + ' of ' + x.n + ' tried')))));
+          b.addEventListener('click', function () {
+            b.disabled = true;
+            api('session/start', { source: 'new_set', set: x.key }).then(function (r) { R.newSets = null; state.sess = newSess(r.session, r.item); location.hash = '#/session'; })
+              .catch(function (e) { b.disabled = false; UI.toast(e.message || 'Please try again.'); });
+          });
+          return b;
+        })));
+    }
+    if (state.user.admin && !R.newSets) api('teacher/new-sets').then(function (r) { R.newSets = r.sets || []; if (R.newSets.length && !R.query) draw(); }).catch(function () {});
     var lenDrop = h('select', { class: 'ptop-len', 'aria-label': 'Number of questions', title: 'Number of questions', onchange: function (e) { R.length = +e.target.value; } },
       [5, 10, 15, 20].map(function (k) { return h('option', { value: String(k), selected: k === R.length }, String(k)); }));
     var startBtn = h('button', { class: 'btn', type: 'button' }, 'Start', icon('arrow'));

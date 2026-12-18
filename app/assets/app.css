@@ -1689,3 +1689,8 @@ ul.rc-main li::marker { color: var(--good); }
 .study-x:hover, .study-x:focus-visible { color: var(--text); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .study-card { border-color: #968F85; } }
 :root[data-theme="dark"] .study-card { border-color: #968F85; }
+
+/* "New sets to check" on Grammar rules, teacher only (18 December) */
+.nset-note { margin: -4px 0 10px; }
+.nset-sub { display: block; font-weight: 400; font-size: .85em; color: var(--muted); margin-top: 2px; }
+.nset.done .nset-sub { color: var(--good); }

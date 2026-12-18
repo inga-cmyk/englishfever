@@ -171,6 +171,12 @@ try {
                 if (!$ids) throw new ApiError('These tasks are not available any more.', 404);
                 out(Engine::startList((int) $u['id'], $ids, 'reported'));
             }
+            if (($in['source'] ?? '') === 'new_set') {   // "New sets to check" (teacher, 18 December): the tasks of one new set, as a learner sees them
+                Auth::requireAdmin();
+                $set = array_values(array_filter(CustomItems::newSets((int) $u['id']), fn($x) => $x['key'] === (string) ($in['set'] ?? '')))[0] ?? null;
+                if (!$set) throw new ApiError('This set is not available any more.', 404);
+                out(Engine::startList((int) $u['id'], $set['items'], 'new_set'));
+            }
             if (($in['source'] ?? '') === 'fix_now') out(Engine::startFixNow((int) $u['id'], (int) ($in['from'] ?? 0)));
             if (($in['source'] ?? '') === 'skipped') out(Engine::startSkipped((int) $u['id'], (int) ($in['from'] ?? 0)));   // "Back to skipped" after a practice (teacher, 16 December)   // "Let's fix these right away" (teacher, 12 December)
             if (($in['source'] ?? '') === 'history') {   // "Try it" on a skipped task in My earlier practices (teacher, 6 December)
@@ -302,6 +308,10 @@ try {
             header('Content-Disposition: attachment; filename="reported-tasks-' . date('Y-m-d') . '.csv"');
             echo "\xEF\xBB\xBF" . Reports::exportCsv();
             exit;
+
+        case 'teacher/new-sets':   // "New sets to check" on Grammar rules (teacher, 18 December)
+            $u = Auth::requireAdmin();
+            out(['sets' => array_map(fn($x) => array_diff_key($x, ['items' => 1]), CustomItems::newSets((int) $u['id']))]);
 
         case 'teacher/items':
             Auth::requireAdmin();

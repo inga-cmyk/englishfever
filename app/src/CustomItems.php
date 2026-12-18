@@ -46,6 +46,37 @@ final class CustomItems
         return $out;
     }
 
+    /**
+     * "New sets to check" (teacher, 18 December): the prepared files added in the last NEW_SET_DAYS days, one set per file, topic and
+     * level, with how many of its tasks this teacher has answered. The tasks are already live (blind check); the teacher tries them
+     * as a learner does, in free moments. A set is checked when every task has been answered once.
+     */
+    public const NEW_SET_DAYS = 30;
+    public static function newSets(int $uid): array
+    {
+        $sets = [];
+        try { $rows = Db::all("SELECT item_id, skill, level, src_file, created_at FROM custom_items WHERE status = 'approved' AND src_file IS NOT NULL AND created_at >= ? ORDER BY id", [time() - self::NEW_SET_DAYS * 86400]); } catch (Throwable $e) { return []; }
+        foreach ($rows as $r) {
+            if (!Content::item((string) $r['item_id'])) continue;   // hidden (a duplicate, relabelled)
+            $k = $r['src_file'] . '|' . $r['skill'] . '|' . $r['level'];
+            $sets[$k] ??= ['key' => $k, 'file' => $r['src_file'], 'skill' => $r['skill'], 'level' => $r['level'], 'added' => (int) $r['created_at'], 'items' => []];
+            $sets[$k]['items'][] = (string) $r['item_id'];
+            $sets[$k]['added'] = max($sets[$k]['added'], (int) $r['created_at']);
+        }
+        $tried = [];
+        foreach (Db::all('SELECT DISTINCT item_id FROM attempts WHERE user_id = ?', [$uid]) as $a) $tried[preg_replace('/-r\d+$/', '', (string) $a['item_id'])] = true;
+        $out = [];
+        foreach ($sets as $x) {
+            $done = array_values(array_filter($x['items'], fn($id) => isset($tried[preg_replace('/-r\d+$/', '', $id)])));
+            $todo = array_values(array_diff($x['items'], $done));
+            $x['n'] = count($x['items']); $x['tried'] = count($done);
+            $x['items'] = array_merge($todo, $done);   // the ones not tried yet first
+            $out[] = $x;
+        }
+        usort($out, fn($a, $b) => [$b['added'], $a['level']] <=> [$a['added'], $b['level']]);
+        return $out;
+    }
+
     public static function keyOf(array $it): string
     {
         switch ($it['kind']) {

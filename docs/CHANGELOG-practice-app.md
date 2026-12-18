@@ -1,5 +1,6 @@
 # Practice app: what each package contains
 
+- Live: version 2026-12-18 16:27, deployed by the agent on Inga's request (18 Dec, decision card "Jā, ieliec"): Profile redesign: big avatar on top, avatar/background/mood sliders in one card, every choice saves at once (no Save buttons), new "How often will you practise?" dropdown 1-7 days a week (users.goal_days) shown in This week as "Goal: N days a week · N done". Server backup ~/bak1218prof/.
 - Live: version 2026-12-18 16:26, deployed by the agent on Inga's request (18 Dec, "abus"): 80 tasks thin-more-4.csv (batch 3b: narrative, articles, comparison, linkers B1; third conditional, reported questions, contrast/result, unreal time B2.2) imported and approved. Server backup ~/bak1218h/.
 - Live: version 2026-12-18 12:26, deployed by the agent on Inga's request (18 Dec, "ieliec"): 64 tasks thin-more-3.csv (batch 3a, A2-B1 thin topics) imported and approved.
 - Live: version 2026-12-18 11:34, deployed by the agent on Inga's request (18 Dec, "ieliec"): 63 tasks thin-more-2.csv (B2.1 conditionals, reported speech, indirect questions, contrast/purpose, narrative B2.2) imported and approved.

@@ -1,0 +1,111 @@
+[
+ {
+  "id": "qmore1-001",
+  "level": "A2.1",
+  "kind": "match",
+  "instruction_and_task": "Match each question with its answer.",
+  "left": [
+   "How are you?",
+   "How do you do?",
+   "What do you do?",
+   "What are you doing?"
+  ],
+  "right": [
+   "How do you do? Nice to meet you.",
+   "I'm a nurse.",
+   "I'm cooking dinner.",
+   "Fine, thanks. And you?"
+  ]
+ },
+ {
+  "id": "qmore1-002",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "You meet your friend Anna in the street. Choose the best question.",
+  "options": [
+   "Hi Anna! How do you do?",
+   "Hi Anna! How you are?",
+   "Hi Anna! How are you?"
+  ]
+ },
+ {
+  "id": "qmore1-003",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "At a business meeting, a new client says: How do you do? Choose the best answer.",
+  "options": [
+   "How do you do? Nice to meet you.",
+   "I do it every day.",
+   "I'm a manager."
+  ]
+ },
+ {
+  "id": "qmore1-004",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: How ___ (be) your parents? B: They're fine, thanks.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "qmore1-005",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: What ___ your sister ___ (do)? B: She's a doctor.",
+  "note": "the learner types the missing word(s); several gaps: one answer per gap"
+ },
+ {
+  "id": "qmore1-006",
+  "level": "A2.1",
+  "kind": "gap",
+  "instruction_and_task": "A: How ___ you? B: Not bad, thanks.",
+  "word_cards": [
+   "are",
+   "do",
+   "is"
+  ],
+  "note": "the learner drags one card into each gap"
+ },
+ {
+  "id": "qmore1-007",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which question asks about a job?",
+  "options": [
+   "What is she doing?",
+   "What does she do?",
+   "How is she?"
+  ]
+ },
+ {
+  "id": "qmore1-008",
+  "level": "A2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Choose the correct option: A: ___? B: I'm 25.",
+  "options": [
+   "How old you are",
+   "How old are you",
+   "How many years do you have"
+  ]
+ },
+ {
+  "id": "qmore1-009",
+  "level": "A2.1",
+  "kind": "order",
+  "instruction_and_task": "Put the words in order.",
+  "word_cards": [
+   "your",
+   "what",
+   "do",
+   "does",
+   "brother"
+  ],
+  "note": "the learner puts all the cards in order"
+ },
+ {
+  "id": "qmore1-010",
+  "level": "A2.1",
+  "kind": "text",
+  "instruction_and_task": "Make a question with *How*: My grandmother is fine, thanks.",
+  "note": "the learner types a whole sentence"
+ }
+]

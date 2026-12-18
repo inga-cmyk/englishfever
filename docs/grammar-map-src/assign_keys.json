@@ -20170,5 +20170,49 @@
 "cmp_pp_ps | B1.1 | order | Make a question: put the words in order. | have you ever lost your passport on holiday": [
 "pp_ps_now",
 "read"
+],
+"aux_verbs | A2.1 | match | Match each question with its answer. | How are you? = Fine, thanks. And you? ; How do you do? = How do you do? Nice to meet you. ; What do you do? = I'm a nurse. ; What are you doing? = I'm cooking dinner.": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | mcq | You meet your friend Anna in the street. Choose the best question. | Hi Anna! How are you?": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | mcq | At a business meeting, a new client says: How do you do? Choose the best answer. | How do you do? Nice to meet you.": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | gap | A: How ___ (be) your parents? B: They're fine, thanks. | ": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | gap | A: What ___ your sister ___ (do)? B: She's a doctor. | ": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | gap | A: How ___ you? B: Not bad, thanks. | ": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | mcq | Which question asks about a job? | What does she do?": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | mcq | Choose the correct option: A: ___? B: I'm 25. | How old are you": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | order | Put the words in order. | what does your brother do": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | text | Make a question with *How*: My grandmother is fine, thanks. | ": [
+"q_wh",
+"read"
+],
+"aux_verbs | A2.1 | mcq | Choose the correct option: A: How do you do? B: ___ | How do you do? Nice to meet you.": [
+"q_wh",
+"read"
 ]
 }

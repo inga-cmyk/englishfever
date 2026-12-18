@@ -859,6 +859,11 @@
 "round": "r21-1",
 "task": "r21-1-020"
 },
+"0e70d10e577a1716": {
+"gate_key": "aux_verbs | A2.1 | mcq | Which question asks about a job? | What does she do?",
+"round": "qmore1b",
+"task": "qmore1b-007"
+},
 "0e8e0fe4983389cf": {
 "gate_key": "ind_advanced | B2.2 | text | Join the sentences: She didn't know. Who should she ask? | ",
 "round": "r20d",
@@ -2613,6 +2618,11 @@
 "gate_key": "rep_questions | B2.1 | gap | He asked me what time ___ ___. | ",
 "round": "r20-4",
 "task": "r20-4-025"
+},
+"2dcef64c2d3f2ac8": {
+"gate_key": "aux_verbs | A2.1 | mcq | Choose the correct option: A: ___? B: I'm 25. | How old are you",
+"round": "qmore1b",
+"task": "qmore1b-008"
 },
 "2dd2c9a42b27617f": {
 "gate_key": "cond_first | B1.1 | gap | I might get tickets for the concert. ___ I ___ them, I'll take you with me. | ",
@@ -6859,6 +6869,11 @@
 "round": "level-b1-1208",
 "task": "answers added"
 },
+"764db8f1396b1ef8": {
+"gate_key": "aux_verbs | A2.1 | mcq | Choose the correct option: A: How do you do? B: ___ | How do you do? Nice to meet you.",
+"round": "qmore1c",
+"task": "qmore1c-003"
+},
 "764e79b50303a82d": {
 "gate_key": "adv_prep | C1 | gap | Write one word in each gap: We received three offers, none ___ ___ was acceptable. | ",
 "round": "c1-6",
@@ -7684,6 +7699,11 @@
 "round": "r21b-4",
 "task": "r21b-4-038"
 },
+"872b4f268c9b5bfc": {
+"gate_key": "aux_verbs | A2.1 | mcq | You meet your friend Anna in the street. Choose the best question. | Hi Anna! How are you?",
+"round": "qmore1b",
+"task": "qmore1b-002"
+},
 "87537ec90b9f970e": {
 "gate_key": "adv_art_one | B2.2 | gap | It's ___ 8-hour flight, so I've downloaded ___ e-book for the trip. | ",
 "round": "art-fix5",
@@ -8123,6 +8143,11 @@
 "gate_key": "rep_questions | B2.2 | mcq | Which sentence is NOT correct? | She asked me whether or not did I agree.",
 "round": "r20b-3",
 "task": "r20b-3-008"
+},
+"8e58867eacf125f6": {
+"gate_key": "aux_verbs | A2.1 | mcq | At a business meeting, a new client says: How do you do? Choose the best answer. | How do you do? Nice to meet you.",
+"round": "qmore1b",
+"task": "qmore1b-003"
 },
 "8e65aea5b73c3290": {
 "gate_key": "cond_zero | A2.2 | mcq | Which sentence is NOT correct? | If you mix red and white, you gets pink.",
@@ -8893,6 +8918,11 @@
 "gate_key": "articles_b1 | B1.1 | order | Put the words in order. | my grandmother is in hospital again",
 "round": "order-fixes-2026-12-02",
 "task": "answers added"
+},
+"9a67b474f54986cd": {
+"gate_key": "aux_verbs | A2.1 | order | Put the words in order. | what does your brother do",
+"round": "qmore1b",
+"task": "qmore1b-009"
 },
 "9a7b0b5b850a555b": {
 "gate_key": "time_clauses | B1.2 | mcq | Which sentence is NOT correct? | Let's wait here until the rain will stop.",
@@ -10183,6 +10213,11 @@
 "gate_key": "ind_advanced | B2.2 | order | Put the words in order. | it remains unclear how we will pay for the repairs",
 "round": "r20-3",
 "task": "r20-3-053"
+},
+"ae64b76124ad464d": {
+"gate_key": "aux_verbs | A2.1 | gap | A: How ___ (be) your parents? B: They're fine, thanks. | ",
+"round": "qmore1b",
+"task": "qmore1b-004"
 },
 "ae6a9590d9d86c8b": {
 "gate_key": "adv_art_one | B1.2 | mcq | Choose the correct option: They've bought ___ 18th-century farmhouse and want to restore it. | an",
@@ -12049,6 +12084,11 @@
 "round": "c1-12",
 "task": "answers added"
 },
+"cd7a869cd21c75e2": {
+"gate_key": "aux_verbs | A2.1 | match | Match each question with its answer. | How are you? = Fine, thanks. And you? ; How do you do? = How do you do? Nice to meet you. ; What do you do? = I'm a nurse. ; What are you doing? = I'm cooking dinner.",
+"round": "qmore1b",
+"task": "qmore1b-001"
+},
 "cd832c0efd0ab861": {
 "gate_key": "rep_verbs | B2.2 | gap | The minister denied ___ the report before it was published. (see) | ",
 "round": "r20-6",
@@ -12313,6 +12353,11 @@
 "gate_key": "quantity | B1.1 | mcq | Which sentence is NOT correct? | I have many time for hobbies.",
 "round": "r21-2",
 "task": "r21-2-023"
+},
+"d1500039ef5e42d8": {
+"gate_key": "aux_verbs | A2.1 | gap | A: What ___ your sister ___ (do)? B: She's a doctor. | ",
+"round": "qmore1b",
+"task": "qmore1b-005"
 },
 "d15898500d0ad7a4": {
 "gate_key": "ind_advanced | B2.2 | mcq | Which sentence is NOT correct? | We talked about how could we cut costs.",
@@ -13689,6 +13734,11 @@
 "round": "mistake1207",
 "task": "mistake1207-014"
 },
+"e71d86abed575b8a": {
+"gate_key": "aux_verbs | A2.1 | text | Make a question with *How*: My grandmother is fine, thanks. | ",
+"round": "qmore1b",
+"task": "qmore1b-010"
+},
 "e72a9f1a2b963430": {
 "gate_key": "cmp_ppc | B1.1 | mcq | Choose the correct option: You're out of breath. ___? | Have you been running",
 "round": "cmpppc1210b",
@@ -13963,6 +14013,11 @@
 "gate_key": "so_such | B1.2 | gap | Complete with *so* or *such*: I was ___ surprised that I couldn't speak. | ",
 "round": "r22",
 "task": "r22-048"
+},
+"eab404a32125a165": {
+"gate_key": "aux_verbs | A2.1 | gap | A: How ___ you? B: Not bad, thanks. | ",
+"round": "qmore1b",
+"task": "qmore1b-006"
 },
 "eacc894281b0fbb9": {
 "gate_key": "adj_order | B1.1 | mcq | Which sentence is NOT correct? | She wore a cotton white dress.",

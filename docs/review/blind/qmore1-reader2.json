@@ -1,0 +1,12 @@
+[
+{"id":"qmore1-001","answer":"How are you? = Fine, thanks. And you? ; How do you do? = How do you do? Nice to meet you. ; What do you do? = I'm a nurse. ; What are you doing? = I'm cooking dinner.","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-002","answer":"Hi Anna! How are you?","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-003","answer":"How do you do? Nice to meet you.","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"'How do you do?' is formal and now rare; borderline for A2.1 but taught as a set greeting","sense_problem":""},
+{"id":"qmore1-004","answer":"are","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-005","answer":"does / do","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-006","answer":"are","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-007","answer":"What does she do?","other_correct":"","wrong_options_that_fit":"What is she doing? (in real usage 'What's she doing these days?' can ask about a job; weak)","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-008","answer":"How old are you","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-009","answer":"what does your brother do","other_correct":"","wrong_options_that_fit":"","instruction_problem":"","level_problem":"","sense_problem":""},
+{"id":"qmore1-010","answer":"How is your grandmother?","other_correct":"How is she? | How's your grandmother? | How is your grandmother today? | How is his/her grandmother? (pronoun/viewpoint variants)","wrong_options_that_fit":"","instruction_problem":"Open task: accepts many forms and the speaker's viewpoint (my/your/his/her) is unclear","level_problem":"","sense_problem":""}
+]

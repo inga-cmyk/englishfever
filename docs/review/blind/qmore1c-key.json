@@ -1,0 +1,377 @@
+{
+ "qmore1c-001": {
+  "hash": "cd7a869cd21c75e2",
+  "gate_key": "aux_verbs | A2.1 | match | Match each question with its answer. | How are you? = Fine, thanks. And you? ; How do you do? = How do you do? Nice to meet you. ; What do you do? = I'm a nurse. ; What are you doing? = I'm cooking dinner.",
+  "src": "zz-blind-questions-more-1.csv:2",
+  "point": "q_wh",
+  "key": {
+   "kind": "match",
+   "pairs": [
+    [
+     "How are you?",
+     "Fine, thanks. And you?"
+    ],
+    [
+     "How do you do?",
+     "How do you do? Nice to meet you."
+    ],
+    [
+     "What do you do?",
+     "I'm a nurse."
+    ],
+    [
+     "What are you doing?",
+     "I'm cooking dinner."
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3821",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "match",
+   "q": "Match each question with its answer.",
+   "why": "*How are you?*: how someone is. *How do you do?*: a formal hello. *What do you do?*: your job. *What are you doing?*: now.",
+   "why_lv": "*How are you*?: kā klājas. *How do you do*?: oficiāls sveiciens. *What do you do*?: darbs. *What are you doing*?: tagad.",
+   "pairs": [
+    [
+     "How are you?",
+     "Fine, thanks. And you?"
+    ],
+    [
+     "How do you do?",
+     "How do you do? Nice to meet you."
+    ],
+    [
+     "What do you do?",
+     "I'm a nurse."
+    ],
+    [
+     "What are you doing?",
+     "I'm cooking dinner."
+    ]
+   ],
+   "role": "learn",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:2"
+  }
+ },
+ "qmore1c-002": {
+  "hash": "872b4f268c9b5bfc",
+  "gate_key": "aux_verbs | A2.1 | mcq | You meet your friend Anna in the street. Choose the best question. | Hi Anna! How are you?",
+  "src": "zz-blind-questions-more-1.csv:3",
+  "point": "q_wh",
+  "key": {
+   "kind": "mcq",
+   "correct": "Hi Anna! How are you?",
+   "wrong": [
+    "Hi Anna! How do you do?",
+    "Hi Anna! How you are?"
+   ]
+  },
+  "item": {
+   "id": "c-3822",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "You meet your friend Anna in the street. Choose the best question.",
+   "why": "*How are you?* asks how someone is (*Fine, thanks.*). *How do you do?* is only for a formal first meeting, and the answer is *How do you do?* too.",
+   "why_lv": "*How are you?* jautā, kā cilvēkam klājas (*Fine, thanks*.). *How do you do?* saka tikai oficiālā pirmajā tikšanās reizē, un atbilde arī ir *How do you do?*",
+   "correct": "Hi Anna! How are you?",
+   "wrong": [
+    "Hi Anna! How do you do?",
+    "Hi Anna! How you are?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:3"
+  }
+ },
+ "qmore1c-003": {
+  "hash": "764db8f1396b1ef8",
+  "gate_key": "aux_verbs | A2.1 | mcq | Choose the correct option: A: How do you do? B: ___ | How do you do? Nice to meet you.",
+  "src": "zz-blind-questions-more-1.csv:4",
+  "point": null,
+  "key": {
+   "kind": "mcq",
+   "correct": "How do you do? Nice to meet you.",
+   "wrong": [
+    "I'm a manager.",
+    "I do it every day."
+   ]
+  },
+  "item": {
+   "id": "c-3823",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: A: How do you do? B: ___",
+   "why": "*How are you?* asks how someone is (*Fine, thanks.*). *How do you do?* is only for a formal first meeting, and the answer is *How do you do?* too.",
+   "why_lv": "*How are you?* jautā, kā cilvēkam klājas (*Fine, thanks*.). *How do you do?* saka tikai oficiālā pirmajā tikšanās reizē, un atbilde arī ir *How do you do?*",
+   "correct": "How do you do? Nice to meet you.",
+   "wrong": [
+    "I'm a manager.",
+    "I do it every day."
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": null,
+   "src": "zz-blind-questions-more-1.csv:4"
+  }
+ },
+ "qmore1c-004": {
+  "hash": "ae64b76124ad464d",
+  "gate_key": "aux_verbs | A2.1 | gap | A: How ___ (be) your parents? B: They're fine, thanks. | ",
+  "src": "zz-blind-questions-more-1.csv:5",
+  "point": "q_wh",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3824",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "A: How ___ (be) your parents? B: They're fine, thanks.",
+   "why": "*parents* = they, so *How are your parents?*",
+   "why_lv": "*parents = they*, tātad *How are your parents?*",
+   "answers": [
+    [
+     "are"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:5"
+  }
+ },
+ "qmore1c-005": {
+  "hash": "d1500039ef5e42d8",
+  "gate_key": "aux_verbs | A2.1 | gap | A: What ___ your sister ___ (do)? B: She's a doctor. | ",
+  "src": "zz-blind-questions-more-1.csv:6",
+  "point": "q_wh",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "does"
+    ],
+    [
+     "do"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3825",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "gap",
+   "q": "A: What ___ your sister ___ (do)? B: She's a doctor.",
+   "why": "Question word + *do / does* + person + verb: *What does she do?*",
+   "why_lv": "Jautājuma vārds + *do / does* + persona + darbības vārds: *What does she do?*",
+   "answers": [
+    [
+     "does"
+    ],
+    [
+     "do"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:6"
+  }
+ },
+ "qmore1c-006": {
+  "hash": "eab404a32125a165",
+  "gate_key": "aux_verbs | A2.1 | gap | A: How ___ you? B: Not bad, thanks. | ",
+  "src": "zz-blind-questions-more-1.csv:7",
+  "point": "q_wh",
+  "key": {
+   "kind": "gap",
+   "accepted": [
+    [
+     "are"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3826",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "gap",
+   "q": "A: How ___ you? B: Not bad, thanks.",
+   "why": "*How are you?* asks how someone is (*Fine, thanks.*). *How do you do?* is only for a formal first meeting, and the answer is *How do you do?* too.",
+   "why_lv": "*How are you?* jautā, kā cilvēkam klājas (*Fine, thanks*.). *How do you do?* saka tikai oficiālā pirmajā tikšanās reizē, un atbilde arī ir *How do you do?*",
+   "answers": [
+    [
+     "are"
+    ]
+   ],
+   "hints": [],
+   "bank": [
+    "are",
+    "do",
+    "is"
+   ],
+   "role": "check",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:7"
+  }
+ },
+ "qmore1c-007": {
+  "hash": "0e70d10e577a1716",
+  "gate_key": "aux_verbs | A2.1 | mcq | Which question asks about a job? | What does she do?",
+  "src": "zz-blind-questions-more-1.csv:8",
+  "point": "q_wh",
+  "key": {
+   "kind": "mcq",
+   "correct": "What does she do?",
+   "wrong": [
+    "What is she doing?",
+    "How is she?"
+   ]
+  },
+  "item": {
+   "id": "c-3827",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "mcq",
+   "q": "Which question asks about a job?",
+   "why": "*What does she do?* asks about her job. *What is she doing?* asks about now. *How is she?* asks how she feels.",
+   "why_lv": "*What does she do?* jautā par darbu. *What is she doing?* jautā par šo brīdi. *How is she?* jautā, kā viņai klājas.",
+   "correct": "What does she do?",
+   "wrong": [
+    "What is she doing?",
+    "How is she?"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:8"
+  }
+ },
+ "qmore1c-008": {
+  "hash": "2dcef64c2d3f2ac8",
+  "gate_key": "aux_verbs | A2.1 | mcq | Choose the correct option: A: ___? B: I'm 25. | How old are you",
+  "src": "zz-blind-questions-more-1.csv:9",
+  "point": "q_wh",
+  "key": {
+   "kind": "mcq",
+   "correct": "How old are you",
+   "wrong": [
+    "How many years do you have",
+    "How old you are"
+   ]
+  },
+  "item": {
+   "id": "c-3828",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "mcq",
+   "q": "Choose the correct option: A: ___? B: I'm 25.",
+   "why": "Age in English: *How old are you?* *I'm 25.* (not *have*).",
+   "why_lv": "Vecums angliski: *How old are you?* *I'm* 25. Tulkojot burtiski gribas *have*, bet angliski saka ar *be*.",
+   "correct": "How old are you",
+   "wrong": [
+    "How many years do you have",
+    "How old you are"
+   ],
+   "wrong_why": [],
+   "role": "check",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:9"
+  }
+ },
+ "qmore1c-009": {
+  "hash": "9a67b474f54986cd",
+  "gate_key": "aux_verbs | A2.1 | order | Put the words in order. | what does your brother do",
+  "src": "zz-blind-questions-more-1.csv:10",
+  "point": "q_wh",
+  "key": {
+   "kind": "order",
+   "sentence": "what does your brother do",
+   "also": []
+  },
+  "item": {
+   "id": "c-3829",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 2,
+   "kind": "order",
+   "q": "Put the words in order.",
+   "why": "Question word + *do / does* + person + verb: *What does she do?*",
+   "why_lv": "Jautājuma vārds + *do / does* + persona + darbības vārds: *What does she do?*",
+   "sentence": "what does your brother do",
+   "answers": [
+    [
+     "what does your brother do"
+    ]
+   ],
+   "role": "check",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:10"
+  }
+ },
+ "qmore1c-010": {
+  "hash": "e71d86abed575b8a",
+  "gate_key": "aux_verbs | A2.1 | text | Make a question with *How*: My grandmother is fine, thanks. | ",
+  "src": "zz-blind-questions-more-1.csv:11",
+  "point": "q_wh",
+  "key": {
+   "kind": "text",
+   "accepted": [
+    [
+     "How is your grandmother?",
+     "How's your grandmother?",
+     "How is she?",
+     "How's she?",
+     "How is your grandmother today?",
+     "How's your grandmother today?",
+     "Today How's your grandmother?"
+    ]
+   ]
+  },
+  "item": {
+   "id": "c-3830",
+   "skill": "aux_verbs",
+   "level": "A2.1",
+   "bloom": 3,
+   "kind": "text",
+   "q": "Make a question with *How*: My grandmother is fine, thanks.",
+   "why": "*How* + *is* + person: *How is your grandmother?*",
+   "why_lv": "*How + is* + persona: *How is your grandmother?*",
+   "answers": [
+    [
+     "How is your grandmother?",
+     "How's your grandmother?",
+     "How is she?",
+     "How's she?",
+     "How is your grandmother today?",
+     "How's your grandmother today?",
+     "Today How's your grandmother?"
+    ]
+   ],
+   "hints": [],
+   "role": "use",
+   "point": "q_wh",
+   "src": "zz-blind-questions-more-1.csv:11"
+  }
+ }
+}

@@ -4551,9 +4551,9 @@
    ],
    "card": "yes",
    "tasks": {
-    "check": 5,
-    "use": 6,
-    "learn": 1
+    "check": 11,
+    "use": 9,
+    "learn": 2
    },
    "task_levels": [
     "A2.1",

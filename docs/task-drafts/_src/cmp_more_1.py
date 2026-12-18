@@ -20,13 +20,13 @@ HAB = ("*always, usually, every day*: a habit, so the present simple (*he works*
 BOTH = ("This moment: *am / is / are* + *-ing*. A habit or something always true: the present simple.",
         "Šis brīdis: *am / is / are* + *-ing*. Ieradums vai kaut kas, kas ir vienmēr: Present Simple.")
 
-# choose: the situation decides
-mc(T, L, 2, "Choose the correct option: Listen! Someone ___ at the door.", "is knocking", ["knocks", "was knocking"], *NOW)
+# choose: the situation decides; A2.1 recognition takes typical learner errors as wrong options (am wait, waiting without am: teacher, 18 December)
+mc(T, L, 2, "Choose the correct option: Listen! Someone ___ at the door.", "is knocking", ["knocking", "knocks"], *NOW)
 mc(T, L, 2, "Choose the correct option: My dad ___ coffee. He only drinks tea.", "doesn't drink", ["isn't drinking", "didn't drink"],
    "*He only drinks tea*: this is always true about him, so the present simple: *doesn't drink*.",
    "*He only drinks tea*: tas par viņu ir vienmēr, tātad Present Simple: *doesn't drink*.")
 mc(T, L, 2, "Which sentence is correct?", "Sorry, I can't talk now. I'm driving.",
-   ["Sorry, I can't talk now. I drive.", "Sorry, I can't talk now. I usually drive."], *NOW)
+   ["Sorry, I can't talk now. I driving.", "Sorry, I can't talk now. I am drive."], *NOW)
 # answer the situation (a short dialogue)
 mc(T, L, 3, "A: Where's Anna? Choose the best answer for B.", "She's having a shower.",
    ["She has a shower.", "She has a shower every day."],
@@ -35,7 +35,7 @@ mc(T, L, 3, "A: Where's Anna? Choose the best answer for B.", "She's having a sh
 mc(T, L, 3, "Which sentence has a mistake?", "She is working in a bank every day.",
    ["She works in a bank.", "She is working at home today.", "She works every day."], *HAB)
 mc(T, L, 3, "Choose the correct option: (A message from Maria) Hi! I ___ for you at the station. Where are you?", "'m waiting",
-   ["wait", "usually wait"], *NOW)
+   ["am wait", "waiting"], *NOW)
 P("ps_pc")
 
 # typed gaps: one or two forms in a short situation

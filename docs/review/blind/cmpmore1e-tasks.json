@@ -1,0 +1,26 @@
+[
+ {
+  "id": "cmpmore1d-025",
+  "level": "B1.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "I left my umbrella at work two days ago.",
+   "I have lost my glasses, so I can't read this.",
+   "I lost my wallet on the bus yesterday.",
+   "I have lost my keys last night."
+  ]
+ },
+ {
+  "id": "cmpmore1d-042",
+  "level": "B2.1",
+  "kind": "mcq",
+  "instruction_and_task": "Which sentence is NOT correct?",
+  "options": [
+   "She's been running a café since 2019.",
+   "She's had her own business for years.",
+   "She's worked in shops since she left school.",
+   "She's been owning the shop since 2015."
+  ]
+ }
+]

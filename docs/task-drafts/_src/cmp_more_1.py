@@ -99,11 +99,13 @@ NEWS = ("The news first in the present perfect (*I've got a new job!*), then the
 
 mc(T, L, 3, "Choose the correct option: A: I've got a new job! B: Great! When ___ it?", "did you get", ["have you got", "have you gotten"], *NEWS)
 mc(T, L, 3, "A: Have you ever been to Italy? Choose the best answer for B.", "Yes, I went to Rome last summer.",
-   ["Yes, I have been to Rome last summer.", "Yes, I have gone to Rome last summer."], *NEWS)
+   ["Yes, I have been to Rome last summer.", "Yes, I have gone to Rome last summer."],
+   "*Have you ever…?* asks about life up to now. The details (when) are in the past simple: *I went to Rome last summer.*",
+   "*Have you ever…?* jautā par dzīvi līdz šim. Detaļas (kad) ir Past Simple: *I went to Rome last summer.*")
 mc(T, L, 2, "Choose the correct option: (A message from a colleague) Hi! I ___ the report yesterday, so you can check it now.", "finished",
    ["have finished", "have been finishing"], *FIN)
 mc(T, L, 3, "Which sentence is NOT correct?", "I have lost my keys last night.",
-   ["I lost my keys last night.", "I have lost my keys, so I can't get in.", "I lost my keys two days ago."],
+   ["I lost my wallet on the bus yesterday.", "I have lost my glasses, so I can't read this.", "I left my umbrella at work two days ago."],
    "*last night* is a finished time, so not the present perfect: *I lost my keys last night.*",
    "*last night* ir pabeigts laiks, tātad nevis Present Perfect: *I lost my keys last night.*")
 mc(T, L, 2, "Choose the correct option: This is the best cake I ___.", "have ever eaten", ["ever eat", "am ever eating"],
@@ -173,7 +175,9 @@ mc(T, L, 2, "Choose the correct option: I ___ this book for weeks, but I'm only 
 mc(T, L, 3, "A: You two seem to get on really well. Choose the best answer for B: Yes, we ___ each other since university.", "'ve known",
    ["'ve been knowing", "know"], *STATE)
 mc(T, L, 3, "Which sentence is NOT correct?", "She's been owning the shop since 2015.",
-   ["She's owned the shop since 2015.", "She's been running the shop since 2015.", "She's run the shop since 2015."], *STATE)   # blind cmpmore1: been writing three books can be right
+   ["She's had her own business for years.", "She's been running a café since 2019.", "She's worked in shops since she left school."],
+   "*own* is a state verb, so no *-ing*: *She's owned the shop since 2015.* (*run, work* are activities: both forms are fine.)",
+   "*own* ir stāvokļa darbības vārds, tātad bez *-ing*: *She's owned the shop since 2015.* (*run, work* ir darbības: der abas formas.)")   # blind cmpmore1: been writing three books can be right
 mc(T, L, 2, "Choose the correct option: I ___ the whole series twice, so I know exactly how it ends.", "'ve watched",
    ["'ve been watching", "watch"], *ACT)
 P("pp_ppc")

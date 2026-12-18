@@ -3009,6 +3009,11 @@
 "round": "r20d",
 "task": "answers added"
 },
+"3519bdcbf9228a45": {
+"gate_key": "cmp_ppc | B2.1 | mcq | Which sentence is NOT correct? | She's been owning the shop since 2015.",
+"round": "cmpmore1d",
+"task": "cmpmore1d-042"
+},
 "352e81a9de129164": {
 "gate_key": "adj_order | A2.1 | order | Put the words in order. | she has a very good job",
 "round": "r13",
@@ -7763,6 +7768,11 @@
 "gate_key": "more_modals | B1.1 | mcq | Choose the correct option: The main road was closed, but we ___ find another way home. | were able to",
 "round": "r1",
 "task": "r1-089"
+},
+"88b919e28576094b": {
+"gate_key": "cmp_pp_ps | B1.1 | mcq | Which sentence is NOT correct? | I have lost my keys last night.",
+"round": "cmpmore1d",
+"task": "cmpmore1d-025"
 },
 "88da2dd5e5094aa3": {
 "gate_key": "ind_advanced | B2.2 | order | Put the words in order. | she didn't know who to ask",

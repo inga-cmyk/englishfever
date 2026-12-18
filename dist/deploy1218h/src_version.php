@@ -1,2 +1,2 @@
 <?php
-return ['version' => '2026-12-18 16:26'];
+return ['version' => '2026-12-18 16:27'];

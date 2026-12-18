@@ -11204,6 +11204,11 @@
 "round": "r10",
 "task": "r10-049"
 },
+"beb7a9001bc9dada": {
+"gate_key": "cmp_pp_ps | B1.1 | order | Make a question: put the words in order. | have you ever lost your passport on holiday",
+"round": "cmpmore1f",
+"task": "cmpmore1f-039"
+},
 "bec6c787ef1f57c4": {
 "gate_key": "adv_perfect | C1 | text | Report what she said with *deny* and *having*. Her words: 'I didn't read the letter.' | ",
 "round": "c1-12",

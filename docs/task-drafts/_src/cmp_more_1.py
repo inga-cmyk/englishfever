@@ -157,7 +157,7 @@ tx(T, L, 3, "Rewrite in one sentence with *since*: I started learning English in
 tx(T, L, 3, "Make a question with *When*: She has moved to Spain.", "When did she move to Spain?", *FIN)
 P("pp_ps")
 
-od(T, L, 2, "Put the words in order.", "have you ever lost your passport on holiday", *UPTO,
+od(T, L, 2, "Make a question: put the words in order.", "have you ever lost your passport on holiday", *UPTO,
    also=["on holiday have you ever lost your passport"])
 P("pp_ps_now")
 

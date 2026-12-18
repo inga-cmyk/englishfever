@@ -15,3 +15,4 @@ Fixed (text changed, re-read in round cmpmore1c by a fresh reader: no problems):
 Answers added (no new round needed, docs/BLIND-CHECK.md): 044 have tried, 045 has worked / have been working (team), 052 has rained, 053 past simple sent.
 Kept: 002 isn't drinking (only drinks tea = always), 007, 019 (every day = habit), 046 been checking (how many times = number, Murphy 10).
 - Gate fixes after round 1 (example + near-copy gates): 025 and 042 got new right options, re-read in round cmpmore1e: no problems.
+- 039 order gate: instruction now 'Make a question: put the words in order.', re-read in cmpmore1g: matches the key.

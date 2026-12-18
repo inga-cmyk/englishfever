@@ -54,6 +54,7 @@
 "content/drafts/c1-pres-2.csv": "5798c75f9fb35aeae14412e0c4c3d45057ee1b4ce6219928cc108b5845c59f28",
 "content/drafts/c1-subj-1.csv": "0b626d318c2524f5f47ff3d4073802f48e85e0d0e2d8afb3bf3bd7c4d52629be",
 "content/drafts/c1-will-1.csv": "a3823b369b9517bd177c2ddc787ffc223ba321c55e399e201fa39b1027efe9a7",
+"content/drafts/cmp-more-1.csv": "5fce3617e605fe9d4ed208e961d759c4aa84de2b8f60e556e77d064e2147e165",
 "content/drafts/cmp-ppc-1.csv": "d5ca9257a5ae224777cc4c0ae02151f47750655eca630c55bc7f85400208074f",
 "content/drafts/cmp-pres-1.csv": "1a69f11e002f73197d484923286cb477c7c06ca235ff0a47c5ccd34303952c31",
 "content/drafts/compare-past-1.csv": "b8eb15e3aa227a3dc6186b572a6d4822e5e6b2830ef0cbd1fafac19842d61205",
@@ -85,7 +86,7 @@
 "content/drafts/unreal-time-1.csv": "b94d021ab95f3360784173f7c6a23635c313e8d4446ccebbe96e1f7778a63fab",
 "content/drafts/wish-rather-1.csv": "2e60e6ebe615505600ca3d0a5ab491134684c97e21bf6b8d98f16d15bbe6c5fb",
 "content/items.php": "3fc5f36cabb07d9d9bfad913078bc4e90063b005396ca83881fafbce26b01114",
-"content/map.php": "4ee94d4c95aee56cfac707615e9ccdf8eacf47f81c061edb2c736e667c6e4234",
+"content/map.php": "b62b9f486ec9b4d0c1bca689c221e83d5c7d6f0d3f96494f36c15d5989a102e3",
 "content/meta.php": "63bafac5a840aa2b55395e15614a46a980fa15a5b28125727dc3cdfca1730828",
 "content/news.php": "cf0d204195747af3d1c7a426a84f7cde20293ca4d4c99f394431586ecc8ce526",
 "content/relabelled.php": "fde2504d2faaaf47ee88bd896e69f59cd88b7b9c76b4db009fb95b12ca5a4dfe",
@@ -117,7 +118,7 @@
 "src/Usage.php": "a06b379e54966626b12bfdee40ec31722666d5c287cf09b562a863193bbee0db",
 "src/Wp.php": "4d2f0a87e9d087430ea8e7f529bf8a9490e10bf6def2d002273ae4efd3882d03",
 "src/bootstrap.php": "c3cf7b9244a0cbe62a18eb509e6a2a20ea43c453bf45d9ed2ff8d7334e47774f",
-"src/version.php": "aa371ec4853c46caed1f67b9dd16a5b7ff58daa1702c6352a9f70140300052b5",
+"src/version.php": "8db7de393ff19396f67bf6989f2a8d3fe7903d9499535f99c3eb42252c8b69c9",
 "sso.php": "447af20f3614fca3e7da8ae7599e5c36ff100b7ab894f8eec00d943fb4ff2265",
 "sw.js": "53bb4210ed7d5b6808e9e89c5c0a53530c54cdd8e9440b1c58793f86cb54fa34",
 "vendor/.htaccess": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934",
@@ -3681,7 +3682,7 @@
 "vendor/composer/autoload_real.php": "b8be3aee0a9e7f50d153458ee73ce0ea5040ad2f585a1a2c0a514aec1cc3949e",
 "vendor/composer/autoload_static.php": "67492e475497ad6ea83d7bc5e16782c8d4c3c357a025aad235d2c0f0ee081fe0",
 "vendor/composer/installed.json": "29d4d9b2293bf6306c255ebbbaa6122ac74ecd490582692c831eae7a532c81d8",
-"vendor/composer/installed.php": "dfd9db14919e0cfd40ebf1f7604e690d816e171943d2e4d287a1c5135ccdb03f",
+"vendor/composer/installed.php": "0a9b2751c3c28c93f83b82a44dfe4b7141ba6183cdf6b2c7c409fad83c80ff15",
 "vendor/composer/platform_check.php": "4d6b890ba90c7126c20b0afcf72acbdb4bb55808e0f2546059894224d056af39",
 "vendor/guzzlehttp/guzzle/.editorconfig": "73f179057571dc5d36716884316b4312131295959dc4f986e20888ddf36640af",
 "vendor/guzzlehttp/guzzle/.gitattributes": "b4a3eab336fe2c2fbd5f9010606759b9c11aa8ebc259c799d89a4c596d029eb5",
@@ -4295,6 +4296,6 @@
 "vendor/symfony/polyfill-php82/bootstrap.php": "f4a5641764aaa41b558a156a334c49ad6aaf94b15462323dfe64ff461b89516a",
 "vendor/symfony/polyfill-php82/composer.json": "66a184e065d6e5d5f42f5f285f66063806438a88892cf571a86b8318d54bcaf7"
 },
-"version": "2026-12-18 07:37",
+"version": "2026-12-18 08:07",
 "zip": "practice-app-update.zip"
 }

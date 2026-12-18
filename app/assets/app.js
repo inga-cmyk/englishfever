@@ -1279,7 +1279,7 @@
     mins = Math.round(mins / 60);
     var nodes = [h('h2', { style: 'margin:0 0 2px' }, 'This week')];
     var goal = state.user && state.user.goal_days;   // chosen in Profile (teacher, 18 December)
-    if (goal) nodes.push(h('p', { class: 'tw-goal' }, (goal === 7 ? 'Goal: every day' : 'Goal: ' + goal + ' days a week') + ' · ' + Math.min(days, 7) + ' done' + (days >= goal ? ' ✓' : '')));
+    if (goal) nodes.push(h('p', { class: 'tw-goal' }, 'Goal: ' + goalText(goal) + ' · ' + Math.min(days, 7) + ' done' + (days >= goal ? ' ✓' : '')));
     if (days) {
       var top = Math.max.apply(null, wk.map(function (w) { return w.seconds; })) || 1, today = wk[wk.length - 1].day;
       nodes.push(h('p', { class: 'muted tw-sum' }, mins + ' min · ' + xp + ' XP'));
@@ -3718,22 +3718,18 @@
   }
 
   /** How often the learner means to practise (teacher, 18 December): shown again in This week. */
-  var GOALS = [[2, '2 days', 'a week'], [3, '3 days', 'a week'], [5, '5 days', 'a week'], [7, 'Every', 'day']];
+  function goalText(n) { return n === 7 ? 'every day' : n + (n === 1 ? ' day' : ' days') + ' a week'; }
   function goalCard() {
-    var tick = savedTick(), row = h('div', { class: 'pf-goals', role: 'radiogroup', 'aria-label': 'How often will you practise?' });
-    function draw() {
-      row.replaceChildren.apply(row, GOALS.map(function (g) {
-        var on = state.user.goal_days === g[0];
-        return h('button', { type: 'button', class: 'pf-goal', role: 'radio', 'aria-checked': String(on), onclick: function () {
-          var next = on ? null : g[0];
-          state.user.goal_days = next; draw(); track('goal', String(next || 'none'));
-          api('account/profile', { goal_days: next }).then(function (r) { state.user = r.user; tick.ok(); }).catch(function (e) { tick.err(e.message); });
-        } }, h('b', null, g[1]), h('span', null, g[2]));
-      }));
-    }
-    draw();
+    var tick = savedTick();
+    var sel = h('select', { class: 'pf-goal-sel', id: 'pgoal', onchange: function () {
+      var next = sel.value ? +sel.value : null;
+      state.user.goal_days = next; track('goal', String(next || 'none'));
+      api('account/profile', { goal_days: next }).then(function (r) { state.user = r.user; tick.ok(); }).catch(function (e) { tick.err(e.message); });
+    } }, h('option', { value: '', selected: state.user.goal_days ? null : 'selected' }, 'Choose…'),
+      [1, 2, 3, 4, 5, 6, 7].map(function (n) { return h('option', { value: String(n), selected: state.user.goal_days === n ? 'selected' : null }, n === 7 ? '7 days a week (every day)' : goalText(n)); }));
     return h('div', { class: 'card' }, h('div', { class: 'pf-h' }, h('h2', null, 'How often will you practise?'), tick),
-      h('p', { class: 'muted small', style: 'margin:2px 0 12px' }, 'Short and often works best. You will see your goal in This week.'), row);
+      h('p', { class: 'muted small', style: 'margin:2px 0 12px' }, 'Short and often works best. You will see your goal in This week.'),
+      h('label', { for: 'pgoal', class: 'sr' }, 'Days a week'), sel);
   }
 
   /** Avatar, background colour and mood in one card, each a slider like the Grammar rules rows (teacher, 18 December).

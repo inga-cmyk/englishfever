@@ -1714,14 +1714,7 @@ ul.rc-main li::marker { color: var(--good); }
 .pf-look .avcolors { padding: 4px; }
 .pf-moods { gap: 8px; }
 .pf-moods .mood { white-space: nowrap; }
-.pf-goals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-.pf-goal { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 6px; border: 1.5px solid var(--field-line, var(--line)); border-radius: 14px; background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
-.pf-goal b { font-size: 1rem; }
-.pf-goal span { font-size: .82rem; color: var(--muted); }
-.pf-goal:hover { border-color: var(--sel); }
-.pf-goal[aria-checked="true"] { border-color: var(--sel); background: var(--sel); color: #fff; }
-.pf-goal[aria-checked="true"] span { color: rgba(255,255,255,.85); }
-.pf-goal:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.pf-goal-sel { max-width: 320px; }
 .tw-goal { margin: 0 0 6px; font-weight: 600; }
 .pf .grid { grid-template-columns: minmax(0, 1fr); }
 .pf .grid > * { min-width: 0; }

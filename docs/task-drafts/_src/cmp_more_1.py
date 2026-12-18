@@ -38,14 +38,14 @@ mc(T, L, 3, "Choose the correct option: (A message from Maria) Hi! I ___ for you
    ["am wait", "waiting"], *NOW)
 P("ps_pc")
 
-# typed gaps: one or two forms in a short situation
-gp(T, L, 3, "It's eight o'clock. Tom ___ breakfast now. He always ___ at eight. (have / eat)",
+# typed gaps: one or two forms in a short situation; the verb right after its gap, in brackets (teacher, 18 December)
+gp(T, L, 3, "It's eight o'clock. Tom ___ (have) breakfast now. He always ___ (eat) at eight.",
    "is having / eats | 's having / eats", *BOTH)
-gp(T, L, 3, "We usually ___ TV in the evening. (watch)", "watch", *HAB)
-gp(T, L, 3, "Please be quiet. I ___ on the phone. (talk)", "am talking | 'm talking", *NOW)
-gp(T, L, 3, "___ it ___ now? Do I need an umbrella? (rain)", "Is / raining",
+gp(T, L, 3, "We usually ___ (watch) TV in the evening.", "watch", *HAB)
+gp(T, L, 3, "Please be quiet. I ___ (talk) on the phone.", "am talking | 'm talking", *NOW)
+gp(T, L, 3, "___ it ___ (rain) now? Do I need an umbrella?", "Is / raining",
    "*now*: a question about this moment: *Is it raining?*", "*now*: jautājums par šo brīdi: *Is it raining?*")
-gp(T, L, 3, "My sister ___ meat. She's a vegetarian. (not / eat)", "doesn't eat | does not eat",
+gp(T, L, 3, "My sister ___ (not / eat) meat. She's a vegetarian.", "doesn't eat | does not eat",
    "*She's a vegetarian*: always true, so the present simple: *doesn't eat*.",
    "*She's a vegetarian*: tas ir vienmēr, tātad Present Simple: *doesn't eat*.")
 P("ps_pc")

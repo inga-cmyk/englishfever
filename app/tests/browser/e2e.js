@@ -139,7 +139,7 @@ const OUT = __dirname + '/shots/';
   await page.goto(BASE + '/index.html#/home'); await page.waitForSelector('.home-ring'); await page.waitForTimeout(300);
   if (!(await page.locator('.chip-top:has-text("Guest")').count())) errors.push('guest chip (save progress) missing in the top bar');   // the new Home has no guest bar (15 December)
   await noJunk(page,'11-home-active'); await page.screenshot({ path: OUT + '11-home-active.png', fullPage: true });
-  await page.goto(BASE + '/index.html#/leaderboard'); await page.waitForSelector('text=Guests are not ranked'); await noJunk(page,'12-leaderboard'); await page.screenshot({ path: OUT + '12-leaderboard.png', fullPage: true });
+  await page.goto(BASE + '/index.html#/leaderboard'); await page.waitForSelector('text=Guests are not on the wall.'); await noJunk(page,'12-leaderboard'); await page.screenshot({ path: OUT + '12-leaderboard.png', fullPage: true });
   await page.goto(BASE + '/index.html#/profile'); await page.waitForSelector('#pn'); await noJunk(page,'13-profile'); await page.screenshot({ path: OUT + '13-profile.png', fullPage: true });
 
   // mobile

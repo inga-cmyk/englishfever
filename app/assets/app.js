@@ -3714,7 +3714,7 @@
           var tag = period === 'week' ? wallTitle(x.title) : (x.milestone ? h('span', { class: 'aw-b ms' }, x.milestone + '+ days') : null);
           // one title: beside the name when there is room, under it when there is not (teacher, 19 December)
           return h('div', { class: 'lb-row aw-row' + (x.me ? ' me' : '') },
-            h('div', { class: 'aw-who' }, moodAvatar(x), h('div', { class: 'nm' }, h('span', { class: 'lb-text' }, x.nickname), x.me ? h('span', { class: 'pill' }, 'You') : null, tag)),
+            h('div', { class: 'aw-who' }, moodAvatar(x), h('div', { class: 'nm' }, h('span', { class: 'lb-text' }, x.nickname, x.me ? h('span', { class: 'sr' }, ' (you)') : null), tag)),
             h('div', { class: 'aw-when' }, wallAgo(x.ago)));
         })) : h('div', { class: 'card empty' }, h('p', null, 'Nobody has practised yet this week. Be the first!'), h('a', { class: 'btn', href: '#/home' }, 'Practise now'));
         holder.replaceChildren(sum, tabs, mine || '', list,

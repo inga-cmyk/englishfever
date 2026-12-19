@@ -290,11 +290,21 @@ final class Stats
             $e = $eligible[$id] ?? [];
             return ($stored && in_array($stored, $e, true)) ? $stored : ($e[0] ?? 'team_player');
         };
+        // ⚡ most points per minute (10+ minutes) and ⏳ most time, last 7 days: one person each, no numbers shown (teacher, 19 December)
+        $fast = $patient = null;
+        if ($period === 'week' && $ids) {
+            $best = $most = 0;
+            foreach (Db::all('SELECT user_id, SUM(seconds) AS s, SUM(xp) AS x FROM activity WHERE day >= ? AND user_id IN (' . implode(',', array_map('intval', $ids)) . ') GROUP BY user_id', [$from]) as $r) {
+                $sec = (int) $r['s'];
+                if ($sec > $most) { $most = $sec; $patient = (int) $r['user_id']; }
+                if ($sec >= 600 && (int) $r['x'] / $sec > $best) { $best = (int) $r['x'] / $sec; $fast = (int) $r['user_id']; }
+            }
+        }
         $rows = [];
         foreach ($ids as $id) {
             $p = $people[$id];
             $row = ['nickname' => $p['nickname'], 'avatar' => Auth::effectiveAvatar($p['avatar'], $id), 'mood' => Auth::validMood($p['mood'] ?? null), 'me' => $id === $uid, 'ago' => $ago($id)];
-            if ($period === 'week') $row['title'] = $title($id, $p['wall_title'] ?? null);
+            if ($period === 'week') { $row['title'] = $title($id, $p['wall_title'] ?? null); $row['fast'] = $id === $fast; $row['patient'] = $id === $patient; }
             else { $n = count($days[$id]); $row['milestone'] = $n >= 50 ? 50 : ($n >= 25 ? 25 : ($n >= 10 ? 10 : ($n >= 5 ? 5 : 0))); }
             $rows[] = $row;
         }

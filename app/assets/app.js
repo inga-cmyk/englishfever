@@ -3685,6 +3685,15 @@
     var t = WALL_TITLES[k]; if (!t) return null;
     return h('button', { type: 'button', class: 'aw-b ach', 'aria-label': t[0] + ': ' + t[1], onclick: function (e) { e.stopPropagation(); UI.toast(t[2] + ' ' + t[0] + ': ' + t[1]); } }, h('span', { class: 'aw-em', 'aria-hidden': 'true' }, t[2]), t[0]);
   }
+  function wallIcon(sym, text) { return h('button', { type: 'button', class: 'aw-ic', 'aria-label': text, onclick: function (e) { e.stopPropagation(); UI.toast(sym + ' ' + text); } }, sym); }
+  /** Shown once: the ranking became the wall, and the points are still there (teacher, 19 December: the old top learners must not feel left out). */
+  function wallIntro() {
+    try { if (localStorage.getItem('ef-wall-intro')) return null; } catch (e) { return null; }
+    var box = h('div', { class: 'aw-intro', role: 'status' },
+      h('div', { style: 'flex:1' }, h('b', null, 'New: the activity wall'), h('small', null, 'It shows who is practising, not who is first. Your points are safe: see them in your Profile.')),
+      h('button', { type: 'button', class: 'aw-x', 'aria-label': 'Close', onclick: function () { try { localStorage.setItem('ef-wall-intro', '1'); } catch (e) {} box.remove(); } }, '×'));
+    return box;
+  }
   function viewLeaderboard() {
     if (!feat('leaderboard')) { location.hash = '#/home'; return; }
     var period = 'week';
@@ -3714,10 +3723,11 @@
           var tag = period === 'week' ? wallTitle(x.title) : (x.milestone ? h('span', { class: 'aw-b ms' }, x.milestone + '+ days') : null);
           // one title: beside the name when there is room, under it when there is not (teacher, 19 December)
           return h('div', { class: 'lb-row aw-row' + (x.me ? ' me' : '') },
-            h('div', { class: 'aw-who' }, moodAvatar(x), h('div', { class: 'nm' }, h('span', { class: 'lb-text' }, x.nickname, x.me ? h('span', { class: 'sr' }, ' (you)') : null), tag)),
+            h('div', { class: 'aw-who' }, moodAvatar(x), h('div', { class: 'nm' }, h('span', { class: 'lb-text' }, x.nickname, x.me ? h('span', { class: 'sr' }, ' (you)') : null), tag,
+              x.fast ? wallIcon('⚡', 'Supersonic: most points per minute this week') : null, x.patient ? wallIcon('⏳', 'Most patient: most time practising this week') : null)),
             h('div', { class: 'aw-when' }, wallAgo(x.ago)));
         })) : h('div', { class: 'card empty' }, h('p', null, 'Nobody has practised yet this week. Be the first!'), h('a', { class: 'btn', href: '#/home' }, 'Practise now'));
-        holder.replaceChildren(sum, tabs, mine || '', list,
+        holder.replaceChildren(r.guest || staff ? '' : (wallIntro() || ''), sum, tabs, mine || '', list,
           h('p', { class: 'aw-foot' }, period === 'week' ? 'Everyone who did at least one task in the last 7 days. A new title after every practice: tap it to see what it means.' : 'Everyone who has practised here, newest first.'));
       }).catch(fail);
     }
@@ -3736,6 +3746,18 @@
     el.ok = function () { el.replaceChildren(icon('check'), 'Saved'); el.classList.remove('pf-err'); el.classList.add('on'); clearTimeout(t); t = setTimeout(function () { el.classList.remove('on'); }, 1800); };
     el.err = function (m) { el.replaceChildren(m); el.classList.add('on', 'pf-err'); clearTimeout(t); };
     return el;
+  }
+  /** My points (teacher, 19 December): the XP left the wall, so each learner sees their own totals here; only they see them. */
+  function pointsCard() {
+    var body = h('div', { class: 'aw-big' }, loading());
+    api('dashboard').then(function (d) {
+      var t = d.totals || {};
+      body.replaceChildren(
+        h('div', { class: 'aw-stat' }, h('b', null, Number(t.xp || 0).toLocaleString('en-GB')), h('span', null, 'XP points')),
+        h('div', { class: 'aw-stat' }, h('b', null, Number(t.answers || 0).toLocaleString('en-GB')), h('span', null, 'tasks done')),
+        h('div', { class: 'aw-stat' }, h('b', null, UI.fmtDuration(t.seconds || 0)), h('span', null, 'time practised')));
+    }).catch(function () { body.replaceChildren(h('p', { class: 'muted small' }, 'Could not load your points.')); });
+    return h('section', { class: 'card' }, h('h2', null, 'My points'), body, h('p', { class: 'muted small', style: 'margin:8px 0 0' }, 'Only you see these numbers.'));
   }
   function viewProfile() {
     var u = state.user, guest = u.guest;
@@ -3757,6 +3779,7 @@
     var pic = installCard(true); if (pic) cards.push(pic);
     cards.push(nameCard(function () { heroName.textContent = state.user.nickname; }));
     if (!guest && !u.track_time) cards.push(h('div', { class: 'card pad-s' }, h('b', { style: 'color:var(--text)' }, 'Time tracking is off '), '(set on englishfever.com). Your answers are still saved.'));
+    if (!guest) cards.push(pointsCard());
     cards.push(h('a', { class: 'card pad-s hist-link', href: '#/history' }, h('b', null, 'My earlier practices'), h('span', { class: 'muted' }, 'Every question, your answer and the right answer ›')));
     cards.push(h('div', { class: 'card' }, h('h2', null, 'Your data'),
       h('div', { class: 'row' },
@@ -3786,7 +3809,7 @@
     board.addEventListener('change', function () { save({ show_on_board: board.checked }); });
     return h('div', { class: 'card' }, h('div', { class: 'pf-h' }, h('h2', null, guest ? 'Your name' : 'Display name'), tick),
       h('div', { class: 'field', style: (guest || !feat('leaderboard')) ? 'margin-bottom:0' : null }, h('label', { for: 'pn', class: 'sr' }, guest ? 'Your name' : 'Display name'), nick),
-      (guest || !feat('leaderboard')) ? null : h('div', { class: 'field', style: 'margin-bottom:0' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the leaderboard')));
+      (guest || !feat('leaderboard')) ? null : h('div', { class: 'field', style: 'margin-bottom:0' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the activity wall')));
   }
 
   /** How often the learner means to practise (teacher, 18 December): shown again in This week. */
@@ -3898,7 +3921,7 @@
       row.scrollLeft = sc;
     }
     draw();
-    return h('section', { class: 'pf-row' }, h('h3', null, 'Mood', h('span', { class: 'muted pf-note' }, ' · others see it on the leaderboard')), row);
+    return h('section', { class: 'pf-row' }, h('h3', null, 'Mood', h('span', { class: 'muted pf-note' }, ' · others see it on the activity wall')), row);
   }
 
   /** A cross in the top right corner of a popup: enough to close it (teacher, 5 November). */
@@ -3938,7 +3961,7 @@
         e.preventDefault();
         api('account/profile', { nickname: nick.value, show_on_board: board.checked }).then(function (r) { state.user = r.user; go('#/home'); }).catch(function (er) { msg.replaceChildren(h('div', { class: 'err', role: 'alert' }, er.message)); });
       } }, h('div', { class: 'field' }, h('label', { for: 'fn' }, 'Name'), nick, h('p', { class: 'small muted', style: 'margin:6px 0 0' }, 'Only this name is shown to other learners. It is your first name; you can change it to a nickname.')),
-        h('div', { class: 'field' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the leaderboard')), msg,
+        h('div', { class: 'field' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the activity wall')), msg,
         h('button', { class: 'btn block', type: 'submit' }, 'Continue'))));
   }
 

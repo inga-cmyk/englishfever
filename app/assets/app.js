@@ -3719,7 +3719,7 @@
         return h('button', { role: 'tab', 'aria-selected': String(p === period), onclick: function () { period = p; tabs.querySelectorAll('button').forEach(function (b, i) { b.setAttribute('aria-selected', String(['week', 'all'][i] === period)); }); load(); } }, p === 'week' ? 'This week' : 'All time');
       }));
     show(h('div', { class: 'sess', style: 'max-width:760px' }, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Leaderboard'), h('h1', { style: 'margin:0' }, 'Top learners'))),
-      h('div', { class: 'aw-soon', role: 'note' }, '✨ Coming 1 January: the new activity wall'), tabs, holder));
+      h('div', { class: 'aw-soon', role: 'note' }, '✨ Coming soon: the new activity wall'), tabs, holder));
     load();
   }
   // The activity wall (teacher, 19 December): who is still practising, not who is best. No places, no points.

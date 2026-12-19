@@ -1499,6 +1499,24 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); } }
 :root[data-theme="dark"] .home-ring { --ring-fill: #3A2F1C; --ring-gold: #DEC17A; --ring-hl: #F3DFA0; --ring-pink: #E0577F; --ring-sh: rgba(222,193,122,.30); }
 @media (prefers-reduced-motion: reduce) { .home-ring::before { animation: none; } }
+/* 19 December (teacher): the button as a gold coin, after a Latvian gold coin: a polished field, a big rounded arrow pressed into it (matt, grainy), raised gold capitals */
+.home-ring.coin { --c-hi: #FFF6D8; --c-lo: #6B4A10; --cf1: #F2DC9C; --cf2: #DDBA66; --cf3: #C69B45;
+  background: radial-gradient(120% 90% at 30% 18%, #F7E6B0 0%, #E2C072 30%, #B98C34 58%, #7E5A1C 80%, #C99D48 100%); }
+.coin-art { position: absolute; inset: 11px; pointer-events: none; }
+.coin-art svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.coin-art .cf1 { stop-color: var(--cf1); } .coin-art .cf2 { stop-color: var(--cf2); } .coin-art .cf3 { stop-color: var(--cf3); }
+.coin-art .c-hi { flood-color: var(--c-hi); } .coin-art .c-lo { flood-color: var(--c-lo); }
+.home-ring.coin .home-ring-in { position: relative; max-width: 150px; margin: 0 auto; padding-left: 4px; font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 1.12rem; line-height: 1.2;
+  letter-spacing: .14em; text-transform: uppercase; color: transparent; background: linear-gradient(180deg, #FFF4CF 0%, #E9C977 45%, #A9802F 100%); -webkit-background-clip: text; background-clip: text;
+  filter: drop-shadow(0 -0.6px 0 rgba(255,250,228,.95)) drop-shadow(0.8px 1.4px 0.4px rgba(62,38,4,.85)) drop-shadow(0 2px 2px rgba(62,38,4,.35)); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home-ring.coin { --c-hi: #FFE9A8; --c-lo: #1E1404; --cf1: #D9BC72; --cf2: #B48E40; --cf3: #8C6A28;
+  background: radial-gradient(120% 90% at 30% 18%, #C9A658 0%, #9E7A30 30%, #6E5018 58%, #3E2C0C 80%, #7A5A20 100%); }
+  :root:not([data-theme="light"]) .home-ring.coin .home-ring-in { background-image: linear-gradient(180deg, #FFF1C2 0%, #EBCB78 45%, #B48A38 100%);
+  filter: drop-shadow(0 -0.6px 0 rgba(255,240,200,.7)) drop-shadow(0.8px 1.4px 0.4px rgba(0,0,0,.95)) drop-shadow(0 2px 2px rgba(0,0,0,.5)); } }
+:root[data-theme="dark"] .home-ring.coin { --c-hi: #FFE9A8; --c-lo: #1E1404; --cf1: #D9BC72; --cf2: #B48E40; --cf3: #8C6A28;
+  background: radial-gradient(120% 90% at 30% 18%, #C9A658 0%, #9E7A30 30%, #6E5018 58%, #3E2C0C 80%, #7A5A20 100%); }
+:root[data-theme="dark"] .home-ring.coin .home-ring-in { background-image: linear-gradient(180deg, #FFF1C2 0%, #EBCB78 45%, #B48A38 100%);
+  filter: drop-shadow(0 -0.6px 0 rgba(255,240,200,.7)) drop-shadow(0.8px 1.4px 0.4px rgba(0,0,0,.95)) drop-shadow(0 2px 2px rgba(0,0,0,.5)); }
 /* December: the Advent bar at the bottom of Home opens the calendar, as it is, in a sheet */
 .cal-peek { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 56px; padding: 12px 18px; border: 1px solid #C9A85E; position: relative; overflow: hidden;
   border-radius: 18px; background: linear-gradient(135deg, #E9D08E, #DEC17A 60%, #C9A85E); color: #141212; font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; }
@@ -1530,6 +1548,7 @@ select.tw-time { width: auto; font-weight: 700; font-size: 1.1rem; padding: 8px 
   .home-min { padding: 8px 0 16px; }
   .home-hi { margin-bottom: 24px; }
   .home-ring { width: min(200px, 30vh); height: min(200px, 30vh); width: min(200px, 30dvh); height: min(200px, 30dvh); }
+  .home-ring.coin .home-ring-in { font-size: min(1.12rem, 2.7vh); font-size: min(1.12rem, 2.7dvh); max-width: min(150px, 22.5vh); max-width: min(150px, 22.5dvh); }   /* a short screen: the coin is smaller, its words too */
   .home-topic { margin-top: 18px; }
   .home-new .cal-peek { position: fixed; left: 16px; right: 16px; width: auto; bottom: calc(66px + env(safe-area-inset-bottom)); z-index: 25;
     box-shadow: 0 6px 18px rgba(20,18,18,.18); }

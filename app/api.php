@@ -101,7 +101,7 @@ try {
         case 'account/delete':
             $u = Auth::require();
             if (empty($in['confirm'])) throw new ApiError('Please confirm.', 400);
-            foreach (['attempts', 'psessions', 'skill_state', 'activity', 'conditions', 'reports', 'likes'] as $t) Db::q("DELETE FROM $t WHERE user_id = ?", [$u['id']]);
+            foreach (['attempts', 'psessions', 'skill_state', 'activity', 'conditions', 'reports', 'likes', 'badges'] as $t) Db::q("DELETE FROM $t WHERE user_id = ?", [$u['id']]);
             Db::q('DELETE FROM teacher_mine WHERE student_id = ? OR teacher_id = ?', [$u['id'], $u['id']]);
             Db::q('DELETE FROM users WHERE id = ?', [$u['id']]);
             Auth::logout();
@@ -113,6 +113,7 @@ try {
                 'user' => ['nickname' => $u['nickname'], 'provider' => $u['provider'], 'joined' => $u['created_at']],
                 'attempts' => Db::all('SELECT item_id, skill, level, bloom, correct, answer, time_ms, created_at FROM attempts WHERE user_id = ? ORDER BY id', [$u['id']]),
                 'activity' => Db::all('SELECT day, seconds, answers, xp FROM activity WHERE user_id = ? ORDER BY day', [$u['id']]),
+                'badges' => Db::all('SELECT badge, n, first_at FROM badges WHERE user_id = ? ORDER BY first_at', [$u['id']]),
                 'study' => ['status' => (int) $u['research'] === Research::DECLINED ? 'not taking part' : ($u['provider'] === 'guest' ? 'not in the study (guest)' : 'taking part (anonymised; can say no under Your data → Research)')],
             ];
             out($data);
@@ -264,6 +265,10 @@ try {
         case 'history/session':
             $u = Auth::require();
             out(Engine::historySession((int) $u['id'], (int) ($_GET['id'] ?? 0)));
+
+        case 'badges':   // the learner's own badge collection (Profile)
+            $u = Auth::require();
+            out(['badges' => $u['provider'] === 'guest' ? [] : Stats::badges((int) $u['id'])]);
 
         case 'leaderboard':
             $u = Auth::require();

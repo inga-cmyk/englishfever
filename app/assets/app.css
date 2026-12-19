@@ -1778,3 +1778,10 @@ ul.rc-main li::marker { color: var(--good); }
 .aw-intro { display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px; margin-bottom: 14px; border-radius: 14px; border: 1px solid var(--gold); background: var(--surface); color: var(--text); font-size: .92rem; }
 .aw-intro small { display: block; color: var(--text-soft); margin-top: 2px; font-size: .82rem; }
 .aw-x { font: inherit; font-size: 1.3rem; line-height: 1; background: none; border: 0; color: var(--text-soft); cursor: pointer; padding: 0 4px; }
+.bdg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.bdg { position: relative; font: inherit; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 6px; border-radius: 12px; border: 1px solid var(--gold); background: var(--gold-pale); color: var(--text); cursor: pointer; text-align: center; }
+.bdg-em { font-size: 1.6rem; line-height: 1; }
+.bdg-nm { font-size: .74rem; font-weight: 650; line-height: 1.2; }
+.bdg-n { position: absolute; top: 4px; right: 6px; font-size: .7rem; font-weight: 750; color: var(--gold-deep); }
+.bdg.off { background: var(--bg); border-color: var(--line); color: var(--text-soft); }
+.bdg.off .bdg-em { filter: grayscale(1); opacity: .35; }

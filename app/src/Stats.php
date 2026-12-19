@@ -300,6 +300,8 @@ final class Stats
                 if ($sec >= 600 && (int) $r['x'] / $sec > $best) { $best = (int) $r['x'] / $sec; $fast = (int) $r['user_id']; }
             }
         }
+        if ($fast) self::award($fast, 'supersonic');
+        if ($patient) self::award($patient, 'patient');
         $rows = [];
         foreach ($ids as $id) {
             $p = $people[$id];
@@ -340,6 +342,54 @@ final class Stats
             'week_people' => (int) $now['p'], 'week_days' => (int) $now['d'], 'week_up' => (int) $now['d'] > (int) $before['d']];
     }
 
+    /** One more day with this badge: the count grows at most once a day. */
+    public static function award(int $uid, string $badge): void
+    {
+        $today = self::today();
+        $r = Db::one('SELECT last_day FROM badges WHERE user_id = ? AND badge = ?', [$uid, $badge]);
+        if ($r) { if ($r['last_day'] !== $today) Db::q('UPDATE badges SET n = n + 1, last_day = ? WHERE user_id = ? AND badge = ?', [$today, $uid, $badge]); return; }
+        try { Db::insert('badges', ['user_id' => $uid, 'badge' => $badge, 'n' => 1, 'first_at' => time(), 'last_day' => $today]); }
+        catch (PDOException $e) { /* two requests at once: the row is there */ }
+    }
+
+    /** The learner's collection for the Profile (only they see it). */
+    public static function badges(int $uid): array
+    {
+        self::oldBoardMedals();
+        return array_map(fn($r) => ['badge' => $r['badge'], 'n' => (int) $r['n'], 'first_at' => (int) $r['first_at']],
+            Db::all('SELECT badge, n, first_at FROM badges WHERE user_id = ? ORDER BY first_at', [$uid]));
+    }
+
+    /**
+     * Once: the medals of the old XP leaderboard go into the collections (teacher, 19 December: the old top learners keep what they won).
+     * Every calendar week up to the change: places 1-3 by XP (medal_gold/silver/bronze, n = how many weeks); all time: places 1-3 (alltime_*).
+     * The same people as the old board showed: registered learners who were on it.
+     */
+    public static function oldBoardMedals(): void
+    {
+        if (Db::kvGet('old_board_medals') !== null) return;
+        Db::kvSet('old_board_medals', (string) time());
+        $where = "u.show_on_board = 1 AND u.role = 'student' AND u.is_test = 0 AND u.provider <> 'guest' AND u.board_hidden = 0";
+        $weeks = [];
+        foreach (Db::all("SELECT a.user_id, a.day, a.xp FROM activity a JOIN users u ON u.id = a.user_id WHERE $where AND a.xp > 0") as $r) {
+            $w = (new DateTime($r['day'], self::tz()))->modify('monday this week')->format('Y-m-d');
+            $weeks[$w][(int) $r['user_id']] = ($weeks[$w][(int) $r['user_id']] ?? 0) + (int) $r['xp'];
+        }
+        $names = ['gold', 'silver', 'bronze'];
+        $give = function (int $uid, string $badge, string $day) {
+            $r = Db::one('SELECT n FROM badges WHERE user_id = ? AND badge = ?', [$uid, $badge]);
+            if ($r) Db::q('UPDATE badges SET n = n + 1 WHERE user_id = ? AND badge = ?', [$uid, $badge]);
+            else Db::insert('badges', ['user_id' => $uid, 'badge' => $badge, 'n' => 1, 'first_at' => (new DateTime($day, self::tz()))->getTimestamp(), 'last_day' => $day]);
+        };
+        ksort($weeks);
+        foreach ($weeks as $w => $pts) {
+            arsort($pts);
+            foreach (array_slice(array_keys($pts), 0, 3) as $i => $uid) $give($uid, 'medal_' . $names[$i], $w);
+        }
+        $all = Db::all("SELECT u.id, SUM(a.xp) AS x FROM activity a JOIN users u ON u.id = a.user_id WHERE $where GROUP BY u.id HAVING SUM(a.xp) > 0 ORDER BY x DESC LIMIT 3");
+        foreach ($all as $i => $r) $give((int) $r['id'], 'alltime_' . $names[$i], self::today());
+    }
+
     /**
      * After every finished practice the learner gets ONE title for the wall (teacher, 19 December): it may stay the same or change
      * to another title they have earned, so different efforts are noticed over the week.
@@ -348,6 +398,7 @@ final class Stats
     {
         $days = [$uid => array_column(Db::all('SELECT day FROM activity WHERE user_id = ? AND answers > 0 ORDER BY day', [$uid]), 'day')];
         $e = self::wallEligible([$uid], $days, self::dayOffset(-(self::WALL_DAYS - 1)))[$uid] ?? [];
+        foreach ($e ?: ['team_player'] as $b) self::award($uid, $b);   // every title earned goes into the collection
         $cur = Db::val('SELECT wall_title FROM users WHERE id = ?', [$uid]);
         if (!$e) $new = 'team_player';
         elseif (in_array($cur, $e, true) && (count($e) === 1 || random_int(0, 1) === 0)) $new = $cur;

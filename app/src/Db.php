@@ -249,6 +249,15 @@ final class Db
                 k $str NOT NULL PRIMARY KEY,
                 v $txt NULL
             )$tail",
+            // the learner's own badge collection, seen only in their Profile (teacher, 19 December): wall titles, ⚡/⏳, old leaderboard medals
+            "CREATE TABLE IF NOT EXISTS badges (
+                user_id $big NOT NULL,
+                badge $str NOT NULL,
+                n $int NOT NULL DEFAULT 1,
+                first_at $big NOT NULL,
+                last_day $str NOT NULL,
+                PRIMARY KEY (user_id, badge)
+            )$tail",
             "CREATE TABLE IF NOT EXISTS advent_opens (
                 user_id $big NOT NULL,
                 year $int NOT NULL,

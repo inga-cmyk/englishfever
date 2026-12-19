@@ -3747,6 +3747,36 @@
     el.err = function (m) { el.replaceChildren(m); el.classList.add('on', 'pf-err'); clearTimeout(t); };
     return el;
   }
+  /** My badges (teacher, 19 December): each learner fills their own collection; only they see it. Titles from the wall, ⚡ and ⏳,
+   *  and the medals won on the old XP leaderboard (they cannot be won any more, so they show only when owned). */
+  var BADGE_EXTRA = {
+    supersonic: ['Supersonic', 'Most points per minute on the wall.', '⚡'], patient: ['Most patient', 'Most time practising on the wall.', '⏳'],
+    medal_gold: ['Gold medal', '1st place in a week on the old leaderboard.', '🥇', 1], medal_silver: ['Silver medal', '2nd place in a week on the old leaderboard.', '🥈', 1],
+    medal_bronze: ['Bronze medal', '3rd place in a week on the old leaderboard.', '🥉', 1],
+    alltime_gold: ['All-time #1', '1st place of all time on the old leaderboard (December 2026).', '🏆', 1], alltime_silver: ['All-time #2', '2nd place of all time on the old leaderboard (December 2026).', '🏆', 1],
+    alltime_bronze: ['All-time #3', '3rd place of all time on the old leaderboard (December 2026).', '🏆', 1]
+  };
+  function badgesCard() {
+    var body = h('div', { class: 'bdg-grid' }, loading()), head = h('span', { class: 'muted pf-note' });
+    api('badges').then(function (r) {
+      var have = {}; (r.badges || []).forEach(function (b) { have[b.badge] = b; });
+      var all = Object.keys(BADGE_EXTRA).filter(function (k) { return BADGE_EXTRA[k][3]; }).concat(Object.keys(WALL_TITLES), ['supersonic', 'patient']);
+      var info = function (k) { return WALL_TITLES[k] || BADGE_EXTRA[k]; };
+      // shown only when owned: the old medals, Newcomer (first week only) and the seasonal Door opener
+      var once = function (k) { return !!(BADGE_EXTRA[k] && BADGE_EXTRA[k][3]) || k === 'newcomer' || k === 'door_opener'; };
+      var shown = all.filter(function (k) { return have[k] || !once(k); });
+      shown.sort(function (a, b) { return (have[b] ? 1 : 0) - (have[a] ? 1 : 0); });
+      var got = shown.filter(function (k) { return have[k]; }).length, total = shown.length;
+      head.textContent = ' · ' + got + ' of ' + total;
+      body.replaceChildren.apply(body, shown.map(function (k) {
+        var t = info(k), b = have[k];
+        return h('button', { type: 'button', class: 'bdg' + (b ? '' : ' off'), 'aria-label': t[0] + (b ? (b.n > 1 ? ', ' + b.n + ' times' : '') : ', not yet'),
+          onclick: function () { UI.toast(t[2] + ' ' + t[0] + ': ' + t[1] + (b ? (b.n > 1 ? ' You have it ' + b.n + ' times.' : '') : ' Not yet: you can still get it!')); } },
+          h('span', { class: 'bdg-em', 'aria-hidden': 'true' }, t[2]), h('span', { class: 'bdg-nm' }, t[0]), b && b.n > 1 ? h('span', { class: 'bdg-n' }, '×' + b.n) : null);
+      }));
+    }).catch(function () { body.replaceChildren(h('p', { class: 'muted small' }, 'Could not load your badges.')); });
+    return h('section', { class: 'card' }, h('h2', null, 'My badges', head), body, h('p', { class: 'muted small', style: 'margin:8px 0 0' }, 'A new one can come after every practice. Only you see your collection.'));
+  }
   /** My points (teacher, 19 December): the XP left the wall, so each learner sees their own totals here; only they see them. */
   function pointsCard() {
     var body = h('div', { class: 'aw-big' }, loading());
@@ -3779,7 +3809,7 @@
     var pic = installCard(true); if (pic) cards.push(pic);
     cards.push(nameCard(function () { heroName.textContent = state.user.nickname; }));
     if (!guest && !u.track_time) cards.push(h('div', { class: 'card pad-s' }, h('b', { style: 'color:var(--text)' }, 'Time tracking is off '), '(set on englishfever.com). Your answers are still saved.'));
-    if (!guest) cards.push(pointsCard());
+    if (!guest) cards.push(pointsCard(), badgesCard());
     cards.push(h('a', { class: 'card pad-s hist-link', href: '#/history' }, h('b', null, 'My earlier practices'), h('span', { class: 'muted' }, 'Every question, your answer and the right answer ›')));
     cards.push(h('div', { class: 'card' }, h('h2', null, 'Your data'),
       h('div', { class: 'row' },

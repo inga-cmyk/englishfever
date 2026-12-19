@@ -3667,22 +3667,23 @@
   }
 
   // The activity wall (teacher, 19 December): who is still practising, not who is best. No places, no points.
-  // Titles are nouns in plain A2 English; tap one to see what it means. Keys come from Stats::wallTitles.
+  // Titles are nouns in plain A2 English with a friendly emoji, so a beginner sees at once that it is praise (teacher, 19 December);
+  // tap one to see what it means. Keys come from Stats::wallEligible.
   var WALL_TITLES = {
-    habit_hero: ['Habit hero', 'Practised on 6 or 7 of the last 7 days.'], steady: ['Steady learner', 'Practised on 3 or more of the last 7 days.'],
-    helper: ['Task helper', 'Told us about a task with a problem. Thank you!'], comeback: ['Comeback star', 'Came back after a break. Welcome back!'],
-    newcomer: ['Newcomer', 'First week here. Welcome!'], second_chance: ['Second Chance hero', 'Finished a Second Chance practice.'],
-    perfect_ten: ['Perfect ten', '10 right answers in a row.'], fixer: ['Mistake fixer', 'Fixed 3 or more own mistakes this week.'],
-    explorer: ['Explorer', 'Tried a new topic this week.'], rule_reader: ['Rule reader', 'Read a grammar rule and then practised it.'],
-    topic_fan: ['Topic fan', '20 or more tasks in one topic this week.'], morning: ['Morning hero', 'Practised in the morning on 3 or more days.'],
-    afternoon: ['Afternoon star', 'Practised in the afternoon on 3 or more days.'], evening: ['Evening star', 'Practised in the evening on 3 or more days.'],
-    door_opener: ['Door opener', 'Opened an Advent calendar door this week.'], mixer: ['Grammar mixer', 'Practised 3 or more topics this week.'],
-    team_player: ['Team player', 'Practised this week.']
+    habit_hero: ['Habit hero', 'Practised on 6 or 7 of the last 7 days.', '🔥'], steady: ['Steady learner', 'Practised on 3 or more of the last 7 days.', '🌱'],
+    helper: ['Task helper', 'Told us about a task with a problem. Thank you!', '🤝'], comeback: ['Comeback star', 'Came back after a break. Welcome back!', '🌟'],
+    newcomer: ['Newcomer', 'First week here. Welcome!', '👋'], second_chance: ['Second Chance hero', 'Finished a Second Chance practice.', '🔁'],
+    perfect_ten: ['Perfect ten', '10 right answers in a row.', '🎯'], fixer: ['Mistake fixer', 'Fixed 3 or more own mistakes this week.', '🔧'],
+    explorer: ['Explorer', 'Tried a new topic this week.', '🧭'], rule_reader: ['Rule reader', 'Read a grammar rule and then practised it.', '📖'],
+    topic_fan: ['Topic fan', '20 or more tasks in one topic this week.', '💛'], morning: ['Morning hero', 'Practised in the morning on 3 or more days.', '☀️'],
+    afternoon: ['Afternoon star', 'Practised in the afternoon on 3 or more days.', '🌤️'], evening: ['Evening star', 'Practised in the evening on 3 or more days.', '🌙'],
+    door_opener: ['Door opener', 'Opened an Advent calendar door this week.', '🎄'], mixer: ['Grammar mixer', 'Practised 3 or more topics this week.', '🧩'],
+    team_player: ['Team player', 'Practised this week.', '🙌']
   };
   function wallAgo(d) { return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d < 7 ? d + ' days ago' : d < 14 ? '1 week ago' : d < 60 ? Math.floor(d / 7) + ' weeks ago' : Math.floor(d / 30) + ' months ago'; }
   function wallTitle(k) {
     var t = WALL_TITLES[k]; if (!t) return null;
-    return h('button', { type: 'button', class: 'aw-b ach', 'aria-label': t[0] + ': ' + t[1], onclick: function (e) { e.stopPropagation(); UI.toast(t[0] + ': ' + t[1]); } }, t[0]);
+    return h('button', { type: 'button', class: 'aw-b ach', 'aria-label': t[0] + ': ' + t[1], onclick: function (e) { e.stopPropagation(); UI.toast(t[2] + ' ' + t[0] + ': ' + t[1]); } }, h('span', { class: 'aw-em', 'aria-hidden': 'true' }, t[2]), t[0]);
   }
   function viewLeaderboard() {
     if (!feat('leaderboard')) { location.hash = '#/home'; return; }

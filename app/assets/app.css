@@ -1773,3 +1773,4 @@ ul.rc-main li::marker { color: var(--good); }
 .aw-tabs { max-width: 320px; }
 @media (max-width: 640px) { .aw-tabs { max-width: none; } }   /* the switch fills the phone's width (teacher, 19 December) */
 .lb-row.aw-row.me .aw-b, .lb-row.aw-row.me .pill { background: var(--surface); border-color: var(--line); }   /* own row is gold-pale: keep the title and You visible */
+.aw-em { margin-right: 4px; }

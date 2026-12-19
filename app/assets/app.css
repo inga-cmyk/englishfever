@@ -1772,7 +1772,7 @@ ul.rc-main li::marker { color: var(--good); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .aw-b.ach { color: var(--gold); } }
 .aw-tabs { max-width: 320px; }
 @media (max-width: 640px) { .aw-tabs { max-width: none; } }   /* the switch fills the phone's width (teacher, 19 December) */
-.lb-row.aw-row.me .aw-b, .lb-row.aw-row.me .pill { background: var(--surface); border-color: var(--line); }   /* own row is gold-pale: keep the title and You visible */
+.lb-row.me .aw-b, .lb-row.aw-row.me .pill { background: var(--surface); border-color: var(--line); }   /* own row is gold-pale: keep the title and You visible */
 .aw-em { margin-right: 4px; }
 .aw-ic { font: inherit; font-size: .95rem; line-height: 1; background: none; border: 0; padding: 2px; cursor: pointer; }
 .aw-intro { display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px; margin-bottom: 14px; border-radius: 14px; border: 1px solid var(--gold); background: var(--surface); color: var(--text); font-size: .92rem; }
@@ -1795,3 +1795,11 @@ ul.rc-main li::marker { color: var(--good); }
 .bdg.off .bdg-em { filter: grayscale(1); opacity: .35; }
 .aw-soon { display: inline-block; margin: 0 0 14px; padding: 6px 14px; border-radius: 999px; background: var(--gold-pale); color: var(--text); font-weight: 650; font-size: .9rem; }
 @media (prefers-reduced-motion: reduce) { .bdg-in { transition: none; } }
+.lb-who { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; min-width: 0; }   /* old board: title beside the name, under it when there is no room */
+/* old board on a phone: minutes go under the XP, so the title fits beside or under the name */
+@media (max-width: 480px) {
+  .lb-row:not(.aw-row) { grid-template-columns: 36px 1fr auto; column-gap: 10px; row-gap: 0; }
+  .lb-row:not(.aw-row) .lb-rank, .lb-row:not(.aw-row) .lb-name { grid-row: 1 / span 2; }
+  .lb-row:not(.aw-row) .lb-xp { grid-column: 3; grid-row: 1; align-self: end; text-align: right; }
+  .lb-row:not(.aw-row) .lb-min { grid-column: 3; grid-row: 2; align-self: start; }
+}

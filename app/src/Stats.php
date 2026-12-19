@@ -344,10 +344,13 @@ final class Stats
                          FROM activity a JOIN users u ON u.id = a.user_id
                          WHERE $where GROUP BY u.id, u.nickname, u.avatar, u.mood HAVING SUM(a.xp) > 0
                          ORDER BY pts DESC, u.nickname ASC" . ($period === 'week' ? ' LIMIT 50' : ''), $p);   // all time: everyone with at least 1 XP (teacher, 12 December)
+        // titles show on the old board too until the wall starts (teacher, 19 December): the stored one, for those who practised in the last 7 days
+        $recent = [];
+        foreach (Db::all('SELECT a.user_id, u.wall_title FROM activity a JOIN users u ON u.id = a.user_id WHERE a.answers > 0 AND a.day >= ? GROUP BY a.user_id, u.wall_title', [self::dayOffset(-(self::WALL_DAYS - 1))]) as $t) $recent[(int) $t['user_id']] = $t['wall_title'] ?: 'team_player';
         $out = [];
         $me = null;
         foreach ($rows as $i => $r) {
-            $row = ['rank' => $i + 1, 'nickname' => $r['nickname'], 'avatar' => Auth::effectiveAvatar($r['avatar'], (int) $r['id']), 'xp' => (int) $r['pts'], 'minutes' => (int) round($r['secs'] / 60), 'mood' => Auth::validMood($r['mood'] ?? null), 'me' => (int) $r['id'] === $uid];
+            $row = ['title' => $recent[(int) $r['id']] ?? null, 'rank' => $i + 1, 'nickname' => $r['nickname'], 'avatar' => Auth::effectiveAvatar($r['avatar'], (int) $r['id']), 'xp' => (int) $r['pts'], 'minutes' => (int) round($r['secs'] / 60), 'mood' => Auth::validMood($r['mood'] ?? null), 'me' => (int) $r['id'] === $uid];
             if ($row['me']) $me = $row;
             if ($i < 20 || $period !== 'week') $out[] = $row;
         }

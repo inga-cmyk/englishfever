@@ -3682,7 +3682,7 @@
   function wallAgo(d) { return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d < 7 ? d + ' days ago' : d < 14 ? '1 week ago' : d < 60 ? Math.floor(d / 7) + ' weeks ago' : Math.floor(d / 30) + ' months ago'; }
   function wallTitle(k) {
     var t = WALL_TITLES[k]; if (!t) return null;
-    return h('button', { type: 'button', class: 'aw-b ' + (k === 'habit_hero' || k === 'steady' ? 'freq' : 'ach'), 'aria-label': t[0] + ': ' + t[1], onclick: function (e) { e.stopPropagation(); UI.toast(t[0] + ': ' + t[1]); } }, t[0]);
+    return h('button', { type: 'button', class: 'aw-b ach', 'aria-label': t[0] + ': ' + t[1], onclick: function (e) { e.stopPropagation(); UI.toast(t[0] + ': ' + t[1]); } }, t[0]);
   }
   function viewLeaderboard() {
     if (!feat('leaderboard')) { location.hash = '#/home'; return; }
@@ -3720,7 +3720,7 @@
           h('p', { class: 'aw-foot' }, period === 'week' ? 'Everyone who did at least one task in the last 7 days. A new title after every practice: tap it to see what it means.' : 'Everyone who has practised here, newest first.'));
       }).catch(fail);
     }
-    var tabs = h('div', { class: 'tabs', role: 'tablist', style: 'max-width:320px' },
+    var tabs = h('div', { class: 'tabs aw-tabs', role: 'tablist' },
       ['week', 'all'].map(function (p) {
         return h('button', { role: 'tab', 'aria-selected': String(p === period), onclick: function () { period = p; tabs.querySelectorAll('button').forEach(function (b, i) { b.setAttribute('aria-selected', String(['week', 'all'][i] === period)); }); load(); } }, p === 'week' ? 'Last 7 days' : 'All time');
       }));

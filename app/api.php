@@ -41,6 +41,7 @@ try {
                 'privacy_url' => Config::get('privacy_url', '#'),
                 'wp_login_url' => Config::get('wp_login_url', ''),
                 'register_url' => Config::get('register_url', ''),
+                'wall_on' => Stats::wallOn(),   // the activity wall replaces the XP leaderboard on 1 January 2027 (teacher, 19 December)
                 'site_url' => Config::get('site_url', ''),
                 'dashboard_url' => Config::get('dashboard_url', ''),
                 'site_logo' => Config::get('site_logo', ''),   // the main website's logo in the top bar; empty = the WordPress logo file (teacher, 15 December)

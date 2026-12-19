@@ -177,11 +177,11 @@
     if (!state.user) { chrome.replaceChildren(); return; }
     var teacher = state.user.role === 'teacher';
     var items = teacher
-      ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/rules', 'Grammar rules', 'bookopen'], ['#/leaderboard', 'Together', 'trophy'], ['#/profile', 'Profile', 'user']])   // teachers choose topics on Grammar rules like learners (teacher, 16 December); the old picker stays at #/topics
-      : [['#/home', 'Home', 'home'], ['#/rules', 'Rules', 'bookopen'], ['#/practice', 'Progress', 'target'], ['#/leaderboard', 'Together', 'trophy']];   // the profile is the round avatar in the top right corner on every screen; Rules took its tab (teacher, 16 December)
+      ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/rules', 'Grammar rules', 'bookopen'], ['#/leaderboard', state.config.wall_on ? 'Together' : 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']])   // teachers choose topics on Grammar rules like learners (teacher, 16 December); the old picker stays at #/topics
+      : [['#/home', 'Home', 'home'], ['#/rules', 'Rules', 'bookopen'], ['#/practice', 'Progress', 'target'], ['#/leaderboard', state.config.wall_on ? 'Together' : 'Ranking', 'trophy']];   // the profile is the round avatar in the top right corner on every screen; Rules took its tab (teacher, 16 December)
     if (!feat('leaderboard')) items = items.filter(function (i) { return i[0] !== '#/leaderboard'; });
     var nav = h('nav', { class: 'nav', 'aria-label': 'Main' }, items.map(function (i) {
-      return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, { Rules: 'Grammar rules' }[i[1]] || i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
+      return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, { Rules: 'Grammar rules', Ranking: 'Leaderboard' }[i[1]] || i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
     }));
     var tabs = h('nav', { class: 'tabbar', 'aria-label': 'Main' }, items.map(function (i) {
       // icons only, no words under them (teacher, 15 December); the name stays for screen readers
@@ -3666,6 +3666,62 @@
     }).catch(function (e) { UI.toast(e.message); location.hash = '#/history'; });
   }
 
+  /** A medal for the top three: a ribbon and a coin with a rim and the place number; the coin shines now and then. */
+  function medal(rank) {
+    var c = [['#FFF1B8', '#E8C45A', '#A87A18'], ['#FFFFFF', '#C9D0D8', '#7F8995'], ['#FFE0C4', '#CD8A4F', '#7E4720']][rank - 1];
+    var id = 'md' + rank + Math.random().toString(36).slice(2, 7);
+    function S(tag, at, kids) { var e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (var k in at) e.setAttribute(k, at[k]); (kids || []).forEach(function (x) { e.appendChild(x); }); return e; }
+    var t = S('text', { x: 20, y: 35.5, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 800, 'font-family': 'Inter, system-ui, sans-serif', fill: rank === 2 ? '#2b3138' : '#3d2608' }); t.textContent = String(rank);
+    var svg = S('svg', { viewBox: '0 0 40 48', width: 34, height: 41, 'aria-hidden': 'true' }, [
+      S('path', { d: 'M9 0h9l5 14-6 6z', fill: '#1A7F70' }), S('path', { d: 'M31 0h-9l-5 14 6 6z', fill: '#C93A63' }),
+      S('defs', {}, [S('radialGradient', { id: id, cx: '35%', cy: '30%', r: '75%' }, [S('stop', { offset: '0', 'stop-color': c[0] }), S('stop', { offset: '.55', 'stop-color': c[1] }), S('stop', { offset: '1', 'stop-color': c[2] })])]),
+      S('circle', { cx: 20, cy: 31, r: 15, fill: c[2] }), S('circle', { cx: 20, cy: 31, r: 12.5, fill: 'url(#' + id + ')' }),
+      S('circle', { cx: 20, cy: 31, r: 10, fill: 'none', stroke: c[2], 'stroke-opacity': '.45', 'stroke-dasharray': '1.5 1.8' }), t]);
+    return h('span', { class: 'medal m' + rank, title: ['Gold', 'Silver', 'Bronze'][rank - 1] + ' medal' }, svg);
+  }
+  /** The most patient learner of the week: an hourglass whose sand runs for 30 seconds, then it turns over (teacher, 3 November). */
+  function hourglass() {
+    var w = h('span', { class: 'hourglass', title: 'Most patient: most time spent practising this week' });
+    w.appendChild(sv('svg', { viewBox: '0 0 16 20', width: '14', height: '18', 'aria-hidden': 'true' }, [
+      sv('path', { class: 'hg-frame', d: 'M2 1.5h12M2 18.5h12M4 2c0 5 4 5 4 8s-4 3-4 8M12 2c0 5-4 5-4 8s4 3 4 8' }),
+      sv('path', { class: 'hg-top', d: 'M4.6 4h6.8c-.6 2.6-3.4 3.4-3.4 6c0-2.6-2.8-3.4-3.4-6z' }),
+      sv('path', { class: 'hg-bot', d: 'M8 12.2c0 1.6 3.4 2.6 3.6 5.8H4.4C4.6 14.8 8 13.8 8 12.2z' })]));
+    return w;
+  }
+  /** The old XP leaderboard, until the wall starts on 1 January 2027 (teacher, 19 December), with a short note about the change. */
+  function viewOldBoard() {
+    var period = 'week';
+    var holder = h('div');
+    function load() {
+      holder.replaceChildren(loading());
+      api('leaderboard', undefined, { period: period }).then(function (r) {
+        var rows = r.rows;
+        // the top three get shining medals; the one who spent the most time thinking gets a clock badge (teacher, 27 October)
+        var maxMin = rows.reduce(function (m, x) { return Math.max(m, x.minutes || 0); }, 0);
+        // the fastest: most XP per minute, among those with at least 10 minutes (one lucky minute does not count)
+        var fast = rows.filter(function (x) { return x.minutes >= 10; }).sort(function (a, b) { return b.xp / b.minutes - a.xp / a.minutes; })[0];
+        var list = rows.length ? h('div', { class: 'card lb-card', style: 'padding:0' }, rows.map(function (x) {
+          return h('div', { class: 'lb-row' + (x.me ? ' me' : '') }, x.rank <= 3 ? h('div', { class: 'lb-rank' }, medal(x.rank)) : h('div', { class: 'lb-rank' }, String(x.rank)),
+            h('div', { class: 'lb-name' }, moodAvatar(x), h('span', { class: 'lb-text' }, x.nickname), x.me ? h('span', { class: 'pill', style: 'margin-left:8px' }, 'You') : null),
+            h('div', { class: 'small muted num lb-min' }, (maxMin > 0 && x.minutes === maxMin) ? hourglass() : null,
+              (fast && fast === x) ? h('span', { class: 'supersonic', title: 'Supersonic: most XP per minute' }, icon('bolt')) : null, x.minutes + ' min'), h('div', { class: 'lb-xp' }, x.xp + ' XP'));
+        })) : h('div', { class: 'card empty' }, h('p', null, period === 'week' ? 'No points yet this week. Be the first!' : 'No points yet.'), h('a', { class: 'btn', href: '#/practice' }, 'Practise now'));
+        holder.replaceChildren(
+          list,
+          (r.me && r.me.rank > 20) ? h('div', { class: 'card pad-s', style: 'margin-top:12px' }, 'Your rank: ', h('b', { style: 'color:var(--text)' }, '#' + r.me.rank), ' · ' + r.me.xp + ' XP') : null,
+          r.guest ? h('div', { class: 'card pad-s row between', style: 'margin-top:12px' }, h('b', { style: 'color:var(--text)' }, 'Guests are not ranked.'),
+            state.config.register_url ? registerLink('btn small', 'Create account') : null)
+          : ((r.hidden && state.user.role !== 'teacher') ? h('p', { class: 'small muted', style: 'margin-top:12px' }, 'You are hidden from the leaderboard.') : null));
+      }).catch(fail);
+    }
+    var tabs = h('div', { class: 'tabs', role: 'tablist', style: 'max-width:320px' },
+      ['week', 'all'].map(function (p) {
+        return h('button', { role: 'tab', 'aria-selected': String(p === period), onclick: function () { period = p; tabs.querySelectorAll('button').forEach(function (b, i) { b.setAttribute('aria-selected', String(['week', 'all'][i] === period)); }); load(); } }, p === 'week' ? 'This week' : 'All time');
+      }));
+    show(h('div', { class: 'sess', style: 'max-width:760px' }, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Leaderboard'), h('h1', { style: 'margin:0' }, 'Top learners'))),
+      h('div', { class: 'aw-soon', role: 'note' }, '✨ Coming 1 January: the new activity wall'), tabs, holder));
+    load();
+  }
   // The activity wall (teacher, 19 December): who is still practising, not who is best. No places, no points.
   // Titles are nouns in plain A2 English with a friendly emoji, so a beginner sees at once that it is praise (teacher, 19 December);
   // tap one to see what it means. Keys come from Stats::wallEligible.
@@ -3694,8 +3750,18 @@
       h('button', { type: 'button', class: 'aw-x', 'aria-label': 'Close', onclick: function () { try { localStorage.setItem('ef-wall-intro', '1'); } catch (e) {} box.remove(); } }, '×'));
     return box;
   }
+  /** Once: the autumn season awards (teacher, 19 December). */
+  function awardsNote(list) {
+    var own = (list || []).filter(function (k) { return BADGE_EXTRA[k]; });
+    try { if (!own.length || localStorage.getItem('ef-awards-autumn26')) return null; } catch (e) { return null; }
+    var box = h('div', { class: 'aw-intro aw-awards', role: 'status' },
+      h('div', { style: 'flex:1' }, h('b', null, '🎉 Autumn season awards'), h('small', null, 'You got: ' + own.map(function (k) { return BADGE_EXTRA[k][2] + ' ' + BADGE_EXTRA[k][0]; }).join(', ') + '. See them in your Profile.')),
+      h('button', { type: 'button', class: 'aw-x', 'aria-label': 'Close', onclick: function () { try { localStorage.setItem('ef-awards-autumn26', '1'); } catch (e) {} box.remove(); } }, '×'));
+    return box;
+  }
   function viewLeaderboard() {
     if (!feat('leaderboard')) { location.hash = '#/home'; return; }
+    if (!state.config.wall_on) return viewOldBoard();
     var period = 'week';
     var holder = h('div');
     var num = function (n) { return Number(n).toLocaleString('en-GB'); };
@@ -3727,7 +3793,7 @@
               x.fast ? wallIcon('⚡', 'Supersonic: most points per minute this week') : null, x.patient ? wallIcon('⏳', 'Most patient: most time practising this week') : null)),
             h('div', { class: 'aw-when' }, wallAgo(x.ago)));
         })) : h('div', { class: 'card empty' }, h('p', null, 'Nobody has practised yet this week. Be the first!'), h('a', { class: 'btn', href: '#/home' }, 'Practise now'));
-        holder.replaceChildren(r.guest || staff ? '' : (wallIntro() || ''), sum, tabs, mine || '', list,
+        holder.replaceChildren(r.guest || staff ? '' : (awardsNote(r.awards) || ''), r.guest || staff ? '' : (wallIntro() || ''), sum, tabs, mine || '', list,
           h('p', { class: 'aw-foot' }, period === 'week' ? 'Everyone who did at least one task in the last 7 days. A new title after every practice: tap it to see what it means.' : 'Everyone who has practised here, newest first.'));
       }).catch(fail);
     }
@@ -3747,35 +3813,57 @@
     el.err = function (m) { el.replaceChildren(m); el.classList.add('on', 'pf-err'); clearTimeout(t); };
     return el;
   }
-  /** My badges (teacher, 19 December): each learner fills their own collection; only they see it. Titles from the wall, ⚡ and ⏳,
-   *  and the medals won on the old XP leaderboard (they cannot be won any more, so they show only when owned). */
+  /** My badges (teacher, 19 December): each learner fills their own collection; only they see it. Wall titles and ⚡/⏳ grow by weeks:
+   *  1 week bronze, 4 weeks silver, 12 weeks gold (about 3 months: a habit). The autumn 2026 season awards are one-off.
+   *  Tap a badge: it turns over like a card and tells how to earn it. */
   var BADGE_EXTRA = {
-    supersonic: ['Supersonic', 'Most points per minute on the wall.', '⚡'], patient: ['Most patient', 'Most time practising on the wall.', '⏳'],
-    medal_gold: ['Gold medal', '1st place in a week on the old leaderboard.', '🥇', 1], medal_silver: ['Silver medal', '2nd place in a week on the old leaderboard.', '🥈', 1],
-    medal_bronze: ['Bronze medal', '3rd place in a week on the old leaderboard.', '🥉', 1],
-    alltime_gold: ['All-time #1', '1st place of all time on the old leaderboard (December 2026).', '🏆', 1], alltime_silver: ['All-time #2', '2nd place of all time on the old leaderboard (December 2026).', '🏆', 1],
-    alltime_bronze: ['All-time #3', '3rd place of all time on the old leaderboard (December 2026).', '🏆', 1]
+    supersonic: ['Supersonic', 'Most points per minute on the wall in a week.', '⚡'], patient: ['Most patient', 'Most time practising on the wall in a week.', '⏳'],
+    autumn26_gold: ['Autumn 2026 gold', 'Most XP points in the autumn 2026 season.', '🥇', 1], autumn26_silver: ['Autumn 2026 silver', '2nd most XP points in the autumn 2026 season.', '🥈', 1],
+    autumn26_bronze: ['Autumn 2026 bronze', '3rd most XP points in the autumn 2026 season.', '🥉', 1],
+    autumn26_days: ['Most active days', 'Practised on the most days in the autumn 2026 season.', '📅', 1], autumn26_patient: ['Most patient', 'Most time practising in the autumn 2026 season.', '⏳', 1],
+    autumn26_fast: ['Supersonic', 'Most points per minute in the autumn 2026 season.', '⚡', 1], autumn26_fixer: ['Top mistake fixer', 'Fixed the most own mistakes in the autumn 2026 season.', '🔧', 1],
+    autumn26_explorer: ['Top explorer', 'Practised the most topics in the autumn 2026 season.', '🧭', 1], autumn26_sharp: ['Sharpest eye', 'Most right answers (of 200+) in the autumn 2026 season.', '🎯', 1],
+    autumn26_streak: ['Longest streak', 'The most days in a row in the autumn 2026 season.', '🔥', 1], autumn26_advent: ['Advent star', 'Opened the most Advent doors in 2026.', '🎄', 1],
+    autumn26_helper: ['Top helper', 'Told us about the most tasks with a problem in the autumn 2026 season.', '🤝', 1],
+    autumn26_morning: ['Morning hero of the season', 'Practised in the morning on the most days in the autumn 2026 season.', '☀️', 1],
+    autumn26_rising: ['Rising star', 'The most active newcomer of December 2026.', '🌟', 1], autumn26_thanks: ['Thank you!', 'You practised with us in the autumn 2026 season. Thank you!', '🙌', 1]
   };
+  var HOW_TO = {   // the back of the card: how to earn it (plain A2 English)
+    habit_hero: 'Practise on 6 or 7 days in one week.', steady: 'Practise on 3 or more days in one week.', helper: 'Report a task with a problem (the flag under a task).',
+    comeback: 'Come back after a break of 7 days or more.', newcomer: 'Your first week here.', second_chance: 'Finish a Second Chance practice.', perfect_ten: 'Get 10 answers right in a row.',
+    fixer: 'Fix 3 of your own mistakes in one week.', explorer: 'Try a topic you have never practised.', rule_reader: 'Open a grammar rule, then practise it.',
+    topic_fan: 'Do 20 or more tasks in one topic in a week.', morning: 'Practise in the morning (5–12) on 3 days in a week.', afternoon: 'Practise in the afternoon (12–17) on 3 days in a week.',
+    evening: 'Practise in the evening (17–23) on 3 days in a week.', door_opener: 'Open an Advent calendar door (1–24 December).', mixer: 'Practise 3 or more topics in one week.',
+    team_player: 'Do at least one task in a week.', supersonic: 'Get the most points per minute in a week (10+ minutes).', patient: 'Practise the most minutes in a week.'
+  };
+  function badgeTier(n) { return n >= 12 ? ['gold', 'Gold'] : n >= 4 ? ['silver', 'Silver'] : ['bronze', 'Bronze']; }
   function badgesCard() {
     var body = h('div', { class: 'bdg-grid' }, loading()), head = h('span', { class: 'muted pf-note' });
     api('badges').then(function (r) {
       var have = {}; (r.badges || []).forEach(function (b) { have[b.badge] = b; });
-      var all = Object.keys(BADGE_EXTRA).filter(function (k) { return BADGE_EXTRA[k][3]; }).concat(Object.keys(WALL_TITLES), ['supersonic', 'patient']);
       var info = function (k) { return WALL_TITLES[k] || BADGE_EXTRA[k]; };
-      // shown only when owned: the old medals, Newcomer (first week only) and the seasonal Door opener
+      // shown only when owned: the season awards, Newcomer (first week only) and the seasonal Door opener
       var once = function (k) { return !!(BADGE_EXTRA[k] && BADGE_EXTRA[k][3]) || k === 'newcomer' || k === 'door_opener'; };
+      var all = Object.keys(BADGE_EXTRA).filter(function (k) { return BADGE_EXTRA[k][3]; }).concat(Object.keys(WALL_TITLES), ['supersonic', 'patient']);
       var shown = all.filter(function (k) { return have[k] || !once(k); });
       shown.sort(function (a, b) { return (have[b] ? 1 : 0) - (have[a] ? 1 : 0); });
-      var got = shown.filter(function (k) { return have[k]; }).length, total = shown.length;
-      head.textContent = ' · ' + got + ' of ' + total;
+      head.textContent = ' · ' + shown.filter(function (k) { return have[k]; }).length + ' of ' + shown.length;
       body.replaceChildren.apply(body, shown.map(function (k) {
-        var t = info(k), b = have[k];
-        return h('button', { type: 'button', class: 'bdg' + (b ? '' : ' off'), 'aria-label': t[0] + (b ? (b.n > 1 ? ', ' + b.n + ' times' : '') : ', not yet'),
-          onclick: function () { UI.toast(t[2] + ' ' + t[0] + ': ' + t[1] + (b ? (b.n > 1 ? ' You have it ' + b.n + ' times.' : '') : ' Not yet: you can still get it!')); } },
-          h('span', { class: 'bdg-em', 'aria-hidden': 'true' }, t[2]), h('span', { class: 'bdg-nm' }, t[0]), b && b.n > 1 ? h('span', { class: 'bdg-n' }, '×' + b.n) : null);
+        var t = info(k), b = have[k], oneOff = !!(BADGE_EXTRA[k] && BADGE_EXTRA[k][3]);
+        var tier = b && !oneOff ? badgeTier(b.n) : null;
+        var next = !b ? 'Not yet: you can still get it!' : oneOff ? 'Yours since ' + UI.fmtDate(b.first_at) + '.'
+          : b.n >= 12 ? 'Gold · ' + b.n + ' weeks. Wonderful!' : tier[1] + ' · ' + b.n + (b.n === 1 ? ' week' : ' weeks') + '. ' + ((b.n >= 4 ? 12 : 4) - b.n) + ' more to ' + (b.n >= 4 ? 'Gold' : 'Silver') + '.';
+        var card = h('button', { type: 'button', class: 'bdg' + (b ? '' : ' off') + (tier ? ' t-' + tier[0] : '') + (oneOff ? ' t-award' : ''), 'aria-pressed': 'false',
+          'aria-label': t[0] + '. ' + (HOW_TO[k] || t[1]) + ' ' + next, onclick: function () { var f = card.classList.toggle('flip'); card.setAttribute('aria-pressed', String(f)); } },
+          h('span', { class: 'bdg-in' },
+            h('span', { class: 'bdg-face' }, h('span', { class: 'bdg-em', 'aria-hidden': 'true' }, t[2]), h('span', { class: 'bdg-nm' }, t[0]),
+              tier ? h('span', { class: 'bdg-tier' }, tier[1] + (b.n > 1 ? ' ×' + b.n : '')) : null),
+            h('span', { class: 'bdg-back', 'aria-hidden': 'true' }, h('b', null, t[0]), h('span', null, HOW_TO[k] || t[1]), h('small', null, next))));
+        return card;
       }));
     }).catch(function () { body.replaceChildren(h('p', { class: 'muted small' }, 'Could not load your badges.')); });
-    return h('section', { class: 'card' }, h('h2', null, 'My badges', head), body, h('p', { class: 'muted small', style: 'margin:8px 0 0' }, 'A new one can come after every practice. Only you see your collection.'));
+    return h('section', { class: 'card' }, h('h2', null, 'My badges', head), body,
+      h('p', { class: 'muted small', style: 'margin:8px 0 0' }, 'Tap a badge to see how to earn it. 1 week = bronze, 4 weeks = silver, 12 weeks = gold. Only you see your collection.'));
   }
   /** My points (teacher, 19 December): the XP left the wall, so each learner sees their own totals here; only they see them. */
   function pointsCard() {
@@ -3839,7 +3927,7 @@
     board.addEventListener('change', function () { save({ show_on_board: board.checked }); });
     return h('div', { class: 'card' }, h('div', { class: 'pf-h' }, h('h2', null, guest ? 'Your name' : 'Display name'), tick),
       h('div', { class: 'field', style: (guest || !feat('leaderboard')) ? 'margin-bottom:0' : null }, h('label', { for: 'pn', class: 'sr' }, guest ? 'Your name' : 'Display name'), nick),
-      (guest || !feat('leaderboard')) ? null : h('div', { class: 'field', style: 'margin-bottom:0' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the activity wall')));
+      (guest || !feat('leaderboard')) ? null : h('div', { class: 'field', style: 'margin-bottom:0' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, state.config.wall_on ? 'Show me on the activity wall' : 'Show me on the leaderboard')));
   }
 
   /** How often the learner means to practise (teacher, 18 December): shown again in This week. */
@@ -3951,7 +4039,7 @@
       row.scrollLeft = sc;
     }
     draw();
-    return h('section', { class: 'pf-row' }, h('h3', null, 'Mood', h('span', { class: 'muted pf-note' }, ' · others see it on the activity wall')), row);
+    return h('section', { class: 'pf-row' }, h('h3', null, 'Mood', h('span', { class: 'muted pf-note' }, state.config.wall_on ? ' · others see it on the activity wall' : ' · others see it on the leaderboard')), row);
   }
 
   /** A cross in the top right corner of a popup: enough to close it (teacher, 5 November). */
@@ -3991,7 +4079,7 @@
         e.preventDefault();
         api('account/profile', { nickname: nick.value, show_on_board: board.checked }).then(function (r) { state.user = r.user; go('#/home'); }).catch(function (er) { msg.replaceChildren(h('div', { class: 'err', role: 'alert' }, er.message)); });
       } }, h('div', { class: 'field' }, h('label', { for: 'fn' }, 'Name'), nick, h('p', { class: 'small muted', style: 'margin:6px 0 0' }, 'Only this name is shown to other learners. It is your first name; you can change it to a nickname.')),
-        h('div', { class: 'field' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, 'Show me on the activity wall')), msg,
+        h('div', { class: 'field' }, h('label', { style: 'display:flex;gap:10px;align-items:center;font-weight:500' }, board, state.config.wall_on ? 'Show me on the activity wall' : 'Show me on the leaderboard')), msg,
         h('button', { class: 'btn block', type: 'submit' }, 'Continue'))));
   }
 

@@ -266,8 +266,16 @@ final class Stats
      * opening the app, a rule card or the bell alone does not count. Weekly view: everyone with an answer in the last 7 days,
      * newest first, each with at most two titles; all time: everyone who ever answered, with a 5+/10+/25+/50+ days milestone.
      */
+    /** The activity wall starts on 1 January 2027 (teacher, 19 December: say it first, let the autumn season end); until then the old XP board. */
+    public static function wallOn(): bool
+    {
+        return self::today() >= (string) Config::get('wall_from', '2027-01-01');
+    }
+
     public static function leaderboard(int $uid, string $period): array
     {
+        if (!self::wallOn()) return self::oldLeaderboard($uid, $period);
+        self::seasonAwards();
         $where = "u.show_on_board = 1 AND u.role = 'student' AND u.is_test = 0 AND u.provider <> 'guest' AND u.board_hidden = 0" . Research::leaderboardClause();
         $people = [];
         foreach (Db::all("SELECT u.id, u.nickname, u.avatar, u.mood, u.wall_title FROM users u WHERE $where") as $r) $people[(int) $r['id']] = $r;
@@ -313,9 +321,39 @@ final class Stats
         $u = Db::one('SELECT show_on_board, role, provider, wall_title FROM users WHERE id = ?', [$uid]);
         $mine = $inWindow($uid);
         return [
-            'period' => $period, 'rows' => $rows,
+            'mode' => 'wall', 'period' => $period, 'rows' => $rows,
+            'awards' => array_column(Db::all("SELECT badge FROM badges WHERE user_id = ? AND badge LIKE 'autumn26_%'", [$uid]), 'badge'),   // the autumn season awards, for the one-time note
             'me' => ['days7' => $mine, 'title' => ($mine && $period === 'week') ? $title($uid, $u['wall_title'] ?? null) : null, 'total_days' => count($days[$uid] ?? [])],   // the learner's own numbers: only they see them
             'together' => self::together(),
+            'hidden' => $u && (!(int) $u['show_on_board'] || $u['role'] !== 'student'),
+            'guest' => $u && $u['provider'] === 'guest',
+            'week_start' => self::weekStart(),
+        ];
+    }
+
+    /** The old XP leaderboard (places, points, medals): shown until the wall starts. */
+    private static function oldLeaderboard(int $uid, string $period): array
+    {
+        $where = "u.show_on_board = 1 AND u.role = 'student' AND u.is_test = 0 AND u.provider <> 'guest' AND u.board_hidden = 0" . Research::leaderboardClause();
+        $p = [];
+        if ($period === 'week') {
+            $where .= ' AND a.day >= ?';
+            $p[] = self::weekStart();
+        }
+        $rows = Db::all("SELECT u.id, u.nickname, u.avatar, u.mood, SUM(a.xp) AS pts, SUM(a.seconds) AS secs
+                         FROM activity a JOIN users u ON u.id = a.user_id
+                         WHERE $where GROUP BY u.id, u.nickname, u.avatar, u.mood HAVING SUM(a.xp) > 0
+                         ORDER BY pts DESC, u.nickname ASC" . ($period === 'week' ? ' LIMIT 50' : ''), $p);   // all time: everyone with at least 1 XP (teacher, 12 December)
+        $out = [];
+        $me = null;
+        foreach ($rows as $i => $r) {
+            $row = ['rank' => $i + 1, 'nickname' => $r['nickname'], 'avatar' => Auth::effectiveAvatar($r['avatar'], (int) $r['id']), 'xp' => (int) $r['pts'], 'minutes' => (int) round($r['secs'] / 60), 'mood' => Auth::validMood($r['mood'] ?? null), 'me' => (int) $r['id'] === $uid];
+            if ($row['me']) $me = $row;
+            if ($i < 20 || $period !== 'week') $out[] = $row;
+        }
+        $u = Db::one('SELECT show_on_board, role, provider FROM users WHERE id = ?', [$uid]);
+        return [
+            'mode' => 'old', 'period' => $period, 'rows' => $out, 'me' => $me,
             'hidden' => $u && (!(int) $u['show_on_board'] || $u['role'] !== 'student'),
             'guest' => $u && $u['provider'] === 'guest',
             'week_start' => self::weekStart(),
@@ -342,52 +380,86 @@ final class Stats
             'week_people' => (int) $now['p'], 'week_days' => (int) $now['d'], 'week_up' => (int) $now['d'] > (int) $before['d']];
     }
 
-    /** One more day with this badge: the count grows at most once a day. */
+    /** One more week with this badge (teacher, 19 December): the count grows at most once a calendar week, so Steady learner x12 = 12 weeks. */
     public static function award(int $uid, string $badge): void
     {
-        $today = self::today();
+        $week = self::weekStart();
         $r = Db::one('SELECT last_day FROM badges WHERE user_id = ? AND badge = ?', [$uid, $badge]);
-        if ($r) { if ($r['last_day'] !== $today) Db::q('UPDATE badges SET n = n + 1, last_day = ? WHERE user_id = ? AND badge = ?', [$today, $uid, $badge]); return; }
-        try { Db::insert('badges', ['user_id' => $uid, 'badge' => $badge, 'n' => 1, 'first_at' => time(), 'last_day' => $today]); }
+        if ($r) { if ($r['last_day'] < $week) Db::q('UPDATE badges SET n = n + 1, last_day = ? WHERE user_id = ? AND badge = ?', [$week, $uid, $badge]); return; }
+        try { Db::insert('badges', ['user_id' => $uid, 'badge' => $badge, 'n' => 1, 'first_at' => time(), 'last_day' => $week]); }
         catch (PDOException $e) { /* two requests at once: the row is there */ }
     }
 
     /** The learner's collection for the Profile (only they see it). */
     public static function badges(int $uid): array
     {
-        self::oldBoardMedals();
+        if (self::wallOn()) self::seasonAwards();
         return array_map(fn($r) => ['badge' => $r['badge'], 'n' => (int) $r['n'], 'first_at' => (int) $r['first_at']],
             Db::all('SELECT badge, n, first_at FROM badges WHERE user_id = ? ORDER BY first_at', [$uid]));
     }
 
+    public const SEASON_END = '2026-12-31';
+
     /**
-     * Once: the medals of the old XP leaderboard go into the collections (teacher, 19 December: the old top learners keep what they won).
-     * Every calendar week up to the change: places 1-3 by XP (medal_gold/silver/bronze, n = how many weeks); all time: places 1-3 (alltime_*).
-     * The same people as the old board showed: registered learners who were on it.
+     * Once, when the wall starts: the autumn 2026 season awards (teacher, 19 December). The XP top 3 get gold, silver and bronze;
+     * then every category goes to the best learner who has no category award yet, so almost everyone gets one of their own;
+     * everyone else who practised gets "Thank you!". Registered learners only (a guest is not a person we can follow).
      */
-    public static function oldBoardMedals(): void
+    public static function seasonAwards(): void
     {
-        if (Db::kvGet('old_board_medals') !== null) return;
-        Db::kvSet('old_board_medals', (string) time());
-        $where = "u.show_on_board = 1 AND u.role = 'student' AND u.is_test = 0 AND u.provider <> 'guest' AND u.board_hidden = 0";
-        $weeks = [];
-        foreach (Db::all("SELECT a.user_id, a.day, a.xp FROM activity a JOIN users u ON u.id = a.user_id WHERE $where AND a.xp > 0") as $r) {
-            $w = (new DateTime($r['day'], self::tz()))->modify('monday this week')->format('Y-m-d');
-            $weeks[$w][(int) $r['user_id']] = ($weeks[$w][(int) $r['user_id']] ?? 0) + (int) $r['xp'];
+        if (Db::kvGet('season_awards_autumn26') !== null) return;
+        Db::kvSet('season_awards_autumn26', (string) time());
+        $end = self::SEASON_END;
+        $endTs = (new DateTime($end . ' 23:59:59', self::tz()))->getTimestamp();
+        $ppl = [];
+        foreach (Db::all("SELECT id, created_at FROM users WHERE role = 'student' AND is_test = 0 AND provider <> 'guest'") as $u) $ppl[(int) $u['id']] = (int) $u['created_at'];
+        $st = [];   // per learner: xp, secs, days[], ...
+        foreach (Db::all('SELECT user_id, day, seconds, answers, xp FROM activity WHERE day <= ? ORDER BY day', [$end]) as $r) {
+            $id = (int) $r['user_id']; if (!isset($ppl[$id])) continue;
+            $st[$id]['xp'] = ($st[$id]['xp'] ?? 0) + (int) $r['xp'];
+            $st[$id]['secs'] = ($st[$id]['secs'] ?? 0) + (int) $r['seconds'];
+            if ((int) $r['answers'] > 0) $st[$id]['days'][] = $r['day'];
         }
-        $names = ['gold', 'silver', 'bronze'];
-        $give = function (int $uid, string $badge, string $day) {
-            $r = Db::one('SELECT n FROM badges WHERE user_id = ? AND badge = ?', [$uid, $badge]);
-            if ($r) Db::q('UPDATE badges SET n = n + 1 WHERE user_id = ? AND badge = ?', [$uid, $badge]);
-            else Db::insert('badges', ['user_id' => $uid, 'badge' => $badge, 'n' => 1, 'first_at' => (new DateTime($day, self::tz()))->getTimestamp(), 'last_day' => $day]);
-        };
-        ksort($weeks);
-        foreach ($weeks as $w => $pts) {
-            arsort($pts);
-            foreach (array_slice(array_keys($pts), 0, 3) as $i => $uid) $give($uid, 'medal_' . $names[$i], $w);
+        $st = array_filter($st, fn($x) => !empty($x['days']));
+        if (!$st) return;
+        $in = implode(',', array_keys($st));
+        $one = fn(string $sql, array $p = []) => array_column(Db::all($sql, $p), 'v', 'user_id');
+        $ans = []; $right = []; $topics = []; $morning = [];
+        foreach (Db::all("SELECT user_id, COUNT(1) AS n, SUM(correct) AS c, COUNT(DISTINCT skill) AS k FROM attempts WHERE user_id IN ($in) AND created_at <= ? GROUP BY user_id", [$endTs]) as $r) { $ans[(int) $r['user_id']] = (int) $r['n']; $right[(int) $r['user_id']] = (int) $r['c']; $topics[(int) $r['user_id']] = (int) $r['k']; }
+        foreach (Db::all("SELECT user_id, created_at FROM attempts WHERE user_id IN ($in) AND created_at <= ?", [$endTs]) as $r) {
+            $dt = (new DateTime('@' . $r['created_at']))->setTimezone(self::tz()); $hr = (int) $dt->format('G');
+            if ($hr >= 5 && $hr < 12) $morning[(int) $r['user_id']][$dt->format('Y-m-d')] = true;
         }
-        $all = Db::all("SELECT u.id, SUM(a.xp) AS x FROM activity a JOIN users u ON u.id = a.user_id WHERE $where GROUP BY u.id HAVING SUM(a.xp) > 0 ORDER BY x DESC LIMIT 3");
-        foreach ($all as $i => $r) $give((int) $r['id'], 'alltime_' . $names[$i], self::today());
+        $fixed = $one("SELECT user_id, COUNT(1) AS v FROM (SELECT user_id, item_id FROM attempts WHERE user_id IN ($in) AND created_at <= $endTs GROUP BY user_id, item_id
+                       HAVING MIN(CASE WHEN correct = 0 THEN id END) < MAX(CASE WHEN correct = 1 THEN id END)) t GROUP BY user_id");
+        $advent = $one("SELECT user_id, COUNT(1) AS v FROM advent_opens WHERE user_id IN ($in) AND year = 2026 GROUP BY user_id");
+        $helper = $one("SELECT user_id, COUNT(1) AS v FROM reports WHERE user_id IN ($in) AND created_at <= ? GROUP BY user_id", [$endTs]);
+        $streak = function (array $days): int { $best = $run = 0; $prev = null;
+            foreach ($days as $d) { $run = ($prev && (new DateTime($prev))->modify('+1 day')->format('Y-m-d') === $d) ? $run + 1 : 1; $best = max($best, $run); $prev = $d; } return $best; };
+        $score = [
+            'days' => fn($id) => count($st[$id]['days']),
+            'patient' => fn($id) => $st[$id]['secs'],
+            'fast' => fn($id) => $st[$id]['secs'] >= 3600 ? $st[$id]['xp'] / $st[$id]['secs'] : 0,
+            'fixer' => fn($id) => (int) ($fixed[$id] ?? 0),
+            'explorer' => fn($id) => $topics[$id] ?? 0,
+            'sharp' => fn($id) => ($ans[$id] ?? 0) >= 200 ? $right[$id] / $ans[$id] : 0,
+            'streak' => fn($id) => $streak($st[$id]['days']),
+            'advent' => fn($id) => (int) ($advent[$id] ?? 0),
+            'helper' => fn($id) => (int) ($helper[$id] ?? 0),
+            'morning' => fn($id) => count($morning[$id] ?? []),
+            'rising' => fn($id) => ($ppl[$id] >= (new DateTime('2026-12-01', self::tz()))->getTimestamp()) ? count($st[$id]['days']) : 0,
+        ];
+        $give = fn(int $id, string $b) => Db::insert('badges', ['user_id' => $id, 'badge' => 'autumn26_' . $b, 'n' => 1, 'first_at' => time(), 'last_day' => $end]);
+        $ids = array_keys($st);
+        $byXp = $ids; usort($byXp, fn($a, $b) => $st[$b]['xp'] <=> $st[$a]['xp']);
+        $done = [];   // a medal is already that person's own award, so categories go to others
+        foreach (array_slice(array_filter($byXp, fn($id) => $st[$id]['xp'] > 0), 0, 3) as $i => $id) { $give($id, ['gold', 'silver', 'bronze'][$i]); $done[$id] = true; }
+        foreach ($score as $cat => $f) {
+            $best = null; $bv = 0;
+            foreach ($ids as $id) { if (isset($done[$id])) continue; $v = $f($id); if ($v > $bv) { $bv = $v; $best = $id; } }
+            if ($best !== null) { $give($best, $cat); $done[$best] = true; }
+        }
+        foreach ($ids as $id) if (!isset($done[$id])) $give($id, 'thanks');
     }
 
     /**

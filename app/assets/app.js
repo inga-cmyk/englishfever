@@ -3710,15 +3710,14 @@
           h('a', { class: 'btn small', href: '#/home' }, 'Practise now'));
         else if (me.total_days) mine = h('div', { class: 'aw-me' }, UI.avatar(state.user.avatar, state.user.nickname, 32), h('div', { class: 't' }, h('b', null, 'You: ' + me.total_days + (me.total_days === 1 ? ' day' : ' days') + ' of practice'), h('small', null, 'Only you see this number.')));
         var list = r.rows.length ? h('div', { class: 'card lb-card aw-list', style: 'padding:0' }, r.rows.map(function (x) {
-          var tags = period === 'week' ? (x.titles || []).map(wallTitle).filter(Boolean) : (x.milestone ? [h('span', { class: 'aw-b ms' }, x.milestone + '+ days')] : []);
+          var tag = period === 'week' ? wallTitle(x.title) : (x.milestone ? h('span', { class: 'aw-b ms' }, x.milestone + '+ days') : null);
+          // one title: beside the name when there is room, under it when there is not (teacher, 19 December)
           return h('div', { class: 'lb-row aw-row' + (x.me ? ' me' : '') },
-            h('div', { class: 'aw-who' }, moodAvatar(x), h('div', { style: 'min-width:0' },
-              h('div', { class: 'nm' }, h('span', { class: 'lb-text' }, x.nickname), x.me ? h('span', { class: 'pill', style: 'margin-left:8px' }, 'You') : null),
-              tags.length ? h('div', { class: 'aw-badges' }, tags) : null)),
+            h('div', { class: 'aw-who' }, moodAvatar(x), h('div', { class: 'nm' }, h('span', { class: 'lb-text' }, x.nickname), x.me ? h('span', { class: 'pill' }, 'You') : null, tag)),
             h('div', { class: 'aw-when' }, wallAgo(x.ago)));
         })) : h('div', { class: 'card empty' }, h('p', null, 'Nobody has practised yet this week. Be the first!'), h('a', { class: 'btn', href: '#/home' }, 'Practise now'));
         holder.replaceChildren(sum, tabs, mine || '', list,
-          h('p', { class: 'aw-foot' }, period === 'week' ? 'Everyone who did at least one task in the last 7 days. Tap a title to see what it means.' : 'Everyone who has practised here, newest first.'));
+          h('p', { class: 'aw-foot' }, period === 'week' ? 'Everyone who did at least one task in the last 7 days. A new title after every practice: tap it to see what it means.' : 'Everyone who has practised here, newest first.'));
       }).catch(fail);
     }
     var tabs = h('div', { class: 'tabs', role: 'tablist', style: 'max-width:320px' },

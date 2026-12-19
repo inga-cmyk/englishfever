@@ -270,7 +270,7 @@ final class Stats
     {
         $where = "u.show_on_board = 1 AND u.role = 'student' AND u.is_test = 0 AND u.provider <> 'guest' AND u.board_hidden = 0" . Research::leaderboardClause();
         $people = [];
-        foreach (Db::all("SELECT u.id, u.nickname, u.avatar, u.mood FROM users u WHERE $where") as $r) $people[(int) $r['id']] = $r;
+        foreach (Db::all("SELECT u.id, u.nickname, u.avatar, u.mood, u.wall_title FROM users u WHERE $where") as $r) $people[(int) $r['id']] = $r;
         $days = [];   // user => answer days, oldest first
         foreach (Db::all('SELECT user_id, day FROM activity WHERE answers > 0 ORDER BY day') as $r) $days[(int) $r['user_id']][] = $r['day'];
         $last = [];
@@ -285,20 +285,24 @@ final class Stats
         $ids = array_values(array_filter(array_keys($people), fn($id) => $period === 'week' ? $inWindow($id) > 0 : !empty($days[$id])));
         usort($ids, fn($a, $b) => ($last[$b] ?? 0) <=> ($last[$a] ?? 0) ?: strcmp((string) $people[$a]['nickname'], (string) $people[$b]['nickname']));
         if ($period !== 'week') $ids = array_slice($ids, 0, 200);
-        $titles = $period === 'week' ? self::wallTitles(array_values(array_unique(array_merge($ids, [$uid]))), $days, $from) : [];
+        $eligible = $period === 'week' ? self::wallEligible(array_values(array_unique(array_merge($ids, [$uid]))), $days, $from) : [];
+        $title = function (int $id, ?string $stored) use (&$eligible): string {   // the title chosen after the last practice, while it is still true
+            $e = $eligible[$id] ?? [];
+            return ($stored && in_array($stored, $e, true)) ? $stored : ($e[0] ?? 'team_player');
+        };
         $rows = [];
         foreach ($ids as $id) {
             $p = $people[$id];
             $row = ['nickname' => $p['nickname'], 'avatar' => Auth::effectiveAvatar($p['avatar'], $id), 'mood' => Auth::validMood($p['mood'] ?? null), 'me' => $id === $uid, 'ago' => $ago($id)];
-            if ($period === 'week') $row['titles'] = $titles[$id] ?? ['team_player'];
+            if ($period === 'week') $row['title'] = $title($id, $p['wall_title'] ?? null);
             else { $n = count($days[$id]); $row['milestone'] = $n >= 50 ? 50 : ($n >= 25 ? 25 : ($n >= 10 ? 10 : ($n >= 5 ? 5 : 0))); }
             $rows[] = $row;
         }
-        $u = Db::one('SELECT show_on_board, role, provider FROM users WHERE id = ?', [$uid]);
+        $u = Db::one('SELECT show_on_board, role, provider, wall_title FROM users WHERE id = ?', [$uid]);
         $mine = $inWindow($uid);
         return [
             'period' => $period, 'rows' => $rows,
-            'me' => ['days7' => $mine, 'titles' => $mine ? ($titles[$uid] ?? ['team_player']) : [], 'total_days' => count($days[$uid] ?? [])],   // the learner's own numbers: only they see them
+            'me' => ['days7' => $mine, 'title' => ($mine && $period === 'week') ? $title($uid, $u['wall_title'] ?? null) : null, 'total_days' => count($days[$uid] ?? [])],   // the learner's own numbers: only they see them
             'together' => self::together(),
             'hidden' => $u && (!(int) $u['show_on_board'] || $u['role'] !== 'student'),
             'guest' => $u && $u['provider'] === 'guest',
@@ -327,13 +331,29 @@ final class Stats
     }
 
     /**
-     * At most two titles per learner for the last 7 days (teacher, 19 December: every active learner gets recognition, nouns, plain A2 English).
-     * First the rarest achievement, then how often (Habit hero 6-7 days, Steady learner 3-5); no title for few days, but everyone with an answer
-     * has at least "Team player". The texts are in the app (assets/app.js WALL_TITLES).
+     * After every finished practice the learner gets ONE title for the wall (teacher, 19 December): it may stay the same or change
+     * to another title they have earned, so different efforts are noticed over the week.
+     */
+    public static function pickWallTitle(int $uid): string
+    {
+        $days = [$uid => array_column(Db::all('SELECT day FROM activity WHERE user_id = ? AND answers > 0 ORDER BY day', [$uid]), 'day')];
+        $e = self::wallEligible([$uid], $days, self::dayOffset(-(self::WALL_DAYS - 1)))[$uid] ?? [];
+        $cur = Db::val('SELECT wall_title FROM users WHERE id = ?', [$uid]);
+        if (!$e) $new = 'team_player';
+        elseif (in_array($cur, $e, true) && (count($e) === 1 || random_int(0, 1) === 0)) $new = $cur;
+        else { $other = array_values(array_diff($e, [$cur])); $new = $other[random_int(0, count($other) - 1)]; }
+        if ($new !== $cur) Db::update('users', ['wall_title' => $new], 'id = ?', [$uid]);
+        return $new;
+    }
+
+    /**
+     * The titles a learner has earned in the last 7 days, rarest first, then how often (Habit hero 6-7 days, Steady learner 3-5)
+     * (teacher, 19 December: every active learner gets recognition, nouns, plain A2 English). Empty = only "Team player".
+     * The texts are in the app (assets/app.js WALL_TITLES).
      * @param int[] $ids @param array<int,string[]> $days answer days per learner
      * @return array<int,string[]>
      */
-    public static function wallTitles(array $ids, array $days, string $from): array
+    public static function wallEligible(array $ids, array $days, string $from): array
     {
         if (!$ids) return [];
         $fromTs = (new DateTime($from, self::tz()))->getTimestamp();
@@ -386,11 +406,8 @@ final class Stats
             if (isset($advent[$id])) $t[] = 'door_opener';
             if (count($skills) >= 3) $t[] = 'mixer';
             $n = count($win);
-            $freq = $n >= 6 ? 'habit_hero' : ($n >= 3 ? 'steady' : null);
-            $pick = array_slice($t, 0, 1);
-            if ($freq) $pick[] = $freq;
-            elseif (isset($t[1])) $pick[] = $t[1];
-            $out[$id] = $pick ?: ['team_player'];
+            if ($n >= 6) $t[] = 'habit_hero'; elseif ($n >= 3) $t[] = 'steady';
+            $out[$id] = $t;
         }
         return $out;
     }

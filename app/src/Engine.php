@@ -433,6 +433,7 @@ final class Engine
             if (!empty($st['advent_doors'])) $summary['advent_doors'] = $st['advent_doors'];   // doors other practice opened in this session
         }
         self::save($ses);
+        if ($done) self::wallTitle((int) $ses['user_id']);
 
         $res = [
             'correct' => $ok,
@@ -468,6 +469,12 @@ final class Engine
         ];
     }
 
+    /** A new activity-wall title after a finished practice; the wall must never stop an answer from being saved. */
+    private static function wallTitle(int $uid): void
+    {
+        try { Stats::pickWallTitle($uid); } catch (Throwable $e) { error_log('wall title: ' . $e->getMessage()); }
+    }
+
     public static function quit(int $uid, int $sid): array
     {
         $ses = self::load($uid, $sid);
@@ -477,6 +484,7 @@ final class Engine
             $summary = self::buildSummary($ses);
             if ($ses['mode'] === 'placement' && $ses['n'] >= 6) $ses['state']['report'] = $summary;
             self::save($ses);
+            if ((int) $ses['n'] > 0) self::wallTitle($uid);
         }
         return self::buildSummary($ses);
     }

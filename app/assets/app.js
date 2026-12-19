@@ -1092,17 +1092,24 @@
    *  The button chooses: an unfinished practice first; then, once a day, Second Chance when 3 or more mistakes wait;
    *  otherwise the recommended step of My learning path (the server makes every other one a review); without a path, Surprise me.
    *  Everything that was on Home before is on Practice now, as it was. In December an Advent bar opens the whole calendar. */
-  /** The Home button as a gold coin (teacher, 19 December): a big rounded arrow pressed into polished gold, matt and grainy inside. */
-  var COIN_ARROW = '<svg viewBox="0 0 178 178"><defs><linearGradient id="coinF" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" class="cf1"/><stop offset=".55" class="cf2"/><stop offset="1" class="cf3"/></linearGradient>' +
-    '<filter id="coinR" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">' +
-    '<feComponentTransfer in="SourceAlpha" result="m"><feFuncA type="linear" slope="20"/></feComponentTransfer>' +
-    '<feComponentTransfer in="m" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feGaussianBlur in="inv" stdDeviation="1.6" result="ib"/>' +
-    '<feOffset in="ib" dx="-1.4" dy="-2" result="o1"/><feFlood class="c-hi" flood-opacity=".95"/><feComposite in2="o1" operator="in"/><feComposite in2="m" operator="in" result="hi"/>' +
-    '<feOffset in="ib" dx="1.4" dy="2" result="o2"/><feFlood class="c-lo" flood-opacity=".75"/><feComposite in2="o2" operator="in"/><feComposite in2="m" operator="in" result="lo"/>' +
-    '<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .8  0 0 0 -1.1 .75" result="n2"/><feComposite in="n2" in2="m" operator="in" result="grain"/>' +
-    '<feOffset in="m" dy="1.2" result="lp"/><feComposite in="lp" in2="m" operator="out" result="lp2"/><feFlood class="c-hi" flood-opacity=".8"/><feComposite in2="lp2" operator="in" result="lip"/>' +
-    '<feMerge><feMergeNode in="lip"/><feMergeNode in="SourceGraphic"/><feMergeNode in="grain"/><feMergeNode in="hi"/><feMergeNode in="lo"/></feMerge></filter></defs>' +
-    '<path fill="url(#coinF)" filter="url(#coinR)" d="M10 69Q10 55 24 55L52 55Q60 55 60 47L60 22Q60 7 72.8 14.8L164.3 80.7Q178 89 164.3 97.3L72.8 163.2Q60 171 60 156L60 131Q60 123 52 123L24 123Q10 123 10 109Z"/></svg>';
+  /** The Home button as a gold coin (teacher, 19 December): a big rounded arrow on polished gold, matt and grainy, raised gold capitals.
+   *  A new coin on the 1st of every month (teacher): the arrow raised out of the gold, then pressed into it, in turn. More designs will come. */
+  function coinArrow() {
+    var now = new Date(), raised = (now.getFullYear() * 12 + now.getMonth()) % 2 === 0;   // December 2026: pressed in; January 2027: raised
+    var a = raised ? 1.4 : -1.4, b = raised ? 2 : -2;
+    var edge = raised
+      ? '<feGaussianBlur in="m" stdDeviation="2.2" result="sb"/><feOffset in="sb" dx="1.8" dy="2.6" result="so"/><feFlood class="c-cast" flood-opacity=".55"/><feComposite in2="so" operator="in"/><feComposite in2="m" operator="out" result="lip"/>'
+      : '<feOffset in="m" dy="1.2" result="lp"/><feComposite in="lp" in2="m" operator="out" result="lp2"/><feFlood class="c-hi" flood-opacity=".8"/><feComposite in2="lp2" operator="in" result="lip"/>';
+    return { raised: raised, svg: '<svg viewBox="0 0 178 178"><defs><linearGradient id="coinF" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" class="cf1"/><stop offset=".55" class="cf2"/><stop offset="1" class="cf3"/></linearGradient>' +
+      '<filter id="coinR" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">' +
+      '<feComponentTransfer in="SourceAlpha" result="m"><feFuncA type="linear" slope="20"/></feComponentTransfer>' +
+      '<feComponentTransfer in="m" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feGaussianBlur in="inv" stdDeviation="1.6" result="ib"/>' +
+      '<feOffset in="ib" dx="' + a + '" dy="' + b + '" result="o1"/><feFlood class="c-hi" flood-opacity=".95"/><feComposite in2="o1" operator="in"/><feComposite in2="m" operator="in" result="hi"/>' +
+      '<feOffset in="ib" dx="' + (-a) + '" dy="' + (-b) + '" result="o2"/><feFlood class="c-lo" flood-opacity=".75"/><feComposite in2="o2" operator="in"/><feComposite in2="m" operator="in" result="lo"/>' +
+      '<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .8  0 0 0 -1.1 .75" result="n2"/><feComposite in="n2" in2="m" operator="in" result="grain"/>' +
+      edge + '<feMerge><feMergeNode in="lip"/><feMergeNode in="SourceGraphic"/><feMergeNode in="grain"/><feMergeNode in="hi"/><feMergeNode in="lo"/></feMerge></filter></defs>' +
+      '<path fill="url(#coinF)" filter="url(#coinR)" d="M10 69Q10 55 24 55L52 55Q60 55 60 47L60 22Q60 7 72.8 14.8L164.3 80.7Q178 89 164.3 97.3L72.8 163.2Q60 171 60 156L60 131Q60 123 52 123L24 123Q10 123 10 109Z"/></svg>' };
+  }
 
   function homeMain(d, resume, adv) {
     var name = state.user.nickname, wl = state.welcome;
@@ -1111,8 +1118,8 @@
     var firstVisit = !resume && !(d.totals && d.totals.answers > 0);
     if (firstVisit && !wl) greet = 'Welcome, ' + name;   // nothing answered yet (teacher, 15 December): a calm Home, the level and the test after Start practice
     var label = h('span', null, resume ? 'Continue' : (firstVisit ? 'Start practice' : 'Keep going'));
-    var coin = document.createElement('span'); coin.className = 'coin-art'; coin.setAttribute('aria-hidden', 'true'); coin.innerHTML = COIN_ARROW;
-    var ring = h('button', { type: 'button', class: 'home-ring coin' }, coin, h('span', { class: 'home-ring-in' }, label));   // a gold coin: polished field, the arrow pressed into it, raised capitals (teacher, 19 December)
+    var ca = coinArrow(), coin = document.createElement('span'); coin.className = 'coin-art'; coin.setAttribute('aria-hidden', 'true'); coin.innerHTML = ca.svg;
+    var ring = h('button', { type: 'button', class: 'home-ring coin' + (ca.raised ? ' coin-up' : '') }, coin, h('span', { class: 'home-ring-in' }, label));   // a gold coin: polished field, the arrow pressed into it, raised capitals (teacher, 19 December)
     var topic = h('p', { class: 'home-topic' }, ' ');
     var go = null;
     function busy(on) { ring.disabled = on; ring.setAttribute('aria-busy', on ? 'true' : 'false'); }

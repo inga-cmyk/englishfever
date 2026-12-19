@@ -260,32 +260,139 @@ final class Stats
         return '';
     }
 
+    /**
+     * The activity wall (teacher, 19 December: "who is still practising", not "who is best"). It replaces the XP ranking:
+     * no places, no points (XP stays in the database for the study). An active day = at least one answered task (Riga date);
+     * opening the app, a rule card or the bell alone does not count. Weekly view: everyone with an answer in the last 7 days,
+     * newest first, each with at most two titles; all time: everyone who ever answered, with a 5+/10+/25+/50+ days milestone.
+     */
     public static function leaderboard(int $uid, string $period): array
     {
         $where = "u.show_on_board = 1 AND u.role = 'student' AND u.is_test = 0 AND u.provider <> 'guest' AND u.board_hidden = 0" . Research::leaderboardClause();
-        $p = [];
-        if ($period === 'week') {
-            $where .= ' AND a.day >= ?';
-            $p[] = self::weekStart();
-        }
-        $rows = Db::all("SELECT u.id, u.nickname, u.avatar, u.mood, SUM(a.xp) AS pts, SUM(a.seconds) AS secs
-                         FROM activity a JOIN users u ON u.id = a.user_id
-                         WHERE $where GROUP BY u.id, u.nickname, u.avatar, u.mood HAVING SUM(a.xp) > 0
-                         ORDER BY pts DESC, u.nickname ASC" . ($period === 'week' ? ' LIMIT 50' : ''), $p);   // all time: everyone with at least 1 XP (teacher, 12 December)
-        $out = [];
-        $me = null;
-        foreach ($rows as $i => $r) {
-            $row = ['rank' => $i + 1, 'nickname' => $r['nickname'], 'avatar' => Auth::effectiveAvatar($r['avatar'], (int) $r['id']), 'xp' => (int) $r['pts'], 'minutes' => (int) round($r['secs'] / 60), 'mood' => Auth::validMood($r['mood'] ?? null), 'me' => (int) $r['id'] === $uid];
-            if ($row['me']) $me = $row;
-            if ($i < 20 || $period !== 'week') $out[] = $row;
+        $people = [];
+        foreach (Db::all("SELECT u.id, u.nickname, u.avatar, u.mood FROM users u WHERE $where") as $r) $people[(int) $r['id']] = $r;
+        $days = [];   // user => answer days, oldest first
+        foreach (Db::all('SELECT user_id, day FROM activity WHERE answers > 0 ORDER BY day') as $r) $days[(int) $r['user_id']][] = $r['day'];
+        $last = [];
+        foreach (Db::all('SELECT user_id, MAX(created_at) AS t FROM attempts GROUP BY user_id') as $r) $last[(int) $r['user_id']] = (int) $r['t'];
+        $today = self::today();
+        $from = self::dayOffset(-(self::WALL_DAYS - 1));
+        $ago = function (int $id) use ($last, $days, $today): int {
+            $d = isset($last[$id]) ? (new DateTime('@' . $last[$id]))->setTimezone(self::tz())->format('Y-m-d') : (isset($days[$id]) ? end($days[$id]) : $today);
+            return max(0, (int) (new DateTime($today, self::tz()))->diff(new DateTime($d, self::tz()))->days);
+        };
+        $inWindow = fn(int $id) => count(array_filter($days[$id] ?? [], fn($d) => $d >= $from));
+        $ids = array_values(array_filter(array_keys($people), fn($id) => $period === 'week' ? $inWindow($id) > 0 : !empty($days[$id])));
+        usort($ids, fn($a, $b) => ($last[$b] ?? 0) <=> ($last[$a] ?? 0) ?: strcmp((string) $people[$a]['nickname'], (string) $people[$b]['nickname']));
+        if ($period !== 'week') $ids = array_slice($ids, 0, 200);
+        $titles = $period === 'week' ? self::wallTitles(array_values(array_unique(array_merge($ids, [$uid]))), $days, $from) : [];
+        $rows = [];
+        foreach ($ids as $id) {
+            $p = $people[$id];
+            $row = ['nickname' => $p['nickname'], 'avatar' => Auth::effectiveAvatar($p['avatar'], $id), 'mood' => Auth::validMood($p['mood'] ?? null), 'me' => $id === $uid, 'ago' => $ago($id)];
+            if ($period === 'week') $row['titles'] = $titles[$id] ?? ['team_player'];
+            else { $n = count($days[$id]); $row['milestone'] = $n >= 50 ? 50 : ($n >= 25 ? 25 : ($n >= 10 ? 10 : ($n >= 5 ? 5 : 0))); }
+            $rows[] = $row;
         }
         $u = Db::one('SELECT show_on_board, role, provider FROM users WHERE id = ?', [$uid]);
+        $mine = $inWindow($uid);
         return [
-            'period' => $period, 'rows' => $out, 'me' => $me,
+            'period' => $period, 'rows' => $rows,
+            'me' => ['days7' => $mine, 'titles' => $mine ? ($titles[$uid] ?? ['team_player']) : [], 'total_days' => count($days[$uid] ?? [])],   // the learner's own numbers: only they see them
+            'together' => self::together(),
             'hidden' => $u && (!(int) $u['show_on_board'] || $u['role'] !== 'student'),
             'guest' => $u && $u['provider'] === 'guest',
             'week_start' => self::weekStart(),
         ];
+    }
+
+    public const WALL_DAYS = 7;
+
+    /** What all learners did together (top of the wall): numbers that only grow, and this calendar week so far. A rise is shown only when there is one (teacher, 19 December). */
+    public static function together(): array
+    {
+        $stu = "u.role = 'student' AND u.is_test = 0";
+        $all = Db::one("SELECT COUNT(DISTINCT a.user_id) AS p, COUNT(1) AS n FROM attempts a JOIN users u ON u.id = a.user_id WHERE $stu");
+        // a mistake fixed: a sentence the learner once got wrong and later got right
+        $fixed = (int) Db::val("SELECT COUNT(1) FROM (SELECT a.user_id, a.item_id FROM attempts a JOIN users u ON u.id = a.user_id WHERE $stu GROUP BY a.user_id, a.item_id
+                                HAVING MIN(CASE WHEN a.correct = 0 THEN a.id END) < MAX(CASE WHEN a.correct = 1 THEN a.id END)) t");
+        $week = fn(string $a, string $b) => Db::one("SELECT COUNT(DISTINCT a.user_id) AS p, COUNT(1) AS d FROM activity a JOIN users u ON u.id = a.user_id WHERE $stu AND a.answers > 0 AND a.day >= ? AND a.day <= ?", [$a, $b]);
+        $ws = self::weekStart();
+        $now = $week($ws, self::today());
+        $lws = (new DateTime($ws, self::tz()))->modify('-7 day');
+        $sameDays = (clone $lws)->modify('+' . ((int) (new DateTime('now', self::tz()))->format('N') - 1) . ' day');
+        $before = $week($lws->format('Y-m-d'), $sameDays->format('Y-m-d'));
+        return ['learners' => (int) $all['p'], 'tasks' => (int) $all['n'], 'fixed' => $fixed,
+            'week_people' => (int) $now['p'], 'week_days' => (int) $now['d'], 'week_up' => (int) $now['d'] > (int) $before['d']];
+    }
+
+    /**
+     * At most two titles per learner for the last 7 days (teacher, 19 December: every active learner gets recognition, nouns, plain A2 English).
+     * First the rarest achievement, then how often (Habit hero 6-7 days, Steady learner 3-5); no title for few days, but everyone with an answer
+     * has at least "Team player". The texts are in the app (assets/app.js WALL_TITLES).
+     * @param int[] $ids @param array<int,string[]> $days answer days per learner
+     * @return array<int,string[]>
+     */
+    public static function wallTitles(array $ids, array $days, string $from): array
+    {
+        if (!$ids) return [];
+        $fromTs = (new DateTime($from, self::tz()))->getTimestamp();
+        $in = implode(',', array_map('intval', $ids));
+        $att = [];
+        foreach (Db::all("SELECT id, user_id, item_id, skill, correct, created_at FROM attempts WHERE user_id IN ($in) AND created_at >= ? ORDER BY id", [$fromTs]) as $r) $att[(int) $r['user_id']][] = $r;
+        $oldSkills = [];
+        foreach (Db::all("SELECT DISTINCT user_id, skill FROM attempts WHERE user_id IN ($in) AND created_at < ?", [$fromTs]) as $r) $oldSkills[(int) $r['user_id']][$r['skill']] = true;
+        $firstWrong = [];
+        foreach (Db::all("SELECT user_id, item_id, MIN(id) AS w FROM attempts WHERE user_id IN ($in) AND correct = 0 GROUP BY user_id, item_id") as $r) $firstWrong[(int) $r['user_id']][$r['item_id']] = (int) $r['w'];
+        $set = fn(string $sql) => array_flip(array_map('intval', array_column(Db::all($sql, [$fromTs]), 'user_id')));
+        $helper = $set("SELECT DISTINCT user_id FROM reports WHERE user_id IN ($in) AND created_at >= ?");
+        $second = $set("SELECT DISTINCT user_id FROM psessions WHERE user_id IN ($in) AND mode = 'comeback' AND ended_at IS NOT NULL AND ended_at >= ?");
+        $md = (new DateTime('now', self::tz()))->format('m-d');
+        $advent = ($md >= '12-01' && $md <= '12-24') ? $set("SELECT DISTINCT user_id FROM events WHERE user_id IN ($in) AND ev = 'advent' AND created_at >= ?") : [];
+        $cards = [];
+        foreach (Db::all("SELECT user_id, created_at FROM events WHERE user_id IN ($in) AND ev = 'rule_card' AND created_at >= ?", [$fromTs]) as $r) $cards[(int) $r['user_id']][] = (int) $r['created_at'];
+        $out = [];
+        foreach ($ids as $id) {
+            $a = $att[$id] ?? [];
+            if (!$a) continue;
+            $all = $days[$id] ?? [];
+            $win = array_values(array_filter($all, fn($d) => $d >= $from));
+            $prev = array_values(array_filter($all, fn($d) => $d < $from));
+            $t = [];
+            if (isset($helper[$id])) $t[] = 'helper';
+            if ($prev && $win && (new DateTime(end($prev)))->diff(new DateTime($win[0]))->days >= 7) $t[] = 'comeback';
+            if (!$prev) $t[] = 'newcomer';
+            if (isset($second[$id])) $t[] = 'second_chance';
+            $run = $best = 0; $fixed = []; $skills = []; $parts = [];
+            foreach ($a as $r) {
+                $run = (int) $r['correct'] ? $run + 1 : 0; $best = max($best, $run);
+                if ((int) $r['correct'] && isset($firstWrong[$id][$r['item_id']]) && $firstWrong[$id][$r['item_id']] < (int) $r['id']) $fixed[$r['item_id']] = true;
+                $skills[$r['skill']] = ($skills[$r['skill']] ?? 0) + 1;
+                $dt = (new DateTime('@' . $r['created_at']))->setTimezone(self::tz());
+                $hr = (int) $dt->format('G');
+                $part = $hr >= 5 && $hr < 12 ? 'morning' : ($hr >= 12 && $hr < 17 ? 'afternoon' : ($hr >= 17 && $hr < 23 ? 'evening' : null));
+                if ($part) $parts[$part][$dt->format('Y-m-d')] = true;
+            }
+            if ($best >= 10) $t[] = 'perfect_ten';
+            if (count($fixed) >= 3) $t[] = 'fixer';
+            if ($prev && array_diff_key($skills, $oldSkills[$id] ?? [])) $t[] = 'explorer';
+            $readThenDid = false;
+            foreach ($cards[$id] ?? [] as $ct) foreach ($a as $r) if ((int) $r['created_at'] > $ct && (int) $r['created_at'] - $ct < 3600) { $readThenDid = true; break 2; }
+            if ($readThenDid) $t[] = 'rule_reader';
+            if (max($skills) >= 20) $t[] = 'topic_fan';
+            $bestPart = null; $bestN = 2;   // the same part of the day on 3 or more days: a habit cue (teacher, 19 December)
+            foreach (['morning', 'afternoon', 'evening'] as $pp) if (count($parts[$pp] ?? []) > $bestN) { $bestN = count($parts[$pp]); $bestPart = $pp; }
+            if ($bestPart) $t[] = $bestPart;
+            if (isset($advent[$id])) $t[] = 'door_opener';
+            if (count($skills) >= 3) $t[] = 'mixer';
+            $n = count($win);
+            $freq = $n >= 6 ? 'habit_hero' : ($n >= 3 ? 'steady' : null);
+            $pick = array_slice($t, 0, 1);
+            if ($freq) $pick[] = $freq;
+            elseif (isset($t[1])) $pick[] = $t[1];
+            $out[$id] = $pick ?: ['team_player'];
+        }
+        return $out;
     }
 
     // ───────── teacher ─────────

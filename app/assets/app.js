@@ -177,11 +177,11 @@
     if (!state.user) { chrome.replaceChildren(); return; }
     var teacher = state.user.role === 'teacher';
     var items = teacher
-      ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/rules', 'Grammar rules', 'bookopen'], ['#/leaderboard', 'Leaderboard', 'trophy'], ['#/profile', 'Profile', 'user']])   // teachers choose topics on Grammar rules like learners (teacher, 16 December); the old picker stays at #/topics
-      : [['#/home', 'Home', 'home'], ['#/rules', 'Rules', 'bookopen'], ['#/practice', 'Progress', 'target'], ['#/leaderboard', 'Ranking', 'trophy']];   // the profile is the round avatar in the top right corner on every screen; Rules took its tab (teacher, 16 December)
+      ? [['#/teacher', 'Students', 'users']].concat(state.user.admin ? [['#/reports', 'Reports', 'flag', state.user.reports_open], ['#/tasks', 'Add questions', 'book'], ['#/usage', 'Usage', 'up']] : []).concat([['#/rules', 'Grammar rules', 'bookopen'], ['#/leaderboard', 'Together', 'trophy'], ['#/profile', 'Profile', 'user']])   // teachers choose topics on Grammar rules like learners (teacher, 16 December); the old picker stays at #/topics
+      : [['#/home', 'Home', 'home'], ['#/rules', 'Rules', 'bookopen'], ['#/practice', 'Progress', 'target'], ['#/leaderboard', 'Together', 'trophy']];   // the profile is the round avatar in the top right corner on every screen; Rules took its tab (teacher, 16 December)
     if (!feat('leaderboard')) items = items.filter(function (i) { return i[0] !== '#/leaderboard'; });
     var nav = h('nav', { class: 'nav', 'aria-label': 'Main' }, items.map(function (i) {
-      return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, { Rules: 'Grammar rules', Ranking: 'Leaderboard' }[i[1]] || i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
+      return h('a', { href: i[0], 'aria-current': active === i[0] ? 'page' : null }, { Rules: 'Grammar rules' }[i[1]] || i[1], i[3] ? h('span', { class: 'badge' }, String(i[3])) : null);
     }));
     var tabs = h('nav', { class: 'tabbar', 'aria-label': 'Main' }, items.map(function (i) {
       // icons only, no words under them (teacher, 15 December); the name stays for screen readers
@@ -3608,19 +3608,7 @@
     return h('span', { class: 'mood-wrap' }, btn, pop);
   }
 
-  /** A medal for the top three: a ribbon and a coin with a rim and the place number; the coin shines now and then. */
-  function medal(rank) {
-    var c = [['#FFF1B8', '#E8C45A', '#A87A18'], ['#FFFFFF', '#C9D0D8', '#7F8995'], ['#FFE0C4', '#CD8A4F', '#7E4720']][rank - 1];
-    var id = 'md' + rank + Math.random().toString(36).slice(2, 7);
-    function S(tag, at, kids) { var e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (var k in at) e.setAttribute(k, at[k]); (kids || []).forEach(function (x) { e.appendChild(x); }); return e; }
-    var t = S('text', { x: 20, y: 35.5, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 800, 'font-family': 'Inter, system-ui, sans-serif', fill: rank === 2 ? '#2b3138' : '#3d2608' }); t.textContent = String(rank);
-    var svg = S('svg', { viewBox: '0 0 40 48', width: 34, height: 41, 'aria-hidden': 'true' }, [
-      S('path', { d: 'M9 0h9l5 14-6 6z', fill: '#1A7F70' }), S('path', { d: 'M31 0h-9l-5 14 6 6z', fill: '#C93A63' }),
-      S('defs', {}, [S('radialGradient', { id: id, cx: '35%', cy: '30%', r: '75%' }, [S('stop', { offset: '0', 'stop-color': c[0] }), S('stop', { offset: '.55', 'stop-color': c[1] }), S('stop', { offset: '1', 'stop-color': c[2] })])]),
-      S('circle', { cx: 20, cy: 31, r: 15, fill: c[2] }), S('circle', { cx: 20, cy: 31, r: 12.5, fill: 'url(#' + id + ')' }),
-      S('circle', { cx: 20, cy: 31, r: 10, fill: 'none', stroke: c[2], 'stroke-opacity': '.45', 'stroke-dasharray': '1.5 1.8' }), t]);
-    return h('span', { class: 'medal m' + rank, title: ['Gold', 'Silver', 'Bronze'][rank - 1] + ' medal' }, svg);
-  }
+
 
 
   // ───────── leaderboard ─────────
@@ -3631,15 +3619,7 @@
     (kids || []).forEach(function (c) { el.appendChild(c); });
     return el;
   }
-  /** The most patient learner of the week: an hourglass whose sand runs for 30 seconds, then it turns over (teacher, 3 November). */
-  function hourglass() {
-    var w = h('span', { class: 'hourglass', title: 'Most patient: most time spent practising this week' });
-    w.appendChild(sv('svg', { viewBox: '0 0 16 20', width: '14', height: '18', 'aria-hidden': 'true' }, [
-      sv('path', { class: 'hg-frame', d: 'M2 1.5h12M2 18.5h12M4 2c0 5 4 5 4 8s-4 3-4 8M12 2c0 5-4 5-4 8s4 3 4 8' }),
-      sv('path', { class: 'hg-top', d: 'M4.6 4h6.8c-.6 2.6-3.4 3.4-3.4 6c0-2.6-2.8-3.4-3.4-6z' }),
-      sv('path', { class: 'hg-bot', d: 'M8 12.2c0 1.6 3.4 2.6 3.6 5.8H4.4C4.6 14.8 8 13.8 8 12.2z' })]));
-    return w;
-  }
+
   // ───────── my earlier practices (teacher, 6 December: a learner could not check afterwards how many were right) ─────────
   var HIST_NAMES = { practice_page: 'Practice', path: 'My learning path', path_check: 'Quick check', path_review: 'Review', surprise: 'Practise now',
     second_chance: 'Second Chance', reported: 'Corrected tasks', advent: 'Advent door', advent_more: 'Advent: a few more', history: 'Try it', placement: 'Level test',
@@ -3686,37 +3666,66 @@
     }).catch(function (e) { UI.toast(e.message); location.hash = '#/history'; });
   }
 
+  // The activity wall (teacher, 19 December): who is still practising, not who is best. No places, no points.
+  // Titles are nouns in plain A2 English; tap one to see what it means. Keys come from Stats::wallTitles.
+  var WALL_TITLES = {
+    habit_hero: ['Habit hero', 'Practised on 6 or 7 of the last 7 days.'], steady: ['Steady learner', 'Practised on 3 or more of the last 7 days.'],
+    helper: ['Task helper', 'Told us about a task with a problem. Thank you!'], comeback: ['Comeback star', 'Came back after a break. Welcome back!'],
+    newcomer: ['Newcomer', 'First week here. Welcome!'], second_chance: ['Second Chance hero', 'Finished a Second Chance practice.'],
+    perfect_ten: ['Perfect ten', '10 right answers in a row.'], fixer: ['Mistake fixer', 'Fixed 3 or more own mistakes this week.'],
+    explorer: ['Explorer', 'Tried a new topic this week.'], rule_reader: ['Rule reader', 'Read a grammar rule and then practised it.'],
+    topic_fan: ['Topic fan', '20 or more tasks in one topic this week.'], morning: ['Morning hero', 'Practised in the morning on 3 or more days.'],
+    afternoon: ['Afternoon star', 'Practised in the afternoon on 3 or more days.'], evening: ['Evening star', 'Practised in the evening on 3 or more days.'],
+    door_opener: ['Door opener', 'Opened an Advent calendar door this week.'], mixer: ['Grammar mixer', 'Practised 3 or more topics this week.'],
+    team_player: ['Team player', 'Practised this week.']
+  };
+  function wallAgo(d) { return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d < 7 ? d + ' days ago' : d < 14 ? '1 week ago' : d < 60 ? Math.floor(d / 7) + ' weeks ago' : Math.floor(d / 30) + ' months ago'; }
+  function wallTitle(k) {
+    var t = WALL_TITLES[k]; if (!t) return null;
+    return h('button', { type: 'button', class: 'aw-b ' + (k === 'habit_hero' || k === 'steady' ? 'freq' : 'ach'), 'aria-label': t[0] + ': ' + t[1], onclick: function (e) { e.stopPropagation(); UI.toast(t[0] + ': ' + t[1]); } }, t[0]);
+  }
   function viewLeaderboard() {
     if (!feat('leaderboard')) { location.hash = '#/home'; return; }
     var period = 'week';
     var holder = h('div');
+    var num = function (n) { return Number(n).toLocaleString('en-GB'); };
     function load() {
-      holder.replaceChildren(loading());
+      holder.replaceChildren(tabs, loading());
       api('leaderboard', undefined, { period: period }).then(function (r) {
-        var rows = r.rows;
-        // the top three get shining medals; the one who spent the most time thinking gets a clock badge (teacher, 27 October)
-        var maxMin = rows.reduce(function (m, x) { return Math.max(m, x.minutes || 0); }, 0);
-        // the fastest: most XP per minute, among those with at least 10 minutes (one lucky minute does not count)
-        var fast = rows.filter(function (x) { return x.minutes >= 10; }).sort(function (a, b) { return b.xp / b.minutes - a.xp / a.minutes; })[0];
-        var list = rows.length ? h('div', { class: 'card lb-card', style: 'padding:0' }, rows.map(function (x) {
-          return h('div', { class: 'lb-row' + (x.me ? ' me' : '') }, x.rank <= 3 ? h('div', { class: 'lb-rank' }, medal(x.rank)) : h('div', { class: 'lb-rank' }, String(x.rank)),
-            h('div', { class: 'lb-name' }, moodAvatar(x), h('span', { class: 'lb-text' }, x.nickname), x.me ? h('span', { class: 'pill', style: 'margin-left:8px' }, 'You') : null),
-            h('div', { class: 'small muted num lb-min' }, (maxMin > 0 && x.minutes === maxMin) ? hourglass() : null,
-              (fast && fast === x) ? h('span', { class: 'supersonic', title: 'Supersonic: most XP per minute' }, icon('bolt')) : null, x.minutes + ' min'), h('div', { class: 'lb-xp' }, x.xp + ' XP'));
-        })) : h('div', { class: 'card empty' }, h('p', null, period === 'week' ? 'No points yet this week. Be the first!' : 'No points yet.'), h('a', { class: 'btn', href: '#/practice' }, 'Practise now'));
-        holder.replaceChildren(
-          list,
-          (r.me && r.me.rank > 20) ? h('div', { class: 'card pad-s', style: 'margin-top:12px' }, 'Your rank: ', h('b', { style: 'color:var(--text)' }, '#' + r.me.rank), ' · ' + r.me.xp + ' XP') : null,
-          r.guest ? h('div', { class: 'card pad-s row between', style: 'margin-top:12px' }, h('b', { style: 'color:var(--text)' }, 'Guests are not ranked.'),
-            state.config.register_url ? registerLink('btn small', 'Create account') : null)
-          : ((r.hidden && state.user.role !== 'teacher') ? h('p', { class: 'small muted', style: 'margin-top:12px' }, 'You are hidden from the leaderboard.') : null));
+        var g = r.together || {};
+        var sum = h('div', { class: 'card aw-sum' }, h('div', { class: 'label' }, 'All together so far'),
+          h('div', { class: 'aw-big' },
+            h('div', { class: 'aw-stat' }, h('b', null, num(g.learners || 0)), h('span', null, 'learners')),
+            h('div', { class: 'aw-stat' }, h('b', null, num(g.tasks || 0)), h('span', null, 'tasks done')),
+            h('div', { class: 'aw-stat' }, h('b', null, num(g.fixed || 0)), h('span', null, 'mistakes fixed'))),
+          g.week_people ? h('p', { class: 'aw-week' }, 'This week: ', h('b', null, g.week_people + (g.week_people === 1 ? ' person' : ' people')), ' practised on ', h('b', null, g.week_days + (g.week_days === 1 ? ' day' : ' days')),
+            g.week_up ? ['. ', h('span', { class: 'aw-up' }, 'More than last week 🎉')] : ' together.') : h('p', { class: 'aw-week' }, 'A new week has started. Be the first today!'));
+        var me = r.me || {}, mine = null, staff = state.user.role === 'teacher';
+        if (r.guest) mine = h('div', { class: 'aw-me' }, h('div', { class: 't', style: 'flex:1' }, h('b', null, 'Guests are not on the wall.'), h('small', null, 'Create an account to join the others.')),
+          state.config.register_url ? registerLink('btn small', 'Create account') : null);
+        else if (staff) mine = null;
+        else if (period === 'week' && me.days7 > 0) mine = h('div', { class: 'aw-me' }, UI.avatar(state.user.avatar, state.user.nickname, 32),
+          h('div', { class: 't' }, h('b', null, 'You: ' + me.days7 + ' of the last 7 days'), h('small', null, r.hidden ? 'You are hidden from the wall. You can change this in Profile.' : 'Only you see this number.')));
+        else if (period === 'week') mine = h('div', { class: 'aw-me' }, h('div', { class: 't', style: 'flex:1' }, 'You are not on the wall this week yet.', h('small', null, 'One task and you are here today.')),
+          h('a', { class: 'btn small', href: '#/home' }, 'Practise now'));
+        else if (me.total_days) mine = h('div', { class: 'aw-me' }, UI.avatar(state.user.avatar, state.user.nickname, 32), h('div', { class: 't' }, h('b', null, 'You: ' + me.total_days + (me.total_days === 1 ? ' day' : ' days') + ' of practice'), h('small', null, 'Only you see this number.')));
+        var list = r.rows.length ? h('div', { class: 'card lb-card aw-list', style: 'padding:0' }, r.rows.map(function (x) {
+          var tags = period === 'week' ? (x.titles || []).map(wallTitle).filter(Boolean) : (x.milestone ? [h('span', { class: 'aw-b ms' }, x.milestone + '+ days')] : []);
+          return h('div', { class: 'lb-row aw-row' + (x.me ? ' me' : '') },
+            h('div', { class: 'aw-who' }, moodAvatar(x), h('div', { style: 'min-width:0' },
+              h('div', { class: 'nm' }, h('span', { class: 'lb-text' }, x.nickname), x.me ? h('span', { class: 'pill', style: 'margin-left:8px' }, 'You') : null),
+              tags.length ? h('div', { class: 'aw-badges' }, tags) : null)),
+            h('div', { class: 'aw-when' }, wallAgo(x.ago)));
+        })) : h('div', { class: 'card empty' }, h('p', null, 'Nobody has practised yet this week. Be the first!'), h('a', { class: 'btn', href: '#/home' }, 'Practise now'));
+        holder.replaceChildren(sum, tabs, mine || '', list,
+          h('p', { class: 'aw-foot' }, period === 'week' ? 'Everyone who did at least one task in the last 7 days. Tap a title to see what it means.' : 'Everyone who has practised here, newest first.'));
       }).catch(fail);
     }
     var tabs = h('div', { class: 'tabs', role: 'tablist', style: 'max-width:320px' },
       ['week', 'all'].map(function (p) {
-        return h('button', { role: 'tab', 'aria-selected': String(p === period), onclick: function () { period = p; tabs.querySelectorAll('button').forEach(function (b, i) { b.setAttribute('aria-selected', String(['week', 'all'][i] === period)); }); load(); } }, p === 'week' ? 'This week' : 'All time');
+        return h('button', { role: 'tab', 'aria-selected': String(p === period), onclick: function () { period = p; tabs.querySelectorAll('button').forEach(function (b, i) { b.setAttribute('aria-selected', String(['week', 'all'][i] === period)); }); load(); } }, p === 'week' ? 'Last 7 days' : 'All time');
       }));
-    show(h('div', { class: 'sess', style: 'max-width:760px' }, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Leaderboard'), h('h1', { style: 'margin:0' }, 'Top learners'))), tabs, holder));
+    show(h('div', { class: 'sess', style: 'max-width:760px' }, h('div', { class: 'hello' }, h('div', null, h('div', { class: 'label' }, 'Activity wall'), h('h1', { style: 'margin:0' }, 'Practising together'))), holder));
     load();
   }
 

@@ -1094,8 +1094,51 @@
    *  Everything that was on Home before is on Practice now, as it was. In December an Advent bar opens the whole calendar. */
   /** The Home button as a gold coin (teacher, 19 December): a big rounded arrow on polished gold, matt and grainy, raised gold capitals.
    *  A new coin on the 1st of every month (teacher): the arrow raised out of the gold, then pressed into it, in turn. More designs will come. */
+  /** December 2026 (teacher, 19 December): until the 31st the coin is an iced gingerbread, a different one each day, after her photo of
+   *  Latvian gingerbread: 1 dots, 2 lattice, 3 scalloped edge with snowflakes, 4 a cookie arrow on a red cloth. From 1 January the gold coin. */
+  function gingerArrow(k) {
+    var D = 'M10 69Q10 55 24 55L52 55Q60 55 60 47L60 22Q60 7 72.8 14.8L164.3 80.7Q178 89 164.3 97.3L72.8 163.2Q60 171 60 156L60 131Q60 123 52 123L24 123Q10 123 10 109Z', W = '#FFF9F1';
+    function sc(f) { return 'transform="translate(89 89) scale(' + f + ') translate(-89 -89)"'; }
+    function pipe(f, w, extra) { return '<path d="' + D + '" ' + sc(f) + ' fill="none" stroke="' + W + '" stroke-width="' + w + '" stroke-linecap="round" stroke-linejoin="round" ' + (extra || '') + ' filter="url(#gbIce)"/>'; }
+    function n1(x) { return x.toFixed(1); }
+    function dots(r, n, rad) { var o = ''; for (var i = 0; i < n; i++) { var a = i * 2 * Math.PI / n; o += '<circle cx="' + n1(89 + r * Math.cos(a)) + '" cy="' + n1(89 + r * Math.sin(a)) + '" r="' + rad + '" fill="' + W + '"/>'; } return '<g filter="url(#gbIce)">' + o + '</g>'; }
+    function scallop(r, n) { var d = ''; for (var i = 0; i <= n; i++) { var a = i * 2 * Math.PI / n, x = 89 + r * Math.cos(a), y = 89 + r * Math.sin(a);
+      if (!i) d += 'M' + n1(x) + ' ' + n1(y); else { var m = (i - .5) * 2 * Math.PI / n; d += 'Q' + n1(89 + (r - 6) * Math.cos(m)) + ' ' + n1(89 + (r - 6) * Math.sin(m)) + ' ' + n1(x) + ' ' + n1(y); } }
+      return '<path d="' + d + '" fill="none" stroke="' + W + '" stroke-width="2.4" stroke-linecap="round" filter="url(#gbIce)"/>'; }
+    function snow(x, y, r) { var d = ''; for (var i = 0; i < 6; i++) { var a = i * Math.PI / 3, mx = x + r * .55 * Math.cos(a), my = y + r * .55 * Math.sin(a), b = r * .32;
+      d += 'M' + x + ' ' + y + 'L' + n1(x + r * Math.cos(a)) + ' ' + n1(y + r * Math.sin(a)) + 'M' + n1(mx) + ' ' + n1(my) + 'L' + n1(mx + b * Math.cos(a + .8)) + ' ' + n1(my + b * Math.sin(a + .8)) + 'M' + n1(mx) + ' ' + n1(my) + 'L' + n1(mx + b * Math.cos(a - .8)) + ' ' + n1(my + b * Math.sin(a - .8)); }
+      return '<path d="' + d + '" fill="none" stroke="' + W + '" stroke-width="1.5" stroke-linecap="round" filter="url(#gbIce)"/><circle cx="' + x + '" cy="' + y + '" r="1.6" fill="' + W + '"/>'; }
+    function grad(id, c0, c1, c2) { return '<radialGradient id="' + id + '" cx=".4" cy=".32" r=".75"><stop offset="0" stop-color="' + c0 + '"/><stop offset=".7" stop-color="' + c1 + '"/><stop offset="1" stop-color="' + c2 + '"/></radialGradient>'; }
+    var defs = '<defs>' + grad('gbCk', '#8E5A35', '#704020', '#57301A') + grad('gbCk2', '#9A6238', '#7A4826', '#5E3419') +
+      '<filter id="gbCrumb" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="7" result="n"/>' +
+      '<feColorMatrix in="n" type="matrix" values="0 0 0 0 .2  0 0 0 0 .1  0 0 0 0 .04  0 0 0 -1.2 .75" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in" result="dd"/>' +
+      '<feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="2" result="b"/><feColorMatrix in="b" type="matrix" values="0 0 0 0 1  0 0 0 0 .8  0 0 0 0 .6  0 0 0 .3 -.12" result="hl"/><feComposite in="hl" in2="SourceGraphic" operator="in" result="hh"/>' +
+      '<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="hh"/><feMergeNode in="dd"/></feMerge></filter>' +
+      '<filter id="gbIce" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation=".8" result="b"/><feOffset in="b" dx=".8" dy="1.5" result="o"/><feFlood flood-color="#2A1206" flood-opacity=".6"/><feComposite in2="o" operator="in" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter>' +
+      '<filter id="gbBake" x="-15%" y="-15%" width="130%" height="130%"><feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feGaussianBlur in="inv" stdDeviation="2.4" result="ib"/>' +
+      '<feOffset in="ib" dx="1.5" dy="2" result="o1"/><feFlood flood-color="#C08654" flood-opacity=".7"/><feComposite in2="o1" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="hi"/>' +
+      '<feOffset in="ib" dx="-1.5" dy="-2" result="o2"/><feFlood flood-color="#2A1206" flood-opacity=".7"/><feComposite in2="o2" operator="in"/><feComposite in2="SourceAlpha" operator="in" result="lo"/>' +
+      '<feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="sb"/><feOffset in="sb" dx="2" dy="3.2" result="so"/><feFlood flood-color="#3A0606" flood-opacity=".6"/><feComposite in2="so" operator="in"/><feComposite in2="SourceAlpha" operator="out" result="cast"/>' +
+      '<feMerge><feMergeNode in="cast"/><feMergeNode in="SourceGraphic"/><feMergeNode in="hi"/><feMergeNode in="lo"/></feMerge></filter>' +
+      '<pattern id="gbLat" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7M0 0H7" stroke="' + W + '" stroke-width="1.5"/></pattern>' +
+      '<mask id="gbNoArrow"><circle cx="89" cy="89" r="82" fill="#fff"/><path d="' + D + '" ' + sc(.9) + ' fill="#000" stroke="#000" stroke-width="12" stroke-linejoin="round"/></mask>' +
+      '<radialGradient id="gbRed" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#D42A2A"/><stop offset="1" stop-color="#A4161A"/></radialGradient>' +
+      '<pattern id="gbRedDots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r=".9" fill="#F2C14E" opacity=".7"/></pattern></defs>';
+    var field = '<circle cx="89" cy="89" r="89" fill="url(#gbCk)" filter="url(#gbCrumb)"/>', art;
+    if (k === 0) art = field + dots(83, 48, 1.7) + pipe(.92, 4) + pipe(.8, 3.4, 'stroke-dasharray="0 8"');
+    else if (k === 1) art = field + '<g mask="url(#gbNoArrow)" filter="url(#gbIce)"><circle cx="89" cy="89" r="82" fill="url(#gbLat)"/></g><circle cx="89" cy="89" r="84" fill="none" stroke="' + W + '" stroke-width="3" filter="url(#gbIce)"/>' + pipe(.9, 3.6);
+    else if (k === 2) art = field + scallop(83, 28) + dots(77, 28, 1.3) + pipe(.92, 3.6) + snow(150, 38, 10) + snow(150, 140, 10) + snow(30, 32, 7) + snow(30, 146, 7);
+    else art = '<circle cx="89" cy="89" r="89" fill="url(#gbRed)"/><circle cx="89" cy="89" r="89" fill="url(#gbRedDots)"/><path d="' + D + '" fill="url(#gbCk2)" filter="url(#gbBake)"/><path d="' + D + '" fill="url(#gbCk2)" filter="url(#gbCrumb)" opacity=".5"/>' + pipe(.9, 3.2) + pipe(.8, 3, 'stroke-dasharray="0 7.5"');
+    return '<svg viewBox="0 0 178 178">' + defs + art + '</svg>';
+  }
+
   function coinArrow() {
-    var now = new Date(), raised = (now.getFullYear() * 12 + now.getMonth()) % 2 === 0;   // December 2026: pressed in; January 2027: raised
+    var now = new Date();
+    if (now.getFullYear() === 2026 && now.getMonth() === 11) {   // to 31 December: a gingerbread, the next one each day
+      var day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+      return { raised: false, ginger: true, svg: gingerArrow(day % 4) };
+    }
+    var raised = (now.getFullYear() * 12 + now.getMonth()) % 2 === 0;   // January 2027: raised; February: pressed in; and so on
     var a = raised ? 1.4 : -1.4, b = raised ? 2 : -2;
     var edge = raised
       ? '<feGaussianBlur in="m" stdDeviation="2.2" result="sb"/><feOffset in="sb" dx="1.8" dy="2.6" result="so"/><feFlood class="c-cast" flood-opacity=".55"/><feComposite in2="so" operator="in"/><feComposite in2="m" operator="out" result="lip"/>'
@@ -1119,7 +1162,7 @@
     if (firstVisit && !wl) greet = 'Welcome, ' + name;   // nothing answered yet (teacher, 15 December): a calm Home, the level and the test after Start practice
     var label = h('span', null, resume ? 'Continue' : (firstVisit ? 'Start practice' : 'Keep going'));
     var ca = coinArrow(), coin = document.createElement('span'); coin.className = 'coin-art'; coin.setAttribute('aria-hidden', 'true'); coin.innerHTML = ca.svg;
-    var ring = h('button', { type: 'button', class: 'home-ring coin' + (ca.raised ? ' coin-up' : '') }, coin, h('span', { class: 'home-ring-in' }, label));   // a gold coin: polished field, the arrow pressed into it, raised capitals (teacher, 19 December)
+    var ring = h('button', { type: 'button', class: 'home-ring coin' + (ca.raised ? ' coin-up' : '') + (ca.ginger ? ' ginger' : '') }, coin, h('span', { class: 'home-ring-in' }, label));   // a gold coin: polished field, the arrow pressed into it, raised capitals (teacher, 19 December)
     var topic = h('p', { class: 'home-topic' }, ' ');
     var go = null;
     function busy(on) { ring.disabled = on; ring.setAttribute('aria-busy', on ? 'true' : 'false'); }
